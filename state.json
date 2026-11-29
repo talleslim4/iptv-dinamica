@@ -19,7 +19,9 @@
   },
   "6:TV Cultura": {},
   "7:TV Brasil": {},
-  "8:TV Brasil Oeste": {},
+  "8:TV Brasil Oeste": {
+    "last_good": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+  },
   "9:TV Gazeta": {
     "last_good": "http://186.219.52.187/gazeta/index.m3u8"
   },
@@ -144,10 +146,10 @@
   "74:Amazon Sat": {
     "last_good": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
-  "75:TV Câmara": {},
-  "76:TV Senado": {
-    "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"
+  "75:TV Câmara": {
+    "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
   },
+  "76:TV Senado": {},
   "77:TV Justiça": {
     "last_good": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
   },
