@@ -26,5 +26,10 @@ jobs:
           git add catalogo.txt
           if ! git diff --cached --quiet; then
             git commit -m "Atualiza catalogo do app"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              echo "push rejeitado, tentativa $i, tentando de novo"
+              sleep 5
+            done
+            exit 1
           fi
