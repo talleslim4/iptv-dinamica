@@ -226,6 +226,7 @@ def main():
     linhas = ["# catalogo.txt gerado por gerar_catalogo.py",
               "# só entram URLs que responderam com stream de verdade",
               ""]
+    m3u = ["#EXTM3U"]
     canais_ok = 0
     for k in sorted(por_canal, key=lambda x: por_canal[x]["nome"].lower()):
         reg = por_canal[k]
@@ -241,8 +242,18 @@ def main():
         for u in vivas_do_canal:
             linhas.append(f"fonte: {u}")
         linhas.append("")
+        # M3U publicado no GitHub Pages: mesma lista que o app usa,
+        # com a fonte de melhor prioridade de cada canal.
+        cat = reg["categoria"] or ""
+        logo = reg["logo"] or ""
+        m3u.append(f'#EXTINF:-1 tvg-name="{reg["nome"]}" tvg-logo="{logo}" '
+                   f'group-title="{cat}",{reg["nome"]}')
+        m3u.append(vivas_do_canal[0])
 
     SAIDA.write_text("\n".join(linhas).rstrip() + "\n", encoding="utf-8")
+    docs = ROOT / "docs"
+    docs.mkdir(exist_ok=True)
+    (docs / "playlist.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
     print(f"catalogo.txt: {canais_ok} canais com fonte viva, "
           f"{len(vivas)} de {len(unicas)} URLs vivas "
           f"({100 * len(vivas) // max(1, len(unicas))}%)")

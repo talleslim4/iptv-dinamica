@@ -178,7 +178,7 @@ def main():
 
     DOCS.mkdir(exist_ok=True)
     updated = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    (DOCS / "playlist.m3u").write_text("\n".join(output) + "\n", encoding="utf-8")
+    (DOCS / "selecionada.m3u").write_text("\n".join(output) + "\n", encoding="utf-8")
     (DOCS / "status.json").write_text(json.dumps({
         "updated_at": updated,
         "interval_minutes": 30,
@@ -189,7 +189,8 @@ def main():
     STATE.write_text(json.dumps(new_state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (DOCS / "index.html").write_text(
         '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>IPTV dinâmica</title>'
-        '<body><h1>IPTV dinâmica</h1><p><a href="playlist.m3u">Playlist M3U</a></p>'
+        '<body><h1>IPTV dinâmica</h1><p><a href="playlist.m3u">Playlist da TV (fontes vivas)</a></p>'
+        '<p><a href="selecionada.m3u">Playlist selecionada (80 canais)</a></p>'
         '<p><a href="status.json">Relatório de canais</a></p></body></html>', encoding="utf-8"
     )
     print(f"Verificados {len(report)} canais selecionados; {sum(1 for row in report if row['status'] == 'online')} online.")
