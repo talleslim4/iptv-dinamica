@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="RedeTV.br" group-title="Abertos e generalistas",RedeTV
+http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeTVMais.br" group-title="Abertos e generalistas",RedeTV Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="SBT.br" group-title="Abertos e generalistas",SBT Nacional
@@ -94,11 +95,13 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesDrama.br" group-title="Filmes e séries",Pluto TV Séries Drama
 #EXTINF:-1 tvg-id="TNTNovelas.br" group-title="Filmes e séries",TNT Novelas
 #EXTINF:-1 tvg-id="SonyChannel.br" group-title="Filmes e séries",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br" group-title="Filmes e séries",Sony Movies
 #EXTINF:-1 tvg-id="StudioUniversal.br" group-title="Filmes e séries",Studio Universal
 #EXTINF:-1 tvg-id="TelecineAction.br" group-title="Filmes e séries",Telecine Action
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="CanalFutura.br" group-title="Cultura e documentários",Canal Futura
+http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" group-title="Cultura e documentários",Futura
 #EXTINF:-1 tvg-id="Arte1.br" group-title="Cultura e documentários",Arte 1
 #EXTINF:-1 tvg-id="TastemadeBrasil.br" group-title="Cultura e documentários",Tastemade Brasil
@@ -108,9 +111,10 @@ http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="AmazonSat.br" group-title="Cultura e documentários",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" group-title="Cultura e documentários",TV Câmara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" group-title="Cultura e documentários",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" group-title="Cultura e documentários",TV Justiça
+http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" group-title="Cultura e documentários",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-id="TVRioSul.br" group-title="Abertos e generalistas",TV Rio Sul HD
