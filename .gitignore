@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .DS_Store
 state.json
+
+cache-*.txt
+catalogo.txt.tmp

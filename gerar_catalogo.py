@@ -1,0 +1,252 @@
+#!/usr/bin/env python3
+"""Gera catalogo.txt só com as fontes que respondem de verdade.
+
+O app de IPTV da TV puxa este arquivo pelo link dinâmico
+https://raw.githubusercontent.com/talleslim4/iptv-dinamica/main/catalogo.txt
+
+Como funciona:
+  1. Baixa as mesmas listas que o app usa (Saimo, canais-m3u, Ramys,
+     iptv-org, iptv-com e Free-TV), em paralelo.
+  2. Junta tudo por nome de canal (sem caixa, acento nem qualidade).
+  3. Testa cada URL: HTTP 200, sem HTML de erro, seguindo até 3 saltos de
+     playlist (manifesto -> manifesto -> segmento), 3 s por tentativa.
+  4. Escreve catalogo.txt só com as URLs vivas, por canal.
+
+Uso: python gerar_catalogo.py [--sem-rede]
+  --sem-rede: usa o cache local (fonte-*.cache) em vez de baixar de novo.
+"""
+import json
+import re
+import sys
+import time
+import unicodedata
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+
+ROOT = Path(__file__).resolve().parent
+SAIDA = ROOT / "catalogo.txt"
+UA = "Mozilla/5.0 (Linux; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36"
+TIMEOUT = 3.0
+TAMANHO = 4096
+MAX_POR_CANAL = 12
+
+# (nome, url, formato_catalogo) — mesma ordem de prioridade do app
+FONTES = [
+    ("Saimo", "https://canais-saimo.pages.dev/catalogo.txt", True),
+    ("iptv-org", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u", False),
+    ("iptv-com", "https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u", False),
+    ("Free-TV", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8", False),
+    ("canais-m3u", "https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/catalogo.txt", True),
+    ("Ramys", "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/master/Canais.m3u8", False),
+]
+
+EXTENSOES_MORTAS = (".mpd", ".txt", ".htm", ".html", ".zip", ".rar")
+
+
+def utilizavel(url):
+    """Formato que o player nunca abre: não vale a pena nem testar."""
+    if not url:
+        return False
+    limpo = url.strip().lower()
+    if not limpo.startswith(("http://", "https://")):
+        return False
+    return not limpo.split("?", 1)[0].endswith(EXTENSOES_MORTAS)
+
+
+def baixar(url, segundos=25):
+    req = Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urlopen(req, timeout=segundos) as resp:
+        return resp.read(12 * 1024 * 1024).decode("utf-8-sig", "replace")
+
+
+def baixar_tudo(sem_rede):
+    """Devolve lista de (canal, url, categoria, logo, referer)."""
+    itens = []
+    for nome, url, eh_catalogo in FONTES:
+        texto = None
+        if not sem_rede:
+            try:
+                texto = baixar(url)
+            except Exception as erro:
+                print(f"  {nome}: falhou ({str(erro)[:60]}), tentando cache")
+        if texto is None:
+            cache = ROOT / f"cache-{nome}.txt"
+            if cache.exists():
+                texto = cache.read_text(encoding="utf-8", errors="replace")
+        if texto is None:
+            print(f"  {nome}: sem texto, pulando")
+            continue
+        if not sem_rede:
+            try:
+                (ROOT / f"cache-{nome}.txt").write_text(texto, encoding="utf-8")
+            except Exception:
+                pass
+        lidos = parse_catalogo(texto) if eh_catalogo else parse_m3u(texto)
+        print(f"  {nome}: {len(lidos)} canais")
+        itens.extend(lidos)
+    return itens
+
+
+def parse_catalogo(texto):
+    saida = []
+    canal = categoria = logo = referer = None
+    for bruta in texto.splitlines():
+        linha = bruta.strip()
+        if not linha or linha.startswith("#") or ":" not in linha:
+            continue
+        chave, _, valor = linha.partition(":")
+        chave = chave.strip().lower()
+        valor = valor.strip()
+        if chave == "canal":
+            canal = valor
+            categoria = logo = referer = None
+        elif chave == "categoria" and canal:
+            categoria = valor
+        elif chave == "logo" and canal:
+            logo = valor
+        elif chave == "referer" and canal:
+            referer = valor
+        elif chave == "fonte" and canal and utilizavel(valor):
+            saida.append((canal, valor, categoria, logo, referer))
+    return saida
+
+
+def parse_m3u(texto):
+    saida = []
+    nome = categoria = logo = None
+    for bruta in texto.splitlines():
+        linha = bruta.strip()
+        if not linha:
+            continue
+        if linha.startswith("#EXTINF"):
+            nome = linha.rsplit(",", 1)[-1].strip()
+            grupo = re.search(r'group-title="([^"]*)"', linha)
+            marca = re.search(r'tvg-logo="([^"]*)"', linha)
+            categoria = grupo.group(1).strip() if grupo else None
+            logo = marca.group(1).strip() if marca else None
+        elif linha.startswith("#"):
+            continue
+        elif nome and utilizavel(linha):
+            saida.append((nome, linha, categoria, logo, None))
+            nome = None
+    return saida
+
+
+def chave(nome):
+    """Nome comparável: sem caixa, acento, sufixo de qualidade nem duplicata."""
+    if not nome:
+        return ""
+    s = unicodedata.normalize("NFD", nome.strip().lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = re.sub(r"[\u00b9\u00b2\u00b3\u2070-\u2079]", " ", s)
+    s = re.sub(r"[\[(][^\])]*[\])]", " ", s)
+    s = re.sub(r"\b(fhd|uhd|4k|8k|hd|sd|h\.?265|h\.?264|hevc|avc|"
+               r"1080[pi]?|720[pi]?|576[pi]?|480[pi]?|360[pi]?|240[pi]?)\b", " ", s)
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def teste(url):
+    """True se a URL entrega stream de verdade; segue até 3 saltos de manifesto."""
+    atual = url
+    for _ in range(3):
+        try:
+            req = Request(atual, headers={
+                "User-Agent": UA, "Accept": "*/*", "Range": f"bytes=0-{TAMANHO - 1}"})
+            with urlopen(req, timeout=TIMEOUT) as resp:
+                if resp.status not in (200, 206):
+                    return False
+                corpo = resp.read(TAMANHO).decode("utf-8", "replace")
+        except HTTPError:
+            return False
+        except (URLError, TimeoutError, OSError, ValueError):
+            return False
+        if not corpo:
+            return False
+        if corpo.lstrip().startswith(("<", "<!doctype")):
+            return False
+        parece_manifesto = ".m3u8" in atual.lower() or "#EXTM3U" in corpo
+        if not parece_manifesto:
+            return True
+        if "#EXTM3U" not in corpo:
+            return False
+        proximo = None
+        for linha in corpo.splitlines():
+            p = linha.strip()
+            if p and not p.startswith("#"):
+                proximo = p
+                break
+        if not proximo:
+            return True
+        try:
+            atual = urljoin(atual, proximo)
+        except Exception:
+            return False
+    return False
+
+
+def main():
+    sem_rede = "--sem-rede" in sys.argv
+    print("Lendo listas...")
+    itens = baixar_tudo(sem_rede)
+    if not itens:
+        raise SystemExit("Nenhuma lista lida.")
+
+    por_canal = {}
+    for nome, url, categoria, logo, referer in itens:
+        k = chave(nome)
+        if not k:
+            continue
+        registro = por_canal.setdefault(k, {
+            "nome": nome, "categoria": None, "logo": None, "fontes": []})
+        if categoria and not registro["categoria"]:
+            registro["categoria"] = categoria
+        if logo and not registro["logo"]:
+            registro["logo"] = logo
+        if url not in registro["fontes"]:
+            registro["fontes"].append(url)
+
+    unicas = sorted({u for r in por_canal.values() for u in r["fontes"]})
+    print(f"Testando {len(unicas)} URLs unicas de {len(por_canal)} canais...")
+    vivas = set()
+    iniciado = time.time()
+    with ThreadPoolExecutor(max_workers=40) as pool:
+        futuros = {pool.submit(teste, u): u for u in unicas}
+        prontos = 0
+        for futuro in as_completed(futuros):
+            if futuro.result():
+                vivas.add(futuros[futuro])
+            prontos += 1
+            if prontos % 250 == 0:
+                print(f"  {prontos}/{len(unicas)} "
+                      f"({len(vivas)} vivas, {time.time() - iniciado:.0f}s)")
+
+    linhas = ["# catalogo.txt gerado por gerar_catalogo.py",
+              "# só entram URLs que responderam com stream de verdade",
+              ""]
+    canais_ok = 0
+    for k in sorted(por_canal, key=lambda x: por_canal[x]["nome"].lower()):
+        reg = por_canal[k]
+        vivas_do_canal = [u for u in reg["fontes"] if u in vivas][:MAX_POR_CANAL]
+        if not vivas_do_canal:
+            continue
+        canais_ok += 1
+        linhas.append(f"canal: {reg['nome']}")
+        if reg["categoria"]:
+            linhas.append(f"categoria: {reg['categoria']}")
+        if reg["logo"]:
+            linhas.append(f"logo: {reg['logo']}")
+        for u in vivas_do_canal:
+            linhas.append(f"fonte: {u}")
+        linhas.append("")
+
+    SAIDA.write_text("\n".join(linhas).rstrip() + "\n", encoding="utf-8")
+    print(f"catalogo.txt: {canais_ok} canais com fonte viva, "
+          f"{len(vivas)} de {len(unicas)} URLs vivas "
+          f"({100 * len(vivas) // max(1, len(unicas))}%)")
+
+
+if __name__ == "__main__":
+    main()
