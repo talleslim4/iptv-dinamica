@@ -111,6 +111,7 @@ http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br" group-title="Cultura e documentários",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" group-title="Cultura e documentários",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" group-title="Cultura e documentários",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" group-title="Cultura e documentários",TV Justiça

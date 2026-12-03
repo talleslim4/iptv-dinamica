@@ -146,7 +146,9 @@
   "74:Amazon Sat": {
     "last_good": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
-  "75:TV Câmara": {},
+  "75:TV Câmara": {
+    "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+  },
   "76:TV Senado": {
     "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"
   },
