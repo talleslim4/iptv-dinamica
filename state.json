@@ -1,5 +1,7 @@
 {
-  "0:RedeTV": {},
+  "0:RedeTV": {
+    "last_good": "http://170.83.16.50/REDE_TV/index.m3u8"
+  },
   "1:RedeTV Mais": {},
   "2:SBT Nacional": {
     "last_good": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
@@ -120,13 +122,17 @@
   "60:Novelas BR": {},
   "61:Pluto TV Séries Drama": {},
   "62:TNT Novelas": {},
-  "63:Sony Channel": {},
+  "63:Sony Channel": {
+    "last_good": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
+  },
   "64:Sony Movies": {},
   "65:Studio Universal": {},
   "66:Telecine Action": {
     "last_good": "http://46.151.196.223:14326"
   },
-  "67:Canal Futura": {},
+  "67:Canal Futura": {
+    "last_good": "http://170.83.16.50/FUTURA/index.m3u8"
+  },
   "68:Futura": {},
   "69:Arte 1": {},
   "70:Tastemade Brasil": {},
@@ -139,8 +145,12 @@
   "75:TV Câmara": {
     "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
   },
-  "76:TV Senado": {},
-  "77:TV Justiça": {},
+  "76:TV Senado": {
+    "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"
+  },
+  "77:TV Justiça": {
+    "last_good": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
+  },
   "78:TV UFOP": {
     "last_good": "https://app.tvufop.com.br/hls/tvufop.m3u8"
   },
