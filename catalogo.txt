@@ -15,6 +15,9 @@ fonte: https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8
 canal: AgroCanal (720p)
 fonte: http://186.219.52.187/agro_canal/index.m3u8
 
+canal: AgroMais (720p)
+fonte: http://170.83.16.50/AGRO_MAIS/index.m3u8
+
 canal: Amazon Sat (1080p)
 fonte: https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 
@@ -37,6 +40,7 @@ categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/axn.png
 fonte: https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
 fonte: https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+fonte: http://170.83.16.50/AXN/index.m3u8
 
 canal: Band
 categoria: TV Aberta
@@ -57,12 +61,14 @@ canal: Band SP
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/band.png
 fonte: https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107926.ts
 
 canal: Band Sports
 categoria: Esportes
 logo: https://img.faz-o-eli.online/bandsports.png
 fonte: https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+
+canal: BandNews (1080p)
+fonte: http://170.83.16.50/BAND_NEWS/index.m3u8
 
 canal: BBC World News
 categoria: Notícias
@@ -77,6 +83,9 @@ categoria: Esportes
 logo: https://pixcdn.cfd/stella/img/k77Uwj/logo.png
 fonte: https://live.lixe.net/hls/g3/Benfica%20TV%20PT%20TV/index.m3u8
 
+canal: Boas Novas (1080p)
+fonte: https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
+
 canal: Canal 25 Jundiaí (404p) [Not 24/7]
 fonte: https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 
@@ -86,6 +95,7 @@ fonte: https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 canal: Canal do Boi
 categoria: Variedades
 logo: https://i.imgur.com/pVM5MhS.png
+fonte: http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 fonte: http://186.219.52.187/canal_do_boi/index.m3u8
 
 canal: Canal Educacao
@@ -99,6 +109,7 @@ canal: Canal Futura
 categoria: TV Aberta
 logo: https://i.imgur.com/LgynEBC.png
 fonte: http://186.219.52.187/futura/index.m3u8
+fonte: http://170.83.16.50/FUTURA/index.m3u8
 
 canal: Canal GOAT
 categoria: Esportes
@@ -182,11 +193,6 @@ fonte: https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 canal: CINDIE TV (1080p)
 fonte: https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 
-canal: CINE SKY 01
-categoria: CANAIS: CINE SKY ✨
-logo: http://1.bp.blogspot.com/-hUNENZa3e1c/XmRJ79iDRvI/AAAAAAAACTc/nZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw/s400/CINE%2BSKI.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13071.ts
-
 canal: Classique TV (360p)
 fonte: https://stmv1.srvif.com/classique/classique/playlist.m3u8
 
@@ -194,7 +200,6 @@ canal: CNBC Brasil
 categoria: Notícias
 logo: https://pixcdn.cfd/stella/img/Ef9jxX/logo.png
 fonte: https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8
-fonte: https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%2B%20TV/index.m3u8
 
 canal: CNN Brasil
 categoria: Notícias
@@ -216,9 +221,9 @@ fonte: https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_B
 canal: Combate
 categoria: Esportes
 logo: https://img.faz-o-eli.online/combate.png
+fonte: https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8
-fonte: https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
 
 canal: Comedy Central Brasil (480p)
 fonte: https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
@@ -240,13 +245,15 @@ fonte: https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8
 canal: Demais TV (720p)
 fonte: https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 
-canal: Despertar TV (720p)
-fonte: https://br.conectmy.com.br/DespertarTV/index.m3u8
-
 canal: Discovery Home & Health
 categoria: Documentários
 logo: https://img.faz-o-eli.online/discoveryhh.png
 fonte: https://eitvplay.appmembers.com.br/event18/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+
+canal: Discovery Kids
+categoria: Infantil
+logo: https://img.faz-o-eli.online/discoverykids.png
+fonte: https://eitvplay.appmembers.com.br/event42/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 canal: Discovery Science
 categoria: Documentários
@@ -285,22 +292,20 @@ categoria: Esportes
 logo: https://img.faz-o-eli.online/espn.png
 fonte: https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: http://181.78.197.59:8000/play/a07z/index.m3u8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598913.ts
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598917.ts
 
 canal: ESPN 2
 categoria: Esportes
 logo: https://img.faz-o-eli.online/espn2.png
 fonte: https://grupoa.satlabscloud.com.br/ESPN2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
-canal: ESPN 3
+canal: ESPN 3 (1080p)
 categoria: Esportes
 logo: https://img.faz-o-eli.online/espn3.png
 fonte: http://181.78.197.59:8000/play/a081/index.m3u8
 
-canal: ESPN 4
-categoria: Esportes
-logo: https://img.faz-o-eli.online/espn4.png
+canal: ESPN 4 (1080p)
+categoria: Sports
+logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
 fonte: http://181.78.197.59:8000/play/a07n/index.m3u8
 
 canal: ESPN 5
@@ -420,7 +425,6 @@ canal: GNT
 categoria: Variedades
 logo: https://img.faz-o-eli.online/gnt.png
 fonte: https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107984.ts
 
 canal: Gospel Cartoon (360p)
 fonte: https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
@@ -431,18 +435,14 @@ fonte: https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 canal: Hallo Anime
 categoria: Infantil
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10
+fonte: https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-
-canal: HBO 2 FHD H.265
-categoria: CANAIS: HBO ✨
-logo: http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8898.ts
 
 canal: HBO Family
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbofamily.png
-fonte: https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://eitvplay.appmembers.com.br/event90/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+fonte: https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: HBO Mundi
 categoria: Filmes e Séries
@@ -458,7 +458,6 @@ canal: HBO Pop
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/hbopop.png
 fonte: https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
 
 canal: HBO Signature
 categoria: Filmes e Séries
@@ -481,6 +480,7 @@ canal: History
 categoria: Documentários
 logo: https://img.faz-o-eli.online/history.png
 fonte: https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
+fonte: http://170.83.16.50/HISTORY/index.m3u8
 
 canal: IMPD TV Worldwide (1080p)
 fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
@@ -499,7 +499,6 @@ logo: https://www.tvlogo.org/brazil/jovem-pan-news-br.png
 fonte: https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
 fonte: https://live.lixe.net/hls/g5/Jovem%20Pan%20News%20TV/index.m3u8
 fonte: http://186.219.52.187/jp_news/index.m3u8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107918.ts
 
 canal: KpopTV Play (576p)
 fonte: https://live.kpoptv.top/cdn/index.m3u8
@@ -517,6 +516,14 @@ fonte: https://w1.manasat.com/ktv/smil:ktv.smil/chunklist_w1156723298_b3048000_s
 
 canal: L!ke (1080p)
 fonte: https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
+
+canal: Lamore Rock Show WebTV (720p)
+fonte: https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+
+canal: Leo & Lully TV
+categoria: Infantil
+logo: https://yt3.googleusercontent.com/ytc/AIdro_mNFNHKsUigLPQnS8S2soUnUSTBLCMpm0WD89iDmER7=s900-c-k-c0x00ffffff-no-rj
+fonte: https://grupoa.satlabscloud.com.br/LEO_E_LULLY/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: Loading (720p)
 fonte: https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
@@ -543,11 +550,6 @@ canal: Nova Era TV (1080p) [Not 24/7]
 categoria: Undefined
 logo: https://i.imgur.com/IK3F9Uq.png
 fonte: http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
-
-canal: Novo Tempo (720p)
-categoria: CANAIS: RELIGIOSOS ⭐
-logo: http://1.bp.blogspot.com/-JTsEgwC3Ffw/XpYpmbtHImI/AAAAAAAACy4/SXCjCXURSUIECQuoLYg_m9QYDJVb0w2KACK4BGAYYCw/s400/NOVO%2BTEMPO.png
-fonte: http://186.219.52.187/novo_tempo/index.m3u8
 
 canal: NTV (720p)
 fonte: https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
@@ -577,27 +579,6 @@ fonte: https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 canal: Plenitude TV (1080p)
 fonte: https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 
-canal: Premiere 2
-categoria: Esportes
-logo: https://img.faz-o-eli.online/premiere.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69029.ts
-
-canal: Premiere 4
-categoria: Esportes
-logo: https://img.faz-o-eli.online/premiere.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108298.ts
-
-canal: Premiere 5
-categoria: Esportes
-logo: https://img.faz-o-eli.online/premiere.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108302.ts
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108304.ts
-
-canal: Premiere 6
-categoria: Esportes
-logo: https://mondrian.claro.com.br/channels/inverse/premiere.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108308.ts
-
 canal: Primer TV (1080p)
 fonte: http://200.194.238.229:8383/live/primer/playlist.m3u8
 
@@ -609,20 +590,11 @@ categoria: TV Aberta
 logo: https://mondrian.claro.com.br/channels/inverse/record-tv.png
 fonte: https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
-canal: Record DF
-categoria: TV Aberta
-logo: https://1.embedcanaisdetv.com/images/record.png
-fonte: https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-
-canal: RECORD GOIAS
-categoria: CANAIS: RECORD ✨
-logo: http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/106097.ts
-
 canal: Record News
 categoria: Notícias
 logo: https://mondrian.claro.com.br/channels/inverse/recordnews.png
 fonte: https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
+fonte: http://170.83.16.50/RECORD_NEWS/index.m3u8
 fonte: http://186.219.52.187/record_news/index.m3u8
 fonte: https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 
@@ -684,6 +656,10 @@ fonte: http://186.219.52.187/seculo21/index.m3u8
 canal: Rede SPTV (360p)
 fonte: https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 
+canal: Rede TV! (720p)
+fonte: http://170.83.16.50/REDE_TV/index.m3u8
+fonte: http://186.219.52.187/rede_tv/index.m3u8
+
 canal: Rede Vida
 categoria: TV Aberta
 logo: https://img.faz-o-eli.online/redevida.png
@@ -733,9 +709,9 @@ categoria: Notícias
 logo: https://mondrian.claro.com.br/channels/inverse/sbt-news.png
 fonte: https://sbtnews.maissbt.com/3.m3u8
 fonte: https://sbtnews.maissbt.com/index.m3u8
-fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
+fonte: https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 fonte: https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 
 canal: SBT Nova Mutum (818p)
@@ -777,10 +753,16 @@ fonte: http://186.219.52.187/sesc_tv/index.m3u8
 canal: SIC TV (720p)
 fonte: https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 
+canal: Sony Channel
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/sonychannel.png
+fonte: http://170.83.16.50/SONY_CHANNEL/index.m3u8
+
 canal: Sony Movies
 categoria: Filmes e Séries
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10
 fonte: https://grupoa.satlabscloud.com.br/SONY_MOVIES/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
+fonte: http://170.83.16.50/SONY_MOVIES/index.m3u8
 
 canal: SOU TV (720p)
 fonte: https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
@@ -788,16 +770,12 @@ fonte: https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 canal: STZ TV (1080p)
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 
-canal: TCM 10 HD (1080p)
-fonte: https://live.tcm10.com.br/tcm10hd/stream.m3u8
-
 canal: Telecine Action
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecineaction.png
 fonte: https://live.lixe.net/hls/g5/Telecine%20Action%20UHD%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8
 fonte: http://46.151.196.223:14326
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24533.ts
 
 canal: Telecine Cult
 categoria: Filmes e Séries
@@ -816,8 +794,8 @@ fonte: http://45.185.15.154:9080/stream/63/index.m3u8
 canal: Telecine Pipoca
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/telecinepipoca.png
-fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8
 
 canal: Telecine Premium
 categoria: Filmes e Séries
@@ -837,6 +815,7 @@ fonte: http://45.185.15.154:9080/stream/29/index.m3u8
 canal: Terra Viva
 categoria: Variedades
 logo: https://pixcdn.cfd/stella/img/76MtB6/logo.png
+fonte: http://170.83.16.50/TERRA_VIVA/index.m3u8
 fonte: https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 
 canal: Times Brasil (720p)
@@ -847,7 +826,6 @@ categoria: Variedades
 logo: https://img.faz-o-eli.online/tlc.png
 fonte: https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8
-fonte: https://grupoa.satlabscloud.com.br/TLC_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: TNT
 categoria: Filmes e Séries
@@ -866,11 +844,6 @@ categoria: Infantil
 logo: https://mondrian.claro.com.br/channels/inverse/tooncast.png
 fonte: https://eitvplay.appmembers.com.br/event49/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
-canal: TOONSCAST
-categoria: CANAIS: INFANTIS ✨
-logo: http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/125444.ts
-
 canal: TV A Critica (1080p)
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 
@@ -886,6 +859,7 @@ fonte: https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 canal: TV Aparecida
 categoria: TV Aberta
 logo: https://mondrian.claro.com.br/channels/inverse/tv-aparecida.png
+fonte: http://170.83.16.50/TV_APARECIDA/index.m3u8
 fonte: https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 
 canal: TV Bahia (1080i)
@@ -897,16 +871,18 @@ logo: https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
 fonte: http://186.219.52.187/tv_brasil/index.m3u8
 
+canal: TV Brasil Oeste (720p)
+fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+
 canal: TV Brusque (720p)
 fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 
+canal: TV Cancao Nova (720p)
+fonte: http://170.83.16.50/CANCAO_NOVA/index.m3u8
+fonte: http://186.219.52.187/cancao_nova/index.m3u8
+
 canal: TV Caravelas (1080p)
 fonte: https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
-
-canal: TV Carioca
-categoria: TV Aberta
-logo: https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp
-fonte: https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
 
 canal: TV Cidade Verde Cuiaba
 fonte: https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
@@ -927,6 +903,7 @@ logo: https://img.faz-o-eli.online/cultura.png
 fonte: https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
 fonte: https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 fonte: https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+fonte: http://170.83.16.50/CULTURA/index.m3u8
 fonte: http://186.219.52.187/cultura/index.m3u8
 
 canal: TV Curuça (360p)
@@ -941,14 +918,10 @@ fonte: https://stream3.camara.gov.br/tv1/manifest.m3u8
 canal: TV Difusao (720p)
 fonte: https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 
-canal: TV DIÁRIO HD
-categoria: CANAIS: ABERTOS ✨
-logo: http://1.bp.blogspot.com/-RGr0_SiSzdI/YBxY80ZGhOI/AAAAAAAAJzk/JsdvNJY2kfcGvnNXF6zLKfNOAl-NYO8GQCLcBGAsYHQ/s0/TV%2BDIARIO.png
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69243.ts
-
 canal: TV Evangelizar
 categoria: Variedades
 logo: https://i.imgur.com/IrYR7Kp.png
+fonte: http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 fonte: http://186.219.52.187/tv_evangelizar/index.m3u8
 
 canal: TV Gazeta
@@ -975,6 +948,7 @@ categoria: TV Aberta
 logo: https://mondrian.claro.com.br/channels/inverse/tv-justica.png
 fonte: https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8
 fonte: https://grupoa.satlabscloud.com.br/TV_JUSTICA/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf
+fonte: http://170.83.16.50/TV_JUSTICA/index.m3u8
 fonte: http://186.219.52.187/tv_justica/index.m3u8
 
 canal: TV Life America (720p)
@@ -1000,11 +974,6 @@ fonte: https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 canal: TV Metropole (720p) [Not 24/7]
 fonte: https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 
-canal: TV Novo Tempo
-categoria: Variedades
-logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png
-fonte: https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-
 canal: TV Padre Cicero (720p)
 fonte: https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 
@@ -1028,7 +997,6 @@ fonte: https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 canal: TV Rá Tim Bum
 categoria: Infantil
 logo: https://logos.imperioapps.top/TV_RA_TIM_BUM.png
-fonte: https://eitvplay.appmembers.com.br/event47/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 fonte: http://186.219.52.187/ratimbum/index.m3u8
 
 canal: TV Senado
@@ -1036,19 +1004,14 @@ categoria: TV Aberta
 logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png
 fonte: https://eitvplay.appmembers.com.br/event11/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 fonte: https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8
+fonte: http://170.83.16.50/TV_SENADO/index.m3u8
 fonte: http://186.219.52.187/tv_senado/index.m3u8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69027.ts
 
 canal: TV Series 1 As Panteras (480p)
 fonte: https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 
 canal: TV Show Fortaleza (720p)
 fonte: https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
-
-canal: TV Sim Cachoeiro (720p)
-categoria: News
-logo: https://i.imgur.com/t5oUK3C.png
-fonte: https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
 
 canal: TV Sim São Mateus (720p)
 categoria: News
@@ -1142,8 +1105,8 @@ canal: Universal TV
 categoria: Filmes e Séries
 logo: https://img.faz-o-eli.online/universaltv.png
 fonte: https://live.lixe.net/hls/g3/Universal%20UHD%20TV/index.m3u8
-fonte: https://live.lixe.net/hls/g3/Universal%20HD%2B%20TV/index.m3u8
 fonte: https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8
+fonte: https://live.lixe.net/hls/g3/Universal%20HD%2B%20TV/index.m3u8
 
 canal: VEJA+ TV (1080p)
 fonte: https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
@@ -1157,4 +1120,5 @@ fonte: https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8
 canal: Woohoo
 categoria: Esportes
 logo: https://mondrian.claro.com.br/channels/inverse/woohoo.png
+fonte: http://170.83.16.50/WOOHOO/index.m3u8
 fonte: http://186.219.52.187/woohoo/index.m3u8
