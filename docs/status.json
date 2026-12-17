@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:54:03+00:00",
+  "updated_at": "2026-12-17T07:05:45+00:00",
   "interval_minutes": 30,
   "source": "IPTV-org Brasil + fontes alternativas cadastradas pelo usuário",
   "upstream_error": null,
@@ -13,13 +13,13 @@
         {
           "url": "http://170.83.16.50/REDE_TV/index.m3u8",
           "ok": true,
-          "latency_ms": 744,
+          "latency_ms": 503,
           "detail": "OK"
         },
         {
           "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1241,
+          "latency_ms": 896,
           "detail": "OK"
         }
       ]
@@ -33,7 +33,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 732,
+          "latency_ms": 358,
           "detail": "OK"
         }
       ]
@@ -47,7 +47,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
           "ok": true,
-          "latency_ms": 449,
+          "latency_ms": 162,
           "detail": "OK"
         }
       ]
@@ -61,7 +61,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1567,
+          "latency_ms": 1123,
           "detail": "OK"
         }
       ]
@@ -75,7 +75,7 @@
         {
           "url": "http://79.127.238.228:14173",
           "ok": true,
-          "latency_ms": 363,
+          "latency_ms": 122,
           "detail": "OK"
         }
       ]
@@ -89,7 +89,7 @@
         {
           "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
           "ok": true,
-          "latency_ms": 359,
+          "latency_ms": 306,
           "detail": "OK"
         }
       ]
@@ -125,14 +125,14 @@
     {
       "name": "TV Brasil Oeste",
       "tvg_id": "TVBrasilOeste.br",
-      "status": "offline",
-      "selected_url": null,
+      "status": "online",
+      "selected_url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "candidates": [
         {
           "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 403"
+          "ok": true,
+          "latency_ms": 1542,
+          "detail": "OK"
         }
       ]
     },
@@ -145,7 +145,7 @@
         {
           "url": "http://186.219.52.187/gazeta/index.m3u8",
           "ok": true,
-          "latency_ms": 722,
+          "latency_ms": 489,
           "detail": "OK"
         }
       ]
@@ -159,7 +159,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
           "ok": true,
-          "latency_ms": 553,
+          "latency_ms": 276,
           "detail": "OK"
         }
       ]
@@ -187,7 +187,7 @@
         {
           "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
           "ok": true,
-          "latency_ms": 3114,
+          "latency_ms": 1143,
           "detail": "OK"
         }
       ]
@@ -201,7 +201,7 @@
         {
           "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
           "ok": true,
-          "latency_ms": 819,
+          "latency_ms": 381,
           "detail": "OK"
         }
       ]
@@ -215,7 +215,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1764,
+          "latency_ms": 1939,
           "detail": "OK"
         }
       ]
@@ -229,7 +229,7 @@
         {
           "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2174,
+          "latency_ms": 2048,
           "detail": "OK"
         }
       ]
@@ -243,7 +243,7 @@
         {
           "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1614,
+          "latency_ms": 1737,
           "detail": "OK"
         }
       ]
@@ -257,7 +257,7 @@
         {
           "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
           "ok": true,
-          "latency_ms": 1395,
+          "latency_ms": 1011,
           "detail": "OK"
         }
       ]
@@ -271,7 +271,7 @@
         {
           "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
           "ok": true,
-          "latency_ms": 1174,
+          "latency_ms": 842,
           "detail": "OK"
         }
       ]
@@ -299,7 +299,7 @@
         {
           "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
           "ok": true,
-          "latency_ms": 951,
+          "latency_ms": 731,
           "detail": "OK"
         }
       ]
@@ -327,7 +327,7 @@
         {
           "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
           "ok": true,
-          "latency_ms": 1409,
+          "latency_ms": 950,
           "detail": "OK"
         }
       ]
@@ -355,7 +355,7 @@
         {
           "url": "http://79.127.238.228:14093",
           "ok": true,
-          "latency_ms": 360,
+          "latency_ms": 141,
           "detail": "OK"
         }
       ]
@@ -397,7 +397,7 @@
         {
           "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
           "ok": true,
-          "latency_ms": 1542,
+          "latency_ms": 543,
           "detail": "OK"
         }
       ]
@@ -425,7 +425,7 @@
         {
           "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2331,
+          "latency_ms": 333,
           "detail": "OK"
         }
       ]
@@ -453,7 +453,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2215,
+          "latency_ms": 1498,
           "detail": "OK"
         }
       ]
@@ -467,7 +467,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1619,
+          "latency_ms": 862,
           "detail": "OK"
         }
       ]
@@ -481,7 +481,7 @@
         {
           "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
           "ok": true,
-          "latency_ms": 407,
+          "latency_ms": 175,
           "detail": "OK"
         }
       ]
@@ -495,7 +495,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 451,
+          "latency_ms": 283,
           "detail": "OK"
         }
       ]
@@ -516,13 +516,13 @@
         {
           "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
           "ok": true,
-          "latency_ms": 584,
+          "latency_ms": 381,
           "detail": "OK"
         },
         {
           "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1262,
+          "latency_ms": 908,
           "detail": "OK"
         }
       ]
@@ -536,13 +536,13 @@
         {
           "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
           "ok": true,
-          "latency_ms": 632,
+          "latency_ms": 390,
           "detail": "OK"
         },
         {
           "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1060,
+          "latency_ms": 740,
           "detail": "OK"
         }
       ]
@@ -563,7 +563,7 @@
         {
           "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
           "ok": true,
-          "latency_ms": 341,
+          "latency_ms": 589,
           "detail": "OK"
         }
       ]
@@ -591,7 +591,7 @@
         {
           "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "ok": true,
-          "latency_ms": 514,
+          "latency_ms": 205,
           "detail": "OK"
         }
       ]
@@ -843,7 +843,7 @@
         {
           "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 740,
+          "latency_ms": 501,
           "detail": "OK"
         }
       ]
@@ -878,7 +878,7 @@
         {
           "url": "http://46.151.196.223:14326",
           "ok": true,
-          "latency_ms": 342,
+          "latency_ms": 98,
           "detail": "OK"
         }
       ]
@@ -892,7 +892,7 @@
         {
           "url": "http://170.83.16.50/FUTURA/index.m3u8",
           "ok": true,
-          "latency_ms": 744,
+          "latency_ms": 500,
           "detail": "OK"
         }
       ]
@@ -990,7 +990,7 @@
         {
           "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
           "ok": true,
-          "latency_ms": 1856,
+          "latency_ms": 1231,
           "detail": "OK"
         }
       ]
@@ -1004,7 +1004,7 @@
         {
           "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
           "ok": true,
-          "latency_ms": 3289,
+          "latency_ms": 2436,
           "detail": "OK"
         }
       ]
@@ -1018,7 +1018,7 @@
         {
           "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
           "ok": true,
-          "latency_ms": 741,
+          "latency_ms": 499,
           "detail": "OK"
         }
       ]
@@ -1032,7 +1032,7 @@
         {
           "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
           "ok": true,
-          "latency_ms": 737,
+          "latency_ms": 498,
           "detail": "OK"
         }
       ]
@@ -1046,7 +1046,7 @@
         {
           "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
           "ok": true,
-          "latency_ms": 1585,
+          "latency_ms": 1286,
           "detail": "OK"
         }
       ]
