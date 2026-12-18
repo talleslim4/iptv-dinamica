@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:06:47+00:00",
+  "updated_at": "2026-12-18T08:04:15+00:00",
   "interval_minutes": 30,
   "source": "IPTV-org Brasil + fontes alternativas cadastradas pelo usuário",
   "upstream_error": null,
@@ -19,7 +19,7 @@
         {
           "url": "http://170.83.16.50/REDE_TV/index.m3u8",
           "ok": true,
-          "latency_ms": 649,
+          "latency_ms": 623,
           "detail": "OK"
         }
       ]
@@ -33,7 +33,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 564,
+          "latency_ms": 477,
           "detail": "OK"
         }
       ]
@@ -47,7 +47,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
           "ok": true,
-          "latency_ms": 291,
+          "latency_ms": 284,
           "detail": "OK"
         }
       ]
@@ -61,7 +61,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1583,
+          "latency_ms": 1265,
           "detail": "OK"
         }
       ]
@@ -75,7 +75,7 @@
         {
           "url": "http://79.127.238.228:14173",
           "ok": true,
-          "latency_ms": 221,
+          "latency_ms": 179,
           "detail": "OK"
         }
       ]
@@ -89,7 +89,7 @@
         {
           "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
           "ok": true,
-          "latency_ms": 535,
+          "latency_ms": 313,
           "detail": "OK"
         }
       ]
@@ -131,7 +131,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1958,
+          "latency_ms": 2110,
           "detail": "OK"
         }
       ]
@@ -145,7 +145,7 @@
         {
           "url": "http://186.219.52.187/gazeta/index.m3u8",
           "ok": true,
-          "latency_ms": 611,
+          "latency_ms": 621,
           "detail": "OK"
         }
       ]
@@ -159,7 +159,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
           "ok": true,
-          "latency_ms": 400,
+          "latency_ms": 394,
           "detail": "OK"
         }
       ]
@@ -173,7 +173,7 @@
         {
           "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 443,
+          "latency_ms": 396,
           "detail": "OK"
         }
       ]
@@ -187,7 +187,7 @@
         {
           "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
           "ok": true,
-          "latency_ms": 1714,
+          "latency_ms": 1667,
           "detail": "OK"
         }
       ]
@@ -201,7 +201,7 @@
         {
           "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
           "ok": true,
-          "latency_ms": 524,
+          "latency_ms": 367,
           "detail": "OK"
         }
       ]
@@ -215,7 +215,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2403,
+          "latency_ms": 2126,
           "detail": "OK"
         }
       ]
@@ -229,7 +229,7 @@
         {
           "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2419,
+          "latency_ms": 2145,
           "detail": "OK"
         }
       ]
@@ -243,7 +243,7 @@
         {
           "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1790,
+          "latency_ms": 1609,
           "detail": "OK"
         }
       ]
@@ -257,7 +257,7 @@
         {
           "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
           "ok": true,
-          "latency_ms": 804,
+          "latency_ms": 1007,
           "detail": "OK"
         }
       ]
@@ -271,7 +271,7 @@
         {
           "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
           "ok": true,
-          "latency_ms": 1005,
+          "latency_ms": 990,
           "detail": "OK"
         }
       ]
@@ -299,7 +299,7 @@
         {
           "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
           "ok": true,
-          "latency_ms": 841,
+          "latency_ms": 836,
           "detail": "OK"
         }
       ]
@@ -327,7 +327,7 @@
         {
           "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
           "ok": true,
-          "latency_ms": 1210,
+          "latency_ms": 1201,
           "detail": "OK"
         }
       ]
@@ -355,7 +355,7 @@
         {
           "url": "http://79.127.238.228:14093",
           "ok": true,
-          "latency_ms": 234,
+          "latency_ms": 240,
           "detail": "OK"
         }
       ]
@@ -397,7 +397,7 @@
         {
           "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
           "ok": true,
-          "latency_ms": 960,
+          "latency_ms": 858,
           "detail": "OK"
         }
       ]
@@ -425,7 +425,7 @@
         {
           "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
           "ok": true,
-          "latency_ms": 593,
+          "latency_ms": 258,
           "detail": "OK"
         }
       ]
@@ -439,7 +439,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1488,
+          "latency_ms": 1478,
           "detail": "OK"
         }
       ]
@@ -453,7 +453,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1946,
+          "latency_ms": 1901,
           "detail": "OK"
         }
       ]
@@ -467,7 +467,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1273,
+          "latency_ms": 1428,
           "detail": "OK"
         }
       ]
@@ -481,7 +481,7 @@
         {
           "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
           "ok": true,
-          "latency_ms": 330,
+          "latency_ms": 237,
           "detail": "OK"
         }
       ]
@@ -495,7 +495,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 527,
+          "latency_ms": 517,
           "detail": "OK"
         }
       ]
@@ -516,7 +516,7 @@
         {
           "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
           "ok": true,
-          "latency_ms": 443,
+          "latency_ms": 432,
           "detail": "OK"
         },
         {
@@ -536,7 +536,7 @@
         {
           "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
           "ok": true,
-          "latency_ms": 440,
+          "latency_ms": 445,
           "detail": "OK"
         },
         {
@@ -563,7 +563,7 @@
         {
           "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
           "ok": true,
-          "latency_ms": 515,
+          "latency_ms": 492,
           "detail": "OK"
         }
       ]
@@ -591,7 +591,7 @@
         {
           "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "ok": true,
-          "latency_ms": 374,
+          "latency_ms": 287,
           "detail": "OK"
         }
       ]
@@ -843,7 +843,7 @@
         {
           "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 639,
+          "latency_ms": 623,
           "detail": "OK"
         }
       ]
@@ -878,7 +878,7 @@
         {
           "url": "http://46.151.196.223:14326",
           "ok": true,
-          "latency_ms": 186,
+          "latency_ms": 172,
           "detail": "OK"
         }
       ]
@@ -892,7 +892,7 @@
         {
           "url": "http://170.83.16.50/FUTURA/index.m3u8",
           "ok": true,
-          "latency_ms": 644,
+          "latency_ms": 642,
           "detail": "OK"
         }
       ]
@@ -990,7 +990,7 @@
         {
           "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
           "ok": true,
-          "latency_ms": 1742,
+          "latency_ms": 1707,
           "detail": "OK"
         }
       ]
@@ -1004,7 +1004,7 @@
         {
           "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
           "ok": true,
-          "latency_ms": 2428,
+          "latency_ms": 2754,
           "detail": "OK"
         }
       ]
@@ -1032,7 +1032,7 @@
         {
           "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
           "ok": true,
-          "latency_ms": 635,
+          "latency_ms": 637,
           "detail": "OK"
         }
       ]
@@ -1046,7 +1046,7 @@
         {
           "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
           "ok": true,
-          "latency_ms": 1677,
+          "latency_ms": 1729,
           "detail": "OK"
         }
       ]
