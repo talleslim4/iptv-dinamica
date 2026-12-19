@@ -89,6 +89,13 @@ public class MainActivity extends Activity {
         return false;
     }
 
+    /** FilmesActivity responde true: abre direto na grade de filmes e séries. */
+    protected boolean modoFilmes() {
+        return false;
+    }
+
+    private boolean filmesPosicionado;
+
     /** Onde o foco começa: nas seções; no Kids, direto nos canais. */
     private void focarInicio() {
         if (modoKids()) {
@@ -112,6 +119,7 @@ public class MainActivity extends Activity {
         }
 
         procurarAtualizacao();
+        Sections.mostrar4k = Atualizacoes.tela4k(this);
 
         FrameLayout raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Color.parseColor("#0A0A0A"));
@@ -267,6 +275,14 @@ public class MainActivity extends Activity {
      * A escolha vira a nova preferência.
      */
     private void abrirCanal(Channel canal) {
+        if (!canal.fontes.isEmpty() && canal.url().startsWith(CatalogoRemoto.PREFIXO_SERIE)) {
+            Intent serie = new Intent(this, SerieActivity.class);
+            serie.putExtra(SerieActivity.EXTRA_MARCA, canal.url());
+            serie.putExtra(SerieActivity.EXTRA_CAPA, canal.logo);
+            serie.putExtra(SerieActivity.EXTRA_NOME, canal.name);
+            startActivity(serie);
+            return;
+        }
         java.util.List<Fonte> dub = new java.util.ArrayList<>();
         java.util.List<Fonte> leg = new java.util.ArrayList<>();
         for (Fonte f : canal.fontes) {
@@ -414,6 +430,15 @@ public class MainActivity extends Activity {
                 }
             } catch (Exception e) {
                 android.util.Log.w("CanaisTV", "falha ao carregar filmes: " + e);
+            }
+            try {
+                List<Channel> series = CatalogoRemoto.carregarSeries(MainActivity.this);
+                if (!series.isEmpty()) {
+                    juntos.addAll(series);
+                    origem += " + séries(" + series.size() + ")";
+                }
+            } catch (Exception e) {
+                android.util.Log.w("CanaisTV", "falha ao carregar séries: " + e);
             }
             int fora = Compatibilidade.filtrar(juntos, Compatibilidade.incompativeis(MainActivity.this));
             if (fora > 0) {
@@ -635,9 +660,23 @@ public class MainActivity extends Activity {
                 }
             }
         }
+        boolean abrirFilmes = false;
+        if (modoFilmes() && !filmesPosicionado) {
+            for (int i = 0; i < secoes.size(); i++) {
+                if (secoes.get(i).titulo.contains("Filmes")) {
+                    secaoAtual = i;
+                    abrirFilmes = true;
+                    filmesPosicionado = true;
+                    break;
+                }
+            }
+        }
         secaoAtual = Math.max(0, Math.min(secaoAtual, secoes.size() - 1));
         listaSecoes.setSelection(secaoAtual);
         mostrarSecao(secaoAtual, false);
+        if (abrirFilmes && gradeFilmes.getAdapter() != null) {
+            gradeFilmes.post(() -> gradeFilmes.requestFocus());
+        }
 
         if (focoNaGrade && gradeFilmes.getAdapter() != null) {
             int limite = gradeFilmes.getAdapter().getCount() - 1;

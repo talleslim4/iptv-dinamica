@@ -1,6 +1,7 @@
 package app.tvtiles.iptv;
 
 import android.app.Activity;
+import android.content.SharedPreferences;
 import android.media.AudioAttributes;
 import android.media.MediaPlayer;
 import android.net.Uri;
@@ -52,6 +53,18 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private static final int PARADAS_PARA_TROCAR = 3;
     private static final long LIMITE_BUFFER_MS = 15000;
     private static final int AVISO_MS = 2600;
+
+    // Barra de reprodução (filmes e séries): progresso, tempo, avançar e voltar.
+    private FrameLayout barra;
+    private TextView barraTitulo;
+    private ProgressBar barraProgresso;
+    private TextView barraTempo;
+    private TextView barraDica;
+    /** Destino da busca enquanto o usuário ainda aperta ◀ ▶ (-1 = nenhuma). */
+    private long alvoBusca = -1;
+    private int toquesBusca;
+    private long ultimoToqueBusca;
+    private static final int BARRA_MS = 4500;
 
     private MediaPlayer player;
     private SurfaceView surface;
@@ -159,7 +172,202 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         lp.bottomMargin = 48;
         raiz.addView(status, lp);
 
+        montarBarra(raiz);
         setContentView(raiz);
+    }
+
+    private void montarBarra(FrameLayout raiz) {
+        barra = new FrameLayout(this);
+        barra.setBackground(new android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.BOTTOM_TOP,
+                new int[]{0xE6000000, 0x99000000, 0x00000000}));
+        android.widget.LinearLayout coluna = new android.widget.LinearLayout(this);
+        coluna.setOrientation(android.widget.LinearLayout.VERTICAL);
+        int m = Tela.dp(this, 40);
+        coluna.setPadding(m, Tela.dp(this, 60), m, Tela.dp(this, 26));
+
+        barraTitulo = new TextView(this);
+        barraTitulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
+        barraTitulo.setTextColor(0xFFFFFFFF);
+        barraTitulo.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+        barraTitulo.setSingleLine(true);
+        barraTitulo.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        coluna.addView(barraTitulo);
+
+        barraProgresso = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+        barraProgresso.setMax(1000);
+        barraProgresso.setProgressDrawable(desenhoBarra());
+        android.widget.LinearLayout.LayoutParams lpBarra = new android.widget.LinearLayout.LayoutParams(
+                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, Tela.dp(this, 8));
+        lpBarra.topMargin = Tela.dp(this, 14);
+        coluna.addView(barraProgresso, lpBarra);
+
+        android.widget.LinearLayout linha = new android.widget.LinearLayout(this);
+        linha.setOrientation(android.widget.LinearLayout.HORIZONTAL);
+        linha.setPadding(0, Tela.dp(this, 10), 0, 0);
+        barraTempo = new TextView(this);
+        barraTempo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        barraTempo.setTextColor(0xFFFFFFFF);
+        linha.addView(barraTempo, new android.widget.LinearLayout.LayoutParams(
+                0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        barraDica = new TextView(this);
+        barraDica.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        barraDica.setTextColor(0xFFB8BCC6);
+        linha.addView(barraDica);
+        coluna.addView(linha);
+
+        barra.addView(coluna, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT,
+                Gravity.BOTTOM));
+        barra.setVisibility(View.GONE);
+        raiz.addView(barra, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT,
+                Gravity.BOTTOM));
+    }
+
+    private android.graphics.drawable.Drawable desenhoBarra() {
+        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
+        fundo.setColor(0x55FFFFFF);
+        fundo.setCornerRadius(Tela.dp(this, 4));
+        android.graphics.drawable.GradientDrawable cheio = new android.graphics.drawable.GradientDrawable();
+        cheio.setColor(0xFFE53935);
+        cheio.setCornerRadius(Tela.dp(this, 4));
+        android.graphics.drawable.LayerDrawable camadas = new android.graphics.drawable.LayerDrawable(
+                new android.graphics.drawable.Drawable[]{fundo,
+                        new android.graphics.drawable.ClipDrawable(cheio, Gravity.START,
+                                android.graphics.drawable.ClipDrawable.HORIZONTAL)});
+        camadas.setId(0, android.R.id.background);
+        camadas.setId(1, android.R.id.progress);
+        return camadas;
+    }
+
+    /** Filme ou episódio (tem duração); canal ao vivo não tem. */
+    private boolean ehVod() {
+        try {
+            return player != null && !preparando && player.getDuration() > 0;
+        } catch (IllegalStateException e) {
+            return false;
+        }
+    }
+
+    private static String tempo(long ms) {
+        long s = Math.max(0, ms / 1000);
+        long h = s / 3600, m = (s / 60) % 60, seg = s % 60;
+        return h > 0 ? String.format(java.util.Locale.ROOT, "%d:%02d:%02d", h, m, seg)
+                : String.format(java.util.Locale.ROOT, "%d:%02d", m, seg);
+    }
+
+    private final Runnable esconderBarra = () -> {
+        if (player != null && !pausadoPeloUsuario && alvoBusca < 0) {
+            barra.setVisibility(View.GONE);
+        }
+    };
+
+    private final Runnable atualizaBarra = new Runnable() {
+        @Override
+        public void run() {
+            if (barra.getVisibility() != View.VISIBLE) return;
+            desenharBarra();
+            relogio.postDelayed(this, 500);
+        }
+    };
+
+    private void desenharBarra() {
+        if (!ehVod()) return;
+        try {
+            long total = player.getDuration();
+            long agora = alvoBusca >= 0 ? alvoBusca : player.getCurrentPosition();
+            barraProgresso.setProgress((int) (agora * 1000 / total));
+            String texto = tempo(agora) + " / " + tempo(total);
+            if (alvoBusca >= 0) {
+                long dif = alvoBusca - player.getCurrentPosition();
+                texto += "    " + (dif >= 0 ? "+" : "−") + tempo(Math.abs(dif));
+            } else if (pausadoPeloUsuario) {
+                texto += "    ❚❚ Pausado";
+            }
+            barraTempo.setText(texto);
+        } catch (IllegalStateException ignored) {
+        }
+    }
+
+    private void mostrarBarra() {
+        if (!ehVod()) return;
+        barraTitulo.setText(nome);
+        String dica = "◀ ▶ voltar/avançar · OK pausa";
+        if (fontes.size() > 1) dica += " · ▲ trocar fonte (" + (indice + 1) + "/" + fontes.size() + ")";
+        barraDica.setText(dica);
+        status.setVisibility(View.GONE);
+        barra.setVisibility(View.VISIBLE);
+        desenharBarra();
+        relogio.removeCallbacks(atualizaBarra);
+        relogio.postDelayed(atualizaBarra, 500);
+        relogio.removeCallbacks(esconderBarra);
+        if (!pausadoPeloUsuario) relogio.postDelayed(esconderBarra, BARRA_MS);
+    }
+
+    /** ◀ ▶ estilo YouTube: 10 s por toque, e acelera se o usuário continuar apertando. */
+    private void buscar(int direcao) {
+        try {
+            long agora = System.currentTimeMillis();
+            toquesBusca = agora - ultimoToqueBusca < 900 ? toquesBusca + 1 : 0;
+            ultimoToqueBusca = agora;
+            long passo = toquesBusca < 4 ? 10000 : toquesBusca < 10 ? 30000 : 60000;
+            long base = alvoBusca >= 0 ? alvoBusca : player.getCurrentPosition();
+            long total = player.getDuration();
+            alvoBusca = Math.max(0, Math.min(total - 2000, base + direcao * passo));
+            mostrarBarra();
+            relogio.removeCallbacks(aplicarBusca);
+            relogio.postDelayed(aplicarBusca, 700);
+        } catch (IllegalStateException ignored) {
+        }
+    }
+
+    private final Runnable aplicarBusca = () -> {
+        if (player == null || alvoBusca < 0) return;
+        try {
+            paradas = 0;
+            ultimaPosicao = -1;
+            emBuffer = false;
+            if (android.os.Build.VERSION.SDK_INT >= 26) {
+                player.seekTo(alvoBusca, MediaPlayer.SEEK_CLOSEST_SYNC);
+            } else {
+                player.seekTo((int) alvoBusca);
+            }
+        } catch (IllegalStateException ignored) {
+        }
+        alvoBusca = -1;
+        mostrarBarra();
+    };
+
+    private SharedPreferences posicoes() {
+        return getSharedPreferences("posicoes", MODE_PRIVATE);
+    }
+
+    /** Guarda onde parou (filmes/episódios), para continuar depois. */
+    private void guardarPosicao() {
+        if (!ehVod()) return;
+        try {
+            long pos = player.getCurrentPosition(), total = player.getDuration();
+            SharedPreferences.Editor e = posicoes().edit();
+            if (pos < 60000 || total - pos < 120000) e.remove(nome);
+            else e.putLong(nome, pos);
+            e.apply();
+        } catch (IllegalStateException ignored) {
+        }
+    }
+
+    private void retomarPosicao(MediaPlayer mp) {
+        long salva = posicoes().getLong(nome, 0);
+        try {
+            if (salva > 0 && mp.getDuration() > salva + 60000) {
+                mp.seekTo((int) salva);
+                status.setVisibility(View.VISIBLE);
+                status.setText("Continuando de " + tempo(salva) + " · ◀ volta");
+                relogio.removeCallbacks(esconderAviso);
+                relogio.postDelayed(esconderAviso, AVISO_MS);
+            }
+        } catch (IllegalStateException ignored) {
+        }
     }
 
     private String mensagemSintonizando() {
@@ -243,6 +451,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                         } else {
                             paradas = 0;
                             ultimaPosicao = posicao;
+                            if (posicao / INTERVALO_VIGIA_MS % 5 == 0) guardarPosicao();
                         }
                     } else {
                         paradas = 0;
@@ -423,6 +632,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             // stream e ficam em preto. Só confirma no primeiro quadro.
             try {
                 mp.start();
+                retomarPosicao(mp);
             } catch (IllegalStateException e) {
                 falhou("não iniciou");
                 return;
@@ -453,6 +663,19 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                 emBuffer = false;
             }
             return false;
+        });
+
+        novo.setOnCompletionListener(mp -> {
+            if (minha != geracao || !renderizou) return;
+            try {
+                if (mp.getDuration() > 0 && mp.getCurrentPosition() > mp.getDuration() - 15000) {
+                    // Fim do filme/episódio: não é falha de fonte.
+                    posicoes().edit().remove(nome).apply();
+                    setResult(RESULT_OK, new android.content.Intent().putExtra("terminou", true));
+                    finish();
+                }
+            } catch (IllegalStateException ignored) {
+            }
         });
 
         novo.setOnErrorListener((mp, what, extra) -> {
@@ -610,6 +833,10 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         }
         relogio.removeCallbacks(vigia);
         relogio.removeCallbacks(esconderAviso);
+        relogio.removeCallbacks(aplicarBusca);
+        relogio.removeCallbacks(atualizaBarra);
+        alvoBusca = -1;
+        if (barra != null) barra.setVisibility(View.GONE);
         preparando = false;
         emBuffer = false;
         if (player != null) {
@@ -638,14 +865,20 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                 pausadoPeloUsuario = true;
                 relogio.removeCallbacks(vigia);
                 player.pause();
-                status.setVisibility(View.VISIBLE);
-                status.setText("Pausado · OK continua · Voltar retorna à lista");
+                guardarPosicao();
+                if (ehVod()) {
+                    mostrarBarra();
+                } else {
+                    status.setVisibility(View.VISIBLE);
+                    status.setText("Pausado · OK continua · Voltar retorna à lista");
+                }
             } else {
                 pausadoPeloUsuario = false;
                 emBuffer = false;
                 player.start();
                 status.setVisibility(View.GONE);
                 agendarVigia();
+                if (ehVod()) mostrarBarra();
             }
         } catch (IllegalStateException ignored) {
         }
@@ -653,6 +886,40 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     @Override
     public boolean onKeyDown(int keyCode, KeyEvent event) {
+        if (ehVod()) {
+            switch (keyCode) {
+                case KeyEvent.KEYCODE_DPAD_LEFT:
+                case KeyEvent.KEYCODE_MEDIA_REWIND:
+                    buscar(-1);
+                    return true;
+                case KeyEvent.KEYCODE_DPAD_RIGHT:
+                case KeyEvent.KEYCODE_MEDIA_FAST_FORWARD:
+                    buscar(1);
+                    return true;
+                case KeyEvent.KEYCODE_DPAD_DOWN:
+                case KeyEvent.KEYCODE_INFO:
+                    mostrarBarra();
+                    return true;
+                case KeyEvent.KEYCODE_DPAD_UP:
+                    if (barra.getVisibility() == View.VISIBLE && fontes.size() > 1) {
+                        guardarPosicao();
+                        barra.setVisibility(View.GONE);
+                        trocar(1);
+                    } else {
+                        mostrarBarra();
+                    }
+                    return true;
+                case KeyEvent.KEYCODE_BACK:
+                    if (barra.getVisibility() == View.VISIBLE && !pausadoPeloUsuario) {
+                        barra.setVisibility(View.GONE);
+                        return true;
+                    }
+                    guardarPosicao();
+                    break;
+                default:
+                    break;
+            }
+        }
         switch (keyCode) {
             case KeyEvent.KEYCODE_DPAD_LEFT:
             case KeyEvent.KEYCODE_MEDIA_PREVIOUS:
@@ -688,6 +955,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     protected void onPause() {
         super.onPause();
         // Sair da tela pausa o canal: o vigia não pode confundir isso com travamento.
+        guardarPosicao();
         pausadoPeloUsuario = true;
         relogio.removeCallbacks(vigia);
         try {

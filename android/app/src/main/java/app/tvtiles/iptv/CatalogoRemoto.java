@@ -108,6 +108,7 @@ public final class CatalogoRemoto {
      * rede nem cache.
      */
     public static List<Channel> carregarTudo(Context contexto) {
+        Fontes.atualizar(contexto);
         List<Channel> juntos = new ArrayList<>();
         ExecutorService pool = Executors.newFixedThreadPool(4);
         List<Future<List<Channel>>> futuros = new ArrayList<>(FONTES.length);
@@ -160,6 +161,7 @@ public final class CatalogoRemoto {
     public static final String GRUPO_FILMES = "🎬 Filmes";
 
     public static List<Channel> carregarFilmes(Context contexto) {
+        Fontes.atualizar(contexto);
         // Capas (TMDB), popularidade e "Em alta": arquivos do mesmo site, com cache de 6 h.
         Map<String, String> capas = new HashMap<>();
         String baseCapa = lerCapas(textoComCache(contexto, "fichas"), capas);
@@ -175,7 +177,7 @@ public final class CatalogoRemoto {
         final Map<Channel, Integer> ordem = new HashMap<>();
         String[] letras = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"};
         for (String letra : letras) {
-            String url = URL_FILMES_BASE + "filmes-" + letra + ".txt?v=" + System.currentTimeMillis();
+            String url = Fontes.filmes() + "filmes-" + letra + ".txt?v=" + System.currentTimeMillis();
             String texto = baixar(url);
             if (texto == null || texto.length() < 80) continue;
             List<CatalogoFilmesSaimo.Filme> lista = CatalogoFilmesSaimo.parse(texto, bases);
@@ -253,6 +255,62 @@ public final class CatalogoRemoto {
     }
 
     /** Baixa URL_FILMES_BASE + nome + ".txt", com cache em disco de 6 h (e o antigo se a rede falhar). */
+    public static final String GRUPO_SERIES = "📺 Séries";
+    /** Arquivos gerados no GitHub (branch filmes do iptv-dinamica). */
+    public static final String URL_FILMES_GITHUB =
+            "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/";
+    /** Fonte "falsa" de uma série: serie:LETRA|PARTE|TÍTULO — abre a tela da série. */
+    public static final String PREFIXO_SERIE = "serie:";
+
+    /** Todas as séries (series.txt: título, capa, letra, parte, ano), populares primeiro. */
+    public static List<Channel> carregarSeries(Context contexto) {
+        File cache = new File(contexto.getCacheDir(), "filmes-series-lista.cache");
+        String texto = fresco(cache) ? ler(cache) : null;
+        if (texto == null || texto.length() < 1000) {
+            String baixado = baixar(URL_FILMES_GITHUB + "series.txt");
+            if (baixado != null && baixado.length() > 1000) {
+                gravar(cache, baixado);
+                texto = baixado;
+            } else if (cache.exists()) {
+                texto = ler(cache);
+            }
+        }
+        List<Channel> series = new ArrayList<>();
+        if (texto == null) return series;
+        boolean grande = alturaInterface() > 720;
+        for (String linha : texto.split("\n")) {
+            String[] c = linha.split("\t", -1);
+            if (c.length < 5 || c[0].isEmpty()) continue;
+            String capa = c[1].isEmpty() ? null : (grande ? c[1].replace("/w185", "/w342") : c[1]);
+            String nome = c[4].isEmpty() ? c[0] : c[0] + " (" + c[4] + ")";
+            String marca = PREFIXO_SERIE + c[2] + "|" + c[3] + "|" + c[0];
+            series.add(new Channel(nome, capa, GRUPO_SERIES,
+                    java.util.Collections.singletonList(new Fonte(marca, null, null))));
+        }
+        android.util.Log.i("CatalogoRemoto", "séries carregadas: " + series.size());
+        return series;
+    }
+
+    /** Texto de qualquer arquivo do catálogo de filmes, com cópia local (6 h). */
+    static String arquivoFilmes(Context contexto, String nome) {
+        File cache = new File(contexto.getCacheDir(), "filmes-" + nome.replace("%23", "0") + ".cache");
+        if (fresco(cache)) {
+            String texto = ler(cache);
+            if (texto != null && texto.length() > 50) return texto;
+        }
+        String baixado = baixar(Fontes.filmes() + nome);
+        if (baixado != null && baixado.length() > 50) {
+            gravar(cache, baixado);
+            return baixado;
+        }
+        return cache.exists() ? ler(cache) : null;
+    }
+
+    static Map<String, String> basesFilmes(Context contexto) {
+        Fontes.atualizar(contexto);
+        return CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
+    }
+
     private static String textoComCache(Context contexto, String nome) {
         File pasta = contexto.getCacheDir();
         File cache = new File(pasta, "filmes-" + nome + ".cache");
@@ -260,7 +318,7 @@ public final class CatalogoRemoto {
             String texto = ler(cache);
             if (texto != null && texto.length() > 500) return texto;
         }
-        String baixado = baixar(URL_FILMES_BASE + nome + ".txt");
+        String baixado = baixar(Fontes.filmes() + nome + ".txt");
         if (baixado != null && baixado.length() > 500) {
             gravar(cache, baixado);
             return baixado;
@@ -278,7 +336,9 @@ public final class CatalogoRemoto {
             }
         }
 
-        String baixado = baixar(FONTES[indice].url);
+        String endereco = "Saimo".equals(FONTES[indice].nome)
+                ? Fontes.canais() + "catalogo.txt" : FONTES[indice].url;
+        String baixado = baixar(endereco);
         android.util.Log.i("CatalogoRemoto", FONTES[indice].nome + ": "
                 + (baixado == null ? "sem resposta" : (baixado.length() / 1024) + " KB")
                 + (valido(baixado, FONTES[indice].catalogo) ? "" : " (inválida)"));

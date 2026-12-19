@@ -62,6 +62,9 @@ public class HomeActivity extends Activity {
     private static final Object[][] FAVORITOS = {
             {"app.tvtiles.iptv", "app.tvtiles.iptv.MainActivity", "Canais TV",
                     "Canais ao vivo, filmes, séries e esportes", 0xFF8A5A10, true, 0},
+            // Atalho direto para a grade de filmes e séries do Canais TV (igual ao cartão da Roku)
+            {"app.tvtiles.iptv", "app.tvtiles.iptv.FilmesActivity", "Filmes e Séries",
+                    "Filmes e séries dublados, com temporadas e episódios", 0xFFB3261E, false, R.drawable.card_filmes},
             // Abre o SmartTube, mas a pessoa ve um cartao "YouTube" que reconhece na hora
             {"org.smarttube.stable", null, "YouTube",
                     "Vídeos, músicas e canais, sem propagandas", 0xFFB3261E, false, R.drawable.card_youtube},
