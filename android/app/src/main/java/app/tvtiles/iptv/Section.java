@@ -1,0 +1,33 @@
+package app.tvtiles.iptv;
+
+import java.util.List;
+
+/** Uma seção da lista (Favoritos, Pluto TV, ou um grupo de conteúdo). */
+public class Section {
+
+    public final String titulo;
+    public final List<Channel> canais;
+    public final boolean esEventos;
+    public final boolean esAjustes;
+    public final boolean esBusca;
+
+    public Section(String titulo, List<Channel> canais) {
+        this(titulo, canais, false, false);
+    }
+
+    public Section(String titulo, List<Channel> canais, boolean esEventos) {
+        this(titulo, canais, esEventos, false);
+    }
+
+    public Section(String titulo, List<Channel> canais, boolean esEventos, boolean esAjustes) {
+        this(titulo, canais, esEventos, esAjustes, false);
+    }
+
+    public Section(String titulo, List<Channel> canais, boolean esEventos, boolean esAjustes, boolean esBusca) {
+        this.titulo = titulo;
+        this.canais = canais;
+        this.esEventos = esEventos;
+        this.esAjustes = esAjustes;
+        this.esBusca = esBusca;
+    }
+}
