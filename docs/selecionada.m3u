@@ -52,7 +52,7 @@ http://79.127.238.228:14093
 #EXTINF:-1 tvg-id="JovemPanNews.br" group-title="Notícias",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" group-title="Notícias",Record News
-https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" group-title="Notícias",SBT News
 https://sbtnews.maissbt.com/index.m3u8
 #EXTINF:-1 tvg-id="BMCNews.br" group-title="Notícias",BM&C News
@@ -83,6 +83,7 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassico.br" group-title="Infantil",Nickelodeon Clássico
 #EXTINF:-1 tvg-id="NickelodeonTeen.br" group-title="Infantil",Nickelodeon Teen
 #EXTINF:-1 tvg-id="CartoonNetwork.br" group-title="Infantil",Cartoon Network
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8698.ts
 #EXTINF:-1 tvg-id="PlutoTVJunior.br" group-title="Infantil",Pluto TV Junior
 #EXTINF:-1 tvg-id="PlutoTVKids.br" group-title="Infantil",Pluto TV Kids
 #EXTINF:-1 tvg-id="KidsClub.br" group-title="Infantil",Kids Club
@@ -106,6 +107,7 @@ https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br" group-title="Filmes e séries",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.br" group-title="Filmes e séries",Studio Universal
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9117.ts
 #EXTINF:-1 tvg-id="TelecineAction.br" group-title="Filmes e séries",Telecine Action
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="CanalFutura.br" group-title="Cultura e documentários",Canal Futura
@@ -131,3 +133,4 @@ http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" group-title="Cultura e documentários",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-id="TVRioSul.br" group-title="Abertos e generalistas",TV Rio Sul HD
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts

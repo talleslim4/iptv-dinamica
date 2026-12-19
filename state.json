@@ -77,7 +77,7 @@
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
     "last_good": "https://sbtnews.maissbt.com/index.m3u8"
@@ -120,7 +120,9 @@
   },
   "43:Nickelodeon Clássico": {},
   "44:Nickelodeon Teen": {},
-  "45:Cartoon Network": {},
+  "45:Cartoon Network": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8698.ts"
+  },
   "46:Pluto TV Junior": {},
   "47:Pluto TV Kids": {},
   "48:Kids Club": {},
@@ -146,7 +148,9 @@
   "64:Sony Movies": {
     "last_good": "http://170.83.16.50/SONY_MOVIES/index.m3u8"
   },
-  "65:Studio Universal": {},
+  "65:Studio Universal": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9117.ts"
+  },
   "66:Telecine Action": {
     "last_good": "http://46.151.196.223:14326"
   },
@@ -182,5 +186,7 @@
   "78:TV UFOP": {
     "last_good": "https://app.tvufop.com.br/hls/tvufop.m3u8"
   },
-  "79:TV Rio Sul HD": {}
+  "79:TV Rio Sul HD": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts"
+  }
 }
