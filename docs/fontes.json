@@ -1,0 +1,17 @@
+{
+  "sobre": "Endereços que os apps e o GitHub usam. Para trocar um site que mudou de domínio, edite aqui (ou deixe o descobrir_fontes.py achar sozinho no iptvopen). Os aparelhos leem este arquivo ao abrir: não precisa reinstalar nada. O primeiro endereço de cada lista que responder é o usado.",
+  "canais": [
+    "https://canais-saimo.pages.dev/",
+    "https://mix-canais.pages.dev/"
+  ],
+  "filmes": [
+    "https://filmes-saimo.pages.dev/",
+    "https://mix-filmes.pages.dev/"
+  ],
+  "listas_extras": [
+    "https://raw.githubusercontent.com/xKzin/IPTV-Brazuka/main/IPTV-Brazuka.m3u"
+  ],
+  "paginas_de_fontes": [
+    "https://iptvopen.pages.dev/"
+  ]
+}
