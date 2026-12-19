@@ -10,6 +10,10 @@ App de IPTV para TV e TV box Android, feito para controle remoto e também para 
 
 Como o app junta as listas e de onde vem cada uma: [README-LISTA.md](README-LISTA.md).
 
+## Filmes
+
+A seção "🎬 Filmes" mostra o catálogo de filmes (filmes-A..Z.txt de filmes-saimo.pages.dev) em grade de capas. As capas vêm do `fichas.txt` do mesmo site (pôsteres do TMDB): 185 px em telas de 720p, 342 px nas maiores. Os "Em alta" (`destaques.txt`) vêm primeiro, depois os mais populares (`detalhes.txt`); filmes sem capa ficam por último e mostram o título no quadro. A lista de filmes é baixada a cada abertura; capas e popularidade ficam 6 h em cache. Código: `FilmeAdapter.java` e `CatalogoRemoto.carregarFilmes`.
+
 ## Aparelhos
 
 O mesmo APK roda do Android 4.4 a TVs 4K atuais. A qualidade de cada canal é decidida no aparelho:

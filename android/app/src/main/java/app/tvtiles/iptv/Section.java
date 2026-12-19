@@ -10,6 +10,8 @@ public class Section {
     public final boolean esEventos;
     public final boolean esAjustes;
     public final boolean esBusca;
+    /** Filmes do catálogo: mostrados em grade de capas, não em lista. */
+    public boolean esGrade;
 
     public Section(String titulo, List<Channel> canais) {
         this(titulo, canais, false, false);

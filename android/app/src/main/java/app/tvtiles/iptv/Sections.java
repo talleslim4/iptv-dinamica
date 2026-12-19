@@ -157,6 +157,23 @@ public final class Sections {
             }
         }
 
+        // Filmes do catálogo (com capa) ganham seção própria, em grade, logo depois dos favoritos.
+        List<Channel> filmes = new ArrayList<>();
+        List<Channel> semFilmes = new ArrayList<>(canais.size());
+        for (Channel canal : canais) {
+            if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
+                filmes.add(canal);
+            } else {
+                semFilmes.add(canal);
+            }
+        }
+        if (!filmes.isEmpty()) {
+            Section grade = new Section(CatalogoRemoto.GRUPO_FILMES, filmes);
+            grade.esGrade = true;
+            secoes.add(grade);
+        }
+        canais = semFilmes;
+
         List<Channel> pluto = new ArrayList<>();
         for (Channel canal : canais) {
             if (canal.name.toLowerCase().contains("pluto")) {
