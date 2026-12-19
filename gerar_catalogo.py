@@ -53,6 +53,20 @@ VARIANTE_AMAGI = re.compile(
     r"^(https?://[^/?#]+\.amagi\.tv/(?:[^?#]*/)?)\d{3,4}p(?:-cc)?/index\.m3u8(\?.*)?$", re.I)
 
 
+XTREAM_TS = re.compile(r"^(https?://[^/]+)/(?:live/)?([^/]+)/([^/]+)/(\d+)\.ts$", re.I)
+
+
+def variante_hls(url):
+    """Canal Xtream em .ts contínuo (http://host/usuario/senha/123.ts): o mesmo
+    servidor costuma ter a versão HLS (/live/usuario/senha/123.m3u8), que chega em
+    pedaços e não esvazia o buffer. O .ts direto às vezes vem mais lento que o
+    próprio vídeo (A&E: 260 kbps para um vídeo de 710 kbps) e a Roku fecha."""
+    m = XTREAM_TS.match(url.strip())
+    if not m:
+        return None
+    return f"{m.group(1)}/live/{m.group(2)}/{m.group(3)}/{m.group(4)}.m3u8"
+
+
 def mestre(url):
     """URL de uma qualidade fixa num playout Amagi (ex.: .../240p-cc/index.m3u8)
     vira a playlist mestre (/playlist.m3u8), que lista todas as qualidades e
@@ -244,6 +258,9 @@ def main():
             registro["categoria"] = categoria
         if logo and not registro["logo"]:
             registro["logo"] = logo
+        hls = variante_hls(url)
+        if hls and hls not in registro["fontes"]:
+            registro["fontes"].append(hls)
         if url not in registro["fontes"]:
             registro["fontes"].append(url)
 
