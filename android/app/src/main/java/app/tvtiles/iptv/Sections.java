@@ -117,6 +117,36 @@ public final class Sections {
     private Sections() {
     }
 
+    /** MainActivity liga em aparelho com tela/saída 4K. */
+    static volatile boolean mostrar4k;
+
+    private static final java.util.regex.Pattern MARCA_4K = java.util.regex.Pattern.compile(
+            "(?i)(?<![a-z])(4k|uhd|2160p?|ultra ?hd)(?![a-z])");
+
+    static boolean eh4k(String texto) {
+        return texto != null && MARCA_4K.matcher(texto).find();
+    }
+
+    /** Canais ao vivo e filmes com alguma fonte 4K; as fontes 4K vão para a frente. */
+    static List<Channel> canais4k(List<Channel> canais) {
+        List<Channel> lista = new ArrayList<>();
+        for (Channel canal : canais) {
+            if (CatalogoRemoto.GRUPO_SERIES.equals(canal.group)) continue;
+            boolean nome4k = eh4k(canal.name);
+            List<Fonte> primeiro = new ArrayList<>();
+            List<Fonte> resto = new ArrayList<>();
+            for (Fonte f : canal.fontes) {
+                if (nome4k || eh4k(f.url) || eh4k(f.qualidade)) primeiro.add(f);
+                else resto.add(f);
+            }
+            if (primeiro.isEmpty()) continue;
+            primeiro.addAll(resto);
+            String nome = nome4k ? canal.name : canal.name + "  · 4K";
+            lista.add(new Channel(nome, canal.logo, canal.group, primeiro));
+        }
+        return lista;
+    }
+
     public static List<Section> construir(List<Channel> canais) {
         return construir(canais, java.util.Collections.emptySet());
     }
@@ -157,18 +187,33 @@ public final class Sections {
             }
         }
 
+        // Aparelho 4K (Mi Stick): seção que junta o que as fontes têm em 4K/UHD, com as
+        // fontes 4K na frente. Na TV box (720p) não aparece.
+        if (mostrar4k) {
+            List<Channel> uhd = canais4k(canais);
+            if (!uhd.isEmpty()) secoes.add(new Section("✨ 4K e UHD", uhd));
+        }
+
         // Filmes do catálogo (com capa) ganham seção própria, em grade, logo depois dos favoritos.
         List<Channel> filmes = new ArrayList<>();
+        List<Channel> series = new ArrayList<>();
         List<Channel> semFilmes = new ArrayList<>(canais.size());
         for (Channel canal : canais) {
             if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
                 filmes.add(canal);
+            } else if (CatalogoRemoto.GRUPO_SERIES.equals(canal.group)) {
+                series.add(canal);
             } else {
                 semFilmes.add(canal);
             }
         }
         if (!filmes.isEmpty()) {
             Section grade = new Section(CatalogoRemoto.GRUPO_FILMES, filmes);
+            grade.esGrade = true;
+            secoes.add(grade);
+        }
+        if (!series.isEmpty()) {
+            Section grade = new Section(CatalogoRemoto.GRUPO_SERIES, series);
             grade.esGrade = true;
             secoes.add(grade);
         }

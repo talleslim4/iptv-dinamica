@@ -12,6 +12,21 @@
         android:name="android.hardware.touchscreen"
         android:required="false" />
 
+    <!-- Android 11+: sem isto o launcher não enxerga os apps instalados (Mi Stick). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <package android:name="app.tvtiles.iptv" />
+        <package android:name="org.smarttube.stable" />
+        <package android:name="com.teamsmart.videomanager.tv" />
+    </queries>
+
     <application
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"

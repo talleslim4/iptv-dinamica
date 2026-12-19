@@ -5,42 +5,55 @@
       "id": "canais",
       "nome": "Canais TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 7,
-      "rotulo": "1.6",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.6/canais-tv-1.6.apk",
-      "notas": "Central de atualizações; filmes dublados por padrão."
+      "versao": 8,
+      "rotulo": "1.7",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.7/canais-tv-1.7.apk",
+      "notas": "Séries com temporadas e episódios; barra de progresso nos filmes; atalho Filmes e Séries; seção 4K; endereços que mudam sozinhos."
     },
     {
       "id": "launcher",
       "nome": "Início TV (launcher)",
       "pacote": "app.tvtiles.launcher",
-      "versao": 1,
-      "rotulo": "1.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/launcher-v1.0/inicio-tv-launcher-1.0.apk",
-      "notas": "Tela inicial simplificada da TV box."
+      "versao": 2,
+      "rotulo": "1.1",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/launcher-v1.1/inicio-tv-launcher-1.1.apk",
+      "notas": "Cartão Filmes e Séries na tela inicial."
     }
   ],
   "aparelhos": {
     "tvbox": {
       "nome": "TV box",
-      "modelos": ["MBOX"],
-      "apps": ["canais", "launcher"]
+      "modelos": [
+        "MBOX"
+      ],
+      "apps": [
+        "canais",
+        "launcher"
+      ]
     },
     "mistick": {
       "nome": "Mi Stick 4K",
-      "modelos": ["MiTV-AFMU1"],
-      "apps": ["canais"]
+      "modelos": [
+        "MiTV-AFMU1"
+      ],
+      "apps": [
+        "canais"
+      ]
     },
     "tv4k": {
       "nome": "TV 4K",
       "modelos": [],
       "tela4k": true,
-      "apps": ["canais"]
+      "apps": [
+        "canais"
+      ]
     },
     "outros": {
       "nome": "Outra TV",
       "modelos": [],
-      "apps": ["canais"]
+      "apps": [
+        "canais"
+      ]
     }
   }
 }
