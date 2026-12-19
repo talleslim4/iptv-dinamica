@@ -7,6 +7,7 @@ Lê o catálogo público de filmes-saimo.pages.dev e grava em ``saida/``:
   (filme: a = links dublados, b = legendados, separados por espaço;
   série: a = letra do arquivo de episódios, b = parte, c = ano).
 * ``busca.txt``: o catálogo inteiro, ``tipo<TAB>título<TAB>capa<TAB>a<TAB>b<TAB>c``.
+* ``series.txt``: todas as séries (título, capa, letra, parte, ano), populares primeiro
 * ``cat-f-A.txt``, ``cat-s-0.txt``...: o catálogo por letra, em ordem alfabética
   ("0" = títulos que começam com número ou símbolo).
 
@@ -197,6 +198,11 @@ def main() -> int:
     gravar("busca.txt", todos)
     for chave, linhas in por_letra.items():
         gravar(f"cat-{chave}.txt", sorted(linhas, key=lambda l: l.split("\t")[1].casefold()))
+    # series.txt: todas as séries numa lista só (app Android), as mais populares
+    # primeiro e as sem capa no fim. Colunas: título, capa, letra, parte, ano.
+    lista_series = sorted(series.values(),
+                          key=lambda l: (bool(l[2]), pop.get("s|" + l[1], 0)), reverse=True)
+    gravar("series.txt", ["\t".join([l[1], l[2], l[3], l[4], l[5]]) for l in lista_series])
     print(f"filmes: {len(filmes)}, séries: {len(series)}, fileiras: {len(fileiras)} itens")
     return 0
 
