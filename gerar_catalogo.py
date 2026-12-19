@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parent
 SAIDA = ROOT / "catalogo.txt"
 UA = "Mozilla/5.0 (Linux; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36"
 TIMEOUT = 3.0
+TIMEOUT_2A = 8.0
 TAMANHO = 4096
 MAX_POR_CANAL = 12
 
@@ -158,14 +159,15 @@ def chave(nome):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def teste(url):
+def teste(url, tempo=None):
     """True se a URL entrega stream de verdade; segue até 3 saltos de manifesto."""
+    tempo = tempo or TIMEOUT
     atual = url
     for _ in range(3):
         try:
             req = Request(atual, headers={
                 "User-Agent": UA, "Accept": "*/*", "Range": f"bytes=0-{TAMANHO - 1}"})
-            with urlopen(req, timeout=TIMEOUT) as resp:
+            with urlopen(req, timeout=tempo) as resp:
                 if resp.status not in (200, 206):
                     return False
                 corpo = resp.read(TAMANHO).decode("utf-8", "replace")
@@ -233,6 +235,19 @@ def main():
             if prontos % 250 == 0:
                 print(f"  {prontos}/{len(unicas)} "
                       f"({len(vivas)} vivas, {time.time() - iniciado:.0f}s)")
+
+    # Segunda chance: uma falha passageira (fonte lenta, oscilação) não pode
+    # tirar o canal da lista. Quem falhou é testado de novo, com mais tempo.
+    falhas = [u for u in unicas if u not in vivas]
+    print(f"Segunda tentativa em {len(falhas)} URLs (timeout {TIMEOUT_2A}s)...")
+    with ThreadPoolExecutor(max_workers=40) as pool:
+        futuros = {pool.submit(teste, u, TIMEOUT_2A): u for u in falhas}
+        recuperadas = 0
+        for futuro in as_completed(futuros):
+            if futuro.result():
+                vivas.add(futuros[futuro])
+                recuperadas += 1
+    print(f"  {recuperadas} recuperadas na segunda tentativa")
 
     linhas = ["# catalogo.txt gerado por gerar_catalogo.py",
               "# só entram URLs que responderam com stream de verdade",
