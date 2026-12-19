@@ -1,0 +1,314 @@
+s	Na Cama com Pitanda	https://image.tmdb.org/t/p/w185/vJVoI4kDZAv7ZEa1Q3vQoW6X3V0.jpg	N	0	
+s	Na Cola dos Assassinos	https://image.tmdb.org/t/p/w185/o8zvNqHlWR3aPTRDjmKM2cib48c.jpg	N	0	
+s	Na Corda Bamba	https://image.tmdb.org/t/p/w185/jB6fEpUHm5W16u3b31lDxZ4Ta5Q.jpg	N	0	2019
+s	Na Direção do Amor	https://image.tmdb.org/t/p/w185/a6oZ7GDonjmFsymoAxDL2uQ61h1.jpg	N	0	
+s	Na Estrada com o Ex	https://image.tmdb.org/t/p/w185/5H8cMgq97S31P1IOxgp83tr4cvW.jpg	N	0	
+s	Na Fazenda com Jeremy Clarkson	https://image.tmdb.org/t/p/w185/soOXeA6OZLB597PkjvXwmgQNMdM.jpg	N	0	
+s	Na Lama	https://image.tmdb.org/t/p/w185/xAFr7bLOreDMsk8J3tYXkwP3ROd.jpg	N	0	2025
+s	Na Linha de Frente	https://image.tmdb.org/t/p/w185/3z1k6NG9YJfkhzPigPDSwAMkT05.jpg	N	0	
+s	Na Luta	https://image.tmdb.org/t/p/w185/4TmFxjmCdnOAuRcyaqzHo7sJkG8.jpg	N	0	
+s	Na Luta pelo Paraíso: Alemanha	https://image.tmdb.org/t/p/w185/nNClsp7waO5yrZXJhudLDpVfqBu.jpg	N	0	
+s	Na Mira do Fogo	https://image.tmdb.org/t/p/w185/6fIA8mVfz6xtJzgpTHmArWwevyF.jpg	N	0	
+s	Na Mira do Júri	https://image.tmdb.org/t/p/w185/h9sg5gthRIQ8TU7ucRaly7S08kQ.jpg	N	0	
+s	Na Mira do Júri: Retiro Corporativo	https://image.tmdb.org/t/p/w185/9WLwj8gsmNCreaNvPoOYgGlz9E3.jpg	N	0	2026
+s	Na Mira dos Sequestradores	https://image.tmdb.org/t/p/w185/uJcjo1ONRYMsmwB0xQDB9BOc6uG.jpg	N	0	2023
+s	Na Piscina Com Fe Paes Leme	https://image.tmdb.org/t/p/w185/kBxiV9QGobGQsXvtZpDaQHCl3hT.jpg	N	0	
+s	Na Rota do Ouro	https://image.tmdb.org/t/p/w185/AeFsl182FQw3dFcqxnWdpSfsI9P.jpg	N	0	2024
+s	Na Rota do Taco		N	0	2019
+s	Na Sua Melhor Fase	https://image.tmdb.org/t/p/w185/6IQcpA44ASPdepGNifAN71zl6Kq.jpg	N	0	2026
+s	Na Trilha dos Elefantes	https://image.tmdb.org/t/p/w185/nqm0TIcodsgpcFPkkVUCcuYbw2l.jpg	N	0	
+s	Na verdade, eu sou…		N	0	
+s	Nabari no Ou	https://image.tmdb.org/t/p/w185/dIla0QHbG6SZy0l7lCQzQHkxnmX.jpg	N	0	
+s	Nacho	https://image.tmdb.org/t/p/w185/bcfpovydjIs6PnIPrc04A1SVCcx.jpg	N	0	2023
+s	Nada de Bandeja	https://image.tmdb.org/t/p/w185/kKzGcTc1URsjhqbiuh7BMNyxTuV.jpg	N	0	
+s	Nada descoberto	https://image.tmdb.org/t/p/w185/tQrKh9WIP8gP3g6SMVlSG8UzblM.jpg	N	0	
+s	Nada Oculto	https://image.tmdb.org/t/p/w185/tQrKh9WIP8gP3g6SMVlSG8UzblM.jpg	N	0	
+s	Nada Ortodoxa	https://image.tmdb.org/t/p/w185/mdH0FbD328BIann1TPVwsPdCi0G.jpg	N	0	2020
+s	Nada para Ver Aqui	https://image.tmdb.org/t/p/w185/uMDNV5IhDzt1dZJyD5kl0xilVJA.jpg	N	0	
+s	Nada Será Como Antes	https://image.tmdb.org/t/p/w185/rROrBVkYyVFKwzZqOjNXLKspV96.jpg	N	0	2016
+s	Nada Suspeitos	https://image.tmdb.org/t/p/w185/43tAwJwz3fJwKl5TqNIkYgatuXY.jpg	N	0	
+s	Nada Vai Acontecer Conosco - Bize Bisey Olmaz		N	0	
+s	Nada Vai Acontecer Conosco - Nada nos acontecera - Bize Bisey Olmaz		N	0	
+s	Nada é o que Parece Ser	https://image.tmdb.org/t/p/w185/3onGscw9QpSe3YsqQDU5HJwAIEv.jpg	N	0	2022
+s	Nagatoro-san	https://image.tmdb.org/t/p/w185/kbJoQBdl9PONnLfjGQFSwn6ZGbB.jpg	N	0	
+s	Nagi no Asukara Calmaria do Mar	https://image.tmdb.org/t/p/w185/xO81uMwlCTOpJSBEJ5ra5JtDbvX.jpg	N	0	
+s	Nahir: O Segredo de um Crime	https://image.tmdb.org/t/p/w185/tnOkSKBbuI3WvTYOnHZ6tWW00sL.jpg	N	0	2024
+s	Naked Attraction	https://image.tmdb.org/t/p/w185/rqrgb2CvBcaUD9UsTGynOBHmwqh.jpg	N	0	
+s	Naked Attraction Os Mais Atrevidos	https://image.tmdb.org/t/p/w185/dXmXz4Nm6Qh2YcHGygoVR2oU0bn.jpg	N	0	
+s	Naked Fireman	https://image.tmdb.org/t/p/w185/6MOGfuEKeVWcYg3JEavZJFbTMwn.jpg	N	0	
+s	Namib	https://image.tmdb.org/t/p/w185/pXS7HbxpXnHf4t1bDhOvXWGZpKq.jpg	N	0	
+s	Namorado de Natal	https://image.tmdb.org/t/p/w185/zY1IdRI75vpTxGZWz88r4Py9pX.jpg	N	0	
+s	Namorado por Assinatura	https://image.tmdb.org/t/p/w185/iz9UJqXRDjBkrwpfdngJwzv5ub1.jpg	N	0	2026
+s	Namorico	https://image.tmdb.org/t/p/w185/oUwy6xIffGNp94bkiqowBDM9W1S.jpg	N	0	2026
+s	Namoro na Cozinha	https://image.tmdb.org/t/p/w185/smiXBTOVZdblbSn7JeKZ2mxrO6q.jpg	N	0	
+s	Namoro no Sigilo	https://image.tmdb.org/t/p/w185/2OvXxrSLEKaMqwancOyJSdwog3M.jpg	N	0	
+s	Namoro,Amizade... Ou Adeus?	https://image.tmdb.org/t/p/w185/8Bylu6ne7GRLzdfKEDwWJNfZugP.jpg	N	0	
+s	NAMUAMIDABUTSU! -UTENA		N	0	
+s	Nana	https://image.tmdb.org/t/p/w185/5XyTQaZcWgn1iqSuxsh5FRzuJjB.jpg	N	0	
+s	Nanana's Buried Treasure	https://image.tmdb.org/t/p/w185/j5ylIGxjD4XNggqKvTEIVwNdnst.jpg	N	0	
+s	Nanatsu no Taizai	https://image.tmdb.org/t/p/w185/aY7Q2MX5O60njeYV4DB0WrYj9ym.jpg	N	0	2014
+s	Nancy Drew	https://image.tmdb.org/t/p/w185/cBXeSqUE4reXkGvs3lUls8M9J72.jpg	N	0	2019
+s	Nani ka	https://image.tmdb.org/t/p/w185/yvDeLBPhejWYLzLc2Brd5U2ghDp.jpg	N	0	
+s	Nao Atenda o Telefone	https://image.tmdb.org/t/p/w185/t0hkS7QNAUmhqPqgUu0tUsCL1c0.jpg	N	0	
+s	Nao Diga Nao	https://image.tmdb.org/t/p/w185/dNFCbSZxEnrAvmv50MFwY1igk1P.jpg	N	0	2024
+s	Nao E Bem Assim	https://image.tmdb.org/t/p/w185/4rQYL50Ot4v41XS9fnkTD2OPnxw.jpg	N	0	2026
+s	Nao Me Chame de Senhora	https://image.tmdb.org/t/p/w185/sfnV8SLYhrxA9zjWGLlUoj5qViU.jpg	N	0	
+s	Nao tenha Medo Estou Aqui com Voce - Korkma Ben Yanindayim		N	0	
+s	Naomi	https://image.tmdb.org/t/p/w185/xwS6ggTI8hTkVTz1I4U6BZ48pgZ.jpg	N	0	
+s	Naquela Noite	https://image.tmdb.org/t/p/w185/2N0zVirrHWkNPQGEBcXVIqj5BKJ.jpg	N	0	2026
+s	Narco Circus	https://image.tmdb.org/t/p/w185/eHBt8yLRHD56C2QKpCsh5DSw1Qe.jpg	N	0	
+s	Narco-Santos	https://image.tmdb.org/t/p/w185/kMQGHCo4UzJ865qOyYIwaIYMgo8.jpg	N	0	
+s	Narcoamérica	https://image.tmdb.org/t/p/w185/w4fO648QTlfIGfI2Qg5TqwhafRa.jpg	N	0	
+s	Narcos	https://image.tmdb.org/t/p/w185/zzz1KiXWqr8SvqiAb1NmFtnV7Uu.jpg	N	0	2015
+s	Narcos: México	https://image.tmdb.org/t/p/w185/7s2h4JtWEjXDXhInBl5Zhbfv7pj.jpg	N	0	2018
+s	Narcosatânica	https://image.tmdb.org/t/p/w185/6ymlJmBRn6MGIdzyuWzLpvbJWND.jpg	N	0	2023
+s	Narcoworld: Histórias do Tráfico	https://image.tmdb.org/t/p/w185/dHTdBhtG8fuj2X3Zj7r3RTkKDRQ.jpg	N	0	
+s	Narenare -Cheer for you!	https://image.tmdb.org/t/p/w185/x1smjSCyWnfLNEurBzdoHHN5wZ2.jpg	N	0	
+s	Narrativas Negras Não Contadas	https://image.tmdb.org/t/p/w185/ln5EpzoaE9ryEpghZlTXugRSnW3.jpg	N	0	2024
+s	Narue No Sekai	https://image.tmdb.org/t/p/w185/1zkd9OX27slmkltxZ6eOlIQLe3F.jpg	N	0	
+s	Naruto	https://image.tmdb.org/t/p/w185/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg	N	0	2002
+s	Naruto Shippuden	https://image.tmdb.org/t/p/w185/nRJmByfK9XdtOY73VArcN8KpKVs.jpg	N	0	2007
+s	Nas Brechas da Lei	https://image.tmdb.org/t/p/w185/A9krYovvsiUXcQLOnQ2O53MHVwd.jpg	N	0	
+s	Nas Montanhas da Coruja	https://image.tmdb.org/t/p/w185/wSpt2zsUh2mDrzhIiZzKW4v31Cj.jpg	N	0	
+s	Nascar Racers: Os Super Pilotos	https://image.tmdb.org/t/p/w185/gEF0HPM0caFdn0l6bqT1k4xAUWs.jpg	N	0	
+s	NASCAR: Velocidade Máxima	https://image.tmdb.org/t/p/w185/pxFlC5Sph10Cs8OKiKsOLV78Nf7.jpg	N	0	2024
+s	Nasce Uma Rainha		N	0	2020
+s	Nascidos de Novo	https://image.tmdb.org/t/p/w185/8AolvH71cOPaGqGxBY0VVrdFnCk.jpg	N	0	
+s	Nascidos para Viralizar A Vida Real dos Influencers Mirins	https://image.tmdb.org/t/p/w185/g9RJyu1vcBTmKRcYOyc6xw22085.jpg	N	0	
+s	Nasdrovia	https://image.tmdb.org/t/p/w185/AcaCW0cMUUwQEeows8Q6o0DbCJC.jpg	N	0	2020
+s	Nashville: No Ritmo da Fama	https://image.tmdb.org/t/p/w185/oZ2K2cPeWURnQjCxrvSEnaEcIST.jpg	N	0	
+s	National Geographic: As Várias Faces da Terra	https://image.tmdb.org/t/p/w185/dI84EWPQFXoYhjEmCHSkojpFasU.jpg	N	0	2021
+s	Natsu No Arashi	https://image.tmdb.org/t/p/w185/liTIEsWXwYU7ixxSGCZCFeRJ9uK.jpg	N	0	
+s	Natsuiro Kiseki	https://image.tmdb.org/t/p/w185/aeqQIiKgdFNzggddnPgS1xF22ir.jpg	N	0	
+s	Natsuyuki Rendezvous	https://image.tmdb.org/t/p/w185/byqOkS9BJ86BmlYYQDXCARmzFEg.jpg	N	0	
+s	Navillera	https://image.tmdb.org/t/p/w185/8XNj2fN7TwSazpRfvE27VJA65SJ.jpg	N	0	
+s	Nazotokine	https://image.tmdb.org/t/p/w185/2aevxh0eeQqISyHJS10HSzgjobu.jpg	N	0	
+s	NBA 5 em Quadra	https://image.tmdb.org/t/p/w185/95kxEQlknZXGQGyKnogRHn75rCR.jpg	N	0	
+s	NCIS Havaí: Investigações Criminais	https://image.tmdb.org/t/p/w185/umQMuK0eWy5lVVOg2COeOJ0rjDf.jpg	N	0	2021
+s	NCIS Tony e Ziva	https://image.tmdb.org/t/p/w185/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg	N	0	
+s	NCIS: Investigação Naval	https://image.tmdb.org/t/p/w185/abjNx4jqvaJn5UvsuLaBVRVndyJ.jpg	N	0	2003
+s	NCIS: Los Angeles	https://image.tmdb.org/t/p/w185/gW2W2zJvn6PLgx1Blj1HJag14pJ.jpg	N	0	2009
+s	NCIS: New York	https://image.tmdb.org/t/p/w185/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg	N	0	2026
+s	NCIS: Nova Orleans	https://image.tmdb.org/t/p/w185/isL8RahlEeAxBsqZm0y2QHBbypK.jpg	N	0	2014
+s	NCIS: Origins	https://image.tmdb.org/t/p/w185/mgn4Vxx5PHIcKUBSsSecDlahIBH.jpg	N	0	2024
+s	NCIS: Sydney	https://image.tmdb.org/t/p/w185/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg	N	0	2023
+s	NCIS: Tony & Ziva		N	0	2025
+s	Neagley: Detetive Particular	https://image.tmdb.org/t/p/w185/kdERESUYePDvSrJ1kTNV8PiLOqJ.jpg	N	0	2026
+s	Neanderthal Apocalypse	https://image.tmdb.org/t/p/w185/s3xywgN1Svgb7vF9upfeC9kOMFA.jpg	N	0	
+s	Necaxa	https://image.tmdb.org/t/p/w185/tKiQ7H60U8hLCzCBQpzbHGfFGTm.jpg	N	0	
+s	Necronomico and the Cosmic Horror Show	https://image.tmdb.org/t/p/w185/443pa7TaKbBM5VadgnAy4WHNZd7.jpg	N	0	
+s	Needless	https://image.tmdb.org/t/p/w185/ZzH3D46034BJ7n2lfhN4jDn4FV.jpg	N	0	
+s	NEEDY GIRL OVERDOSE	https://image.tmdb.org/t/p/w185/jl79CIc8yL0m5VKR2X1qkoAsre0.jpg	N	0	2026
+s	Neemias	https://image.tmdb.org/t/p/w185/pCICUzNpZwqU8ZHk7UGZX8WlpPj.jpg	N	0	2024
+s	Negative Positive Angler	https://image.tmdb.org/t/p/w185/nDXiYUpUfdozbdUwzMLoO5nHtdh.jpg	N	0	
+s	Negociador	https://image.tmdb.org/t/p/w185/3ho6HlykHPNc2YmpDRkzLzojEHF.jpg	N	0	2023
+s	Nehir Presa do Amor	https://image.tmdb.org/t/p/w185/wl7VGNRaGXad20TQP3Uspqk5fso.jpg	N	0	
+s	Nehir Presa do Amor - Barragem - Baraj		N	0	
+s	Nekopara	https://image.tmdb.org/t/p/w185/fZ7zL2fDkayXa8Lgesg8aPOEDAy.jpg	N	0	
+s	Nell, a Renegada	https://image.tmdb.org/t/p/w185/iIo8uEqrx5S23qrHbK4kQ1lAST1.jpg	N	0	2024
+s	Nem Tão Perfeitos Assim	https://image.tmdb.org/t/p/w185/vELz6X4RWdmP6UVyiyCX8J0YyYw.jpg	N	0	
+s	Neo Yokio	https://image.tmdb.org/t/p/w185/dPC7se2Vi9vc9BSiCvSeV0pO9J2.jpg	N	0	
+s	Neon	https://image.tmdb.org/t/p/w185/w0fuXFESwFFmwpKLy1wwO9uG0zX.jpg	N	0	
+s	Neon Genesis Evangelion	https://image.tmdb.org/t/p/w185/w0fuXFESwFFmwpKLy1wwO9uG0zX.jpg	N	0	1995
+s	Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion	https://image.tmdb.org/t/p/w185/fsVDu9LyQKHnonq6hNtGI7U8WZM.jpg	N	0	
+s	Nerd of the Dead	https://image.tmdb.org/t/p/w185/8XV3chEOygFdZctqLVkWFxTJGXu.jpg	N	0	
+s	Nero	https://image.tmdb.org/t/p/w185/6EP5BY1Tk3T0rdbNlwrOn8vscpf.jpg	N	0	2025
+s	Nesha e Jaz Contra o Peso	https://image.tmdb.org/t/p/w185/9rAGl4hO7H7dY58DRGC1YnbV3KK.jpg	N	0	2025
+s	Nevasca de Natal	https://image.tmdb.org/t/p/w185/aqJ1mf7umoS8bCLg6Rbi8wtWXB3.jpg	N	1	
+s	New Girl	https://image.tmdb.org/t/p/w185/tdwQNhj6R0tJQEZLQBZmdFsgmJc.jpg	N	1	2011
+s	New Kids in the Wild	https://image.tmdb.org/t/p/w185/xxMItgjyvpSa514ips7Gj8McowQ.jpg	N	1	2021
+s	New Looney Tunes	https://image.tmdb.org/t/p/w185/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg	N	1	
+s	New Mexico	https://image.tmdb.org/t/p/w185/gU19YwCQXCoeQ3PcIPTOHwY5l7k.jpg	N	1	
+s	New PANTY & STOCKING with GARTERBELT	https://image.tmdb.org/t/p/w185/iCKyoA65JrbYytIC4esGQI27EyM.jpg	N	1	2025
+s	New Saga	https://image.tmdb.org/t/p/w185/7WAVcPVqdLK9whw75A7z6qeiuCg.jpg	N	1	2025
+s	News Anchor	https://image.tmdb.org/t/p/w185/rlV1A5Up6ADVF28s4fCdAU8EAXZ.jpg	N	1	
+s	Newtopia	https://image.tmdb.org/t/p/w185/58nXDbMVYpsNQ1POP5ZxbSMaqFb.jpg	N	1	2025
+s	NeXt	https://image.tmdb.org/t/p/w185/u9bJd2cx2I3xfJqHKVVSAOCmdyL.jpg	N	0	
+s	Next Door Witch J		N	1	
+s	Next in Fashion	https://image.tmdb.org/t/p/w185/r571zPr9McSe4UNhh7WKigt2Hys.jpg	N	1	
+s	Neymar: O Caos Perfeito	https://image.tmdb.org/t/p/w185/aMKNSwbkuCE3VoT3BfwVjQgrdmX.jpg	N	1	
+s	Nian Wushuang	https://image.tmdb.org/t/p/w185/y9eA76Ne0eKrbfUdEJYUNjBNh9C.jpg	N	1	
+s	Nichijou - My Ordinary Life	https://image.tmdb.org/t/p/w185/42zu4mUYfwxHMRypTRM0pwZyaM5.jpg	N	1	
+s	Nicky, Ricky, Dicky e Dawn	https://image.tmdb.org/t/p/w185/nBkA2uXAaySBmlrinn5KroFZn94.jpg	N	1	
+s	NieR:Automata Ver1.1a	https://image.tmdb.org/t/p/w185/tTldK0S5b6ICerha6oK0TF7p1gY.jpg	N	1	2023
+s	Night Head 2041	https://image.tmdb.org/t/p/w185/mJ7t9wyD43H32E9Sv22mMrVmkLo.jpg	N	1	2041
+s	Night Stalker: Tortura e Terror	https://image.tmdb.org/t/p/w185/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg	N	1	
+s	Night Tales	https://image.tmdb.org/t/p/w185/2ah8irNR08fONfeQkMlvnc3143w.jpg	N	1	2026
+s	Night Warriors: Darkstalkers Revenge	https://image.tmdb.org/t/p/w185/33fW2eJKFwf9mKHeuA9Agtw2Dzl.jpg	N	1	
+s	Nightflyers	https://image.tmdb.org/t/p/w185/yiOc9hkVAkjmSmtGPg5lzyO7IEG.jpg	N	1	
+s	Nightsleeper	https://image.tmdb.org/t/p/w185/twMzmcKkJpftjhYyrPXETddN08R.jpg	N	1	2024
+s	Nijiyon Animation	https://image.tmdb.org/t/p/w185/eXd1W47yx3u7ZcFQ8rhwjp9omJo.jpg	N	1	
+s	Nijuu Mensou No Musume	https://image.tmdb.org/t/p/w185/bXj4uYkQAFoXu6smVP1uOwdB2FG.jpg	N	1	
+s	Nikita	https://image.tmdb.org/t/p/w185/762vNuJRCKv4Dw27cSza77YTvJz.jpg	N	1	2010
+s	Niko e a Espada da Luz	https://image.tmdb.org/t/p/w185/AsiXFOliQUKM6bOO4FfkGDAffko.jpg	N	1	2017
+s	Nilba e os Desastronautas	https://image.tmdb.org/t/p/w185/5Lu66hhUxE19uaoFw0BzwuOTjl7.jpg	N	1	
+s	Nina	https://image.tmdb.org/t/p/w185/qoYkQRQgEaIPbLlRrf052z51BXI.jpg	N	1	
+s	Nina e os Guardiões	https://image.tmdb.org/t/p/w185/51CtR5ATrrObPvci46S2GBTzadS.jpg	N	1	
+s	Nina the Starry Bride	https://image.tmdb.org/t/p/w185/dCO0ihJjo7y7ptzbdHuJ3UEA8MI.jpg	N	1	
+s	Ningen Fushin- Adventurers Who Don't Believe in Humanity Will Save the World	https://image.tmdb.org/t/p/w185/3d8C2DEEBe70SIVZZWw1Q08oPvN.jpg	N	1	
+s	Ninguém Além de Você	https://image.tmdb.org/t/p/w185/lYbvtqKROye1nfrLvaya9WbjBaV.jpg	N	1	
+s	Ninguém Como Tu	https://image.tmdb.org/t/p/w185/6zKE77wOMei1YHiHxecDZSAHqUV.jpg	N	1	
+s	Ninguém Mandou	https://image.tmdb.org/t/p/w185/5RRvKrrYqN61kxouHIDJ9ZnNaGL.jpg	N	1	
+s	Ninguém Mandou Se Meter com a Gente	https://image.tmdb.org/t/p/w185/sNYDiNERVltV82PIkwZvODdS6AL.jpg	N	1	
+s	Ninguém nos Viu Partir	https://image.tmdb.org/t/p/w185/g1ljMIM00fSIxKCgwUosL0Gr2mB.jpg	N	1	2025
+s	Ninguém Pode Ouvir Seu Grito	https://image.tmdb.org/t/p/w185/uJcdP5S3ToQXoVnDZfpLtpK4DYV.jpg	N	1	
+s	Ninguém Pode Saber	https://image.tmdb.org/t/p/w185/s1meF0XgKY2REZ5wMNZp7bJhVBi.jpg	N	1	
+s	Ninguém Quer	https://image.tmdb.org/t/p/w185/wR8mqbDjS708HBq6H8StTF5Wvjo.jpg	N	1	2024
+s	Ninguém Tá Olhando	https://image.tmdb.org/t/p/w185/156RBfnvdtz9Nszr1DAx6kfB3o3.jpg	N	1	
+s	Ninguém Vai Sentir Nossa Falta	https://image.tmdb.org/t/p/w185/nBOfmrGBQucUT0kzWJowLT3CpeR.jpg	N	1	
+s	Ninin ga Shinobuden	https://image.tmdb.org/t/p/w185/9cYziUSyImP1C6oYuNF3yrFQSMM.jpg	N	1	
+s	Ninja Collection	https://image.tmdb.org/t/p/w185/6J5dDvCdWwFgGrjUpl8ZD9g9rPO.jpg	N	1	
+s	Ninja Kamui	https://image.tmdb.org/t/p/w185/A7mYSloFonDcQtHTqyLqEg9rIkh.jpg	N	1	2024
+s	Ninja Slayer From Animation	https://image.tmdb.org/t/p/w185/pJb3XGAl7XZSz8Dv9D14rNWPdja.jpg	N	1	
+s	Ninja vs. Gokudo	https://image.tmdb.org/t/p/w185/37eik5Xi5xMjAzfkDaTO3Nc9nIT.jpg	N	1	2025
+s	Ninjago Legends: Monstrosity	https://image.tmdb.org/t/p/w185/eGD6OcnxvGs0vG8XxWnAUWy7AWu.jpg	N	1	2025
+s	Ninjago: Ascensão dos Dragões	https://image.tmdb.org/t/p/w185/qy0yQAmbU2hHItfpah4Hsejn64L.jpg	N	1	2023
+s	Ninjago: Mestres do Spinjitzu	https://image.tmdb.org/t/p/w185/rkkUST4EziDyW3KOdwmVRnWJpS9.jpg	N	1	2012
+s	Nip Tuck	https://image.tmdb.org/t/p/w185/xdbW8xCAxzEhNmhF1XsfG7FDfvI.jpg	N	1	
+s	NIPPON SANGOKU: A Guerra das Três Nações	https://image.tmdb.org/t/p/w185/hjihUw4UPndUxklecJxz1qCbcjT.jpg	N	0	2026
+s	Nisekoi	https://image.tmdb.org/t/p/w185/11wlRUHmAClOWPclwKiEVK8u0zj.jpg	N	1	
+s	Nivis: Amigos de Outro Mundo	https://image.tmdb.org/t/p/w185/xONbaB0oGDj4JMXGk9baK3JXYmm.jpg	N	1	
+s	No - Nó - Dugum		N	1	
+s	No 1 Sentai Gozyuger	https://image.tmdb.org/t/p/w185/hw0EYA0lS6DRYjMq24xdluFIZsu.jpg	N	1	
+s	No Ano Que Vem	https://image.tmdb.org/t/p/w185/fiU3vVF6Xcsp9thXy9eCHOhtACB.jpg	N	1	2024
+s	No Caminho	https://image.tmdb.org/t/p/w185/iC4SReLwwAiWOAbQghjRjl5UYbQ.jpg	N	1	2024
+s	No Caminho com Irina Rimes		N	1	2022
+s	No Caminho da Vida - Hayat Yolunda		N	1	
+s	No Corre Partiu Entrega	https://image.tmdb.org/t/p/w185/jyOOpL7zaaFrbfpXspbbozLRTKv.jpg	N	1	
+s	No Escuro	https://image.tmdb.org/t/p/w185/xVIs6auRJ1BzzVTgW6bl4FhvsmQ.jpg	N	1	2019
+s	No Fogo Com Bronze	https://image.tmdb.org/t/p/w185/r6I7rsxdl9v9tAc8mUiRtD2E6XR.jpg	N	1	2026
+s	No Game, No Life	https://image.tmdb.org/t/p/w185/qpKGtHATF326zuC1jh7WCrY7u5g.jpg	N	1	
+s	No Limite	https://image.tmdb.org/t/p/w185/q2lspE4EAU77GQh0Zni1GmW60jc.jpg	N	1	
+s	No Limite da Lei	https://image.tmdb.org/t/p/w185/1kckJJpPP1MoWAQCoody4Rdjy3J.jpg	N	1	2026
+s	No Longer Allowed in Another World	https://image.tmdb.org/t/p/w185/pSmAmhQuvi1H4sPCY2krxpwP9Qs.jpg	N	1	
+s	No Man's Land		N	1	
+s	No Mans Land	https://image.tmdb.org/t/p/w185/jdf3GaBuyPBWnC84HtcJlyBawWb.jpg	N	1	
+s	No Mundo da Luna	https://image.tmdb.org/t/p/w185/mBMjRgyRvqT5DNeqU5fUaKJE5BT.jpg	N	1	
+s	No Mundo, Novamente	https://image.tmdb.org/t/p/w185/vpCDvEZRMdKOtoj5IvG10onN9Si.jpg	N	1	
+s	No Olho da Tempestade	https://image.tmdb.org/t/p/w185/ivmNixhlBKXG8BukpVIMkhjAgbo.jpg	N	1	2024
+s	No Olho da Tempestade: Caçadores de Tornados	https://image.tmdb.org/t/p/w185/tDVa5Rp2gzYeV3OsiIF3U9718tX.jpg	N	1	2026
+s	No Rancho Fundo	https://image.tmdb.org/t/p/w185/eONkvEahSQJan1HTzWJKjvaMe29.jpg	N	1	2024
+s	No Ritmo	https://image.tmdb.org/t/p/w185/zVAGEwEaxg7t8rxZVyE8lj1Ezli.jpg	N	1	
+s	No Secrets		N	1	2019
+s	No Xadrez	https://image.tmdb.org/t/p/w185/lUS4bVNj4Mqp3kdSgKYYepoMyBT.jpg	N	1	
+s	No.1 Sentai Gozyuge		N	1	2025
+s	No.6	https://image.tmdb.org/t/p/w185/fQl45oYuu0N4gkdW4fbstqqOozh.jpg	N	1	
+s	Noble My Love	https://image.tmdb.org/t/p/w185/lV39ysihO5sjcV4BezOzCJQYvDK.jpg	N	1	
+s	Noble Reincarnation Born Blessed So I ll Obtain Ultimate Power	https://image.tmdb.org/t/p/w185/ggxUYlw7a3eVegnXDv8aCDiLccJ.jpg	N	0	
+s	Noblesse	https://image.tmdb.org/t/p/w185/czcrMXV7oCwg0gRfTAHcphmSnVl.jpg	N	1	
+s	Nobody Knows	https://image.tmdb.org/t/p/w185/j2O4YU4c1VLARgE7y4ZLQz5tDWL.jpg	N	1	
+s	Nobunaga Teacher's Young Bride	https://image.tmdb.org/t/p/w185/byIhpjSgkstYINYRd1D7cPkYS08.jpg	N	1	
+s	Nobunaga Teachers Young Bride	https://image.tmdb.org/t/p/w185/byIhpjSgkstYINYRd1D7cPkYS08.jpg	N	0	
+s	Nobunagun	https://image.tmdb.org/t/p/w185/vwmrxTZ7pZcRk40ca5Ixyy77H4g.jpg	N	1	
+s	Nodame Cantabile	https://image.tmdb.org/t/p/w185/7KE73lnzBFV1kdpAYaI9Ok8Bkpf.jpg	N	1	
+s	Noein - Mou Hitori no Kimi e	https://image.tmdb.org/t/p/w185/mkx2XM8waeJUA8yibCOArYbAZkS.jpg	N	1	
+s	Nogizaka Haruka No Himitsu	https://image.tmdb.org/t/p/w185/5BXqZlYfpPn8qwalKyDzJlkPlwA.jpg	N	1	
+s	Nogizaka Haruka No Himitsu S2		N	1	
+s	Nois na Firma	https://image.tmdb.org/t/p/w185/ygRMl9xADUouLsUq3RJcnsxxmLt.jpg	N	1	
+s	Noite Adentro	https://image.tmdb.org/t/p/w185/cLeWHF5cZhq7yCmdfJA3fN25kto.jpg	N	1	
+s	Noite de Paz	https://image.tmdb.org/t/p/w185/63jmXeLPB59PdlB9TFm1b3n0t7g.jpg	N	1	
+s	Noite de Verão	https://image.tmdb.org/t/p/w185/qYTANIUHRqnoBUPnVqJiKOCwCsj.jpg	N	1	
+s	Noite na Terra em Cores	https://image.tmdb.org/t/p/w185/zabRFOr7LHzZdDKEdKDK3NooYD4.jpg	N	1	
+s	Noites de Corrida em Bowman Gray	https://image.tmdb.org/t/p/w185/4pqj9zRq7T1DX5gaGDVpQFqKwFu.jpg	N	1	
+s	Noiva por Vingança	https://image.tmdb.org/t/p/w185/6SgRSLPs8hE2mqGuEJ6I0f6fbo0.jpg	N	1	
+s	Noivado Real	https://image.tmdb.org/t/p/w185/v8Giwuf0l0XKoD29kWb9RSxiYku.jpg	N	1	2026
+s	Noivas em Fuga - Kaçak Gelinler		N	1	
+s	Nomade 7	https://image.tmdb.org/t/p/w185/z5m7he2YII5OEcTZUyJbkw8AuDG.jpg	N	1	
+s	Non Non Biyori	https://image.tmdb.org/t/p/w185/7cb1BlkfnpZjhXX00eC6Exkl3Iq.jpg	N	1	
+s	NooBees	https://image.tmdb.org/t/p/w185/wN9jKi659AGladvLjPiwNfEoiuR.jpg	N	1	
+s	Noona O Amor Nao Tem Idade	https://image.tmdb.org/t/p/w185/fxaWl22nDuJLdODVqJEpzBLMofL.jpg	N	1	2025
+s	Noragami	https://image.tmdb.org/t/p/w185/8yGBg40I36c98OeKMMjkJkCThkf.jpg	N	1	
+s	Normal	https://image.tmdb.org/t/p/w185/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg	N	1	
+s	Normal People	https://image.tmdb.org/t/p/w185/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg	N	1	
+s	Norn9: Norn+Nonet		N	1	
+s	Norte Sul - Kuzey Guney	https://image.tmdb.org/t/p/w185/yd6Gtg8GntTsOqPf27gGIkS9vIe.jpg	N	1	
+s	Noruega: O Retorno Que Promete	https://image.tmdb.org/t/p/w185/kZgzZsVgNruGRWKzTbAIfvvrvHJ.jpg	N	1	2026
+s	Nos Bons e nos maus Dias	https://image.tmdb.org/t/p/w185/aHtjEtScbI11hDjT7dXUSgRpA5m.jpg	N	1	
+s	Nos Campos Do Holocausto	https://image.tmdb.org/t/p/w185/9TPTUsqatnnBbovIMe1NytNl9qK.jpg	N	1	
+s	Nos Seus Sonhos	https://image.tmdb.org/t/p/w185/691Ibc6pFJh78BkLMESQlID9GKq.jpg	N	1	2023
+s	Nos Tempos do Imperador	https://image.tmdb.org/t/p/w185/5YW1k4mFB17STW4jy9mLGwHe53m.jpg	N	1	2021
+s	NOS4A2	https://image.tmdb.org/t/p/w185/gnosVTTRTCqooJuipwU6C0bgOGf.jpg	N	0	
+s	Nossa Bandeira é a Morte	https://image.tmdb.org/t/p/w185/2EvT7ljGJIfMKverKSaVsd1z8P7.jpg	N	1	
+s	Nossa Cidade	https://image.tmdb.org/t/p/w185/bQyiM14HByztNVeSXnuo5rWxdlv.jpg	N	1	2025
+s	Nossa Cidade - Kasaba	https://image.tmdb.org/t/p/w185/bQyiM14HByztNVeSXnuo5rWxdlv.jpg	N	1	
+s	Nossa Geração	https://image.tmdb.org/t/p/w185/9DLacDAfI7v7OKCl4UmVZdmihwa.jpg	N	1	2025
+s	Nossa Historia - Bizim Hikaye	https://image.tmdb.org/t/p/w185/cwInyjWflfIk8VsWVrKMuFnwWzX.jpg	N	1	
+s	Nosso Destino	https://image.tmdb.org/t/p/w185/5L4GaXs0WYGmMGWeOynjN9hqBXP.jpg	N	1	2023
+s	Nosso Eterno Verão	https://image.tmdb.org/t/p/w185/8w44hUnFZIuK6plchcGzcW2mPU4.jpg	N	1	
+s	Nosso Hakone Ekiden	https://image.tmdb.org/t/p/w185/1cA5ysVK1C4W5KRtxxNkW2zTBqF.jpg	N	1	
+s	Nosso Intérprete	https://image.tmdb.org/t/p/w185/ai442KIXIXOeDqWQisLYFNtycEx.jpg	N	1	
+s	Nosso Jeito de Ser	https://image.tmdb.org/t/p/w185/i78zP1uYFiNXs9szVApcnOnKZar.jpg	N	1	
+s	Nosso Planeta	https://image.tmdb.org/t/p/w185/eqfdX4xNY7NANbn11APM7dZvJdD.jpg	N	1	2019
+s	Nosso Primeiro Amor	https://image.tmdb.org/t/p/w185/zcXrijPMr6XqAv5Aj0vPmtNK2SU.jpg	N	2	
+s	Nosso Segredo	https://image.tmdb.org/t/p/w185/myk4I55Tzrgnw7a8i0NnBiHaT0w.jpg	N	2	2005
+s	Nosso segredo - İkimizin Sırrı		N	2	
+s	Nosso Universo	https://image.tmdb.org/t/p/w185/eOTMp8oqnQEzOyZimCjun4UFVVU.jpg	N	2	
+s	Nossos Dias Deslumbrantes	https://image.tmdb.org/t/p/w185/dF8qHtAcd1BAg55aNxA8onvo5al.jpg	N	2	2026
+s	Nossos Dias Dourados	https://image.tmdb.org/t/p/w185/nXsXw3LxleKW4TVKg5FoBoHBzKG.jpg	N	2	
+s	Nossos dias Felizes	https://image.tmdb.org/t/p/w185/ty3yIVXlgHHZ5WZ8IaS3GdVgT6Z.jpg	N	2	2026
+s	Nossos Oceanos	https://image.tmdb.org/t/p/w185/u9XGxJld5xzObHhpVqdQaBMazcw.jpg	N	2	
+s	Nossos Rastros no Vaticano - Vatikandaki Izlerimiz		N	2	
+s	Nostradamus: Fim dos Dias	https://image.tmdb.org/t/p/w185/xGzc0ThqzCsmJMjFuHmm0v35V6v.jpg	N	2	
+s	Not Others	https://image.tmdb.org/t/p/w185/xwrFYGCUqY8oemCBu6AC1EHfLU7.jpg	N	2	
+s	Not Yours	https://image.tmdb.org/t/p/w185/cdK7XpMD8DoUe6TyiimzYXcisUQ.jpg	N	2	
+s	Notas da Última Fila	https://image.tmdb.org/t/p/w185/4dKOAftNf61gv7VOYuoiL1TydVG.jpg	N	2	2026
+s	Notre-Dame: Catedral em Chamas	https://image.tmdb.org/t/p/w185/nM1qbs9vJRAL0PNT5J8s6tlqywF.jpg	N	2	
+s	Noturno	https://image.tmdb.org/t/p/w185/lVoPRl5RXH2U7XJUQJnl3z0au89.jpg	N	2	2026
+s	Noturnos	https://image.tmdb.org/t/p/w185/mKXHxR18x8H9xMYPvEyHR2toALg.jpg	N	2	
+s	NOUR	https://image.tmdb.org/t/p/w185/k732mcBbYTpqg3aqVlGboSLKZZN.jpg	N	0	2026
+s	Nourin	https://image.tmdb.org/t/p/w185/yWwv1GqtxYk6FWUeEEmFyVrCRXr.jpg	N	2	
+s	Nova Cena	https://image.tmdb.org/t/p/w185/g9EDXeWKkd7swKfAGC1wFSs87On.jpg	N	2	
+s	Nova York Contra a Máfia	https://image.tmdb.org/t/p/w185/5vDGvg369Ti63TnYzjfsaryieSm.jpg	N	2	
+s	Nova York Contra John Gotti	https://image.tmdb.org/t/p/w185/5YzSLpq7UMyimeO4HX6pdFgcHoI.jpg	N	2	
+s	Nova York Contra o Crime	https://image.tmdb.org/t/p/w185/mvDqyTpenahxM7ITQfYLX3JIDoM.jpg	N	2	1993
+s	Nova York à Venda		N	2	2025
+s	Novamente Apaixonados	https://image.tmdb.org/t/p/w185/8yQ5dLh5a74xtfeQhfe2wtK6wic.jpg	N	2	
+s	Nove Corpos em um Necrotério Mexicano	https://image.tmdb.org/t/p/w185/iw8dFUkfWypFzvOe2UfCnB0IzGD.jpg	N	2	2025
+s	Nove Desconhecidos	https://image.tmdb.org/t/p/w185/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg	N	2	2021
+s	Nove Peças	https://image.tmdb.org/t/p/w185/jKSoFgdScObjsZ7l6z8TrSl2o4r.jpg	N	2	2025
+s	Nove às Seis	https://image.tmdb.org/t/p/w185/wRKzSp3u0SWqs4dihRttb8rJ1FW.jpg	N	2	2026
+s	Novela	https://image.tmdb.org/t/p/w185/msMIkS6HPRWWXXHLaTa8nQLbnz6.jpg	N	2	2023
+s	Novo Mundo	https://image.tmdb.org/t/p/w185/wO4EyZcemibJci2CEKnMGxIPFUY.jpg	N	2	2017
+s	Novo Rico, Novo Pobre	https://image.tmdb.org/t/p/w185/4JVS2313zA630RS4U6oDjkD774V.jpg	N	2	
+s	Now and Then: O Segredo que Nos Une	https://image.tmdb.org/t/p/w185/7V3fdWHUy7rYFPp1DbgxNkQfpSI.jpg	N	2	
+s	Now Apocalypse	https://image.tmdb.org/t/p/w185/iBM19O3kAVER4FvVYRCdroucew6.jpg	N	2	
+s	Nua e Crua	https://image.tmdb.org/t/p/w185/zFiPZ2RgkPYRA7NwfPdbO12Vuah.jpg	N	2	
+s	Nua e Crua - Ciplak	https://image.tmdb.org/t/p/w185/zFiPZ2RgkPYRA7NwfPdbO12Vuah.jpg	N	2	
+s	Nua na Rede: A Verdade Sobre Rose Leonel	https://image.tmdb.org/t/p/w185/A7M0DlwvAFHr15ftrJV1kzwywCD.jpg	N	2	
+s	Null & Peta		N	2	
+s	Numero 309	https://image.tmdb.org/t/p/w185/jYOcAeNQgSj7gff73Lmc2Pdd1QU.jpg	N	2	
+s	Nunca	https://image.tmdb.org/t/p/w185/3aWbTDZnfjuCE26epqd8zUr1AVM.jpg	N	2	
+s	Nunca Diga Jamais com Jeff Jenkins	https://image.tmdb.org/t/p/w185/zfTpGPgs0iJcTLvWGayOfsA1aKU.jpg	N	2	
+s	Nunca o Deixei Partir Investigando um Assassinato	https://image.tmdb.org/t/p/w185/4OZjObXOI1QJCdn2z2hX8WZtXYR.jpg	N	2	
+s	Nurarihyon no Mago S2		N	2	
+s	Nurse Jackie	https://image.tmdb.org/t/p/w185/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg	N	2	2009
+s	Nurses		N	2	
+s	Nurses: Plantão Enfermagem	https://image.tmdb.org/t/p/w185/iIhogvWwktaRCYt6CFCtJEsgqxe.jpg	N	2	2020
+s	Nutri Ventures - Em Busca dos 7 Reinos	https://image.tmdb.org/t/p/w185/14NQj4xCLiWMRZkUHYWCyy55v7S.jpg	N	2	2012
+s	NY Ink	https://image.tmdb.org/t/p/w185/3llJwxnxZBUPXg8CmivhrbEYTsu.jpg	N	0	
+s	Nyaight of the Living Cat	https://image.tmdb.org/t/p/w185/xLWJiLrdEU8r1yJhTV8ISULxVub.jpg	N	2	
+s	Nyanko Days	https://image.tmdb.org/t/p/w185/by86nWs4qMba3wefDWFL45IKAMe.jpg	N	2	
+s	Não chore Istambul - Sen Ağlama İstanbul		N	2	
+s	Não Consigo Te Alcançar	https://image.tmdb.org/t/p/w185/bJqIt0V7AROtQNUgCstKcjfssde.jpg	N	2	
+s	Não Conte a Ninguém	https://image.tmdb.org/t/p/w185/5a2gg35KSiesqcJwu3H8HZVpD16.jpg	N	2	
+s	Não Diga Nada	https://image.tmdb.org/t/p/w185/x5KXbN1f0YpG2Hra1ghlMBe6Zxq.jpg	N	2	2024
+s	Não Estou Morta!	https://image.tmdb.org/t/p/w185/dygNu1ipn2EcHD9h9vhdog8z0gr.jpg	N	2	2023
+s	Não Fale com Estranhos	https://image.tmdb.org/t/p/w185/60ZucrnG1YkcxAKnIHQVbB6z1WY.jpg	N	2	
+s	Não Foi Minha Culpa: Brasil	https://image.tmdb.org/t/p/w185/z5cE0WI9VQSvGDdW19AvIE1iwc6.jpg	N	2	2022
+s	Não Foi Minha Culpa: México	https://image.tmdb.org/t/p/w185/pAduljm45lOktb80fItRx1wuRbu.jpg	N	2	
+s	Não Me Abandone Jamais	https://image.tmdb.org/t/p/w185/lHmr8i8ELpvovAWUjM8O7WTPw1N.jpg	N	2	
+s	Não nos Calaremos	https://image.tmdb.org/t/p/w185/prFJX3WO5SRJRA3qE7fHn271D14.jpg	N	2	2024
+s	Não Provoque	https://image.tmdb.org/t/p/w185/eLmQL6gWgWnhgdv0CxHaVQcnYOX.jpg	N	2	
+s	Não se Apaixone - Kaderimin Yazıldığı Gün		N	2	
+s	Não solte a minha Mão - Elimi Bırakma		N	2	
+s	Não Sou um Robô	https://image.tmdb.org/t/p/w185/wMmWrj4K3CgJfniMBNdkY0IKSLm.jpg	N	2	
+s	Não Tem Dinheiro que Pague	https://image.tmdb.org/t/p/w185/6x2Jn045qsaevVtUuCKBjrDBwD3.jpg	N	2	2026
+s	Não Tenho Medo	https://image.tmdb.org/t/p/w185/cXdLcQJBgzGGL1qjUM2ZyqnMTCo.jpg	N	2	2026
+s	Não Volte para Casa	https://image.tmdb.org/t/p/w185/pv8tmZo5ahVAfUfn365JWtr0MNU.jpg	N	2	2024
+s	Não vou segurar sua mão - Vermem Seni Ellere		N	2	
+s	Não é uma Caixa	https://image.tmdb.org/t/p/w185/vsxrLoCIcxVlvQtDiyWW9u493Lt.jpg	N	2	2025
+s	Nêmesis	https://image.tmdb.org/t/p/w185/c9IMELhK0H8axXg6zF16ZxosR0D.jpg	N	2	2026
+s	Nível Secreto	https://image.tmdb.org/t/p/w185/kqFWimBW9CGNx0XuTx8NkYHSmGG.jpg	N	2	2024
+s	Nós Somos a Onda	https://image.tmdb.org/t/p/w185/oEiDzAiGAmShP4SadW9S5mJTBPB.jpg	N	2	2019
+s	Nós Éramos Reis	https://image.tmdb.org/t/p/w185/nppyk1XyfKsKzpWLuqIh1HDzUTK.jpg	N	2	
+s	Nós, Os Filhos da Estação Zoo	https://image.tmdb.org/t/p/w185/tXulRafHUB33uN90oMcPijXcKVF.jpg	N	2	

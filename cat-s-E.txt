@@ -1,0 +1,371 @@
+s	E Agora	https://image.tmdb.org/t/p/w185/qDIewnQCQyn9qfxyJ3oXkFBe9SJ.jpg	E	0	2022
+s	E Agora - Bizden Olur Mu	https://image.tmdb.org/t/p/w185/kyRKKbOBiowrTft298bYFMhk8NG.jpg	E	0	
+s	E Não Sobrou Nenhum		E	0	
+s	e o Bebê!	https://image.tmdb.org/t/p/w185/hXNAxH2zIbvsTt3xhX5gqCnDdtZ.jpg	E	2	
+s	E Se voce Amar Demais - Ya Çok Seversen		E	0	
+s	E.T. - Edu e Tatá	https://image.tmdb.org/t/p/w185/bUtCxtYPaSm7LdbrBA3Zk8CqVt9.jpg	E	0	2026
+s	East New York: Uma Nova Lei	https://image.tmdb.org/t/p/w185/2XsVs01utW2kW2aOC4Rk8SwJLS4.jpg	E	0	2022
+s	Easy	https://image.tmdb.org/t/p/w185/uh0pHb6JV0m6Vjmz1tGhohr9B7y.jpg	E	0	
+s	Easygoing Territory Defense by the Optimistic Lord	https://image.tmdb.org/t/p/w185/27sQp8T5zwGICIKmxOn6XkK5UtD.jpg	E	0	
+s	Echo 3	https://image.tmdb.org/t/p/w185/qaNu2gdgmeXcVfHFib4y2SlrgiH.jpg	E	0	2022
+s	Echoes	https://image.tmdb.org/t/p/w185/hz8YGIZETHJhXYWGaHsFPVwU4YU.jpg	E	0	
+s	Echoes of a Thousand Moons	https://image.tmdb.org/t/p/w185/91cU2SqTocP38tFOEwqYShqLE2h.jpg	E	0	2026
+s	Eco	https://image.tmdb.org/t/p/w185/sxjbIAIPKB8sPQ9s1yBPsANf8tj.jpg	E	0	2024
+s	Eco de Uma Carta	https://image.tmdb.org/t/p/w185/4VHuhES0nWFGrJwrkZtRBhC8TUQ.jpg	E	0	
+s	Eco Mao Invisivel - Yanki Gorunmez El		E	0	
+s	Eco Segundo Ato - Ecos Ato II - Yanki Ikinci Perde		E	0	
+s	Economia Doméstica	https://image.tmdb.org/t/p/w185/19q2YkukG4keapdVqMIFp864PXm.jpg	E	0	
+s	Ecos de um Pesadelo	https://image.tmdb.org/t/p/w185/lUgevJ1zBHUW93WDYop3Y7kUS81.jpg	E	0	2024
+s	Ed Kemper: A Mente de um Monstro	https://image.tmdb.org/t/p/w185/kC4qb2PtRwfoDAeFvidJiZxhfXr.jpg	E	0	2021
+s	Ed Sheeran: A Soma de Tudo	https://image.tmdb.org/t/p/w185/xKZadYf38muksxUUHzcOcTLjA6C.jpg	E	0	
+s	Ed Stafford Contra Todos	https://image.tmdb.org/t/p/w185/1THS7SxqTo7FLQW1AhsWX7zYBWP.jpg	E	0	
+s	Ed Stafford Rituais Extremos	https://image.tmdb.org/t/p/w185/sX7fkfov4Yt9cZ2S5jVRXZRJM4X.jpg	E	0	
+s	Ed Stafford Rumo ao Desconhecido	https://image.tmdb.org/t/p/w185/1L7okF1oRVTsz7SfLxM5ZRsBtV.jpg	E	0	
+s	Ed Stafford: O Sobrevivente	https://image.tmdb.org/t/p/w185/f2RD52rBSA0EH0P8Bcm4VBImlgr.jpg	E	0	2014
+s	Ed Stafford: Vida de Cigano	https://image.tmdb.org/t/p/w185/isNtH4vyDdctJx1tkOTExS3Q4YU.jpg	E	0	
+s	Eden	https://image.tmdb.org/t/p/w185/A9cIvxQtSVFEYgxaeaWiNJu2KyS.jpg	E	0	
+s	Eden of the East	https://image.tmdb.org/t/p/w185/wneeAP6qIricJoFalw8yT36qje3.jpg	E	0	
+s	EDENS ZERO	https://image.tmdb.org/t/p/w185/2sJPpcEd83mILobIlDG1Jexu9bj.jpg	E	0	2021
+s	Edição de Amanhã	https://image.tmdb.org/t/p/w185/jpEki2ZvnL3y5SBPyRIZIYavyEJ.jpg	E	0	
+s	Educando Através da Música	https://image.tmdb.org/t/p/w185/c8J6StJ4V8wpa9vqocp2sbK8qYu.jpg	E	0	
+s	EF - A Tale of Memories	https://image.tmdb.org/t/p/w185/cx5A0on1ZXhdnJmOO08KcbXzKQj.jpg	E	0	
+s	Efeitos Colaterais	https://image.tmdb.org/t/p/w185/kNRixn2I02msqH7x0nmNwMg6pez.jpg	E	0	2025
+s	Ego	https://image.tmdb.org/t/p/w185/n5cxPbMOTbfVAKHwTG6uuXNPW0.jpg	E	0	
+s	Ei Arnold!	https://image.tmdb.org/t/p/w185/5tFOLWsyZl9jRHauXZ6tBwvwd8C.jpg	E	0	1996
+s	Eikyuu Shounen: Eternal Boys	https://image.tmdb.org/t/p/w185/fFYOFJEacvGTrAPH34QqxOHHYi8.jpg	E	0	
+s	Einstein	https://image.tmdb.org/t/p/w185/f9ynvnKq1LACJaaUgT26VCmOtOu.jpg	E	0	2017
+s	Eizouken ni wa Te wo Dasu na	https://image.tmdb.org/t/p/w185/bNmSrJlvNbJ1YryUX7cenCz2LQT.jpg	E	0	
+s	El Chapo	https://image.tmdb.org/t/p/w185/4yCyZ03Zc0LrJnl27q6vlhKc9iy.jpg	E	0	2017
+s	El Chema	https://image.tmdb.org/t/p/w185/wuA7gcwhDMbZ4Y1lscXRrgmaJIi.jpg	E	0	
+s	El Cid	https://image.tmdb.org/t/p/w185/qgKB7PgoAIUXNAs8xr4OjThgp4C.jpg	E	0	
+s	El final del paraíso	https://image.tmdb.org/t/p/w185/1B2upXyWC74tRmg6UEtuvIm08rQ.jpg	E	0	
+s	El Hazard: The Wanderers		E	0	1995
+s	El Marginal – O Cara de Fora		E	0	
+s	El Presidente	https://image.tmdb.org/t/p/w185/vvfAMMnzcg1bj6nyvJgahw7RQQI.jpg	E	0	
+s	El Turco	https://image.tmdb.org/t/p/w185/xXc32nIY6IEEqhyZG20Z1mka0qc.jpg	E	0	2025
+s	Ela Caminha Sozinha	https://image.tmdb.org/t/p/w185/dTTyl7mWOTv7eGTNF5AtwKukkEQ.jpg	E	0	
+s	Ela Era Bonita	https://image.tmdb.org/t/p/w185/xNomZyaKXFcnA182FuYQwXCz3cm.jpg	E	0	2015
+s	Ela Quer Tudo	https://image.tmdb.org/t/p/w185/fcbZ94T3eySDCMAlVfe3s69LiDJ.jpg	E	0	
+s	Elas No Singular	https://image.tmdb.org/t/p/w185/yrQJiCuT4TQBRSmTBkb8CkWH5cQ.jpg	E	0	
+s	Elas por Elas	https://image.tmdb.org/t/p/w185/hCSH5KvSqShWXhFiXr88wtJXwlO.jpg	E	0	1982
+s	elDLIVE	https://image.tmdb.org/t/p/w185/jUIlqhaCfrvsz6gzAFgFOattK0k.jpg	E	2	
+s	Ele Não	https://image.tmdb.org/t/p/w185/cjKuxobrz7odRbaNDYbGBqdtn6t.jpg	E	0	
+s	Electric Bloom: A Melhor Banda do Mundo	https://image.tmdb.org/t/p/w185/bvOy3FLmRw8zH1XN5qM81Kqnbet.jpg	E	0	2025
+s	Elegant Yokai Apartment Life	https://image.tmdb.org/t/p/w185/burzxb0f8wwDAL9nzPa4BMlX7Id.jpg	E	0	
+s	Eleita	https://image.tmdb.org/t/p/w185/hVBx0whRPfulm0NtOmGyQxVjyeB.jpg	E	0	
+s	Elementar		E	0	
+s	Elementary	https://image.tmdb.org/t/p/w185/ac3zAaACyzaRI9td1BMLYGPfP5G.jpg	E	0	
+s	Elementaríssimo	https://image.tmdb.org/t/p/w185/ac3zAaACyzaRI9td1BMLYGPfP5G.jpg	E	0	
+s	Elena de Avalor	https://image.tmdb.org/t/p/w185/iGEhtWMXUaqCTKPY00lvfRAHHmy.jpg	E	0	2016
+s	ELES	https://image.tmdb.org/t/p/w185/qo8fpes33rSCjaqbpo85lmFSqQj.jpg	E	0	2021
+s	Elf-san wa Yaserarenai.	https://image.tmdb.org/t/p/w185/jFTa8I2TBaJUVkXWCX04AGpA7zE.jpg	E	0	
+s	Elfen Lied	https://image.tmdb.org/t/p/w185/3UnmNPTDMOThd8Oi9L2pEXqfO0D.jpg	E	0	
+s	Elfos	https://image.tmdb.org/t/p/w185/hvg5F0t4zEI6mluMpt647nBAEep.jpg	E	0	2021
+s	Elite	https://image.tmdb.org/t/p/w185/sfC3hM33pCenEjnmuITvhaUKSXU.jpg	E	0	2018
+s	Elite Histórias Breves: Carla Samuel	https://image.tmdb.org/t/p/w185/fxxMTQT8V2nNnXKDCptoaJhJvow.jpg	E	0	
+s	Elite Histórias Breves: Omar Ander Alexis	https://image.tmdb.org/t/p/w185/5VJ1eOISlE3N59ZQjJ1EQ1FNjxI.jpg	E	0	
+s	Elite Histórias Breves: Phillipe Caye Felipe	https://image.tmdb.org/t/p/w185/e78XV5PL5pnN8ezgoUjPGnhXyGO.jpg	E	0	
+s	Elize Matsunaga: Era uma Vez um Crime	https://image.tmdb.org/t/p/w185/nTRqmcds3dn3Bbu5Sts07ouyF0k.jpg	E	0	
+s	Elkhorn	https://image.tmdb.org/t/p/w185/yzX3D3AiBD5Fv7dmAlMHZCs4K5P.jpg	E	0	2024
+s	Ella, a Menina das Estrelas	https://image.tmdb.org/t/p/w185/ts78UV7RyAKVsHxNnX597gbcGuM.jpg	E	0	2022
+s	Elle: Legalmente Loira	https://image.tmdb.org/t/p/w185/2yYFavbSBNwW0dNCbVKw57qSaQZ.jpg	E	0	2026
+s	Elza & Mané- Amor em Linhas Tortas	https://image.tmdb.org/t/p/w185/8yamsZDdaYV1FkBsFpOoig4soPX.jpg	E	0	
+s	Em Busca da Casa Perfeita: Comediantes Sem Filtro	https://image.tmdb.org/t/p/w185/lxv5kkdj4n2q3VJawZoH9PuBtOk.jpg	E	0	2020
+s	Em Busca das Luzes do Norte	https://image.tmdb.org/t/p/w185/2jt9jW9HtqEdN1rzkMPptUBjEP1.jpg	E	0	
+s	Em Busca de Atlântida	https://image.tmdb.org/t/p/w185/s3cL7qzmUTzMeFfwoqWfKNLjFrO.jpg	E	0	2021
+s	Em Busca de Jade	https://image.tmdb.org/t/p/w185/xLTXVtr6W9udicYjeaTheLMyROv.jpg	E	0	
+s	Em Busca de um Chefe	https://image.tmdb.org/t/p/w185/hrQGn6MyMYLEderEGs6TVtwH6Mk.jpg	E	0	2021
+s	Em Busca de uma Filha		E	0	2024
+s	Em Busca de Vingança	https://image.tmdb.org/t/p/w185/zVgQMMHkceHmiGXMh8M8HYK3KYc.jpg	E	0	2022
+s	Em Busca do Amor	https://image.tmdb.org/t/p/w185/qcAnXu9nUJgtnesr6M12xAduJOz.jpg	E	0	2026
+s	Em Busca do Unicórnio	https://image.tmdb.org/t/p/w185/xPPgXqkvCB0IyZJRu3cVYgSoKTZ.jpg	E	0	
+s	Em Casa com Tyson Fury	https://image.tmdb.org/t/p/w185/9MMDK85gpE9usy6QCCLGgTzgroW.jpg	E	0	
+s	Em Coma	https://image.tmdb.org/t/p/w185/sUF9Taw59kInBPnEk50l4N2lP1S.jpg	E	0	
+s	Em Defesa de Jacob	https://image.tmdb.org/t/p/w185/xu3eBwkqK3CGpepcbFQjuiqHRHV.jpg	E	0	
+s	Em Dezembro Chegavam as brisas	https://image.tmdb.org/t/p/w185/gA8RGGw1liKOKqyLIAZwazkMDZS.jpg	E	0	
+s	Em Família	https://image.tmdb.org/t/p/w185/wEGWdqZeJv2ixx78MvU2mPwYywj.jpg	E	0	
+s	Em Meio a Uma Nevasca de Amor	https://image.tmdb.org/t/p/w185/p1c9vXXfkQ3AIHU8IwwR2m3MBvB.jpg	E	0	
+s	Em Meio à Tempestade	https://image.tmdb.org/t/p/w185/gsHZ9kCUFCZTfriUSh4qNZLj2zg.jpg	E	0	2024
+s	Em Movimento	https://image.tmdb.org/t/p/w185/pHvCiSsiIKjFTs115HWjz5O54qQ.jpg	E	0	2023
+s	Em Má Companhia	https://image.tmdb.org/t/p/w185/k4NA0vNW3KfYM3mim4gIoejWSqe.jpg	E	0	
+s	Em Nome da Fé: Uma Traição Sagrada	https://image.tmdb.org/t/p/w185/4P92ZkiZfntiad8hO9Xd4L2XfvY.jpg	E	0	
+s	Em Nome de Deus	https://image.tmdb.org/t/p/w185/7xptYxbQsUQjNvRjViAaJmqnchy.jpg	E	0	
+s	Em Nome do Céu	https://image.tmdb.org/t/p/w185/g6BLTTiLSQBkJRGflwUyQOM5N9b.jpg	E	0	2022
+s	Em que lugar da Terra está Carmen Sandiego	https://image.tmdb.org/t/p/w185/fhTM59RBy1W6d5lGWHVpJ2BHsSy.jpg	E	0	
+s	Em Ritmo de Vinganca	https://image.tmdb.org/t/p/w185/zNmSazFWiGvM6CrxKkt9CHES2IS.jpg	E	0	2026
+s	Em Tempos Bons e Ruins - Ivi Gunde Kotu Gunde		E	0	
+s	Emagreci, e Agora?	https://image.tmdb.org/t/p/w185/3e7HmbKrsiggPPsPQIVITg8zNhx.jpg	E	0	2016
+s	Emanet		E	0	2020
+s	Emergencia 53	https://image.tmdb.org/t/p/w185/swUlmItWlhLrYRoxmT23vAqxODV.jpg	E	0	2026
+s	Emergencia Radioativa	https://image.tmdb.org/t/p/w185/h9xizalvWg38e7LVcREMu0X180N.jpg	E	0	2026
+s	Emergência - Berlim	https://image.tmdb.org/t/p/w185/5QcTso23aDaPXnmnotJXT1wXo2I.jpg	E	0	2025
+s	Emergência Animal	https://image.tmdb.org/t/p/w185/dFjk3w8OJyLi33A6uHqCttd0wbP.jpg	E	0	2018
+s	Emergência: Nova York	https://image.tmdb.org/t/p/w185/ArCZdBu7CddexipolhbTzH2iE9j.jpg	E	0	
+s	Emily em Paris	https://image.tmdb.org/t/p/w185/2QeSY4fkl3tKRAg3HEiTHxSJg8j.jpg	E	0	2020
+s	Empire: Fama e Poder	https://image.tmdb.org/t/p/w185/8Uz4oB6Sa84AZEFif2ZOg2m6K0k.jpg	E	0	2015
+s	Empregadas Domesticas - Hizmetçiler		E	0	
+s	En of Love	https://image.tmdb.org/t/p/w185/ndLC9UNpDPqHdNtKvouKyQ0gXuk.jpg	E	0	
+s	Encantado's	https://image.tmdb.org/t/p/w185/mnkwveRzYc8p57KJ6V8N4co94uF.jpg	E	0	2022
+s	encanto	https://image.tmdb.org/t/p/w185/7yEoQq7w8cxaHFBAff5d6NaVxJH.jpg	E	2	
+s	Encontrados	https://image.tmdb.org/t/p/w185/vmzPIARDxVBASB6elgkA4ETc946.jpg	E	0	2023
+s	Encontro Inesperado - Darısı Başımıza		E	0	
+s	Encontro Selvagem com Coyote Peterson	https://image.tmdb.org/t/p/w185/pvCMeh9KfsWfzfYiGr6m7uIHVA.jpg	E	0	
+s	Encontros com Extraterrestres: Fato ou Ficção?	https://image.tmdb.org/t/p/w185/344g6uNWkC0atfRS5kCceP2jbfo.jpg	E	0	2024
+s	Encontros Extraterrestres	https://image.tmdb.org/t/p/w185/4PBiZ3C4y6vZ1JPQrpXtZ30WVeP.jpg	E	0	2023
+s	Endride	https://image.tmdb.org/t/p/w185/cSpUJIanHiLRZPoAXGqyxOrEJPE.jpg	E	0	
+s	Endro~!	https://image.tmdb.org/t/p/w185/jY0tEG5m9U2IAhvmlxVm1QnAT87.jpg	E	0	
+s	Enemies With Benefits	https://image.tmdb.org/t/p/w185/gInnVTvGhQuq7yJ1NtKl0t97CCb.jpg	E	0	2026
+s	Enfermeira	https://image.tmdb.org/t/p/w185/biNFx4Q3Hbbq8F1ntt9opQJWpsy.jpg	E	0	2023
+s	Enfermeira Exorcista	https://image.tmdb.org/t/p/w185/22TAQzPnzREQ7g6eHoaIagOLtlD.jpg	E	0	2020
+s	Engage Kiss	https://image.tmdb.org/t/p/w185/6Kicbd8AmHtqHOULNUw312V22bZ.jpg	E	1	
+s	Engana-me Se Puder	https://image.tmdb.org/t/p/w185/jljveFwTYsMYfzxcLCds1MGIpeN.jpg	E	1	2009
+s	Enganos e Mentiras	https://image.tmdb.org/t/p/w185/xzgI2FcC5klntlA1Ad1V12IKLiR.jpg	E	1	
+s	Engenharia Extrema	https://image.tmdb.org/t/p/w185/qtlpTqjjlQmscJaYYcZA3jaGRsg.jpg	E	1	
+s	Engenheiros de Hitler: Construindo o Terceiro Reich	https://image.tmdb.org/t/p/w185/4tXTtHniJfA8K3Tuf47COivTks4.jpg	E	1	2023
+s	Engraçadinha... Seus Amores e Seus Pecados	https://image.tmdb.org/t/p/w185/kCKfIuQBasmDHhC0QMTSzpkrt97.jpg	E	1	1995
+s	Enigmas da História	https://image.tmdb.org/t/p/w185/hDDPooOGUWR8Z77I0ebtwqtdYXc.jpg	E	1	2010
+s	Enigmas do Universo	https://image.tmdb.org/t/p/w185/a2nqf5uvfEDdGmO0Z6J57w1duGm.jpg	E	1	
+s	Enloqueciendo contigo	https://image.tmdb.org/t/p/w185/x0uUtq5Omksfq350FvDNzHJXj45.jpg	E	1	2025
+s	Enquanto Você Dormia	https://image.tmdb.org/t/p/w185/hid0NixxCPkoIxTisp82eq3xW7J.jpg	E	1	
+s	Enredos da Liberdade O Grito do Samba pela Democracia	https://image.tmdb.org/t/p/w185/8JBCjjRyXR1v86Z5VioBc7dToCF.jpg	E	1	
+s	Ensemble Stars!	https://image.tmdb.org/t/p/w185/vYhvuXLEYERKXbNcEV9HeZjEqv6.jpg	E	1	
+s	Entourage: Fama e Amizade	https://image.tmdb.org/t/p/w185/55XAKrUPTTQSFmM4XhZu2fD7sa4.jpg	E	1	2004
+s	Entrapped	https://image.tmdb.org/t/p/w185/bTpSWcEqeTXH7Ipr2XUfGW36n02.jpg	E	1	
+s	Entre a Amizade e o Amor	https://image.tmdb.org/t/p/w185/ycU5Ucx6pBz4GaAzdlPo3pNoeRI.jpg	E	1	
+s	Entre a Lei e a Justica	https://image.tmdb.org/t/p/w185/mNZZLk2sUA9YG0DU04sji7043JG.jpg	E	1	
+s	Entre a Razao e a Emocao	https://image.tmdb.org/t/p/w185/l6W9M8QOxa5e959yJUku8t8h97d.jpg	E	1	2021
+s	Entre a Vida e a Morte	https://image.tmdb.org/t/p/w185/eTbgHYOfjQqQF6xSvdj2KvDM64J.jpg	E	1	
+s	Entre Casamentos	https://image.tmdb.org/t/p/w185/tFzcZav8BJfIgoH92ohppwGrzAo.jpg	E	1	2022
+s	Entre dois amores - Fatih Harbiye		E	1	
+s	Entre Dois Mundos	https://image.tmdb.org/t/p/w185/urPjEqZ5knGr2xBxeSC0o9clE7Z.jpg	E	1	
+s	Entre Ele e Ela	https://image.tmdb.org/t/p/w185/tG7dC15920FGQ7ZoqDGxOeDFlCB.jpg	E	1	
+s	Entre Estranhos	https://image.tmdb.org/t/p/w185/kjgM6baJMb4889MxHLwFAePowcb.jpg	E	1	2023
+s	Entre Homens	https://image.tmdb.org/t/p/w185/wghGhvLTKKGp4sbNedieirdL8uk.jpg	E	1	
+s	Entre Irmãs	https://image.tmdb.org/t/p/w185/qtWebugZ2OSNp451nECMuZuvS3B.jpg	E	1	2017
+s	Entre Laços	https://image.tmdb.org/t/p/w185/9PWWD5lB3KC4qGyhPc8ROehQp1E.jpg	E	1	
+s	Entre Lobos	https://image.tmdb.org/t/p/w185/kXnLyY8ggBsfPyvoSb54fCpvZbm.jpg	E	1	2022
+s	Entre o Inverno e a Primavera	https://image.tmdb.org/t/p/w185/dn0MVtByu6DKGzb2n9QBm9AqRCr.jpg	E	1	
+s	Entre os Nossos Passos	https://image.tmdb.org/t/p/w185/vyrpZOFIZJkQG8ZWTezmlNGav8R.jpg	E	1	2026
+s	Entre Pai e Filho	https://image.tmdb.org/t/p/w185/8n7lq7jvh4VakvXkxx1i5H5nBRN.jpg	E	1	
+s	Entre Paredes	https://image.tmdb.org/t/p/w185/eTv9vuOqfGRvBzOaNSe1MU3ZpBm.jpg	E	1	2025
+s	Entrelinhas Pontilhadas	https://image.tmdb.org/t/p/w185/xrITrQkhYW7l3EsQY3drYAAL3NE.jpg	E	1	2021
+s	Entrevista com o Vampiro	https://image.tmdb.org/t/p/w185/IXwje9xtS8fvXhS4DkKN6RuxTa.jpg	E	1	2022
+s	Entrevías	https://image.tmdb.org/t/p/w185/6hZ3cqnkRFgnrxKzil35hFcyD0G.jpg	E	1	2022
+s	Então é Amor		E	1	2026
+s	Enxame	https://image.tmdb.org/t/p/w185/5V1yvvLR7n5XqrDO26Wkr5d5228.jpg	E	1	2023
+s	Epitáfios	https://image.tmdb.org/t/p/w185/rlg3fLGmCMgeOrCE69mFRsMtRG3.jpg	E	1	
+s	Equinox	https://image.tmdb.org/t/p/w185/bnU3Rz3nR844WZNOyrCk8W52DUs.jpg	E	1	
+s	Equipe de Emergência	https://image.tmdb.org/t/p/w185/xe5Zm5Yb7YDeawSPILSqXV0A7j3.jpg	E	1	
+s	Equipe de Resgate	https://image.tmdb.org/t/p/w185/huYI7ftZE5Mm7sBizkj6HMcczTJ.jpg	E	1	2022
+s	Equipe do Pavor	https://image.tmdb.org/t/p/w185/bpIw36yZqGmZVlZmBS0sN9Vt0Wn.jpg	E	1	2023
+s	ER: Plantão Médico	https://image.tmdb.org/t/p/w185/iTiZNSLY3Yghecg8ejqjbQ3LNoX.jpg	E	0	1994
+s	Era uma Segunda Vez		E	1	2019
+s	Era Uma Vez	https://image.tmdb.org/t/p/w185/wbsG9jUs9FkYwggrJLGquuYMihF.jpg	E	1	2011
+s	Era Uma Vez Amor	https://image.tmdb.org/t/p/w185/cLcF27bJEPgSoy2yq5KoHK6uSLs.jpg	E	1	
+s	Era uma vez em Chipre -Bir Zamanlar Kıbrıs		E	1	
+s	Era uma Vez em Istambul - Bir Zamanlar Istanbul		E	1	
+s	Era uma Vez no País das Maravilhas	https://image.tmdb.org/t/p/w185/gzoxqu6RQbQiJ937nQKxkR7f6KJ.jpg	E	1	
+s	ERASED	https://image.tmdb.org/t/p/w185/2xo5jNOwXGP41umcmxzZgPxGpaI.jpg	E	0	
+s	Erementar Gerad	https://image.tmdb.org/t/p/w185/kSnHKVL9cig9wZ5UZ72iFTwIuKQ.jpg	E	1	
+s	Eren the Southpaw	https://image.tmdb.org/t/p/w185/8Qnw5PtScEEOdlEWsGN5cwPYwGQ.jpg	E	1	
+s	Ergo Proxy	https://image.tmdb.org/t/p/w185/rObNchuE0AHF6KSsA5bVxpj2Lre.jpg	E	1	
+s	Eric	https://image.tmdb.org/t/p/w185/h3CKNeJ0NEsCEzlW4BHEp6in7Zz.jpg	E	1	2024
+s	Eric Hollenbeck: O Mestre da Restauração	https://image.tmdb.org/t/p/w185/vRjbTrTG3ksZy919PmaymWMJ1TS.jpg	E	1	
+s	Erin e Aaron	https://image.tmdb.org/t/p/w185/fIsVjA6u4QiQlB9pBhIdsp8difS.jpg	E	1	
+s	Ernesto O Exterminador de Seres Monstruosos e Outras Porcarias	https://image.tmdb.org/t/p/w185/61YvEAq8kWx2Lt8W8pyVOf4YT87.jpg	E	1	
+s	Erros Médicos: Vidas Alteradas	https://image.tmdb.org/t/p/w185/jj4KinVqaFySXPboIBWoFfWltYb.jpg	E	1	
+s	Erros Épicos	https://image.tmdb.org/t/p/w185/nn5VaQDm4JtTU4yQokSEMtTIGLw.jpg	E	1	
+s	Ershan Kuneri: Um Produtor Atrevido	https://image.tmdb.org/t/p/w185/vdRkaKOtpornsPHJAFKArP8z0jQ.jpg	E	1	2022
+s	Escalada No Artico com Alex Honnold	https://image.tmdb.org/t/p/w185/98Crhyw978GDWEeuy83697thrGt.jpg	E	1	
+s	Escandalo e Intriga	https://image.tmdb.org/t/p/w185/fPXgwURa9dRRJDA8JzYT4K2aAaI.jpg	E	1	2026
+s	Escape at Dannemora	https://image.tmdb.org/t/p/w185/odk6ccUtUJlGTzPApKS6s4CTTrK.jpg	E	1	
+s	Escola de Magia	https://image.tmdb.org/t/p/w185/kyq31lGYq1XrHLy7lyjEAXaAjQ7.jpg	E	1	
+s	Escola do Rock	https://image.tmdb.org/t/p/w185/sq9M3gWKxR3bVI1BdsRHT6CyRT5.jpg	E	1	
+s	Escola dos Romances Proibidos	https://image.tmdb.org/t/p/w185/hxdLE2LMTkF6oEyF6KA8jonDCK3.jpg	E	1	2024
+s	Escola Minerva	https://image.tmdb.org/t/p/w185/61NDUBAEaZYxlarUW6peA5c5px6.jpg	E	1	
+s	Escolhendo o Destino	https://image.tmdb.org/t/p/w185/bRrycgd4bYkLrsFlSqA2BtTLoDe.jpg	E	1	
+s	Esconda-se	https://image.tmdb.org/t/p/w185/A9UppB5bV96z4AUafWx4HYDqpU.jpg	E	1	
+s	Escondi Você no Meu Coração	https://image.tmdb.org/t/p/w185/6rS6HSd2nn0sqDPMefEhrw7W4KE.jpg	E	1	
+s	Escondida - Annemizi Saklarken		E	1	
+s	Escorpiao - Akrep		E	1	
+s	Escrava Isaura	https://image.tmdb.org/t/p/w185/gPSCKSxfqm1lW3JRENXtKg856H4.jpg	E	1	
+s	Escrava Mãe	https://image.tmdb.org/t/p/w185/zOyH7ydPvD9U4mt7TCJPiBPlrto.jpg	E	1	2016
+s	Escravos da Fé - Os Arautos do Evangelho	https://image.tmdb.org/t/p/w185/yhWemL2lr76lU9LkbkgStiBvQqz.jpg	E	1	2026
+s	Escrito nas Estrelas	https://image.tmdb.org/t/p/w185/i95XboxtuMY4q4Ln8oR5u2oSeBz.jpg	E	1	2010
+s	Escândalo Bem Britânico	https://image.tmdb.org/t/p/w185/eOMrZbghslefTQWxAvTTXSNNsR0.jpg	E	1	2021
+s	Escândalo na Realeza	https://image.tmdb.org/t/p/w185/qtHzcaeIqqpUaU402tVH9K3q1n8.jpg	E	1	2024
+s	Escândalo no Parlamento Inglês	https://image.tmdb.org/t/p/w185/tJOrLWaFOveLiX2eQneK5oWEHwr.jpg	E	1	
+s	Escândalos e Assassinatos na Família Murdaugh	https://image.tmdb.org/t/p/w185/qRR718PVtKQQj0TOtXCH9eHJUGp.jpg	E	1	
+s	Esgotado por Voce	https://image.tmdb.org/t/p/w185/bwCh9TYFgZffO9y1qn8zQVCr3L6.jpg	E	1	
+s	Esmeralda	https://image.tmdb.org/t/p/w185/lSQZj3JatF1wlqZJFITtIFhRxyG.jpg	E	1	1997
+s	Esmeralda - Zumruduanka		E	1	
+s	Espada e Amores	https://image.tmdb.org/t/p/w185/sSUsKG6hKCWadKSeT825ullCL60.jpg	E	1	
+s	Espada e Silêncio	https://image.tmdb.org/t/p/w185/wVpTtPknLaYCeXnRKO6p2dQle5Z.jpg	E	1	
+s	Espadas e Poder	https://image.tmdb.org/t/p/w185/dMTW0ibDvi4Wo2DbFWAo2iO7AAf.jpg	E	1	2020
+s	Especial Papado	https://image.tmdb.org/t/p/w185/w9z9PYTZkCYcBydv0WTRxF3ebMN.jpg	E	1	
+s	Espelho Da Vida	https://image.tmdb.org/t/p/w185/mSPKIHUYLHp76yWbwS6kg7diica.jpg	E	1	
+s	Esperando o Sol - Gunesi Beklerken		E	1	
+s	ESPN Jeopardy!	https://image.tmdb.org/t/p/w185/6eSrLFFehma3rB9EJf7uFPD6m5B.jpg	E	0	
+s	Esportes pelo Mundo	https://image.tmdb.org/t/p/w185/vrabCpb0NFQnLPVgvVyqODWCnIy.jpg	E	1	
+s	Espíritos na Escola	https://image.tmdb.org/t/p/w185/jkcgvKEKF0q2l72uHNhrhbx9DbP.jpg	E	1	2023
+s	Esquadrao Resgate	https://image.tmdb.org/t/p/w185/fSdPK6uAArXWVfPk2mOiq4pVXzS.jpg	E	1	
+s	Esquadrao Ufo	https://image.tmdb.org/t/p/w185/oKXKVjOWOxe9TXmCpDXGt0hw3X4.jpg	E	1	
+s	Esquadrilha Parafuso	https://image.tmdb.org/t/p/w185/jWasJ67ydp6NE7AOgCtjvo84Wpv.jpg	E	1	1990
+s	Esquadrão Bizarro	https://image.tmdb.org/t/p/w185/7tViYLWPxpAomD8dVItT9g94pQ0.jpg	E	1	2014
+s	Esquadrão Científico Dynaman		E	1	
+s	Esquadrão Classe A	https://image.tmdb.org/t/p/w185/wkHFuOIOtZJrtql8gSSvbLtEcNk.jpg	E	1	1983
+s	Esquadrão de Confeiteiros	https://image.tmdb.org/t/p/w185/eq39DhPDN7MENem1hq48MdltWdw.jpg	E	1	
+s	Esquadrão de Heróis	https://image.tmdb.org/t/p/w185/nWhJyfeVElaosx4mc7893YJmM77.jpg	E	1	2009
+s	Esquadrão Especial Winspector	https://image.tmdb.org/t/p/w185/cjATkbcmt9dM8LmrwK1u5tFQCRi.jpg	E	1	1990
+s	Esquadrão Relâmpago Changeman	https://image.tmdb.org/t/p/w185/aoEJ1pWjFlLRPuwhww9uRJnc9QD.jpg	E	1	1985
+s	Esquadrão Suicida: Isekai	https://image.tmdb.org/t/p/w185/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg	E	1	2024
+s	Esquadrão Super Feras Liveman	https://image.tmdb.org/t/p/w185/gSPZ0cxv1X8jwJdMNmyxNU1CRWY.jpg	E	1	
+s	Esquemas da FIFA	https://image.tmdb.org/t/p/w185/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg	E	1	2022
+s	Esqueça-me se Puder	https://image.tmdb.org/t/p/w185/2c4YMQHL36BTuaax1BMuwwwWyKm.jpg	E	1	2021
+s	Esquiando para o Amor	https://image.tmdb.org/t/p/w185/dInBSlB39HZbJmwk3Rl0mt25Gkq.jpg	E	1	
+s	Esquilo Sem Grilo	https://image.tmdb.org/t/p/w185/d7reQgA0XB2mDzhuj0Gnajtmltn.jpg	E	1	
+s	Esref Ruya		E	1	
+s	Esse Amor e Para Voce	https://image.tmdb.org/t/p/w185/eanWcaon1thxevXUGFORVqkCym1.jpg	E	1	
+s	Esta É para Você	https://image.tmdb.org/t/p/w185/kclbQbV0xfEYsuxxkAIhDGvB44Q.jpg	E	1	2022
+s	Estab Life: Great Escape	https://image.tmdb.org/t/p/w185/wRpMV2uEVBxFuZs92zZDaps1jDU.jpg	E	1	
+s	Estado Civil Complicado - Iliski Durumu Karisik	https://image.tmdb.org/t/p/w185/vqjsk80gWxXHMeF9ZSGwjr9QSko.jpg	E	1	
+s	Estado Crítico: Vida ou Morte	https://image.tmdb.org/t/p/w185/8z53PC7h66cOBsWPzMuGZjhnTwZ.jpg	E	1	2025
+s	Estado de Furia	https://image.tmdb.org/t/p/w185/kCZJL17vGAu5SZLoAT05DqVBVrI.jpg	E	1	2026
+s	Estado de Fúria	https://image.tmdb.org/t/p/w185/kCZJL17vGAu5SZLoAT05DqVBVrI.jpg	E	1	2025
+s	Estado Profundo no Imperio Otomano - Osmanlı'da Derin Devlet		E	1	
+s	Estado Zero	https://image.tmdb.org/t/p/w185/i3GrdpvcYEIS3INh1Pj9sikcRIA.jpg	E	1	
+s	Estados Unidos do Al	https://image.tmdb.org/t/p/w185/tJhRmsV1KqxpYnCUz4XzGCxJ8Ty.jpg	E	1	
+s	Estação 19	https://image.tmdb.org/t/p/w185/kBhkpvuX03OWuLe8AupIjP8N7uk.jpg	E	1	2018
+s	Estação Onze	https://image.tmdb.org/t/p/w185/sF2oMeekXsNHo9HxQld2jWEwRCw.jpg	E	1	2021
+s	Estação Temple		E	1	
+s	Este Mundo Não Vai me Derrubar	https://image.tmdb.org/t/p/w185/hJtjetnJAba0z71YdXChInx40H8.jpg	E	1	2023
+s	Este Tonto	https://image.tmdb.org/t/p/w185/zxSCi0RA1fZuAZmFS3wwm4rzoI3.jpg	E	1	2022
+s	Estilhaços	https://image.tmdb.org/t/p/w185/hMkkiXVwiGcJ5yF1kcsN7LUEDXu.jpg	E	2	2026
+s	Estilo à Beira da Estrada	https://image.tmdb.org/t/p/w185/vexpYRBziqzQQ9HI8f5kKrI6u3C.jpg	E	2	
+s	Estrada de Sangue	https://image.tmdb.org/t/p/w185/lhhx5hd30cTTbNReFdjFpq4z2N1.jpg	E	2	2014
+s	Estrada para a Felicidade	https://image.tmdb.org/t/p/w185/iCcCguNnuvZ4wBE8mKW4yUpkitR.jpg	E	2	
+s	Estrada sem Saída	https://image.tmdb.org/t/p/w185/1AeJ24ZEdQV0nIblPIRbaiUT2Ks.jpg	E	2	
+s	Estranho Amor	https://image.tmdb.org/t/p/w185/9uDHWYLawam4vEi406p4Dgqszyj.jpg	E	2	2024
+s	Estranho Poder	https://image.tmdb.org/t/p/w185/gRiOhzNMMsd536trFr9hsdGGONm.jpg	E	2	2023
+s	Estranho: Contos de Junji Ito para Noites Intranquilas	https://image.tmdb.org/t/p/w185/4E59jmZK0Tr6rDBGj4m0BYzXfPG.jpg	E	2	2026
+s	Estrela da Casa	https://image.tmdb.org/t/p/w185/yJNF0NeRZfAObj6dZckwM2cLHja.jpg	E	2	
+s	Estrela Distante - Yildizlar Bana Uzak		E	2	
+s	Estrela do Pastor - Coban Yildiz		E	2	
+s	Estrela fascinante Patrine	https://image.tmdb.org/t/p/w185/2pxIl32GtXBHxZLwZtqbx2jYcoa.jpg	E	2	
+s	Estrela-Guia	https://image.tmdb.org/t/p/w185/mkPB3DBSyxVvh0sXzbVQ2utOoRv.jpg	E	2	
+s	Estrelas da Música	https://image.tmdb.org/t/p/w185/yoKfcvXy84cdNO7DUf9LlMJXQNb.jpg	E	2	
+s	Estrelas no Altar: Anele & Buzza	https://image.tmdb.org/t/p/w185/lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg	E	2	2026
+s	Estudos Sociais Crescendo na Era Digital	https://image.tmdb.org/t/p/w185/7MFeJd5fPINzunxbpSMPeQhDl3h.jpg	E	2	
+s	Estética	https://image.tmdb.org/t/p/w185/xdbW8xCAxzEhNmhF1XsfG7FDfvI.jpg	E	2	
+s	Eternal Yesterday	https://image.tmdb.org/t/p/w185/omFFDfB8K0P6XUBJhkVyfcQgCvh.jpg	E	2	
+s	Eternally Yours	https://image.tmdb.org/t/p/w185/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg	E	2	2026
+s	Eternamente Apaixonados	https://image.tmdb.org/t/p/w185/cbUDcrlX8FgRuQJe2KXlmDbIIcm.jpg	E	2	
+s	Ethan o Caminhão Basculante	https://image.tmdb.org/t/p/w185/pDkrMttRcPk4PfWveOxB2uGtIYO.jpg	E	2	2017
+s	Etiqueta pelo Mundo	https://image.tmdb.org/t/p/w185/8UlaOMZcG5J9fnJDAJXIn6w98ip.jpg	E	2	
+s	Eu	https://image.tmdb.org/t/p/w185/lAVd3wLwRNcZeegkvYjACRpdhvD.jpg	E	2	2024
+s	Eu Conheci Jesus	https://image.tmdb.org/t/p/w185/uQ18PWoDfUUDwnr3XQ2EyMpkna.jpg	E	2	
+s	Eu Danço	https://image.tmdb.org/t/p/w185/3zFa9sKxuqf17ku5WckWkrcMzqN.jpg	E	2	
+s	Eu e Mickey	https://image.tmdb.org/t/p/w185/zcJmZG4RV1eiRuCb5RpUAAvJksf.jpg	E	2	2022
+s	Eu e o Universo	https://image.tmdb.org/t/p/w185/iyN3cnppEpLGBHj2xT3pF6J5Ee6.jpg	E	2	
+s	Eu e o Ursinho Pooh	https://image.tmdb.org/t/p/w185/t1tlHzctopbtJY3dZcD2i2uCREi.jpg	E	2	
+s	Eu Estava Lá	https://image.tmdb.org/t/p/w185/A6rZEAP8as4pzVRM493Ykgc58Iu.jpg	E	2	2022
+s	Eu Love Arlo	https://image.tmdb.org/t/p/w185/ecaxpn3pIxM0PtKr6ltSblO2Gel.jpg	E	2	
+s	Eu Matei Meu Pai	https://image.tmdb.org/t/p/w185/eqtM4BGjHpND7LHC8YI0FGCtOVt.jpg	E	2	
+s	Eu Morrerei Neste Amor - Ishq Mein Marjawan		E	2	
+s	Eu Nao Gosto Nem um Pouco do Meu Maninho	https://image.tmdb.org/t/p/w185/sYIPFekfxVwHqVPoIUBHV7Mpy3v.jpg	E	2	
+s	Eu Nunca...	https://image.tmdb.org/t/p/w185/3aWbTDZnfjuCE26epqd8zUr1AVM.jpg	E	2	
+s	Eu Não Sou Mendoza	https://image.tmdb.org/t/p/w185/iikwhp7QhPrdmbchAmIVSYQIArq.jpg	E	2	2025
+s	Eu Não Sou Um Robô	https://image.tmdb.org/t/p/w185/wMmWrj4K3CgJfniMBNdkY0IKSLm.jpg	E	2	2017
+s	Eu Odeio Natal	https://image.tmdb.org/t/p/w185/mYObH60eyvXKPR74o4l9kdW4ZMz.jpg	E	2	
+s	Eu Posso Amar Você	https://image.tmdb.org/t/p/w185/5zI7eWYaobxpy9Osn1JkO0MbQ3.jpg	E	2	
+s	Eu Preciso de Romance	https://image.tmdb.org/t/p/w185/oA7RbKKRxNX6sJpOvlzJnnbTzGc.jpg	E	2	
+s	Eu Queimei Navios - Ne Gemiler Yaktım		E	2	
+s	Eu S2 Arlo	https://image.tmdb.org/t/p/w185/ecaxpn3pIxM0PtKr6ltSblO2Gel.jpg	E	2	2021
+s	Eu Sei o Que Vocês Fizeram no Verão Passado	https://image.tmdb.org/t/p/w185/vKuL46GnkOPdLoArUUBihC4YSjv.jpg	E	2	
+s	Eu Sei Que Isso é Verdade	https://image.tmdb.org/t/p/w185/y6bjZiYZa1U8UJ2KxgJuU0B8M5K.jpg	E	2	2020
+s	Eu Serei o Amor de Alguém	https://image.tmdb.org/t/p/w185/s0PMqeFxSSagEzzVPGCppGYBfLe.jpg	E	2	
+s	Eu Sou a Mae Dela - Ben Onun Annesiyim		E	2	
+s	Eu Sou Aquele	https://image.tmdb.org/t/p/w185/10wH74nYxv3mU9TEaAL0zqp4ZJj.jpg	E	2	2026
+s	Eu Sou Franky	https://image.tmdb.org/t/p/w185/g14iAQLR2aWdL68DNE6eOF3Ujid.jpg	E	2	
+s	Eu Sou Groot	https://image.tmdb.org/t/p/w185/5MVybYeuZY7HSt3FhYvk4dMmYbD.jpg	E	2	
+s	Eu sou Mae - Sandık Kokusu		E	2	
+s	Eu sou o Conde Mais Bonito	https://image.tmdb.org/t/p/w185/rqCGuXRwQLARKKxAnDMElLnncZg.jpg	E	2	2025
+s	Eu Sou o Máximo	https://image.tmdb.org/t/p/w185/cnMXDncKdt8EGn4qabqz4WxynK2.jpg	E	2	1997
+s	Eu Te Amo, Agora Morra: O Caso de Michelle Carter	https://image.tmdb.org/t/p/w185/927dCi1Imc3CPLna9gzvJyExV7n.jpg	E	2	2019
+s	Eu Tenho Um Problema - Bir Derdim Var		E	2	
+s	Eu Terei Sumido na Escuridão	https://image.tmdb.org/t/p/w185/oEmHwdHexGXLX8ase0jahft5ZCp.jpg	E	2	
+s	Eu Vi	https://image.tmdb.org/t/p/w185/bjlT4y628Pr5n4Gh98gKEZfKwlY.jpg	E	2	
+s	Eu Vi: América Latina	https://image.tmdb.org/t/p/w185/mizb8srpd6lgpJlP3oXFR41Lpmw.jpg	E	2	2021
+s	Eu Vou Te Encontrar	https://image.tmdb.org/t/p/w185/hHr1U9i91X5RTAX0DyUwNhZLs7i.jpg	E	2	2026
+s	Eu, a Patroa e as Crianças	https://image.tmdb.org/t/p/w185/huMehRjXBkFkO9BWPly1635y0J0.jpg	E	2	2001
+s	Eu, a Vó e a Boi	https://image.tmdb.org/t/p/w185/dGakIOv52Z9uHDFAYTMKtrh84QP.jpg	E	2	
+s	Eu, Gordon Ramsay	https://image.tmdb.org/t/p/w185/2n4dI6F0vRZJHSMep9vv9CS7FoE.jpg	E	2	
+s	Eu, meu Pai e um Bebê	https://image.tmdb.org/t/p/w185/4HzeVlIIpEPSkTyqtkHTLUHTjPp.jpg	E	2	
+s	Eu, Tu e Ela	https://image.tmdb.org/t/p/w185/2kGB4jNvaCGq1Ia5ZKIrq5Voycf.jpg	E	2	
+s	Eu, Você e Toda uma Vida	https://image.tmdb.org/t/p/w185/ajuo9fH8hI6xbZKpUwVIqCbouQE.jpg	E	2	
+s	EUA: A Luta pela Liberdade	https://image.tmdb.org/t/p/w185/sGjTwbXSwKiyvkNURipvicW6scJ.jpg	E	0	
+s	Euphoria	https://image.tmdb.org/t/p/w185/41nGDzjXAFFdGAKSBrdXK268WdE.jpg	E	2	2019
+s	Eureka	https://image.tmdb.org/t/p/w185/f2l5hUk63hPqYTucnFy2HmElFV0.jpg	E	2	
+s	Eva Longoria: Em Busca da Espanha		E	2	
+s	Eva, a Coruja	https://image.tmdb.org/t/p/w185/2gh6OinnoXOqMu53J7udeo7oOif.jpg	E	2	
+s	Even a Replica Can Fall in Love	https://image.tmdb.org/t/p/w185/rt3qJO775blT8zOj0vDknZG1aQt.jpg	E	2	
+s	Even Given the Worthless	https://image.tmdb.org/t/p/w185/iWQchD5iAc3Ou9zTQnPuNbLPsLB.jpg	E	0	
+s	Everlasting Longing	https://image.tmdb.org/t/p/w185/zGmr1l6JGLD0SEL2o1cPAwSThmp.jpg	E	2	
+s	Everwood: Uma Segunda Chance	https://image.tmdb.org/t/p/w185/cmFANetD8BPJh4s2FX0uaGWdl5J.jpg	E	2	2002
+s	Every Witch Way	https://image.tmdb.org/t/p/w185/i7jSP3RCz5OFFBnTIWJ0DvkYxWV.jpg	E	2	
+s	Everyone Is Doing Great	https://image.tmdb.org/t/p/w185/ePOMnujKaCmA4xpQnRQfWDGgnjK.jpg	E	2	2021
+s	Everything Sucks!	https://image.tmdb.org/t/p/w185/t1u1Ff43QnMCecao2lzx5wpR7Xg.jpg	E	2	2018
+s	Evil By Design: Surviving Nygård	https://image.tmdb.org/t/p/w185/m9HEX3sQjtrevpyP0XRqERE0BQf.jpg	E	2	2022
+s	Evil: Contatos Sobrenaturais	https://image.tmdb.org/t/p/w185/2gyQRudrRU276fvkXMq4JNq3hzB.jpg	E	2	2019
+s	Evilside	https://image.tmdb.org/t/p/w185/xK2AuIRwKyrRyMJTfmqoWYtHe9.jpg	E	2	
+s	Ex-Arm	https://image.tmdb.org/t/p/w185/7Akq7rwVfLx6yrtKIvCA23MMOQv.jpg	E	2	
+s	Exagerado	https://image.tmdb.org/t/p/w185/nmiO3ZsCQkDIlshkyqx44jzRWmq.jpg	E	2	2026
+s	ExArm	https://image.tmdb.org/t/p/w185/7Akq7rwVfLx6yrtKIvCA23MMOQv.jpg	E	2	
+s	exception	https://image.tmdb.org/t/p/w185/5i6brHMAczSKnR1tvGIMkjz1wft.jpg	E	2	2022
+s	Exclusive Love	https://image.tmdb.org/t/p/w185/5ofDefYdUbFO4PD8RHttsLtFKW5.jpg	E	2	
+s	Exhumed	https://image.tmdb.org/t/p/w185/69J5VZZ3I9SedQqUzHPcJWhY8qJ.jpg	E	2	
+s	Exilados - Surgunler		E	2	
+s	Exilio em Azul - Maviye Sürgün		E	2	
+s	Expatriadas	https://image.tmdb.org/t/p/w185/8UNtcHmYkCmL6w9vBVuYEoI8axE.jpg	E	2	2024
+s	Expedicao Cicloturismo A Vida em Movimento	https://image.tmdb.org/t/p/w185/qlnQcwSARNLjbqQuZMYLyJAcA92.jpg	E	2	
+s	Expedição Amazônia	https://image.tmdb.org/t/p/w185/gIlWO5Dz7Z0lT98MNXvQKv1cFse.jpg	E	2	2024
+s	Expedição Extrema	https://image.tmdb.org/t/p/w185/bORdkpxlkMvLC53ma6mN2Otkyb2.jpg	E	2	
+s	Expedição Rio		E	2	2021
+s	Expedições Secretas dos Nazistas	https://image.tmdb.org/t/p/w185/hix6oR2e1DBEjdvhAu0QKEuA4kG.jpg	E	2	
+s	Explicando O Sexo	https://image.tmdb.org/t/p/w185/kqSFFExFwVChd00k1n3fk89zgi0.jpg	E	2	
+s	Explicando... Dinheiro	https://image.tmdb.org/t/p/w185/dEQ9YB4GBWXuCoZNrn5nvJWko7u.jpg	E	2	
+s	Explicando: A Mente		E	2	
+s	Explode Coração	https://image.tmdb.org/t/p/w185/iuLPYmiHyV2imcdmiIZ1P1yc1ii.jpg	E	2	1995
+s	Exploding Kittens	https://image.tmdb.org/t/p/w185/4WctqRtusYpTLHNkuVjQe4R51DZ.jpg	E	2	
+s	Explosivos	https://image.tmdb.org/t/p/w185/x8n1qXPoQEq7EpgEnFfjOyjcPKk.jpg	E	2	
+s	Exposta	https://image.tmdb.org/t/p/w185/oxDv71EPzW0vL9MrdYsiG3VAg5P.jpg	E	2	
+s	Express	https://image.tmdb.org/t/p/w185/6d4dqELxuj4QUuDpb3sqWl8HD2c.jpg	E	2	
+s	Expresso do Amanhã	https://image.tmdb.org/t/p/w185/mt7mmif11QXf8hsfgDAlOGJwJcV.jpg	E	2	2020
+s	Expresso Sicília	https://image.tmdb.org/t/p/w185/2D1lZv6TEa938P0tZLub1gK4iEp.jpg	E	2	
+s	Expurgo	https://image.tmdb.org/t/p/w185/81Prlt9DaZ05uvOGNbPkJZVdufh.jpg	E	2	
+s	Exterminadores do Além	https://image.tmdb.org/t/p/w185/8CPEbp4Yrk8XXGd6FmRFKDWSnLy.jpg	E	2	
+s	Extinto ou Não?	https://image.tmdb.org/t/p/w185/7etu4LuIZ9lXk8wqmYSPQblSKcl.jpg	E	2	2018
+s	Extracurricular	https://image.tmdb.org/t/p/w185/1njufegWZktcwJ85SeArXwl3HK8.jpg	E	2	
+s	Extraordinária	https://image.tmdb.org/t/p/w185/zoCIAB1iYOKOvNS0SjnUlJ9GfXQ.jpg	E	2	2023
+s	Extraordinária Você	https://image.tmdb.org/t/p/w185/am4riPft6XC2MIuuZ2NYqWejgY6.jpg	E	2	
+s	Extrapolations: Um Futuro Inquietante	https://image.tmdb.org/t/p/w185/zQ1Cnt2IGy1NIi8nR5do6pckLMm.jpg	E	2	
+s	Extremamente Inadequado!		E	2	2024
+s	Extreme Hearts	https://image.tmdb.org/t/p/w185/3SIytMEeYpjBa6a80XzPwdF1HCJ.jpg	E	2	
+s	Extremistas.br	https://image.tmdb.org/t/p/w185/v5qzZNkZXbuSCtEOZ5xrHaNeoO7.jpg	E	2	2023
+s	Exumação: A História Não Acabou	https://image.tmdb.org/t/p/w185/69J5VZZ3I9SedQqUzHPcJWhY8qJ.jpg	E	2	
+s	Eye Love You		E	2	2024
+s	Eyeshield 21	https://image.tmdb.org/t/p/w185/rzOdJXyvzyLeRum8B7MXeKFiGY7.jpg	E	2	
+s	Ezel	https://image.tmdb.org/t/p/w185/pHSjh4MINU2JnK7qQvjogQaX3wr.jpg	E	2	
+s	É Amor ou Falsidade	https://image.tmdb.org/t/p/w185/cndCx0UnQdl2wpyOY4nTu5RCu9J.jpg	E	2	
+s	É Minha Luz	https://image.tmdb.org/t/p/w185/9evuKu7J3dKoQF8wxGdkHPP47il.jpg	E	2	2025
+s	É o Amor: Família Camargo	https://image.tmdb.org/t/p/w185/ouT39abGsN27ocpWsz8y8ckERha.jpg	E	3	
+s	É o Bruno!	https://image.tmdb.org/t/p/w185/5T7QerajngWRWlNUrDg9hiruf9w.jpg	E	3	
+s	É Ouro! O Brilho do Brasil em Tóquio	https://image.tmdb.org/t/p/w185/aBdrE3derKhIXZKsCxy0fu0klRN.jpg	E	2	
+s	É Sério Que Eu Sou o Mais Forte?	https://image.tmdb.org/t/p/w185/kG5Y53kksNy3f8BjOvhVBILUmNl.jpg	E	3	
+s	É Tudo Meu	https://image.tmdb.org/t/p/w185/6MxjFDMCSc4JENwvq0Wljl2w9WB.jpg	E	3	2021
+s	Élite Historias Breves- Samuel Omar	https://image.tmdb.org/t/p/w185/yCT0Ss92zzYw2LEk5WNGoA6BBoO.jpg	E	3	
+s	Élite Historias Breves: Patrick	https://image.tmdb.org/t/p/w185/xOZrFLliAmv3ddrbjCDU82jmGFk.jpg	E	3	
+s	Éramos Seis	https://image.tmdb.org/t/p/w185/fdyfsf9peNrmxb1JtTvEasfSEW6.jpg	E	3	
+s	Étoile: a Dança das Estrelas	https://image.tmdb.org/t/p/w185/mdzavHPbvaRf6sqT87VIymXGEHh.jpg	E	3	
+s	Êta Mundo Bom!	https://image.tmdb.org/t/p/w185/tRnQptsengpd82OpXe1ITh8Dwb3.jpg	E	3	2016
+s	Êta Mundo Melhor!	https://image.tmdb.org/t/p/w185/wbsKNMO4o3gE1FMW18z8VR1wGka.jpg	E	3	2025

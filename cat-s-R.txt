@@ -1,0 +1,388 @@
+s	R-15	https://image.tmdb.org/t/p/w185/6jsrZnNpmEFaIzAABSlPC2iLRFR.jpg	R	0	
+s	R.J. Decker: Investigador Privado	https://image.tmdb.org/t/p/w185/6fl67oS4Ia60jitn7L0uxqqRhIa.jpg	R	0	2026
+s	Rabbit Hole: Jogo de Mentiras	https://image.tmdb.org/t/p/w185/gUXPI4ss2gxfxCgW6W0C00v5X5A.jpg	R	0	2023
+s	Rachadura - Daraar		R	0	
+s	Racon Ailem Icin	https://image.tmdb.org/t/p/w185/hOLeHnWfnH0EtEvCMkgK1XUlux.jpg	R	0	
+s	RADIANT	https://image.tmdb.org/t/p/w185/yPgjtFvf62BT6EbjGYPt9AwGP2.jpg	R	0	
+s	Radiante	https://image.tmdb.org/t/p/w185/wKhwxc5SCEL4qK34SeCqPO08UhE.jpg	R	0	
+s	Rafa	https://image.tmdb.org/t/p/w185/utyZY9NKMC0Ci9Rh0ohW9giFKee.jpg	R	0	2026
+s	Ragdoll	https://image.tmdb.org/t/p/w185/4SuKe17gSnxResXsbOwL77SpNT5.jpg	R	0	2021
+s	Ragna Crimson	https://image.tmdb.org/t/p/w185/dKfCiNed9kF2pRkVrTvaKIqkNej.jpg	R	0	
+s	Ragnarok	https://image.tmdb.org/t/p/w185/abB39KcMPQEIg7FA5IjYJsOqKVi.jpg	R	0	2020
+s	Rah-E-Junoon	https://image.tmdb.org/t/p/w185/9LDhXaWsGeidMJsDGdmGl81Ju3t.jpg	R	0	
+s	Rail Romanesque	https://image.tmdb.org/t/p/w185/gajw26hYTqToXC3qKQDXoHeoETu.jpg	R	0	
+s	Rain Dogs	https://image.tmdb.org/t/p/w185/uiAbZDHLfZjhkGFIir7VIBJp8u2.jpg	R	0	2023
+s	Rainbow High	https://image.tmdb.org/t/p/w185/cQ3Mpj0MI4avOdpmGvonzjiVcmr.jpg	R	0	2020
+s	Rainbow: Nisha Rokubou No Shichinin	https://image.tmdb.org/t/p/w185/ll7aQeBKhsPvXgBiy4RSFFzuz4E.jpg	R	0	
+s	Rainha - Kraliçe	https://image.tmdb.org/t/p/w185/gyhrej8aCwB6bGYodzrvAoxMYIZ.jpg	R	0	
+s	Rainha Charlotte: Uma História Bridgerton	https://image.tmdb.org/t/p/w185/mdBqhlOPXNyIICCZjYWYXX7UYPL.jpg	R	0	2023
+s	Rainha Cleópatra	https://image.tmdb.org/t/p/w185/mg2oyiWRlOczWcNWzK8Rb0Uda4d.jpg	R	0	
+s	Rainha da Cocada	https://image.tmdb.org/t/p/w185/zCTVleTrsYuyG2SUyNNrq1EdW8l.jpg	R	0	
+s	Rainha da Noite - Gecenin Kraliçesi		R	0	
+s	Rainha da Sucata	https://image.tmdb.org/t/p/w185/cy2zytHLAqX00o9OUoDKZ6k911C.jpg	R	0	1990
+s	Rainha das Lágrimas	https://image.tmdb.org/t/p/w185/kAX9l8L4yCjGBvySyinr6gB1MRW.jpg	R	0	2024
+s	Rainha do Divorcio	https://image.tmdb.org/t/p/w185/94WVY5NzUCzUGbScQRQDidVAs0U.jpg	R	0	
+s	Rainha Perigosa	https://image.tmdb.org/t/p/w185/bPMnZtxk3ablkxp6T63SIyQeSVs.jpg	R	0	2025
+s	Rainha por Sete Dias	https://image.tmdb.org/t/p/w185/80MeoIEoKNptFBowYNZiUXAUI28.jpg	R	0	
+s	Rainha Vermelha	https://image.tmdb.org/t/p/w185/gyhrej8aCwB6bGYodzrvAoxMYIZ.jpg	R	0	2024
+s	Rainha Woo	https://image.tmdb.org/t/p/w185/buoRuErNboDakkbQ1bcDS0WGPRX.jpg	R	0	2024
+s	Rainhas Africanas: Nzinga	https://image.tmdb.org/t/p/w185/jUkRE6K3N70JH9u2DLHjAVXhtLE.jpg	R	0	
+s	Rainhas da Bolsa	https://image.tmdb.org/t/p/w185/eQAF2WyM25KCAQhsPepMUMCOvSQ.jpg	R	0	
+s	Rainhas da Grana	https://image.tmdb.org/t/p/w185/j03RtWsauZNNFdSrHbJoxdX5HYO.jpg	R	0	2026
+s	Rainhas do Reino Animal	https://image.tmdb.org/t/p/w185/xNzCldRQYnE66GAT3DuQ8MyXZ27.jpg	R	0	2024
+s	Raio Negro	https://image.tmdb.org/t/p/w185/or0STNIyvwQXFPX811uTMB1nS3J.jpg	R	0	2018
+s	Raio-X: Guerra do Irã	https://image.tmdb.org/t/p/w185/eqJNAIKCfUurDMSb9ku3vwjam1y.jpg	R	0	2026
+s	Raised by Demons Panda Li	https://image.tmdb.org/t/p/w185/jSkwEvYUoTw1frP6w5pucxtqpQs.jpg	R	0	
+s	Raised by Wolves	https://image.tmdb.org/t/p/w185/pMGM7vJdbDgmqC1G8xbM6TOKOqp.jpg	R	0	
+s	Raising Hope	https://image.tmdb.org/t/p/w185/uoQlWrYVERlifyUjDVUHiSu2ELo.jpg	R	0	
+s	Ramen Akaneko	https://image.tmdb.org/t/p/w185/g1cIGDAdqN0Pm5KGqWzjgxbYORH.jpg	R	0	
+s	Ramo	https://image.tmdb.org/t/p/w185/zMmNfFkPLEyv5dDsx2LpvDSiI0o.jpg	R	0	
+s	Ramo: Entre o Amor e o Poder	https://image.tmdb.org/t/p/w185/zMmNfFkPLEyv5dDsx2LpvDSiI0o.jpg	R	0	2020
+s	Rancho Dutton	https://image.tmdb.org/t/p/w185/aJVroxZZKReiSlASpODQ23qrdGa.jpg	R	0	2026
+s	Randy Cunningham: Ninja Total	https://image.tmdb.org/t/p/w185/qks8hiKhMppIM7mcvvMiPc1fcUH.jpg	R	0	
+s	Ranking of Kings	https://image.tmdb.org/t/p/w185/gaK5RosxmhRAtE2sX757dyICLJM.jpg	R	0	
+s	Ranma ½	https://image.tmdb.org/t/p/w185/wZttTDFfgxwqR9JtQ0r8g1ZU5uZ.jpg	R	0	1989
+s	Ranma1/2	https://image.tmdb.org/t/p/w185/2xhhNHGVeNzUSqHU8etqTsu30Fg.jpg	R	0	2024
+s	Ransom	https://image.tmdb.org/t/p/w185/389wvOhuBHYX5TdQNCh1uQ2Ia3d.jpg	R	0	
+s	Ransom Canyon	https://image.tmdb.org/t/p/w185/cEPbLzK7wH2mvULOMOhRUWPDuRE.jpg	R	0	2025
+s	RapCaviar: Os Famosos do Rap	https://image.tmdb.org/t/p/w185/5KI1VEqL8jwR2hOpdMrBLUW0ul5.jpg	R	0	
+s	Rascal Does Not Dream of Bunny Girl Senpai	https://image.tmdb.org/t/p/w185/1OdHQ63ba3jZGJadIkHNv7ieEwQ.jpg	R	0	
+s	Rastro Perdido	https://image.tmdb.org/t/p/w185/8xAuh1KvxT9vHkJNwQIzyroMCqY.jpg	R	0	
+s	Ratched	https://image.tmdb.org/t/p/w185/hBM45Um4b3kBEsxEcUzpseWbV1R.jpg	R	0	
+s	Ratinho Sem Filtro	https://image.tmdb.org/t/p/w185/zz3ZdGwNzWTsXJW36belZiURURQ.jpg	R	0	
+s	Rattan	https://image.tmdb.org/t/p/w185/7iG3NZfZkyaxJSsJMerOkcZFgI8.jpg	R	0	
+s	Raul Seixas: Eu Sou	https://image.tmdb.org/t/p/w185/4PMDM72H4ippQrbTMphg3GEN2qX.jpg	R	0	2025
+s	Rauls	https://image.tmdb.org/t/p/w185/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg	R	0	2026
+s	Ravalear	https://image.tmdb.org/t/p/w185/4kHnq56sxfhNJbFGd0kNJGcIQVu.jpg	R	0	2026
+s	Rave Master	https://image.tmdb.org/t/p/w185/v1uUVHAXWxPemrR3Y2d0CsBPKX3.jpg	R	0	
+s	Raven of the Inner Palace	https://image.tmdb.org/t/p/w185/eJI1hJsSJNkKeIBs34qaDCSFbb5.jpg	R	0	
+s	Raw Terror	https://image.tmdb.org/t/p/w185/luAMx7V27gbIGFlWRB7c0kp5hEW.jpg	R	0	
+s	Ray Donovan	https://image.tmdb.org/t/p/w185/cwJ6nLNvX62By0yoLYWFhRelPkF.jpg	R	0	2013
+s	Raymond e Companhia	https://image.tmdb.org/t/p/w185/7GAzXwyluc4Ti6RSknclxjRwzv6.jpg	R	0	
+s	Razão e Sensibilidade	https://image.tmdb.org/t/p/w185/orYPEKHsB734AFFINcCbjT57Ifa.jpg	R	0	
+s	Raízes	https://image.tmdb.org/t/p/w185/5TVIaFg3z1cKVud7B2ch9Cpu766.jpg	R	0	
+s	RBD: A Família	https://image.tmdb.org/t/p/w185/v3bH1I62J7LW5NNy9MhDJ82ux2K.jpg	R	0	2007
+s	RDG: Red Data Girl	https://image.tmdb.org/t/p/w185/gUhAmjuu2hpAMdZNi0AI2Gsegwu.jpg	R	0	
+s	Re:CREATORS	https://image.tmdb.org/t/p/w185/kVxFvpttZ8V3zog5eoFmzMVFppy.jpg	R	0	
+s	Re:Monster	https://image.tmdb.org/t/p/w185/hos9sChhPb8FWUJUGkDBlzgLdx1.jpg	R	0	
+s	Re:ZERO -Starting Life in Another World-	https://image.tmdb.org/t/p/w185/ccG0ZfXOQ0834bIus4SwZrXtkyM.jpg	R	0	2016
+s	Reabilitação Canina	https://image.tmdb.org/t/p/w185/i4VOMfHtg0giCnErEsNFbYLMMib.jpg	R	0	2019
+s	Reacao - Reaksiyon		R	0	
+s	Reacher	https://image.tmdb.org/t/p/w185/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg	R	0	2022
+s	Real Time with Bill Maher	https://image.tmdb.org/t/p/w185/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg	R	0	
+s	Realeza	https://image.tmdb.org/t/p/w185/9m8s1YXtkyioGl1jOxey9PCLDAD.jpg	R	0	2025
+s	Reality Z	https://image.tmdb.org/t/p/w185/wJ56eshpiSkQUSqaCvCveKwnFNJ.jpg	R	0	
+s	Rearrange	https://image.tmdb.org/t/p/w185/vM5eb85Sfa7YSFMrNCQr1K29LdT.jpg	R	0	
+s	Reação Nuclear	https://image.tmdb.org/t/p/w185/6JGixD9P7hOhHBfiTpAdzWcpCxV.jpg	R	0	
+s	Rebelde	https://image.tmdb.org/t/p/w185/jnWn3erhjUIV9gJujypBNoBHqbL.jpg	R	0	2022
+s	Rebelde Brasil		R	0	
+s	Rebelião	https://image.tmdb.org/t/p/w185/9QbOaqffaOBJ56oa3oBaVQPQbU3.jpg	R	0	2026
+s	ReBoot	https://image.tmdb.org/t/p/w185/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg	R	0	1994
+s	Reboot	https://image.tmdb.org/t/p/w185/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg	R	0	2022
+s	Reborn	https://image.tmdb.org/t/p/w185/6x7mx9f3ufHCC3pNgMoMnzVo3jw.jpg	R	0	
+s	Reborn as a Cat	https://image.tmdb.org/t/p/w185/rvhjcsGKUCA3N9EnVVHQgFmaLAl.jpg	R	0	
+s	Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!	https://image.tmdb.org/t/p/w185/l2bXeBO6f2ZXgKh0ipYKyeMT98v.jpg	R	0	
+s	Reborn to Master the Blade: From Hero-King to Extraordinary Squire	https://image.tmdb.org/t/p/w185/4g5qdzlq0NCi1USbEI6Cq5S73V6.jpg	R	0	
+s	Receita da Boa	https://image.tmdb.org/t/p/w185/jyQ2DISRo2KjzJB8pQEGG4PCRlz.jpg	R	0	
+s	Receita de Amor	https://image.tmdb.org/t/p/w185/2A0vqTL2dohBp5Slv1fblnqfMkD.jpg	R	0	
+s	Receita do Amor - Aşkın Tarifi		R	0	
+s	Receiver	https://image.tmdb.org/t/p/w185/snVuizI42B08cB6DazARwg8CA60.jpg	R	0	
+s	Recomeço	https://image.tmdb.org/t/p/w185/2oc1mXGd8BNtoXAmCtebkZ0qagS.jpg	R	0	
+s	Recomeço em Família	https://image.tmdb.org/t/p/w185/tSF6bNRGMCYKxtL8Xmbp6IAuZJU.jpg	R	0	
+s	Record of Grancrest War	https://image.tmdb.org/t/p/w185/vMFSrDf4H10aE4xuOFGh6O5ftg.jpg	R	0	
+s	Record of Ragnarok	https://image.tmdb.org/t/p/w185/m28Ey0LYoeqzx7mdJ25NVUqRueB.jpg	R	0	2021
+s	Recorder To Randoseru	https://image.tmdb.org/t/p/w185/3cqIaFHdFO7bpbvda2P3NGAOEO9.jpg	R	0	
+s	Recovery of an MMO Junkie	https://image.tmdb.org/t/p/w185/fHq1f1TRQ3wW144A55nRLrsWKzN.jpg	R	0	
+s	Recruta	https://image.tmdb.org/t/p/w185/eT8Q1qqxuF0KXU5xF1uSQOPOagm.jpg	R	0	2022
+s	Recursos Humanos	https://image.tmdb.org/t/p/w185/4HIFxQUSu4EaP7T85DHWPob8QCM.jpg	R	0	2022
+s	Red Alert	https://image.tmdb.org/t/p/w185/8zVyTXoTXAKu7KKIOlsmId2k8TE.jpg	R	0	2025
+s	Red Election	https://image.tmdb.org/t/p/w185/mvmlsAfnk22XSJTDkwBoPtUobWt.jpg	R	0	
+s	Red Eye	https://image.tmdb.org/t/p/w185/hmNbB68i1zQ7xq7MY82eBujziYF.jpg	R	0	2024
+s	Red Light	https://image.tmdb.org/t/p/w185/96Upz586VYBWqaDjh1E78jdkX5i.jpg	R	0	
+s	Red Oaks	https://image.tmdb.org/t/p/w185/jGI54TyocVBOAAfPmq8sytJGxeG.jpg	R	0	
+s	Red River	https://image.tmdb.org/t/p/w185/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg	R	0	2026
+s	Red Rose	https://image.tmdb.org/t/p/w185/2aSS3Qc5rwtzqdGXiaT3lQgiNGv.jpg	R	0	
+s	Rede de Escuridão	https://image.tmdb.org/t/p/w185/szlrGF1bJabFO91RGrKNwL1bgWz.jpg	R	0	
+s	Redescobrindo o Amor	https://image.tmdb.org/t/p/w185/xHdS3PGYazc5k2zkujSsSVFh0dx.jpg	R	0	
+s	Redo of Healer	https://image.tmdb.org/t/p/w185/5OVWXeltSy2ZazkmfMMAPhhwWms.jpg	R	0	
+s	Reencarnado numa Máquina de Vendas, Agora Exploro a Masmorra	https://image.tmdb.org/t/p/w185/1wn8oE5BuR6qlShPO3nevPIRlj3.jpg	R	0	
+s	Reencarne	https://image.tmdb.org/t/p/w185/4ZVVj0ss7NbDQLptr5ccjLrbmst.jpg	R	1	2025
+s	Refletidas	https://image.tmdb.org/t/p/w185/biUWMvbHnUFm2wrsZLEh69KZe8F.jpg	R	1	
+s	Refollow	https://image.tmdb.org/t/p/w185/dobltyKbbyhg8faS2z7Owq6juZ.jpg	R	1	2025
+s	Reforma a Venda	https://image.tmdb.org/t/p/w185/jMCrCDfFIIlK9QxoJM9jD6U3ZJB.jpg	R	1	
+s	Reforma Aloha		R	1	2024
+s	Reforma com "R" Maiúsculo	https://image.tmdb.org/t/p/w185/qIGnVfD7Eeb9ZObk1nkgwnnJEGZ.jpg	R	1	
+s	Reforma em Familia: O Desafio de Mina	https://image.tmdb.org/t/p/w185/ampnbKuW9tsVZZaECY9ejNECrc3.jpg	R	1	
+s	Reforma em Família com Izzy	https://image.tmdb.org/t/p/w185/5mMdCiDOBjEhgAZPRHUIJuIiD0r.jpg	R	1	
+s	Reforma em Família com Karen e Mina	https://image.tmdb.org/t/p/w185/qmyUFaiQiY0WD0qiYfP1zAzzmWz.jpg	R	1	
+s	Reforma Inspirada	https://image.tmdb.org/t/p/w185/qXW4Vhut1Ob0VqnYopmVT5dK3gn.jpg	R	1	2023
+s	Reforma na Montanha: A Competição	https://image.tmdb.org/t/p/w185/AnZUnkxt50g9EceJC70NiRHKGlP.jpg	R	1	2024
+s	Reformando Hoteis	https://image.tmdb.org/t/p/w185/4nzV3ECW1fqBwQn7HMJG4yhRG9f.jpg	R	1	
+s	Reformar Para Vender: Dicas do Tarek		R	1	2020
+s	Reformas Criativas com Britt e Annie	https://image.tmdb.org/t/p/w185/gvSCp96bVFUHlDi9609OspXdZXe.jpg	R	1	
+s	Reformas de Luxo em Miami	https://image.tmdb.org/t/p/w185/ddr52b7GS73M7QAg3CVmUASTuS7.jpg	R	1	
+s	Reformas Inacreditáveis	https://image.tmdb.org/t/p/w185/v2zxaHcwOuMD6VswXlfYUq1eHX6.jpg	R	1	2022
+s	Refém	https://image.tmdb.org/t/p/w185/v8DFvODBDkqD4L6vH9YxrNXxIX3.jpg	R	1	2025
+s	Reféns	https://image.tmdb.org/t/p/w185/sPMSGy6OxQndxl1O0yLS4pZIQq4.jpg	R	1	
+s	Refúgio	https://image.tmdb.org/t/p/w185/yGXGEP6T5dnSlSlm7gnUISo4AID.jpg	R	1	
+s	Regalia: The Three Sacred Stars	https://image.tmdb.org/t/p/w185/9R1w0yRv9EXCrRZju6KxDsqJlPV.jpg	R	1	
+s	Registros Paranormais	https://image.tmdb.org/t/p/w185/g7t9dBRLmETc6tlHQkawRyswVbU.jpg	R	1	
+s	Regra do 8020 do Amor	https://image.tmdb.org/t/p/w185/sO3JXsf28koD6sdK3uAvkCC5RiI.jpg	R	1	
+s	Regras do Amor	https://image.tmdb.org/t/p/w185/zvgVTUnT7Dlo7VLmGhfdVhUL4bI.jpg	R	1	2007
+s	Regras Ocultas da Bíblia	https://image.tmdb.org/t/p/w185/afsE6rxxctxCDOwQw8mKzLlmx8z.jpg	R	1	2014
+s	Rei Davi	https://image.tmdb.org/t/p/w185/5sWqEJSGfLq6ssXFexDAB5PdopR.jpg	R	1	
+s	Rei Demônio Daimao	https://image.tmdb.org/t/p/w185/zQJbDAUkul82aRPiguq3D9iRQiN.jpg	R	1	
+s	Rei dos Stonks	https://image.tmdb.org/t/p/w185/6nn5IXppH0JW4zuiqWhPZ6HQm95.jpg	R	1	
+s	Rei e Conquistador	https://image.tmdb.org/t/p/w185/gWpYzUHlPOL9OSmpadeCHwYpIz1.jpg	R	1	2025
+s	Rei Lobo	https://image.tmdb.org/t/p/w185/91zwIlegbqaWKBJbXv473q4yJ7h.jpg	R	1	2025
+s	Rei Tut	https://image.tmdb.org/t/p/w185/GpvHrCZyEqcBpXL6DQz4OzL8yF.jpg	R	1	
+s	Reign	https://image.tmdb.org/t/p/w185/qyv9pTDMIaaY13Vc7hfm7wuPG1r.jpg	R	1	
+s	Reign Supreme	https://image.tmdb.org/t/p/w185/cNeokx65wCqXHJLnEWQazIIcYRQ.jpg	R	1	
+s	Reinado	https://image.tmdb.org/t/p/w185/qyv9pTDMIaaY13Vc7hfm7wuPG1r.jpg	R	1	
+s	Reincarnated as a Dragon Hatchling	https://image.tmdb.org/t/p/w185/wwleFyKVSzCw2GkdJTwXplHsPZp.jpg	R	1	
+s	Reino	https://image.tmdb.org/t/p/w185/3W2TfU7K27NRJoW4pFcVHXXUUIT.jpg	R	1	2025
+s	Reino Animal	https://image.tmdb.org/t/p/w185/69ZVRhrnIeF68XX2Piu8qkc5tRZ.jpg	R	1	2016
+s	Reino da Conquista	https://image.tmdb.org/t/p/w185/3Xp1nI718dETxUIunSKDwMm7xRL.jpg	R	1	
+s	Reino Selvagem	https://image.tmdb.org/t/p/w185/enFEK6VySCYv2QI288dNwblQAwL.jpg	R	1	
+s	Reinos de Fogo		R	1	
+s	Reinos Ocultos da África	https://image.tmdb.org/t/p/w185/Z9Sn3NpGzy0g9BiiWKnT4SdbcJ.jpg	R	1	
+s	Reinício	https://image.tmdb.org/t/p/w185/1q42BNMaiUu9OSN9W14vbIqce6n.jpg	R	1	
+s	Reis	https://image.tmdb.org/t/p/w185/r43ZcZmdN7pqSgCv67nGhjN35lM.jpg	R	1	2022
+s	Reis de Joanesburgo	https://image.tmdb.org/t/p/w185/uV8E8KJTuIoiU09rUgxb3RLHDzs.jpg	R	1	
+s	Reis do Crime	https://image.tmdb.org/t/p/w185/gxEdHGBqaM3kL35AmEAhbfwaE6n.jpg	R	1	
+s	Relatos do Front A Outra Face do Cartao Postal	https://image.tmdb.org/t/p/w185/aFsbjoc9HUUQXxRXIlK6q7coCvG.jpg	R	1	
+s	Release that Witch	https://image.tmdb.org/t/p/w185/xoWmN0GRXtriUFMb8lJCyezQD5Y.jpg	R	1	
+s	Release the Spyce	https://image.tmdb.org/t/p/w185/bebou99kYubm1xYBpiO0psbxYRM.jpg	R	1	
+s	Relembre	https://image.tmdb.org/t/p/w185/ppHm3nlWpaxzIzbIKAWKR5Atng8.jpg	R	1	
+s	ReLIFE	https://image.tmdb.org/t/p/w185/oavCFoklxWAqPHSbuPaDZCZQ0gB.jpg	R	0	
+s	Remedy	https://image.tmdb.org/t/p/w185/rOLtmCrX4TYx5QJCwAbI1hMlqeA.jpg	R	1	
+s	Remy & Boo	https://image.tmdb.org/t/p/w185/3fypRYITEs6t3aMcrFxwVsEUXrQ.jpg	R	1	
+s	Ren e Stimpy		R	1	1991
+s	Ren Faire		R	1	2024
+s	Ren Yu	https://image.tmdb.org/t/p/w185/7OEUa475TU6ECokYdVCrSjvaBSg.jpg	R	1	2026
+s	Renai Flops	https://image.tmdb.org/t/p/w185/oCxUN465HVHhLwqRFd30hwqCjrs.jpg	R	1	
+s	Renascendo Como Novato	https://image.tmdb.org/t/p/w185/bFd3x79JItzVrQdj2J0O5cfiHOF.jpg	R	1	
+s	Renascendo Rico	https://image.tmdb.org/t/p/w185/3AkAZADShWXNOc6W5PwMTaBK4Ga.jpg	R	1	
+s	Renascer	https://image.tmdb.org/t/p/w185/kXDOzn7rXgF65KWFxzDWZaHgKwm.jpg	R	1	2024
+s	Renascido para o Asfalto	https://image.tmdb.org/t/p/w185/zvKJGYwO8VpUFgWjTKM0JAjLRge.jpg	R	1	
+s	Renascimento	https://image.tmdb.org/t/p/w185/kdPAN9ufAvAkeAU85V2A1SLIS3G.jpg	R	1	2026
+s	Renegade Immortal	https://image.tmdb.org/t/p/w185/zlJ4dqSnoraUSB821BZEGUcveP9.jpg	R	1	2023
+s	Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches	https://image.tmdb.org/t/p/w185/eVRioDYq4CplRvEuCqLmFX1spQ2.jpg	R	1	
+s	Rensga Hits!	https://image.tmdb.org/t/p/w185/3JA7HYJ7TS9y4MY5um1cws9mzIx.jpg	R	1	
+s	Rent-a-Girlfriend	https://image.tmdb.org/t/p/w185/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg	R	1	
+s	Reparos em Família	https://image.tmdb.org/t/p/w185/7CGvzN6cjzOkmtoWqQdgEZRhQfy.jpg	R	1	2025
+s	Repatriado	https://image.tmdb.org/t/p/w185/nuLMODGCjNo5eBpQG7LjD65BaLY.jpg	R	1	
+s	Repolho Sua Vida	https://image.tmdb.org/t/p/w185/9PtLB2E5noBuRgT0oZ1lyiSYlrj.jpg	R	1	2026
+s	Reprovado	https://image.tmdb.org/t/p/w185/iBdJnzYk4jiOJqPytCBDuWayvCK.jpg	R	1	
+s	República Selvagem	https://image.tmdb.org/t/p/w185/6VgbfzIeBPYaq6hzCIZi0GEuESB.jpg	R	1	
+s	Requiem	https://image.tmdb.org/t/p/w185/ahEpW6eJIc5CT3GECpXDG477aC4.jpg	R	1	2018
+s	Requiem of the Rose King	https://image.tmdb.org/t/p/w185/faSyG7UFdwfmQQw8n2NnH6eFmhl.jpg	R	1	
+s	RErideD: Tokigoe no Derrida		R	0	
+s	Reservation Dogs	https://image.tmdb.org/t/p/w185/t6hqwD5oQRGgNrZKN71BQYxteC1.jpg	R	1	
+s	Resgate 193	https://image.tmdb.org/t/p/w185/s1xAF8PJuggaauL6uhz5r1nEv1m.jpg	R	1	
+s	Resgate em Malibu - A Série	https://image.tmdb.org/t/p/w185/gwRzHNKDQ98csaZ0OZOfKBk2MWi.jpg	R	1	
+s	Resident Alien	https://image.tmdb.org/t/p/w185/5van3ktOTqWr5lcixh5aR8NlqqW.jpg	R	1	2021
+s	Resident Evil: A Série	https://image.tmdb.org/t/p/w185/l2Clkkh64pW0ZDyU7pYMghb51ob.jpg	R	1	
+s	Resident Evil: No Escuro Absoluto	https://image.tmdb.org/t/p/w185/xyQEqeCLAyHv43Nlh1nESbFqke4.jpg	R	1	2021
+s	Resident Playbook	https://image.tmdb.org/t/p/w185/rTUxQBriK8fkr4n0qijjkSGiBb3.jpg	R	1	2025
+s	Residential Rage	https://image.tmdb.org/t/p/w185/mYFUyDanGQxfYYbZZ8vG3Squ2Vs.jpg	R	1	
+s	Resistencia Negra	https://image.tmdb.org/t/p/w185/uXWAg97bSFoiDsfUfRRqu5Q14t5.jpg	R	1	
+s	Respira	https://image.tmdb.org/t/p/w185/7kCGAnGKJyPlyc4rSn6FSTo59zh.jpg	R	1	2024
+s	Respire!	https://image.tmdb.org/t/p/w185/cQkebNKStYeEK16O9y8N2zNINli.jpg	R	1	
+s	Ressurreição	https://image.tmdb.org/t/p/w185/2gIZIUnODSVSyEVBqYWGJRJ2ayr.jpg	R	1	2025
+s	Restauradores de Rust Valley	https://image.tmdb.org/t/p/w185/iie281wQpFiaGq3KBCrN1Yhq3LG.jpg	R	1	
+s	Restaurando Casas com Dave e Jenny	https://image.tmdb.org/t/p/w185/sVmrOv5hMwFHCQG3SjeJKqqA1gC.jpg	R	1	2019
+s	Restaurando Casas de Fazenda	https://image.tmdb.org/t/p/w185/bvdPP4Oru7l468hdBFynlP5jNja.jpg	R	1	2021
+s	Restaurando Casas de Fazenda: Negócio Arriscado	https://image.tmdb.org/t/p/w185/qIspW3UjHaWTF642GK2hKKdz2hZ.jpg	R	1	
+s	Restaurant to Another World	https://image.tmdb.org/t/p/w185/2k2c8LswDVD09KBnFepBtZwgD8x.jpg	R	1	
+s	Restaurantes em Risco	https://image.tmdb.org/t/p/w185/20I6eNGgJdag3h9oR8s7nC5vYJB.jpg	R	1	
+s	Restaurantes no Fim do Mundo	https://image.tmdb.org/t/p/w185/eISdT1PO9GwFk1SwbHGi1b2rNyp.jpg	R	1	
+s	Retaliação	https://image.tmdb.org/t/p/w185/9bGsWyHVVqo0hAfk8VlAGOHLPin.jpg	R	1	
+s	Retidos na Fronteira	https://image.tmdb.org/t/p/w185/mXhGyxIK7YR5aNn6YbaAVheo62W.jpg	R	1	
+s	Retrato Falado	https://image.tmdb.org/t/p/w185/g8WfEecQXm0sjJZKlvg5r7sBmiL.jpg	R	1	
+s	Retratos da Juventude	https://image.tmdb.org/t/p/w185/AuDQ47Fr49hmX7QLtRd72QZJqSk.jpg	R	1	
+s	Retrospectiva 2021 Edição S01		R	1	
+s	Retrospectiva 2021: Edição Globoplay	https://image.tmdb.org/t/p/w185/utfvHUoyudhB3QavKvcIvtsA2Y8.jpg	R	1	
+s	Retrospectiva 2022_ Edição S01		R	1	
+s	Retrospectiva 2023 Edicao S01		R	1	
+s	Reuniao ao Luar	https://image.tmdb.org/t/p/w185/uD5XitIpS3CYlNLGRszCrifBRQT.jpg	R	1	
+s	Reunião de Família	https://image.tmdb.org/t/p/w185/4FSp6X34Qnol84MtcTia1ibAQrI.jpg	R	1	
+s	Revelações de Família	https://image.tmdb.org/t/p/w185/eiBgL2QD979b6ijjlAxNVLH4vyc.jpg	R	1	
+s	Revelações Pré-históricas	https://image.tmdb.org/t/p/w185/9ywNXPHZBNwyELWrcWBFxACmULc.jpg	R	1	2022
+s	Revenge	https://image.tmdb.org/t/p/w185/qx7XytRgg1F03NN5BoK8jx3Cyft.jpg	R	1	2011
+s	Revenger	https://image.tmdb.org/t/p/w185/2PhIlOuZHcoV40Tyhv5D2koEdZi.jpg	R	1	
+s	Reverse	https://image.tmdb.org/t/p/w185/zNXbnY08OLU1RtbH58wanAj5fG9.jpg	R	1	2026
+s	Revisions	https://image.tmdb.org/t/p/w185/h3UAL7EqEXDTfvCFQfbAyujw2Vd.jpg	R	1	
+s	Revival	https://image.tmdb.org/t/p/w185/xf2u02mLodDN2ujMSfLFDkPVFac.jpg	R	1	2025
+s	Revolução	https://image.tmdb.org/t/p/w185/pNyg4V6kuDstSSxk6Q9GgaBn4B8.jpg	R	1	
+s	Rey Mysterio vs A Escuridão	https://image.tmdb.org/t/p/w185/gTW6HrsIdnvUSb7XwJSOCCZ3cKz.jpg	R	1	
+s	Reyka	https://image.tmdb.org/t/p/w185/t1aNw7x7YrXxyG1aPmXKGTuo0rJ.jpg	R	1	2021
+s	Rezar e Obedecer	https://image.tmdb.org/t/p/w185/mMxTOnOUh9uOI3cylkpAq9M85od.jpg	R	1	
+s	Rezero Starting Life in Another World	https://image.tmdb.org/t/p/w185/ccG0ZfXOQ0834bIus4SwZrXtkyM.jpg	R	1	
+s	RFDS: Royal Flying Doctor Service	https://image.tmdb.org/t/p/w185/fFrIkxTASkznhAHtaGlEkkALfDO.jpg	R	0	2021
+s	Rhythm Flow France	https://image.tmdb.org/t/p/w185/mqS8SMxZFknlasRX1djvWGe83xS.jpg	R	1	
+s	Riacho Doce	https://image.tmdb.org/t/p/w185/ruk7qTdwkxYq1f7mIudZu4HYdAP.jpg	R	1	
+s	Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School	https://image.tmdb.org/t/p/w185/A45lOrx7PJRjWrwlTAg09cUosQJ.jpg	R	1	
+s	Rick and Morty The Anime	https://image.tmdb.org/t/p/w185/7D8imzmWsua7Plk5TRDX6q8M97u.jpg	R	1	
+s	Rick e Morty	https://image.tmdb.org/t/p/w185/5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg	R	1	2013
+s	Rick e Morty/Rick and Morty	https://image.tmdb.org/t/p/w185/6PEoR2YaP9YumJ2EC9LDwp7c2HX.jpg	R	1	2013
+s	Ricos	https://image.tmdb.org/t/p/w185/tjlvIQXAcE2RnJyBm8VedYNDpLS.jpg	R	1	2022
+s	Ricos e Pobres - Zengin ve Yoksul		R	1	
+s	Ridley Jones	https://image.tmdb.org/t/p/w185/6BzkRAldoqpolMuAmNa9XnbMw83.jpg	R	1	
+s	Ridley Jones: A Guardiã do Museu	https://image.tmdb.org/t/p/w185/6BzkRAldoqpolMuAmNa9XnbMw83.jpg	R	2	2021
+s	Rigo	https://image.tmdb.org/t/p/w185/cpNVaiWGuKcUubMQgq3Ee6F9HBq.jpg	R	2	
+s	Rikei ga Koi ni Ochita no de Shoumei shitemita	https://image.tmdb.org/t/p/w185/pokU2f5EgD5E6EJoK9jhfbkQNXe.jpg	R	2	
+s	Rikuoh	https://image.tmdb.org/t/p/w185/jGdabJfjsJzlGPr3OaLNHABeQ1k.jpg	R	2	
+s	RILAKKUMA	https://image.tmdb.org/t/p/w185/daHe9FgalV98dq9FyWpXNyF2ElN.jpg	R	0	2026
+s	Ringo. Glória e Morte	https://image.tmdb.org/t/p/w185/hiYl3F7R67qh2bIHsoinTKX5lze.jpg	R	2	2023
+s	Rio Connection	https://image.tmdb.org/t/p/w185/51xziXgkyx9Lx2zf5VUiA8f5JOT.jpg	R	2	
+s	Rio da Lua	https://image.tmdb.org/t/p/w185/3v9jyFqdmucMTo1BURLvgtGny0O.jpg	R	2	
+s	Rio Heroes	https://image.tmdb.org/t/p/w185/6QqB9WxeV9htZTr4LQ9VThIrUNh.jpg	R	2	
+s	Rio Sangrento	https://image.tmdb.org/t/p/w185/r9xXATAuqybQtidyTYSNwVfLt5Q.jpg	R	2	
+s	Rio Sem Retorno	https://image.tmdb.org/t/p/w185/4VnwFQyDgAVN7tL7SPGe0AwngRd.jpg	R	2	
+s	Rio Shore	https://image.tmdb.org/t/p/w185/6tjsY2ez4KiREhDJUGyWInjoYRz.jpg	R	2	
+s	Rio-Paris: A Tragédia do Voo 447	https://image.tmdb.org/t/p/w185/jKAfGX3Zc5ZAWKB899u7RHOxDzR.jpg	R	2	2024
+s	RIPLEY	https://image.tmdb.org/t/p/w185/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg	R	0	2024
+s	Ripple	https://image.tmdb.org/t/p/w185/wbkEl9FU1eCdoatYKuK9LW7LvnC.jpg	R	2	2025
+s	Riquezas Insanas da Antiguidade	https://image.tmdb.org/t/p/w185/hXMv8rLjgPxWhxpmFmQAWFknqqc.jpg	R	2	2022
+s	Ririsa, Uma Garota em 2.5D	https://image.tmdb.org/t/p/w185/weal0UrYsys21fYpFFv3iGyPemq.jpg	R	2	2024
+s	Risco Iminente	https://image.tmdb.org/t/p/w185/9XUr6YLnXRkFU2J25fR0zauzsrI.jpg	R	2	
+s	Rise Again	https://image.tmdb.org/t/p/w185/tuwxVTxBmxjzDvfeXqsiMquVzy8.jpg	R	2	2026
+s	Ristorante Paradiso	https://image.tmdb.org/t/p/w185/vL7c0BsUpckCIRfRc3xKAa8K2Ii.jpg	R	2	
+s	Rita	https://image.tmdb.org/t/p/w185/1DVjL6rDc1B73rwYMWSgZMgYSGe.jpg	R	2	
+s	Ritmo + Flow	https://image.tmdb.org/t/p/w185/2AiFfyaCIykAbMjM7i2dBlyhWCW.jpg	R	2	2019
+s	Ritmo + Flow: França	https://image.tmdb.org/t/p/w185/mqS8SMxZFknlasRX1djvWGe83xS.jpg	R	2	
+s	Ritmo + Flow: Itália	https://image.tmdb.org/t/p/w185/f1df6wsgeyhvrbbt420NLKYikpH.jpg	R	2	
+s	Ritmo Selvagem	https://image.tmdb.org/t/p/w185/twXlwOwEyw21Qf2xe6gGl1saove.jpg	R	2	
+s	RIV4LIDADES	https://image.tmdb.org/t/p/w185/z4X4IkwzRGihEeuVwMHe96CAlWT.jpg	R	0	2025
+s	Rivais	https://image.tmdb.org/t/p/w185/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg	R	2	2024
+s	Rivais / Rivals	https://image.tmdb.org/t/p/w185/2eZUuadthmjqOaZnCQwjFCDY5Td.jpg	R	2	
+s	Rivais do Críquete: Índia x Paquistão	https://image.tmdb.org/t/p/w185/zJGdESNIRq7rXBcqACqrkmrWdb6.jpg	R	2	2025
+s	Rivalidade Amigável		R	2	2025
+s	Rivalidade Ardente	https://image.tmdb.org/t/p/w185/jBnh3nFkZWee9DszG5PCABTXRii.jpg	R	2	2025
+s	Rivalidades Fatais	https://image.tmdb.org/t/p/w185/g5AEtqcQhLYme8wwSNkm3RXNfBn.jpg	R	2	
+s	Riverdale	https://image.tmdb.org/t/p/w185/d8mmn9thQ5dBk2qbv6BCqGUXWK3.jpg	R	2	2017
+s	Riviera	https://image.tmdb.org/t/p/w185/tBNwUFHjo4BgKU7thgrlwbWut3z.jpg	R	2	
+s	Rizelmine	https://image.tmdb.org/t/p/w185/y4v22tWtRbTBh5ArN4J667ALFKa.jpg	R	2	
+s	Rizzoli & Isles	https://image.tmdb.org/t/p/w185/kuCNyr4XVQ4MZWiNjVS6DypE988.jpg	R	2	2010
+s	Rizzoli e Isles	https://image.tmdb.org/t/p/w185/g1Vsx8iEKxVk6JfxVQEqtPYahqh.jpg	R	2	
+s	Ro-Kyu-Bu!	https://image.tmdb.org/t/p/w185/pTjtpplRsx4dCA89RBTtsH1io5o.jpg	R	2	
+s	Road Home	https://image.tmdb.org/t/p/w185/tBz3BjIxrRCfhhlpqtxlCwD5Af9.jpg	R	2	
+s	Road Trip em Duas Rodas: Coreia	https://image.tmdb.org/t/p/w185/lTXIBpGH3ub2diJX3kbnzRroHdW.jpg	R	2	
+s	RobiHachi	https://image.tmdb.org/t/p/w185/1uyonI8Ws5qWCRj7D4CYVnRpRvx.jpg	R	2	
+s	Robin Hood	https://image.tmdb.org/t/p/w185/8rc0CmErcqvncULcq5IEVkBvbHP.jpg	R	2	2025
+s	RoboCop: The Animated Series	https://image.tmdb.org/t/p/w185/rIdaPIehrNdQvNNrVQs0da1kaEQ.jpg	R	2	1988
+s	RoboGobo	https://image.tmdb.org/t/p/w185/jRpeRCcUH7rPgKlzSXdSNptYaZ7.jpg	R	2	2025
+s	Robotics;Notes	https://image.tmdb.org/t/p/w185/qqnEPUsT6qqq3jT8QCD9Z9SkETe.jpg	R	2	
+s	Robô Sapiens	https://image.tmdb.org/t/p/w185/p0KZKAbWQfSJgeGQ20epIB8eav6.jpg	R	2	
+s	Rock In Rio	https://image.tmdb.org/t/p/w185/n8Z5nYTmYL03NTD4AdpJydAC2d3.jpg	R	2	2022
+s	Rock In Rio – A História	https://image.tmdb.org/t/p/w185/h5jSlHnXYZ1xJvVbUkkkxpgSRKW.jpg	R	2	
+s	Rock Story	https://image.tmdb.org/t/p/w185/oulsdtZHkqLl73fYr1C3SpBCrVZ.jpg	R	2	2016
+s	Rocket Power	https://image.tmdb.org/t/p/w185/2As5aMc84mtTurD2DfDLytNLhkh.jpg	R	2	
+s	Rocketeer	https://image.tmdb.org/t/p/w185/jkrGFCn9Yb0Lbb4kGROohoJ2gxM.jpg	R	2	
+s	Rocky & Hudson Os Cowboys Gays		R	2	
+s	Rocky & Hudson: Os Caubóis Gays	https://image.tmdb.org/t/p/w185/7WGHV4sPaZ3jFPXPrhWz8wuTNg6.jpg	R	2	
+s	Rocky &amp; Hudson: Os Caubóis Gays	https://image.tmdb.org/t/p/w185/7WGHV4sPaZ3jFPXPrhWz8wuTNg6.jpg	R	2	
+s	Roda de Fogo	https://image.tmdb.org/t/p/w185/9g38SsaZP7eLOD73VWmQphFAfBJ.jpg	R	2	1986
+s	Rodeios Implacáveis	https://image.tmdb.org/t/p/w185/dtsDLKChsbvI1VxU5DGK8qercQX.jpg	R	2	
+s	Rojst	https://image.tmdb.org/t/p/w185/1AdqTJuBldsmHo7wHdW7gj8hA29.jpg	R	2	2018
+s	Rokka ~Braves of the Six Flowers~	https://image.tmdb.org/t/p/w185/t9O20KwN1jPX3nt6CqJW6A7wLjT.jpg	R	2	
+s	Rokuhoudou Yotsuiro Biyori	https://image.tmdb.org/t/p/w185/s7UxET1bD7zEoO4TzwUUHMeH28N.jpg	R	2	
+s	ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!	https://image.tmdb.org/t/p/w185/nH6Ch1q5rwdRs56bYTA9wuOhfbL.jpg	R	0	2026
+s	Roller Coaster	https://image.tmdb.org/t/p/w185/hKPRis3SQLVTBpyOc0s9fYICzxp.jpg	R	2	2025
+s	Rolling Kitchen Brasil	https://image.tmdb.org/t/p/w185/vL0xApc1QEcOOA1pQ6vOZrR0sj5.jpg	R	2	
+s	Roma	https://image.tmdb.org/t/p/w185/yzRt2ISorcvApXFUNJFQfMKGclL.jpg	R	2	2005
+s	Roma: Ascensão e Queda de um Império	https://image.tmdb.org/t/p/w185/o0u5DhBzlPNQ1cgtX4oAZKApov3.jpg	R	2	
+s	Romance Excentrico	https://image.tmdb.org/t/p/w185/j76kcbugBcDLk7FvbVAK0sL0JPo.jpg	R	2	
+s	Romance Is a Bonus Book	https://image.tmdb.org/t/p/w185/xJh8TVXCNjGA3ZPLJA969JJNoSB.jpg	R	2	
+s	Romanceiro	https://image.tmdb.org/t/p/w185/6U0yAl7QCxesaTzd8IL4fmLzkzB.jpg	R	2	
+s	Romantic Killer	https://image.tmdb.org/t/p/w185/b6nww3xaBSi9pQWfePBbKb5PTnj.jpg	R	2	2022
+s	Romelia War Chronicle	https://image.tmdb.org/t/p/w185/2wqyITVWs1wZMih2VraylRjqzCo.jpg	R	2	
+s	Romeo no Aoi Sora		R	2	
+s	Romeo x Julieta	https://image.tmdb.org/t/p/w185/ePfk141oZ4Wra3vAsudDjfEE0qs.jpg	R	0	
+s	Romina Poderosa	https://image.tmdb.org/t/p/w185/7x1fR7YoXWphEbaQFeZZ34g2BGd.jpg	R	2	
+s	Romulus	https://image.tmdb.org/t/p/w185/AjW7vdqgPG3ooQEdIp4P3EdkDQr.jpg	R	2	2020
+s	Romário, O Cara	https://image.tmdb.org/t/p/w185/p3dgo8owxyBZIXiYBuQuS296pD9.jpg	R	2	2024
+s	Românticos Anônimos	https://image.tmdb.org/t/p/w185/fhJY3SPcC91sN6uDz97JhhSuuWC.jpg	R	2	2025
+s	Ron Kamonohashi's Forbidden Deductions	https://image.tmdb.org/t/p/w185/iMidG4GQACdDmSJSfLAXZrqVVcA.jpg	R	2	
+s	Ronaldinho Gaúcho	https://image.tmdb.org/t/p/w185/zYdSaQLM8w3NMuBnjRPjqpiUnyp.jpg	R	2	2026
+s	Rookie Blue	https://image.tmdb.org/t/p/w185/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg	R	2	2010
+s	Rookie Cops: Os Novatos	https://image.tmdb.org/t/p/w185/5pJDrDCIo9Y5TukkLawmYKmoXm9.jpg	R	2	2022
+s	Room 104	https://image.tmdb.org/t/p/w185/wOyn9r9VC2pJhXasUKxlpEmCAGV.jpg	R	2	
+s	Room Camp	https://image.tmdb.org/t/p/w185/pIciB0LZdxBTYEo6a5be97LyTgc.jpg	R	2	
+s	Roommates of Poongduck 304	https://image.tmdb.org/t/p/w185/30j5IWdw5u6XsVWmUUscOmpVUNu.jpg	R	2	
+s	Roosevelt: Um Capítulo na História Americana	https://image.tmdb.org/t/p/w185/kO3dSj4pdzwNYLsIDnTIVjc4tvl.jpg	R	2	2023
+s	Rooster	https://image.tmdb.org/t/p/w185/aikvD4Nu7N6ekbrXNua8vJlO8JU.jpg	R	2	2026
+s	Rooster Fighter	https://image.tmdb.org/t/p/w185/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg	R	2	2026
+s	RoOT	https://image.tmdb.org/t/p/w185/zz3LT75U3EEOl3ZrZlWEhmJnICH.jpg	R	2	
+s	Roque Santeiro	https://image.tmdb.org/t/p/w185/s0QfibQWfO4MllM0MVX6THEM5dV.jpg	R	2	1985
+s	Rosa Negra - Rosa Preta - Karagul		R	2	
+s	Rosalinda	https://image.tmdb.org/t/p/w185/gdArtmsPUxWjQeClnuQsxRpFKQF.jpg	R	2	1999
+s	Rosario + Vampire	https://image.tmdb.org/t/p/w185/yVoA47fQASCW18vToWeNPFAVAch.jpg	R	2	
+s	Rosario Tijeras	https://image.tmdb.org/t/p/w185/x6U3P5rG73AWfXy94wXlVZO3fGc.jpg	R	2	2016
+s	Rosario Tijeras Mexico	https://image.tmdb.org/t/p/w185/x6U3P5rG73AWfXy94wXlVZO3fGc.jpg	R	2	
+s	Rosas - Roses - Ask Yarasi		R	2	
+s	Rosas e Pecados - Guller ve Gunahlar	https://image.tmdb.org/t/p/w185/3Qwhs7xxf9LILllWLnxbSaCBNDf.jpg	R	2	
+s	Rose Red - A Casa Adormecida	https://image.tmdb.org/t/p/w185/5GvAUv97OhCLKkoK8ksEeWLhsMc.jpg	R	2	
+s	Rosewood	https://image.tmdb.org/t/p/w185/zjrfQbFzmOaOrgEbJHG2eIwjKbv.jpg	R	2	
+s	Roswell, New Mexico	https://image.tmdb.org/t/p/w185/gU19YwCQXCoeQ3PcIPTOHwY5l7k.jpg	R	2	
+s	Rota 66: A Polícia que Mata	https://image.tmdb.org/t/p/w185/jx5FQYkDDGtbe1b9RQpH6wflenO.jpg	R	2	
+s	Rotas do Odio	https://image.tmdb.org/t/p/w185/cRjGc1Am6dflcMGlxujUJsNWvsr.jpg	R	2	
+s	Roubo - Kara		R	2	
+s	Roubos Inacreditáveis	https://image.tmdb.org/t/p/w185/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg	R	2	
+s	Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu	https://image.tmdb.org/t/p/w185/eW7WipQUnl4zFEqGyoZxDvhgMYK.jpg	R	2	
+s	Round 6	https://image.tmdb.org/t/p/w185/6gcHdboppvplmBWxvROc96NJnmm.jpg	R	2	2021
+s	Round 6: O Desafio	https://image.tmdb.org/t/p/w185/sUolfAUop5JtKkO0fSq33r9KCKW.jpg	R	2	2023
+s	Roupa Suja	https://image.tmdb.org/t/p/w185/m5aNvHRji41yDluBqNA8w3zse2y.jpg	R	2	2023
+s	Roupa Suja - Kirli Sepeti -	https://image.tmdb.org/t/p/w185/m5aNvHRji41yDluBqNA8w3zse2y.jpg	R	2	
+s	Route 187	https://image.tmdb.org/t/p/w185/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg	R	2	2026
+s	Royal Crackers	https://image.tmdb.org/t/p/w185/cWcOkakVjLxqALDCYOt0fjjrNzw.jpg	R	2	2023
+s	Royal Pains	https://image.tmdb.org/t/p/w185/4WW26JPHeG5mgrFkgjvv3Qmgcwg.jpg	R	2	2009
+s	Rozen Maiden	https://image.tmdb.org/t/p/w185/jSflghBLgd1bxUXunTloOljbI47.jpg	R	2	
+s	Rozen Maiden S2		R	2	
+s	RPG Real Estate	https://image.tmdb.org/t/p/w185/kpPUNeSzYgKCTVNfTIJiXOJ0Jhn.jpg	R	0	
+s	RU	https://image.tmdb.org/t/p/w185/4KLX2hdcx7PxEUGmHx8uyC8RvMT.jpg	R	0	
+s	Rua Augusta	https://image.tmdb.org/t/p/w185/uUpwZkS5qDqrxx0ikBQ7hekgTKU.jpg	R	2	
+s	Rua Do Sobe E Desce Numero Que Desaparece	https://image.tmdb.org/t/p/w185/yioxliStcX5P7LfMdVDxWtrN6T7.jpg	R	2	
+s	Rua Dálmatas 101	https://image.tmdb.org/t/p/w185/hEevWtGNwCzjFzPAzAjelDaoiMG.jpg	R	2	
+s	Ruas Mundo a Fora		R	2	
+s	Ruas Mundo Afora	https://image.tmdb.org/t/p/w185/y2bntjWVQqZRt4HTo9NGq1MdFac.jpg	R	2	
+s	Rubble e Sua Turma	https://image.tmdb.org/t/p/w185/onaukOhb1ZwvNk5cOlIi53aMXFo.jpg	R	2	
+s	Rubiales vs Hermoso The World Cup Kiss	https://image.tmdb.org/t/p/w185/lyyvHEJT5r5jUgPaGu9O9zF0Z8N.jpg	R	2	
+s	Ruby e Jodi Uma Seita de Pecado e Poder	https://image.tmdb.org/t/p/w185/kIf04tiubOunUrs5dv3YBWYxbWt.jpg	R	2	
+s	Rubí	https://image.tmdb.org/t/p/w185/b5uaSAVnHONZjKX6u5z4dSELKH3.jpg	R	2	2004
+s	Rubí - Rubi	https://image.tmdb.org/t/p/w185/4is6W2WoOyP0mL3qAMeCk06DrJ2.jpg	R	2	
+s	Rugido	https://image.tmdb.org/t/p/w185/59lsjEWn0eWbOF6lBnob8cogdGx.jpg	R	3	2022
+s	Rugrats	https://image.tmdb.org/t/p/w185/bMpBRY1btB3lQpUme8V1zOviPPl.jpg	R	3	
+s	Rugrats: Os Anjinhos	https://image.tmdb.org/t/p/w185/bMpBRY1btB3lQpUme8V1zOviPPl.jpg	R	3	1991
+s	Ruhun Duymaz		R	3	
+s	Rules of The Game		R	3	
+s	Rumble Garanndoll	https://image.tmdb.org/t/p/w185/vhAjlkMNe5bEafBNOYe6xO6un7t.jpg	R	3	
+s	Rumo ao Desconhecido	https://image.tmdb.org/t/p/w185/oWnQbuEFNmMP8fDZa85HlemoZXY.jpg	R	3	
+s	Rumo ao Desconhecido: Especial De Volta para o Futuro	https://image.tmdb.org/t/p/w185/4RvOtsGW7XMpAWRyB1WPU8DP3bp.jpg	R	3	2021
+s	Rumo ao Desconhecido: Mistérios Paranormais	https://image.tmdb.org/t/p/w185/3aOqxLdfKmCXd4KFevAmrKKjjwX.jpg	R	3	2020
+s	Rumo ao Maravilhoso	https://image.tmdb.org/t/p/w185/pBXwnHGkTlIAzTaDdUpYK5Olj3p.jpg	R	3	
+s	Rumo às Estrelas	https://image.tmdb.org/t/p/w185/d2i50h29kl72iLhMsCSqvhf5lbd.jpg	R	3	
+s	RUN	https://image.tmdb.org/t/p/w185/qXhhcxHyLgU9M7bxtfoW32rHwY4.jpg	R	0	
+s	Run Coyote Run	https://image.tmdb.org/t/p/w185/8CgAjOVpgPWZEAvpFnXwE0ygUC6.jpg	R	3	
+s	Run the World	https://image.tmdb.org/t/p/w185/bsMOr1rfG0Vk5sneiWQVegYHfSv.jpg	R	3	
+s	Run with the Wind	https://image.tmdb.org/t/p/w185/21gPLUB0yxNz3cDJLsSOa21KZdP.jpg	R	3	
+s	Running man	https://image.tmdb.org/t/p/w185/4m46Z37nLSRoZaAycVMeZZy9aUB.jpg	R	3	
+s	Runway de Waratte		R	3	
+s	RuPaul's Drag Race Global All Stars	https://image.tmdb.org/t/p/w185/jbtW0zyr2fwo6SEOLK9jbq7ihZZ.jpg	R	2	2024
+s	RuPaul's Drag Race: All Stars	https://image.tmdb.org/t/p/w185/9UlMrxgchiajwNzJXosGOTmtx3h.jpg	R	2	
+s	RuPauls Drag Race All Stars	https://image.tmdb.org/t/p/w185/9UlMrxgchiajwNzJXosGOTmtx3h.jpg	R	2	
+s	RuPauls Drag Race Global All Stars	https://image.tmdb.org/t/p/w185/jbtW0zyr2fwo6SEOLK9jbq7ihZZ.jpg	R	2	
+s	Ruptura	https://image.tmdb.org/t/p/w185/3DjOAUBR8Hra4R9kK9U8jDaoqyC.jpg	R	3	2022
+s	Ruri Rocks	https://image.tmdb.org/t/p/w185/mRXXyxNu8ZVwadZ84Kq3PTfqwwT.jpg	R	3	
+s	Rurouni Kenshin	https://image.tmdb.org/t/p/w185/mCafSOuO3PqgoxaweNCo45KpctE.jpg	R	3	2023
+s	Rush: Medicina Vip	https://image.tmdb.org/t/p/w185/aX71LanDL5KP5cpfSsDlLGJGCC2.jpg	R	3	2014
+s	Russell Howard: Lubrificante	https://image.tmdb.org/t/p/w185/xu4AaDy0q8RUU2Yyr419dAAl5iD.jpg	R	3	
+s	Rusty Rivets	https://image.tmdb.org/t/p/w185/c2yzJGmOMN0eIsowImAb7LuAOQ7.jpg	R	3	
+s	Ruyi	https://image.tmdb.org/t/p/w185/wDWiKWrAh6k3HusnAKM8KykdiI8.jpg	R	3	
+s	Ruzgarlı Tepe		R	3	
+s	RWBY	https://image.tmdb.org/t/p/w185/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg	R	0	
+s	RWBY: Ice Queendom	https://image.tmdb.org/t/p/w185/vG14o43Bb4zrhDeURQIyht5JALO.jpg	R	0	
+s	Ryukendo	https://image.tmdb.org/t/p/w185/hR2GaPRRI47nqwZFDA6H47ofxw1.jpg	R	3	
+s	Rã e Sapo	https://image.tmdb.org/t/p/w185/g9CwII7FNOoavQQX8YusXiDhTsg.jpg	R	3	2023
+s	RÉ & MI	https://image.tmdb.org/t/p/w185/jYCbHUMifYMVxXPV2MokgycPLsw.jpg	R	3	

@@ -1,0 +1,340 @@
+s	H2O: Meninas Sereias	https://image.tmdb.org/t/p/w185/52KX7Y9yxYf2XojmbEMpMbbTA4L.jpg	H	0	2006
+s	H2O: Meninas Sereias: Aventuras no Fundo do Mar	https://image.tmdb.org/t/p/w185/jvcU4M70L7VaJHSyUPEzuSocjYz.jpg	H	0	
+s	Habeas Corpus	https://image.tmdb.org/t/p/w185/8JP8OXWufxAXFLfOOj4XU2SEhvV.jpg	H	0	2026
+s	Hache	https://image.tmdb.org/t/p/w185/yScOKZTBlug31LF89M3Dccymw5b.jpg	H	0	
+s	Hachigatsu no Cinderella Nine	https://image.tmdb.org/t/p/w185/4CacJXWfsOxMGJaUmVRoJXIlHzm.jpg	H	0	
+s	Hackers	https://image.tmdb.org/t/p/w185/oYDfutdJDVQGCnYNdTB36CS0tPg.jpg	H	0	
+s	Hacks	https://image.tmdb.org/t/p/w185/73vn8TdBZDp5o4AztOGhQRYeGIR.jpg	H	0	
+s	Hagure Yuusha no Aesthetica	https://image.tmdb.org/t/p/w185/9liqeO3WE6g0tqyXJbsyEGbnkgv.jpg	H	0	
+s	Haha, You Clowns	https://image.tmdb.org/t/p/w185/5baap1Y3pED0HltMRnUDW6w9Bny.jpg	H	0	2025
+s	HAIGAKURA	https://image.tmdb.org/t/p/w185/qDIh8ZtUBFSydZNggh7UdgsrSyN.jpg	H	0	
+s	HAIKYU!!	https://image.tmdb.org/t/p/w185/qNKaeunuUdL0smnowVVgShCkWZ4.jpg	H	0	2014
+s	Haikyuu!!		H	0	2014
+s	Hairstyle The Talent Show Brasil	https://image.tmdb.org/t/p/w185/gl8hlbQeXRm5jXg34iWtuQnK6T7.jpg	H	0	
+s	Haiyore Nyaruko san	https://image.tmdb.org/t/p/w185/r7oHbNaACrhNOu50Byezc8PjvQL.jpg	H	0	
+s	Haja Coração	https://image.tmdb.org/t/p/w185/96Jixdjy5z33livtpFY1H50A6Sm.jpg	H	0	
+s	Hajime no Ippo	https://image.tmdb.org/t/p/w185/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg	H	0	2000
+s	Hajime no Ippo: The Fighting!	https://image.tmdb.org/t/p/w185/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg	H	0	
+s	Hakenshimasu!	https://image.tmdb.org/t/p/w185/67H5NuJtldqNfb6VsfZBwS7AwzA.jpg	H	0	
+s	Hakkenden: Eight Dogs of the East	https://image.tmdb.org/t/p/w185/2ilWmJ8k542E7HgLmofZXmCTQyj.jpg	H	0	
+s	Hakozume: Kouban Joshi no Gyakushuu	https://image.tmdb.org/t/p/w185/9mK8skHGUBepjiPhQbUJSTmfKOH.jpg	H	0	
+s	Hakumei to Mikochi	https://image.tmdb.org/t/p/w185/z07OXMsug7GxKMAQxZcwYsPx43x.jpg	H	0	
+s	Halef		H	0	
+s	Halloween of Car City	https://image.tmdb.org/t/p/w185/fNDBs3dQ2VS5i5AwwqPcrwWDToy.jpg	H	0	
+s	Halo	https://image.tmdb.org/t/p/w185/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg	H	0	2022
+s	HALSTON	https://image.tmdb.org/t/p/w185/yybENazTic3K2x797c8Q6tUIx7r.jpg	H	0	
+s	Hamtaro	https://image.tmdb.org/t/p/w185/heeMIthcPavUaNJJl0YPARva2ua.jpg	H	0	2000
+s	Hana-Kimi	https://image.tmdb.org/t/p/w185/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg	H	0	2026
+s	Hanabi-chan wa Okuregachi	https://image.tmdb.org/t/p/w185/p7eHnuydyPmG4ncpGo2vgNCg6nu.jpg	H	0	2022
+s	Hanako kun e os Misterios do Colegio Kamome	https://image.tmdb.org/t/p/w185/sPXvmpUW4tFf7DuNeovSomcTWLF.jpg	H	0	
+s	Hanako-kun Depois da Escola	https://image.tmdb.org/t/p/w185/z2HTuCdpRObzpR1oLRqodKrsEXh.jpg	H	0	
+s	Hanaori-san Still Wants to Fight in the Next Life	https://image.tmdb.org/t/p/w185/daXebjCM3U6SEm0EgINh5dTyWJe.jpg	H	0	2026
+s	Hanbun no Tsuki ga Noboru Sora	https://image.tmdb.org/t/p/w185/rcKmG33fgWNthkbAB4JrCyuMO0f.jpg	H	0	
+s	Handa-kun	https://image.tmdb.org/t/p/w185/mSDLhlkEWGLKqGc5aR0RlYPGtZB.jpg	H	0	
+s	Hands off Sawaranaide Kotesashi kun	https://image.tmdb.org/t/p/w185/5FTV4NI7kNJtDugMGzSmGeVE7cn.jpg	H	0	
+s	Handyman Saitou in another world	https://image.tmdb.org/t/p/w185/xgrzW23N85tX4alKwuVBrsu0Ppl.jpg	H	0	
+s	Hangyakusei Million Arthur	https://image.tmdb.org/t/p/w185/lMSVJuKclEHtR7nKTK9t5eHoFAG.jpg	H	0	
+s	Hanna	https://image.tmdb.org/t/p/w185/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg	H	0	
+s	Hannah Montana	https://image.tmdb.org/t/p/w185/usJAQAA7s9lJGGOGehIZdzKPCke.jpg	H	0	2006
+s	Hannibal	https://image.tmdb.org/t/p/w185/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg	H	0	2013
+s	Hanyou No Yashahime: Sengoku Otogizoushi		H	0	
+s	Happy Ending Romance	https://image.tmdb.org/t/p/w185/fXmWewqNrx64ON1JRuHp9gx438K.jpg	H	0	
+s	Happy Face: Um Serial Killer	https://image.tmdb.org/t/p/w185/sGHZrYxOU2U2JLrmYO12qGl1VK4.jpg	H	0	
+s	Happy Merry Ending	https://image.tmdb.org/t/p/w185/rmvz1eY6TfsNBczwdOiRjHdWSqd.jpg	H	0	
+s	Happy Sugar Life	https://image.tmdb.org/t/p/w185/wsfIwWu5xipQFZM2WtKRf6mK8J1.jpg	H	0	
+s	Happy Tree Friends	https://image.tmdb.org/t/p/w185/2rYqJg1OzaDlc5kiBK4IdgrELMf.jpg	H	0	
+s	Happy Valley	https://image.tmdb.org/t/p/w185/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg	H	0	
+s	HAPPYish		H	0	2015
+s	Hard	https://image.tmdb.org/t/p/w185/j1cGmHM12wAJcDLYclrOFWFmRPx.jpg	H	0	
+s	Harem in the Labyrinth of Another World	https://image.tmdb.org/t/p/w185/wPvm5sHwDEoPsu0IIPwt6MlKhqq.jpg	H	0	
+s	Harina	https://image.tmdb.org/t/p/w185/8ynYXaiqi7juDz7xwsClsPY27tJ.jpg	H	0	
+s	Harlan Coben: Lázaro	https://image.tmdb.org/t/p/w185/wDZTNu2nTirgRTG4pfUWIMuqyIu.jpg	H	0	2025
+s	Harlem	https://image.tmdb.org/t/p/w185/hQP2zAm5L52vs7fp3JzOI5LZ4uB.jpg	H	0	2021
+s	Harley-Davidson: A Série	https://image.tmdb.org/t/p/w185/oGO6qvzxkDw7azTTbu7Qlucnjwe.jpg	H	0	2016
+s	Harlots	https://image.tmdb.org/t/p/w185/w6F93B2ZUCEUhRpgCS1cU82htqz.jpg	H	0	2017
+s	Harper's Island: O Mistério da Ilha	https://image.tmdb.org/t/p/w185/jKpT5yt9Qtj7RG7Xn0ZHmKPjtdT.jpg	H	0	2009
+s	Harrow	https://image.tmdb.org/t/p/w185/z0H4iQBe1YL9I8pZF5jRifcF369.jpg	H	0	2018
+s	Harry e Meghan	https://image.tmdb.org/t/p/w185/ohhyA2ZCJVm0IBpZKuQr2vPnyau.jpg	H	0	
+s	Harry e Meghan Escapando do Palacio	https://image.tmdb.org/t/p/w185/dgEhXdYQV7e55viL2HolOMmFKpI.jpg	H	0	
+s	Harry Potter: Bruxos da Confeitaria	https://image.tmdb.org/t/p/w185/sHWP4BkxDCV3oOBulGfZsLCdBro.jpg	H	0	2024
+s	Harry Potter: O Campeonato das Casas de Hogwarts	https://image.tmdb.org/t/p/w185/93yokFX7LQQDN4IwhtZqByvtzGx.jpg	H	0	
+s	Harry Quer Casar	https://image.tmdb.org/t/p/w185/oV3Kr8qV9ta1RYqtk35ajYmrFax.jpg	H	0	2026
+s	Harukana Receive	https://image.tmdb.org/t/p/w185/znH4hz01Jr2FqQ95PpcbaMWkZt3.jpg	H	0	
+s	Harutora-kun	https://image.tmdb.org/t/p/w185/bJtkqWg46TQJZnAgdLuOvWTKUPA.jpg	H	0	2026
+s	Hataraku Maou-sama!	https://image.tmdb.org/t/p/w185/kmpTEICJQweI4RN0OHIxgaetKop.jpg	H	0	
+s	Hate Me Love Me	https://image.tmdb.org/t/p/w185/xY7CKnKoD35Mtu22RBYBvfSALb6.jpg	H	0	
+s	Hatena☆Illusion	https://image.tmdb.org/t/p/w185/e2y8pQ2ciROH43aMlRJYd9Ot4hU.jpg	H	0	
+s	Haters Back Off	https://image.tmdb.org/t/p/w185/kSF3AymHUK4XLuh1rzIX1TnRXAM.jpg	H	0	2016
+s	Hatfields & McCoys	https://image.tmdb.org/t/p/w185/jeu57tLFpYTuRttIusgdcAUf2Iq.jpg	H	0	2012
+s	Havai Selvagem	https://image.tmdb.org/t/p/w185/sCXeJbhWqnhUvI9tTe145Nv7MoW.jpg	H	0	
+s	Havaí Cinco-0	https://image.tmdb.org/t/p/w185/wGTE1SRuVB1xNfP63URLBQ7hwTd.jpg	H	0	2010
+s	Haven	https://image.tmdb.org/t/p/w185/aceumwROgphFLSyOXFfijaoSZJE.jpg	H	0	
+s	Hawthorne	https://image.tmdb.org/t/p/w185/bZuFnSA7RtgEQJUBdHqbhtlbpmp.jpg	H	0	
+s	Hay algo en el bosque	https://image.tmdb.org/t/p/w185/2nWABBw69BfpQWccgcVsuztEqif.jpg	H	0	
+s	Hay Sultan	https://image.tmdb.org/t/p/w185/oWku4G2zU1tZlW59zGz59NFEJ9D.jpg	H	0	
+s	Hayat Bazen Tatlıdır		H	0	2016
+s	Hayate No Gotoku	https://image.tmdb.org/t/p/w185/4ljW1dS3EoTvf00Niq5GyeIPCyh.jpg	H	0	
+s	He-Man e Os Defensores do Universo	https://image.tmdb.org/t/p/w185/5jwGlDPVmJoHJIqrYb9aBd1NkpL.jpg	H	0	1983
+s	He-Man e os Mestres do Universo	https://image.tmdb.org/t/p/w185/gW4OSQbNLt6Fv2fuALAViqWslOa.jpg	H	0	2002
+s	Headspace - Guia para Dormir Melhor	https://image.tmdb.org/t/p/w185/smMONDVSiUZswZoPPVEhbPdKlDG.jpg	H	0	2021
+s	Headspace Meditação Guiada	https://image.tmdb.org/t/p/w185/oIqiTEhqKtuM8XZXDnzQhSts0v1.jpg	H	0	
+s	Healer Girl	https://image.tmdb.org/t/p/w185/g72GaMR0HTLpLtUVoQYvxvcGApX.jpg	H	0	
+s	Heart Code	https://image.tmdb.org/t/p/w185/jQvrRQgHpGqUCc5oT3GxSfvDWqO.jpg	H	0	
+s	Heartbeat	https://image.tmdb.org/t/p/w185/naMIm2WuIFcBk2yNWAQcRAhZFyU.jpg	H	0	
+s	Heartbreak High: Onde Tudo Acontece	https://image.tmdb.org/t/p/w185/fvcunpCCpYgYVbtnt0j9AHFNUw4.jpg	H	0	2022
+s	Heartland	https://image.tmdb.org/t/p/w185/uc2gtWczT58BiAUJWFz9P5aZmNF.jpg	H	0	
+s	Heartstopper	https://image.tmdb.org/t/p/w185/7h8ZHFmx73HnEagDI6KbWAw4ea3.jpg	H	0	
+s	Heated Rivalry	https://image.tmdb.org/t/p/w185/jBnh3nFkZWee9DszG5PCABTXRii.jpg	H	0	
+s	Heaven Official’s Blessing	https://image.tmdb.org/t/p/w185/aDNWhM6F9BSP688AIRs4h7JePtf.jpg	H	0	
+s	Heaven's Lost Property	https://image.tmdb.org/t/p/w185/mbYJmN2QoPrAVx9x9hXDrEuPQnB.jpg	H	0	
+s	Hebe	https://image.tmdb.org/t/p/w185/bm2lhjTwx924r7VW8V7qvEkZA2t.jpg	H	0	
+s	Hebe: Um Brinde à Vida	https://image.tmdb.org/t/p/w185/maBc2t80ZJGz4oTM9JNxGPE98b8.jpg	H	0	2022
+s	Heels	https://image.tmdb.org/t/p/w185/69kPJaCFMXuZfbCrbDaYfMZbtJt.jpg	H	0	2021
+s	Heeramandi: O Bazar de Diamantes	https://image.tmdb.org/t/p/w185/8Dz23Z45804PbW9DSruouQgIgI4.jpg	H	0	2024
+s	Heesu in Class 2	https://image.tmdb.org/t/p/w185/78PHlTpwNz7iCjUgMnJoYC7v20N.jpg	H	0	
+s	Heidi	https://image.tmdb.org/t/p/w185/gw0dxuL9roVp2rCYx3y5jFHE7Cf.jpg	H	0	
+s	Heidi, Bem-Vinda à Casa	https://image.tmdb.org/t/p/w185/rExhncF9Az0RAFIsVBpxaylyoQa.jpg	H	0	
+s	Helck	https://image.tmdb.org/t/p/w185/cfNKSyXZHEFcMmib93sNmIZ3w6z.jpg	H	0	
+s	Helix	https://image.tmdb.org/t/p/w185/fCi9XbFkuMKsMkto2L3tJWPTsVo.jpg	H	0	2014
+s	Hell Girl	https://image.tmdb.org/t/p/w185/cuxFxP9QxHcnCUyLkWmFR7NGACT.jpg	H	0	
+s	Hell Mode: O Gamer Hardcore Domina Outro Mundo com um Balanceamento Lixo S2		H	0	
+s	Hell on Wheels	https://image.tmdb.org/t/p/w185/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg	H	0	
+s	Hell&#039;s Paradise	https://image.tmdb.org/t/p/w185/fusvI9NECr7T97JpRwV50BKTk9p.jpg	H	0	
+s	Hell's Paradise	https://image.tmdb.org/t/p/w185/fusvI9NECr7T97JpRwV50BKTk9p.jpg	H	0	2023
+s	Hello Kitty Super Style	https://image.tmdb.org/t/p/w185/7UHhvqLFmCwIAxDh7acMFInA0B2.jpg	H	0	
+s	Hello Ladies	https://image.tmdb.org/t/p/w185/2jUOzE8pcwn0bDGfbX7GtTqSqsT.jpg	H	0	2013
+s	Hello, I am a Witch and my Crush Wants me to Make a Love Potion!	https://image.tmdb.org/t/p/w185/7VjZRZD5sHjsIaoNiUiXzO0qC10.jpg	H	0	
+s	Hells Paradise	https://image.tmdb.org/t/p/w185/fusvI9NECr7T97JpRwV50BKTk9p.jpg	H	0	
+s	Hellsing	https://image.tmdb.org/t/p/w185/xA3wsLJzj6XnvuryerPBPwoQodH.jpg	H	0	
+s	Hellsing Ultimate	https://image.tmdb.org/t/p/w185/evZtiZzMX9VFoM1zzvRUmPoLPBg.jpg	H	0	
+s	Helluva Boss	https://image.tmdb.org/t/p/w185/bcrp2ovxirKH81XSMYQZ7eEunzX.jpg	H	0	2020
+s	Helstrom	https://image.tmdb.org/t/p/w185/5QmcKsepYpO9XYsWNLwsiULoaAu.jpg	H	0	2020
+s	Hemlock Grove	https://image.tmdb.org/t/p/w185/zu3bPbiYPsHt12A0LIPRUASmnqO.jpg	H	0	2013
+s	Henkyou de Slow Life suru Koto ni Shimashita	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	H	0	
+s	Henry Danger	https://image.tmdb.org/t/p/w185/f3TEP5SROTpL6e520ohhSNbUv1E.jpg	H	1	2014
+s	Henry Monstrinho	https://image.tmdb.org/t/p/w185/xYc8tDNLTMFOWKjnlLDmKmTX1ao.jpg	H	1	2013
+s	Hensuki - Are you willing to fall in love with a pervert, as long as she’s a cutie?	https://image.tmdb.org/t/p/w185/lcnEtxd33flVARg2fNopUZVq2Pb.jpg	H	1	
+s	Herança em Jogo	https://image.tmdb.org/t/p/w185/ayRujYjzaCHw9Lqe3zQZzIudVRZ.jpg	H	1	2026
+s	Hercai		H	1	2019
+s	Hercai: Amor e Vingança	https://image.tmdb.org/t/p/w185/tnpdBIvIVDfSneOTjyNUROJYFn.jpg	H	1	
+s	Herdeiro O chamado das Raizes - Sucessor- Halef Koklerin Cagrisi		H	1	
+s	Herdeiros da Noite	https://image.tmdb.org/t/p/w185/2Qxlfs4KnVrpnoqtsAptaNoVxk7.jpg	H	1	2019
+s	Here and Now		H	1	
+s	Here We Meet Again	https://image.tmdb.org/t/p/w185/lVZ49GipU3JCxSPHhTUCbbaP58F.jpg	H	1	
+s	Hermano de Jorel		H	1	2014
+s	Hernan	https://image.tmdb.org/t/p/w185/adJ2jnpz77ai4coQqNzzBQ0OiXN.jpg	H	1	
+s	Hero Mask	https://image.tmdb.org/t/p/w185/6kVbyri0H40h6VYnu1o44qDlIEy.jpg	H	1	
+s	Heroes	https://image.tmdb.org/t/p/w185/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg	H	1	2006
+s	Heroes Reborn	https://image.tmdb.org/t/p/w185/bHSkrlwjJgHq8Aa6AdDJvWuSI2X.jpg	H	1	
+s	Heroi - Akıncı		H	1	
+s	Heroic Journey of Ne Zha	https://image.tmdb.org/t/p/w185/uHDn9OgJoqMbBrlAwOeOzlAqeL7.jpg	H	1	
+s	Heroines Run the Show	https://image.tmdb.org/t/p/w185/fvBCizhqatl0d3l3iQknNMuZ9Bs.jpg	H	1	
+s	Heróis da Bíblia	https://image.tmdb.org/t/p/w185/ncq5JD1MARfT5gmdXpiaBtrJ1qh.jpg	H	1	2024
+s	Heróis da Selva	https://image.tmdb.org/t/p/w185/7WZ0ebGqb5j4EhNe3IX7t7Ctg1g.jpg	H	1	
+s	Heróis de Plantão	https://image.tmdb.org/t/p/w185/7Y2oM2Zleve7FosmsfRDzlIKdpQ.jpg	H	1	2025
+s	Heróis dos Trilhos	https://image.tmdb.org/t/p/w185/rxKIlkL9KntOEKL5Xh0HUGrKjs2.jpg	H	1	
+s	Heróis em Foco: Batalhão de Ações com Cães	https://image.tmdb.org/t/p/w185/AkEybhvfl4kCzjPAR27aKMXT6rj.jpg	H	1	
+s	Heróis por Dentro	https://image.tmdb.org/t/p/w185/j0mJg1Fu3bQCuCZQPR9gByJlAxf.jpg	H	1	2023
+s	Hetalia World Stars	https://image.tmdb.org/t/p/w185/xeUvwN04nwOyDknOEp5Q9QtglGR.jpg	H	1	
+s	Hey A.J.!	https://image.tmdb.org/t/p/w185/jCZPwgAWaXVtn9AB51r9X91B5Q7.jpg	H	1	2026
+s	Hey Arnold!	https://image.tmdb.org/t/p/w185/5tFOLWsyZl9jRHauXZ6tBwvwd8C.jpg	H	1	
+s	Hi Hi Puffy AmiYumi	https://image.tmdb.org/t/p/w185/dVlsQzfxewEdHpu7SiVUpRAVNyU.jpg	H	1	
+s	Hi Score Girl	https://image.tmdb.org/t/p/w185/pTznFrSM4katqhkdOGNwUqVvvl8.jpg	H	1	
+s	Hibike Euphonium	https://image.tmdb.org/t/p/w185/rrK4v2AOEiSFwRfALWiaZkl0DnK.jpg	H	1	
+s	Hicran	https://image.tmdb.org/t/p/w185/mGD0AfYFkgLV5HaJn0Bg8I2NgIB.jpg	H	1	
+s	Hidan No Aria	https://image.tmdb.org/t/p/w185/luGh4M3QdvGG4skCF7PeScTNW7k.jpg	H	1	
+s	Hidan no Aria AA	https://image.tmdb.org/t/p/w185/6B8H1mx1YHNJL6CiSTaQ1RrP5E4.jpg	H	1	
+s	Hierarchy	https://image.tmdb.org/t/p/w185/dE9lgQZIMMgC0iBvbv5SaNEHcOd.jpg	H	1	2024
+s	Hierarquia	https://image.tmdb.org/t/p/w185/j1X4qF7zYBTOGUMTfQ4FaK2dIdb.jpg	H	1	
+s	Higashi No Eden	https://image.tmdb.org/t/p/w185/sMUPkCG1Y1Z6dHcw7QOXuVsW6dr.jpg	H	1	
+s	HIGH CARD	https://image.tmdb.org/t/p/w185/uhXTMvLPKnhNLpLDSktrs3S6mVb.jpg	H	0	
+s	High Fidelity	https://image.tmdb.org/t/p/w185/tKtx6QEq9kjPeTzWTTpJ4QCqcVy.jpg	H	1	
+s	High Maintenance	https://image.tmdb.org/t/p/w185/qmYqwOW0QTkJy1UGUsM2t0Kowpu.jpg	H	1	
+s	High School DxD	https://image.tmdb.org/t/p/w185/yMYvz4vbKMIXb2IMYYi1GSlNaGx.jpg	H	1	2012
+s	High School Musical: A Série: O Musical	https://image.tmdb.org/t/p/w185/66rTi7wHI8IZ9lWClY876hTegNi.jpg	H	1	2019
+s	High School Musical: A Série: O Musical: Cante Com A Gente	https://image.tmdb.org/t/p/w185/wuwnK7CaE1lbuSX81L8SEjMPnqc.jpg	H	1	
+s	High School of the Dead	https://image.tmdb.org/t/p/w185/bKRK0jDz9jccNcqus2LP5mIhA24.jpg	H	1	2010
+s	High Score	https://image.tmdb.org/t/p/w185/5NYXyNKU9GyyTCsY7qIPSeeW0FH.jpg	H	1	
+s	High: Confissões de uma Traficante	https://image.tmdb.org/t/p/w185/6kEosRL2L1S7fs0VcyuR3x6XT7h.jpg	H	1	
+s	Highlander: A Série	https://image.tmdb.org/t/p/w185/rlJzuTbdMAa6jOdpKxxTx8KVN88.jpg	H	1	
+s	HIGHSPEED Étoile	https://image.tmdb.org/t/p/w185/xPvEzlhKAEycts5WzDE9CNDAtqp.jpg	H	0	
+s	Hightown	https://image.tmdb.org/t/p/w185/69hornrvpKWIzBMCNzsVTZOggOw.jpg	H	1	
+s	Higurashi: When They Cry - GOU	https://image.tmdb.org/t/p/w185/6zSPrZq7rCLO5TgMXVi7wKCya6R.jpg	H	1	
+s	Hiiro no Kakera	https://image.tmdb.org/t/p/w185/AhLEXR7DFmkS7PmEvdoDfMBTfUe.jpg	H	1	
+s	Hikaru no Go	https://image.tmdb.org/t/p/w185/AcwUhnZ3WrEIetehut1zCGosHTB.jpg	H	1	2001
+s	Hikikomari Kyuuketsuki no Monmon	https://image.tmdb.org/t/p/w185/m9PiqXmpTinv9H4IqHbEVQVJFr7.jpg	H	1	
+s	Hilda	https://image.tmdb.org/t/p/w185/giWufGBC7uxrmK9ZESdk9D1cyGm.jpg	H	1	2018
+s	Hilda Furacão	https://image.tmdb.org/t/p/w185/xJgDZQDscZpQ5JJ2Ms9QOYoIEk9.jpg	H	1	
+s	Hillsong: O Escândalo por Trás da Megaigreja	https://image.tmdb.org/t/p/w185/nxUZ5NTb3LiDAAvBPLFihWOS8T7.jpg	H	1	2022
+s	Himegoto	https://image.tmdb.org/t/p/w185/cfNgyiz8bX6GxpiH9rP66h5n2Gp.jpg	H	1	
+s	Himouto! Umaru-chan	https://image.tmdb.org/t/p/w185/37cqj7Mi4d3LztcZ9PPBPknoM5T.jpg	H	1	
+s	Hinomaruzumou	https://image.tmdb.org/t/p/w185/zAhhReXCB9nmTNiYzWD8j10J8B1.jpg	H	0	
+s	Hip Hop Uncovered	https://image.tmdb.org/t/p/w185/nfzGM9G4cMhByE3LCLEYsAH9duO.jpg	H	1	2021
+s	Hipertensão	https://image.tmdb.org/t/p/w185/ikbnsVv5lKi7Wj6DLx9FNiP0tU2.jpg	H	1	
+s	His Dark Materials	https://image.tmdb.org/t/p/w185/9bIjRHmD65nh9P7xEsP5Ypcgaz9.jpg	H	1	
+s	His Dark Materials - Fronteiras do Universo	https://image.tmdb.org/t/p/w185/wu2cNJbxdzMpRle6vWyk3TE5meq.jpg	H	1	
+s	Historia de Amor nos Anos	https://image.tmdb.org/t/p/w185/m29V68lr7lDBIxmkpEPk0qcRxJc.jpg	H	1	1970
+s	Historia Esportiva Americana	https://image.tmdb.org/t/p/w185/7KNyJ2qd2nmn30mk65gmwqmoXd7.jpg	H	1	
+s	Historia Secreta do Pop Brasileiro	https://image.tmdb.org/t/p/w185/h5zl4U5YrTe7qvYW8vHcoiZSBAW.jpg	H	1	
+s	Historias de Crimes em Taiwan	https://image.tmdb.org/t/p/w185/mDIj6THzE58ERToiLN3jlegSx7z.jpg	H	1	
+s	Historietas Assombradas (Para Crianças Malcriadas)	https://image.tmdb.org/t/p/w185/ldtSJdm8zALPs3cguxrHDk51mAI.jpg	H	1	
+s	HIStory3-圈套		H	0	2019
+s	História de Amor	https://image.tmdb.org/t/p/w185/lBoTUedTinnGYXa8kTB0lhhaUPo.jpg	H	1	1995
+s	História de Amor: John F. Kennedy Jr. e Carolyn Bessette	https://image.tmdb.org/t/p/w185/qp67ixTkVd4MEhMZhGorFoOXRxl.jpg	H	1	2026
+s	História de Amor: John F. Kennedy Jr. e Caronlyn Bessette	https://image.tmdb.org/t/p/w185/7JDMnvSUF1E7JLFl0wxSmecgsn8.jpg	H	1	
+s	História de um Crime: Colmenares	https://image.tmdb.org/t/p/w185/4Dq9Jd3AREUUOWKUrw5o8QbQowj.jpg	H	1	
+s	História do Comunismo	https://image.tmdb.org/t/p/w185/eWfqKtpFOwfKkjBz8Psqsv9KYkM.jpg	H	1	2024
+s	História do Fascismo	https://image.tmdb.org/t/p/w185/2YpUJYrYey45KY1riG068UTvw1p.jpg	H	1	2025
+s	História: Direto ao Assunto	https://image.tmdb.org/t/p/w185/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg	H	1	
+s	Histórias Arriscadas com Henry Winkler	https://image.tmdb.org/t/p/w185/3p2cle7GjmbMi3Ozdcbk4CaSZiw.jpg	H	1	
+s	Histórias Assustadoras do Mickey	https://image.tmdb.org/t/p/w185/gT1MDtqUqxmbikmtY979jpycFAn.jpg	H	1	
+s	Histórias da Pequena Margo	https://image.tmdb.org/t/p/w185/ju1dqSQcCRZ61KkTq6tLGr6SoFS.jpg	H	1	2022
+s	Histórias da Quarentena	https://image.tmdb.org/t/p/w185/7lrIzTL0JwBFOMU58Ydvc9WSvCx.jpg	H	1	
+s	Histórias de Animais	https://image.tmdb.org/t/p/w185/elqgCyu8bPtXDrPt3dIcChVDwFE.jpg	H	1	2023
+s	Histórias de Fantasmas	https://image.tmdb.org/t/p/w185/wd9Hbaqv7B605kYIAOriQr3YagE.jpg	H	0	
+s	Histórias de Superação	https://image.tmdb.org/t/p/w185/xjQuekpN2k4kAPx73JKkG3MQmP2.jpg	H	1	
+s	Histórias de Terror	https://image.tmdb.org/t/p/w185/ub31ZO1rSmLaRxx1dV7UmIU5MxQ.jpg	H	1	
+s	Histórias de Verão	https://image.tmdb.org/t/p/w185/UtwuPu56HQzLMDPrc4uSv5dWME.jpg	H	1	
+s	Histórias Maravilhosas	https://image.tmdb.org/t/p/w185/fWqy4ApCHnRrMPkhUPII3yjJZN3.jpg	H	1	2020
+s	Histórias Misteriosas	https://image.tmdb.org/t/p/w185/hyt3CECCEmCyyY42ZmEzasMXyfL.jpg	H	1	
+s	Histórias para Vestir	https://image.tmdb.org/t/p/w185/mDwYQ4MJ92hWtk8lTurUnJHSAJs.jpg	H	1	
+s	Histórias Paranormais	https://image.tmdb.org/t/p/w185/gQ0cbdm0aMiliZIyoAnEqBR5eqE.jpg	H	1	
+s	Histórias possíveis		H	1	
+s	Histórias Quase Verdadeiras	https://image.tmdb.org/t/p/w185/sr0yYbldpFPWrjKWQz6bhbUv8Z.jpg	H	1	2023
+s	Histórico Criminal	https://image.tmdb.org/t/p/w185/1cFttwi8XM9LgvSOReapPY5qscO.jpg	H	1	2024
+s	Hit & Run	https://image.tmdb.org/t/p/w185/6qiKrLdGQRUp2vgmkpOR3fwmzA.jpg	H	1	
+s	Hit Parade	https://image.tmdb.org/t/p/w185/jZtAk6gTVjCIMj83bZhchmpD2As.jpg	H	1	
+s	Hitler e o Nazismo: Começo, Meio e Fim	https://image.tmdb.org/t/p/w185/44RUHgsM7e484aJ2rnasm52Iy9E.jpg	H	1	
+s	Hitler: Imagens Nunca Vistas	https://image.tmdb.org/t/p/w185/fsgrS5vMUVpS3S3VkFvXK0jE2ZI.jpg	H	1	
+s	Hitmakers	https://image.tmdb.org/t/p/w185/dZ2n30NvXLTa2E9YQHz6rosHdko.jpg	H	1	2025
+s	Hitori No Shita - The Outcast	https://image.tmdb.org/t/p/w185/kUTsnVSo9JWcFK3Y2XILQfH0imK.jpg	H	1	
+s	Hitorijime My Hero	https://image.tmdb.org/t/p/w185/g6LJpJGPPHflpUFFP32mMKNhpD.jpg	H	1	
+s	HIV 40 anos AIDS e Suas Historias	https://image.tmdb.org/t/p/w185/iaywsSEtw79RITuUE3JLRzn0Da.jpg	H	0	
+s	Hoje é Dia de Maria	https://image.tmdb.org/t/p/w185/iPXzJLl1zkSM1dT3jrv2K6qNi8q.jpg	H	1	
+s	Hokkaido Gals Are Super Adorable!	https://image.tmdb.org/t/p/w185/kHMMSOLhaBw78hSUNcVYECv3bNy.jpg	H	1	
+s	Hokuto no Ken - Legends of the Dark King -	https://image.tmdb.org/t/p/w185/p4Jimz8z4d1RJwaHFfA8TtFWOMB.jpg	H	1	2008
+s	Holding	https://image.tmdb.org/t/p/w185/d88u8wYxt4rLPxS35zwP8FPbxrR.jpg	H	1	
+s	Holiday Secrets	https://image.tmdb.org/t/p/w185/g5bBJw7LzmGTfJgjpYsFVXJpv20.jpg	H	1	
+s	Holly Hobbie	https://image.tmdb.org/t/p/w185/xqN1haLzynIyZHs0GmgRGQELA5m.jpg	H	1	
+s	Hollywood	https://image.tmdb.org/t/p/w185/8AvVBcuCpESqdQicuX7s4WOGo1V.jpg	H	1	
+s	Hollywood Arts (2026)	https://image.tmdb.org/t/p/w185/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg	H	1	2026
+s	Holo, Meu Amor	https://image.tmdb.org/t/p/w185/xqKa1Z0hKqF4MUJrXA0v78zZhaM.jpg	H	1	2020
+s	Home Before Dark	https://image.tmdb.org/t/p/w185/mt4P2epJrSaqrlkMP9fTUKLP9OE.jpg	H	1	
+s	Homecoming	https://image.tmdb.org/t/p/w185/6GTzd7ZeivgBOrIn45720nsq0TU.jpg	H	1	
+s	Homecoming: De Volta à Pátria	https://image.tmdb.org/t/p/w185/6GTzd7ZeivgBOrIn45720nsq0TU.jpg	H	1	
+s	Homeland	https://image.tmdb.org/t/p/w185/1hFGIgADHv24zyuDpByQNqspED5.jpg	H	1	
+s	Homeland - Segurança Nacional	https://image.tmdb.org/t/p/w185/1hFGIgADHv24zyuDpByQNqspED5.jpg	H	1	
+s	Homem Chorao	https://image.tmdb.org/t/p/w185/j0mJg1Fu3bQCuCZQPR9gByJlAxf.jpg	H	1	
+s	Homem de Família	https://image.tmdb.org/t/p/w185/tXTnqv2o0S7WDOhLmaLRDHBQEqm.jpg	H	1	
+s	Homem de Ferro	https://image.tmdb.org/t/p/w185/cp33S4CI1NNEiaLwb9p4WcZKFo1.jpg	H	1	
+s	Homem de Ferro e seus Amigos Incríveis	https://image.tmdb.org/t/p/w185/oHKO7ibdu1YEksqkASa2mSLv9vj.jpg	H	1	2025
+s	Homem de Ferro: Série Animada	https://image.tmdb.org/t/p/w185/fS14XDeYvdhNVHgRInbsOIrk2S8.jpg	H	1	
+s	Homem do Lixo - Cop Adam		H	1	
+s	Homem em Chamas	https://image.tmdb.org/t/p/w185/nIyQtwmxmry2xFVPpKOJRAdBnXM.jpg	H	1	2026
+s	Homem Formiga Curtas	https://image.tmdb.org/t/p/w185/hKlqUTy020o6XEzfJqVdiuNZmG7.jpg	H	1	
+s	Homem Interior	https://image.tmdb.org/t/p/w185/7tZONSnzKylgzHJvtoOGjRmYlgU.jpg	H	1	
+s	Homem x Abelha: A Batalha	https://image.tmdb.org/t/p/w185/yuVKmbBqUT9GconRygJjPnF2sXk.jpg	H	1	
+s	Homem X Bebê	https://image.tmdb.org/t/p/w185/bpdbNhkrZCso4E08BQvk1dLlnxm.jpg	H	1	2025
+s	Homem-Aranha da Marvel	https://image.tmdb.org/t/p/w185/fEhEJowHEcWgqWknxwbdsiHyGty.jpg	H	1	
+s	Homem-Aranha: A Nova Série Animada	https://image.tmdb.org/t/p/w185/3usWTIHbatfLcjhhu41e2gBtuX2.jpg	H	1	2003
+s	Homem-Aranha: A Série Animada	https://image.tmdb.org/t/p/w185/djtaj7BaymIoAwbNPGfnORUqwO9.jpg	H	2	1994
+s	Homem-Aranha: Ação Sem Limites	https://image.tmdb.org/t/p/w185/rxandEoW2PKOKwWtOenAsZ5lClg.jpg	H	2	
+s	Homem-Pipa: Já É!	https://image.tmdb.org/t/p/w185/41iSX6sn1XsHOYALP7qbD8eUvJJ.jpg	H	2	2024
+s	Homens Apaixonados	https://image.tmdb.org/t/p/w185/1CETQawspwKC3VSq5E8VMCNkvXM.jpg	H	2	
+s	Homens com Missão		H	2	2015
+s	Homens da Lei: Bass Reeves	https://image.tmdb.org/t/p/w185/vNAK7P7ebNmj2LDjrqu9k12BR7W.jpg	H	2	2023
+s	Homens da Montanha	https://image.tmdb.org/t/p/w185/wm67AbtPJbUzhGslwLtsYv0zfna.jpg	H	2	2012
+s	Homens da Montanha: Franco Atirador	https://image.tmdb.org/t/p/w185/uUevSgU0VI6s3JFnAMBHLOorX2E.jpg	H	2	
+s	Homens de Terno	https://image.tmdb.org/t/p/w185/sKJyTpR5UdoCs8LzRHMeCPpOj48.jpg	H	2	2011
+s	Homens de Terno	https://image.tmdb.org/t/p/w185/sKJyTpR5UdoCs8LzRHMeCPpOj48.jpg	H	2	2025
+s	Homens de Terno LA	https://image.tmdb.org/t/p/w185/rwKeVKdyDgudmtiiymUBAUuT6UZ.jpg	H	2	
+s	Homens de uma Certa Idade	https://image.tmdb.org/t/p/w185/8G9hjlji95ysRf2g32Dr6KU4btF.jpg	H	2	
+s	Homens de Verdade	https://image.tmdb.org/t/p/w185/pvkMXKSFAgvj7wZGTP8oy1ErOwa.jpg	H	2	2025
+s	Homens do Gelo	https://image.tmdb.org/t/p/w185/3mVjUYVffTwEBd9CiE3ozkWcvQn.jpg	H	2	
+s	Homens e Deuses	https://image.tmdb.org/t/p/w185/yDsGtrnygKfyIhFFlg1oqO433OK.jpg	H	2	
+s	Homens Sem Lei	https://image.tmdb.org/t/p/w185/vvYAMh38y43jt2nSEHVXGI7TYwh.jpg	H	2	2025
+s	Homens Trabalhando	https://image.tmdb.org/t/p/w185/8sChjafpC2DiFS9NrfFPRr0322n.jpg	H	2	2012
+s	Homens?	https://image.tmdb.org/t/p/w185/7byBsyW1jnPSb9cXqRGlDXTUZyz.jpg	H	2	2019
+s	Hometown Cha-Cha-Cha	https://image.tmdb.org/t/p/w185/kcs6U5cAD1WbvmWSyQheGpfysvl.jpg	H	2	2021
+s	Hometown Romance	https://image.tmdb.org/t/p/w185/8LVRD8PUsUb4CJ561hOEy0xCRKg.jpg	H	2	2026
+s	Homicídio	https://image.tmdb.org/t/p/w185/mpwSSYhJ6KB0M0jK3ppy7RQgtyh.jpg	H	2	2024
+s	Homicídio nos EUA: Gabby Petito	https://image.tmdb.org/t/p/w185/3W8cNeTeurC0My9pM5ufyxdy0OI.jpg	H	2	2025
+s	Homicídio nos EUA: Laci Peterson	https://image.tmdb.org/t/p/w185/v7YgRx5aBpw5OBpzPayZz6iunlZ.jpg	H	2	2024
+s	Honey Lemon Soda	https://image.tmdb.org/t/p/w185/yKIp0YdqAuqDAh2OkU8aqVLciRf.jpg	H	2	
+s	Hong, A Infiltrada	https://image.tmdb.org/t/p/w185/34hR2Xtu1UzJVxjaUS2gHkD9SZe.jpg	H	2	2026
+s	Honor Thy Mother	https://image.tmdb.org/t/p/w185/rAdn0E8u53QQZrBbgKEwyO2mhCs.jpg	H	2	
+s	Honra e Amor	https://image.tmdb.org/t/p/w185/pEAJzdBhrjZ3Q9Ix6LBIYGH6Sqm.jpg	H	2	
+s	Hooligan	https://image.tmdb.org/t/p/w185/qVjcFke33khnnewk50c5ZCqUvGG.jpg	H	2	2025
+s	Hoops	https://image.tmdb.org/t/p/w185/3umUQ5DcZe7mSZGImCAStl2FRbm.jpg	H	2	2020
+s	HOPE ON THE STREET	https://image.tmdb.org/t/p/w185/tuEgLvnYyKFQYpAQhNuVZN3Fciu.jpg	H	0	2024
+s	Hope Valley: 1874	https://image.tmdb.org/t/p/w185/eeLjXfVcjfVyMOQueM9ODMnc2On.jpg	H	2	
+s	Hora da história		H	2	2022
+s	Hora da Morte - Olum Zamani - Death Time		H	2	
+s	Hora de Aventura	https://image.tmdb.org/t/p/w185/2EMpiF1GireQHs3f9JKCFoKElju.jpg	H	2	
+s	Hora de Aventura com Fionna e Cake	https://image.tmdb.org/t/p/w185/pUBlN2TBe8DWxv5WTNxiBYNi4MG.jpg	H	2	2023
+s	Hora de Aventura: Missões Secundárias	https://image.tmdb.org/t/p/w185/ucjKIoIjRubncRDlW8hf45060kH.jpg	H	2	2026
+s	Hora de Aventura: Terras Distantes	https://image.tmdb.org/t/p/w185/6J2SIY8huMTNPWudjd1cInMkcLs.jpg	H	2	2020
+s	Hora do Recreio	https://image.tmdb.org/t/p/w185/uWF1Mr32mgERhT6AVC59rk5Ibig.jpg	H	2	1997
+s	Horimiya	https://image.tmdb.org/t/p/w185/2ZOfEetRHnqCBzvubdYU3ytwcq.jpg	H	2	2021
+s	Horimiya: Piece	https://image.tmdb.org/t/p/w185/nnGb4NYOyRfCl5DKYPIK9A0Cgww.jpg	H	2	2023
+s	Horimiya: The Missing Pieces		H	2	2023
+s	HORROR COLLECTOR	https://image.tmdb.org/t/p/w185/uVE2t56eMuRR8vlEn88gAMSNQYP.jpg	H	0	
+s	Horário Nobre	https://image.tmdb.org/t/p/w185/fBZkdFnfZ4xgNJLTItnjp0aFoNj.jpg	H	2	2023
+s	Horóscopo do Amor	https://image.tmdb.org/t/p/w185/eW95H1H6l2KIpaIb1godC4EQIJA.jpg	H	2	2022
+s	Hospital Marginal	https://image.tmdb.org/t/p/w185/8pqtO9fib1EwuctHPbkE2t4a8Y3.jpg	H	2	
+s	Hospital New Amsterdam	https://image.tmdb.org/t/p/w185/jeZ98Lh9kCQIDQSLoODljapaKUg.jpg	H	2	
+s	Hospital Playlist	https://image.tmdb.org/t/p/w185/zy0FJYPsKkfOrZG5r5lFtTIx1up.jpg	H	2	2020
+s	Hostage	https://image.tmdb.org/t/p/w185/v8DFvODBDkqD4L6vH9YxrNXxIX3.jpg	H	2	
+s	Hot Ones: Pimenta Extra	https://image.tmdb.org/t/p/w185/555dy45fvkxez6I8D981RYdM9yX.jpg	H	2	
+s	Hot Wheels Battle Force 5	https://image.tmdb.org/t/p/w185/eVAPZukaKJfkIfnsBxoAbOm6Zsc.jpg	H	2	2009
+s	Hot Wheels: A Batalha da Customização	https://image.tmdb.org/t/p/w185/pSK3qF4KFx2zAHHasbXm1ETtsUE.jpg	H	2	
+s	Hot Wheels: Velocidade Máxima!	https://image.tmdb.org/t/p/w185/91KxRCd4MobEgu7neumfnRvLtnI.jpg	H	2	2024
+s	Hotel Assombrado	https://image.tmdb.org/t/p/w185/xJ3SYSzJs5n9JELZHu2kJcAg0g4.jpg	H	2	2025
+s	Hotel Assombrado: A Última Mordida	https://image.tmdb.org/t/p/w185/xXpT6rF22qbHBZ2U56tH0yIcEIo.jpg	H	2	2024
+s	Hotel Califórnia	https://image.tmdb.org/t/p/w185/g3QpX8FRYpGpf7KCzL03K1uIJGq.jpg	H	2	
+s	Hotel Costiera	https://image.tmdb.org/t/p/w185/biWik6unl9bLfpJVCNvjso2GhAE.jpg	H	2	2025
+s	Hotel del Luna	https://image.tmdb.org/t/p/w185/uuQvLgr3xWuW5bb4LeR1jwa0G82.jpg	H	2	2019
+s	Hotel Hazbin	https://image.tmdb.org/t/p/w185/hdOeeEVqhvKR5sh8gDAp4WwSiHQ.jpg	H	2	2024
+s	Hotel Portofino	https://image.tmdb.org/t/p/w185/916OfS7N9bp18ZtpOUyGwhWu95h.jpg	H	2	
+s	Hotel Sem Estrelas	https://image.tmdb.org/t/p/w185/z2a3CEGHuIF4QTEQ9FYijD7uGPM.jpg	H	2	2012
+s	HOTEL TASOKARE	https://image.tmdb.org/t/p/w185/hwTsTDsDjbup5DceokXcXHwXBYC.jpg	H	0	
+s	Hotel Transylvania A Série	https://image.tmdb.org/t/p/w185/3v8WZoDTlEHmg2pskevE6bUtWp5.jpg	H	2	
+s	Hotelier	https://image.tmdb.org/t/p/w185/bkO9OFHymiEYCDjHas0S8SGJsQ2.jpg	H	2	
+s	Hotéis Incríveis	https://image.tmdb.org/t/p/w185/n3xU6qDklvfPFo0X5DUb9Qd6f3t.jpg	H	2	
+s	Hotéis: Estadias Personalizadas	https://image.tmdb.org/t/p/w185/wBY4ChzC06X0s3FAJoWjEjNOE90.jpg	H	2	
+s	Houdini	https://image.tmdb.org/t/p/w185/yEyowhS6l1vwvvu92mcdrdUogXn.jpg	H	2	
+s	House of Cards	https://image.tmdb.org/t/p/w185/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg	H	2	2013
+s	House of Guinness	https://image.tmdb.org/t/p/w185/ffht0pt6FR4vDpNkp0zxyVL1sBX.jpg	H	2	2025
+s	House of Hammer: Segredos de Família	https://image.tmdb.org/t/p/w185/nUIhSJ3BxL0d1LhWz4RnRFUKYbf.jpg	H	2	
+s	House of Lies	https://image.tmdb.org/t/p/w185/xrrNWeMC9p2J0fEUCYYsyA67EdB.jpg	H	2	
+s	House of Lies Casa de Mentiras	https://image.tmdb.org/t/p/w185/p38hsM2HVDLezXGx6UYeNP6XUW8.jpg	H	2	
+s	House of Ninjas	https://image.tmdb.org/t/p/w185/rnbfSEC3h7WbE2yVifKKPrzLUJ9.jpg	H	2	2024
+s	House of the Owl	https://image.tmdb.org/t/p/w185/b54fBL4omH49jUH1Vu7rXRDPsYd.jpg	H	2	2024
+s	HouseBroken	https://image.tmdb.org/t/p/w185/elcQIEZcU76esXbO2SNmq5OBEgW.jpg	H	2	
+s	Houseki no Kuni	https://image.tmdb.org/t/p/w185/viEgkNkUhGeBhsV15mON4YRIftk.jpg	H	2	
+s	Housing Complex C	https://image.tmdb.org/t/p/w185/dJHp3WlbbBhhKo2h0avTHTrwp4C.jpg	H	2	2022
+s	How a Realist Hero Rebuilt the Kingdom	https://image.tmdb.org/t/p/w185/wwDOOqpgTJT9Sj4y57JgRfA3vio.jpg	H	2	
+s	How Heavy Are the Dumbbells You Lift?	https://image.tmdb.org/t/p/w185/4FJvJY9Uk8w3NDlNqZOpwQgGnhM.jpg	H	2	
+s	How I Met Your Father	https://image.tmdb.org/t/p/w185/bPmNbLQYL6lRmAUZLl39EiSOnme.jpg	H	2	2022
+s	How I Met Your Mother	https://image.tmdb.org/t/p/w185/578tlvbrpFwc959bQTT93W2RYA.jpg	H	2	
+s	How Music Got Free	https://image.tmdb.org/t/p/w185/7v6hPstl6PJFKYwQiysxbMSBRQr.jpg	H	2	2024
+s	How Not to Summon a Demon Lord	https://image.tmdb.org/t/p/w185/aU5hzy2jximD87WvBrVOzUBxAUH.jpg	H	2	
+s	How To Be a Carioca	https://image.tmdb.org/t/p/w185/jcB829cpheFpNTjqAcVvAVKIcsm.jpg	H	2	
+s	How To Get Away With Murder	https://image.tmdb.org/t/p/w185/W2BUuw3cFR5lfxOkMjW2o7gJHE.jpg	H	2	
+s	Howards End		H	2	2017
+s	Hudson & Rex	https://image.tmdb.org/t/p/w185/l5N985pVvDC41QwEprORSoGz3Q5.jpg	H	2	2019
+s	Hudson e Rex	https://image.tmdb.org/t/p/w185/21fH8bICYjdKqhYjWbXZ5fEUUEK.jpg	H	2	
+s	Hulk e os Agentes de S.M.A.S.H	https://image.tmdb.org/t/p/w185/gXlpevNJ1JJZmPlmHT7Yq1wkHXp.jpg	H	2	
+s	Hulk e os Agentes de SMASH	https://image.tmdb.org/t/p/w185/gXlpevNJ1JJZmPlmHT7Yq1wkHXp.jpg	H	2	
+s	Hulk Hogan: O Lutador	https://image.tmdb.org/t/p/w185/pdEEOQystKjHtC71RV6yRobY8bk.jpg	H	2	
+s	Humanidade: A História de Todos Nós	https://image.tmdb.org/t/p/w185/TCPOBcBfPsPiX9waIE8bRmYstu.jpg	H	2	
+s	Humor Negro- A Série	https://image.tmdb.org/t/p/w185/tUkGvxqV4kAOMjyR6nRjOyix99T.jpg	H	2	
+s	Hundred	https://image.tmdb.org/t/p/w185/5BL8QaoRvzPaY8EVo4GLcz9TsbZ.jpg	H	2	
+s	Hunter x Hunter	https://image.tmdb.org/t/p/w185/eobAuhCJA8oRp814V67WhezVXtQ.jpg	H	2	2011
+s	Hush	https://image.tmdb.org/t/p/w185/fd8k0XE1316GlovJiuW900lsqZ2.jpg	H	2	2020
+s	Hyouka	https://image.tmdb.org/t/p/w185/jLqFI9DNx5omo3SCUlvtHyhfhYa.jpg	H	2	
+s	Hyperdrive	https://image.tmdb.org/t/p/w185/jvhVHPKdsyj1j2m3diD5mazl2bG.jpg	H	2	
+s	HYPNOSISMIC -Division Rap Battle- Rhyme Anima	https://image.tmdb.org/t/p/w185/nTA3B5GfxOd2uViYBZP6KRO5xQd.jpg	H	0	
+s	Hysteria!	https://image.tmdb.org/t/p/w185/rG3mGUouuSACs2KLdJWjEHpuG8L.jpg	H	2	2024
+s	Hércules: A Lendária Jornada	https://image.tmdb.org/t/p/w185/2vyxteXmZVh8zBSK9yA827Rs1sl.jpg	H	2	1995
+s	﻿Happy End: Por Trás da Webcam	https://image.tmdb.org/t/p/w185/lXPKh0zNxXvrKOyUZuUwl3wiGjX.jpg	H	2	

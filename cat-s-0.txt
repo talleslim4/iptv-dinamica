@@ -1,0 +1,140 @@
+s	#Amor	https://image.tmdb.org/t/p/w185/cyJKP6Fsg8ds4O4g1Q1SCOKJQdn.jpg	%23	0	2026
+s	#blackAF	https://image.tmdb.org/t/p/w185/rZsWeJzJbsb14IjNgTeBP3FEmvx.jpg	%23	0	
+s	(Des)encanto	https://image.tmdb.org/t/p/w185/7yEoQq7w8cxaHFBAff5d6NaVxJH.jpg	%23	0	2018
+s	(fdp)	https://image.tmdb.org/t/p/w185/gI3ujWH91dbYFxORxFYH4PXZueY.jpg	%23	0	
+s	.hack	https://image.tmdb.org/t/p/w185/2NPyujrmZXdnDOlQCMUQ8Nw8uCh.jpg	%23	0	
+s	011ZE: Nova Geração	https://image.tmdb.org/t/p/w185/dD3ylKniLRTcJLTSkefz3rMR1DT.jpg	%23	0	
+s	07 Ghost	https://image.tmdb.org/t/p/w185/v4pW812Jpqpf3Ih5gYGCu51kdDl.jpg	%23	0	
+s	1 Contra Todos	https://image.tmdb.org/t/p/w185/3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg	%23	0	2016
+s	1 Litro de Lágrimas	https://image.tmdb.org/t/p/w185/nwPp8ClNZAFl7Mm4H1GrQHF23az.jpg	%23	0	
+s	100 Code	https://image.tmdb.org/t/p/w185/tg9fpeSvD8QvPOjt1ZASz3GkqT.jpg	%23	0	
+s	100 Coisas para Fazer Antes de Virar Zumbi	https://image.tmdb.org/t/p/w185/nWX0UcQMj3kJyqBFBE65dd7y3Px.jpg	%23	0	2023
+s	100 Days Wild	https://image.tmdb.org/t/p/w185/q3GUfstW6NwYlBVGUFdEKCcEh2a.jpg	%23	0	
+s	100 Dias de Mentiras	https://image.tmdb.org/t/p/w185/yUdCm0T0Ot6gbf6ti2hnD6oCAPC.jpg	%23	0	
+s	100 Dias para Morar Começando do Zero	https://image.tmdb.org/t/p/w185/f5Lxmf9ON5dRBBZe1cFl26FZ0Ad.jpg	%23	0	
+s	100 días para enamorarse	https://image.tmdb.org/t/p/w185/285DDt8JXwVlSpvMq6mRIT1PHT3.jpg	%23	0	
+s	100 Humanos	https://image.tmdb.org/t/p/w185/zKrJv2vIAaq3kRAPgvVcFNY3UU5.jpg	%23	0	
+s	100 Memórias	https://image.tmdb.org/t/p/w185/3Op0AfmFB32friSOlmKChPsImZu.jpg	%23	0	
+s	100 Namoradas Que Te Amam Muuuuuito	https://image.tmdb.org/t/p/w185/hZSsLnmxoWq6Q6nkjAxlkPlAfq4.jpg	%23	0	2023
+s	100% Lobo: A Lenda da Pedra da Lua	https://image.tmdb.org/t/p/w185/kyNoyUigu9q4bFjAaisrcnC8mYv.jpg	%23	0	
+s	100-man no Inochi no Ue ni Ore wa Tatte Iru	https://image.tmdb.org/t/p/w185/fbBY1UEW7Vx2alMrjg6xNNM3Pv9.jpg	%23	0	
+s	100-man No Inochi No Ue Ni Ore Wa Tatteiru	https://image.tmdb.org/t/p/w185/fbBY1UEW7Vx2alMrjg6xNNM3Pv9.jpg	%23	0	
+s	101 Dálmatas: A Série	https://image.tmdb.org/t/p/w185/A7gzczpkPO68KAtecmJSWZchZce.jpg	%23	0	
+s	11 de Setembro: Em Retrospectiva	https://image.tmdb.org/t/p/w185/3t0igkTYWQctmC9fL4mW3MY5fM6.jpg	%23	0	
+s	11 Tiros	https://image.tmdb.org/t/p/w185/6KOq9yLVNIVRPTbZjY3z3BVjZN7.jpg	%23	0	
+s	11.22.63	https://image.tmdb.org/t/p/w185/1fH41ccMKvgDTbbcCxWWH6fznah.jpg	%23	0	
+s	11eyes	https://image.tmdb.org/t/p/w185/o0UnWewTlZbtkRQDQGrKMGzruVI.jpg	%23	0	2009
+s	12 12 12	https://image.tmdb.org/t/p/w185/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg	%23	0	2026
+s	12 Monkeys	https://image.tmdb.org/t/p/w185/lnLlxi9GcPNyLcmvt6uVipI73m5.jpg	%23	0	
+s	12-sai.: Chiccha na Mune no Tokimeki	https://image.tmdb.org/t/p/w185/q5MQhvVnEUc8VztssOVcrt1WocP.jpg	%23	0	
+s	13 Reasons Why	https://image.tmdb.org/t/p/w185/91emkzygieAGFrFCSoJiBZxC1rR.jpg	%23	0	2017
+s	1670	https://image.tmdb.org/t/p/w185/sMPLjSZYJEeeXfxeKQ7Ct7SEYuV.jpg	%23	0	
+s	16bit Sensation: Another Layer	https://image.tmdb.org/t/p/w185/qqQHa3GCe4tSq3m9AqMaLXDVmEI.jpg	%23	0	
+s	18 Outra Vez	https://image.tmdb.org/t/p/w185/2SBZY5MHUVtypBAnDV4Lj5ErCKg.jpg	%23	0	2020
+s	1883	https://image.tmdb.org/t/p/w185/waLbm384SQDwLTCn6ttPqQS5kfV.jpg	%23	0	2021
+s	1899	https://image.tmdb.org/t/p/w185/qmpUDEgZawIlDU5HP3IJ9HjnpI3.jpg	%23	0	2022
+s	18if	https://image.tmdb.org/t/p/w185/gvKKFv5aIYSAyRY0lCmcYvHqIsN.jpg	%23	0	
+s	19-2	https://image.tmdb.org/t/p/w185/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg	%23	0	
+s	190: Inteligência Contra o Crime	https://image.tmdb.org/t/p/w185/kapqgnjRDf5HPH7fBTDcLW6kQxx.jpg	%23	0	
+s	190: O Assassino Ligou	https://image.tmdb.org/t/p/w185/qVXXwPNAPX6Lo2N1b9GeMrwkCgO.jpg	%23	0	2025
+s	1923	https://image.tmdb.org/t/p/w185/t2BpkYRH8GRX9sSDirXQGPz58aG.jpg	%23	0	2022
+s	1971: O Ano em Que a Música Mudou o Mundo	https://image.tmdb.org/t/p/w185/9pjoXyPmhbLWeFVuCv4h9IfFEHj.jpg	%23	0	2021
+s	1992	https://image.tmdb.org/t/p/w185/brg7JhfiUDZWsKCMLi7nQK4rAi3.jpg	%23	0	
+s	1995: No Tempo dos Bad Boys	https://image.tmdb.org/t/p/w185/99GBl6aRLqLKT35duydqmHfZUBo.jpg	%23	0	2025
+s	2 Cachorros Bobos	https://image.tmdb.org/t/p/w185/8IyAuqj9bInCzd0fDizxYTK2h3f.jpg	%23	0	
+s	2 Garotas em Apuros	https://image.tmdb.org/t/p/w185/sH7yOr2zmQ7ywZkoCTKIQKJ8PIi.jpg	%23	0	
+s	20 Dakika	https://image.tmdb.org/t/p/w185/nNfRa4VVGaVkBDXXBo3a57hIHJL.jpg	%23	0	
+s	2002: Uma História Marcante	https://image.tmdb.org/t/p/w185/rQIYwcD3ZPbH4CwHarHJ1BdAfMJ.jpg	%23	0	
+s	2020 - Japão Submerso	https://image.tmdb.org/t/p/w185/4cAN9ssi58CLuS3HCv3TfyVXPQp.jpg	%23	0	2020
+s	20th Century Boy and Girl	https://image.tmdb.org/t/p/w185/uJkpZsWZ0zHddColxLQh3ONXnTZ.jpg	%23	0	
+s	22 7	https://image.tmdb.org/t/p/w185/cjWycw8txvMmEwrvKe3ECIPYFNK.jpg	%23	0	
+s	22.11.63		%23	0	
+s	220 Volts	https://image.tmdb.org/t/p/w185/kpEuk9sblTWlpZshKUvFm2t6HhP.jpg	%23	0	
+s	23.5	https://image.tmdb.org/t/p/w185/9lYN1aAQdcW9cxt6IrrdLHsarJv.jpg	%23	0	
+s	24 em 24: O Último Chef de Pé	https://image.tmdb.org/t/p/w185/fDzXYck2NmFFnV9TpRrMfCbt6KL.jpg	%23	0	2024
+s	24 Horas	https://image.tmdb.org/t/p/w185/nmR2wQIilYPzX0xXVcHyJCT8RTI.jpg	%23	0	2001
+s	24 Horas pra Redecorar	https://image.tmdb.org/t/p/w185/bFpIewPTcJIL8ki73BaghYDHKLk.jpg	%23	0	
+s	24 Horas: O Legado	https://image.tmdb.org/t/p/w185/wYWslsbzI9dD70PqKXx96WeJAUW.jpg	%23	0	
+s	25 Anos de Você	https://image.tmdb.org/t/p/w185/lHaOdbxwY7uMdnX5vcgjaoUB0vf.jpg	%23	0	2026
+s	28 Dias Assombrados	https://image.tmdb.org/t/p/w185/1MxVHXE8woWTQaprkQ1gFR2HDln.jpg	%23	0	
+s	3 Palavrinhas	https://image.tmdb.org/t/p/w185/qkVKGBpxAAHNBNIsOqUgmtedVPn.jpg	%23	0	
+s	3 Tonelada$: Assalto ao Banco Central	https://image.tmdb.org/t/p/w185/qzYfiX3t8b9Kg7RhAHl5WDi5usI.jpg	%23	0	2022
+s	3 Toneladas Assalto ao Banco Central		%23	0	
+s	3%	https://image.tmdb.org/t/p/w185/qexbQteX7G3065zAksoPOdz165C.jpg	%23	0	
+s	30 Moedas	https://image.tmdb.org/t/p/w185/yo3udZRKPbhfzI7sWaI2hhyfhRM.jpg	%23	0	2020
+s	30 Segundos	https://image.tmdb.org/t/p/w185/dC0IshQIPDRFpQJ2m1TUYBhxmpI.jpg	%23	0	
+s	32 Horas - Seddülbahir 32 Saat		%23	0	
+s	365 Days To The Wedding	https://image.tmdb.org/t/p/w185/xNuXxVR4P3oWGUcJFVJzOBesxeB.jpg	%23	0	
+s	365 Repita o Ano	https://image.tmdb.org/t/p/w185/hivTCkAfb2tc5RhlnJl3j37KsRI.jpg	%23	0	
+s	38 Police Squad	https://image.tmdb.org/t/p/w185/cyNV8rpUnM05HXnQDb2uUwe2MGD.jpg	%23	0	
+s	3D Kanojo: Real Girl	https://image.tmdb.org/t/p/w185/eug6a4OSN5IV21SRNNZjXRNWZmw.jpg	%23	0	
+s	3Hz	https://image.tmdb.org/t/p/w185/b9R1paAYG8HpzPs6JS7hxmKgO8t.jpg	%23	0	
+s	3x Artico O Alerta do Gelo	https://image.tmdb.org/t/p/w185/8AbWvPr776OYTuysKgyT6jUafKT.jpg	%23	0	
+s	4 Blocks Zero	https://image.tmdb.org/t/p/w185/yvIUYRLeTF9KOQL12ojleVyqxAk.jpg	%23	0	
+s	4 Casamentos e Um Funeral		%23	0	
+s	4 Contra o Apocalipse	https://image.tmdb.org/t/p/w185/hKEYfa0oWRKIY5o4CqBtPFRYlav.jpg	%23	0	2019
+s	4 Elements The Water	https://image.tmdb.org/t/p/w185/fYBqh4JSRdh8Vhyk5XgHq2F3qAb.jpg	%23	0	2026
+s	4 Mulheres e 1 Marido	https://image.tmdb.org/t/p/w185/4AHGLmcYB4R9EZnmlKQLM3OMa6g.jpg	%23	0	
+s	40m	https://image.tmdb.org/t/p/w185/gTi48Rgoego7IkngSFRJZhg67vy.jpg	%23	0	
+s	40m²	https://image.tmdb.org/t/p/w185/gTi48Rgoego7IkngSFRJZhg67vy.jpg	%23	0	
+s	42 Dias de Escuridão	https://image.tmdb.org/t/p/w185/cLEF0d66x6UC9tJ5KYI8OlEU4DR.jpg	%23	0	2022
+s	44 Gatos	https://image.tmdb.org/t/p/w185/dGz27tMZsHpaRve3ANfXQR3bnZe.jpg	%23	0	
+s	4x20: Quick Hits	https://image.tmdb.org/t/p/w185/6DgGaWPAv3VIlfOVoJbrYfaNYOu.jpg	%23	0	
+s	4x4 Sob Medida	https://image.tmdb.org/t/p/w185/xPHpe1F1UZO6PgpFti8mZITusuX.jpg	%23	0	
+s	5 → 9 De Cinco às Nove	https://image.tmdb.org/t/p/w185/vk7XY0LCXGgcPU9vEb9yA6WZ0bR.jpg	%23	0	
+s	50 Segundos: O Caso Fernando Báez Sosa	https://image.tmdb.org/t/p/w185/9usWosnNsC5V5OUEY6qvI5bgRZV.jpg	%23	0	
+s	50M	https://image.tmdb.org/t/p/w185/3m0aiNtGZo6URftj88zGIrsv0V2.jpg	%23	0	
+s	50M²	https://image.tmdb.org/t/p/w185/3m0aiNtGZo6URftj88zGIrsv0V2.jpg	%23	0	
+s	56 Dias	https://image.tmdb.org/t/p/w185/bJgbL2qHhKEnDUsVVPYJ6GJfvtW.jpg	%23	0	2026
+s	5x Comédia	https://image.tmdb.org/t/p/w185/wRql9XSg9EJRHJ88yVltCzBiB0q.jpg	%23	0	2021
+s	5x Machado	https://image.tmdb.org/t/p/w185/2XXGyasbJyoWlOaFWqvhpdGd2tk.jpg	%23	0	
+s	60 Dias Infiltrados na Prisão	https://image.tmdb.org/t/p/w185/7QChRelKcBg6ofta6iQ769qaz3A.jpg	%23	0	
+s	7 Chances Para...	https://image.tmdb.org/t/p/w185/6312oradpXb5zcw98dfDTYYLIVm.jpg	%23	0	
+s	7 Days Of romance		%23	0	
+s	7 Seeds	https://image.tmdb.org/t/p/w185/d84XDdYib5nEKvHm2HAh2itIgBY.jpg	%23	0	
+s	72 Animais Perigosos - America Latina	https://image.tmdb.org/t/p/w185/9zlakbI9O9TMMgf6kecuE56Qqak.jpg	%23	0	
+s	72 Animais Perigosos: Ásia	https://image.tmdb.org/t/p/w185/wRk1WUadOCmlWDzkvC0AlhgdswB.jpg	%23	0	
+s	7Seeds	https://image.tmdb.org/t/p/w185/d84XDdYib5nEKvHm2HAh2itIgBY.jpg	%23	0	
+s	7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	https://image.tmdb.org/t/p/w185/1ttxQPgX6HJqUsXuC2HgnQRv7wZ.jpg	%23	0	2024
+s	8 Days	https://image.tmdb.org/t/p/w185/wrpnMRcdi5i40TdJ02j4fIlwzx4.jpg	%23	0	
+s	8 Dias	https://image.tmdb.org/t/p/w185/bhkGEdIgot5RtJSNOEFjyYBzCOk.jpg	%23	0	
+s	8 em Istambul	https://image.tmdb.org/t/p/w185/5VBqM6qbUrCOr5csR96MjraPAnz.jpg	%23	0	2020
+s	8 em Istambul - Bir Baskadir	https://image.tmdb.org/t/p/w185/5VBqM6qbUrCOr5csR96MjraPAnz.jpg	%23	0	
+s	8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes	https://image.tmdb.org/t/p/w185/pAENwk5kSrcPppK8TuxTsW67a0x.jpg	%23	0	
+s	86	https://image.tmdb.org/t/p/w185/czVnqeZZVBoniOO3iYB3nSvuSWO.jpg	%23	0	
+s	86 EIGHTY-SIX	https://image.tmdb.org/t/p/w185/aEG1ZtdyjDFDtlGqovvAHsAfsR6.jpg	%23	0	2021
+s	9-1-1	https://image.tmdb.org/t/p/w185/6njUqsd3By2mJsdZm1P0moPLzs3.jpg	%23	0	2018
+s	9-1-1: Lone Star	https://image.tmdb.org/t/p/w185/BOTITv548LYGB4xRD3rHfbwkqm.jpg	%23	0	2020
+s	9-1-1: Nashville	https://image.tmdb.org/t/p/w185/4Dl0LysUOEWOhitzAfrKFkBeefu.jpg	%23	0	2025
+s	90 Dias Na Cama: Tô na Caça!	https://image.tmdb.org/t/p/w185/uLyqpB6N5iYtRIXCpMYa6ixhPXS.jpg	%23	0	2025
+s	90 Dias na Cozinha	https://image.tmdb.org/t/p/w185/nS1c6i3nKRelFVZPkEPoLjGR6uj.jpg	%23	0	
+s	90 Dias Para Casar	https://image.tmdb.org/t/p/w185/wiD5YeBSudlsrmknhZgYPATn5zE.jpg	%23	0	2014
+s	90 Dias para Casar Antes dos 90 Dias	https://image.tmdb.org/t/p/w185/Tk6MrVViPzda1feKPuV8v5gMjT.jpg	%23	0	
+s	90 Dias Para Casar Reino Unido	https://image.tmdb.org/t/p/w185/ylKVGYdDfJIl2A2MqGFxQ78ZRWW.jpg	%23	0	
+s	90 Dias Para Casar: A Última Chance	https://image.tmdb.org/t/p/w185/p6CZ4Qzcxa3bUFvQjw64G4sralE.jpg	%23	0	2023
+s	90 Dias para Casar: Do Outro Lado	https://image.tmdb.org/t/p/w185/aQbWIZIa4F5BlpQscG6BLyYEzD3.jpg	%23	0	
+s	90 Dias Para Casar: Seguindo Jorge e Anfisa	https://image.tmdb.org/t/p/w185/olJe0xuXMLbabgmJhgHi2A5VFbv.jpg	%23	0	2021
+s	90 Dias Para Ficar Milionário	https://image.tmdb.org/t/p/w185/5A3XUbCr7hcCylesLVklErVpR8m.jpg	%23	0	
+s	90 Dias: De Volta Pra Pista	https://image.tmdb.org/t/p/w185/cqJ8WdI7h2fQvChYovt6kTyJOar.jpg	%23	0	
+s	90 Dias: Tô na Caça!	https://image.tmdb.org/t/p/w185/1EY5HCdGNH0aUHjtLwS6qNNBIDI.jpg	%23	0	2025
+s	90 Minutos	https://image.tmdb.org/t/p/w185/1wccCeLiINjJwc1qN7JFvP46OwQ.jpg	%23	0	2025
+s	900 Dias Sem Anabel	https://image.tmdb.org/t/p/w185/qEKXbBYUmAhqhglNXCzwdnlspEs.jpg	%23	1	2024
+s	91 Days	https://image.tmdb.org/t/p/w185/ArJQiKRRLM3v5SoEaPN0qo6NUVp.jpg	%23	1	
+s	911 Nashville	https://image.tmdb.org/t/p/w185/4Dl0LysUOEWOhitzAfrKFkBeefu.jpg	%23	1	
+s	9mm: São Paulo	https://image.tmdb.org/t/p/w185/mfLN1TUHSHKcRq2pEAVYITgYFfy.jpg	%23	1	
+s	\" Princess		%23	1	
+s	Маэстро	https://image.tmdb.org/t/p/w185/xfZjXJNX6wnEGkhdGtqUbKdhhKp.jpg	%23	1	
+s	คุณแฟนบ้านนอก	https://image.tmdb.org/t/p/w185/8LVRD8PUsUb4CJ561hOEy0xCRKg.jpg	%23	1	
+s	エイジハラスメント	https://image.tmdb.org/t/p/w185/edX64Rkv1umCx3UUwh8Xavikh8U.jpg	%23	1	
+s	トランスフォーマー ギャラクシーフォース	https://image.tmdb.org/t/p/w185/cylffI818pRo6GjP7XMKQz0py6v.jpg	%23	1	
+s	トランスフォーマー スーパーリンク	https://image.tmdb.org/t/p/w185/u9B3WoH1l8gqlCaWQA1YXTggbiS.jpg	%23	1	
+s	兰香如故·花胜秋宴	https://image.tmdb.org/t/p/w185/8lmUfNAki8Gkkee51FE8h5xKoEu.jpg	%23	1	
+s	坂本ですが？	https://image.tmdb.org/t/p/w185/kN8zbPCwUK8PYDMXI7AUfsB97ac.jpg	%23	1	
+s	無敵超人ザンボット3	https://image.tmdb.org/t/p/w185/qexbQteX7G3065zAksoPOdz165C.jpg	%23	1	
+s	百日成王	https://image.tmdb.org/t/p/w185/5XbPHLjPf4WK1S7rH6htbjCcOAw.jpg	%23	1	2026
+s	隐身的名字	https://image.tmdb.org/t/p/w185/1ZWhG04PRpqaLbHj0oIpnTVZMmu.jpg	%23	1	
+s	隠の王	https://image.tmdb.org/t/p/w185/dIla0QHbG6SZy0l7lCQzQHkxnmX.jpg	%23	1	
+s	颜不由心	https://image.tmdb.org/t/p/w185/oSzV0oaY7N1VsE9NOpDlYmwpQyZ.jpg	%23	1	
+s	가족관계증명서	https://image.tmdb.org/t/p/w185/sUE9hGC65uTdt3IyTl0U1OaqOp8.jpg	%23	1	
+s	사이비 헌터	https://image.tmdb.org/t/p/w185/c6TGtH7CyD6ndENuhTY7zPj4Frp.jpg	%23	1	
+s	＜JUNG KOOK: I AM STILL＞ THE ORIGINAL	https://image.tmdb.org/t/p/w185/6s6m8uyVMohDDFTRcfOQwbKim0t.jpg	%23	1	

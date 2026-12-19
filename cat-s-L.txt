@@ -1,0 +1,342 @@
+s	L Pop	https://image.tmdb.org/t/p/w185/iFTbJLOCVUs5Z67FLz5aamqDH8G.jpg	L	0	
+s	L'Opéra: Nos Bastidores do Balé	https://image.tmdb.org/t/p/w185/9m0cmQ3AHlSUA87xemruEXOJcio.jpg	L	0	
+s	L.A.s Finest	https://image.tmdb.org/t/p/w185/3pHuGAtXMvksADRfd7AIdi4Kkin.jpg	L	0	
+s	La Academia		L	0	2002
+s	La Bella y las Bestias	https://image.tmdb.org/t/p/w185/7AUUJWJ1tNjavKtuOm9ngzCwFQA.jpg	L	0	
+s	La Brea: A Terra Perdida	https://image.tmdb.org/t/p/w185/t6rzMbwNnw6ObRBYds02vrkDuS9.jpg	L	0	2021
+s	La casa de papel	https://image.tmdb.org/t/p/w185/UfXcC5GbCCMPW2qZ3SB8D9hpUz.jpg	L	0	2017
+s	La Casa de Papel: Berlim	https://image.tmdb.org/t/p/w185/wnJzgLcf4OCGSiqHsAnkjNdQm7Z.jpg	L	0	2023
+s	La Casa de Papel: Coreia	https://image.tmdb.org/t/p/w185/kIjuNTP6qYKsw0uRKc7EoBqFYbU.jpg	L	0	2022
+s	La divina gula	https://image.tmdb.org/t/p/w185/wROX6TYSbOWp2IRFvzyvQ4VudzH.jpg	L	0	
+s	La Femme Nikita	https://image.tmdb.org/t/p/w185/pFao5i4giBsGl7QQBXi7oMUPzCn.jpg	L	0	
+s	La Garçonne: Dupla Identidade	https://image.tmdb.org/t/p/w185/eKYzJzgIj7r9FyMgA4gPkJvop1q.jpg	L	0	
+s	La Jauría	https://image.tmdb.org/t/p/w185/iRZX9p0miSsBVV7eBgH0HSjnmE2.jpg	L	0	
+s	La oficina	https://image.tmdb.org/t/p/w185/uUEPJHIGiNeV69RIco01j5Yqu1F.jpg	L	0	
+s	La piloto	https://image.tmdb.org/t/p/w185/ra6YqDIq9KW44ssVSVaPBZh9FgC.jpg	L	0	
+s	La Révolution	https://image.tmdb.org/t/p/w185/9NkBL8Qj29M3Uc2WuYk9jHL7azy.jpg	L	0	
+s	Lab Rats	https://image.tmdb.org/t/p/w185/1JDoDLfbE3KR1Knc1HeHD6zV5EV.jpg	L	0	
+s	Lab Rats: Força Elite	https://image.tmdb.org/t/p/w185/53nyVUMpp3BcfzFvhwyxGWs2NQg.jpg	L	0	
+s	Labios de Falsas Verdades	https://image.tmdb.org/t/p/w185/lII5ME05bFXqHqGIWu8M01HNJB1.jpg	L	0	2026
+s	Labirinto	https://image.tmdb.org/t/p/w185/io0pjUFoKdFR2BhfkqqrwSYCkn5.jpg	L	0	
+s	Labirinto do Medo	https://image.tmdb.org/t/p/w185/7rK54N2syAPP7iVpDFuO3NMnqoQ.jpg	L	0	2021
+s	Labirinto Verde	https://image.tmdb.org/t/p/w185/vSXpE549yyHqhcxsvjBAVfTDTzK.jpg	L	0	2017
+s	Lacos de Vida - Cordas do coracao - Can Bagi		L	0	
+s	Lado a Lado	https://image.tmdb.org/t/p/w185/essMpxNLj8WvTxzUkN58ZShCsV6.jpg	L	0	2012
+s	Ladrões da Floresta	https://image.tmdb.org/t/p/w185/tNAFSZyLXGtydSExjGeZ1B544UE.jpg	L	0	
+s	Ladrões de Drogas	https://image.tmdb.org/t/p/w185/lQuT7R5MTeNHKm7jeyihABMS9Pe.jpg	L	0	2025
+s	Ladrões: A Tiara de Santa Águeda	https://image.tmdb.org/t/p/w185/cO2EamQOhpvBcLrS3WJrQf0q5Up.jpg	L	0	2025
+s	Lady Dynamite	https://image.tmdb.org/t/p/w185/ke7ShO4UdZ3M2WwAooUTQXoZAua.jpg	L	0	2016
+s	Lady Night	https://image.tmdb.org/t/p/w185/tot0vxSAdIajv1OQ0e5KYAYaqQ1.jpg	L	0	2017
+s	Laetitia	https://image.tmdb.org/t/p/w185/llKtau8eDQwZFe1lA9OrcoJVyzR.jpg	L	0	
+s	Lagrimas de uma Noiva - Bir Sevdadır		L	0	
+s	Lagrimas do Paraiso - Cennet - Cennet'in Gozyaslari		L	0	
+s	Laid Back Camp	https://image.tmdb.org/t/p/w185/rzU73SNffW8afzOhXtVv2qq5Eyi.jpg	L	0	
+s	Lakers: Hora de Vencer	https://image.tmdb.org/t/p/w185/eo1C79iZR10hGas9pRtRPaXSmvq.jpg	L	0	
+s	LALIGA: Além do Campo	https://image.tmdb.org/t/p/w185/8L8bExLMjYbMeuG2iKKs1pB0N6J.jpg	L	0	2024
+s	Lalola		L	0	2007
+s	Lambert vs. Lambert: Só por Cima de seu Cadáver	https://image.tmdb.org/t/p/w185/4rx8iiH86SCRkOFA68LcHzM1jCV.jpg	L	0	
+s	Lampiao e Maria Bonita	https://image.tmdb.org/t/p/w185/nHoYyZLi6fFVHR9CQImUk8lDCM2.jpg	L	0	
+s	Lamune	https://image.tmdb.org/t/p/w185/my9axtYjFKOvx9GFSFQ57ZFEElO.jpg	L	0	
+s	Lances da Vida	https://image.tmdb.org/t/p/w185/bbbZbsurFfpHV6xNI81WI97Ib2t.jpg	L	0	2003
+s	Landman	https://image.tmdb.org/t/p/w185/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg	L	0	2024
+s	Landscapers	https://image.tmdb.org/t/p/w185/gdtEDSv1j6HXRHheQfUYCiJk7G5.jpg	L	0	
+s	Lanterna Verde: A Série Animada	https://image.tmdb.org/t/p/w185/2WhY6iKQj1NfuAf0ciVkIU78Ivs.jpg	L	0	2011
+s	Lanternas	https://image.tmdb.org/t/p/w185/wiF1C97GuJEOBSKWrtub517THjF.jpg	L	0	2026
+s	Lar, Sombrio Lar	https://image.tmdb.org/t/p/w185/tzk0FR8WIRaO4eVBnlMFXwJRNqz.jpg	L	0	
+s	Lara com Z	https://image.tmdb.org/t/p/w185/8gqPc4GVMosh2ER4A92O4Lcg6gC.jpg	L	0	2011
+s	Largados e Pelados	https://image.tmdb.org/t/p/w185/gPFDYS5i5GTZBWiB7R33eFURR5f.jpg	L	0	2013
+s	Largados e Pelados Brasil	https://image.tmdb.org/t/p/w185/vburQYEJYCjPVj3VMFc1tbABlXp.jpg	L	0	2021
+s	Largados e Pelados Brasil: A Tribo	https://image.tmdb.org/t/p/w185/9AFPjVa1atY83aKZunHUgArbXl6.jpg	L	0	2025
+s	Largados e Pelados: A Competição	https://image.tmdb.org/t/p/w185/9PHJQcKLKHla54SNBeIjEMhqWUl.jpg	L	0	2023
+s	Largados e Pelados: A Tribo	https://image.tmdb.org/t/p/w185/g1Cw7tYHyqO6d5mJQJ7P7jGkRhr.jpg	L	0	2015
+s	Largados e Pelados: Apocalipse	https://image.tmdb.org/t/p/w185/z8ygsTYZhDQYuHPvnNVQWXD6Qss.jpg	L	0	2025
+s	Largados e Pelados: Campeões do Mundo	https://image.tmdb.org/t/p/w185/reO7DifUKgkxMs0oSctxUmADTih.jpg	L	0	2026
+s	Largados e Pelados: Espanha	https://image.tmdb.org/t/p/w185/umOkg4x56a1aO057A8tFiwf0qAS.jpg	L	0	2025
+s	Largados e Pelados: França	https://image.tmdb.org/t/p/w185/gZPjmvrx3inWXTGSStM3Cz0Pbhe.jpg	L	0	2018
+s	Largados e Pelados: Latinos	https://image.tmdb.org/t/p/w185/haX5JWo1IViABq2hMQ5AiJhFatV.jpg	L	0	2022
+s	Largados e Pelados: Sozinhos	https://image.tmdb.org/t/p/w185/hf1x2jcptMjZKM2ejBJC3mtKdQq.jpg	L	0	2020
+s	Largados em Alto Mar	https://image.tmdb.org/t/p/w185/l3ylnI9WZP12qi2Nl8NDTtH1xaZ.jpg	L	0	2023
+s	Largados Pelados e Congelados	https://image.tmdb.org/t/p/w185/g1Cw7tYHyqO6d5mJQJ7P7jGkRhr.jpg	L	0	
+s	Largados, Pelados e Apaixonados	https://image.tmdb.org/t/p/w185/n3k3IemMuxBmEbFYiXvNDRA3VUf.jpg	L	0	
+s	Largados, Pelados e Ilhados	https://image.tmdb.org/t/p/w185/fOVIve9iewiTKowYTnWJ6q3C5Dl.jpg	L	0	2023
+s	Largados,Pelados e Solitários	https://image.tmdb.org/t/p/w185/iSpnkLFAKwQLzjRayqV2CT3F5px.jpg	L	0	2021
+s	Larry e a Busca da Infelicidade	https://image.tmdb.org/t/p/w185/sYvLOHT7Om7RbJcaSfFIlsNGAJ3.jpg	L	0	2026
+s	Larva	https://image.tmdb.org/t/p/w185/jDZ2rAmJ8mTojT929wTRMFKpv2L.jpg	L	0	
+s	Larva Island	https://image.tmdb.org/t/p/w185/vlNvnatIn9js6yhwW8DLDSoLEY3.jpg	L	0	
+s	Larva: Ilhados	https://image.tmdb.org/t/p/w185/vlNvnatIn9js6yhwW8DLDSoLEY3.jpg	L	0	2018
+s	Las Bravas F.C	https://image.tmdb.org/t/p/w185/45gWJBV1JNbiP4nIPjb8oFYSjv.jpg	L	0	
+s	Las Bravas FC	https://image.tmdb.org/t/p/w185/45gWJBV1JNbiP4nIPjb8oFYSjv.jpg	L	0	
+s	Last Chance U- Basketball	https://image.tmdb.org/t/p/w185/s31DU5sL0NFkRUAiXyQl18Icptr.jpg	L	0	
+s	Last Exile	https://image.tmdb.org/t/p/w185/eJpGLLUoc2cYI6mxobHcmBCKHwk.jpg	L	0	
+s	Last Light	https://image.tmdb.org/t/p/w185/eO3lnmd5ubKoweXhrGpoieGhmkJ.jpg	L	0	
+s	Last Train to North America	https://image.tmdb.org/t/p/w185/ckSs1RUP6HKr0Kz5vsSJHoZpDPh.jpg	L	0	
+s	Last Week Tonight with John Oliver		L	0	2014
+s	Lastman	https://image.tmdb.org/t/p/w185/8ZGT8RdjNOczejJMfqFw97BdPOR.jpg	L	0	
+s	Late Night Lockup		L	0	2023
+s	Late Night Lockup - Ronda Policial	https://image.tmdb.org/t/p/w185/wjsRTQx0LdYhPs6Vh1NmLDOGczy.jpg	L	0	
+s	Latin Flow	https://image.tmdb.org/t/p/w185/a6uaDne4gH8Kp0Svk8iCuf6p5gQ.jpg	L	0	2021
+s	Launchpad	https://image.tmdb.org/t/p/w185/yDISW8od84Ow8eVajWH5CtIWgzl.jpg	L	0	2021
+s	Law & Order True Crime		L	0	2017
+s	Law & Order: Crime Organizado	https://image.tmdb.org/t/p/w185/z8tLxw6vBGC3RKkuuokH30WcJ1e.jpg	L	0	2021
+s	Law & Order: UK		L	0	2009
+s	Law e Order Crime Organizado	https://image.tmdb.org/t/p/w185/fDVqhraEF3PInGokpn4WApkqyko.jpg	L	0	
+s	Law of the Jungle	https://image.tmdb.org/t/p/w185/qG2JpIDuYhuQOMSLqmMtHBBbfx5.jpg	L	0	
+s	Lazarus	https://image.tmdb.org/t/p/w185/tchqymAR4wA1C7DJy6lR3Pv8qWh.jpg	L	0	2025
+s	LazyTown	https://image.tmdb.org/t/p/w185/wIs8xYf0An9xztJJQ11boMnYiw1.jpg	L	0	
+s	Laços de Família	https://image.tmdb.org/t/p/w185/tx2oX3AZ5UMXLsOH7TtLjRVeO7f.jpg	L	0	
+s	Laços do Amor - Kader Bağları		L	0	
+s	Laços Maternos	https://image.tmdb.org/t/p/w185/1cr9h9ZY9oqoLIKNUVyjdkCuJER.jpg	L	0	
+s	Leadale no Daichi nite	https://image.tmdb.org/t/p/w185/hIrHm8blexgdIFq4LUYuN3ZSc9T.jpg	L	0	
+s	Leandro e Leonardo	https://image.tmdb.org/t/p/w185/ipCirtTlyqS2Yn3HXmdLjvgkpN1.jpg	L	0	
+s	Leanne	https://image.tmdb.org/t/p/w185/g0qhcbRL76qweo1YWRNRLUmAgZe.jpg	L	0	2025
+s	Legacies	https://image.tmdb.org/t/p/w185/bS2ENepTMWxUPOkCXrPhplJfbcU.jpg	L	0	
+s	Legacy: A Verdadeira História dos Lakers	https://image.tmdb.org/t/p/w185/rDlqFoi4gOK7TBrI5lT5dEu2EPb.jpg	L	0	
+s	Legado Corrompido	https://image.tmdb.org/t/p/w185/acPwVJ3rjU2icmNfGqHSb6sJ3MB.jpg	L	0	2025
+s	Legado de Sangue	https://image.tmdb.org/t/p/w185/lNNiLf1XhhHVIQTQ55jGeqNaQrA.jpg	L	0	2024
+s	Legado Sombrio - Kötü Kan		L	0	
+s	Legados	https://image.tmdb.org/t/p/w185/bS2ENepTMWxUPOkCXrPhplJfbcU.jpg	L	0	
+s	Legalmente Amor	https://image.tmdb.org/t/p/w185/5AdPkvN6uqYQulfeZeJvwLBIzh5.jpg	L	0	
+s	Legend of Mana -The Teardrop Crystal-	https://image.tmdb.org/t/p/w185/au32F8uWsO57yQ2oY2qWSMGqGZx.jpg	L	0	
+s	Legend of the Galactic Heroes: Die Neue These	https://image.tmdb.org/t/p/w185/dqrE88EZUs9qjqMjNEyeHD7dnO2.jpg	L	0	
+s	Legendary	https://image.tmdb.org/t/p/w185/4ZIPELWwcKnR6cG11a6mbn7lc4J.jpg	L	0	
+s	Legion	https://image.tmdb.org/t/p/w185/2dQVBAanoMstlPhgFyjiuabmOJO.jpg	L	0	
+s	Legião	https://image.tmdb.org/t/p/w185/2dQVBAanoMstlPhgFyjiuabmOJO.jpg	L	0	2017
+s	Legião dos Super Heróis	https://image.tmdb.org/t/p/w185/WkM9is6o1BgDYft4Fvjoubzo4p.jpg	L	0	
+s	LEGO Elves: Segredos de Elvendale	https://image.tmdb.org/t/p/w185/yvq2hsm66dvDs4qTevZiDd3ij0t.jpg	L	0	2017
+s	LEGO Friends: O Próximo Capítulo	https://image.tmdb.org/t/p/w185/sa4TBWHEh21SpzRWzRKVe8EVfZV.jpg	L	0	2023
+s	LEGO Jurassic World: A Lenda da Ilha Nublar	https://image.tmdb.org/t/p/w185/feIYK7WpQFNIVImzGgELxbZAMmZ.jpg	L	0	
+s	LEGO Masters	https://image.tmdb.org/t/p/w185/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg	L	0	2019
+s	LEGO Ninjago Legends Monstrosity	https://image.tmdb.org/t/p/w185/eGD6OcnxvGs0vG8XxWnAUWy7AWu.jpg	L	0	
+s	LEGO ONE PIECE: A Série	https://image.tmdb.org/t/p/w185/lNEzS2CbwpIwMmhhlj3Utw8MhY7.jpg	L	0	2026
+s	LEGO Pixar: BrickToons	https://image.tmdb.org/t/p/w185/yFswYZNprs9CgzkhaqPpBQuwGya.jpg	L	0	2024
+s	LEGO Star Wars All Stars	https://image.tmdb.org/t/p/w185/97dmYYI7TACdGvXWQd2sIyMq16n.jpg	L	0	
+s	Lei & Ordem	https://image.tmdb.org/t/p/w185/3NYN6Paxb2FzIfR9sQEyH1HG1Vw.jpg	L	0	1990
+s	Lei & Ordem: Crimes Premeditados	https://image.tmdb.org/t/p/w185/hrp9o1qI9GLF1Jgfkre89fX02sZ.jpg	L	0	2001
+s	Lei & Ordem: Reino Unido	https://image.tmdb.org/t/p/w185/9A9xiC9SqWkV5NHAaxGo9y63krp.jpg	L	0	
+s	Lei & Ordem: Unidade de Vítimas Especiais	https://image.tmdb.org/t/p/w185/nYkYmNFfKydgrcO45oNjOnW0FDJ.jpg	L	1	1999
+s	Lei da Selva - A História do Jogo do Bicho	https://image.tmdb.org/t/p/w185/hO4FNXL6ZpKS9fMWx0lm2pYE9cj.jpg	L	1	
+s	Lei e Ordem	https://image.tmdb.org/t/p/w185/3NYN6Paxb2FzIfR9sQEyH1HG1Vw.jpg	L	1	
+s	Lei e Ordem Toronto: Intenção Criminal	https://image.tmdb.org/t/p/w185/n2NxrkG3KpZ6FwALqi5uiZF8zXC.jpg	L	1	2024
+s	Lei e Ordem UK	https://image.tmdb.org/t/p/w185/6cQ76tkIVRTurBgktZxryH8cdh4.jpg	L	1	
+s	Lei e Ordem Unidade de Vitimas Especiais	https://image.tmdb.org/t/p/w185/tkkEoW55gjO59T2HcP5fyZCRy9A.jpg	L	1	
+s	Lembrancas de um Amor - Ask Hartila		L	1	
+s	Lembranças de um Amor	https://image.tmdb.org/t/p/w185/41VeeNZSPSnQmZZHpjIn3lzs3rK.jpg	L	1	2025
+s	Lembranças do Coração - Hatirla Gonul		L	1	
+s	Lembre de Mim	https://image.tmdb.org/t/p/w185/FFyxC7sLBiPnvAWe9udmJ3WZPS.jpg	L	1	
+s	Lembrete - Aski Hatiria		L	1	
+s	Lemon Angel Project	https://image.tmdb.org/t/p/w185/rvGzAxXK6EjmyjQ9JW6XKhgNo7c.jpg	L	1	
+s	Lemony Snicket: Desventuras em Série	https://image.tmdb.org/t/p/w185/2JHWZOaEc426dQnXnTJFurmXpu.jpg	L	1	
+s	Lenda Imperial	https://image.tmdb.org/t/p/w185/fEJP2oKFOdRVf1UGqJtLdTg3zkD.jpg	L	1	2023
+s	Lenda Lunar Tsukihime	https://image.tmdb.org/t/p/w185/vhWzvV2Htkg0vHDG7hxBzdtR47o.jpg	L	1	
+s	Lendas da Marvel	https://image.tmdb.org/t/p/w185/5GKRz38rqy2B45fj3T4MR6sJxAm.jpg	L	1	
+s	Lendas da Natureza	https://image.tmdb.org/t/p/w185/tkTpd9tQ2Df8sNMR9J5yyOsglEh.jpg	L	1	
+s	Lendas do Amanhã	https://image.tmdb.org/t/p/w185/xS1BsFVT99uywJRjLZh41KZ1MXX.jpg	L	1	
+s	Lenox Hill	https://image.tmdb.org/t/p/w185/1MvaZ5WbRAqjhkiMGH3trRXcYgG.jpg	L	1	
+s	Leoa	https://image.tmdb.org/t/p/w185/yzZeZAMsfgcBG2QtR21x0Luznbt.jpg	L	1	2021
+s	Leonardo Da Vinci	https://image.tmdb.org/t/p/w185/dDjLdoDSNsttWDVu8FZmQs4fESK.jpg	L	1	
+s	Leopard Skin	https://image.tmdb.org/t/p/w185/5U5EscRz89quJnLdNgLEbhQtO18.jpg	L	1	2022
+s	Les Miserables	https://image.tmdb.org/t/p/w185/17IPKO2OCc3djgK1clCOcKk4ggA.jpg	L	1	
+s	Let Love	https://image.tmdb.org/t/p/w185/lL2Z7cgQ5gosJOO9YjlH59tS2gQ.jpg	L	1	2023
+s	Let Me Check the Walkthrough First	https://image.tmdb.org/t/p/w185/wjqu0Sgs0a9zJhrrO70sDGucOLD.jpg	L	1	
+s	Let This Grieving Soul Retire	https://image.tmdb.org/t/p/w185/lQRskaix2xnMRx5MrnqQ4iLVN3E.jpg	L	1	
+s	Let's End Our Friendship Now	https://image.tmdb.org/t/p/w185/pVgZjh4TV8iScyyv8FYIY0wKjxl.jpg	L	1	2026
+s	Let's Go Karaoke!	https://image.tmdb.org/t/p/w185/isc39cls8o7Xv4kP2tkzdEu3K7o.jpg	L	1	
+s	Let's Play		L	1	2025
+s	Lets Play	https://image.tmdb.org/t/p/w185/zFWVnhvbnE1BhK2QR5fIHiXrOoU.jpg	L	1	
+s	Leve-me para Onde as Nuvens Nascem	https://image.tmdb.org/t/p/w185/vPx0onfCRZbJbaBCnsOgukQ5QJn.jpg	L	1	
+s	Level E	https://image.tmdb.org/t/p/w185/tdhOYnrkZhSr6wiLDWOKIozRhEI.jpg	L	1	2011
+s	Leviatã	https://image.tmdb.org/t/p/w185/eXOxjF7RB620tUqx5ddZ9Ar8xdb.jpg	L	1	2025
+s	Levius	https://image.tmdb.org/t/p/w185/xLYt9rDYs4LmAiqe8hPvPVno0xa.jpg	L	1	
+s	Lewis e Tolkien	https://image.tmdb.org/t/p/w185/bPsyyI6Ia5aJhs5p8KMDYpIiupz.jpg	L	1	
+s	Lexa- Mostra Esse Poder	https://image.tmdb.org/t/p/w185/nN8XKI3vv5bmLxVd2JIYX8dGG2g.jpg	L	1	
+s	Leyla Vida Amor Justiça -Leyla Hayat Ask Adalet		L	1	
+s	Leyla: Sombras do Passado	https://image.tmdb.org/t/p/w185/oACEeM8asPQidK8RhFiXjxCFnZZ.jpg	L	1	
+s	Leylifer	https://image.tmdb.org/t/p/w185/4xW74n45eMwDhw9Ug7F7O9pzl4u.jpg	L	1	
+s	Leão: A Alcateia Marsh de Masai Mara	https://image.tmdb.org/t/p/w185/2X7Kv5y3lQWrhBlieva6Q56qdGZ.jpg	L	1	
+s	Li'l Miss Vampire Can't Suck Right	https://image.tmdb.org/t/p/w185/4ldkUuEe5YqrJ6QwIxCFBSfv9wV.jpg	L	1	
+s	Lia	https://image.tmdb.org/t/p/w185/tLTpZoZFTXllDwbDhCAT5jEQHOy.jpg	L	1	2018
+s	LIAR GAME	https://image.tmdb.org/t/p/w185/1bBCTwdIDdau06vQaNWc7bHErqq.jpg	L	0	
+s	Liar: Rede de Mentiras	https://image.tmdb.org/t/p/w185/hQFQok8j8vErenASWIUtBEsbTVY.jpg	L	1	
+s	Liberdade, Liberdade	https://image.tmdb.org/t/p/w185/nnvTVruTsfCXKaq7gyNTbPYAPdt.jpg	L	1	2016
+s	Libere a Maldicao do Taekwondo	https://image.tmdb.org/t/p/w185/uxiRotcnvhvgmTdwfVMYk0iWA6a.jpg	L	1	
+s	Libra of Nil Admirari	https://image.tmdb.org/t/p/w185/h3TbESt7LvCmLlb1dGb5Coo6avu.jpg	L	1	
+s	Licao de Amor	https://image.tmdb.org/t/p/w185/9vTDhrngC8cTATs4ldTLGrWBUye.jpg	L	1	
+s	Lies Hidden in My Garden	https://image.tmdb.org/t/p/w185/7tp79pAf55tXbHIgLE6Zhedy2iI.jpg	L	1	
+s	Life	https://image.tmdb.org/t/p/w185/4zTDeRJxdMqH3Si2fIZjQi44k17.jpg	L	1	
+s	Life & Beth	https://image.tmdb.org/t/p/w185/sjU7AvVR7LmP1YiOhC5mYEbi2GE.jpg	L	1	2022
+s	Life Love on the Line	https://image.tmdb.org/t/p/w185/sv6rkGsCgQWM8vAJuOLe0euKRPo.jpg	L	1	
+s	Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout	https://image.tmdb.org/t/p/w185/8g9hBo48dLEKq88Mst0axux1pIS.jpg	L	1	
+s	Lifeline	https://image.tmdb.org/t/p/w185/hSOGzV7NBKxcg6WxmzKVZmCApvf.jpg	L	1	
+s	Liga da Justiça	https://image.tmdb.org/t/p/w185/3dqSuJ8zjdtYy3UfCBbTwue2lT0.jpg	L	1	
+s	Liga da Justiça Sem Limites	https://image.tmdb.org/t/p/w185/f0UFURPN16gJGCUntLbUFNB0fQ.jpg	L	1	
+s	Liga do Fogão	https://image.tmdb.org/t/p/w185/jZ26NKAFwPQLsBn6Y61gfeGYBup.jpg	L	1	
+s	Ligadas por um Serial Killer		L	1	2026
+s	Ligados pelo Pecado	https://image.tmdb.org/t/p/w185/26imGrY7K7FAzIJ0FzMdplx9WFx.jpg	L	1	
+s	Ligados Pelo Tempo	https://image.tmdb.org/t/p/w185/iSWWHkCz83ZGWHVcluCmve5np44.jpg	L	1	
+s	Ligações Perigosas	https://image.tmdb.org/t/p/w185/qLQHKtM18yti92Pc9zgOWZDHoeY.jpg	L	1	
+s	Light & Magic	https://image.tmdb.org/t/p/w185/tqWaho7qF5t7lraogxvMY9RwWSz.jpg	L	1	
+s	Light of My Lion	https://image.tmdb.org/t/p/w185/lE1pMQijSeR3tmaUHobDHLSfwmX.jpg	L	1	
+s	Light On Me	https://image.tmdb.org/t/p/w185/7MV2yrUSIYQ3rCn5kBaxh4aLfcy.jpg	L	1	
+s	Light Shop: Entre a Vida e a Morte	https://image.tmdb.org/t/p/w185/eTbgHYOfjQqQF6xSvdj2KvDM64J.jpg	L	1	2024
+s	Like a Dragon: Yakuza	https://image.tmdb.org/t/p/w185/4uFt0lyo2UrMkTKCXH2VgxWz2jE.jpg	L	1	2024
+s	Like a Palette	https://image.tmdb.org/t/p/w185/yifn2DzZl2vRICsk7v98rUH6m3P.jpg	L	1	2025
+s	Lilo e Stitch: A Série	https://image.tmdb.org/t/p/w185/plwazYXel3bm2h2cSNr2Jhijw4J.jpg	L	1	2003
+s	Limbo	https://image.tmdb.org/t/p/w185/ohbXOVHOUPUb9lRRdMmXJJhovNz.jpg	L	1	2022
+s	Lincoln Rhyme: A Caçada pelo Colecionador de Ossos	https://image.tmdb.org/t/p/w185/u0SpcYDdudUZhuNVSDQTvh0hsbu.jpg	L	1	
+s	Lincoln's Dilemma	https://image.tmdb.org/t/p/w185/aoYswHnRSDodkLvDz0CTDZkMgLM.jpg	L	1	
+s	Linda Mentira	https://image.tmdb.org/t/p/w185/kr75doW91cWGQe2HnVocCrVBiTO.jpg	L	1	
+s	Lindo Amor, Vida Maravilhosa	https://image.tmdb.org/t/p/w185/qIeQq7LTyr6iG27XrpDKfqARk9T.jpg	L	1	
+s	Line of Duty	https://image.tmdb.org/t/p/w185/a809ArUlzoWI3VMOV77ZxgppSKl.jpg	L	1	
+s	Line of Fire	https://image.tmdb.org/t/p/w185/cXG4WDOPNog1kt6pkDqEDQCkJyz.jpg	L	1	2026
+s	Linha de Combate	https://image.tmdb.org/t/p/w185/oHwyI32ZzyPmmWOb54bW90nSgCm.jpg	L	1	
+s	Linha Direta	https://image.tmdb.org/t/p/w185/7FcRnh2wVrFdRoWFDf2P64UgfbR.jpg	L	1	1990
+s	Linha do Dever	https://image.tmdb.org/t/p/w185/a809ArUlzoWI3VMOV77ZxgppSKl.jpg	L	1	
+s	Linha S	https://image.tmdb.org/t/p/w185/rEOg99kyCy8u2ZlDfgkBv8KeHLH.jpg	L	1	2025
+s	Link Click	https://image.tmdb.org/t/p/w185/8uBae3fsFRhYNrNBxuWJCXlBFKE.jpg	L	1	2021
+s	Lino: Meu Pai É Fera	https://image.tmdb.org/t/p/w185/fCz4ZePv2R9Rj25B1arktJ4ph9p.jpg	L	1	
+s	Lioness	https://image.tmdb.org/t/p/w185/5OeI0zcsoux6VNNQzGjvDO11gHA.jpg	L	1	2023
+s	Lista Negra	https://image.tmdb.org/t/p/w185/2wsMtmq61hb3o6pX7MabTeCu9Yi.jpg	L	1	2013
+s	Lista Negra: Redenção	https://image.tmdb.org/t/p/w185/cEyPdB8KFolsfhXJYZHI9fIV86H.jpg	L	1	
+s	Little America	https://image.tmdb.org/t/p/w185/8lAMdxL8uirqyavsD6H3QGQmTkA.jpg	L	1	2020
+s	Little Angel	https://image.tmdb.org/t/p/w185/l4tej0fqv8c4L3P2ufMdGIBqYK0.jpg	L	1	2022
+s	Little Birds	https://image.tmdb.org/t/p/w185/8rX24A3fV8jjnsDnLZ9O8OL4td6.jpg	L	1	
+s	Little Busters!	https://image.tmdb.org/t/p/w185/cjMfB3K4ODfz160KmWMuiNZbqKf.jpg	L	1	
+s	Little Voice	https://image.tmdb.org/t/p/w185/vxzWAyNw7T7r7a6aQdPe2bahMPh.jpg	L	1	2020
+s	Little Witch Academia	https://image.tmdb.org/t/p/w185/wRQgNzqjajITlHTLkrDEuS5rhVX.jpg	L	1	2017
+s	Liv e Maddie	https://image.tmdb.org/t/p/w185/9OD2gSONM8FT4fDcDmBTBrZwPjX.jpg	L	1	
+s	Livre Para Voar	https://image.tmdb.org/t/p/w185/xm6zBDWJuHPDoFpguImipqmLAWa.jpg	L	1	1984
+s	Lobo Adolescente	https://image.tmdb.org/t/p/w185/fvS45SizoEpv7jjjN4t0FWTgC1Q.jpg	L	1	2011
+s	Lobo em Pele de Cordeiro	https://image.tmdb.org/t/p/w185/ZDdbOkmTkNk6IWPw4epfF4thaS.jpg	L	1	
+s	Lobo em Pele de Cordeiro: Abuso de Poder	https://image.tmdb.org/t/p/w185/dv5Mtc13lQs0FcPXmpw6DoPWUmu.jpg	L	1	2025
+s	Lobo Solitario - Yalniz Kurt		L	1	
+s	Lockdown Americano & Desbancando Borat	https://image.tmdb.org/t/p/w185/flEQeImhhciXu77EKMnR7LEVswx.jpg	L	1	
+s	Locke & Key	https://image.tmdb.org/t/p/w185/zuxGfRKziGHPogipnEXXykdDmyT.jpg	L	1	2020
+s	Locker Diaries: Phineas And Ferb	https://image.tmdb.org/t/p/w185/eZH22LJOk6pigT2sSvBdZXHM0R4.jpg	L	1	2026
+s	Lockerbie: Uma Busca pela Verdade	https://image.tmdb.org/t/p/w185/zFr5xtjTGCmCgcfaDOGKnCbju1E.jpg	L	1	2025
+s	Lockwood & Co.	https://image.tmdb.org/t/p/w185/lxWSGo8D6MbFbQmM9tqhbaG80TP.jpg	L	1	2023
+s	Locomotivas	https://image.tmdb.org/t/p/w185/bid4LAJAkuK613gQyx9eexobWsy.jpg	L	1	1977
+s	Log Cabin Living	https://image.tmdb.org/t/p/w185/3yGBqQM1eFoOyHhkuaAItvW3Txl.jpg	L	1	
+s	Log Horizon	https://image.tmdb.org/t/p/w185/2LRsQWNzNSbHXFODidFBxIDQovv.jpg	L	1	
+s	Lois & Clark: As Novas Aventuras do Superman	https://image.tmdb.org/t/p/w185/oPdLESpP7aTFQEWY9lx2kWRh471.jpg	L	1	
+s	Loki	https://image.tmdb.org/t/p/w185/2TwPJfPiBI2lVrofggw3H0b4cDC.jpg	L	1	2021
+s	LOL: Se Rir, Já Era!	https://image.tmdb.org/t/p/w185/ubEJkfegbWR7iDmA33iDdseBI0C.jpg	L	0	
+s	LoliRock	https://image.tmdb.org/t/p/w185/DGuBvzXHsgPBCMlxzAGca74kqq.jpg	L	1	
+s	Lolla: A História do Lollapalooza	https://image.tmdb.org/t/p/w185/yoQieW1zgXOy47mnsH13J26O1B.jpg	L	1	2024
+s	Long Bright River	https://image.tmdb.org/t/p/w185/hl2fXccJkIAKMJzOZcQdsHKwL6U.jpg	L	1	2025
+s	Long Riders	https://image.tmdb.org/t/p/w185/87rjTNDb3i9Czd8DyIMLmoLcgRS.jpg	L	1	
+s	Long Story Short	https://image.tmdb.org/t/p/w185/22nh2kTuFpitrqTxxixhWjxEqFa.jpg	L	1	2025
+s	Longe de Você	https://image.tmdb.org/t/p/w185/cDWMvkimPF42RvjJ5yLR467bt2v.jpg	L	1	
+s	Longe Demais	https://image.tmdb.org/t/p/w185/iH94JBWThuy8EMNYqY9e1EJSORn.jpg	L	1	2022
+s	Longing for You	https://image.tmdb.org/t/p/w185/ohhiUAm75STvI9IFs7qXAeD4RHh.jpg	L	1	
+s	Longmire: O Xerife	https://image.tmdb.org/t/p/w185/ba2nuLDLejuAcFnqJYfmztUqym4.jpg	L	1	2012
+s	Lontras Citadinas	https://image.tmdb.org/t/p/w185/mKZ1eYjJXhCjzwdzgyE7JH5YsFX.jpg	L	1	
+s	Looking	https://image.tmdb.org/t/p/w185/cMIRpZUOXwZcDoGyRJnwrrZQYzW.jpg	L	1	
+s	Lookism	https://image.tmdb.org/t/p/w185/b4DjQI8jkQKrlyYly3iiUDYQo6n.jpg	L	1	
+s	Looney Tunes Cartoons	https://image.tmdb.org/t/p/w185/awkCt4P9g9TBU6cWpvfoxlevszM.jpg	L	1	
+s	Loopy de Loop	https://image.tmdb.org/t/p/w185/1YUst5bHQB5RYAPnns0QtiThLG4.jpg	L	1	
+s	Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note	https://image.tmdb.org/t/p/w185/ucG23No69U0lCrWlo5QpYGzFMp0.jpg	L	1	
+s	Lord Marksman and Vanadis	https://image.tmdb.org/t/p/w185/e376zozRB5P3i14VmD9bSc9Ar2X.jpg	L	2	
+s	Lord of Mysteries	https://image.tmdb.org/t/p/w185/jd779Wg2stNJt4Qt943XTD8Ntg5.jpg	L	2	2025
+s	Lord of Vermilion: The Crimson King	https://image.tmdb.org/t/p/w185/xbSXFgo7nfLWflG4wacQpyIxRgY.jpg	L	2	
+s	Los Espookys	https://image.tmdb.org/t/p/w185/ta0weEMHFnnLArj0RCicSZBQuRk.jpg	L	2	
+s	Los Gringo Hunters	https://image.tmdb.org/t/p/w185/4L8yPu6o8IcDWa7Y48DqrmybeIL.jpg	L	2	2025
+s	Los hilos del miedo	https://image.tmdb.org/t/p/w185/mDhtYLJpN69liz09bmniIscgjWk.jpg	L	2	
+s	Losers	https://image.tmdb.org/t/p/w185/cJujQ2vWnu6jKir9iZsGQAvVcrQ.jpg	L	2	
+s	Losing Alice	https://image.tmdb.org/t/p/w185/9H1ZnmIVSiC4YmhdwdH3MxKTa3i.jpg	L	2	
+s	Losmen Bu Broto A Serie	https://image.tmdb.org/t/p/w185/jm7evbt327shZgvVxKfwl8g62XQ.jpg	L	2	
+s	Lost	https://image.tmdb.org/t/p/w185/mnVwVCCIDeZqM2VNP2mISCxzcma.jpg	L	2	2004
+s	Lost Girl	https://image.tmdb.org/t/p/w185/6eDCAW4jnyjtR0OwujK1JU2gu2u.jpg	L	2	2010
+s	Lost Song	https://image.tmdb.org/t/p/w185/7s3umqNxBgeU872K4ZsVDRztSHs.jpg	L	2	
+s	Lost To You	https://image.tmdb.org/t/p/w185/9XJksKK7BWVUfr9vUIYd3AdA1Vl.jpg	L	2	2026
+s	LOST10	https://image.tmdb.org/t/p/w185/xNYh0RLebPsb9noMdctjKTeqe0v.jpg	L	0	
+s	Lostorage Incited WIXOSS	https://image.tmdb.org/t/p/w185/56rI1LTPNf7qypqDBIro68ftFqP.jpg	L	2	
+s	Louca Compulsão	https://image.tmdb.org/t/p/w185/dgMjmFtS27KO7vaAgvPGYHGrfQM.jpg	L	2	
+s	Louco por Você	https://image.tmdb.org/t/p/w185/cjeTWcMs0OUF93c489G3xIx6jFd.jpg	L	2	
+s	Loucos Por Churrasco	https://image.tmdb.org/t/p/w185/17gqLGN95JnxkJIeu1YAJqPu1QQ.jpg	L	2	2011
+s	Loucos Um Pelo Outro	https://image.tmdb.org/t/p/w185/85lplXihprxYm2gIxVH4Mh7Y1fD.jpg	L	2	
+s	Loudermilk	https://image.tmdb.org/t/p/w185/n9OpiTPynQDamlNyBPZgubMunKL.jpg	L	2	
+s	Lov3	https://image.tmdb.org/t/p/w185/5vEnasSUxuhV8WvsnuDCasuavAx.jpg	L	2	
+s	Love	https://image.tmdb.org/t/p/w185/wvtW9YoMkovpMqyZCWUbQC6FJlg.jpg	L	2	
+s	Love 101	https://image.tmdb.org/t/p/w185/l6pLzAgUU2QpJ6KlsReqSqwWnfa.jpg	L	2	
+s	Love After World Domination	https://image.tmdb.org/t/p/w185/8QKM7fWxRSoDfljnUUdgTXDxMHM.jpg	L	2	
+s	Love Alarm	https://image.tmdb.org/t/p/w185/44iLo52v84zmPLZLYv7hCNVxzKx.jpg	L	2	
+s	Love All Play	https://image.tmdb.org/t/p/w185/AvkDDOD1dy4ZygO0Z433o42hxsd.jpg	L	2	2022
+s	Love Beyond Dreams	https://image.tmdb.org/t/p/w185/reysv2rZI1AYnc4jIpdHzuSt5sG.jpg	L	2	2026
+s	Love e Translation	https://image.tmdb.org/t/p/w185/8WKi13VqHUb2amlaHdgAnn9MoKz.jpg	L	2	
+s	Love in the Moonlight	https://image.tmdb.org/t/p/w185/tUgHEXrYPjkzpY4aUCDg7YZh7uF.jpg	L	2	
+s	Love in the Time of Corona	https://image.tmdb.org/t/p/w185/kJ79Ha5ySFQ67yslYdtyeR7ni4J.jpg	L	2	2020
+s	Love Is Indivisible by Twins	https://image.tmdb.org/t/p/w185/47ZcjTx6bebpOE16r4mblPLJmSA.jpg	L	2	
+s	Love is Like a Cat	https://image.tmdb.org/t/p/w185/lw9sUEhS982bq6crgPFrNS8gLBh.jpg	L	2	2024
+s	Love is Like a Cocktail	https://image.tmdb.org/t/p/w185/aKou5JGxvVY5fdHbVNbhjyhUG97.jpg	L	2	
+s	Love Life	https://image.tmdb.org/t/p/w185/yIlbPxb7KC4k112v8vattKwLsN7.jpg	L	2	2020
+s	Love Live! A Escola de Idol	https://image.tmdb.org/t/p/w185/ynbpiXGC01pCzHZGo16WigbJsQQ.jpg	L	2	
+s	Love Mate	https://image.tmdb.org/t/p/w185/7Ra74ZCKOMmGeBn6oDDl7WOAvwW.jpg	L	2	
+s	Love Me	https://image.tmdb.org/t/p/w185/sHeLDWexDAjxRALv4Yi0oaT0UCB.jpg	L	2	
+s	Love O2O	https://image.tmdb.org/t/p/w185/c4BAUtY9xqpNoRFD3DsEMQtDi3h.jpg	L	2	
+s	Love of Kill	https://image.tmdb.org/t/p/w185/xSn1VQ8nvf7vH4qMh0k2FiJMrrv.jpg	L	2	
+s	Love Sea	https://image.tmdb.org/t/p/w185/fSCHVvtJdqnVi6WPEeBmesv6B8X.jpg	L	2	
+s	Love Sea The Home for Lovers	https://image.tmdb.org/t/p/w185/knuXWyziusV3ic9twjQl6aB0Ipw.jpg	L	2	
+s	Love Senior	https://image.tmdb.org/t/p/w185/b80iCkTFrVcJXDeMIGA7aOHdd2l.jpg	L	2	
+s	Love Sick	https://image.tmdb.org/t/p/w185/9uKcuDGQlWNJAL9yUDTXG7ZfvWm.jpg	L	2	
+s	Love Stage!!	https://image.tmdb.org/t/p/w185/drudqRieOKYqv66EISTSpT1v1t4.jpg	L	2	
+s	Love to Hate You	https://image.tmdb.org/t/p/w185/sh8T8DsHMqqy2R1cgSdHw7iY7AM.jpg	L	2	
+s	Love To-LIE-Angle	https://image.tmdb.org/t/p/w185/8BdGEsgjkUEm2wM8lVSlhvIC8u3.jpg	L	2	
+s	Love Touch	https://image.tmdb.org/t/p/w185/171qM05fd5xKfTxIyBw7aMYhTSr.jpg	L	2	
+s	Love Track	https://image.tmdb.org/t/p/w185/o24T2nWpMiBxS1rSe3RlVsGuekj.jpg	L	2	
+s	Love Tyrant	https://image.tmdb.org/t/p/w185/pxlPNY7MQh4HRJCFZvsA2KW2yZ9.jpg	L	2	
+s	Love Unseen Beneath the Clear Night Sky	https://image.tmdb.org/t/p/w185/qbPEnASkv65oKE06wHefsHMcgA0.jpg	L	2	2026
+s	Love You Teacher	https://image.tmdb.org/t/p/w185/loGf3zTv8wtVCRIlQ2v0V9zQO7E.jpg	L	2	2026
+s	Love, Death & Robots	https://image.tmdb.org/t/p/w185/vL5BQvXH96cJzmNK5n7QliQxy90.jpg	L	2	2019
+s	Love, Victor	https://image.tmdb.org/t/p/w185/8iie5Q0aXy5Ynr2M3iRmozqWfPJ.jpg	L	2	
+s	Love,Chunibyo & Other Delusions!	https://image.tmdb.org/t/p/w185/3K20upYT0fyGUEVbOPQgxN5FSFU.jpg	L	2	
+s	LOVE: A História de Lisey	https://image.tmdb.org/t/p/w185/xpsJPsgK8x9hNIp0NLBJ90iDPGh.jpg	L	0	2021
+s	Lovecraft Country	https://image.tmdb.org/t/p/w185/fz7bdjxPColvEWCGr5Kiclzc86d.jpg	L	2	
+s	Loveless	https://image.tmdb.org/t/p/w185/tyVjSxK1DNJcartGLY0pbiPtBtN.jpg	L	2	
+s	Lovely Complex	https://image.tmdb.org/t/p/w185/upz1NpOpWo4coEicGFKb2VwWhmV.jpg	L	2	
+s	Lovely Little Farm	https://image.tmdb.org/t/p/w185/ft4FCipTavS6cWAuTvHskf2Uwit.jpg	L	2	
+s	Lover Merman	https://image.tmdb.org/t/p/w185/obGMVgyZsHm6Ju1HWrGMP2Xrcin.jpg	L	2	
+s	Lovesick	https://image.tmdb.org/t/p/w185/pWXx3zHzIX91VWM0oJGJtisce0Q.jpg	L	2	
+s	LOVE♥LOVE?	https://image.tmdb.org/t/p/w185/yK1KZAkc28JJQiNFQLpS12PNkEB.jpg	L	0	
+s	Lu & the Bally Bunch	https://image.tmdb.org/t/p/w185/2yy0AkGfxUGPljNeyZRk2pBV3Hh.jpg	L	2	
+s	Lua Cheia - Dolunay		L	2	
+s	Lua de Mel Mortal	https://image.tmdb.org/t/p/w185/dfPJ7lJ1ezBWvRGengWLIPDc994.jpg	L	2	
+s	Lua Negra	https://image.tmdb.org/t/p/w185/AhllURgLD729iJYAZJRP2YvaUf6.jpg	L	2	
+s	Lucas, a Aranha	https://image.tmdb.org/t/p/w185/oYDJtKzQpjeNyaVyhRzS6WL4OU1.jpg	L	2	2017
+s	Lucifer	https://image.tmdb.org/t/p/w185/hdKxcoV5CFc3sGOmbGXDXbx1cTZ.jpg	L	2	2016
+s	Lucifer and the Biscuit Hammer	https://image.tmdb.org/t/p/w185/tgfw4kCVBsFKD27L6b3QuIZVeP4.jpg	L	2	
+s	Lucky	https://image.tmdb.org/t/p/w185/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg	L	2	2026
+s	Lucky Fred	https://image.tmdb.org/t/p/w185/41r2PWBunSv3OSSidds8kJ8FGMS.jpg	L	2	
+s	Lucky Hank	https://image.tmdb.org/t/p/w185/eKYPaXerPYUhmCsGlk8KlGkrIc9.jpg	L	2	2023
+s	Lucky Man	https://image.tmdb.org/t/p/w185/cnKC1Az0uWTyMifFoG2t2mtD2xD.jpg	L	2	
+s	Lucky Star	https://image.tmdb.org/t/p/w185/dJWzzeCuqMMbVyTbIfpa30AUDTW.jpg	L	2	
+s	Ludik	https://image.tmdb.org/t/p/w185/pNdYJdE1sSACnjgWjnIJAm7lfiV.jpg	L	2	
+s	Ludmilla: Rainha da Favela	https://image.tmdb.org/t/p/w185/v8J2qh6bPQKFYu2AaCwr0bCBTLz.jpg	L	2	
+s	Lugar de Mulher	https://image.tmdb.org/t/p/w185/9VUh1tbBubznBdjV5OomzupyCgL.jpg	L	2	
+s	Luis Enrique: Você Não Sabe P**** Nenhuma	https://image.tmdb.org/t/p/w185/1do6S7aOqXFFTLFC5a9cnLwnBHz.jpg	L	2	
+s	Luke Cage	https://image.tmdb.org/t/p/w185/yzM1hMB3PUJqbISX0f421b3xOjB.jpg	L	2	
+s	Luluzinha	https://image.tmdb.org/t/p/w185/o7rZ1xjS9Ecg4dAngqjzVza3sHV.jpg	L	2	1995
+s	Luna Nera		L	2	
+s	Luna Park	https://image.tmdb.org/t/p/w185/fGABVcpMTfnvjZQ2s50DvTrCqxQ.jpg	L	2	
+s	Lupi e Baduki	https://image.tmdb.org/t/p/w185/a89090IovAOlOowWT78e9c4jmQ2.jpg	L	2	
+s	Lupin	https://image.tmdb.org/t/p/w185/sOUWRai0215iUSMackrZx3Y1j05.jpg	L	2	2021
+s	Lupin da Politica	https://image.tmdb.org/t/p/w185/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg	L	2	2026
+s	Lupin III	https://image.tmdb.org/t/p/w185/2skqgT3iv8J5jnRyaghRxs7m6Td.jpg	L	2	
+s	Lupin the 3rd Part 6	https://image.tmdb.org/t/p/w185/2skqgT3iv8J5jnRyaghRxs7m6Td.jpg	L	2	
+s	Lupin the Third: The Woman Called Fujiko Mine	https://image.tmdb.org/t/p/w185/vtv1dInLmwkw4kwnNjl8imGcbLq.jpg	L	2	
+s	Luta pelo Amor	https://image.tmdb.org/t/p/w185/pY0o2wbqyFMa0HxqP86YLAz8JMC.jpg	L	2	
+s	Lutadores	https://image.tmdb.org/t/p/w185/srsEAAt95Vqgcc2M9us4VMlr6cS.jpg	L	2	2023
+s	Luther	https://image.tmdb.org/t/p/w185/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg	L	2	
+s	Luva De Pedreiro - O Rei da Jogada	https://image.tmdb.org/t/p/w185/kR7VNxGTq2C6k1qGE3hImHnADea.jpg	L	2	2024
+s	Luz	https://image.tmdb.org/t/p/w185/nnqscYuGNJKdM62PAxTYEf8Z9cm.jpg	L	2	2024
+s	Luz do Amanhecer	https://image.tmdb.org/t/p/w185/inmIhYjyN0Ns8BdlZuFAPmw9nSo.jpg	L	2	
+s	Luz do Meu Leão	https://image.tmdb.org/t/p/w185/bvpEjwFiOaYmQcKUhyQcwDNoLSM.jpg	L	2	
+s	Luz em Dias de Chuva	https://image.tmdb.org/t/p/w185/ex26ZwCJmwUkIAbSf8s0TQpTegZ.jpg	L	2	
+s	Luz para a Noite	https://image.tmdb.org/t/p/w185/qUhPr2XpczJpnQnXIqJjYaCxOli.jpg	L	2	2026
+s	Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life	https://image.tmdb.org/t/p/w185/uU8JO4PsbgpuZmbkUMPjdpxEjBO.jpg	L	2	
+s	Lychee Light Club	https://image.tmdb.org/t/p/w185/vt7yE6KE9zfu0NvCUU9bFi4OuR5.jpg	L	2	
+s	Lycoris Recoil	https://image.tmdb.org/t/p/w185/1GJMVzfL7lRy4XqvS8UjsX2tzHt.jpg	L	2	2022
+s	Lynch	https://image.tmdb.org/t/p/w185/8oUIAJZMZ014NoqERAKnmuGEs6P.jpg	L	2	
+s	Lá na Minha Terra	https://image.tmdb.org/t/p/w185/yk8BmQd2vMKl10QsmEH5MvTYvYz.jpg	L	2	2026
+s	Lágrimas de amor	https://image.tmdb.org/t/p/w185/7Wu4AyzDhNbngsLVukl8j0gkpho.jpg	L	2	
+s	Léo Batista, A Voz Marcante	https://image.tmdb.org/t/p/w185/cjMIIuY6mDO4RwcQdY2sfv3VVXg.jpg	L	2	
+s	Línguas da nossa língua	https://image.tmdb.org/t/p/w185/mQEFHSoz5oWfuCwsXTyFwKR1aYA.jpg	L	2	
