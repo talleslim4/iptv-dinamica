@@ -33,6 +33,10 @@ TIMEOUT = 3.0
 TIMEOUT_2A = 8.0
 TAMANHO = 4096
 MAX_POR_CANAL = 12
+# Canal que sumiu numa rodada continua na lista com as fontes da rodada
+# anterior por até TOLERANCIA rodadas seguidas (cada rodada = 6 h).
+TOLERANCIA = 2
+AUSENCIAS = ROOT / "ausencias.json"
 
 # (nome, url, formato_catalogo) — mesma ordem de prioridade do app
 FONTES = [
@@ -199,6 +203,28 @@ def teste(url, tempo=None):
     return False
 
 
+def ler_catalogo_anterior():
+    """Canais do catalogo.txt da rodada anterior: chave -> nome, categoria, logo, fontes."""
+    canais = {}
+    atual = None
+    try:
+        texto = SAIDA.read_text(encoding="utf-8")
+    except OSError:
+        return canais
+    for linha in texto.splitlines():
+        if linha.startswith("canal: "):
+            nome = linha[7:].strip()
+            atual = {"nome": nome, "categoria": None, "logo": None, "fontes": []}
+            canais[chave(nome)] = atual
+        elif atual and linha.startswith("categoria: "):
+            atual["categoria"] = linha[11:].strip()
+        elif atual and linha.startswith("logo: "):
+            atual["logo"] = linha[6:].strip()
+        elif atual and linha.startswith("fonte: "):
+            atual["fontes"].append(linha[7:].strip())
+    return canais
+
+
 def main():
     sem_rede = "--sem-rede" in sys.argv
     print("Lendo listas...")
@@ -248,6 +274,36 @@ def main():
                 vivas.add(futuros[futuro])
                 recuperadas += 1
     print(f"  {recuperadas} recuperadas na segunda tentativa")
+
+    # Tolerância: quem estava na lista anterior e sumiu agora fica mais um
+    # pouco com as fontes de antes (o app tenta os espelhos e pula os mortos).
+    anteriores = ler_catalogo_anterior()
+    try:
+        faltas = json.loads(AUSENCIAS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        faltas = {}
+    novas_faltas = {}
+    mantidos = []
+    for k, ant in anteriores.items():
+        reg = por_canal.get(k)
+        vivo = reg and any(u in vivas for u in reg["fontes"])
+        if vivo:
+            continue
+        n = faltas.get(k, 0) + 1
+        if n > TOLERANCIA:
+            continue
+        novas_faltas[k] = n
+        mantidos.append(ant["nome"])
+        if reg is None:
+            reg = por_canal[k] = {"nome": ant["nome"], "categoria": ant["categoria"],
+                                  "logo": ant["logo"], "fontes": []}
+        for u in ant["fontes"]:
+            if u not in reg["fontes"]:
+                reg["fontes"].append(u)
+            vivas.add(u)
+    AUSENCIAS.write_text(json.dumps(novas_faltas, ensure_ascii=False, indent=1) + "\n",
+                         encoding="utf-8")
+    print(f"Mantidos por tolerância ({len(mantidos)}): {', '.join(mantidos[:30])}")
 
     linhas = ["# catalogo.txt gerado por gerar_catalogo.py",
               "# só entram URLs que responderam com stream de verdade",
