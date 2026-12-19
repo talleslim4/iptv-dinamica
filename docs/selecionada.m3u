@@ -22,6 +22,7 @@ http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" group-title="Abertos e generalistas",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVArapuan.br" group-title="Abertos e generalistas",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br" group-title="Abertos e generalistas",TV Cidade Verde
 https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 #EXTINF:-1 tvg-id="TVClube.br" group-title="Abertos e generalistas",TV Clube
@@ -105,11 +106,10 @@ https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br" group-title="Filmes e séries",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.br" group-title="Filmes e séries",Studio Universal
-http://governosptx.org:80/3llohwk4g9/kwf099q30o/108183.ts
 #EXTINF:-1 tvg-id="TelecineAction.br" group-title="Filmes e séries",Telecine Action
-https://live.lixe.net/hls/g5/Telecine%20Action%20UHD%20TV/index.m3u8
+http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="CanalFutura.br" group-title="Cultura e documentários",Canal Futura
-http://170.83.16.50/FUTURA/index.m3u8
+http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" group-title="Cultura e documentários",Futura
 #EXTINF:-1 tvg-id="Arte1.br" group-title="Cultura e documentários",Arte 1
 http://170.83.16.50/ARTE_1/index.m3u8
