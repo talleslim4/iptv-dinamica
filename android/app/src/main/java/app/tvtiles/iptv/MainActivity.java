@@ -259,7 +259,39 @@ public class MainActivity extends Activity {
         super.onDestroy();
     }
 
+    /**
+     * Filme com as duas versões: pergunta, com a preferida (padrão: dublado em português) em
+     * primeiro e já focada. A legenda dos "legendados" vem gravada no vídeo; sem legenda = dublado.
+     * A escolha vira a nova preferência.
+     */
     private void abrirCanal(Channel canal) {
+        java.util.List<Fonte> dub = new java.util.ArrayList<>();
+        java.util.List<Fonte> leg = new java.util.ArrayList<>();
+        for (Fonte f : canal.fontes) {
+            if (CatalogoFilmesSaimo.DUBLADO.equals(f.qualidade)) dub.add(f);
+            else if (CatalogoFilmesSaimo.LEGENDADO.equals(f.qualidade)) leg.add(f);
+        }
+        if (dub.isEmpty() || leg.isEmpty()) {
+            tocarCanal(canal);
+            return;
+        }
+        android.content.SharedPreferences prefs = getSharedPreferences("filmes", MODE_PRIVATE);
+        boolean legPrimeiro = "leg".equals(prefs.getString("versao", "dub"));
+        String[] opcoes = legPrimeiro
+                ? new String[]{"Legendado (português)", "Dublado em português"}
+                : new String[]{"Dublado em português", "Legendado (português)"};
+        new android.app.AlertDialog.Builder(this)
+                .setTitle(canal.name)
+                .setItems(opcoes, (dialogo, qual) -> {
+                    boolean querDub = opcoes[qual].startsWith("Dublado");
+                    prefs.edit().putString("versao", querDub ? "dub" : "leg").apply();
+                    java.util.List<Fonte> ordem = new java.util.ArrayList<>(querDub ? dub : leg);
+                    tocarCanal(new Channel(canal.name, canal.logo, canal.group, ordem));
+                })
+                .show();
+    }
+
+    private void tocarCanal(Channel canal) {
         int total = canal.fontes.size();
         String[] urls = new String[total];
         String[] referers = new String[total];
