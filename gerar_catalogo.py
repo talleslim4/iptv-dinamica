@@ -44,6 +44,16 @@ FONTES = [
 ]
 
 EXTENSOES_MORTAS = (".mpd", ".txt", ".htm", ".html", ".zip", ".rar")
+VARIANTE_AMAGI = re.compile(
+    r"^(https?://[^/?#]+\.amagi\.tv/(?:[^?#]*/)?)\d{3,4}p(?:-cc)?/index\.m3u8(\?.*)?$", re.I)
+
+
+def mestre(url):
+    """URL de uma qualidade fixa num playout Amagi (ex.: .../240p-cc/index.m3u8)
+    vira a playlist mestre (/playlist.m3u8), que lista todas as qualidades e
+    deixa o player escolher. A CazéTV chegava em 240p por isso."""
+    m = VARIANTE_AMAGI.match(url.strip())
+    return m.group(1) + "playlist.m3u8" + (m.group(2) or "") if m else url
 
 
 def utilizavel(url):
@@ -196,6 +206,7 @@ def main():
 
     por_canal = {}
     for nome, url, categoria, logo, referer in itens:
+        url = mestre(url)
         k = chave(nome)
         if not k:
             continue
