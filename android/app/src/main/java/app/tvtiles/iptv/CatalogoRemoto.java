@@ -11,6 +11,9 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.List;
 import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutorService;
@@ -153,8 +156,22 @@ public final class CatalogoRemoto {
 
     public static final String URL_FILMES_BASE = "https://filmes-saimo.pages.dev/";
 
+    /** Grupo dos filmes do catálogo: vira a seção em grade, separada dos canais de filmes. */
+    public static final String GRUPO_FILMES = "🎬 Filmes";
+
     public static List<Channel> carregarFilmes(Context contexto) {
-        List<Channel> filmes = new ArrayList<>();
+        // Capas (TMDB), popularidade e "Em alta": arquivos do mesmo site, com cache de 6 h.
+        Map<String, String> capas = new HashMap<>();
+        String baseCapa = lerCapas(textoComCache(contexto, "fichas"), capas);
+        Map<String, Integer> popularidade = lerPopularidade(textoComCache(contexto, "detalhes"));
+        Map<String, Integer> emAlta = lerEmAlta(textoComCache(contexto, "destaques"));
+        // Tela de 720p não precisa do pôster de 342 px: o de 185 px baixa 3x mais rápido.
+        if (baseCapa != null && alturaInterface() <= 720) {
+            baseCapa = baseCapa.replace("/w342", "/w185");
+        }
+
+        final List<Channel> filmes = new ArrayList<>();
+        final Map<Channel, Integer> ordem = new HashMap<>();
         String[] letras = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"};
         for (String letra : letras) {
             String url = URL_FILMES_BASE + "filmes-" + letra + ".txt?v=" + System.currentTimeMillis();
@@ -164,11 +181,90 @@ public final class CatalogoRemoto {
             for (CatalogoFilmesSaimo.Filme f : lista) {
                 String titulo = f.titulo;
                 if (f.ano != null && !f.ano.isEmpty()) titulo = titulo + " (" + f.ano + ")";
-                filmes.add(new Channel(titulo, null, "Filmes", f.fontes));
+                String caminho = capas.get(titulo);
+                if (caminho == null) caminho = capas.get(f.titulo);
+                String capa = (caminho == null || baseCapa == null) ? null : baseCapa + caminho;
+                Channel filme = new Channel(titulo, capa, GRUPO_FILMES, f.fontes);
+                Integer alta = emAlta.get(titulo);
+                Integer pop = popularidade.get(titulo);
+                // "Em alta" primeiro, na ordem do site; depois os mais populares; sem capa por último.
+                int peso = alta != null ? 1_000_000_000 - alta
+                        : (pop == null ? 0 : Math.min(pop, 900_000_000)) - (capa == null ? 1 : 0);
+                ordem.put(filme, peso);
+                filmes.add(filme);
             }
         }
-        android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size());
+        Collections.sort(filmes, (a, b) -> Integer.compare(ordem.get(b), ordem.get(a)));
+        android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size()
+                + " (" + capas.size() + " capas)");
         return filmes;
+    }
+
+    private static int alturaInterface() {
+        android.util.DisplayMetrics m = android.content.res.Resources.getSystem().getDisplayMetrics();
+        return Math.min(m.widthPixels, m.heightPixels);
+    }
+
+    /** fichas.txt: "capa: base" e linhas "f\ttítulo\tid\tpôster\tgêneros". Devolve a base. */
+    private static String lerCapas(String texto, Map<String, String> capas) {
+        String base = null;
+        if (texto == null) return null;
+        for (String linha : texto.split("\n")) {
+            if (linha.startsWith("capa:")) {
+                base = linha.substring(5).trim();
+                continue;
+            }
+            if (!linha.startsWith("f\t")) continue;
+            String[] c = linha.split("\t", -1);
+            if (c.length >= 4 && c[3].startsWith("/")) capas.put(c[1], c[3].trim());
+        }
+        return base;
+    }
+
+    /** detalhes.txt: "f\ttítulo\tano\tnota\tclassificação\tpopularidade\tpaís". */
+    private static Map<String, Integer> lerPopularidade(String texto) {
+        Map<String, Integer> pop = new HashMap<>();
+        if (texto == null) return pop;
+        for (String linha : texto.split("\n")) {
+            if (!linha.startsWith("f\t")) continue;
+            String[] c = linha.split("\t", -1);
+            if (c.length < 6 || c[5].isEmpty()) continue;
+            try {
+                pop.put(c[1], Integer.parseInt(c[5].trim()));
+            } catch (NumberFormatException ignorada) {
+                // linha sem número
+            }
+        }
+        return pop;
+    }
+
+    /** destaques.txt: filmes "f\ttítulo\t..." na ordem das fileiras da tela inicial do Saimo. */
+    private static Map<String, Integer> lerEmAlta(String texto) {
+        Map<String, Integer> alta = new HashMap<>();
+        if (texto == null) return alta;
+        int n = 0;
+        for (String linha : texto.split("\n")) {
+            if (!linha.startsWith("f\t")) continue;
+            String[] c = linha.split("\t", -1);
+            if (c.length >= 2 && !alta.containsKey(c[1])) alta.put(c[1], n++);
+        }
+        return alta;
+    }
+
+    /** Baixa URL_FILMES_BASE + nome + ".txt", com cache em disco de 6 h (e o antigo se a rede falhar). */
+    private static String textoComCache(Context contexto, String nome) {
+        File pasta = contexto.getCacheDir();
+        File cache = new File(pasta, "filmes-" + nome + ".cache");
+        if (fresco(cache)) {
+            String texto = ler(cache);
+            if (texto != null && texto.length() > 500) return texto;
+        }
+        String baixado = baixar(URL_FILMES_BASE + nome + ".txt");
+        if (baixado != null && baixado.length() > 500) {
+            gravar(cache, baixado);
+            return baixado;
+        }
+        return cache.exists() ? ler(cache) : null;
     }
 
     private static String carregarFonte(Context contexto, int indice) {

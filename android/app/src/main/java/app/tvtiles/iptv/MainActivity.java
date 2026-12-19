@@ -13,6 +13,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
+import android.widget.GridView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
 import android.widget.TextView;
@@ -69,6 +70,8 @@ public class MainActivity extends Activity {
 
     private ListView listaSecoes;
     private ListView listaCanais;
+    /** Grade de capas da seção de filmes; fica no lugar da lista de canais. */
+    private GridView gradeFilmes;
     private TextView status;
     private List<Section> secoes;
     private List<Evento> eventos;
@@ -139,7 +142,26 @@ public class MainActivity extends Activity {
         listaCanais.setPadding(Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24));
         listaCanais.setClipToPadding(false);
         listaCanais.setSelector(R.drawable.row_selector);
-        corpo.addView(listaCanais, new LinearLayout.LayoutParams(
+
+        gradeFilmes = new GridView(this);
+        gradeFilmes.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        gradeFilmes.setColumnWidth(Tela.dp(this, FilmeAdapter.LARGURA_DP));
+        gradeFilmes.setNumColumns(GridView.AUTO_FIT);
+        gradeFilmes.setStretchMode(GridView.STRETCH_SPACING_UNIFORM);
+        gradeFilmes.setVerticalSpacing(Tela.dp(this, 10));
+        gradeFilmes.setGravity(Gravity.CENTER_HORIZONTAL);
+        gradeFilmes.setPadding(Tela.dp(this, 16), Tela.dp(this, 20), Tela.dp(this, 16), Tela.dp(this, 20));
+        gradeFilmes.setClipToPadding(false);
+        gradeFilmes.setSelector(R.drawable.row_selector);
+        gradeFilmes.setDrawSelectorOnTop(true);
+        gradeFilmes.setVisibility(View.GONE);
+
+        FrameLayout direita = new FrameLayout(this);
+        direita.addView(listaCanais, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        direita.addView(gradeFilmes, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        corpo.addView(direita, new LinearLayout.LayoutParams(
                 0, ViewGroup.LayoutParams.MATCH_PARENT, 1f));
 
         raiz.addView(corpo, new FrameLayout.LayoutParams(
@@ -174,9 +196,18 @@ public class MainActivity extends Activity {
         listaSecoes.setOnItemClickListener((pai, view, posicao, id) -> {
             mostrarSecao(posicao, true);
             Section secao = secoes.get(posicao);
-            if (!secao.esAjustes && !secao.esBusca) {
+            if (secao.esGrade) {
+                gradeFilmes.requestFocus();
+            } else if (!secao.esAjustes && !secao.esBusca) {
                 listaCanais.requestFocus();
             }
+        });
+
+        gradeFilmes.setOnItemClickListener((pai, view, posicao, id) ->
+                abrirCanal((Channel) gradeFilmes.getAdapter().getItem(posicao)));
+        gradeFilmes.setOnItemLongClickListener((pai, view, posicao, id) -> {
+            alternarFavorito((Channel) gradeFilmes.getAdapter().getItem(posicao));
+            return true;
         });
 
         listaCanais.setOnItemClickListener((pai, view, posicao, id) -> {
@@ -544,6 +575,9 @@ public class MainActivity extends Activity {
 
         int canalAntes = listaCanais.getSelectedItemPosition();
         boolean focoNaLista = listaCanais.hasFocus();
+        int filmeAntes = gradeFilmes.getSelectedItemPosition();
+        boolean focoNaGrade = gradeFilmes.hasFocus();
+        gradeFilmes.setAdapter(null);
 
         // Guarda a seção pelo nome: na remontagem as categorias podem mudar de
         // posição (ordem alfabética, categoria nova ou que sumiu).
@@ -571,6 +605,11 @@ public class MainActivity extends Activity {
         listaSecoes.setSelection(secaoAtual);
         mostrarSecao(secaoAtual, false);
 
+        if (focoNaGrade && gradeFilmes.getAdapter() != null) {
+            int limite = gradeFilmes.getAdapter().getCount() - 1;
+            gradeFilmes.setSelection(Math.max(0, Math.min(filmeAntes, limite)));
+            gradeFilmes.requestFocus();
+        }
         if (focoNaLista && listaCanais.getAdapter() != null) {
             int limite = listaCanais.getAdapter().getCount() - 1;
             listaCanais.setSelection(Math.max(0, Math.min(canalAntes, limite)));
@@ -609,6 +648,20 @@ public class MainActivity extends Activity {
         }
         Section secao = secoes.get(posicao);
         secaoAtual = posicao;
+
+        if (secao.esGrade) {
+            status.setVisibility(View.GONE);
+            listaCanais.setVisibility(View.GONE);
+            gradeFilmes.setVisibility(View.VISIBLE);
+            if (!(gradeFilmes.getAdapter() instanceof FilmeAdapter)
+                    || gradeFilmes.getAdapter().getCount() != secao.canais.size()) {
+                gradeFilmes.setAdapter(new FilmeAdapter(this, secao.canais, Preferencias.conjuntoFavoritos(this)));
+                gradeFilmes.setSelection(0);
+            }
+            return;
+        }
+        gradeFilmes.setVisibility(View.GONE);
+        listaCanais.setVisibility(View.VISIBLE);
 
         if (secao.esBusca) {
             if (abrirAcoes) {
