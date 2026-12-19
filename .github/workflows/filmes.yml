@@ -8,6 +8,7 @@ on:
     paths:
       - 'gerar_filmes.py'
       - '.github/workflows/filmes.yml'
+      - 'docs/fontes.json'
   schedule:
     - cron: '41 8 * * *'
 permissions:

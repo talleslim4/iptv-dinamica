@@ -38,15 +38,29 @@ MAX_POR_CANAL = 12
 TOLERANCIA = 2
 AUSENCIAS = ROOT / "ausencias.json"
 
+def fontes_json():
+    """docs/fontes.json: endereços atuais (o descobrir_fontes.py mantém em dia)."""
+    try:
+        return json.loads((ROOT / "docs" / "fontes.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+_FJ = fontes_json()
+SITE_CANAIS = (_FJ.get("canais") or ["https://canais-saimo.pages.dev/"])[0].rstrip("/") + "/"
+
 # (nome, url, formato_catalogo) — mesma ordem de prioridade do app
 FONTES = [
-    ("Saimo", "https://canais-saimo.pages.dev/catalogo.txt", True),
+    ("Saimo", SITE_CANAIS + "catalogo.txt", True),
     ("iptv-org", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u", False),
     ("iptv-com", "https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u", False),
     ("Free-TV", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8", False),
     ("canais-m3u", "https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/catalogo.txt", True),
     ("Ramys", "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/master/Canais.m3u8", False),
 ]
+# Listas a mais, editáveis em docs/fontes.json sem mexer no código.
+for _i, _url in enumerate(_FJ.get("listas_extras", [])):
+    FONTES.append((f"extra{_i + 1}", _url, _url.endswith("catalogo.txt")))
 
 EXTENSOES_MORTAS = (".mpd", ".txt", ".htm", ".html", ".zip", ".rar")
 VARIANTE_AMAGI = re.compile(
@@ -88,7 +102,11 @@ def utilizavel(url):
 def baixar(url, segundos=25):
     req = Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urlopen(req, timeout=segundos) as resp:
-        return resp.read(12 * 1024 * 1024).decode("utf-8-sig", "replace")
+        dados = resp.read(12 * 1024 * 1024)
+    if url.endswith(".gz") or dados[:2] == b"\x1f\x8b":
+        import gzip
+        dados = gzip.decompress(dados)
+    return dados.decode("utf-8-sig", "replace")
 
 
 def baixar_tudo(sem_rede):

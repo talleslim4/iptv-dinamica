@@ -23,7 +23,20 @@ import sys
 import time
 import urllib.request
 
-BASE = "https://filmes-saimo.pages.dev/"
+import json as _json
+
+
+def _site_filmes() -> str:
+    """Primeiro endereço de filmes em docs/fontes.json (mantido pelo descobrir_fontes.py)."""
+    try:
+        caminho = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "fontes.json")
+        with open(caminho, encoding="utf-8") as f:
+            return _json.load(f)["filmes"][0].rstrip("/") + "/"
+    except (OSError, ValueError, KeyError, IndexError):
+        return "https://filmes-saimo.pages.dev/"
+
+
+BASE = _site_filmes()
 CAPA = "https://image.tmdb.org/t/p/w185"
 LIMITE = 300
 LETRAS = ["%23"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
