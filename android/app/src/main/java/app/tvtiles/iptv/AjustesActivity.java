@@ -70,6 +70,13 @@ public class AjustesActivity extends Activity {
         rede.setPadding(0, 0, 0, dp(24));
         corpo.addView(rede);
 
+        Button central = botao("Central de atualizações (apps desta TV)", 0xFF3A2E10, DESTAQUE);
+        central.setOnClickListener(v -> startActivity(new Intent(this, CentralActivity.class)));
+        corpo.addView(central, larguraCheia(dp(0)));
+        TextView espaco = new TextView(this);
+        espaco.setPadding(0, dp(10), 0, 0);
+        corpo.addView(espaco);
+
         CheckBox ocultar = new CheckBox(this);
         ocultar.setText("Ocultar canais adultos");
         ocultar.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
