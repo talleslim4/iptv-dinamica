@@ -1,0 +1,37 @@
+name: Gerar catálogo de filmes e séries
+# Monta no GitHub o catálogo que a TV Roku levava ~3 min para montar (com a TV parada).
+# Publica no ramo "filmes", substituído a cada execução (sem histórico crescendo):
+# https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/linhas.txt
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'gerar_filmes.py'
+      - '.github/workflows/filmes.yml'
+  schedule:
+    - cron: '41 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: gerar-filmes
+  cancel-in-progress: true
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar catálogo
+        run: python gerar_filmes.py saida
+      - name: Publicar no ramo filmes
+        run: |
+          cd saida
+          git init -q -b filmes
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Catálogo de filmes e séries $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" filmes
