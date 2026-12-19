@@ -165,6 +165,7 @@ public final class CatalogoRemoto {
         String baseCapa = lerCapas(textoComCache(contexto, "fichas"), capas);
         Map<String, Integer> popularidade = lerPopularidade(textoComCache(contexto, "detalhes"));
         Map<String, Integer> emAlta = lerEmAlta(textoComCache(contexto, "destaques"));
+        Map<String, String> bases = CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
         // Tela de 720p não precisa do pôster de 342 px: o de 185 px baixa 3x mais rápido.
         if (baseCapa != null && alturaInterface() <= 720) {
             baseCapa = baseCapa.replace("/w342", "/w185");
@@ -177,7 +178,7 @@ public final class CatalogoRemoto {
             String url = URL_FILMES_BASE + "filmes-" + letra + ".txt?v=" + System.currentTimeMillis();
             String texto = baixar(url);
             if (texto == null || texto.length() < 80) continue;
-            List<CatalogoFilmesSaimo.Filme> lista = CatalogoFilmesSaimo.parse(texto);
+            List<CatalogoFilmesSaimo.Filme> lista = CatalogoFilmesSaimo.parse(texto, bases);
             for (CatalogoFilmesSaimo.Filme f : lista) {
                 String titulo = f.titulo;
                 if (f.ano != null && !f.ano.isEmpty()) titulo = titulo + " (" + f.ano + ")";

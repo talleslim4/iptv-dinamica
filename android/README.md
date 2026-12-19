@@ -14,6 +14,16 @@ Como o app junta as listas e de onde vem cada uma: [README-LISTA.md](README-LIST
 
 A seção "🎬 Filmes" mostra o catálogo de filmes (filmes-A..Z.txt de filmes-saimo.pages.dev) em grade de capas. As capas vêm do `fichas.txt` do mesmo site (pôsteres do TMDB): 185 px em telas de 720p, 342 px nas maiores. Os "Em alta" (`destaques.txt`) vêm primeiro, depois os mais populares (`detalhes.txt`); filmes sem capa ficam por último e mostram o título no quadro. A lista de filmes é baixada a cada abertura; capas e popularidade ficam 6 h em cache. Código: `FilmeAdapter.java` e `CatalogoRemoto.carregarFilmes`.
 
+
+### Dublado ou legendado
+
+Quando um filme tem as duas versões, o app pergunta qual tocar, com **Dublado em português**
+primeiro (já focado). A escolha fica salva e passa a vir primeiro. A legenda das versões
+legendadas vem gravada no vídeo: para ficar sem legenda, escolha a dublada.
+
+Os links por código (`N:id`, servidores do `indice.txt`) são tentados antes dos links diretos,
+que caem numa conta de teste com velocidade limitada (o filme começava e parava).
+
 ## Aparelhos
 
 O mesmo APK roda do Android 4.4 a TVs 4K atuais. A qualidade de cada canal é decidida no aparelho:

@@ -2,7 +2,9 @@ package app.tvtiles.iptv;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -14,7 +16,6 @@ import java.util.regex.Pattern;
 public final class CatalogoFilmesSaimo {
 
     private static final Pattern ANO = Pattern.compile("\\s*\\((\\d{4})\\)\\s*$");
-    private static final Pattern URL = Pattern.compile("https?://[^,\\s]+");
 
     private CatalogoFilmesSaimo() {
     }
@@ -31,7 +32,55 @@ public final class CatalogoFilmesSaimo {
         }
     }
 
+    public static final String DUBLADO = "Dublado";
+    public static final String LEGENDADO = "Legendado";
+
+    /**
+     * Servidores numerados do indice.txt ("base: N url"). Os códigos "N:id" apontam para eles
+     * (Cloudflare R2 e afins, sem limite). Os links diretos das listas caem numa conta de teste
+     * com velocidade limitada: o filme começa e para. Por isso os códigos vão primeiro.
+     */
+    public static Map<String, String> lerBases(String indice) {
+        Map<String, String> bases = new HashMap<>();
+        if (indice == null) return bases;
+        for (String linha : indice.split("\r?\n")) {
+            if (!linha.startsWith("base:")) continue;
+            String[] partes = linha.substring(5).trim().split("\\s+");
+            if (partes.length >= 2 && !partes[1].contains("desativado.invalid")) {
+                bases.put(partes[0], partes[1]);
+            }
+        }
+        return bases;
+    }
+
+    static List<String> links(String valor, Map<String, String> bases) {
+        List<String> porCodigo = new ArrayList<>();
+        List<String> diretos = new ArrayList<>();
+        for (String parte : valor.split(",")) {
+            String p = parte.trim();
+            if (p.isEmpty()) continue;
+            if (p.startsWith("http")) {
+                if (!diretos.contains(p)) diretos.add(p);
+                continue;
+            }
+            int dois = p.indexOf(':');
+            if (dois <= 0) continue;
+            String base = bases.get(p.substring(0, dois));
+            String id = p.substring(dois + 1);
+            if (base == null || id.isEmpty()) continue;
+            String ultimo = id.substring(id.lastIndexOf('/') + 1);
+            if (!ultimo.contains(".")) id = id + ".mp4";
+            if (!porCodigo.contains(base + id)) porCodigo.add(base + id);
+        }
+        porCodigo.addAll(diretos);
+        return porCodigo;
+    }
+
     public static List<Filme> parse(String texto) {
+        return parse(texto, new HashMap<>());
+    }
+
+    public static List<Filme> parse(String texto, Map<String, String> bases) {
         List<Filme> filmes = new ArrayList<>();
         if (texto == null) return filmes;
         for (String bruta : texto.split("\\r?\\n")) {
@@ -50,19 +99,19 @@ public final class CatalogoFilmesSaimo {
                 tituloBruto = tituloBruto.substring(0, mAno.start()).trim();
             }
 
-            List<String> urls = new ArrayList<>();
-            // extrai todas as urls http/https do resto
-            Matcher mUrl = URL.matcher(resto);
-            while (mUrl.find()) {
-                String u = mUrl.group().replaceAll("[,;]+$", "");
-                if (!urls.contains(u)) urls.add(u);
-            }
-            if (urls.isEmpty()) continue; // sem url utilizável
-
+            // "dub=..." e "leg=..." viram fontes marcadas "Dublado" / "Legendado".
             List<Fonte> fontes = new ArrayList<>();
-            for (String u : urls) {
-                fontes.add(new Fonte(u, null, null));
+            for (String campo : resto.split("\t")) {
+                int igual = campo.indexOf('=');
+                if (igual <= 0) continue;
+                String chave = campo.substring(0, igual).trim().toLowerCase(java.util.Locale.ROOT);
+                String rotulo = chave.equals("dub") ? DUBLADO : chave.equals("leg") ? LEGENDADO : null;
+                if (rotulo == null) continue;
+                for (String u : links(campo.substring(igual + 1), bases)) {
+                    fontes.add(new Fonte(u, null, null, rotulo));
+                }
             }
+            if (fontes.isEmpty()) continue; // sem link utilizável
             filmes.add(new Filme(tituloBruto, ano, fontes));
         }
         return filmes;
