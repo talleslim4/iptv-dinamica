@@ -1,0 +1,32 @@
+# Canais TV (app Android)
+
+App de IPTV para TV e TV box Android, feito para controle remoto e também para mouse/air-mouse. Ele usa a [playlist dinâmica](https://talleslim4.github.io/iptv-dinamica/playlist.m3u) deste repositório como fonte principal.
+
+| Módulo | O que é |
+|---|---|
+| `app/` | **Canais TV** (`app.tvtiles.iptv`): seções, busca, favoritos e player com failover entre fontes |
+| `launcher/` | **Início TV** (`app.tvtiles.launcher`): tela inicial simples para TV box |
+| `arte/` | Scripts Python (Pillow + numpy) que geram ícones, banners e o fundo do launcher |
+
+Como o app junta as listas e de onde vem cada uma: [README-LISTA.md](README-LISTA.md).
+
+## Aparelhos
+
+O mesmo APK roda do Android 4.4 a TVs 4K atuais. A qualidade de cada canal é decidida no aparelho:
+
+- **Android 6 ou mais novo (TVs 4K, boxes atuais):** o app pergunta ao próprio aparelho quais codecs ele decodifica por hardware (H.264, H.265, VP9, AV1), em que resolução e a quantos fps. Usa a resolução física do painel (2160p numa TV 4K) e escolhe a melhor variante que a rede medida aguenta. Código: `Capacidade.java`.
+- **Android 5.1 e anteriores:** regras fixas, testadas numa TV box Amlogic S805 e num stick 4.4: só H.264, até 30 fps (60 na camada de vídeo Amlogic) e até a altura da tela.
+- A interface usa medidas em dp e fica do mesmo tamanho numa TV box 720p e numa TV 4K.
+- Em Android 4.4/5.x, que não têm os certificados atuais, o app traz as raízes de certificado embutidas (`res/raw/raizes.pem`) para abrir as listas em HTTPS.
+
+## Compilar
+
+Requer JDK 17 ou mais novo e Android SDK 36.
+
+```
+./gradlew :app:assembleRelease :launcher:assembleRelease
+```
+
+Os APKs saem em `app/build/outputs/apk/release/` e `launcher/build/outputs/apk/release/`. O workflow **Compilar app Android** gera os dois a cada mudança em `android/` e deixa os APKs como artefato da execução.
+
+Os APKs "release" são assinados com a chave de debug da máquina que compilou. Um APK do GitHub Actions não atualiza um app instalado a partir de outro PC: nesse caso, desinstale antes. Os APKs anexados às releases deste repositório vêm sempre da mesma máquina.

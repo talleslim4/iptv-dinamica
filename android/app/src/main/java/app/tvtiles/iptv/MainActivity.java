@@ -1,0 +1,716 @@
+package app.tvtiles.iptv;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.KeyEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ListView;
+import android.widget.TextView;
+
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.text.Normalizer;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Canais TV — seções à esquerda, canais à direita.
+ *
+ * Base: a playlist embutida (assets/canais.m3u, curada pelo usuário).
+ * Extra: todas as listas da internet baixadas pelo CatalogoRemoto (Saimo,
+ *        canais-m3u, Ramys, iptv-org, iptv-com e Free-TV), mescladas num único
+ *        catálogo por nome de canal. Cada canal guarda TODAS as fontes
+ *        encontradas, e o player escolhe a melhor na hora de abrir.
+ *        Ordem: um catalogo.txt em getExternalFilesDir() (teste manual) vence
+ *        tudo; depois as listas da internet (cada uma com cache de 6h) e, sem
+ *        rede nem cache, o catalogo.txt embutido nos assets.
+ */
+public class MainActivity extends Activity {
+
+    private static final String CATALOGO_ASSET = "catalogo.txt";
+
+    /**
+     * Teto de espelhos por canal. Com todas as listas juntas um canal popular
+     * chega a dezenas de fontes; guardar todas deixaria a memória alta sem
+     * ganho — 24 já dá muita chance de failover.
+     */
+    private static final int LIMITE_FONTES = 24;
+
+    /** Qualidade no nome: "1080p", "FHD", "H.265"… some antes de comparar. */
+    private static final Pattern QUALIDADE_NO_NOME = Pattern.compile(
+            "(?i)\\b(fhd|uhd|4k|8k|hd|sd|h\\.?265|h\\.?264|hevc|avc|1080[pi]?|720[pi]?|576[pi]?|480[pi]?|360[pi]?|240[pi]?)\\b");
+    private static final Pattern GRUPO_ENTRE_COLCHETES = Pattern.compile("[\\[(]([^)\\]]*)[\\])]");
+    private static final Set<String> ESTADOS = new HashSet<>(Arrays.asList(
+            "ac", "al", "ap", "am", "ba", "ce", "df", "es", "go", "ma", "mt", "ms",
+            "mg", "pa", "pb", "pr", "pe", "pi", "rj", "rn", "rs", "ro", "rr", "sc",
+            "sp", "se", "to"));
+
+    private ListView listaSecoes;
+    private ListView listaCanais;
+    private TextView status;
+    private List<Section> secoes;
+    private List<Evento> eventos;
+    private final List<Channel> todos = new ArrayList<>();
+    /** Cópia da última lista visível, usada pela tela de busca. */
+    private static List<Channel> visiveisParaBusca = new ArrayList<>();
+    private SharedPreferences prefs;
+    private String origemAtual = "";
+    private String origemExtras = "";
+    private int secaoAtual = 0;
+    private final Handler principal = new Handler(Looper.getMainLooper());
+
+    /** KidsActivity responde true: só infantis, desenhos e animes, sem adultos. */
+    protected boolean modoKids() {
+        return false;
+    }
+
+    /** Onde o foco começa: nas seções; no Kids, direto nos canais. */
+    private void focarInicio() {
+        if (modoKids()) {
+            listaCanais.requestFocus();
+        } else {
+            listaSecoes.requestFocus();
+            listaSecoes.setSelection(secaoAtual);
+        }
+    }
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        Capacidade.iniciar(this);
+
+        prefs = getSharedPreferences(LoginActivity.PREFS, MODE_PRIVATE);
+        if (!prefs.contains(LoginActivity.K_MODO)) {
+            startActivity(new Intent(this, LoginActivity.class));
+            finish();
+            return;
+        }
+
+        FrameLayout raiz = new FrameLayout(this);
+        raiz.setBackgroundColor(Color.parseColor("#0A0A0A"));
+
+        LinearLayout corpo = new LinearLayout(this);
+        corpo.setOrientation(LinearLayout.HORIZONTAL);
+
+        int larguraSecoes = (int) (250 * getResources().getDisplayMetrics().density);
+
+        listaSecoes = new ListView(this);
+        listaSecoes.setBackgroundColor(Color.parseColor("#121216"));
+        listaSecoes.setDivider(null);
+        listaSecoes.setDividerHeight(0);
+        listaSecoes.setPadding(Tela.dp(this, 8), Tela.dp(this, 24), Tela.dp(this, 8), Tela.dp(this, 24));
+        listaSecoes.setClipToPadding(false);
+        listaSecoes.setSelector(R.drawable.row_selector);
+        corpo.addView(listaSecoes, new LinearLayout.LayoutParams(
+                larguraSecoes, ViewGroup.LayoutParams.MATCH_PARENT));
+
+        View divisoria = new View(this);
+        divisoria.setBackgroundColor(Color.parseColor("#26262C"));
+        corpo.addView(divisoria, new LinearLayout.LayoutParams(
+                (int) (1 * getResources().getDisplayMetrics().density),
+                ViewGroup.LayoutParams.MATCH_PARENT));
+
+        listaCanais = new ListView(this);
+        listaCanais.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        listaCanais.setDivider(null);
+        listaCanais.setDividerHeight(0);
+        listaCanais.setPadding(Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24));
+        listaCanais.setClipToPadding(false);
+        listaCanais.setSelector(R.drawable.row_selector);
+        corpo.addView(listaCanais, new LinearLayout.LayoutParams(
+                0, ViewGroup.LayoutParams.MATCH_PARENT, 1f));
+
+        raiz.addView(corpo, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+
+        status = new TextView(this);
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        status.setTextColor(Color.WHITE);
+        status.setGravity(Gravity.CENTER);
+        status.setPadding(Tela.dp(this, 32), Tela.dp(this, 24), Tela.dp(this, 32), Tela.dp(this, 24));
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.gravity = Gravity.CENTER;
+        raiz.addView(status, lp);
+
+        setContentView(raiz);
+
+        listaSecoes.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(android.widget.AdapterView<?> pai, View view, int posicao, long id) {
+                // Só mostra o conteúdo: abrir telas no simples deslocar do foco
+                // seria armadilha para quem navega no controle.
+                mostrarSecao(posicao, false);
+            }
+
+            @Override
+            public void onNothingSelected(android.widget.AdapterView<?> pai) {
+                // mantém a seção atual
+            }
+        });
+
+        listaSecoes.setOnItemClickListener((pai, view, posicao, id) -> {
+            mostrarSecao(posicao, true);
+            Section secao = secoes.get(posicao);
+            if (!secao.esAjustes && !secao.esBusca) {
+                listaCanais.requestFocus();
+            }
+        });
+
+        listaCanais.setOnItemClickListener((pai, view, posicao, id) -> {
+            Object item = listaCanais.getAdapter().getItem(posicao);
+            if (item instanceof Channel) {
+                abrirCanal((Channel) item);
+            } else if (item instanceof Evento) {
+                // A agenda mostra jogos, não canais: OK só detalha o jogo.
+                Evento jogo = (Evento) item;
+                android.widget.Toast.makeText(this, jogo.liga + " · " + jogo.dia() + " "
+                        + jogo.hora() + "\n" + jogo.confronto()
+                        + "\nProcure o canal em Esportes ou na busca.",
+                        android.widget.Toast.LENGTH_LONG).show();
+            }
+        });
+
+        // Toque longo no OK marca/desmarca favorito.
+        listaCanais.setOnItemLongClickListener((pai, view, posicao, id) -> {
+            Object item = listaCanais.getAdapter().getItem(posicao);
+            if (!(item instanceof Channel)) {
+                return false; // jogo da agenda: não vira favorito
+            }
+            alternarFavorito((Channel) item);
+            return true;
+        });
+
+        carregar();
+
+        // Página para mandar lista pelo navegador (celular/PC na mesma rede).
+        ListaRede.iniciar(this, () -> principal.post(() -> {
+            if (!isFinishing()) {
+                android.widget.Toast.makeText(this, "Lista nova recebida pela rede",
+                        android.widget.Toast.LENGTH_LONG).show();
+                carregar();
+            }
+        }));
+        String endereco = ListaRede.endereco();
+        if (endereco != null && !modoKids()) {
+            android.widget.Toast.makeText(this, "Enviar lista pelo navegador: " + endereco,
+                    android.widget.Toast.LENGTH_LONG).show();
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        // O servidor continua de pé enquanto o app estiver na memória (a tela de
+        // canais pode ser fechada pelo Android ao sair); só para de avisar esta tela.
+        ListaRede.soltarOuvinte();
+        super.onDestroy();
+    }
+
+    private void abrirCanal(Channel canal) {
+        int total = canal.fontes.size();
+        String[] urls = new String[total];
+        String[] referers = new String[total];
+        String[] agentes = new String[total];
+        String[] qualidades = new String[total];
+        for (int i = 0; i < total; i++) {
+            Fonte fonte = canal.fontes.get(i);
+            urls[i] = fonte.url;
+            referers[i] = fonte.referer;
+            agentes[i] = fonte.userAgent;
+            qualidades[i] = fonte.qualidade;
+        }
+        Intent abrir = new Intent(this, PlayerActivity.class);
+        abrir.putExtra(PlayerActivity.EXTRA_NOME, canal.name);
+        abrir.putExtra(PlayerActivity.EXTRA_URLS, urls);
+        abrir.putExtra(PlayerActivity.EXTRA_REFERERS, referers);
+        abrir.putExtra(PlayerActivity.EXTRA_AGENTES, agentes);
+        abrir.putExtra(PlayerActivity.EXTRA_QUALIDADES, qualidades);
+        startActivity(abrir);
+    }
+
+    private void carregar() {
+        status.setText("Carregando canais e filmes…");
+        status.setVisibility(View.VISIBLE);
+
+        final String servidor = prefs.getString(LoginActivity.K_SERVIDOR, "");
+        final String usuario = prefs.getString(LoginActivity.K_USUARIO, "");
+        final String senha = prefs.getString(LoginActivity.K_SENHA, "");
+        final boolean usarConta = LoginActivity.MODO_CONTA.equals(
+                prefs.getString(LoginActivity.K_MODO, "")) && !servidor.isEmpty() && !usuario.isEmpty();
+
+        new Thread(() -> {
+            // Mostra já a lista montada da última vez (~1 s) e remonta a
+            // completa aqui atrás, com prioridade baixa (~20 s no processador da TV).
+            boolean mostrouCopia = false;
+            if (!usarConta) {
+                ListaPronta.Conteudo copia = ListaPronta.carregar(MainActivity.this);
+                if (copia != null && !copia.canais.isEmpty()) {
+                    Compatibilidade.filtrar(copia.canais, Compatibilidade.incompativeis(MainActivity.this));
+                    mostrouCopia = true;
+                    principal.post(() -> {
+                        todos.clear();
+                        todos.addAll(copia.canais);
+                        origemAtual = copia.origem;
+                        secaoAtual = 0;
+                        reconstruir();
+                        focarInicio();
+                    });
+                    Thread.currentThread().setPriority(Thread.MIN_PRIORITY);
+                }
+            }
+            final boolean atualizacao = mostrouCopia;
+
+            List<Channel> juntos = new ArrayList<>();
+            String origem = "";
+
+            // 1º caminho: a conta Xtream, que já traz canais, logos e categorias.
+            try {
+                if (usarConta) {
+                    juntos = Xtream.canais(servidor, usuario, senha);
+                    origem = "conta";
+                }
+            } catch (Exception e) {
+                juntos = new ArrayList<>();
+                origem = "conta indisponível";
+            }
+
+            // 2º caminho: a lista embutida (offline / provedor fora do ar).
+            if (juntos.isEmpty()) {
+                List<Channel> base;
+                String daBase = "lista embutida";
+                try {
+                    File local = new File(getExternalFilesDir(null), "canais.m3u");
+                    if (local.exists()) {
+                        base = M3uParser.parse(ler(new FileInputStream(local)));
+                        daBase = "canais.m3u local";
+                    } else {
+                        base = M3uParser.parse(lerDeAsset("canais.m3u"));
+                    }
+                } catch (Exception e) {
+                    base = new ArrayList<>();
+                }
+
+                List<Channel> extras;
+                String dasExtras = "catálogo embutido";
+                try {
+                    extras = catalogosExtras();
+                    dasExtras = origemExtras;
+                } catch (Exception e) {
+                    extras = new ArrayList<>();
+                }
+
+                // Lista enviada pelo navegador vem antes de tudo.
+                List<Channel> enviada = new ArrayList<>(ListaRede.canais(MainActivity.this));
+                if (!enviada.isEmpty()) {
+                    enviada.addAll(base);
+                    base = enviada;
+                    daBase = "lista enviada + " + daBase;
+                }
+
+                juntos = mesclar(base, extras);
+                int totalFontes = 0;
+                for (Channel canal : juntos) {
+                    totalFontes += canal.fontes.size();
+                }
+                origem = daBase + " + " + dasExtras + " · " + totalFontes + " fontes";
+                if (usarConta) {
+                    origem = "conta fora · " + origem;
+                }
+            }
+
+            // Anexa filmes (Saimo filmes-*.txt)
+            try {
+                List<Channel> filmes = CatalogoRemoto.carregarFilmes(MainActivity.this);
+                if (filmes != null && !filmes.isEmpty()) {
+                    juntos.addAll(filmes);
+                    origem += " + filmes(" + filmes.size() + ")";
+                }
+            } catch (Exception e) {
+                android.util.Log.w("CanaisTV", "falha ao carregar filmes: " + e);
+            }
+            int fora = Compatibilidade.filtrar(juntos, Compatibilidade.incompativeis(MainActivity.this));
+            if (fora > 0) {
+                origem += " | " + fora + " removidos(60fps/H.265)";
+            }
+            final List<Channel> canais = juntos;
+            final String fonte = origem;
+            android.util.Log.i("CanaisTV", "catalogo: " + canais.size() + " itens | " + origem);
+            if (!usarConta && !canais.isEmpty()) {
+                ListaPronta.salvar(MainActivity.this, canais, origem);
+            }
+
+            principal.post(() -> {
+                if (atualizacao) {
+                    // Já há lista na tela: troca o conteúdo sem mexer no foco.
+                    todos.clear();
+                    todos.addAll(canais);
+                    origemAtual = fonte;
+                    reconstruir();
+                    conferirFontes();
+                    return;
+                }
+                todos.clear();
+                todos.addAll(canais);
+                origemAtual = fonte;
+                secaoAtual = 0;
+                reconstruir();
+                focarInicio();
+                conferirFontes();
+            });
+        }).start();
+    }
+
+    /**
+     * Confere em segundo plano as fontes ainda não vistas; se achar canais que
+     * só existem em 60 fps/H.265, tira da lista que está na tela.
+     */
+    private void conferirFontes() {
+        Compatibilidade.verificarEmSegundoPlano(this, new ArrayList<>(todos), () -> principal.post(() -> {
+            if (isFinishing()) {
+                return;
+            }
+            int fora = Compatibilidade.filtrar(todos, Compatibilidade.incompativeis(this));
+            if (fora > 0) {
+                android.util.Log.i("CanaisTV", fora + " canal(is) 60fps/H.265 retirados da lista");
+                reconstruir();
+            }
+        }));
+    }
+
+    /**
+     * Junta todas as listas por nome de canal: canais novos entram e os que já
+     * existem ganham os espelhos das outras listas, até o teto de 24 fontes.
+     * O nome é comparado sem caixa, acento e sem sufixo de qualidade — "Band
+     * (720p)", "Band FHD" e "Band" são o mesmo canal, com três fontes.
+     */
+    private List<Channel> mesclar(List<Channel> base, List<Channel> extras) {
+        Map<String, Channel> porNome = new LinkedHashMap<>();
+        juntar(base, porNome);
+        juntar(extras, porNome);
+        return new ArrayList<>(porNome.values());
+    }
+
+    private static void juntar(List<Channel> canais, Map<String, Channel> porNome) {
+        for (Channel canal : canais) {
+            // Formatos que este player nunca abre (DASH .mpd, HTML de erro,
+            // .txt) não entram no catálogo: cada um deles custaria um timeout
+            // de 12 s em toda abertura do canal.
+            for (int i = canal.fontes.size() - 1; i >= 0; i--) {
+                if (!Fonte.utilizavel(canal.fontes.get(i).url)) {
+                    canal.fontes.remove(i);
+                }
+            }
+            if (canal.fontes.isEmpty()) {
+                continue;
+            }
+            String chave = chaveNome(canal.name);
+            Channel existente = porNome.get(chave);
+            if (existente == null) {
+                porNome.put(chave, canal);
+                continue;
+            }
+            for (Fonte fonte : canal.fontes) {
+                if (existente.fontes.size() >= LIMITE_FONTES) {
+                    break;
+                }
+                boolean jaTem = false;
+                for (Fonte atual : existente.fontes) {
+                    if (atual.url.equals(fonte.url)) {
+                        jaTem = true;
+                        break;
+                    }
+                }
+                if (!jaTem) {
+                    existente.fontes.add(fonte);
+                }
+            }
+        }
+    }
+
+    // Pré-compiladas: String.replaceAll recompila a regex a cada canal (lento no S805).
+    private static final Pattern ACENTOS = Pattern.compile("\\p{M}+");
+    private static final Pattern SOBRESCRITOS = Pattern.compile("[\\u00b9\\u00b2\\u00b3\\u2070-\\u2079]");
+    private static final Pattern NAO_ALFANUM = Pattern.compile("[^\\p{L}\\p{N}]+");
+
+    /** Nome comparável: sem caixa, sem acento e sem indicadores de qualidade. */
+    private static String chaveNome(String nome) {
+        if (nome == null) {
+            return "";
+        }
+        String limpo = ACENTOS.matcher(Normalizer.normalize(nome.trim().toLowerCase(Locale.ROOT),
+                Normalizer.Form.NFD)).replaceAll("");
+        // marcadores de duplicata usados por algumas listas: "CANAL ²"
+        limpo = SOBRESCRITOS.matcher(limpo).replaceAll(" ");
+        limpo = removerGrupos(limpo);
+        limpo = QUALIDADE_NO_NOME.matcher(limpo).replaceAll(" ");
+        return NAO_ALFANUM.matcher(limpo).replaceAll(" ").trim();
+    }
+
+    /**
+     * Remove "(Brasil)", "(480p)" e "(Opção 1)" do nome, mas preserva "(RJ)",
+     * "(SP)" etc., que distinguem os canais regionais uns dos outros.
+     */
+    private static String removerGrupos(String texto) {
+        Matcher m = GRUPO_ENTRE_COLCHETES.matcher(texto);
+        StringBuffer saida = new StringBuffer();
+        while (m.find()) {
+            String dentro = m.group(1).trim();
+            String semQualidade = QUALIDADE_NO_NOME.matcher(dentro).replaceAll(" ").trim();
+            boolean regiao = ESTADOS.contains(semQualidade);
+            m.appendReplacement(saida, regiao ? " " + Matcher.quoteReplacement(semQualidade) + " " : " ");
+        }
+        m.appendTail(saida);
+        return saida.toString();
+    }
+
+    /**
+     * Catálogos e listas extras. Um catalogo.txt gravado pelo usuário em
+     * getExternalFilesDir() vence tudo — dá para experimentar listas novas por
+     * adb push sem recompilar. Sem ele, baixa todas as listas da internet em
+     * paralelo (cada uma com cache de 6h). Se nada vier, usa o asset embutido.
+     */
+    private List<Channel> catalogosExtras() throws Exception {
+        origemExtras = "catálogo embutido";
+
+        File externo = new File(getExternalFilesDir(null), "catalogo.txt");
+        if (externo.exists() && externo.length() > 1000) {
+            origemExtras = "catálogo local";
+            return CatalogoSaimo.parse(ler(new FileInputStream(externo)));
+        }
+
+        List<Channel> remotas = new ArrayList<>();
+        if (Preferencias.listasExtras(this)) {
+            remotas = CatalogoRemoto.carregarTudo(this);
+            if (!remotas.isEmpty()) {
+                origemExtras = CatalogoRemoto.totalFontes() + " listas da internet";
+                return remotas;
+            }
+            origemExtras = "listas fora do ar";
+        }
+
+        try {
+            return CatalogoSaimo.parse(lerDeAsset(CATALOGO_ASSET));
+        } catch (Exception e) {
+            return new ArrayList<>();
+        }
+    }
+
+    /**
+     * Reconstrói as seções a partir da lista já carregada — aplica o filtro de
+     * adultos e os favoritos, sem chamar o provedor de novo.
+     */
+    private void reconstruir() {
+        if (todos.isEmpty()) {
+            status.setText("Não foi possível carregar a lista.\nMENU abre a tela de conta.");
+            status.setVisibility(View.VISIBLE);
+            return;
+        }
+
+        Preferencias.favoritosIniciais(this, todos);
+        boolean ocultar = modoKids() || Preferencias.ocultarAdultos(this);
+        List<Channel> visiveis = new ArrayList<>(todos.size());
+        for (Channel canal : todos) {
+            if (!ocultar || !Preferencias.adulto(canal)) {
+                visiveis.add(canal);
+            }
+        }
+        if (visiveis.isEmpty()) {
+            status.setText("Nada para mostrar com os filtros atuais.");
+            status.setVisibility(View.VISIBLE);
+            return;
+        }
+
+        int canalAntes = listaCanais.getSelectedItemPosition();
+        boolean focoNaLista = listaCanais.hasFocus();
+
+        // Guarda a seção pelo nome: na remontagem as categorias podem mudar de
+        // posição (ordem alfabética, categoria nova ou que sumiu).
+        String tituloAntes = null;
+        if (secoes != null && secaoAtual >= 0 && secaoAtual < secoes.size()) {
+            tituloAntes = secoes.get(secaoAtual).titulo;
+        }
+
+        secoes = modoKids()
+                ? Sections.construirKids(visiveis)
+                : Sections.construir(visiveis, Preferencias.conjuntoFavoritos(this));
+        visiveisParaBusca = new ArrayList<>(visiveis);
+        status.setVisibility(View.GONE);
+        listaSecoes.setAdapter(new SectionAdapter(this, secoes));
+
+        if (tituloAntes != null) {
+            for (int i = 0; i < secoes.size(); i++) {
+                if (tituloAntes.equals(secoes.get(i).titulo)) {
+                    secaoAtual = i;
+                    break;
+                }
+            }
+        }
+        secaoAtual = Math.max(0, Math.min(secaoAtual, secoes.size() - 1));
+        listaSecoes.setSelection(secaoAtual);
+        mostrarSecao(secaoAtual, false);
+
+        if (focoNaLista && listaCanais.getAdapter() != null) {
+            int limite = listaCanais.getAdapter().getCount() - 1;
+            listaCanais.setSelection(Math.max(0, Math.min(canalAntes, limite)));
+            listaCanais.requestFocus();
+        }
+
+        setTitle("Canais TV · " + visiveis.size() + " canais · " + origemAtual);
+    }
+
+    private void alternarFavorito(Channel canal) {
+        boolean virou = Preferencias.alternar(this, canal.name);
+        android.widget.Toast.makeText(this,
+                virou ? "★ " + canal.name + " nos favoritos"
+                        : canal.name + " saiu dos favoritos",
+                android.widget.Toast.LENGTH_SHORT).show();
+        reconstruir();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (AjustesActivity.RECARREGAR) {
+            AjustesActivity.RECARREGAR = false;
+            carregar();
+            return;
+        }
+        if (AjustesActivity.ALTEROU) {
+            AjustesActivity.ALTEROU = false;
+            reconstruir();
+        }
+    }
+
+    private void mostrarSecao(int posicao, boolean abrirAcoes) {
+        if (secoes == null || posicao < 0 || posicao >= secoes.size()) {
+            return;
+        }
+        Section secao = secoes.get(posicao);
+        secaoAtual = posicao;
+
+        if (secao.esBusca) {
+            if (abrirAcoes) {
+                startActivity(new Intent(this, BuscaActivity.class));
+            } else {
+                status.setVisibility(View.VISIBLE);
+                status.setText("Pressione OK para buscar canais");
+                listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
+            }
+            return;
+        }
+
+        if (secao.esAjustes) {
+            if (abrirAcoes) {
+                startActivity(new Intent(this, AjustesActivity.class));
+            } else {
+                status.setVisibility(View.VISIBLE);
+                status.setText("Pressione OK para abrir os ajustes");
+                listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
+            }
+            return;
+        }
+
+        if (secao.esEventos) {
+            mostrarAgenda();
+            return;
+        }
+
+        status.setVisibility(View.GONE);
+        listaCanais.setAdapter(new ChannelAdapter(
+                this, secao.canais, Preferencias.conjuntoFavoritos(this), this::alternarFavorito));
+        listaCanais.setSelection(0);
+    }
+
+    /** Agenda de jogos do ESPN, carregada uma vez e mantida em memória. */
+    private void mostrarAgenda() {
+        if (eventos != null) {
+            status.setVisibility(View.GONE);
+            listaCanais.setAdapter(new EventoListAdapter(this, eventos));
+            listaCanais.setSelection(0);
+            return;
+        }
+        status.setVisibility(View.VISIBLE);
+        status.setText("Buscando a agenda de jogos no ESPN…");
+        listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
+
+        new Thread(() -> {
+            List<Evento> achados;
+            try {
+                achados = EspnEventos.buscar();
+            } catch (Exception e) {
+                achados = new ArrayList<>();
+            }
+            final List<Evento> resultado = achados;
+            principal.post(() -> {
+                if (resultado.isEmpty()) {
+                    status.setText("Agenda indisponível agora. Voltar e tentar de novo.");
+                    return;
+                }
+                eventos = resultado;
+                status.setVisibility(View.GONE);
+                listaCanais.setAdapter(new EventoListAdapter(this, resultado));
+                listaCanais.setSelection(0);
+                setTitle("Canais TV · agenda com " + resultado.size() + " jogos");
+            });
+        }).start();
+    }
+
+    /** Lista atual (já sem canais ocultos) para a tela de busca. */
+    static List<Channel> canaisParaBusca() {
+        return visiveisParaBusca;
+    }
+
+    /** MENU abre a tela de conta, para trocar provedor ou corrigir a senha. */
+    @Override
+    public boolean onKeyDown(int keyCode, KeyEvent event) {
+        if (keyCode == KeyEvent.KEYCODE_MENU) {
+            startActivity(new Intent(this, LoginActivity.class));
+            return true;
+        }
+        if (keyCode == KeyEvent.KEYCODE_SEARCH) {
+            startActivity(new Intent(this, BuscaActivity.class));
+            return true;
+        }
+        return super.onKeyDown(keyCode, event);
+    }
+
+    private String lerDeAsset(String nome) throws Exception {
+        try (InputStream entrada = getAssets().open(nome)) {
+            return ler(entrada);
+        }
+    }
+
+    private String ler(InputStream entrada) throws Exception {
+        StringBuilder texto = new StringBuilder();
+        try (BufferedReader leitor = new BufferedReader(
+                new InputStreamReader(entrada, StandardCharsets.UTF_8))) {
+            String linha;
+            while ((linha = leitor.readLine()) != null) {
+                texto.append(linha).append('\n');
+            }
+        }
+        return texto.toString();
+    }
+}

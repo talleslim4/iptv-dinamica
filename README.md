@@ -21,3 +21,7 @@ Verificador de disponibilidade e failover para uma lista M3U com fontes cadastra
 Playlist: `https://talleslim4.github.io/iptv-dinamica/playlist.m3u`
 
 O GitHub pode atrasar execuções agendadas. HTTP 200 não garante áudio/vídeo perfeito.
+
+## App Android
+
+O app **Canais TV** e o launcher **Início TV**, que usam esta playlist, estão em [`android/`](android/). Os APKs prontos ficam nas [Releases](https://github.com/talleslim4/iptv-dinamica/releases).
