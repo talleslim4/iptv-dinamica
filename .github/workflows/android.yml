@@ -20,7 +20,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
+      # O runner já traz o Android SDK (ANDROID_HOME); o Gradle baixa a plataforma que faltar.
       - name: Compilar APKs
         run: |
           chmod +x gradlew
