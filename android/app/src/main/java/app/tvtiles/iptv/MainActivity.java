@@ -111,6 +111,8 @@ public class MainActivity extends Activity {
             return;
         }
 
+        procurarAtualizacao();
+
         FrameLayout raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Color.parseColor("#0A0A0A"));
 
@@ -658,6 +660,36 @@ public class MainActivity extends Activity {
                         : canal.name + " saiu dos favoritos",
                 android.widget.Toast.LENGTH_SHORT).show();
         reconstruir();
+    }
+
+    /**
+     * Ao abrir: se a central tiver versão nova de algum app deste aparelho, pergunta uma vez
+     * (por versão) se quer atualizar agora. O resto fica em Ajustes > Central de atualizações.
+     */
+    private void procurarAtualizacao() {
+        new Thread(() -> {
+            Atualizacoes.Manifesto m = Atualizacoes.carregar(this);
+            if (m == null) return;
+            Atualizacoes.Aparelho aparelho = m.aparelho(Atualizacoes.idDoAparelho(this, m));
+            for (Atualizacoes.App app : m.appsDe(aparelho)) {
+                int instalada = app.instalada(this);
+                if (instalada >= 0 && instalada < app.versao && !Atualizacoes.jaAvisou(this, app)) {
+                    runOnUiThread(() -> {
+                        if (isFinishing()) return;
+                        Atualizacoes.marcarAvisado(this, app);
+                        new android.app.AlertDialog.Builder(this)
+                                .setTitle("Atualização disponível")
+                                .setMessage(app.nome + " " + app.rotulo
+                                        + (app.notas.isEmpty() ? "" : "\n\n" + app.notas))
+                                .setPositiveButton("Atualizar agora", (d, w) ->
+                                        startActivity(new Intent(this, CentralActivity.class)))
+                                .setNegativeButton("Depois", null)
+                                .show();
+                    });
+                    return;
+                }
+            }
+        }, "procura-atualizacao").start();
     }
 
     @Override
