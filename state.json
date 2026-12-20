@@ -14,9 +14,7 @@
   "4:TV Globo Brasília": {
     "last_good": "http://79.127.238.228:14173"
   },
-  "5:TV Bahia": {
-    "last_good": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8"
-  },
+  "5:TV Bahia": {},
   "6:TV Cultura": {
     "last_good": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
   },
@@ -103,7 +101,9 @@
   "37:ESPN": {
     "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598912.ts"
   },
-  "38:ESPN 4": {},
+  "38:ESPN 4": {
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.ts"
+  },
   "39:FIFA+": {},
   "40:Red Bull TV": {
     "last_good": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
@@ -114,9 +114,7 @@
   },
   "43:Nickelodeon Clássico": {},
   "44:Nickelodeon Teen": {},
-  "45:Cartoon Network": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8698.ts"
-  },
+  "45:Cartoon Network": {},
   "46:Pluto TV Junior": {},
   "47:Pluto TV Kids": {},
   "48:Kids Club": {},
@@ -137,19 +135,19 @@
     "last_good": "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8"
   },
   "63:Sony Channel": {
-    "last_good": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
+    "last_good": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8"
   },
   "64:Sony Movies": {
     "last_good": "http://170.83.16.50/SONY_MOVIES/index.m3u8"
   },
   "65:Studio Universal": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9117.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108183.ts"
   },
   "66:Telecine Action": {
     "last_good": "http://46.151.196.223:14326"
   },
   "67:Canal Futura": {
-    "last_good": "http://186.219.52.187/futura/index.m3u8"
+    "last_good": "http://170.83.16.50/FUTURA/index.m3u8"
   },
   "68:Futura": {},
   "69:Arte 1": {
@@ -169,7 +167,7 @@
     "last_good": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
   "75:TV Câmara": {
-    "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+    "last_good": "http://186.219.52.187/tv_camara/index.m3u8"
   },
   "76:TV Senado": {
     "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"
