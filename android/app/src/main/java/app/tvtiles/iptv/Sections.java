@@ -218,7 +218,7 @@ public final class Sections {
     /** Abas da grade ao vivo, nesta ordem; aba vazia não aparece. */
     static final String[] ABAS = {"★ Favoritos", "Todos", "TV Aberta", "Notícias", "Esportes",
             "Filmes e séries", "Infantil", "Documentários", "Variedades", "Música", "Religiosos",
-            "4K e UHD", "Pluto TV", "Outros"};
+            "4K e UHD", "Pluto TV", "Descobertos", "Outros"};
 
     private static List<Section> abas(List<Channel> aoVivo, List<Channel> favoritos) {
         // Canais com guia de programação (as grandes redes) primeiro, na ordem da lista.
@@ -264,6 +264,7 @@ public final class Sections {
 
     /** Aba do canal: categoria explícita da lista, depois o nome, depois a categoria genérica. */
     static String categoria(Channel canal) {
+        if (Extras.GRUPO_DESCOBERTOS.equals(canal.group)) return "Descobertos";
         String nome = " " + (canal.name == null ? "" : canal.name.toLowerCase(java.util.Locale.ROOT)) + " ";
         if (nome.contains("pluto")) return "Pluto TV";
         if (infantil(canal)) return "Infantil";
