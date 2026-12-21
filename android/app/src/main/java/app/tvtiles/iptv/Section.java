@@ -12,6 +12,10 @@ public class Section {
     public final boolean esBusca;
     /** Filmes do catálogo: mostrados em grade de capas, não em lista. */
     public boolean esGrade;
+    /** Tela inicial com fileiras (Continuar assistindo, Ao vivo, Filmes...). */
+    public boolean esInicio;
+    /** Só um título no menu ("AO VIVO"): não recebe foco. */
+    public boolean esCabecalho;
 
     public Section(String titulo, List<Channel> canais) {
         this(titulo, canais, false, false);

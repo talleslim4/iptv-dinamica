@@ -72,6 +72,9 @@ public class MainActivity extends Activity {
     private ListView listaCanais;
     /** Grade de capas da seção de filmes; fica no lugar da lista de canais. */
     private GridView gradeFilmes;
+    /** Tela Início do esboço: fileiras horizontais (Continuar assistindo, Ao vivo, Filmes...). */
+    private android.widget.ScrollView telaInicio;
+    private List<Section> inicioMontadoPara;
     private TextView status;
     private List<Section> secoes;
     private List<Evento> eventos;
@@ -99,7 +102,7 @@ public class MainActivity extends Activity {
     /** Onde o foco começa: nas seções; no Kids, direto nos canais. */
     private void focarInicio() {
         if (modoKids()) {
-            listaCanais.requestFocus();
+            gradeFilmes.requestFocus();
         } else {
             listaSecoes.requestFocus();
             listaSecoes.setSelection(secaoAtual);
@@ -122,31 +125,51 @@ public class MainActivity extends Activity {
         Sections.mostrar4k = Atualizacoes.tela4k(this);
 
         FrameLayout raiz = new FrameLayout(this);
-        raiz.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        raiz.setBackgroundColor(Color.parseColor("#010D3C"));
 
         LinearLayout corpo = new LinearLayout(this);
         corpo.setOrientation(LinearLayout.HORIZONTAL);
 
-        int larguraSecoes = (int) (250 * getResources().getDisplayMetrics().density);
+        int larguraSecoes = (int) (214 * getResources().getDisplayMetrics().density);
 
         listaSecoes = new ListView(this);
-        listaSecoes.setBackgroundColor(Color.parseColor("#121216"));
+        listaSecoes.setBackgroundColor(Color.parseColor("#02195C"));
         listaSecoes.setDivider(null);
         listaSecoes.setDividerHeight(0);
         listaSecoes.setPadding(Tela.dp(this, 8), Tela.dp(this, 24), Tela.dp(this, 8), Tela.dp(this, 24));
         listaSecoes.setClipToPadding(false);
-        listaSecoes.setSelector(R.drawable.row_selector);
-        corpo.addView(listaSecoes, new LinearLayout.LayoutParams(
+        listaSecoes.setSelector(new android.graphics.drawable.ColorDrawable(0));
+        LinearLayout menu = new LinearLayout(this);
+        menu.setOrientation(LinearLayout.VERTICAL);
+        menu.setBackgroundColor(Tema.PAINEL);
+        LinearLayout marca = new LinearLayout(this);
+        marca.setOrientation(LinearLayout.HORIZONTAL);
+        marca.setGravity(Gravity.CENTER_VERTICAL);
+        marca.setPadding(Tela.dp(this, 20), Tela.dp(this, 22), Tela.dp(this, 12), 0);
+        android.widget.ImageView icone = new android.widget.ImageView(this);
+        icone.setImageResource(R.drawable.icone_tv);
+        marca.addView(icone, new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44)));
+        TextView nomeApp = new TextView(this);
+        nomeApp.setText(android.text.Html.fromHtml("Canais<font color='#017BFC'>TV</font>"));
+        nomeApp.setTextColor(Tema.TEXTO);
+        nomeApp.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
+        nomeApp.setTypeface(Tema.pixel(this));
+        nomeApp.setPadding(Tela.dp(this, 10), 0, 0, 0);
+        marca.addView(nomeApp);
+        menu.addView(marca);
+        menu.addView(listaSecoes, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+        corpo.addView(menu, new LinearLayout.LayoutParams(
                 larguraSecoes, ViewGroup.LayoutParams.MATCH_PARENT));
 
         View divisoria = new View(this);
-        divisoria.setBackgroundColor(Color.parseColor("#26262C"));
+        divisoria.setBackgroundColor(Color.parseColor("#000000"));
         corpo.addView(divisoria, new LinearLayout.LayoutParams(
-                (int) (1 * getResources().getDisplayMetrics().density),
+                Tela.dp(this, 4),
                 ViewGroup.LayoutParams.MATCH_PARENT));
 
         listaCanais = new ListView(this);
-        listaCanais.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        listaCanais.setBackgroundColor(Color.parseColor("#010D3C"));
         listaCanais.setDivider(null);
         listaCanais.setDividerHeight(0);
         listaCanais.setPadding(Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24));
@@ -154,7 +177,7 @@ public class MainActivity extends Activity {
         listaCanais.setSelector(R.drawable.row_selector);
 
         gradeFilmes = new GridView(this);
-        gradeFilmes.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        gradeFilmes.setBackgroundColor(Color.parseColor("#010D3C"));
         gradeFilmes.setColumnWidth(Tela.dp(this, FilmeAdapter.LARGURA_DP));
         gradeFilmes.setNumColumns(GridView.AUTO_FIT);
         gradeFilmes.setStretchMode(GridView.STRETCH_SPACING_UNIFORM);
@@ -169,6 +192,12 @@ public class MainActivity extends Activity {
         FrameLayout direita = new FrameLayout(this);
         direita.addView(listaCanais, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        telaInicio = new android.widget.ScrollView(this);
+        telaInicio.setBackgroundColor(Tema.MARINHO);
+        telaInicio.setVisibility(View.GONE);
+        telaInicio.setFillViewport(true);
+        direita.addView(telaInicio, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         direita.addView(gradeFilmes, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         corpo.addView(direita, new LinearLayout.LayoutParams(
@@ -178,7 +207,8 @@ public class MainActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         status = new TextView(this);
-        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
+        status.setTypeface(Tema.pixel(this));
         status.setTextColor(Color.WHITE);
         status.setGravity(Gravity.CENTER);
         status.setPadding(Tela.dp(this, 32), Tela.dp(this, 24), Tela.dp(this, 32), Tela.dp(this, 24));
@@ -195,6 +225,9 @@ public class MainActivity extends Activity {
                 // Só mostra o conteúdo: abrir telas no simples deslocar do foco
                 // seria armadilha para quem navega no controle.
                 mostrarSecao(posicao, false);
+                if (listaSecoes.getAdapter() instanceof SectionAdapter) {
+                    ((SectionAdapter) listaSecoes.getAdapter()).selecionar(posicao);
+                }
             }
 
             @Override
@@ -206,7 +239,9 @@ public class MainActivity extends Activity {
         listaSecoes.setOnItemClickListener((pai, view, posicao, id) -> {
             mostrarSecao(posicao, true);
             Section secao = secoes.get(posicao);
-            if (secao.esGrade) {
+            if (secao.esInicio) {
+                telaInicio.requestFocus(View.FOCUS_RIGHT);
+            } else if (secao.esGrade) {
                 gradeFilmes.requestFocus();
             } else if (!secao.esAjustes && !secao.esBusca) {
                 listaCanais.requestFocus();
@@ -283,6 +318,11 @@ public class MainActivity extends Activity {
             startActivity(serie);
             return;
         }
+        if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
+            FilmeActivity.filme = canal;
+            startActivity(new Intent(this, FilmeActivity.class));
+            return;
+        }
         java.util.List<Fonte> dub = new java.util.ArrayList<>();
         java.util.List<Fonte> leg = new java.util.ArrayList<>();
         for (Fonte f : canal.fontes) {
@@ -310,25 +350,41 @@ public class MainActivity extends Activity {
     }
 
     private void tocarCanal(Channel canal) {
-        int total = canal.fontes.size();
-        String[] urls = new String[total];
-        String[] referers = new String[total];
-        String[] agentes = new String[total];
-        String[] qualidades = new String[total];
-        for (int i = 0; i < total; i++) {
-            Fonte fonte = canal.fontes.get(i);
-            urls[i] = fonte.url;
-            referers[i] = fonte.referer;
-            agentes[i] = fonte.userAgent;
-            qualidades[i] = fonte.qualidade;
+        Intent abrir = PlayerActivity.intentPara(this, canal);
+        prepararZapping(canal);
+        if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
+            abrir.putExtra(PlayerActivity.EXTRA_CHAVE, canal.name);
         }
-        Intent abrir = new Intent(this, PlayerActivity.class);
-        abrir.putExtra(PlayerActivity.EXTRA_NOME, canal.name);
-        abrir.putExtra(PlayerActivity.EXTRA_URLS, urls);
-        abrir.putExtra(PlayerActivity.EXTRA_REFERERS, referers);
-        abrir.putExtra(PlayerActivity.EXTRA_AGENTES, agentes);
-        abrir.putExtra(PlayerActivity.EXTRA_QUALIDADES, qualidades);
         startActivity(abrir);
+    }
+
+    /**
+     * ▲ ▼ no player andam pela lista de onde o canal saiu (a seção aberta; no Início,
+     * os favoritos). Filmes e séries não entram.
+     */
+    private void prepararZapping(Channel canal) {
+        PlayerActivity.zapLista = null;
+        PlayerActivity.zapPos = -1;
+        if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group) || secoes == null) return;
+        List<Channel> origem = null;
+        if (secaoAtual >= 0 && secaoAtual < secoes.size() && secoes.get(secaoAtual).canais.contains(canal)) {
+            origem = secoes.get(secaoAtual).canais;
+        } else {
+            for (Section s : secoes) {
+                if (s.titulo.startsWith("★") && s.canais.contains(canal)) origem = s.canais;
+            }
+        }
+        if (origem == null) return;
+        List<Channel> aoVivo = new ArrayList<>();
+        for (Channel c : origem) {
+            if (!CatalogoRemoto.GRUPO_FILMES.equals(c.group) && !CatalogoRemoto.GRUPO_SERIES.equals(c.group)) {
+                aoVivo.add(c);
+            }
+        }
+        int pos = aoVivo.indexOf(canal);
+        if (pos < 0 || aoVivo.size() < 2) return;
+        PlayerActivity.zapLista = aoVivo;
+        PlayerActivity.zapPos = pos;
     }
 
     private void carregar() {
@@ -673,6 +729,7 @@ public class MainActivity extends Activity {
         }
         secaoAtual = Math.max(0, Math.min(secaoAtual, secoes.size() - 1));
         listaSecoes.setSelection(secaoAtual);
+        ((SectionAdapter) listaSecoes.getAdapter()).selecionar(secaoAtual);
         mostrarSecao(secaoAtual, false);
         if (abrirFilmes && gradeFilmes.getAdapter() != null) {
             gradeFilmes.post(() -> gradeFilmes.requestFocus());
@@ -742,6 +799,12 @@ public class MainActivity extends Activity {
         if (AjustesActivity.ALTEROU) {
             AjustesActivity.ALTEROU = false;
             reconstruir();
+            return;
+        }
+        // Voltou de um filme: a fileira "Continuar assistindo" muda.
+        if (secoes != null && secaoAtual < secoes.size() && secoes.get(secaoAtual).esInicio) {
+            inicioMontadoPara = null;
+            mostrarSecao(secaoAtual, false);
         }
     }
 
@@ -750,7 +813,21 @@ public class MainActivity extends Activity {
             return;
         }
         Section secao = secoes.get(posicao);
+        if (secao.esCabecalho) return;
         secaoAtual = posicao;
+
+        if (secao.esInicio) {
+            status.setVisibility(View.GONE);
+            listaCanais.setVisibility(View.GONE);
+            gradeFilmes.setVisibility(View.GONE);
+            telaInicio.setVisibility(View.VISIBLE);
+            if (inicioMontadoPara != secoes) {
+                inicioMontadoPara = secoes;
+                Inicio.montar(this, telaInicio, secoes, todos, this::abrirCanal);
+            }
+            return;
+        }
+        telaInicio.setVisibility(View.GONE);
 
         if (secao.esGrade) {
             status.setVisibility(View.GONE);

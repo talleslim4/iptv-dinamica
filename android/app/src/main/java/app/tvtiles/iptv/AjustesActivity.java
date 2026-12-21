@@ -27,10 +27,10 @@ public class AjustesActivity extends Activity {
     /** Pede à lista principal para baixar/mesclar as listas de novo. */
     public static boolean RECARREGAR = false;
 
-    private static final int FUNDO = 0xFF0A0A0A;
-    private static final int DESTAQUE = 0xFFE8B33A;
+    private static final int FUNDO = 0xFF010D3C;
+    private static final int DESTAQUE = 0xFF65D7FB;
     private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFF9BA0AA;
+    private static final int SUAVE = 0xFFA9C4F5;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -111,6 +111,22 @@ public class AjustesActivity extends Activity {
         corpo.addView(explicacao);
 
         int boas = RankingFontes.conhecidas(this);
+        // Próximo episódio: segundos da contagem (OK alterna 10 → 20 → desligada).
+        android.content.SharedPreferences series = getSharedPreferences("series", MODE_PRIVATE);
+        Button contagem = botao("", 0xFF0A2466, TEXTO);
+        Runnable rotuloContagem = () -> {
+            int seg = series.getInt("contagem", 10);
+            contagem.setText("Próximo episódio: " + (seg <= 0 ? "não começar sozinho" : "começa em " + seg + " s"));
+        };
+        rotuloContagem.run();
+        contagem.setOnClickListener(v -> {
+            int seg = series.getInt("contagem", 10);
+            int novo = seg == 10 ? 20 : (seg == 20 ? 0 : 10);
+            series.edit().putInt("contagem", novo).apply();
+            rotuloContagem.run();
+        });
+        corpo.addView(contagem, larguraCheia(dp(6)));
+
         Button limparFontes = botao("Limpar memória de fontes (" + boas + " boas)", 0xFF2A2A31, TEXTO);
         limparFontes.setOnClickListener(v -> {
             RankingFontes.limpar(this);

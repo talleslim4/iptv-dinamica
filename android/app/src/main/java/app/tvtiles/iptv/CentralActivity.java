@@ -25,10 +25,10 @@ import java.util.List;
  */
 public class CentralActivity extends Activity {
 
-    private static final int FUNDO = 0xFF0A0A0A;
-    private static final int DESTAQUE = 0xFFE8B33A;
+    private static final int FUNDO = 0xFF010D3C;
+    private static final int DESTAQUE = 0xFF65D7FB;
     private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFF9BA0AA;
+    private static final int SUAVE = 0xFFA9C4F5;
 
     private final Handler tela = new Handler(Looper.getMainLooper());
     private LinearLayout corpo;

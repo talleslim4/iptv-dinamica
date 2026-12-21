@@ -62,12 +62,12 @@ public class FilmeAdapter extends BaseAdapter {
 
             FrameLayout quadro = new FrameLayout(contexto);
             GradientDrawable fundo = new GradientDrawable();
-            fundo.setColor(Color.parseColor("#1C1C22"));
+            fundo.setColor(Color.parseColor("#0A2466"));
             fundo.setCornerRadius(Tela.dp(contexto, 6));
             quadro.setBackground(fundo);
 
             semCapa = new TextView(contexto);
-            semCapa.setTextColor(Color.parseColor("#B0B0B8"));
+            semCapa.setTextColor(Color.parseColor("#A9C4F5"));
             semCapa.setTextSize(14);
             semCapa.setGravity(Gravity.CENTER);
             semCapa.setPadding(Tela.dp(contexto, 8), 0, Tela.dp(contexto, 8), 0);
@@ -103,9 +103,15 @@ public class FilmeAdapter extends BaseAdapter {
         Channel filme = filmes.get(posicao);
         boolean favorito = favoritos.contains(filme.name.trim().toLowerCase(Locale.ROOT));
         titulo.setText(favorito ? "★ " + filme.name : filme.name);
-        titulo.setTextColor(favorito ? Color.parseColor("#E8B33A") : Color.WHITE);
+        titulo.setTextColor(favorito ? Color.parseColor("#65D7FB") : Color.WHITE);
         // Fica atrás da capa: aparece enquanto ela carrega ou se não houver capa.
-        semCapa.setText(filme.name);
+        // Canal ao vivo com logo: o nome já vai embaixo, não precisa aparecer por trás do logo.
+        semCapa.setText(filme.logo == null || CatalogoRemoto.GRUPO_FILMES.equals(filme.group)
+                || CatalogoRemoto.GRUPO_SERIES.equals(filme.group) ? filme.name : "");
+        // Canal ao vivo no meio dos pôsteres (seção Infantil): o logo aparece inteiro.
+        boolean poster = CatalogoRemoto.GRUPO_FILMES.equals(filme.group)
+                || CatalogoRemoto.GRUPO_SERIES.equals(filme.group);
+        capa.setScaleType(poster ? ImageView.ScaleType.CENTER_CROP : ImageView.ScaleType.FIT_CENTER);
         LogoLoader.get().carregar(filme.logo, capa);
         return cartao;
     }
