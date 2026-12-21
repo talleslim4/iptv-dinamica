@@ -63,7 +63,7 @@ public class BuscaActivity extends Activity {
 
         LinearLayout raiz = new LinearLayout(this);
         raiz.setOrientation(LinearLayout.VERTICAL);
-        raiz.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        raiz.setBackgroundColor(Color.parseColor("#010D3C"));
         int margem = dp(28);
         raiz.setPadding(margem, dp(18), margem, dp(12));
 
@@ -120,7 +120,7 @@ public class BuscaActivity extends Activity {
         raiz.addView(dica);
 
         lista = new ListView(this);
-        lista.setBackgroundColor(Color.parseColor("#0A0A0A"));
+        lista.setBackgroundColor(Color.parseColor("#010D3C"));
         lista.setDivider(null);
         lista.setDividerHeight(0);
         lista.setSelector(R.drawable.row_selector);
@@ -133,7 +133,7 @@ public class BuscaActivity extends Activity {
 
         rodape = new TextView(this);
         rodape.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-        rodape.setTextColor(Color.parseColor("#B5B5BE"));
+        rodape.setTextColor(Color.parseColor("#A9C4F5"));
         rodape.setGravity(Gravity.START);
         rodape.setPadding(0, dp(8), 0, 0);
         raiz.addView(rodape);
@@ -240,7 +240,7 @@ public class BuscaActivity extends Activity {
         StateListDrawable fundo = new StateListDrawable();
         GradientDrawable focado = new GradientDrawable();
         focado.setColor(Color.parseColor("#1A1A20"));
-        focado.setStroke(dp(2), Color.parseColor("#E8B33A"));
+        focado.setStroke(dp(2), Color.parseColor("#65D7FB"));
         focado.setCornerRadius(dp(8));
         fundo.addState(new int[]{android.R.attr.state_focused}, focado);
         GradientDrawable normal = new GradientDrawable();
@@ -320,25 +320,21 @@ public class BuscaActivity extends Activity {
     }
 
     private void abrirCanal(Channel canal) {
-        int total = canal.fontes.size();
-        String[] urls = new String[total];
-        String[] referers = new String[total];
-        String[] agentes = new String[total];
-        String[] qualidades = new String[total];
-        for (int i = 0; i < total; i++) {
-            Fonte fonte = canal.fontes.get(i);
-            urls[i] = fonte.url;
-            referers[i] = fonte.referer;
-            agentes[i] = fonte.userAgent;
-            qualidades[i] = fonte.qualidade;
+        if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
+            FilmeActivity.filme = canal;
+            startActivity(new Intent(this, FilmeActivity.class));
+            return;
         }
-        Intent abrir = new Intent(this, PlayerActivity.class);
-        abrir.putExtra(PlayerActivity.EXTRA_NOME, canal.name);
-        abrir.putExtra(PlayerActivity.EXTRA_URLS, urls);
-        abrir.putExtra(PlayerActivity.EXTRA_REFERERS, referers);
-        abrir.putExtra(PlayerActivity.EXTRA_AGENTES, agentes);
-        abrir.putExtra(PlayerActivity.EXTRA_QUALIDADES, qualidades);
-        startActivity(abrir);
+        if (!canal.fontes.isEmpty() && canal.url().startsWith(CatalogoRemoto.PREFIXO_SERIE)) {
+            Intent serie = new Intent(this, SerieActivity.class);
+            serie.putExtra(SerieActivity.EXTRA_MARCA, canal.url());
+            serie.putExtra(SerieActivity.EXTRA_CAPA, canal.logo);
+            serie.putExtra(SerieActivity.EXTRA_NOME, canal.name);
+            startActivity(serie);
+            return;
+        }
+        PlayerActivity.zapLista = null;
+        startActivity(PlayerActivity.intentPara(this, canal));
     }
 
     private static final java.util.regex.Pattern ACENTOS = java.util.regex.Pattern.compile("\\p{M}+");

@@ -76,6 +76,11 @@
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:name=".FilmeActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Black.NoTitleBar" />
+
+        <activity
             android:name=".SerieActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />

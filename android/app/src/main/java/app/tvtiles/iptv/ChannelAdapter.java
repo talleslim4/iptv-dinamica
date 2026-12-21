@@ -80,12 +80,12 @@ public class ChannelAdapter extends BaseAdapter {
             LinearLayout textos = new LinearLayout(contexto);
             textos.setOrientation(LinearLayout.VERTICAL);
             nome = new TextView(contexto);
-            nome.setTextSize(19);
-            nome.setTypeface(Typeface.DEFAULT_BOLD);
+            nome.setTextSize(21);
+            nome.setTypeface(Tema.pixel(contexto));
             nome.setTextColor(Color.WHITE);
             grupo = new TextView(contexto);
             grupo.setTextSize(13);
-            grupo.setTextColor(Color.parseColor("#B5B5BE"));
+            grupo.setTextColor(Color.parseColor("#A9C4F5"));
             textos.addView(nome);
             textos.addView(grupo);
             linha.addView(textos);
@@ -102,7 +102,7 @@ public class ChannelAdapter extends BaseAdapter {
         Channel canal = canais.get(posicao);
         boolean favorito = favoritos.contains(canal.name.trim().toLowerCase(Locale.ROOT));
         nome.setText(favorito ? "★  " + canal.name : canal.name);
-        nome.setTextColor(favorito ? Color.parseColor("#E8B33A") : Color.WHITE);
+        nome.setTextColor(favorito ? Color.parseColor("#65D7FB") : Color.WHITE);
         grupo.setText(rotuloGrupo(canal.group) + sufixoFontes(canal.fontes.size()));
         LogoLoader.get().carregar(canal.logo, logo);
 

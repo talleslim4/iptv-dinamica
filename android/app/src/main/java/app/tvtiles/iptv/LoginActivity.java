@@ -38,11 +38,11 @@ public class LoginActivity extends Activity {
     public static final String MODO_CONTA = "conta";
     public static final String MODO_GRATIS = "gratis";
 
-    private static final int FUNDO = 0xFF0A0A0A;
+    private static final int FUNDO = 0xFF010D3C;
     private static final int CAMPO = 0xFF17171C;
-    private static final int DESTAQUE = 0xFFE8B33A;
+    private static final int DESTAQUE = 0xFF65D7FB;
     private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFF9BA0AA;
+    private static final int SUAVE = 0xFFA9C4F5;
 
     private EditText campoServidor;
     private EditText campoUsuario;

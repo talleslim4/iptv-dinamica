@@ -158,6 +158,9 @@ public final class Sections {
      */
     public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos) {
         List<Section> secoes = new ArrayList<>();
+        Section inicio = new Section(TITULO_INICIO, new ArrayList<>());
+        inicio.esInicio = true;
+        secoes.add(inicio);
         secoes.add(new Section("🔧 Ajustes", new ArrayList<>(), false, true));
         secoes.add(new Section("🔍 Buscar canais", new ArrayList<>(), false, false, true));
         // "Jogos de hoje" (agenda ESPN) removida a pedido. Para religar:
@@ -217,6 +220,12 @@ public final class Sections {
             grade.esGrade = true;
             secoes.add(grade);
         }
+        List<Channel> criancas = infantis(canais);
+        if (!criancas.isEmpty()) {
+            Section grade = new Section(GRUPO_INFANTIL, criancas);
+            grade.esGrade = true;
+            secoes.add(grade);
+        }
         canais = semFilmes;
 
         List<Channel> pluto = new ArrayList<>();
@@ -257,7 +266,7 @@ public final class Sections {
             }
         }
 
-        return secoes;
+        return organizar(secoes);
     }
 
     /** Desenhos para adulto: ficam fora da seção Kids mesmo sendo animação. */
@@ -304,19 +313,75 @@ public final class Sections {
         return false;
     }
 
-    /** Modo Kids: uma seção só, com os infantis, desenhos e animes de A a Z. */
-    public static List<Section> construirKids(List<Channel> canais) {
-        List<Channel> kids = new ArrayList<>();
-        for (Channel canal : canais) {
-            if (infantil(canal)) {
-                kids.add(canal);
+    static final String GRUPO_INFANTIL = "🧸 Infantil";
+    static final String TITULO_INICIO = "Início";
+
+    /**
+     * Menu na ordem do esboço: Início, Buscar, Favoritos, Filmes, Séries, Infantil, 4K;
+     * depois o título "AO VIVO" com as categorias de canais; Ajustes por último.
+     */
+    private static List<Section> organizar(List<Section> secoes) {
+        String[] ordem = {TITULO_INICIO, "🔍 Buscar canais", "★ Favoritos", CatalogoRemoto.GRUPO_FILMES,
+                CatalogoRemoto.GRUPO_SERIES, GRUPO_INFANTIL, "✨ 4K e UHD"};
+        List<Section> topo = new ArrayList<>();
+        List<Section> resto = new ArrayList<>(secoes);
+        for (String t : ordem) {
+            for (Section s : secoes) {
+                if (s.titulo.equals(t)) {
+                    topo.add(s);
+                    resto.remove(s);
+                    break;
+                }
+            }
+        }
+        Section ajustes = null;
+        for (Section s : resto) {
+            if (s.esAjustes) ajustes = s;
+        }
+        resto.remove(ajustes);
+        List<Section> fim = new ArrayList<>(topo);
+        if (!resto.isEmpty()) {
+            Section cab = new Section("AO VIVO", new ArrayList<>());
+            cab.esCabecalho = true;
+            fim.add(cab);
+            fim.addAll(resto);
+        }
+        if (ajustes != null) fim.add(ajustes);
+        return fim;
+    }
+
+    /**
+     * Tudo que é de criança junto: canais infantis ao vivo primeiro, depois desenhos e
+     * séries, depois filmes (estes já vêm dos mais populares para os menos).
+     */
+    static List<Channel> infantis(List<Channel> canais) {
+        List<Channel> aoVivo = new ArrayList<>();
+        List<Channel> series = new ArrayList<>();
+        List<Channel> filmes = new ArrayList<>();
+        for (Channel c : canais) {
+            if (CatalogoRemoto.GRUPO_FILMES.equals(c.group)) {
+                if (CatalogoRemoto.infantil(c)) filmes.add(c);
+            } else if (CatalogoRemoto.GRUPO_SERIES.equals(c.group)) {
+                if (CatalogoRemoto.infantil(c)) series.add(c);
+            } else if (infantil(c)) {
+                aoVivo.add(c);
             }
         }
         final java.text.Collator alfabeto = java.text.Collator.getInstance(new java.util.Locale("pt", "BR"));
         alfabeto.setStrength(java.text.Collator.PRIMARY);
-        Collections.sort(kids, (a, b) -> alfabeto.compare(a.name, b.name));
+        Collections.sort(aoVivo, (a, b) -> alfabeto.compare(a.name, b.name));
+        List<Channel> todos = new ArrayList<>(aoVivo);
+        todos.addAll(series);
+        todos.addAll(filmes);
+        return todos;
+    }
+
+    /** Modo Kids: uma seção só, com os infantis, desenhos e animes de A a Z. */
+    public static List<Section> construirKids(List<Channel> canais) {
         List<Section> secoes = new ArrayList<>();
-        secoes.add(new Section("Kids", kids));
+        Section grade = new Section(GRUPO_INFANTIL, infantis(canais));
+        grade.esGrade = true;
+        secoes.add(grade);
         return secoes;
     }
 

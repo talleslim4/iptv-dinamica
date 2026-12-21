@@ -52,7 +52,7 @@ public class EventoListAdapter extends BaseAdapter {
             hora = new TextView(contexto);
             hora.setTextSize(15);
             hora.setTypeface(Typeface.DEFAULT_BOLD);
-            hora.setTextColor(Color.parseColor("#FDD500"));
+            hora.setTextColor(Color.parseColor("#65D7FB"));
             hora.setPadding(0, Tela.dp(contexto, 4), Tela.dp(contexto, 22), 0);
             hora.setWidth((int) (120 * contexto.getResources().getDisplayMetrics().density));
             linha.addView(hora);
@@ -65,7 +65,7 @@ public class EventoListAdapter extends BaseAdapter {
             confronto.setTextColor(Color.WHITE);
             detalhe = new TextView(contexto);
             detalhe.setTextSize(13);
-            detalhe.setTextColor(Color.parseColor("#B5B5BE"));
+            detalhe.setTextColor(Color.parseColor("#A9C4F5"));
             textos.addView(confronto);
             textos.addView(detalhe);
             linha.addView(textos);

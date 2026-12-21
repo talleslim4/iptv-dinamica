@@ -46,6 +46,83 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     public static final String EXTRA_AGENTES = "agentes";
     public static final String EXTRA_QUALIDADES = "qualidades";
     public static final String EXTRA_URL = "url";
+    /** Nome do filme/série na lista, para a fileira "Continuar assistindo" do Início. */
+    public static final String EXTRA_CHAVE = "chave";
+    public static final String EXTRA_ROTULO = "rotulo";
+
+    /** Canais vizinhos para ▲ ▼ no ao vivo (a lista de onde o canal foi aberto). */
+    static List<Channel> zapLista;
+    static int zapPos = -1;
+
+    /** Intent que abre um canal (todas as fontes, na ordem). */
+    static android.content.Intent intentPara(android.content.Context ctx, Channel canal) {
+        int total = canal.fontes.size();
+        String[] urls = new String[total], referers = new String[total], agentes = new String[total],
+                qualidades = new String[total];
+        for (int i = 0; i < total; i++) {
+            Fonte f = canal.fontes.get(i);
+            urls[i] = f.url;
+            referers[i] = f.referer;
+            agentes[i] = f.userAgent;
+            qualidades[i] = f.qualidade;
+        }
+        android.content.Intent abrir = new android.content.Intent(ctx, PlayerActivity.class);
+        abrir.putExtra(EXTRA_NOME, canal.name);
+        abrir.putExtra(EXTRA_URLS, urls);
+        abrir.putExtra(EXTRA_REFERERS, referers);
+        abrir.putExtra(EXTRA_AGENTES, agentes);
+        abrir.putExtra(EXTRA_QUALIDADES, qualidades);
+        return abrir;
+    }
+
+    private boolean podeZapear() {
+        return zapLista != null && zapLista.size() > 1 && zapPos >= 0 && zapPos < zapLista.size()
+                && zapLista.get(zapPos).name.equals(nome);
+    }
+
+    /** ▲ ▼: abre o canal anterior/seguinte da mesma lista, sem passar pela lista. */
+    private void zapear(int passo) {
+        int n = zapLista.size();
+        zapPos = (zapPos + passo + n) % n;
+        liberar();
+        startActivity(intentPara(this, zapLista.get(zapPos)));
+        finish();
+        overridePendingTransition(0, 0);
+    }
+
+    private String rotuloCanal(int pos) {
+        int n = zapLista.size();
+        int i = (pos + n) % n;
+        return String.format(java.util.Locale.ROOT, "%03d", i + 1) + " · " + zapLista.get(i).name;
+    }
+
+    /** Faixa 8 bit no canto: canal anterior, atual (grande) e seguinte; some em 4 s. */
+    private void mostrarFaixaCanal(FrameLayout raiz) {
+        if (!podeZapear()) return;
+        TextView faixa = new TextView(this);
+        faixa.setTypeface(Tema.pixel(this));
+        faixa.setTextColor(Tema.TEXTO);
+        faixa.setLineSpacing(0, 1.15f);
+        String txt = "<font color='#A9C4F5'>▲ " + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos - 1))
+                + "</font><br><big><big>" + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos))
+                + "</big></big><br><font color='#A9C4F5'>▼ "
+                + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos + 1)) + "</font>";
+        faixa.setText(android.text.Html.fromHtml(txt));
+        faixa.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
+        fundo.setColor(0xF2010D3C);
+        fundo.setStroke(Tela.dp(this, 3), Tema.CIANO);
+        faixa.setBackground(fundo);
+        int p = Tela.dp(this, 16);
+        faixa.setPadding(p, Tela.dp(this, 12), p, Tela.dp(this, 12));
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
+        lp.gravity = Gravity.TOP | Gravity.START;
+        lp.leftMargin = Tela.dp(this, 28);
+        lp.topMargin = Tela.dp(this, 24);
+        raiz.addView(faixa, lp);
+        relogio.postDelayed(() -> faixa.setVisibility(View.GONE), 4000);
+    }
 
     private static final int TIMEOUT_PREPARO_MS = 20000; // Wi-Fi da TV é lento e o 1º HTTPS demora
     private static final int TIMEOUT_IMAGEM_MS = 10000;
@@ -60,6 +137,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private ProgressBar barraProgresso;
     private TextView barraTempo;
     private TextView barraDica;
+    private TextView barraSub;
+    /** Legenda desenhada pelo app (faixa de texto da fonte). */
+    private TextView legenda;
+    /** Painel ▼ de legendas e áudio. */
+    private android.widget.LinearLayout painel;
     /** Destino da busca enquanto o usuário ainda aperta ◀ ▶ (-1 = nenhuma). */
     private long alvoBusca = -1;
     private int toquesBusca;
@@ -172,33 +254,55 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         lp.bottomMargin = 48;
         raiz.addView(status, lp);
 
+        legenda = new TextView(this);
+        legenda.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
+        legenda.setTextColor(0xFFFFFFFF);
+        legenda.setGravity(Gravity.CENTER);
+        legenda.setShadowLayer(6f, 0f, 0f, 0xFF000000);
+        legenda.setBackgroundColor(0x99000000);
+        legenda.setPadding(Tela.dp(this, 14), Tela.dp(this, 4), Tela.dp(this, 14), Tela.dp(this, 4));
+        legenda.setVisibility(View.GONE);
+        FrameLayout.LayoutParams lpLeg = new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
+        lpLeg.gravity = Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL;
+        lpLeg.bottomMargin = Tela.dp(this, 40);
+        raiz.addView(legenda, lpLeg);
         montarBarra(raiz);
+        montarPainel(raiz);
+        mostrarFaixaCanal(raiz);
         setContentView(raiz);
     }
 
     private void montarBarra(FrameLayout raiz) {
         barra = new FrameLayout(this);
-        barra.setBackground(new android.graphics.drawable.GradientDrawable(
-                android.graphics.drawable.GradientDrawable.Orientation.BOTTOM_TOP,
-                new int[]{0xE6000000, 0x99000000, 0x00000000}));
+        android.graphics.drawable.GradientDrawable painelBarra = new android.graphics.drawable.GradientDrawable();
+        painelBarra.setColor(0xF2010D3C);
+        barra.setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[]{
+                new android.graphics.drawable.ColorDrawable(0xFF000000), painelBarra}));
+        ((android.graphics.drawable.LayerDrawable) barra.getBackground()).setLayerInset(1, 0, Tela.dp(this, 4), 0, 0);
         android.widget.LinearLayout coluna = new android.widget.LinearLayout(this);
         coluna.setOrientation(android.widget.LinearLayout.VERTICAL);
         int m = Tela.dp(this, 40);
-        coluna.setPadding(m, Tela.dp(this, 60), m, Tela.dp(this, 26));
+        coluna.setPadding(m, Tela.dp(this, 20), m, Tela.dp(this, 22));
 
         barraTitulo = new TextView(this);
         barraTitulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
         barraTitulo.setTextColor(0xFFFFFFFF);
-        barraTitulo.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+        barraTitulo.setTypeface(Tema.pixel(this));
         barraTitulo.setSingleLine(true);
         barraTitulo.setEllipsize(android.text.TextUtils.TruncateAt.END);
         coluna.addView(barraTitulo);
+        barraSub = new TextView(this);
+        barraSub.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        barraSub.setTextColor(Tema.TEXTO_2);
+        barraSub.setSingleLine(true);
+        coluna.addView(barraSub);
 
         barraProgresso = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
         barraProgresso.setMax(1000);
         barraProgresso.setProgressDrawable(desenhoBarra());
         android.widget.LinearLayout.LayoutParams lpBarra = new android.widget.LinearLayout.LayoutParams(
-                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, Tela.dp(this, 8));
+                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, Tela.dp(this, 12));
         lpBarra.topMargin = Tela.dp(this, 14);
         coluna.addView(barraProgresso, lpBarra);
 
@@ -208,11 +312,12 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         barraTempo = new TextView(this);
         barraTempo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         barraTempo.setTextColor(0xFFFFFFFF);
+        barraTempo.setTypeface(Tema.pixel(this));
         linha.addView(barraTempo, new android.widget.LinearLayout.LayoutParams(
                 0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         barraDica = new TextView(this);
         barraDica.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        barraDica.setTextColor(0xFFB8BCC6);
+        barraDica.setTextColor(Tema.TEXTO_2);
         linha.addView(barraDica);
         coluna.addView(linha);
 
@@ -227,11 +332,10 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     private android.graphics.drawable.Drawable desenhoBarra() {
         android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
-        fundo.setColor(0x55FFFFFF);
-        fundo.setCornerRadius(Tela.dp(this, 4));
+        fundo.setColor(0xFF12306E);
+        fundo.setStroke(Tela.dp(this, 2), 0xFF000000);
         android.graphics.drawable.GradientDrawable cheio = new android.graphics.drawable.GradientDrawable();
-        cheio.setColor(0xFFE53935);
-        cheio.setCornerRadius(Tela.dp(this, 4));
+        cheio.setColor(Tema.CORAL);
         android.graphics.drawable.LayerDrawable camadas = new android.graphics.drawable.LayerDrawable(
                 new android.graphics.drawable.Drawable[]{fundo,
                         new android.graphics.drawable.ClipDrawable(cheio, Gravity.START,
@@ -290,11 +394,234 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         }
     }
 
+    // ------------------------------------------------------------ legendas e áudio
+
+    private SharedPreferences prefsLegenda() {
+        return getSharedPreferences("legendas", MODE_PRIVATE);
+    }
+
+    private MediaPlayer.TrackInfo[] faixas() {
+        try {
+            return player == null ? new MediaPlayer.TrackInfo[0] : player.getTrackInfo();
+        } catch (RuntimeException e) {
+            return new MediaPlayer.TrackInfo[0];
+        }
+    }
+
+    private static String idioma(MediaPlayer.TrackInfo t, int n) {
+        String l = t.getLanguage();
+        if (l == null || l.isEmpty() || "und".equals(l)) return "Faixa " + n;
+        java.util.Locale loc = new java.util.Locale(l);
+        String nome = loc.getDisplayLanguage(new java.util.Locale("pt", "BR"));
+        if (nome == null || nome.isEmpty() || nome.equals(l)) return l;
+        return Character.toUpperCase(nome.charAt(0)) + nome.substring(1);
+    }
+
+    private int faixaLegendaAtiva = -1;
+
+    private String legendaAtual() {
+        if (faixaLegendaAtiva < 0) {
+            String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
+            return CatalogoFilmesSaimo.LEGENDADO.equals(q) ? "na imagem" : "desligadas";
+        }
+        MediaPlayer.TrackInfo[] f = faixas();
+        return faixaLegendaAtiva < f.length ? idioma(f[faixaLegendaAtiva], 1) : "ligadas";
+    }
+
+    /** Liga a legenda escolhida da última vez (idioma), se a fonte tiver. */
+    private void aplicarLegendaSalva(MediaPlayer mp) {
+        String quer = prefsLegenda().getString("idioma", "");
+        faixaLegendaAtiva = -1;
+        if (quer.isEmpty()) return;
+        MediaPlayer.TrackInfo[] f = faixas();
+        for (int i = 0; i < f.length; i++) {
+            if (f[i].getTrackType() == MediaPlayer.TrackInfo.MEDIA_TRACK_TYPE_TIMEDTEXT
+                    && (quer.equals(f[i].getLanguage()) || "*".equals(quer))) {
+                try {
+                    mp.selectTrack(i);
+                    faixaLegendaAtiva = i;
+                } catch (RuntimeException ignorada) {
+                }
+                return;
+            }
+        }
+    }
+
+    private void montarPainel(FrameLayout raiz) {
+        painel = new android.widget.LinearLayout(this);
+        painel.setOrientation(android.widget.LinearLayout.VERTICAL);
+        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
+        fundo.setColor(0xF202195C);
+        fundo.setStroke(Tela.dp(this, 4), 0xFF000000);
+        painel.setBackground(fundo);
+        int p = Tela.dp(this, 22);
+        painel.setPadding(p, p, p, p);
+        painel.setVisibility(View.GONE);
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(Tela.dp(this, 380),
+                FrameLayout.LayoutParams.MATCH_PARENT);
+        lp.gravity = Gravity.END;
+        raiz.addView(painel, lp);
+    }
+
+    private TextView tituloPainel(String t) {
+        TextView v = new TextView(this);
+        v.setText(t);
+        v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        v.setTextColor(Tema.TEXTO_2);
+        v.setTypeface(Tema.pixel(this));
+        v.setPadding(0, Tela.dp(this, 14), 0, Tela.dp(this, 8));
+        return v;
+    }
+
+    private TextView opcao(String texto, boolean marcada, View.OnClickListener acao) {
+        TextView v = new TextView(this);
+        v.setText((marcada ? "✓ " : "   ") + texto);
+        v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
+        v.setTypeface(Tema.pixel(this));
+        v.setTextColor(marcada ? Tema.CIANO : Tema.TEXTO);
+        v.setFocusable(true);
+        v.setClickable(true);
+        v.setPadding(Tela.dp(this, 14), Tela.dp(this, 10), Tela.dp(this, 14), Tela.dp(this, 10));
+        android.graphics.drawable.StateListDrawable s = new android.graphics.drawable.StateListDrawable();
+        android.graphics.drawable.GradientDrawable foco = new android.graphics.drawable.GradientDrawable();
+        foco.setColor(Tema.CIANO);
+        foco.setStroke(Tela.dp(this, 3), 0xFF000000);
+        android.graphics.drawable.GradientDrawable normal = new android.graphics.drawable.GradientDrawable();
+        normal.setColor(Tema.CARTAO);
+        normal.setStroke(Tela.dp(this, 3), 0xFF000000);
+        s.addState(new int[]{android.R.attr.state_focused}, foco);
+        s.addState(new int[]{}, normal);
+        v.setBackground(s);
+        v.setOnFocusChangeListener((x, tem) -> v.setTextColor(tem ? Tema.MARINHO : (marcada ? Tema.CIANO : Tema.TEXTO)));
+        v.setOnClickListener(acao);
+        android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
+                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.bottomMargin = Tela.dp(this, 6);
+        v.setLayoutParams(lp);
+        return v;
+    }
+
+    /** ▼ com a barra aberta: legendas (faixas de texto da fonte) e áudio (faixas de som). */
+    private void abrirPainel() {
+        painel.removeAllViews();
+        MediaPlayer.TrackInfo[] f = faixas();
+        View primeira = null;
+
+        painel.addView(tituloPainel("LEGENDAS"));
+        View desl = opcao("Desligadas", faixaLegendaAtiva < 0, v -> {
+            if (faixaLegendaAtiva >= 0) {
+                try {
+                    player.deselectTrack(faixaLegendaAtiva);
+                } catch (RuntimeException ignorada) {
+                }
+            }
+            faixaLegendaAtiva = -1;
+            legenda.setVisibility(View.GONE);
+            prefsLegenda().edit().putString("idioma", "").apply();
+            fecharPainel();
+        });
+        painel.addView(desl);
+        primeira = desl;
+        int nLeg = 0;
+        for (int i = 0; i < f.length; i++) {
+            if (f[i].getTrackType() != MediaPlayer.TrackInfo.MEDIA_TRACK_TYPE_TIMEDTEXT) continue;
+            final int faixa = i;
+            nLeg++;
+            View o = opcao(idioma(f[i], nLeg), i == faixaLegendaAtiva, v -> {
+                try {
+                    player.selectTrack(faixa);
+                    faixaLegendaAtiva = faixa;
+                    String l = f[faixa].getLanguage();
+                    prefsLegenda().edit().putString("idioma", l == null || l.isEmpty() ? "*" : l).apply();
+                } catch (RuntimeException e) {
+                    status.setVisibility(View.VISIBLE);
+                    status.setText("Essa legenda não abriu nesta fonte");
+                }
+                fecharPainel();
+            });
+            painel.addView(o);
+            if (i == faixaLegendaAtiva) primeira = o;
+        }
+        if (nLeg == 0) {
+            TextView aviso = new TextView(this);
+            String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
+            aviso.setText(CatalogoFilmesSaimo.LEGENDADO.equals(q)
+                    ? "Nesta versão a legenda já vem gravada na imagem."
+                    : "Esta fonte não traz legendas separadas. Para legenda, escolha a versão Legendado na página.");
+            aviso.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+            aviso.setTextColor(Tema.TEXTO_2);
+            painel.addView(aviso);
+        }
+
+        painel.addView(tituloPainel("ÁUDIO"));
+        int nAudio = 0;
+        int audioAtivo = -1;
+        try {
+            if (android.os.Build.VERSION.SDK_INT >= 21) {
+                audioAtivo = player.getSelectedTrack(MediaPlayer.TrackInfo.MEDIA_TRACK_TYPE_AUDIO);
+            }
+        } catch (RuntimeException ignorada) {
+        }
+        for (int i = 0; i < f.length; i++) {
+            if (f[i].getTrackType() != MediaPlayer.TrackInfo.MEDIA_TRACK_TYPE_AUDIO) continue;
+            final int faixa = i;
+            nAudio++;
+            boolean ativo = audioAtivo < 0 ? nAudio == 1 : i == audioAtivo;
+            String nomeAudio = idioma(f[i], nAudio);
+            if (nomeAudio.startsWith("Faixa ") && nAudio == 1) {
+                String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
+                if (CatalogoFilmesSaimo.DUBLADO.equals(q)) nomeAudio = "Português (dublado)";
+                else if (CatalogoFilmesSaimo.LEGENDADO.equals(q)) nomeAudio = "Original";
+            }
+            painel.addView(opcao(nomeAudio, ativo, v -> {
+                try {
+                    player.selectTrack(faixa);
+                } catch (RuntimeException e) {
+                    status.setVisibility(View.VISIBLE);
+                    status.setText("Esse áudio não abriu nesta fonte");
+                }
+                fecharPainel();
+            }));
+        }
+        if (nAudio == 0) {
+            String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
+            painel.addView(opcao(CatalogoFilmesSaimo.DUBLADO.equals(q) ? "Português (dublado)" : "Original",
+                    true, v -> fecharPainel()));
+        }
+        TextView nota = new TextView(this);
+        nota.setText("A escolha de legenda fica guardada. Voltar fecha.");
+        nota.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        nota.setTextColor(Tema.TEXTO_2);
+        nota.setPadding(0, Tela.dp(this, 14), 0, 0);
+        painel.addView(nota);
+
+        relogio.removeCallbacks(esconderBarra);
+        painel.setVisibility(View.VISIBLE);
+        primeira.requestFocus();
+    }
+
+    private void fecharPainel() {
+        painel.setVisibility(View.GONE);
+        painel.removeAllViews();
+        if (barra.getVisibility() == View.VISIBLE) mostrarBarra();
+    }
+
     private void mostrarBarra() {
         if (!ehVod()) return;
-        barraTitulo.setText(nome);
-        String dica = "◀ ▶ voltar/avançar · OK pausa";
-        if (fontes.size() > 1) dica += " · ▲ trocar fonte (" + (indice + 1) + "/" + fontes.size() + ")";
+        String chave = getIntent().getStringExtra(EXTRA_CHAVE);
+        String rotulo = getIntent().getStringExtra(EXTRA_ROTULO);
+        barraTitulo.setText(chave != null && rotulo != null
+                ? chave.replaceAll(" \\(\\d{4}\\)$", "") : nome.replaceAll(" \\(\\d{4}\\)$", ""));
+        StringBuilder sub = new StringBuilder();
+        if (rotulo != null && chave != null) sub.append(rotulo).append("  ·  ");
+        String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
+        if (q != null && !q.isEmpty()) sub.append(q).append("  ·  ");
+        sub.append("fonte ").append(indice + 1).append(" de ").append(fontes.size());
+        sub.append("  ·  Legendas: ").append(legendaAtual());
+        barraSub.setText(sub.toString());
+        String dica = "◀ ▶ voltar e avançar";
+        if (fontes.size() > 1) dica += " · ▲ trocar fonte";
+        dica += " · ▼ áudio e legendas · OK pausa";
         barraDica.setText(dica);
         status.setVisibility(View.GONE);
         barra.setVisibility(View.VISIBLE);
@@ -349,9 +676,16 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         try {
             long pos = player.getCurrentPosition(), total = player.getDuration();
             SharedPreferences.Editor e = posicoes().edit();
-            if (pos < 60000 || total - pos < 120000) e.remove(nome);
-            else e.putLong(nome, pos);
+            if (pos < 60000 || total - pos < 120000) {
+                e.remove(nome).remove(nome + "#d");
+            } else {
+                e.putLong(nome, pos).putLong(nome + "#d", total);
+            }
             e.apply();
+            String chave = getIntent().getStringExtra(EXTRA_CHAVE);
+            String rotulo = getIntent().getStringExtra(EXTRA_ROTULO);
+            if (rotulo == null) rotulo = "Parou em " + tempo(pos);
+            Inicio.lembrar(this, chave, pos, total, rotulo);
         } catch (IllegalStateException ignored) {
         }
     }
@@ -623,6 +957,16 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         }
         novo.setWakeMode(getApplicationContext(), PowerManager.PARTIAL_WAKE_LOCK);
 
+        novo.setOnTimedTextListener((mp, texto) -> {
+            if (minha != geracao) return;
+            String t = texto == null ? null : texto.getText();
+            if (t == null || t.trim().isEmpty()) {
+                legenda.setVisibility(View.GONE);
+            } else {
+                legenda.setText(t.trim());
+                legenda.setVisibility(View.VISIBLE);
+            }
+        });
         novo.setOnPreparedListener(mp -> {
             if (minha != geracao) {
                 return;
@@ -633,6 +977,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             try {
                 mp.start();
                 retomarPosicao(mp);
+                aplicarLegendaSalva(mp);
             } catch (IllegalStateException e) {
                 falhou("não iniciou");
                 return;
@@ -886,6 +1231,13 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     @Override
     public boolean onKeyDown(int keyCode, KeyEvent event) {
+        if (painel != null && painel.getVisibility() == View.VISIBLE) {
+            if (keyCode == KeyEvent.KEYCODE_BACK) {
+                fecharPainel();
+                return true;
+            }
+            return super.onKeyDown(keyCode, event);
+        }
         if (ehVod()) {
             switch (keyCode) {
                 case KeyEvent.KEYCODE_DPAD_LEFT:
@@ -897,8 +1249,12 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     buscar(1);
                     return true;
                 case KeyEvent.KEYCODE_DPAD_DOWN:
+                    if (barra.getVisibility() == View.VISIBLE) abrirPainel();
+                    else mostrarBarra();
+                    return true;
                 case KeyEvent.KEYCODE_INFO:
-                    mostrarBarra();
+                case KeyEvent.KEYCODE_CAPTIONS:
+                    abrirPainel();
                     return true;
                 case KeyEvent.KEYCODE_DPAD_UP:
                     if (barra.getVisibility() == View.VISIBLE && fontes.size() > 1) {
@@ -918,6 +1274,17 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     break;
                 default:
                     break;
+            }
+        }
+        // Ao vivo: ▲ ▼ (e CH+ CH−) trocam de canal; ◀ ▶ trocam a fonte.
+        if (!ehVod() && podeZapear()) {
+            if (keyCode == KeyEvent.KEYCODE_DPAD_UP || keyCode == KeyEvent.KEYCODE_CHANNEL_UP) {
+                zapear(-1);
+                return true;
+            }
+            if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN || keyCode == KeyEvent.KEYCODE_CHANNEL_DOWN) {
+                zapear(1);
+                return true;
             }
         }
         switch (keyCode) {

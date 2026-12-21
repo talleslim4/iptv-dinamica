@@ -160,12 +160,76 @@ public final class CatalogoRemoto {
     /** Grupo dos filmes do catálogo: vira a seção em grade, separada dos canais de filmes. */
     public static final String GRUPO_FILMES = "🎬 Filmes";
 
+    /**
+     * Títulos infantis ("f:Moana 2 (2024)", "s:Bluey"): gênero Animação, Família ou Infantil
+     * e classificação L ou 10 no TMDB (sem classificação, só o gênero Infantil vale).
+     */
+    private static final java.util.Set<String> INFANTIS =
+            java.util.Collections.synchronizedSet(new java.util.HashSet<String>());
+
+    /** Filme ou série do catálogo próprio para criança. */
+    public static boolean infantil(Channel c) {
+        if (GRUPO_FILMES.equals(c.group)) return INFANTIS.contains("f:" + c.name);
+        if (GRUPO_SERIES.equals(c.group)) {
+            String t = c.name.replaceAll(" \\(\\d{4}\\)$", "");
+            return INFANTIS.contains("s:" + t) || INFANTIS.contains("s:" + c.name);
+        }
+        return false;
+    }
+
+    /** "f:Título (ano)" → {ano, nota, classificação, gêneros}, para a página do filme. */
+    private static final Map<String, String[]> FICHAS =
+            java.util.Collections.synchronizedMap(new HashMap<String, String[]>());
+
+    /** Ano, nota, classificação e gêneros do filme/série; null se o catálogo não tiver. */
+    public static String[] ficha(Channel c) {
+        String tipo = GRUPO_SERIES.equals(c.group) ? "s:" : "f:";
+        String[] f = FICHAS.get(tipo + c.name);
+        if (f == null) f = FICHAS.get(tipo + c.name.replaceAll(" \\(\\d{4}\\)$", ""));
+        return f;
+    }
+
+    private static void marcarInfantis(String fichas, String detalhes) {
+        if (fichas == null) return;
+        Map<String, String> idade = new HashMap<>();
+        if (detalhes != null) {
+            for (String linha : detalhes.split("\n")) {
+                String[] c = linha.split("\t", -1);
+                if (c.length >= 5 && (c[0].equals("f") || c[0].equals("s"))) {
+                    idade.put(c[0] + ":" + c[1], c[4].trim());
+                    String[] atual = FICHAS.get(c[0] + ":" + c[1]);
+                    FICHAS.put(c[0] + ":" + c[1], new String[]{c[2].trim(), c[3].trim(), c[4].trim(),
+                            atual == null ? "" : atual[3]});
+                }
+            }
+        }
+        for (String linha : fichas.split("\n")) {
+            String[] c = linha.split("\t", -1);
+            if (c.length < 5 || !(c[0].equals("f") || c[0].equals("s"))) continue;
+            String g = c[4];
+            String[] atual = FICHAS.get(c[0] + ":" + c[1]);
+            if (atual != null) atual[3] = g.trim();
+            else FICHAS.put(c[0] + ":" + c[1], new String[]{"", "", "", g.trim()});
+            if (g.contains("Terror")) continue;
+            boolean genero = g.contains("Animação") || g.contains("Família") || g.contains("Infantil");
+            String chave = c[0] + ":" + c[1];
+            String cl = idade.get(chave);
+            boolean livre = "L".equals(cl) || "10".equals(cl);
+            if (genero && (livre || ((cl == null || cl.isEmpty()) && g.contains("Infantil")))) {
+                INFANTIS.add(chave);
+            }
+        }
+    }
+
     public static List<Channel> carregarFilmes(Context contexto) {
         Fontes.atualizar(contexto);
         // Capas (TMDB), popularidade e "Em alta": arquivos do mesmo site, com cache de 6 h.
         Map<String, String> capas = new HashMap<>();
-        String baseCapa = lerCapas(textoComCache(contexto, "fichas"), capas);
-        Map<String, Integer> popularidade = lerPopularidade(textoComCache(contexto, "detalhes"));
+        String fichas = textoComCache(contexto, "fichas");
+        String detalhes = textoComCache(contexto, "detalhes");
+        marcarInfantis(fichas, detalhes);
+        String baseCapa = lerCapas(fichas, capas);
+        Map<String, Integer> popularidade = lerPopularidade(detalhes);
         Map<String, Integer> emAlta = lerEmAlta(textoComCache(contexto, "destaques"));
         Map<String, String> bases = CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
         // Tela de 720p não precisa do pôster de 342 px: o de 185 px baixa 3x mais rápido.
