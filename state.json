@@ -14,9 +14,7 @@
   "4:TV Globo Brasília": {
     "last_good": "http://79.127.238.228:14173"
   },
-  "5:TV Bahia": {
-    "last_good": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8"
-  },
+  "5:TV Bahia": {},
   "6:TV Cultura": {
     "last_good": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
   },
@@ -69,13 +67,13 @@
     "last_good": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
   },
   "25:GloboNews": {
-    "last_good": "http://79.127.238.228:14093"
+    "last_good": "https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8"
   },
   "26:Jovem Pan News": {
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
     "last_good": "https://sbtnews.maissbt.com/index.m3u8"
@@ -106,7 +104,7 @@
     "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598912.ts"
   },
   "38:ESPN 4": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts"
   },
   "39:FIFA+": {},
   "40:Red Bull TV": {
@@ -145,13 +143,13 @@
     "last_good": "http://170.83.16.50/SONY_MOVIES/index.m3u8"
   },
   "65:Studio Universal": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108183.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9115.ts"
   },
   "66:Telecine Action": {
     "last_good": "http://46.151.196.223:14326"
   },
   "67:Canal Futura": {
-    "last_good": "http://186.219.52.187/futura/index.m3u8"
+    "last_good": "http://170.83.16.50/FUTURA/index.m3u8"
   },
   "68:Futura": {},
   "69:Arte 1": {
