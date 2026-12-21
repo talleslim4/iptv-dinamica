@@ -16,7 +16,6 @@ https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br" group-title="Abertos e generalistas",TV Brasil
 https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 #EXTINF:-1 tvg-id="TVBrasilOeste.br" group-title="Abertos e generalistas",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" group-title="Abertos e generalistas",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" group-title="Abertos e generalistas",TV A Crítica
@@ -52,7 +51,7 @@ http://79.127.238.228:14093
 #EXTINF:-1 tvg-id="JovemPanNews.br" group-title="Notícias",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" group-title="Notícias",Record News
-https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" group-title="Notícias",SBT News
 https://sbtnews.maissbt.com/index.m3u8
 #EXTINF:-1 tvg-id="BMCNews.br" group-title="Notícias",BM&C News
@@ -73,12 +72,13 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.br" group-title="Esportes",ESPN
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts
 #EXTINF:-1 tvg-id="ESPN4.br" group-title="Esportes",ESPN 4
-http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.ts
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts
 #EXTINF:-1 tvg-id="FIFAPlus.br" group-title="Esportes",FIFA+
 #EXTINF:-1 tvg-id="RedBullTV.br" group-title="Esportes",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TurmaDaMonica.br" group-title="Infantil",Turma da Mônica
 #EXTINF:-1 tvg-id="Nickelodeon.br" group-title="Infantil",Nickelodeon
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassico.br" group-title="Infantil",Nickelodeon Clássico
 #EXTINF:-1 tvg-id="NickelodeonTeen.br" group-title="Infantil",Nickelodeon Teen
 #EXTINF:-1 tvg-id="CartoonNetwork.br" group-title="Infantil",Cartoon Network
@@ -107,7 +107,7 @@ http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.br" group-title="Filmes e séries",Studio Universal
 https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br" group-title="Filmes e séries",Telecine Action
-http://46.151.196.223:14326
+https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="CanalFutura.br" group-title="Cultura e documentários",Canal Futura
 http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" group-title="Cultura e documentários",Futura
