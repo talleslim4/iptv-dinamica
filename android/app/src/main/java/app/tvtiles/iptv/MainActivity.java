@@ -27,6 +27,7 @@ import java.nio.charset.StandardCharsets;
 import java.text.Normalizer;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -75,6 +76,16 @@ public class MainActivity extends Activity {
     /** Tela Início do esboço: fileiras horizontais (Continuar assistindo, Ao vivo, Filmes...). */
     private android.widget.ScrollView telaInicio;
     private List<Section> inicioMontadoPara;
+    /** "Ao vivo": abas de categoria e grade Agora / A seguir. */
+    private GradeAoVivo gradeAoVivo;
+    private Section aoVivoMontado;
+    /** Filmes, Séries, Infantil e Minha lista em fileiras. */
+    private android.widget.ScrollView telaPrateleira;
+    private Section prateleiraMontada;
+    /** "Todos de A a Z": índice de letras em cima da grade de capas. */
+    private LinearLayout painelAZ;
+    private LinearLayout letrasAZ;
+    private Section azAberto;
     private TextView status;
     private List<Section> secoes;
     private List<Evento> eventos;
@@ -187,8 +198,6 @@ public class MainActivity extends Activity {
         gradeFilmes.setClipToPadding(false);
         gradeFilmes.setSelector(R.drawable.row_selector);
         gradeFilmes.setDrawSelectorOnTop(true);
-        gradeFilmes.setVisibility(View.GONE);
-
         FrameLayout direita = new FrameLayout(this);
         direita.addView(listaCanais, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -198,7 +207,40 @@ public class MainActivity extends Activity {
         telaInicio.setFillViewport(true);
         direita.addView(telaInicio, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        direita.addView(gradeFilmes, new FrameLayout.LayoutParams(
+        painelAZ = new LinearLayout(this);
+        painelAZ.setOrientation(LinearLayout.VERTICAL);
+        painelAZ.setBackgroundColor(Tema.MARINHO);
+        android.widget.HorizontalScrollView rolaLetras = new android.widget.HorizontalScrollView(this);
+        rolaLetras.setHorizontalScrollBarEnabled(false);
+        letrasAZ = new LinearLayout(this);
+        letrasAZ.setPadding(Tela.dp(this, 16), Tela.dp(this, 12), Tela.dp(this, 16), 0);
+        rolaLetras.addView(letrasAZ);
+        painelAZ.addView(rolaLetras);
+        gradeFilmes.setVisibility(View.VISIBLE);
+        painelAZ.addView(gradeFilmes, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+        painelAZ.setVisibility(View.GONE);
+        direita.addView(painelAZ, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        gradeAoVivo = new GradeAoVivo(this, new GradeAoVivo.Ouvinte() {
+            @Override
+            public void abrir(Channel canal) {
+                abrirCanal(canal);
+            }
+
+            @Override
+            public void alternarFavorito(Channel canal) {
+                MainActivity.this.alternarFavorito(canal);
+            }
+        });
+        gradeAoVivo.setVisibility(View.GONE);
+        direita.addView(gradeAoVivo, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        telaPrateleira = new android.widget.ScrollView(this);
+        telaPrateleira.setBackgroundColor(Tema.MARINHO);
+        telaPrateleira.setVisibility(View.GONE);
+        telaPrateleira.setFillViewport(true);
+        direita.addView(telaPrateleira, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         corpo.addView(direita, new LinearLayout.LayoutParams(
                 0, ViewGroup.LayoutParams.MATCH_PARENT, 1f));
@@ -241,6 +283,10 @@ public class MainActivity extends Activity {
             Section secao = secoes.get(posicao);
             if (secao.esInicio) {
                 telaInicio.requestFocus(View.FOCUS_RIGHT);
+            } else if (secao.esAoVivo) {
+                gradeAoVivo.focarLista();
+            } else if (secao.esPrateleira) {
+                telaPrateleira.requestFocus(View.FOCUS_RIGHT);
             } else if (secao.esGrade) {
                 gradeFilmes.requestFocus();
             } else if (!secao.esAjustes && !secao.esBusca) {
@@ -280,6 +326,7 @@ public class MainActivity extends Activity {
         });
 
         carregar();
+        atualizarGuia();
 
         // Página para mandar lista pelo navegador (celular/PC na mesma rede).
         ListaRede.iniciar(this, () -> principal.post(() -> {
@@ -367,7 +414,10 @@ public class MainActivity extends Activity {
         PlayerActivity.zapPos = -1;
         if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group) || secoes == null) return;
         List<Channel> origem = null;
-        if (secaoAtual >= 0 && secaoAtual < secoes.size() && secoes.get(secaoAtual).canais.contains(canal)) {
+        if (secaoAtual >= 0 && secaoAtual < secoes.size() && secoes.get(secaoAtual).esAoVivo
+                && gradeAoVivo.listaAtual().contains(canal)) {
+            origem = gradeAoVivo.listaAtual();
+        } else if (secaoAtual >= 0 && secaoAtual < secoes.size() && secoes.get(secaoAtual).canais.contains(canal)) {
             origem = secoes.get(secaoAtual).canais;
         } else {
             for (Section s : secoes) {
@@ -732,7 +782,7 @@ public class MainActivity extends Activity {
         ((SectionAdapter) listaSecoes.getAdapter()).selecionar(secaoAtual);
         mostrarSecao(secaoAtual, false);
         if (abrirFilmes && gradeFilmes.getAdapter() != null) {
-            gradeFilmes.post(() -> gradeFilmes.requestFocus());
+            telaPrateleira.post(() -> telaPrateleira.requestFocus(View.FOCUS_RIGHT));
         }
 
         if (focoNaGrade && gradeFilmes.getAdapter() != null) {
@@ -801,6 +851,7 @@ public class MainActivity extends Activity {
             reconstruir();
             return;
         }
+        atualizarGuia();
         // Voltou de um filme: a fileira "Continuar assistindo" muda.
         if (secoes != null && secaoAtual < secoes.size() && secoes.get(secaoAtual).esInicio) {
             inicioMontadoPara = null;
@@ -816,10 +867,28 @@ public class MainActivity extends Activity {
         if (secao.esCabecalho) return;
         secaoAtual = posicao;
 
+        esconderTelas();
+        if (secao.esAoVivo) {
+            status.setVisibility(View.GONE);
+            gradeAoVivo.setVisibility(View.VISIBLE);
+            if (aoVivoMontado != secao) {
+                aoVivoMontado = secao;
+                gradeAoVivo.mostrar(secao, Preferencias.conjuntoFavoritos(this));
+            }
+            return;
+        }
+        if (secao.esPrateleira) {
+            status.setVisibility(View.GONE);
+            telaPrateleira.setVisibility(View.VISIBLE);
+            if (prateleiraMontada != secao) {
+                prateleiraMontada = secao;
+                Prateleiras.montar(this, telaPrateleira, secao, acoesPrateleira);
+                telaPrateleira.scrollTo(0, 0);
+            }
+            return;
+        }
         if (secao.esInicio) {
             status.setVisibility(View.GONE);
-            listaCanais.setVisibility(View.GONE);
-            gradeFilmes.setVisibility(View.GONE);
             telaInicio.setVisibility(View.VISIBLE);
             if (inicioMontadoPara != secoes) {
                 inicioMontadoPara = secoes;
@@ -827,12 +896,10 @@ public class MainActivity extends Activity {
             }
             return;
         }
-        telaInicio.setVisibility(View.GONE);
-
         if (secao.esGrade) {
             status.setVisibility(View.GONE);
-            listaCanais.setVisibility(View.GONE);
-            gradeFilmes.setVisibility(View.VISIBLE);
+            painelAZ.setVisibility(View.VISIBLE);
+            letrasAZ.setVisibility(View.GONE);
             if (!(gradeFilmes.getAdapter() instanceof FilmeAdapter)
                     || gradeFilmes.getAdapter().getCount() != secao.canais.size()) {
                 gradeFilmes.setAdapter(new FilmeAdapter(this, secao.canais, Preferencias.conjuntoFavoritos(this)));
@@ -840,7 +907,6 @@ public class MainActivity extends Activity {
             }
             return;
         }
-        gradeFilmes.setVisibility(View.GONE);
         listaCanais.setVisibility(View.VISIBLE);
 
         if (secao.esBusca) {
@@ -874,6 +940,91 @@ public class MainActivity extends Activity {
         listaCanais.setAdapter(new ChannelAdapter(
                 this, secao.canais, Preferencias.conjuntoFavoritos(this), this::alternarFavorito));
         listaCanais.setSelection(0);
+    }
+
+    /**
+     * Guia de programação da grade ao vivo (GitHub, cópia de 1 h). Quando chega, refaz as
+     * seções: os canais com guia sobem para o topo das abas.
+     */
+    private void atualizarGuia() {
+        new Thread(() -> {
+            if (Guia.carregar(this)) {
+                principal.post(() -> {
+                    if (isFinishing() || secoes == null) return;
+                    aoVivoMontado = null;
+                    reconstruir();
+                });
+            }
+        }, "guia").start();
+    }
+
+    private void esconderTelas() {
+        telaInicio.setVisibility(View.GONE);
+        listaCanais.setVisibility(View.GONE);
+        painelAZ.setVisibility(View.GONE);
+        gradeAoVivo.setVisibility(View.GONE);
+        telaPrateleira.setVisibility(View.GONE);
+        azAberto = null;
+    }
+
+    private final Prateleiras.Acoes acoesPrateleira = new Prateleiras.Acoes() {
+        @Override
+        public void abrir(Channel canal) {
+            abrirCanal(canal);
+        }
+
+        @Override
+        public void buscar() {
+            startActivity(new Intent(MainActivity.this, BuscaActivity.class));
+        }
+
+        @Override
+        public void verTodos(Section secao) {
+            abrirAZ(secao);
+        }
+    };
+
+    /** Catálogo inteiro da seção em ordem alfabética, com as letras em cima para pular. */
+    private void abrirAZ(Section secao) {
+        final List<Channel> ordem = new ArrayList<>(secao.canais);
+        final java.text.Collator alfabeto = java.text.Collator.getInstance(new java.util.Locale("pt", "BR"));
+        alfabeto.setStrength(java.text.Collator.PRIMARY);
+        Collections.sort(ordem, (a, b) -> alfabeto.compare(a.name, b.name));
+        telaPrateleira.setVisibility(View.GONE);
+        painelAZ.setVisibility(View.VISIBLE);
+        letrasAZ.setVisibility(View.VISIBLE);
+        letrasAZ.removeAllViews();
+        String[] letras = {"#", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O",
+                "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"};
+        for (String l : letras) {
+            TextView t = new TextView(this);
+            t.setText(l);
+            t.setTextSize(18);
+            t.setTypeface(Tema.pixel(this));
+            t.setTextColor(Tema.TEXTO);
+            t.setGravity(Gravity.CENTER);
+            t.setFocusable(true);
+            t.setClickable(true);
+            t.setBackground(Inicio.moldura(this));
+            t.setOnClickListener(v -> gradeFilmes.requestFocus());
+            t.setOnFocusChangeListener((v, foco) -> {
+                if (!foco) return;
+                for (int i = 0; i < ordem.size(); i++) {
+                    String n = java.text.Normalizer.normalize(ordem.get(i).name, java.text.Normalizer.Form.NFD);
+                    char c = n.isEmpty() ? ' ' : Character.toUpperCase(n.charAt(0));
+                    boolean bate = l.equals("#") ? !Character.isLetter(c) : String.valueOf(c).equals(l);
+                    if (bate) {
+                        gradeFilmes.setSelection(i);
+                        return;
+                    }
+                }
+            });
+            letrasAZ.addView(t, new LinearLayout.LayoutParams(Tela.dp(this, 36), Tela.dp(this, 36)));
+        }
+        gradeFilmes.setAdapter(new FilmeAdapter(this, ordem, Preferencias.conjuntoFavoritos(this)));
+        gradeFilmes.setSelection(0);
+        azAberto = secao;
+        gradeFilmes.post(() -> gradeFilmes.requestFocus());
     }
 
     /** Agenda de jogos do ESPN, carregada uma vez e mantida em memória. */
@@ -920,6 +1071,15 @@ public class MainActivity extends Activity {
     public boolean onKeyDown(int keyCode, KeyEvent event) {
         if (keyCode == KeyEvent.KEYCODE_MENU) {
             startActivity(new Intent(this, LoginActivity.class));
+            return true;
+        }
+        if (keyCode == KeyEvent.KEYCODE_BACK && azAberto != null) {
+            Section voltar = azAberto;
+            esconderTelas();
+            telaPrateleira.setVisibility(View.VISIBLE);
+            prateleiraMontada = voltar;
+            listaSecoes.requestFocus();
+            listaSecoes.setSelection(secaoAtual);
             return true;
         }
         if (keyCode == KeyEvent.KEYCODE_SEARCH) {

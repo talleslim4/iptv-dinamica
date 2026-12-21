@@ -157,116 +157,139 @@ public final class Sections {
      *                  nenhum atalho no primeiro uso.
      */
     public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos) {
+        // Filmes e séries do catálogo de um lado, canais ao vivo do outro.
+        List<Channel> filmes = new ArrayList<>();
+        List<Channel> series = new ArrayList<>();
+        List<Channel> aoVivo = new ArrayList<>(canais.size());
+        for (Channel canal : canais) {
+            if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) filmes.add(canal);
+            else if (CatalogoRemoto.GRUPO_SERIES.equals(canal.group)) series.add(canal);
+            else aoVivo.add(canal);
+        }
+
+        // Minha lista: o que o usuário marcou (canais, filmes e séries); sem nada marcado,
+        // os canais da curadoria, para o app não abrir sem atalho no primeiro uso.
+        List<Channel> minhaLista = new ArrayList<>();
+        if (favoritos != null && !favoritos.isEmpty()) {
+            for (Channel canal : canais) {
+                if (favoritos.contains(canal.name.trim().toLowerCase(java.util.Locale.ROOT))) minhaLista.add(canal);
+            }
+        }
+        if (minhaLista.isEmpty()) {
+            for (String nome : FAVORITOS) {
+                Channel achado = procurar(aoVivo, nome);
+                if (achado != null && !minhaLista.contains(achado)) minhaLista.add(achado);
+            }
+        }
+        List<Channel> favoritosAoVivo = new ArrayList<>();
+        for (Channel c : minhaLista) if (aoVivo.contains(c)) favoritosAoVivo.add(c);
+
+        // Menu enxuto e fixo; as categorias de canais viram abas dentro de "Ao vivo".
         List<Section> secoes = new ArrayList<>();
         Section inicio = new Section(TITULO_INICIO, new ArrayList<>());
         inicio.esInicio = true;
         secoes.add(inicio);
-        secoes.add(new Section("🔧 Ajustes", new ArrayList<>(), false, true));
-        secoes.add(new Section("🔍 Buscar canais", new ArrayList<>(), false, false, true));
-        // "Jogos de hoje" (agenda ESPN) removida a pedido. Para religar:
-        // secoes.add(new Section("Jogos de hoje  ›", new ArrayList<>(), true));
-
-        // Favoritos do usuário; se ele ainda não marcou nada, usa a curadoria.
-        List<Channel> favoritosVivos = new ArrayList<>();
-        if (favoritos != null && !favoritos.isEmpty()) {
-            for (Channel canal : canais) {
-                if (favoritos.contains(canal.name.trim().toLowerCase(java.util.Locale.ROOT))) {
-                    favoritosVivos.add(canal);
-                }
-            }
+        secoes.add(new Section(TITULO_BUSCA, new ArrayList<>(), false, false, true));
+        if (!aoVivo.isEmpty()) {
+            Section vivo = new Section(TITULO_AO_VIVO, aoVivo);
+            vivo.esAoVivo = true;
+            vivo.abas = abas(aoVivo, favoritosAoVivo);
+            secoes.add(vivo);
         }
-        if (!favoritosVivos.isEmpty()) {
-            secoes.add(new Section("★ Favoritos", favoritosVivos));
-        } else {
-            List<Channel> curados = new ArrayList<>();
-            for (String nome : FAVORITOS) {
-                Channel achado = procurar(canais, nome);
-                if (achado != null && !curados.contains(achado)) {
-                    curados.add(achado);
-                }
-            }
-            if (!curados.isEmpty()) {
-                secoes.add(new Section("★ Favoritos", curados));
-            }
-        }
-
-        // Aparelho 4K (Mi Stick): seção que junta o que as fontes têm em 4K/UHD, com as
-        // fontes 4K na frente. Na TV box (720p) não aparece.
-        if (mostrar4k) {
-            List<Channel> uhd = canais4k(canais);
-            if (!uhd.isEmpty()) secoes.add(new Section("✨ 4K e UHD", uhd));
-        }
-
-        // Filmes do catálogo (com capa) ganham seção própria, em grade, logo depois dos favoritos.
-        List<Channel> filmes = new ArrayList<>();
-        List<Channel> series = new ArrayList<>();
-        List<Channel> semFilmes = new ArrayList<>(canais.size());
-        for (Channel canal : canais) {
-            if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
-                filmes.add(canal);
-            } else if (CatalogoRemoto.GRUPO_SERIES.equals(canal.group)) {
-                series.add(canal);
-            } else {
-                semFilmes.add(canal);
-            }
-        }
-        if (!filmes.isEmpty()) {
-            Section grade = new Section(CatalogoRemoto.GRUPO_FILMES, filmes);
-            grade.esGrade = true;
-            secoes.add(grade);
-        }
-        if (!series.isEmpty()) {
-            Section grade = new Section(CatalogoRemoto.GRUPO_SERIES, series);
-            grade.esGrade = true;
-            secoes.add(grade);
-        }
+        if (!filmes.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_FILMES, filmes));
+        if (!series.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_SERIES, series));
         List<Channel> criancas = infantis(canais);
-        if (!criancas.isEmpty()) {
-            Section grade = new Section(GRUPO_INFANTIL, criancas);
-            grade.esGrade = true;
-            secoes.add(grade);
-        }
-        canais = semFilmes;
+        if (!criancas.isEmpty()) secoes.add(prateleira(GRUPO_INFANTIL, criancas));
+        secoes.add(prateleira(TITULO_MINHA_LISTA, minhaLista));
+        secoes.add(new Section("🔧 Ajustes", new ArrayList<>(), false, true));
+        return secoes;
+    }
 
-        List<Channel> pluto = new ArrayList<>();
-        for (Channel canal : canais) {
-            if (canal.name.toLowerCase().contains("pluto")) {
-                pluto.add(canal);
+    static final String TITULO_BUSCA = "🔍 Buscar";
+    static final String TITULO_AO_VIVO = "📡 Ao vivo";
+    static final String TITULO_MINHA_LISTA = "★ Minha lista";
+
+    private static Section prateleira(String titulo, List<Channel> canais) {
+        Section s = new Section(titulo, canais);
+        s.esPrateleira = true;
+        return s;
+    }
+
+    /** Abas da grade ao vivo, nesta ordem; aba vazia não aparece. */
+    static final String[] ABAS = {"★ Favoritos", "Todos", "TV Aberta", "Notícias", "Esportes",
+            "Filmes e séries", "Infantil", "Documentários", "Variedades", "Música", "Religiosos",
+            "4K e UHD", "Pluto TV", "Outros"};
+
+    private static List<Section> abas(List<Channel> aoVivo, List<Channel> favoritos) {
+        // Canais com guia de programação (as grandes redes) primeiro, na ordem da lista.
+        List<Channel> ordem = new ArrayList<>(aoVivo);
+        Collections.sort(ordem, (a, b) -> Boolean.compare(Guia.temGuia(b), Guia.temGuia(a)));
+        Map<String, List<Channel>> por = new LinkedHashMap<>();
+        for (String a : ABAS) por.put(a, new ArrayList<>());
+        por.get("★ Favoritos").addAll(favoritos);
+        por.get("Todos").addAll(ordem);
+        for (Channel c : ordem) {
+            por.get(categoria(c)).add(c);
+            if (mostrar4k && eh4k(c.name)) por.get("4K e UHD").add(c);
+        }
+        if (mostrar4k) {
+            por.put("4K e UHD", canais4k(por.get("4K e UHD")));
+        }
+        List<Section> r = new ArrayList<>();
+        for (Map.Entry<String, List<Channel>> e : por.entrySet()) {
+            if (!e.getValue().isEmpty()) r.add(new Section(e.getKey(), e.getValue()));
+        }
+        return r;
+    }
+
+    // Pistas no nome, por categoria (ordem importa: "TNT Sports" é esporte antes de ser filme).
+    private static final String[][] PISTAS = {
+            {"Notícias", "news", "notícia", "noticia", "cnn", "jovem pan", "bandnews", "globonews",
+                    "cnbc", "bloomberg", "euronews", "france 24", "al jazeera", "jornal", "uol"},
+            {"Esportes", "espn", "sportv", "premiere", "combate", "sports", "esporte", "caze", "cazé",
+                    "dazn", "ufc", "nba", "futebol", "fifa", "conmebol", "xsports", "eleven", "golf"},
+            {"Filmes e séries", "telecine", "hbo", "cine", "megapix", "warner", "tnt", "universal",
+                    "axn", "sony", "paramount", "amc", "star channel", "film", "movie", "filme",
+                    "space", "tcm", "prime video", "series", "séries"},
+            {"Documentários", "discovery", "history", "nat geo", "national geographic",
+                    "animal planet", "smithsonian", "curiosity", "documen", "ciência", "ciencia"},
+            {"Música", "mtv", "music", "música", "musica", " bis", "vh1", "rádio", "radio", " fm"},
+            {"Religiosos", "gospel", "canção nova", "cancao nova", "rede vida", "aparecida",
+                    "novo tempo", "boas novas", "evangel", "católic", "catolic", "igreja", "rit "},
+            {"TV Aberta", "globo", "sbt", "record", "band", "redetv", "rede tv", "cultura",
+                    "tv brasil", "gazeta", "futura", "senado", "câmara", "camara", "justiça"},
+            {"Variedades", "gnt", "multishow", "viva", "tlc", "food", "hgtv", "e!", "lifetime",
+                    "comedy", "woohoo", "24h", "24 horas", "novela", "reality", "fazenda", "bbb"},
+    };
+
+    /** Aba do canal: categoria explícita da lista, depois o nome, depois a categoria genérica. */
+    static String categoria(Channel canal) {
+        String nome = " " + (canal.name == null ? "" : canal.name.toLowerCase(java.util.Locale.ROOT)) + " ";
+        if (nome.contains("pluto")) return "Pluto TV";
+        if (infantil(canal)) return "Infantil";
+        String r = canal.group == null ? "" : rotulo(canal.group.split(";")[0]);
+        switch (r) {
+            case "Notícias": return "Notícias";
+            case "Esportes": return "Esportes";
+            case "Filmes": case "Séries": case "Comédia": case "Clássicos": return "Filmes e séries";
+            case "Documentário": case "Educação": case "Cultura": case "Viagem": case "Ao ar livre":
+                return "Documentários";
+            case "Música": return "Música";
+            case "Religioso": return "Religiosos";
+            default: break;
+        }
+        for (String[] grupo : PISTAS) {
+            for (int i = 1; i < grupo.length; i++) {
+                if (nome.contains(grupo[i])) return grupo[0];
             }
         }
-
-        Map<String, List<Channel>> porRotulo = new LinkedHashMap<>();
-        if (!pluto.isEmpty()) {
-            porRotulo.put("Pluto TV", pluto);
+        switch (r) {
+            case "TV Aberta": case "Geral": case "Público": case "Legislativo": return "TV Aberta";
+            case "Entretenimento": case "Variedades": case "Estilo de vida": case "Culinária":
+            case "Família": case "24 Horas": case "Automotivo": case "Compras":
+                return "Variedades";
+            default: return "Outros";
         }
-        java.util.Set<Channel> doPluto = new java.util.HashSet<>(pluto);
-        for (Channel canal : canais) {
-            if (doPluto.contains(canal)) {
-                continue;
-            }
-            String rotulo = rotuloDe(canal);
-            List<Channel> lista = porRotulo.get(rotulo);
-            if (lista == null) {
-                lista = new ArrayList<>();
-                porRotulo.put(rotulo, lista);
-            }
-            lista.add(canal);
-        }
-
-        // Categorias em ordem alfabética (sem diferenciar acento nem maiúscula:
-        // "Música" fica entre "Infantil" e "Notícias").
-        final java.text.Collator alfabeto = java.text.Collator.getInstance(new java.util.Locale("pt", "BR"));
-        alfabeto.setStrength(java.text.Collator.PRIMARY);
-        List<String> rotulos = new ArrayList<>(porRotulo.keySet());
-        Collections.sort(rotulos, alfabeto);
-        for (String rotulo : rotulos) {
-            List<Channel> lista = porRotulo.get(rotulo);
-            if (lista != null && !lista.isEmpty()) {
-                secoes.add(new Section(rotulo, lista));
-            }
-        }
-
-        return organizar(secoes);
     }
 
     /** Desenhos para adulto: ficam fora da seção Kids mesmo sendo animação. */
@@ -315,40 +338,6 @@ public final class Sections {
 
     static final String GRUPO_INFANTIL = "🧸 Infantil";
     static final String TITULO_INICIO = "Início";
-
-    /**
-     * Menu na ordem do esboço: Início, Buscar, Favoritos, Filmes, Séries, Infantil, 4K;
-     * depois o título "AO VIVO" com as categorias de canais; Ajustes por último.
-     */
-    private static List<Section> organizar(List<Section> secoes) {
-        String[] ordem = {TITULO_INICIO, "🔍 Buscar canais", "★ Favoritos", CatalogoRemoto.GRUPO_FILMES,
-                CatalogoRemoto.GRUPO_SERIES, GRUPO_INFANTIL, "✨ 4K e UHD"};
-        List<Section> topo = new ArrayList<>();
-        List<Section> resto = new ArrayList<>(secoes);
-        for (String t : ordem) {
-            for (Section s : secoes) {
-                if (s.titulo.equals(t)) {
-                    topo.add(s);
-                    resto.remove(s);
-                    break;
-                }
-            }
-        }
-        Section ajustes = null;
-        for (Section s : resto) {
-            if (s.esAjustes) ajustes = s;
-        }
-        resto.remove(ajustes);
-        List<Section> fim = new ArrayList<>(topo);
-        if (!resto.isEmpty()) {
-            Section cab = new Section("AO VIVO", new ArrayList<>());
-            cab.esCabecalho = true;
-            fim.add(cab);
-            fim.addAll(resto);
-        }
-        if (ajustes != null) fim.add(ajustes);
-        return fim;
-    }
 
     /**
      * Tudo que é de criança junto: canais infantis ao vivo primeiro, depois desenhos e

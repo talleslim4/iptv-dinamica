@@ -16,6 +16,12 @@ public class Section {
     public boolean esInicio;
     /** Só um título no menu ("AO VIVO"): não recebe foco. */
     public boolean esCabecalho;
+    /** "Ao vivo": abas de categoria e a grade Agora / A seguir. */
+    public boolean esAoVivo;
+    /** As abas do "Ao vivo" (Favoritos, Todos, TV Aberta, Notícias...). */
+    public List<Section> abas;
+    /** Filmes, Séries, Infantil e Minha lista: fileiras (Em alta, gêneros) e A a Z. */
+    public boolean esPrateleira;
 
     public Section(String titulo, List<Channel> canais) {
         this(titulo, canais, false, false);
