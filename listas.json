@@ -1,0 +1,24 @@
+{
+  "_sobre": "Fontes públicas e abertas de canais ao vivo. O agregar_listas.py baixa cada uma, descarta links com login (get.php/username/password/Xtream) e usa só como FONTE EXTRA dos nossos canais — a playlist.m3u nunca é alterada. Lista nova entra como 'quarentena' (coletada, mas sem sair no app) até virar 'ativa'. NUNCA cadastrar Pastebin/Telegram/fóruns: viram logins de servidor pago vazados.",
+  "max_extras_por_canal": 8,
+  "_prioridade": "Confiança mais alta sai primeiro na lista de fontes de cada canal. Os canais FAST (Pluto TV, Samsung TV Plus, Plex) são oficiais e de CDN própria, mais estáveis: o agregar_listas.py os reconhece pelo host do stream (jmp2.uk) ou pelo logo (pluto.tv/samsung/plex) e soma +25 de confiança, então eles lideram. Já vêm dentro do iptv-org, por isso não há lista FAST separada.",
+  "bonus_fast": 25,
+  "fontes": [
+    {
+      "id": "iptv-org-br",
+      "nome": "iptv-org (Brasil)",
+      "tipo": "canais",
+      "url": "https://iptv-org.github.io/iptv/countries/br.m3u",
+      "confianca": 70,
+      "estado": "ativa"
+    },
+    {
+      "id": "iptv-org-por",
+      "nome": "iptv-org (português)",
+      "tipo": "canais",
+      "url": "https://iptv-org.github.io/iptv/languages/por.m3u",
+      "confianca": 60,
+      "estado": "ativa"
+    }
+  ]
+}

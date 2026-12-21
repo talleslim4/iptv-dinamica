@@ -1,0 +1,38 @@
+name: Agregar fontes extras
+# Junta listas públicas (listas.json) e dá fontes extras aos nossos canais, sem tocar na
+# playlist. Publica no ramo "listas", substituído a cada execução:
+# https://raw.githubusercontent.com/talleslim4/iptv-dinamica/listas/extras.txt
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'agregar_listas.py'
+      - 'listas.json'
+      - '.github/workflows/listas.yml'
+  schedule:
+    - cron: '41 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: agregar-listas
+  cancel-in-progress: true
+jobs:
+  agregar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Agregar fontes extras
+        run: python agregar_listas.py saida
+      - name: Publicar no ramo listas
+        run: |
+          cd saida
+          git init -q -b listas
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Fontes extras $(date -u +%F\ %H:%M)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" listas
