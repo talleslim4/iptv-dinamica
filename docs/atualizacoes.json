@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "Canais TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 10,
-      "rotulo": "1.8.1",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.1/canais-tv-1.8.1.apk",
-      "notas": "Visual 8 bit: tela Início com fileiras, seção Infantil, página do filme, troca de canal com ▲ ▼, painel de legendas e áudio, contagem para o próximo episódio. Capa nova na tela inicial."
+      "versao": 11,
+      "rotulo": "1.8.2",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.2/canais-tv-1.8.2.apk",
+      "notas": "Corrige o próximo episódio, que não começava sozinho no fim. Visual 8 bit: tela Início com fileiras, seção Infantil, página do filme, troca de canal com ▲ ▼, painel de legendas e áudio."
     },
     {
       "id": "launcher",

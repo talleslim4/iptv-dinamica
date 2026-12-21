@@ -158,6 +158,56 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private final Handler relogio = new Handler(Looper.getMainLooper());
     private Runnable timeoutImagem;
     private boolean renderizou;
+    /** Última posição e duração vistas tocando (o aparelho pode zerar ao terminar). */
+    private long ultimaPos = -1, ultimaDur = -1;
+    private boolean terminouJa;
+
+    /** Anota posição/duração a cada segundo e percebe o fim quando o vídeo para nos últimos segundos. */
+    private final Runnable vigiaFim = new Runnable() {
+        private long parado;
+
+        @Override
+        public void run() {
+            if (player == null || !ehVod() || terminouJa) return;
+            try {
+                long pos = player.getCurrentPosition(), dur = player.getDuration();
+                if (dur > 0 && pos > 0) {
+                    boolean andou = pos != ultimaPos;
+                    ultimaPos = pos;
+                    ultimaDur = dur;
+                    // Travou a menos de 4 s do fim, sem pausa do usuário: acabou.
+                    if (!andou && !pausadoPeloUsuario && dur - pos < 4000) {
+                        if (++parado >= 3) {
+                            fimDoVideo("parou no fim");
+                            return;
+                        }
+                    } else {
+                        parado = 0;
+                    }
+                }
+            } catch (IllegalStateException ignorada) {
+            }
+            relogio.postDelayed(this, 1000);
+        }
+    };
+
+    /** Estava a menos de 60 s (ou nos últimos 3%) do fim. */
+    private boolean pertoDoFim() {
+        return ultimaDur > 0 && ultimaPos > 0
+                && (ultimaDur - ultimaPos < 60000 || ultimaPos > ultimaDur * 0.97);
+    }
+
+    /** Fim do filme/episódio: devolve "terminou" para a tela da série chamar o próximo. */
+    private void fimDoVideo(String motivo) {
+        if (terminouJa) return;
+        terminouJa = true;
+        android.util.Log.i("CanaisTV", "fim: " + nome + " (" + motivo + ")");
+        relogio.removeCallbacks(vigiaFim);
+        posicoes().edit().remove(nome).remove(nome + "#d").apply();
+        Inicio.lembrar(this, getIntent().getStringExtra(EXTRA_CHAVE), 0, 1, null);
+        setResult(RESULT_OK, new android.content.Intent().putExtra("terminou", true));
+        finish();
+    }
     private boolean pausadoPeloUsuario;
     private boolean emBuffer;
     private long desdeBuffer;
@@ -1011,20 +1061,27 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         });
 
         novo.setOnCompletionListener(mp -> {
-            if (minha != geracao || !renderizou) return;
+            if (minha != geracao || !renderizou || !ehVod()) return;
             try {
-                if (mp.getDuration() > 0 && mp.getCurrentPosition() > mp.getDuration() - 15000) {
-                    // Fim do filme/episódio: não é falha de fonte.
-                    posicoes().edit().remove(nome).apply();
-                    setResult(RESULT_OK, new android.content.Intent().putExtra("terminou", true));
-                    finish();
+                long dur = mp.getDuration(), pos = mp.getCurrentPosition();
+                if (dur > 0 && pos > 0) {
+                    ultimaDur = dur;
+                    ultimaPos = Math.max(ultimaPos, pos);
                 }
             } catch (IllegalStateException ignored) {
             }
+            // Fim do filme/episódio: não é falha de fonte. Alguns aparelhos zeram a
+            // posição ao terminar, por isso vale a última anotada.
+            if (pertoDoFim()) fimDoVideo("completou");
         });
 
         novo.setOnErrorListener((mp, what, extra) -> {
             if (minha != geracao) {
+                return true;
+            }
+            // Várias fontes encerram o episódio com "erro" em vez de fim normal.
+            if (ehVod() && renderizou && pertoDoFim()) {
+                fimDoVideo("erro no fim " + what + "/" + extra);
                 return true;
             }
             falhou("erro " + what + "/" + extra);
@@ -1063,6 +1120,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
      * pode "abrir" e ficar preto para sempre.
      */
     private void confirmarImagem(Fonte fonte, MediaPlayer mp) {
+        relogio.removeCallbacks(vigiaFim);
+        relogio.postDelayed(vigiaFim, 1000);
         if (renderizou) {
             return;
         }
@@ -1358,6 +1417,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     @Override
     protected void onDestroy() {
+        relogio.removeCallbacks(vigiaFim);
         liberar();
         super.onDestroy();
     }
