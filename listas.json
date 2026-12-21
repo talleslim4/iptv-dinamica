@@ -1,0 +1,22 @@
+{
+  "_sobre": "Fontes públicas e abertas de canais ao vivo. O agregar_listas.py baixa cada uma, descarta links com login (get.php/username/password/Xtream) e usa só como FONTE EXTRA dos nossos canais — a playlist.m3u nunca é alterada. Lista nova entra como 'quarentena' (coletada, mas sem sair no app) até virar 'ativa'. NUNCA cadastrar Pastebin/Telegram/fóruns: viram logins de servidor pago vazados.",
+  "max_extras_por_canal": 8,
+  "fontes": [
+    {
+      "id": "iptv-org-br",
+      "nome": "iptv-org (Brasil)",
+      "tipo": "canais",
+      "url": "https://iptv-org.github.io/iptv/countries/br.m3u",
+      "confianca": 70,
+      "estado": "ativa"
+    },
+    {
+      "id": "iptv-org-por",
+      "nome": "iptv-org (português)",
+      "tipo": "canais",
+      "url": "https://iptv-org.github.io/iptv/languages/por.m3u",
+      "confianca": 60,
+      "estado": "ativa"
+    }
+  ]
+}
