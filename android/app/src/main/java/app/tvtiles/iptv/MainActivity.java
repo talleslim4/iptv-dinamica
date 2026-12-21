@@ -527,6 +527,17 @@ public class MainActivity extends Activity {
                 }
             }
 
+            // Fontes extras das listas públicas (reserva + canais Descobertos), sem tocar na lista.
+            try {
+                List<Channel> descobertos = Extras.aplicar(MainActivity.this, juntos);
+                if (!descobertos.isEmpty()) {
+                    juntos.addAll(descobertos);
+                    origem += " + descobertos(" + descobertos.size() + ")";
+                }
+            } catch (Exception e) {
+                android.util.Log.w("CanaisTV", "falha ao aplicar extras: " + e);
+            }
+
             // Anexa filmes (Saimo filmes-*.txt)
             try {
                 List<Channel> filmes = CatalogoRemoto.carregarFilmes(MainActivity.this);
