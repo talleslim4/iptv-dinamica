@@ -175,6 +175,7 @@ public class SerieActivity extends Activity {
     private void carregar() {
         new Thread(() -> {
             Map<String, String> bases = CatalogoRemoto.basesFilmes(this);
+            Qualidade.carregar(this);
             String arquivo = "series-" + letra + "-" + parte + ".txt";
             String texto = CatalogoRemoto.arquivoFilmes(this, arquivo);
             List<Episodio> episodios = texto == null ? new ArrayList<>() : ler(texto, bases);
@@ -218,6 +219,11 @@ public class SerieActivity extends Activity {
             }
         }
         List<Episodio> lista = new ArrayList<>(porChave.values());
+        // Servidor de melhor resolução (medida no 1º episódio) primeiro.
+        for (Episodio e : lista) {
+            Qualidade.ordenar(e.dub, titulo, bases.values());
+            Qualidade.ordenar(e.leg, titulo, bases.values());
+        }
         Collections.sort(lista, (a, b) -> a.temporada != b.temporada
                 ? Integer.compare(a.temporada, b.temporada) : Integer.compare(a.numero, b.numero));
         return lista;
@@ -237,8 +243,11 @@ public class SerieActivity extends Activity {
             l.add(e);
         }
         temporadas.addAll(porTemporada.keySet());
+        List<Fonte> primeiras = new ArrayList<>(episodios.get(0).dub);
+        primeiras.addAll(episodios.get(0).leg);
+        String q = Qualidade.selo(primeiras, titulo);
         info.setText(temporadas.size() + (temporadas.size() == 1 ? " temporada" : " temporadas")
-                + "  ·  " + episodios.size() + " episódios\n◀ ▶ temporadas e episódios  ·  OK assiste");
+                + "  ·  " + episodios.size() + " episódios" + (q.isEmpty() ? "" : "  ·  " + q) + "\n◀ ▶ temporadas e episódios  ·  OK assiste");
         listaTemporadas.setAdapter(new Adaptador(true));
         // Abre onde parou: última temporada/episódio escolhidos nesta série.
         int ti = 0, ei = 0;

@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - 'gerar_filmes.py'
+      - 'medir_qualidade.py'
       - '.github/workflows/filmes.yml'
       - 'docs/fontes.json'
   schedule:
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,6 +28,14 @@ jobs:
           python-version: '3.12'
       - name: Gerar catálogo
         run: python gerar_filmes.py saida
+      # Resolução real de cada fonte (FHD/HD): ordena os links e grava o selo.
+      # Se falhar, o catálogo sai igual, só sem a qualidade.
+      - name: Medir a qualidade das fontes
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          python medir_qualidade.py saida
       - name: Publicar no ramo filmes
         run: |
           cd saida
