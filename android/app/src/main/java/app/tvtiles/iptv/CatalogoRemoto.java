@@ -232,6 +232,7 @@ public final class CatalogoRemoto {
         Map<String, Integer> popularidade = lerPopularidade(detalhes);
         Map<String, Integer> emAlta = lerEmAlta(textoComCache(contexto, "destaques"));
         Map<String, String> bases = CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
+        Qualidade.carregar(contexto);
         // Tela de 720p não precisa do pôster de 342 px: o de 185 px baixa 3x mais rápido.
         if (baseCapa != null && alturaInterface() <= 720) {
             baseCapa = baseCapa.replace("/w342", "/w185");
@@ -251,7 +252,10 @@ public final class CatalogoRemoto {
                 String caminho = capas.get(titulo);
                 if (caminho == null) caminho = capas.get(f.titulo);
                 String capa = (caminho == null || baseCapa == null) ? null : baseCapa + caminho;
-                Channel filme = new Channel(titulo, capa, GRUPO_FILMES, f.fontes);
+                // Melhor resolução medida primeiro (Qualidade): o player tenta nessa ordem.
+                List<Fonte> fontes = new ArrayList<>(f.fontes);
+                Qualidade.ordenar(fontes, null, bases.values());
+                Channel filme = new Channel(titulo, capa, GRUPO_FILMES, fontes);
                 Integer alta = emAlta.get(titulo);
                 Integer pop = popularidade.get(titulo);
                 // "Em alta" primeiro, na ordem do site; depois os mais populares; sem capa por último.
@@ -325,6 +329,20 @@ public final class CatalogoRemoto {
             "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/";
     /** Fonte "falsa" de uma série: serie:LETRA|PARTE|TÍTULO — abre a tela da série. */
     public static final String PREFIXO_SERIE = "serie:";
+
+    /** Arquivo do ramo "filmes" do GitHub com cópia local de 6 h (e a antiga se a rede falhar). */
+    static String textoGithub(File cache, String nome) {
+        if (fresco(cache)) {
+            String texto = ler(cache);
+            if (texto != null && texto.length() > 10) return texto;
+        }
+        String baixado = baixar(URL_FILMES_GITHUB + nome);
+        if (baixado != null && baixado.length() > 10) {
+            gravar(cache, baixado);
+            return baixado;
+        }
+        return cache.exists() ? ler(cache) : null;
+    }
 
     /** Todas as séries (series.txt: título, capa, letra, parte, ano), populares primeiro. */
     public static List<Channel> carregarSeries(Context contexto) {

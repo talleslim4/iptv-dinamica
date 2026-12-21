@@ -163,6 +163,10 @@ public class FilmeActivity extends Activity {
             linha.addView(selo(f[2], corIdade(f[2]), f[2].equals("L") ? Tema.MARINHO : Tema.TEXTO));
         }
         if (tem4k()) linha.addView(selo("4K", Tema.CIANO, Tema.MARINHO));
+        else {
+            String q = Qualidade.selo(canal.fontes, null);
+            if (!q.isEmpty()) linha.addView(selo(q, Tema.ELETRICO, Tema.TEXTO));
+        }
         if (f != null && !f[1].isEmpty()) {
             try {
                 double nota = Double.parseDouble(f[1].replace(',', '.'));
@@ -240,6 +244,8 @@ public class FilmeActivity extends Activity {
         if (lista.isEmpty()) return;
         String rotulo = (qual.equals(versao) ? "● " : "○ ") + nome + "  ·  "
                 + lista.size() + (lista.size() == 1 ? " fonte" : " fontes");
+        String q = Qualidade.selo(lista, null);
+        if (!q.isEmpty()) rotulo += "  ·  " + q;
         TextView b = botao(rotulo, false, v -> {
             versao = qual;
             getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", qual).apply();
