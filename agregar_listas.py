@@ -47,6 +47,14 @@ PROIBIDO = re.compile(
 ATTR = re.compile(r'([A-Za-z-]+)="([^"]*)"')
 NOME_FINAL = re.compile(r",([^,]*)$")
 
+# Canais FAST (oficiais, CDN própria, mais estáveis): host do stream ou marca no logo.
+# jmp2.uk é o redirecionador oficial do Pluto/Samsung/Plex usado pelo iptv-org.
+FAST = re.compile(r"jmp2\.uk|pluto\.tv|plutotv|samsungtvplus|samsung-|plex\.tv|/plex/", re.IGNORECASE)
+
+
+def eh_fast(url: str, logo: str) -> bool:
+    return bool(FAST.search(url) or FAST.search(logo or ""))
+
 
 def baixar(url: str) -> str:
     pedido = urllib.request.Request(url, headers={"User-Agent": "iptv-dinamica/1.0"})
@@ -109,6 +117,7 @@ def main() -> int:
 
     cfg = json.load(open(CADASTRO, encoding="utf-8"))
     teto = int(cfg.get("max_extras_por_canal", 8))
+    bonus_fast = int(cfg.get("bonus_fast", 25))
     nossos = carregar_nossos()
     print(f"nossos canais: {len(nossos)} chaves")
 
@@ -126,9 +135,9 @@ def main() -> int:
         texto = baixar(fonte["url"])
         if not texto:
             continue
-        conf = int(fonte.get("confianca", 50))
+        conf_base = int(fonte.get("confianca", 50))
         fid = fonte["id"]
-        achados = casados = descobriu = pulados = 0
+        achados = casados = descobriu = pulados = fast = 0
         for nome, logo, url in ler_m3u(texto):
             if not link_ok(url):
                 pulados += 1
@@ -137,6 +146,11 @@ def main() -> int:
                 continue
             vistos_global.add(url)
             achados += 1
+            # FAST (Pluto/Samsung/Plex) lidera: ganha bônus de confiança.
+            conf = conf_base
+            if eh_fast(url, logo):
+                conf = min(100, conf_base + bonus_fast)
+                fast += 1
             ks = chaves_do(nome)
             alvo = next((k for k in ks if k in nossos), None)
             if alvo is not None:
@@ -151,7 +165,7 @@ def main() -> int:
                 d["urls"][url] = (fid, conf)
                 descobriu += 1
         print(f"  {fid}: {achados} links, {casados} casados, {descobriu} descobertos, "
-              f"{pulados} com login descartados")
+              f"{fast} FAST, {pulados} com login descartados")
 
     linhas = [f"# gerado-em {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}  "
               f"nossos {len(extras)}  descobertos {len(descobertos)}"]
