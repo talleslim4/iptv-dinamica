@@ -330,6 +330,14 @@ public final class CatalogoRemoto {
     /** Fonte "falsa" de uma série: serie:LETRA|PARTE|TÍTULO — abre a tela da série. */
     public static final String PREFIXO_SERIE = "serie:";
 
+    static String lerArquivo(File arquivo) {
+        return ler(arquivo);
+    }
+
+    static void gravarArquivo(File arquivo, String texto) {
+        gravar(arquivo, texto);
+    }
+
     /** Arquivo do ramo "filmes" do GitHub com cópia local de 6 h (e a antiga se a rede falhar). */
     static String textoGithub(File cache, String nome) {
         if (fresco(cache)) {

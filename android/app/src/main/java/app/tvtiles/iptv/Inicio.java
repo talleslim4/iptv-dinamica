@@ -73,11 +73,16 @@ final class Inicio {
             if (n == 0) coluna.removeViewAt(coluna.getChildCount() - 1);
         }
 
+        // Ao vivo agora: os canais da Minha lista (filmes e séries dela ficam de fora).
         Section favoritos = achar(secoes, "★");
-        if (favoritos != null && !favoritos.canais.isEmpty()) {
-            LinearLayout fila = fileira(ctx, coluna, "Ao vivo agora");
-            for (int i = 0; i < favoritos.canais.size() && i < POR_FILEIRA; i++) {
-                fila.addView(canal(ctx, favoritos.canais.get(i), abrir));
+        if (favoritos != null) {
+            List<Channel> vivos = new ArrayList<>();
+            for (Channel c : favoritos.canais) {
+                if (!CatalogoRemoto.GRUPO_FILMES.equals(c.group) && !CatalogoRemoto.GRUPO_SERIES.equals(c.group)) vivos.add(c);
+            }
+            if (!vivos.isEmpty()) {
+                LinearLayout fila = fileira(ctx, coluna, "Ao vivo agora");
+                for (int i = 0; i < vivos.size() && i < POR_FILEIRA; i++) fila.addView(canal(ctx, vivos.get(i), abrir));
             }
         }
         fileiraDe(ctx, coluna, achar(secoes, CatalogoRemoto.GRUPO_FILMES), "Filmes em alta", abrir);
@@ -103,7 +108,7 @@ final class Inicio {
     }
 
     /** Título da fileira e a faixa que rola para o lado. */
-    private static LinearLayout fileira(Context ctx, LinearLayout coluna, String titulo) {
+    static LinearLayout fileira(Context ctx, LinearLayout coluna, String titulo) {
         LinearLayout bloco = new LinearLayout(ctx);
         bloco.setOrientation(LinearLayout.VERTICAL);
         TextView t = new TextView(ctx);
@@ -125,7 +130,7 @@ final class Inicio {
     }
 
     /** Borda ciano só no foco; canto reto (8 bit). */
-    private static StateListDrawable moldura(Context ctx) {
+    static StateListDrawable moldura(Context ctx) {
         StateListDrawable s = new StateListDrawable();
         GradientDrawable foco = new GradientDrawable();
         foco.setColor(0x3365D7FB);
@@ -148,7 +153,7 @@ final class Inicio {
     }
 
     /** Pôster 2:3 de filme ou série; com barra coral quando tem onde continuar. */
-    private static View poster(Context ctx, Channel c, String sub, float progresso, Abrir abrir) {
+    static View poster(Context ctx, Channel c, String sub, float progresso, Abrir abrir) {
         LinearLayout cartao = cartao(ctx, c, abrir);
         int largura = Tela.dp(ctx, 104);
         FrameLayout quadro = new FrameLayout(ctx);
@@ -197,7 +202,7 @@ final class Inicio {
     }
 
     /** Canal ao vivo: bloco 16:9 com o logo e o nome. */
-    private static View canal(Context ctx, Channel c, Abrir abrir) {
+    static View canal(Context ctx, Channel c, Abrir abrir) {
         LinearLayout cartao = cartao(ctx, c, abrir);
         int largura = Tela.dp(ctx, 132);
         FrameLayout quadro = new FrameLayout(ctx);

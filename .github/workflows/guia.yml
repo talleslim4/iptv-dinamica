@@ -1,0 +1,37 @@
+name: Gerar guia de programação
+# Resumo das próximas 10 h dos guias públicos (XMLTV) para a grade "Agora / A seguir".
+# Publica no ramo "guia", substituído a cada execução:
+# https://raw.githubusercontent.com/talleslim4/iptv-dinamica/guia/guia.txt
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'gerar_guia.py'
+      - '.github/workflows/guia.yml'
+  schedule:
+    - cron: '23 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: gerar-guia
+  cancel-in-progress: true
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar guia
+        run: python gerar_guia.py saida
+      - name: Publicar no ramo guia
+        run: |
+          cd saida
+          git init -q -b guia
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Guia de programação $(date -u +%F\ %H:%M)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" guia

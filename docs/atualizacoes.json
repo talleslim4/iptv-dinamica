@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "Canais TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 12,
-      "rotulo": "1.8.3",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.3/canais-tv-1.8.3.apk",
-      "notas": "Filmes e séries começam pela fonte de melhor qualidade e mostram o selo FHD ou HD. Próximo episódio começa sozinho no fim. Visual 8 bit, seção Infantil, troca de canal com ▲ ▼."
+      "versao": 13,
+      "rotulo": "1.8.4",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.4/canais-tv-1.8.4.apk",
+      "notas": "Menu enxuto. Ao vivo virou grade com abas por categoria e programação Agora / A seguir. Filmes e séries em fileiras (Em alta, Lançamentos, gêneros) e lista de A a Z."
     },
     {
       "id": "launcher",

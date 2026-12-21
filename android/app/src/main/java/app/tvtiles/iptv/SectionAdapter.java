@@ -101,8 +101,9 @@ public class SectionAdapter extends BaseAdapter {
         texto.setTextColor(ativo ? Tema.MARINHO : 0xFFDCE8FF);
         String nome = limpo(secao.titulo);
         boolean menu = secao.esInicio || secao.esBusca || secao.esAjustes || secao.esGrade
+                || secao.esAoVivo || secao.esPrateleira
                 || secao.titulo.startsWith("★") || secao.titulo.startsWith("✨");
-        if (secao.titulo.startsWith("★")) nome = "Favoritos";
+        if (secao.titulo.startsWith("★")) nome = secao.esPrateleira ? "Minha lista" : "Favoritos";
         if (secao.esBusca) nome = "Buscar";
         String conta = menu || secao.canais.isEmpty() ? "" : "  " + secao.canais.size();
         texto.setText((ativo ? "▶ " : "   ") + nome + conta);
