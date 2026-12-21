@@ -42,19 +42,14 @@
             android:taskAffinity="app.tvtiles.iptv.kids"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
-        <!-- Atalho "Filmes e Séries" na tela inicial da TV (Google TV / Android TV). -->
+        <!-- "Filmes e Séries": sem atalho próprio na tela inicial (só o Canais TV aparece).
+             Fica exportada porque o cartão do launcher da TV box abre esta tela. -->
         <activity
             android:name=".FilmesActivity"
             android:exported="true"
-            android:banner="@drawable/banner_filmes"
             android:label="Filmes e Séries"
             android:taskAffinity="app.tvtiles.iptv.filmes"
-            android:theme="@android:style/Theme.Black.NoTitleBar">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-            </intent-filter>
-        </activity>
+            android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
             android:name=".LoginActivity"
