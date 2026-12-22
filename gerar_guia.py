@@ -22,9 +22,12 @@ import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 
+# epgshare01 primeiro: tem offset correto (-0300) e grade que bate com os canais.
+# epg.pw fica como reserva (rotula tudo como +0000, por isso sai 3h deslocado;
+# só entra para canais que a epgshare01 não traz).
 GUIAS = [
-    "https://epg.pw/xmltv/epg_BR.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
+    "https://epg.pw/xmltv/epg_BR.xml",
 ]
 ANTES = 30 * 60          # mantém o programa que começou até meia hora atrás
 DEPOIS = 10 * 3600       # e as próximas 10 horas
@@ -79,9 +82,13 @@ def baixar(url: str) -> bytes:
     return b""
 
 
-def horario(texto: str) -> int:
-    """'20261221140000 -0300' -> segundos UTC."""
+def horario(texto: str, offset_forcado: int | None = None) -> int:
+    """'20261221140000 -0300' -> segundos UTC. offset_forcado (segundos a leste
+    de UTC, ex.: -10800 p/ Brasília) ignora o fuso do XML — usado no epg.pw, que
+    rotula tudo como +0000 mesmo sendo horário de Brasília."""
     seg = calendar.timegm(time.strptime(texto[:14], "%Y%m%d%H%M%S"))
+    if offset_forcado is not None:
+        return seg - offset_forcado
     if len(texto) >= 20:
         sinal = -1 if texto[15] == "-" else 1
         seg -= sinal * (int(texto[16:18]) * 3600 + int(texto[18:20]) * 60)
@@ -98,6 +105,7 @@ def main() -> int:
         if not dados:
             continue
         raiz = ET.fromstring(dados)
+        offset = -10800 if "epg.pw" in url else None  # epg.pw: forçar Brasília
         # id do canal no XML -> chaves dos nomes dele (o 1º guia tem preferência)
         novas: dict[str, set[str]] = {}
         for canal in raiz.iter("channel"):
@@ -111,7 +119,7 @@ def main() -> int:
             if ident not in novas:
                 continue
             try:
-                ini, fim = horario(p.get("start", "")), horario(p.get("stop", ""))
+                ini, fim = horario(p.get("start", ""), offset), horario(p.get("stop", ""), offset)
             except ValueError:
                 continue
             if fim < agora - ANTES or ini > agora + DEPOIS:
