@@ -28,6 +28,8 @@ from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parent
 SAIDA = ROOT / "catalogo.txt"
+LOGOS = ROOT / "docs" / "logos.txt"
+LOGO_BRANCO_MIN = 75.0  # score p/ trocar um logo colorido existente por um branco
 UA = "Mozilla/5.0 (Linux; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36"
 TIMEOUT = 3.0
 TIMEOUT_2A = 8.0
@@ -257,8 +259,44 @@ def ler_catalogo_anterior():
     return canais
 
 
+def carregar_logos():
+    """docs/logos.txt (chave -> url, score) gerado por construir_logos.py.
+    Prefere branco: preenche logos vazios e, nos coloridos, só troca se houver
+    um claramente branco (score alto). Nunca deixa canal sem logo."""
+    idx = {}
+    if not LOGOS.exists():
+        return idx
+    for linha in LOGOS.read_text(encoding="utf-8").splitlines():
+        if linha.startswith("#") or not linha.strip():
+            continue
+        p = linha.split("\t")
+        if len(p) >= 3:
+            try:
+                idx[p[0]] = (p[1], float(p[2]))
+            except ValueError:
+                pass
+    return idx
+
+
+def melhor_logo(nome, atual, idx):
+    """Escolhe o logo do canal: atual se já for bom, ou o do índice (branco)."""
+    from gerar_guia import candidatas
+    achado = None
+    for k in candidatas(nome):
+        if k in idx:
+            achado = idx[k]
+            break
+    if not achado:
+        return atual or ""
+    url, score = achado
+    if not atual:
+        return url                      # vazio: preenche com o melhor disponível
+    return url if score >= LOGO_BRANCO_MIN else atual  # colorido: só troca por branco nítido
+
+
 def main():
     sem_rede = "--sem-rede" in sys.argv
+    logos_idx = carregar_logos()
     print("Lendo listas...")
     itens = baixar_tudo(sem_rede)
     if not itens:
@@ -351,18 +389,18 @@ def main():
         if not vivas_do_canal:
             continue
         canais_ok += 1
+        logo = melhor_logo(reg["nome"], reg["logo"] or "", logos_idx)
         linhas.append(f"canal: {reg['nome']}")
         if reg["categoria"]:
             linhas.append(f"categoria: {reg['categoria']}")
-        if reg["logo"]:
-            linhas.append(f"logo: {reg['logo']}")
+        if logo:
+            linhas.append(f"logo: {logo}")
         for u in vivas_do_canal:
             linhas.append(f"fonte: {u}")
         linhas.append("")
         # M3U publicado no GitHub Pages: mesma lista que o app usa,
         # com a fonte de melhor prioridade de cada canal.
         cat = reg["categoria"] or ""
-        logo = reg["logo"] or ""
         m3u.append(f'#EXTINF:-1 tvg-name="{reg["nome"]}" tvg-logo="{logo}" '
                    f'group-title="{cat}",{reg["nome"]}')
         m3u.append(vivas_do_canal[0])
