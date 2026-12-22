@@ -49,7 +49,7 @@
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
+    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -103,10 +103,10 @@
     "last_good": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
   "37:ESPN": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598914.ts"
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598916.ts"
   },
   "38:ESPN 4": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts"
   },
   "39:FIFA+": {},
   "40:Red Bull TV": {
@@ -118,7 +118,9 @@
   },
   "43:Nickelodeon Clássico": {},
   "44:Nickelodeon Teen": {},
-  "45:Cartoon Network": {},
+  "45:Cartoon Network": {
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8699.ts"
+  },
   "46:Pluto TV Junior": {},
   "47:Pluto TV Kids": {},
   "48:Kids Club": {},
@@ -136,7 +138,7 @@
   "60:Novelas BR": {},
   "61:Pluto TV Séries Drama": {},
   "62:TNT Novelas": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275103.ts"
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts"
   },
   "63:Sony Channel": {
     "last_good": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8"
@@ -171,7 +173,7 @@
     "last_good": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
   "75:TV Câmara": {
-    "last_good": "http://186.219.52.187/tv_camara/index.m3u8"
+    "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
   },
   "76:TV Senado": {
     "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"

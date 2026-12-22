@@ -33,7 +33,7 @@ http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" group-title="Abertos e generalistas",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" group-title="Abertos e generalistas",Rede Brasil
-https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeMeioNorte.br" group-title="Abertos e generalistas",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="RedeCNT.br" group-title="Abertos e generalistas",Rede CNT RJ
@@ -70,9 +70,9 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" group-title="Esportes",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.br" group-title="Esportes",ESPN
-http://governosptx.org:80/3llohwk4g9/kwf099q30o/598914.ts
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/598916.ts
 #EXTINF:-1 tvg-id="ESPN4.br" group-title="Esportes",ESPN 4
-http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.ts
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts
 #EXTINF:-1 tvg-id="FIFAPlus.br" group-title="Esportes",FIFA+
 #EXTINF:-1 tvg-id="RedBullTV.br" group-title="Esportes",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
@@ -82,6 +82,7 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassico.br" group-title="Infantil",Nickelodeon Clássico
 #EXTINF:-1 tvg-id="NickelodeonTeen.br" group-title="Infantil",Nickelodeon Teen
 #EXTINF:-1 tvg-id="CartoonNetwork.br" group-title="Infantil",Cartoon Network
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8699.ts
 #EXTINF:-1 tvg-id="PlutoTVJunior.br" group-title="Infantil",Pluto TV Junior
 #EXTINF:-1 tvg-id="PlutoTVKids.br" group-title="Infantil",Pluto TV Kids
 #EXTINF:-1 tvg-id="KidsClub.br" group-title="Infantil",Kids Club
@@ -99,7 +100,7 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="NovelasBR.br" group-title="Filmes e séries",Novelas BR
 #EXTINF:-1 tvg-id="PlutoTVSeriesDrama.br" group-title="Filmes e séries",Pluto TV Séries Drama
 #EXTINF:-1 tvg-id="TNTNovelas.br" group-title="Filmes e séries",TNT Novelas
-http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275103.ts
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts
 #EXTINF:-1 tvg-id="SonyChannel.br" group-title="Filmes e séries",Sony Channel
 https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br" group-title="Filmes e séries",Sony Movies
@@ -123,7 +124,7 @@ https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYn
 #EXTINF:-1 tvg-id="AmazonSat.br" group-title="Cultura e documentários",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" group-title="Cultura e documentários",TV Câmara
-http://186.219.52.187/tv_camara/index.m3u8
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" group-title="Cultura e documentários",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" group-title="Cultura e documentários",TV Justiça
