@@ -71,7 +71,7 @@ public class LoginActivity extends Activity {
         titulo.setText("Canais TV");
         titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 40);
         titulo.setTextColor(TEXTO);
-        titulo.setTypeface(Typeface.DEFAULT_BOLD);
+        titulo.setTypeface(Tema.forte(this));
         corpo.addView(titulo);
 
         TextView subtitulo = new TextView(this);

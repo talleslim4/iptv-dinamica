@@ -84,7 +84,7 @@ public class SectionAdapter extends BaseAdapter {
             texto.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
             texto.setSingleLine(true);
             texto.setEllipsize(android.text.TextUtils.TruncateAt.END);
-            texto.setTypeface(Tema.pixel(contexto));
+            texto.setTypeface(Tema.forte(contexto));
         }
         if (secao.esCabecalho) {
             texto.setPadding(Tela.dp(contexto, 22), Tela.dp(contexto, 22), Tela.dp(contexto, 12), Tela.dp(contexto, 6));

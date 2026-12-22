@@ -152,7 +152,7 @@ final class Guia {
                 .replaceAll("\\p{Mn}", "");
         s = REGIAO.matcher(s.trim()).replaceFirst("");
         s = PARENTESES.matcher(s).replaceAll(" ");
-        s = s.replace("+", " plus ").replace("&", " e ");
+        s = s.replace("+", " plus ").replace("&", " e ").replace(" and ", " e ");
         List<String> r = new ArrayList<>();
         Matcher m = PALAVRA.matcher(s);
         while (m.find()) {
@@ -162,18 +162,26 @@ final class Guia {
         return r;
     }
 
+    private static final Set<String> PREFIXOS = new HashSet<>(Arrays.asList("rede", "canal", "the"));
+
     static List<String> candidatas(String nome) {
         List<String> p = partes(nome);
         while (p.size() > 1 && PRACAS.contains(p.get(p.size() - 1))) p.remove(p.size() - 1);
-        List<String> c = new ArrayList<>();
-        String tudo = android.text.TextUtils.join("", p);
-        c.add(tudo);
-        if (p.size() > 1 && (p.get(0).equals("rede") || p.get(0).equals("canal"))) {
-            c.add(android.text.TextUtils.join("", p.subList(1, p.size())));
+        List<String> base = new ArrayList<>();
+        base.add(android.text.TextUtils.join("", p));
+        if (p.size() > 1 && PREFIXOS.contains(p.get(0))) {
+            base.add(android.text.TextUtils.join("", p.subList(1, p.size())));
         }
-        if (tudo.endsWith("tv") && tudo.length() > 4) c.add(tudo.substring(0, tudo.length() - 2));
         List<String> r = new ArrayList<>();
-        for (String k : c) if (!k.isEmpty()) r.add(k);
+        for (String t : base) {
+            adicionar(r, t);
+            if (t.endsWith("tv") && t.length() > 4) adicionar(r, t.substring(0, t.length() - 2));
+            if (t.endsWith("channel") && t.length() > 9) adicionar(r, t.substring(0, t.length() - 7));
+        }
         return r;
+    }
+
+    private static void adicionar(List<String> r, String k) {
+        if (!k.isEmpty() && !r.contains(k)) r.add(k);
     }
 }

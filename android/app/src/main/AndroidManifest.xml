@@ -6,6 +6,11 @@
     <!-- Central de atualizações: instala os APKs novos dos apps da casa. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
+    <!-- Contrato "Continuar assistindo" lido só pelos apps da casa (mesma assinatura). -->
+    <permission
+        android:name="app.tvtiles.iptv.LER_CONTINUAR"
+        android:protectionLevel="signature" />
+
     <uses-feature
         android:name="android.software.leanback"
         android:required="false" />
@@ -18,7 +23,7 @@
         android:allowBackup="false"
         android:banner="@drawable/banner"
         android:icon="@mipmap/ic_launcher"
-        android:label="Canais TV"
+        android:label="MINHA TV"
         android:usesCleartextTraffic="true">
 
         <activity
@@ -90,6 +95,14 @@
             android:authorities="app.tvtiles.iptv.apks"
             android:exported="false"
             android:grantUriPermissions="true" />
+
+        <!-- "Continuar assistindo" para o launcher da casa (só-leitura, assinatura). -->
+        <provider
+            android:name=".ContinuarProvider"
+            android:authorities="app.tvtiles.iptv.continuar"
+            android:exported="true"
+            android:readPermission="app.tvtiles.iptv.LER_CONTINUAR"
+            android:writePermission="app.tvtiles.iptv.LER_CONTINUAR" />
 
         <activity
             android:name=".PlayerActivity"

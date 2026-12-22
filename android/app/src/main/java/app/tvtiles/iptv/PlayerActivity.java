@@ -49,6 +49,10 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     /** Nome do filme/série na lista, para a fileira "Continuar assistindo" do Início. */
     public static final String EXTRA_CHAVE = "chave";
     public static final String EXTRA_ROTULO = "rotulo";
+    /** Capa (pôster) do filme/série, para a arte do card "Continuar assistindo" no launcher. */
+    public static final String EXTRA_CAPA = "capa";
+    /** true = filme/episódio (VOD, pode acabar); ausente/false = canal ao vivo (nunca "acaba"). */
+    public static final String EXTRA_VOD = "vod";
 
     /** Canais vizinhos para ▲ ▼ no ao vivo (a lista de onde o canal foi aberto). */
     static List<Channel> zapLista;
@@ -68,10 +72,18 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         }
         android.content.Intent abrir = new android.content.Intent(ctx, PlayerActivity.class);
         abrir.putExtra(EXTRA_NOME, canal.name);
+        abrir.putExtra(EXTRA_CAPA, canal.logo);
         abrir.putExtra(EXTRA_URLS, urls);
         abrir.putExtra(EXTRA_REFERERS, referers);
         abrir.putExtra(EXTRA_AGENTES, agentes);
         abrir.putExtra(EXTRA_QUALIDADES, qualidades);
+        // Só filme/série "acaba" e pode voltar sozinho pra lista. Canal ao vivo (qualquer
+        // grupo que não seja Filmes/Séries) nunca termina, mesmo que o stream reporte
+        // duração finita (janela de DVR) — sem isso, um engasgo na borda ao vivo caía no
+        // "fim do vídeo" e fechava o player de volta pra home.
+        boolean vod = CatalogoRemoto.GRUPO_FILMES.equals(canal.group)
+                || CatalogoRemoto.GRUPO_SERIES.equals(canal.group);
+        abrir.putExtra(EXTRA_VOD, vod);
         return abrir;
     }
 
@@ -100,7 +112,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private void mostrarFaixaCanal(FrameLayout raiz) {
         if (!podeZapear()) return;
         TextView faixa = new TextView(this);
-        faixa.setTypeface(Tema.pixel(this));
+        faixa.setTypeface(Tema.forte(this));
         faixa.setTextColor(Tema.TEXTO);
         faixa.setLineSpacing(0, 1.15f);
         String txt = "<font color='#A9C4F5'>▲ " + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos - 1))
@@ -204,7 +216,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         android.util.Log.i("CanaisTV", "fim: " + nome + " (" + motivo + ")");
         relogio.removeCallbacks(vigiaFim);
         posicoes().edit().remove(nome).remove(nome + "#d").apply();
-        Inicio.lembrar(this, getIntent().getStringExtra(EXTRA_CHAVE), 0, 1, null);
+        Inicio.lembrar(this, getIntent().getStringExtra(EXTRA_CHAVE), 0, 1, null, null);
         setResult(RESULT_OK, new android.content.Intent().putExtra("terminou", true));
         finish();
     }
@@ -338,7 +350,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         barraTitulo = new TextView(this);
         barraTitulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
         barraTitulo.setTextColor(0xFFFFFFFF);
-        barraTitulo.setTypeface(Tema.pixel(this));
+        barraTitulo.setTypeface(Tema.forte(this));
         barraTitulo.setSingleLine(true);
         barraTitulo.setEllipsize(android.text.TextUtils.TruncateAt.END);
         coluna.addView(barraTitulo);
@@ -362,7 +374,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         barraTempo = new TextView(this);
         barraTempo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         barraTempo.setTextColor(0xFFFFFFFF);
-        barraTempo.setTypeface(Tema.pixel(this));
+        barraTempo.setTypeface(Tema.forte(this));
         linha.addView(barraTempo, new android.widget.LinearLayout.LayoutParams(
                 0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         barraDica = new TextView(this);
@@ -397,6 +409,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     /** Filme ou episódio (tem duração); canal ao vivo não tem. */
     private boolean ehVod() {
+        if (!getIntent().getBooleanExtra(EXTRA_VOD, false)) return false;
         try {
             return player != null && !preparando && player.getDuration() > 0;
         } catch (IllegalStateException e) {
@@ -518,7 +531,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         v.setText(t);
         v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         v.setTextColor(Tema.TEXTO_2);
-        v.setTypeface(Tema.pixel(this));
+        v.setTypeface(Tema.forte(this));
         v.setPadding(0, Tela.dp(this, 14), 0, Tela.dp(this, 8));
         return v;
     }
@@ -527,7 +540,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         TextView v = new TextView(this);
         v.setText((marcada ? "✓ " : "   ") + texto);
         v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
-        v.setTypeface(Tema.pixel(this));
+        v.setTypeface(Tema.forte(this));
         v.setTextColor(marcada ? Tema.CIANO : Tema.TEXTO);
         v.setFocusable(true);
         v.setClickable(true);
@@ -735,7 +748,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             String chave = getIntent().getStringExtra(EXTRA_CHAVE);
             String rotulo = getIntent().getStringExtra(EXTRA_ROTULO);
             if (rotulo == null) rotulo = "Parou em " + tempo(pos);
-            Inicio.lembrar(this, chave, pos, total, rotulo);
+            Inicio.lembrar(this, chave, pos, total, rotulo, getIntent().getStringExtra(EXTRA_CAPA));
         } catch (IllegalStateException ignored) {
         }
     }

@@ -53,9 +53,12 @@ public final class LogoLoader {
         }
     };
 
-    /** Logo que falhou de vez (HTTP 4xx, imagem inválida) ou 3 vezes por rede. */
+    /** Logo que falhou DE VEZ (HTTP 4xx, arquivo inválido): não se tenta mais nesta sessão. */
     private final Set<String> quebrados = Collections.synchronizedSet(new HashSet<String>());
-    private final java.util.Map<String, Integer> falhas = new java.util.concurrent.ConcurrentHashMap<>();
+    /** Falha de REDE (timeout/queda de Wi-Fi): adia a logo por um tempo e tenta de novo
+     *  depois, em vez de bani-la pela sessão toda — antes a capa sumia até reiniciar o app. */
+    private final java.util.Map<String, Long> adiados = new java.util.concurrent.ConcurrentHashMap<>();
+    private static final long ESPERA_REDE_MS = 12000;
     /** Downloads em andamento: a mesma logo não é baixada duas vezes ao mesmo tempo. */
     private final Set<String> baixando = Collections.synchronizedSet(new HashSet<String>());
     private final ExecutorService pool = Executors.newFixedThreadPool(4);
@@ -66,7 +69,7 @@ public final class LogoLoader {
     }
 
     public void carregar(final String url, final ImageView alvo) {
-        if (url == null || url.isEmpty() || quebrados.contains(url)) {
+        if (url == null || url.isEmpty() || quebrados.contains(url) || adiado(url)) {
             alvo.setTag(null);
             alvo.setImageDrawable(null);
             return;
@@ -105,7 +108,7 @@ public final class LogoLoader {
                         try { Thread.sleep(100); } catch (InterruptedException e) { return; }
                     }
                     pronto = cache.get(url);
-                    if (pronto == null) return;
+                    if (pronto == null) { liberar(alvo, url); return; }
                 } else {
                     try {
                         pronto = baixar(url);
@@ -113,9 +116,10 @@ public final class LogoLoader {
                         baixando.remove(url);
                     }
                     if (pronto == null) {
+                        liberar(alvo, url);
                         return;
                     }
-                    falhas.remove(url);
+                    adiados.remove(url);
                 }
             }
             cache.put(url, pronto);
@@ -125,6 +129,24 @@ public final class LogoLoader {
                     alvo.setImageBitmap(mostrar);
                 }
             });
+        });
+    }
+
+    /** Está adiada por falha de rede recente? Libera sozinha quando o tempo passa. */
+    private boolean adiado(String url) {
+        Long ate = adiados.get(url);
+        if (ate == null) return false;
+        if (System.currentTimeMillis() >= ate) {
+            adiados.remove(url);
+            return false;
+        }
+        return true;
+    }
+
+    /** Falhou agora: solta a tag para a mesma ImageView poder tentar de novo depois. */
+    private void liberar(final ImageView alvo, final String url) {
+        principal.post(() -> {
+            if (url.equals(alvo.getTag())) alvo.setTag(null);
         });
     }
 
@@ -149,11 +171,8 @@ public final class LogoLoader {
         try {
             dados = ler(url);
         } catch (Throwable e) {
-            // Timeout/queda de Wi-Fi: tenta de novo na próxima vez que a linha aparecer.
-            Integer n = falhas.get(url);
-            n = n == null ? 1 : n + 1;
-            falhas.put(url, n);
-            if (n >= 3) quebrados.add(url);
+            // Timeout/queda de Wi-Fi: adia e tenta de novo depois (não bane pela sessão toda).
+            adiados.put(url, System.currentTimeMillis() + ESPERA_REDE_MS);
             return null;
         }
         if (dados == null) {

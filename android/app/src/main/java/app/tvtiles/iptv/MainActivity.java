@@ -134,6 +134,7 @@ public class MainActivity extends Activity {
 
         procurarAtualizacao();
         Sections.mostrar4k = Atualizacoes.tela4k(this);
+        canalPendente = getIntent().getStringExtra(EXTRA_ABRIR_CANAL);
 
         FrameLayout raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Color.parseColor("#010D3C"));
@@ -157,15 +158,13 @@ public class MainActivity extends Activity {
         marca.setOrientation(LinearLayout.HORIZONTAL);
         marca.setGravity(Gravity.CENTER_VERTICAL);
         marca.setPadding(Tela.dp(this, 20), Tela.dp(this, 22), Tela.dp(this, 12), 0);
-        android.widget.ImageView icone = new android.widget.ImageView(this);
-        icone.setImageResource(R.drawable.icone_tv);
-        marca.addView(icone, new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44)));
         TextView nomeApp = new TextView(this);
-        nomeApp.setText(android.text.Html.fromHtml("Canais<font color='#017BFC'>TV</font>"));
+        nomeApp.setText(android.text.Html.fromHtml("MINHA <font color='#65D7FB'>TV</font>"));
         nomeApp.setTextColor(Tema.TEXTO);
-        nomeApp.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
-        nomeApp.setTypeface(Tema.pixel(this));
-        nomeApp.setPadding(Tela.dp(this, 10), 0, 0, 0);
+        nomeApp.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
+        nomeApp.setTypeface(android.graphics.Typeface.create("sans-serif-condensed", android.graphics.Typeface.BOLD));
+        if (android.os.Build.VERSION.SDK_INT >= 21) nomeApp.setLetterSpacing(0.06f);
+        nomeApp.setPadding(0, 0, 0, Tela.dp(this, 2));
         marca.addView(nomeApp);
         menu.addView(marca);
         menu.addView(listaSecoes, new LinearLayout.LayoutParams(
@@ -250,7 +249,7 @@ public class MainActivity extends Activity {
 
         status = new TextView(this);
         status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
-        status.setTypeface(Tema.pixel(this));
+        status.setTypeface(Tema.forte(this));
         status.setTextColor(Color.WHITE);
         status.setGravity(Gravity.CENTER);
         status.setPadding(Tela.dp(this, 32), Tela.dp(this, 24), Tela.dp(this, 32), Tela.dp(this, 24));
@@ -401,8 +400,40 @@ public class MainActivity extends Activity {
         prepararZapping(canal);
         if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
             abrir.putExtra(PlayerActivity.EXTRA_CHAVE, canal.name);
+        } else if (!CatalogoRemoto.GRUPO_SERIES.equals(canal.group)) {
+            // Canal ao vivo: registra como "último canal" para o card do launcher.
+            Inicio.lembrarAoVivo(this, canal.name, canal.logo);
         }
         startActivity(abrir);
+    }
+
+    /** Deep-link do launcher: abre e toca o canal ao vivo com este nome (card "Canal ao vivo"). */
+    public static final String EXTRA_ABRIR_CANAL = "abrir_canal";
+    private String canalPendente;
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        canalPendente = intent.getStringExtra(EXTRA_ABRIR_CANAL);
+        abrirCanalPendente();
+    }
+
+    /** Se há um canal pendente (deep-link) e o catálogo já carregou, toca-o. */
+    private void abrirCanalPendente() {
+        android.util.Log.i("CanaisTV", "abrirCanalPendente: pend=" + canalPendente + " todos=" + todos.size());
+        if (canalPendente == null || canalPendente.isEmpty() || todos.isEmpty()) return;
+        for (Channel c : todos) {
+            if (canalPendente.equals(c.name)
+                    && !CatalogoRemoto.GRUPO_FILMES.equals(c.group)
+                    && !CatalogoRemoto.GRUPO_SERIES.equals(c.group)) {
+                canalPendente = null;
+                tocarCanal(c);
+                return;
+            }
+        }
+        // Catálogo pronto mas sem o canal (saiu da lista): desiste, fica na grade.
+        canalPendente = null;
     }
 
     /**
@@ -576,6 +607,7 @@ public class MainActivity extends Activity {
                     origemAtual = fonte;
                     reconstruir();
                     conferirFontes();
+                    abrirCanalPendente();
                     return;
                 }
                 todos.clear();
@@ -585,6 +617,7 @@ public class MainActivity extends Activity {
                 reconstruir();
                 focarInicio();
                 conferirFontes();
+                abrirCanalPendente();
             });
         }).start();
     }
@@ -1011,7 +1044,7 @@ public class MainActivity extends Activity {
             TextView t = new TextView(this);
             t.setText(l);
             t.setTextSize(18);
-            t.setTypeface(Tema.pixel(this));
+            t.setTypeface(Tema.forte(this));
             t.setTextColor(Tema.TEXTO);
             t.setGravity(Gravity.CENTER);
             t.setFocusable(true);

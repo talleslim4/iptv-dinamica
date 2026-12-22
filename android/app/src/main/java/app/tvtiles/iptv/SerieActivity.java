@@ -97,10 +97,10 @@ public class SerieActivity extends Activity {
         textos.setOrientation(LinearLayout.VERTICAL);
         textos.setPadding(dp(24), dp(10), 0, 0);
         TextView voltar = texto("◀ Voltar", 14, Tema.TEXTO_2);
-        voltar.setTypeface(Tema.pixel(this));
+        voltar.setTypeface(Tema.forte(this));
         textos.addView(voltar);
         TextView nomeView = texto(nome == null ? titulo : nome.replaceAll(" \\(\\d{4}\\)$", ""), 34, 0xFFFFFFFF);
-        nomeView.setTypeface(Tema.pixel(this));
+        nomeView.setTypeface(Tema.forte(this));
         nomeView.setSingleLine(true);
         nomeView.setEllipsize(android.text.TextUtils.TruncateAt.END);
         nomeView.setPadding(0, dp(6), 0, 0);
@@ -109,7 +109,7 @@ public class SerieActivity extends Activity {
         info.setPadding(0, dp(6), 0, 0);
         textos.addView(info);
         continuar = texto("", 19, Tema.MARINHO);
-        continuar.setTypeface(Tema.pixel(this));
+        continuar.setTypeface(Tema.forte(this));
         continuar.setFocusable(true);
         continuar.setClickable(true);
         continuar.setPadding(dp(20), dp(10), dp(20), dp(10));
@@ -334,11 +334,13 @@ public class SerieActivity extends Activity {
         Intent abrir = new Intent(this, PlayerActivity.class);
         abrir.putExtra(PlayerActivity.EXTRA_NOME, e.nomeCurto);
         abrir.putExtra(PlayerActivity.EXTRA_CHAVE, getIntent().getStringExtra(EXTRA_NOME));
+        abrir.putExtra(PlayerActivity.EXTRA_CAPA, getIntent().getStringExtra(EXTRA_CAPA));
         abrir.putExtra(PlayerActivity.EXTRA_ROTULO, "T" + e.temporada + " · Episódio " + e.numero);
         abrir.putExtra(PlayerActivity.EXTRA_URLS, urls);
         abrir.putExtra(PlayerActivity.EXTRA_REFERERS, refs);
         abrir.putExtra(PlayerActivity.EXTRA_AGENTES, uas);
         abrir.putExtra(PlayerActivity.EXTRA_QUALIDADES, qs);
+        abrir.putExtra(PlayerActivity.EXTRA_VOD, true); // episódio acaba e chama o próximo
         startActivityForResult(abrir, PEDIDO_EPISODIO);
     }
 
@@ -365,13 +367,13 @@ public class SerieActivity extends Activity {
         int p = Tela.dp(this, 20);
         cartao.setPadding(p, p, p, p);
         TextView rotulo = texto("PRÓXIMO EPISÓDIO", 13, Tema.TEXTO_2);
-        rotulo.setTypeface(Tema.pixel(this));
+        rotulo.setTypeface(Tema.forte(this));
         cartao.addView(rotulo);
         TextView nomeEp = texto("T" + prox.temporada + " · Episódio " + prox.numero, 24, Tema.TEXTO);
-        nomeEp.setTypeface(Tema.pixel(this));
+        nomeEp.setTypeface(Tema.forte(this));
         cartao.addView(nomeEp);
         TextView conta = texto("", 17, Tema.CIANO);
-        conta.setTypeface(Tema.pixel(this));
+        conta.setTypeface(Tema.forte(this));
         conta.setPadding(0, Tela.dp(this, 6), 0, Tela.dp(this, 10));
         cartao.addView(conta);
         LinearLayout blocos = new LinearLayout(this);
@@ -385,7 +387,7 @@ public class SerieActivity extends Activity {
         }
         cartao.addView(blocos, new LinearLayout.LayoutParams(-1, -2));
         TextView agora = texto("▶ Assistir agora", 20, Tema.MARINHO);
-        agora.setTypeface(Tema.pixel(this));
+        agora.setTypeface(Tema.forte(this));
         agora.setBackgroundColor(Tema.CIANO);
         agora.setGravity(Gravity.CENTER);
         agora.setFocusable(true);
@@ -521,7 +523,7 @@ public class SerieActivity extends Activity {
                 TextView t = reuso instanceof TextView ? (TextView) reuso : texto("", 19, 0xFFDCE8FF);
                 t.setPadding(dp(16), dp(12), dp(16), dp(12));
                 t.setGravity(Gravity.CENTER_VERTICAL);
-                t.setTypeface(Tema.pixel(SerieActivity.this));
+                t.setTypeface(Tema.forte(SerieActivity.this));
                 int n = temporadas.get(pos);
                 boolean aberta = pos == temporadaAberta;
                 t.setText((aberta ? "▶ " : "   ") + (n == 0 ? "Especiais" : "Temporada " + n)
@@ -545,7 +547,7 @@ public class SerieActivity extends Activity {
             linha.setGravity(Gravity.CENTER_VERTICAL);
             linha.setPadding(dp(10), dp(8), dp(16), dp(8));
             TextView num = texto("", 18, Tema.TEXTO);
-            num.setTypeface(Tema.pixel(this));
+            num.setTypeface(Tema.forte(this));
             num.setGravity(Gravity.CENTER);
             android.graphics.drawable.GradientDrawable q = new android.graphics.drawable.GradientDrawable();
             q.setColor(Tema.CARTAO);
@@ -556,7 +558,7 @@ public class SerieActivity extends Activity {
             meio.setOrientation(LinearLayout.VERTICAL);
             meio.setPadding(dp(16), 0, dp(12), 0);
             TextView tit = texto("", 19, Tema.TEXTO);
-            tit.setTypeface(Tema.pixel(this));
+            tit.setTypeface(Tema.forte(this));
             meio.addView(tit);
             TextView sub = texto("", 14, Tema.TEXTO_2);
             meio.addView(sub);
@@ -570,7 +572,7 @@ public class SerieActivity extends Activity {
             meio.addView(trilho, lpT);
             linha.addView(meio, new LinearLayout.LayoutParams(0, -2, 1f));
             TextView estado = texto("", 15, Tema.TEXTO_2);
-            estado.setTypeface(Tema.pixel(this));
+            estado.setTypeface(Tema.forte(this));
             linha.addView(estado, new LinearLayout.LayoutParams(dp(150), -2));
             estado.setGravity(Gravity.END);
         }

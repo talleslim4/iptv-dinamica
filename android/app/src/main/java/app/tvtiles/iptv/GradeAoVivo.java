@@ -211,7 +211,7 @@ final class GradeAoVivo extends LinearLayout {
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(cor);
-        if (pixel) t.setTypeface(Tema.pixel(ctx));
+        if (pixel) t.setTypeface(Tema.forte(ctx));
         t.setSingleLine(true);
         t.setEllipsize(TextUtils.TruncateAt.END);
         return t;

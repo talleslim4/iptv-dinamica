@@ -101,12 +101,12 @@ public class FilmeActivity extends Activity {
         raiz.addView(coluna, lpCol);
 
         TextView voltar = texto("◀ Voltar", 15, Tema.TEXTO_2);
-        voltar.setTypeface(Tema.pixel(this));
+        voltar.setTypeface(Tema.forte(this));
         coluna.addView(voltar);
 
         String nomeLimpo = canal.name.replaceAll(" \\(\\d{4}\\)$", "");
         TextView titulo = texto(nomeLimpo, 38, Tema.TEXTO);
-        titulo.setTypeface(Tema.pixel(this));
+        titulo.setTypeface(Tema.forte(this));
         titulo.setMaxLines(2);
         titulo.setEllipsize(TextUtils.TruncateAt.END);
         titulo.setPadding(0, dp(10), 0, dp(8));
@@ -122,7 +122,7 @@ public class FilmeActivity extends Activity {
         montarBotoes();
 
         TextView tituloVersao = texto("VERSÃO", 14, Tema.TEXTO_2);
-        tituloVersao.setTypeface(Tema.pixel(this));
+        tituloVersao.setTypeface(Tema.forte(this));
         tituloVersao.setPadding(0, dp(28), 0, dp(8));
         coluna.addView(tituloVersao);
         versoes = new LinearLayout(this);
@@ -172,7 +172,7 @@ public class FilmeActivity extends Activity {
                 double nota = Double.parseDouble(f[1].replace(',', '.'));
                 if (nota > 0) {
                     TextView n = texto(String.format(Locale.ROOT, "★ %.1f", nota), 18, Tema.CIANO);
-                    n.setTypeface(Tema.pixel(this));
+                    n.setTypeface(Tema.forte(this));
                     n.setPadding(dp(14), 0, 0, 0);
                     linha.addView(n);
                 }
@@ -204,7 +204,7 @@ public class FilmeActivity extends Activity {
 
     private TextView selo(String texto, int fundo, int cor) {
         TextView s = texto(texto, 15, cor);
-        s.setTypeface(Tema.pixel(this));
+        s.setTypeface(Tema.forte(this));
         GradientDrawable d = new GradientDrawable();
         d.setColor(fundo);
         d.setStroke(dp(2), 0xFF000000);
@@ -262,7 +262,7 @@ public class FilmeActivity extends Activity {
     /** Botão 8 bit: cheio de ciano (principal) ou cartão; foco = borda ciano grossa. */
     private TextView botao(String texto, boolean principal, View.OnClickListener acao) {
         TextView b = texto(texto, 19, principal ? Tema.MARINHO : Tema.TEXTO);
-        b.setTypeface(Tema.pixel(this));
+        b.setTypeface(Tema.forte(this));
         b.setGravity(Gravity.CENTER);
         b.setFocusable(true);
         b.setClickable(true);

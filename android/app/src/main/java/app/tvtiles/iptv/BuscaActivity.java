@@ -70,7 +70,7 @@ public class BuscaActivity extends Activity {
         TextView titulo = new TextView(this);
         titulo.setText("Buscar canal");
         titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
-        titulo.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+        titulo.setTypeface(Tema.forte(this));
         titulo.setTextColor(Color.WHITE);
         raiz.addView(titulo);
 

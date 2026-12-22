@@ -49,7 +49,7 @@ public class CentralActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         TextView titulo = texto("Central de atualizações", 38, TEXTO);
-        titulo.setTypeface(Typeface.DEFAULT_BOLD);
+        titulo.setTypeface(Tema.forte(this));
         corpo.addView(titulo);
 
         estado = texto("Procurando atualizações…", 18, SUAVE);

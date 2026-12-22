@@ -35,6 +35,7 @@ final class Prateleiras {
 
     static void montar(Context ctx, ScrollView tela, Section secao, Acoes acoes) {
         tela.removeAllViews();
+        Inicio.Preguica pre = new Inicio.Preguica(tela);
         LinearLayout coluna = new LinearLayout(ctx);
         coluna.setOrientation(LinearLayout.VERTICAL);
         coluna.setPadding(Tela.dp(ctx, 24), Tela.dp(ctx, 18), 0, Tela.dp(ctx, 24));
@@ -44,7 +45,7 @@ final class Prateleiras {
         titulo.setText(SectionAdapter.limpo(secao.titulo));
         titulo.setTextColor(Tema.TEXTO);
         titulo.setTextSize(28);
-        titulo.setTypeface(Tema.pixel(ctx));
+        titulo.setTypeface(Tema.forte(ctx));
         coluna.addView(titulo);
 
         List<Channel> filmes = new ArrayList<>(), series = new ArrayList<>(), vivos = new ArrayList<>();
@@ -63,9 +64,9 @@ final class Prateleiras {
 
         if (secao.titulo.equals(Sections.TITULO_MINHA_LISTA) || secao.titulo.equals(Sections.GRUPO_INFANTIL)) {
             boolean infantil = secao.titulo.equals(Sections.GRUPO_INFANTIL);
-            fileira(ctx, coluna, infantil ? "Canais infantis ao vivo" : "Canais", vivos, acoes);
-            fileira(ctx, coluna, infantil ? "Filmes infantis" : "Filmes", filmes, acoes);
-            fileira(ctx, coluna, infantil ? "Séries e desenhos" : "Séries", series, acoes);
+            fileira(ctx, coluna, infantil ? "Canais infantis ao vivo" : "Canais", vivos, acoes, pre);
+            fileira(ctx, coluna, infantil ? "Filmes infantis" : "Filmes", filmes, acoes, pre);
+            fileira(ctx, coluna, infantil ? "Séries e desenhos" : "Séries", series, acoes, pre);
             if (secao.canais.isEmpty()) {
                 TextView vazio = new TextView(ctx);
                 vazio.setText("Nada guardado ainda. Num canal, filme ou série, segure OK para guardar aqui.");
@@ -74,12 +75,14 @@ final class Prateleiras {
                 vazio.setPadding(Tela.dp(ctx, 4), Tela.dp(ctx, 16), Tela.dp(ctx, 24), 0);
                 coluna.addView(vazio);
             }
+            pre.ativar();
             return;
         }
 
-        // Filmes ou Séries: a lista já vem do mais em alta/popular para o menos.
+        // Filmes ou Séries: destaca os mais novos (antes pegava os primeiros do catálogo,
+        // sem métrica real, então título antigo aparecia como "em alta").
         List<Channel> todos = secao.canais;
-        fileira(ctx, coluna, "Em alta", todos.subList(0, Math.min(POR_FILEIRA, todos.size())), acoes);
+        fileira(ctx, coluna, "Mais recentes", Inicio.recentes(todos, POR_FILEIRA), acoes, pre);
         int ano = Calendar.getInstance().get(Calendar.YEAR);
         List<Channel> lancamentos = new ArrayList<>();
         Map<String, List<Channel>> porGenero = new LinkedHashMap<>();
@@ -93,10 +96,11 @@ final class Prateleiras {
                 if (e.getValue().size() < POR_FILEIRA && f[3].contains(e.getKey())) e.getValue().add(c);
             }
         }
-        fileira(ctx, coluna, "Lançamentos", lancamentos, acoes);
+        fileira(ctx, coluna, "Lançamentos", lancamentos, acoes, pre);
         for (Map.Entry<String, List<Channel>> e : porGenero.entrySet()) {
-            if (e.getValue().size() >= 4) fileira(ctx, coluna, e.getKey(), e.getValue(), acoes);
+            if (e.getValue().size() >= 4) fileira(ctx, coluna, e.getKey(), e.getValue(), acoes, pre);
         }
+        pre.ativar();
     }
 
     private static int anoDe(Channel c, String[] ficha) {
@@ -110,7 +114,7 @@ final class Prateleiras {
         return 0;
     }
 
-    private static void fileira(Context ctx, LinearLayout coluna, String titulo, List<Channel> itens, Acoes acoes) {
+    private static void fileira(Context ctx, LinearLayout coluna, String titulo, List<Channel> itens, Acoes acoes, Inicio.Preguica pre) {
         if (itens.isEmpty()) return;
         LinearLayout fila = Inicio.fileira(ctx, coluna, titulo);
         java.util.Set<String> vistos = new java.util.HashSet<>();
@@ -119,7 +123,7 @@ final class Prateleiras {
             // O catálogo traz o mesmo título mais de uma vez (fontes diferentes): um cartão só.
             if (!vistos.add(c.name.replaceAll("\\s*[\\[(][^)\\]]*[)\\]]", "").trim().toLowerCase(java.util.Locale.ROOT))) continue;
             boolean vod = CatalogoRemoto.GRUPO_FILMES.equals(c.group) || CatalogoRemoto.GRUPO_SERIES.equals(c.group);
-            fila.addView(vod ? Inicio.poster(ctx, c, null, -1f, acoes) : Inicio.canal(ctx, c, acoes));
+            fila.addView(vod ? Inicio.poster(ctx, c, null, -1f, acoes, pre) : Inicio.canal(ctx, c, acoes, pre));
         }
     }
 
@@ -136,7 +140,7 @@ final class Prateleiras {
         t.setText(texto);
         t.setTextColor(Tema.TEXTO);
         t.setTextSize(17);
-        t.setTypeface(Tema.pixel(ctx));
+        t.setTypeface(Tema.forte(ctx));
         t.setGravity(Gravity.CENTER);
         t.setBackgroundColor(Tema.ROYAL);
         t.setPadding(Tela.dp(ctx, 10), 0, Tela.dp(ctx, 10), 0);

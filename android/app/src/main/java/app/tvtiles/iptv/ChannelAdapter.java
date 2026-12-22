@@ -81,7 +81,7 @@ public class ChannelAdapter extends BaseAdapter {
             textos.setOrientation(LinearLayout.VERTICAL);
             nome = new TextView(contexto);
             nome.setTextSize(21);
-            nome.setTypeface(Tema.pixel(contexto));
+            nome.setTypeface(Tema.forte(contexto));
             nome.setTextColor(Color.WHITE);
             grupo = new TextView(contexto);
             grupo.setTextSize(13);

@@ -27,10 +27,10 @@ public class AjustesActivity extends Activity {
     /** Pede à lista principal para baixar/mesclar as listas de novo. */
     public static boolean RECARREGAR = false;
 
-    private static final int FUNDO = 0xFF010D3C;
-    private static final int DESTAQUE = 0xFF65D7FB;
-    private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFFA9C4F5;
+    private static final int FUNDO = Tema.MARINHO;
+    private static final int DESTAQUE = Tema.CIANO;
+    private static final int TEXTO = Tema.TEXTO;
+    private static final int SUAVE = Tema.TEXTO_2;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -49,7 +49,7 @@ public class AjustesActivity extends Activity {
         titulo.setText("Ajustes");
         titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 38);
         titulo.setTextColor(TEXTO);
-        titulo.setTypeface(Typeface.DEFAULT_BOLD);
+        titulo.setTypeface(Tema.forte(this));
         corpo.addView(titulo);
 
         TextView dica = new TextView(this);
@@ -70,7 +70,7 @@ public class AjustesActivity extends Activity {
         rede.setPadding(0, 0, 0, dp(24));
         corpo.addView(rede);
 
-        Button central = botao("Central de atualizações (apps desta TV)", 0xFF3A2E10, DESTAQUE);
+        Button central = botao("Central de atualizações (apps desta TV)", false);
         central.setOnClickListener(v -> startActivity(new Intent(this, CentralActivity.class)));
         corpo.addView(central, larguraCheia(dp(0)));
         TextView espaco = new TextView(this);
@@ -82,6 +82,7 @@ public class AjustesActivity extends Activity {
         ocultar.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
         ocultar.setTextColor(TEXTO);
         ocultar.setChecked(Preferencias.ocultarAdultos(this));
+        tingir(ocultar);
         ocultar.setPadding(0, dp(8), 0, dp(8));
         ocultar.setOnCheckedChangeListener((v, marcado) -> {
             Preferencias.definirOcultarAdultos(this, marcado);
@@ -94,6 +95,7 @@ public class AjustesActivity extends Activity {
         juntar.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
         juntar.setTextColor(TEXTO);
         juntar.setChecked(Preferencias.listasExtras(this));
+        tingir(juntar);
         juntar.setPadding(0, dp(8), 0, dp(8));
         juntar.setOnCheckedChangeListener((v, marcado) -> {
             Preferencias.definirListasExtras(this, marcado);
@@ -113,7 +115,7 @@ public class AjustesActivity extends Activity {
         int boas = RankingFontes.conhecidas(this);
         // Próximo episódio: segundos da contagem (OK alterna 10 → 20 → desligada).
         android.content.SharedPreferences series = getSharedPreferences("series", MODE_PRIVATE);
-        Button contagem = botao("", 0xFF0A2466, TEXTO);
+        Button contagem = botao("", false);
         Runnable rotuloContagem = () -> {
             int seg = series.getInt("contagem", 10);
             contagem.setText("Próximo episódio: " + (seg <= 0 ? "não começar sozinho" : "começa em " + seg + " s"));
@@ -127,7 +129,7 @@ public class AjustesActivity extends Activity {
         });
         corpo.addView(contagem, larguraCheia(dp(6)));
 
-        Button limparFontes = botao("Limpar memória de fontes (" + boas + " boas)", 0xFF2A2A31, TEXTO);
+        Button limparFontes = botao("Limpar memória de fontes (" + boas + " boas)", false);
         limparFontes.setOnClickListener(v -> {
             RankingFontes.limpar(this);
             limparFontes.setText("Limpar memória de fontes (0 boas)");
@@ -136,7 +138,7 @@ public class AjustesActivity extends Activity {
         corpo.addView(limparFontes, larguraCheia(dp(6)));
 
         int favoritos = Preferencias.favoritos(this).size();
-        Button limpar = botao("Limpar favoritos (" + favoritos + " marcado(s))", 0xFF2A2A31, TEXTO);
+        Button limpar = botao("Limpar favoritos (" + favoritos + " marcado(s))", false);
         limpar.setOnClickListener(v -> {
             Preferencias.limparFavoritos(this);
             ALTEROU = true;
@@ -145,7 +147,7 @@ public class AjustesActivity extends Activity {
         });
         corpo.addView(limpar, larguraCheia(dp(14)));
 
-        Button sair = botao("Sair da conta", 0xFF4A2A2A, 0xFFFFD5D5);
+        Button sair = botao("Sair da conta", true);
         sair.setOnClickListener(v -> {
             getSharedPreferences(LoginActivity.PREFS, Context.MODE_PRIVATE).edit().clear().apply();
             startActivity(new Intent(this, LoginActivity.class));
@@ -157,16 +159,25 @@ public class AjustesActivity extends Activity {
         ocultar.requestFocus();
     }
 
-    private Button botao(String texto, int fundo, int corTexto) {
+    private Button botao(String texto, boolean perigo) {
         Button botao = new Button(this);
         botao.setText(texto);
+        botao.setAllCaps(false);
         botao.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
-        botao.setTextColor(corTexto);
-        botao.setBackgroundColor(fundo);
+        botao.setTypeface(Tema.forte(this));
+        botao.setTextColor(Tema.textoBotao(perigo));
+        botao.setBackground(Tema.fundoBotao(this, perigo));
         botao.setFocusable(true);
         botao.setFocusableInTouchMode(false);
         botao.setPadding(dp(22), dp(12), dp(22), dp(12));
         return botao;
+    }
+
+    /** Tinge o quadradinho do checkbox de ciano (API 21+); abaixo disso fica o padrão. */
+    private void tingir(CheckBox caixa) {
+        if (android.os.Build.VERSION.SDK_INT >= 21) {
+            caixa.setButtonTintList(android.content.res.ColorStateList.valueOf(Tema.CIANO));
+        }
     }
 
     private LinearLayout.LayoutParams larguraCheia(int margemSuperior) {
