@@ -3,12 +3,12 @@
   "apps": [
     {
       "id": "canais",
-      "nome": "Canais TV",
+      "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 14,
-      "rotulo": "1.8.5",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.5/canais-tv-1.8.5.apk",
-      "notas": "Fontes de reserva das listas públicas: quando uma fonte cai, o app troca sozinho. Canais FAST (Pluto, Samsung, Plex) na frente. Nova aba Descobertos no Ao vivo."
+      "versao": 26,
+      "rotulo": "1.8.17",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.17/canais-tv-1.8.17.apk",
+      "notas": "Correção importante: canais ao vivo (como Warner e Globo) que às vezes paravam e voltavam sozinhos para a tela inicial agora seguem tocando. Novo visual e nome MINHA TV (logo e ícone). Pôsteres mais leves e fileiras recentes com o conteúdo mais novo primeiro."
     },
     {
       "id": "launcher",
