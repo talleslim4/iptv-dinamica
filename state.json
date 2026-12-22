@@ -23,16 +23,16 @@
   "7:TV Brasil": {
     "last_good": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8"
   },
-  "8:TV Brasil Oeste": {},
+  "8:TV Brasil Oeste": {
+    "last_good": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+  },
   "9:TV Gazeta": {
     "last_good": "http://186.219.52.187/gazeta/index.m3u8"
   },
   "10:TV A Crítica": {
     "last_good": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8"
   },
-  "11:TV Arapuan": {
-    "last_good": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-  },
+  "11:TV Arapuan": {},
   "12:TV Cidade Verde": {
     "last_good": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8"
   },
@@ -49,7 +49,7 @@
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
+    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -75,7 +75,7 @@
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
     "last_good": "https://sbtnews.maissbt.com/index.m3u8"
@@ -106,7 +106,7 @@
     "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts"
   },
   "38:ESPN 4": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts"
   },
   "39:FIFA+": {},
   "40:Red Bull TV": {
@@ -171,7 +171,7 @@
     "last_good": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
   "75:TV Câmara": {
-    "last_good": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+    "last_good": "http://186.219.52.187/tv_camara/index.m3u8"
   },
   "76:TV Senado": {
     "last_good": "http://170.83.16.50/TV_SENADO/index.m3u8"
