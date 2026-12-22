@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:52:01+00:00",
+  "updated_at": "2026-12-22T11:24:53+00:00",
   "interval_minutes": 30,
   "source": "IPTV-org Brasil + catalogo.txt + fontes alternativas cadastradas pelo usuário",
   "upstream_error": null,
@@ -11,6 +11,22 @@
       "selected_url": "http://186.219.52.187/rede_tv/index.m3u8",
       "candidates": [
         {
+          "url": "http://186.219.52.187/rede_tv/index.m3u8",
+          "ok": true,
+          "latency_ms": 485,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
+        },
+        {
+          "url": "http://170.83.16.50/REDE_TV/index.m3u8",
+          "ok": true,
+          "latency_ms": 495,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 720
+        },
+        {
           "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
           "ok": false,
           "latency_ms": null,
@@ -19,26 +35,10 @@
           "max_height": null
         },
         {
-          "url": "http://186.219.52.187/rede_tv/index.m3u8",
-          "ok": true,
-          "latency_ms": 725,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 1080
-        },
-        {
-          "url": "http://170.83.16.50/REDE_TV/index.m3u8",
-          "ok": true,
-          "latency_ms": 736,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9073.m3u8",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/33455.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -46,47 +46,15 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/29125.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9073.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/29125.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33455.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9073.ts",
-          "ok": true,
-          "latency_ms": 1929,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9073.ts",
-          "ok": true,
-          "latency_ms": 1955,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -94,15 +62,47 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9074.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/33455.m3u8",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9073.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33455.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9073.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9073.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/29125.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -117,7 +117,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 618,
+          "latency_ms": 280,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -133,7 +133,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
           "ok": true,
-          "latency_ms": 435,
+          "latency_ms": 185,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -141,7 +141,7 @@
         {
           "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
           "ok": true,
-          "latency_ms": 485,
+          "latency_ms": 220,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -157,7 +157,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1529,
+          "latency_ms": 1036,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -173,7 +173,7 @@
         {
           "url": "http://79.127.238.228:14173",
           "ok": true,
-          "latency_ms": 370,
+          "latency_ms": 138,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -189,7 +189,7 @@
         {
           "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
           "ok": true,
-          "latency_ms": 372,
+          "latency_ms": 250,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -205,7 +205,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 306,
+          "latency_ms": 194,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -213,7 +213,7 @@
         {
           "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
           "ok": true,
-          "latency_ms": 535,
+          "latency_ms": 288,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -221,7 +221,7 @@
         {
           "url": "http://186.219.52.187/cultura/index.m3u8",
           "ok": true,
-          "latency_ms": 724,
+          "latency_ms": 481,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -229,7 +229,7 @@
         {
           "url": "http://170.83.16.50/CULTURA/index.m3u8",
           "ok": true,
-          "latency_ms": 739,
+          "latency_ms": 499,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -237,7 +237,7 @@
         {
           "url": "https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2032,
+          "latency_ms": 1646,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -245,7 +245,7 @@
         {
           "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
           "ok": true,
-          "latency_ms": 2323,
+          "latency_ms": 2658,
           "detail": "OK",
           "adaptive": false,
           "max_height": 540
@@ -269,79 +269,23 @@
         {
           "url": "http://186.219.52.187/tv_brasil/index.m3u8",
           "ok": true,
-          "latency_ms": 723,
+          "latency_ms": 480,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
           "ok": true,
-          "latency_ms": 1380,
+          "latency_ms": 919,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/33013.ts",
-          "ok": true,
-          "latency_ms": 1770,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/43030.ts",
-          "ok": true,
-          "latency_ms": 1799,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/43030.ts",
-          "ok": true,
-          "latency_ms": 1919,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
           "ok": true,
-          "latency_ms": 2537,
+          "latency_ms": 973,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -353,22 +297,78 @@
           "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/33013.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/43030.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/43030.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
         }
       ]
     },
     {
       "name": "TV Brasil Oeste",
       "tvg_id": "TVBrasilOeste.br",
-      "status": "online",
-      "selected_url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 2272,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 403",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         }
       ]
     },
@@ -381,7 +381,7 @@
         {
           "url": "https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 338,
+          "latency_ms": 35,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -389,39 +389,15 @@
         {
           "url": "http://186.219.52.187/gazeta/index.m3u8",
           "ok": true,
-          "latency_ms": 721,
+          "latency_ms": 483,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8",
           "ok": true,
-          "latency_ms": 1556,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67852.ts",
-          "ok": true,
-          "latency_ms": 1715,
+          "latency_ms": 1002,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -429,16 +405,40 @@
         {
           "url": "https://video08.logicahost.com.br/tvc21/tvc21/chunklist_w930922724.m3u8",
           "ok": true,
-          "latency_ms": 1735,
+          "latency_ms": 1657,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
         },
         {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67852.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67852.ts",
-          "ok": true,
-          "latency_ms": 1821,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -453,7 +453,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
           "ok": true,
-          "latency_ms": 740,
+          "latency_ms": 405,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -485,7 +485,7 @@
         {
           "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
           "ok": true,
-          "latency_ms": 1860,
+          "latency_ms": 1129,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -501,7 +501,7 @@
         {
           "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
           "ok": true,
-          "latency_ms": 827,
+          "latency_ms": 403,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -511,40 +511,40 @@
     {
       "name": "TVE Bahia",
       "tvg_id": "TVEBahia.br",
-      "status": "online",
-      "selected_url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 2229,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         }
       ]
     },
     {
       "name": "TVE RS",
       "tvg_id": "TVERS.br",
-      "status": "online",
-      "selected_url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
-          "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 1975,
-          "detail": "OK",
+          "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         },
         {
-          "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 2397,
-          "detail": "OK",
+          "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         }
       ]
     },
@@ -557,7 +557,7 @@
         {
           "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1915,
+          "latency_ms": 1361,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -568,12 +568,12 @@
       "name": "Rede Brasil",
       "tvg_id": "RedeBrasil.br",
       "status": "online",
-      "selected_url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+      "selected_url": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8",
       "candidates": [
         {
           "url": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 273,
+          "latency_ms": 147,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -581,7 +581,7 @@
         {
           "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
           "ok": true,
-          "latency_ms": 1010,
+          "latency_ms": 858,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -589,10 +589,10 @@
         {
           "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1716,
+          "latency_ms": 1533,
           "detail": "OK",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         }
       ]
     },
@@ -605,7 +605,7 @@
         {
           "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
           "ok": true,
-          "latency_ms": 1177,
+          "latency_ms": 788,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -635,7 +635,7 @@
         {
           "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
           "ok": true,
-          "latency_ms": 956,
+          "latency_ms": 723,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -651,7 +651,7 @@
         {
           "url": "http://170.83.16.50/TV_APARECIDA/index.m3u8",
           "ok": true,
-          "latency_ms": 733,
+          "latency_ms": 498,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -659,24 +659,16 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1616,
+          "latency_ms": 1159,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/66680.m3u8",
+          "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30147.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
         },
@@ -684,7 +676,15 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30147.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30147.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -692,15 +692,15 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/66680.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/66680.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "<urlopen error timed out>",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -715,7 +715,7 @@
         {
           "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
           "ok": true,
-          "latency_ms": 1425,
+          "latency_ms": 1351,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -731,80 +731,24 @@
         {
           "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
           "ok": true,
-          "latency_ms": 1215,
+          "latency_ms": 911,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/81597.m3u8",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8711.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81597.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30166.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30167.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/81597.ts",
-          "ok": true,
-          "latency_ms": 2152,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81597.ts",
-          "ok": true,
-          "latency_ms": 2954,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8711.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8712.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8711.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -812,15 +756,63 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8712.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts",
-          "ok": true,
-          "latency_ms": 5102,
-          "detail": "OK",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/81597.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8712.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30166.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8711.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81597.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30167.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81597.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -829,6 +821,14 @@
           "ok": false,
           "latency_ms": null,
           "detail": "The read operation timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -843,7 +843,7 @@
         {
           "url": "http://79.127.238.228:14093",
           "ok": true,
-          "latency_ms": 348,
+          "latency_ms": 147,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -859,7 +859,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/Jovem%20Pan%20News%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 380,
+          "latency_ms": 28,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -867,7 +867,7 @@
         {
           "url": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8",
           "ok": true,
-          "latency_ms": 595,
+          "latency_ms": 242,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -875,16 +875,16 @@
         {
           "url": "http://186.219.52.187/jp_news/index.m3u8",
           "ok": true,
-          "latency_ms": 722,
+          "latency_ms": 480,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/108191.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -892,23 +892,15 @@
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/107918.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107918.ts",
-          "ok": true,
-          "latency_ms": 1870,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -916,7 +908,23 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/108191.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -924,15 +932,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/108191.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/108191.ts",
-          "ok": true,
-          "latency_ms": 4487,
-          "detail": "OK",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -947,7 +947,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/Record%20News%20HD%2B%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 204,
+          "latency_ms": 37,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -955,7 +955,7 @@
         {
           "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
           "ok": true,
-          "latency_ms": 275,
+          "latency_ms": 161,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -963,7 +963,7 @@
         {
           "url": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8",
           "ok": true,
-          "latency_ms": 417,
+          "latency_ms": 195,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -971,7 +971,7 @@
         {
           "url": "http://186.219.52.187/record_news/index.m3u8",
           "ok": true,
-          "latency_ms": 720,
+          "latency_ms": 481,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -979,7 +979,7 @@
         {
           "url": "http://170.83.16.50/RECORD_NEWS/index.m3u8",
           "ok": true,
-          "latency_ms": 733,
+          "latency_ms": 499,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -988,31 +988,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30170.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9058.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1020,15 +996,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9058.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9057.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 404",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1036,7 +1004,15 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9058.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 404",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1047,6 +1023,30 @@
           "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9057.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9058.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
         }
       ]
     },
@@ -1054,36 +1054,12 @@
       "name": "SBT News",
       "tvg_id": "SBTNews.br",
       "status": "online",
-      "selected_url": "https://sbtnews.maissbt.com/index.m3u8",
+      "selected_url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
       "candidates": [
-        {
-          "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-          "ok": true,
-          "latency_ms": 253,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
         {
           "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 328,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "https://sbtnews.maissbt.com/3.m3u8",
-          "ok": true,
-          "latency_ms": 397,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-          "ok": true,
-          "latency_ms": 488,
+          "latency_ms": 30,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1091,56 +1067,56 @@
         {
           "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
           "ok": true,
-          "latency_ms": 488,
+          "latency_ms": 203,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "https://sbtnews.maissbt.com/index.m3u8",
+          "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
           "ok": true,
-          "latency_ms": 745,
+          "latency_ms": 204,
           "detail": "OK",
-          "adaptive": true,
-          "max_height": 720
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
+          "ok": true,
+          "latency_ms": 363,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "https://sbtnews.maissbt.com/3.m3u8",
+          "ok": true,
+          "latency_ms": 363,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": null
         },
         {
           "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
           "ok": true,
-          "latency_ms": 1030,
+          "latency_ms": 487,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129619.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129618.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
+          "url": "https://sbtnews.maissbt.com/index.m3u8",
+          "ok": true,
+          "latency_ms": 498,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 720
         },
         {
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/1129619.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129619.ts",
-          "ok": true,
-          "latency_ms": 4433,
-          "detail": "OK",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1148,7 +1124,31 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129618.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 404",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129619.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129619.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129618.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -1179,7 +1179,7 @@
         {
           "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
           "ok": true,
-          "latency_ms": 424,
+          "latency_ms": 405,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -1195,7 +1195,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1728,
+          "latency_ms": 1262,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -1211,7 +1211,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2316,
+          "latency_ms": 1558,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1227,7 +1227,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1615,
+          "latency_ms": 1003,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -1243,7 +1243,7 @@
         {
           "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
           "ok": true,
-          "latency_ms": 170,
+          "latency_ms": 215,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -1259,7 +1259,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 557,
+          "latency_ms": 309,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -1273,6 +1273,14 @@
       "selected_url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
       "candidates": [
         {
+          "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
+          "ok": true,
+          "latency_ms": 243,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 1080
+        },
+        {
           "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
           "ok": false,
           "latency_ms": null,
@@ -1281,18 +1289,10 @@
           "max_height": null
         },
         {
-          "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 365,
-          "detail": "OK",
-          "adaptive": true,
-          "max_height": 1080
-        },
-        {
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/245798.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1300,15 +1300,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/227520.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/245797.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1316,15 +1308,23 @@
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/245798.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/245797.ts",
-          "ok": true,
-          "latency_ms": 3655,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/245797.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -1333,8 +1333,8 @@
     {
       "name": "ESPN",
       "tvg_id": "ESPN.br",
-      "status": "online",
-      "selected_url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
@@ -1353,82 +1353,10 @@
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598914.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 503",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598918.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598916.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598914.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts",
-          "ok": true,
-          "latency_ms": 3069,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598916.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598917.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1436,15 +1364,87 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598914.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598914.ts",
-          "ok": true,
-          "latency_ms": 6395,
-          "detail": "OK",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598916.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598918.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598917.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598914.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598916.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -1453,8 +1453,8 @@
     {
       "name": "ESPN 4",
       "tvg_id": "ESPN4.br",
-      "status": "online",
-      "selected_url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
@@ -1476,55 +1476,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/21647.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30083.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/21647.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/81578.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/20947.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1532,39 +1484,15 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81578.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30082.m3u8",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/21647.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts",
-          "ok": true,
-          "latency_ms": 4863,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/21647.ts",
-          "ok": true,
-          "latency_ms": 6086,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 200",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1572,7 +1500,71 @@
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8828.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 404",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30083.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/81578.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/21647.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/20947.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30082.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -1594,7 +1586,7 @@
         {
           "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
           "ok": true,
-          "latency_ms": 224,
+          "latency_ms": 689,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -1626,7 +1618,7 @@
         {
           "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "ok": true,
-          "latency_ms": 496,
+          "latency_ms": 177,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1672,42 +1664,10 @@
       "selected_url": null,
       "candidates": [
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13504.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8699.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8699.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/13504.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1715,15 +1675,47 @@
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8699.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13504.ts",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/13504.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/8699.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8699.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -1952,14 +1944,14 @@
     {
       "name": "TNT Novelas",
       "tvg_id": "TNTNovelas.br",
-      "status": "online",
-      "selected_url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275101.m3u8",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/275101.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 503",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1967,7 +1959,15 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275103.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 503",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1975,7 +1975,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275103.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1983,23 +1983,7 @@
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275101.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275104.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 502",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275101.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2007,23 +1991,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/275104.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/275101.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 502",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275103.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2031,15 +1999,39 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/275103.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "HTTP 502",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts",
-          "ok": true,
-          "latency_ms": 1614,
-          "detail": "OK",
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275103.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275101.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275101.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275104.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2054,7 +2046,7 @@
         {
           "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 743,
+          "latency_ms": 495,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2062,7 +2054,7 @@
         {
           "url": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 1392,
+          "latency_ms": 906,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -2078,7 +2070,7 @@
         {
           "url": "http://170.83.16.50/SONY_MOVIES/index.m3u8",
           "ok": true,
-          "latency_ms": 736,
+          "latency_ms": 499,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2102,48 +2094,8 @@
         {
           "url": "https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 355,
+          "latency_ms": 140,
           "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108183.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 503",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/35247.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 503",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9117.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/35247.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9115.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
           "adaptive": false,
           "max_height": null
         },
@@ -2151,15 +2103,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9117.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/108183.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2167,23 +2111,31 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9115.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9115.ts",
-          "ok": true,
-          "latency_ms": 1641,
-          "detail": "OK",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9117.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9117.ts",
-          "ok": true,
-          "latency_ms": 1682,
-          "detail": "OK",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/108183.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9115.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2191,7 +2143,47 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/35246.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/35247.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108183.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/35247.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9115.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9117.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2206,7 +2198,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 207,
+          "latency_ms": 40,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2214,23 +2206,7 @@
         {
           "url": "http://46.151.196.223:14326",
           "ok": true,
-          "latency_ms": 347,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9127.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9127.ts",
-          "ok": true,
-          "latency_ms": 1422,
+          "latency_ms": 83,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2239,31 +2215,23 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/24533.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9126.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9126.ts",
-          "ok": true,
-          "latency_ms": 1622,
-          "detail": "OK",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/24533.ts",
-          "ok": true,
-          "latency_ms": 1652,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/94375.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2271,15 +2239,31 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/94375.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/94375.ts",
-          "ok": true,
-          "latency_ms": 1845,
-          "detail": "OK",
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9127.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9127.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/9126.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2287,7 +2271,15 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30134.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/9126.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2295,7 +2287,7 @@
           "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/30135.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2310,7 +2302,7 @@
         {
           "url": "http://186.219.52.187/futura/index.m3u8",
           "ok": true,
-          "latency_ms": 723,
+          "latency_ms": 481,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2318,7 +2310,7 @@
         {
           "url": "http://170.83.16.50/FUTURA/index.m3u8",
           "ok": true,
-          "latency_ms": 733,
+          "latency_ms": 500,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2341,64 +2333,16 @@
         {
           "url": "http://170.83.16.50/ARTE_1/index.m3u8",
           "ok": true,
-          "latency_ms": 738,
+          "latency_ms": 499,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67511.m3u8",
+          "url": "http://45.177.114.115/ARTE1/index.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67512.ts",
-          "ok": true,
-          "latency_ms": 1411,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67511.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67512.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67511.ts",
-          "ok": true,
-          "latency_ms": 1744,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67512.ts",
-          "ok": true,
-          "latency_ms": 1932,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67511.ts",
-          "ok": true,
-          "latency_ms": 1984,
-          "detail": "OK",
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
         },
@@ -2406,15 +2350,63 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67512.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://45.177.114.115/ARTE1/index.m3u8",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67511.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "<urlopen error timed out>",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67511.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67512.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67511.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/67512.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67511.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/67512.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2445,7 +2437,7 @@
         {
           "url": "http://170.83.16.50/AGRO_MAIS/index.m3u8",
           "ok": true,
-          "latency_ms": 739,
+          "latency_ms": 499,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2469,7 +2461,7 @@
         {
           "url": "http://186.219.52.187/canal_rural/index.m3u8",
           "ok": true,
-          "latency_ms": 721,
+          "latency_ms": 482,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -2485,7 +2477,7 @@
         {
           "url": "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 647,
+          "latency_ms": 182,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -2493,7 +2485,7 @@
         {
           "url": "http://170.83.16.50/TERRA_VIVA/index.m3u8",
           "ok": true,
-          "latency_ms": 740,
+          "latency_ms": 497,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2517,7 +2509,7 @@
         {
           "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
           "ok": true,
-          "latency_ms": 1856,
+          "latency_ms": 1284,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2528,21 +2520,29 @@
       "name": "TV Câmara",
       "tvg_id": "TVCamara.br",
       "status": "online",
-      "selected_url": "http://186.219.52.187/tv_camara/index.m3u8",
+      "selected_url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
       "candidates": [
         {
           "url": "http://186.219.52.187/tv_camara/index.m3u8",
           "ok": true,
-          "latency_ms": 724,
+          "latency_ms": 480,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/69905.m3u8",
+          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+          "ok": true,
+          "latency_ms": 1953,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69905.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -2550,31 +2550,23 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/69905.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69905.ts",
-          "ok": true,
-          "latency_ms": 1868,
-          "detail": "OK",
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/69905.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/69905.ts",
-          "ok": true,
-          "latency_ms": 1892,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "<urlopen error timed out>",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2589,7 +2581,7 @@
         {
           "url": "https://live.lixe.net/hls/g6/TV%20Senado%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 423,
+          "latency_ms": 188,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2597,7 +2589,7 @@
         {
           "url": "http://186.219.52.187/tv_senado/index.m3u8",
           "ok": true,
-          "latency_ms": 724,
+          "latency_ms": 480,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -2605,40 +2597,40 @@
         {
           "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
           "ok": true,
-          "latency_ms": 743,
+          "latency_ms": 497,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/69027.m3u8",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/69027.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69027.ts",
-          "ok": true,
-          "latency_ms": 1635,
-          "detail": "OK",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
           "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/69027.ts",
-          "ok": true,
-          "latency_ms": 1704,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/69027.m3u8",
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69027.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://governosptx.org:80/live/3llohwk4g9/kwf099q30o/69027.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -2653,7 +2645,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 432,
+          "latency_ms": 31,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2661,7 +2653,7 @@
         {
           "url": "http://186.219.52.187/tv_justica/index.m3u8",
           "ok": true,
-          "latency_ms": 722,
+          "latency_ms": 485,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -2669,7 +2661,7 @@
         {
           "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
           "ok": true,
-          "latency_ms": 737,
+          "latency_ms": 498,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -2685,7 +2677,7 @@
         {
           "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
           "ok": true,
-          "latency_ms": 1721,
+          "latency_ms": 1189,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -2710,7 +2702,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1169091.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
