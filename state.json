@@ -23,7 +23,9 @@
   "7:TV Brasil": {
     "last_good": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8"
   },
-  "8:TV Brasil Oeste": {},
+  "8:TV Brasil Oeste": {
+    "last_good": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+  },
   "9:TV Gazeta": {
     "last_good": "http://186.219.52.187/gazeta/index.m3u8"
   },
@@ -49,7 +51,7 @@
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
+    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -75,7 +77,7 @@
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
     "last_good": "https://sbtnews.maissbt.com/index.m3u8"
@@ -102,11 +104,9 @@
   "36:CazéTV": {
     "last_good": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
-  "37:ESPN": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598916.ts"
-  },
+  "37:ESPN": {},
   "38:ESPN 4": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts"
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts"
   },
   "39:FIFA+": {},
   "40:Red Bull TV": {
@@ -138,7 +138,7 @@
   "60:Novelas BR": {},
   "61:Pluto TV Séries Drama": {},
   "62:TNT Novelas": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.ts"
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/275103.ts"
   },
   "63:Sony Channel": {
     "last_good": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8"
