@@ -1,0 +1,14 @@
+{
+  "id": "app.tvtiles.minhatv",
+  "version": "1.0.0",
+  "vendor": "tvtiles",
+  "type": "web",
+  "main": "index.html",
+  "title": "Minha TV",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "iconColor": "#051037",
+  "requiredACG": []
+}
