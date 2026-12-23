@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 29,
-      "rotulo": "1.9.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.0/canais-tv-1.9.0.apk",
-      "notas": "Visual novo: menu fixo ao lado, banner com os lançamentos, grade de canais com o que passa agora e a seguir, busca e player redesenhados. Sinopses em português nos filmes e séries. Ajustes mais simples."
+      "versao": 30,
+      "rotulo": "1.9.1",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.1/canais-tv-1.9.1.apk",
+      "notas": "Canais ao vivo reconectam sozinhos quando a transmissão cai, sem travar nem ficar trocando. O app aprende quais servidores estão instáveis. Segure OK para remover itens de Continuar assistindo e da Minha lista."
     },
     {
       "id": "launcher",
