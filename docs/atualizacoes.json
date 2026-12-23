@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 26,
-      "rotulo": "1.8.17",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.8.17/canais-tv-1.8.17.apk",
-      "notas": "Correção importante: canais ao vivo (como Warner e Globo) que às vezes paravam e voltavam sozinhos para a tela inicial agora seguem tocando. Novo visual e nome MINHA TV (logo e ícone). Pôsteres mais leves e fileiras recentes com o conteúdo mais novo primeiro."
+      "versao": 29,
+      "rotulo": "1.9.0",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.0/canais-tv-1.9.0.apk",
+      "notas": "Visual novo: menu fixo ao lado, banner com os lançamentos, grade de canais com o que passa agora e a seguir, busca e player redesenhados. Sinopses em português nos filmes e séries. Ajustes mais simples."
     },
     {
       "id": "launcher",
