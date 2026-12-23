@@ -50,7 +50,7 @@
 
   /* ------------------------------------------------------------ dados */
   var itens = [], porId = {}, carregando = false, erroLista = '';
-  var config = ler('config', null) || (window.LISTA_PADRAO ? { tipo: 'm3u', url: window.LISTA_PADRAO } : null);
+  var config = ler('config', null) || (window.LISTA_PADRAO ? { tipo: 'm3u', url: window.LISTA_PADRAO } : { tipo: 'teste' });
   var favoritos = ler('favoritos', []);
   var continuar = ler('continuar', []);       // [{id, ep, nome, logo, pos, dur}] mais recente primeiro
 
@@ -69,6 +69,7 @@
     carregando = false; erroLista = '';
   }
   function carregar(c, pronto, falha) {
+    if (c.tipo === 'teste') return setTimeout(function () { pronto(L.montar(L.lerM3u(window.LISTA_TESTE))); }, 0);
     if (c.tipo === 'm3u') {
       baixar(c.url, function (t) {
         var novos = L.montar(L.lerM3u(t));
@@ -469,7 +470,7 @@
     return v;
   }
   function vistaAjustes() {
-    var v = el('div', 'vista rola'), c = config || { tipo: 'm3u' }, modo = c.tipo, f = el('div', 'form'), estado = el('div', 'estado');
+    var v = el('div', 'vista rola'), c = config || { tipo: 'm3u' }, modo = c.tipo === 'xtream' ? 'xtream' : 'm3u', f = el('div', 'form'), estado = el('div', 'estado');
     function rotulado(nome, cp) { por(f, el('div', 'rotulo', nome), cp); return cp; }
     function pintar() {
       limpar(f);
@@ -483,6 +484,9 @@
         var ok = cs.every(function (x) { return x.value.trim(); });
         if (!ok) { estado.textContent = 'Preencha todos os campos.'; return; }
         var nova = modo === 'm3u' ? { tipo: 'm3u', url: L.base(cs[0].value) } : { tipo: 'xtream', servidor: cs[0].value.trim(), usuario: cs[1].value.trim(), senha: cs[2].value };
+        abrirLista(nova);
+      }
+      function abrirLista(nova) {
         estado.textContent = 'Abrindo a lista…';
         carregar(nova, function (novos) {
           config = nova; gravar('config', nova); receber(novos);
@@ -491,7 +495,7 @@
         }, function (m) { estado.textContent = 'Não abriu: ' + m + '.'; });
       }
       cs.forEach(function (x, i) { x.aoEnviar = function () { focar(cs[i + 1] || f.querySelector('.botao')); }; });
-      por(f, por(el('div', 'acoes'), botao('Salvar e abrir', salvar, true), botao('Apagar lista deste aparelho', function () {
+      por(f, por(el('div', 'acoes'), botao('Salvar e abrir', salvar, true), botao('Vídeos de teste', function () { abrirLista({ tipo: 'teste' }); }), botao('Apagar lista', function () {
         config = null; localStorage.removeItem('config'); receber([]); c = { tipo: modo }; pintar(); focar(f.querySelector('.f'));
         estado.textContent = 'Lista apagada. Favoritos mantidos.';
       })));
@@ -605,19 +609,22 @@
       if (video) { video.pause(); limpar(video); video.removeAttribute('src'); video.load(); }
     }
     function ehHls(url) { return /\.m3u8($|\?)/i.test(url) || (vivo && !/\.(ts|mp4|mkv)($|\?)/i.test(url)); }
-    function tocar(pos) {
+    function tocar(pos, peloJs) {
       soltar(); montar();
       comecou = false; manual = false; tAnt = -1;
       var f = fontes[k], minha = ++vez;
       avisar('Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
       limite(vivo ? 15000 : 30000);
+      reserva = false;
       if (pos) video.addEventListener('loadedmetadata', function () { video.currentTime = pos; });
-      // O decodificador da própria TV vem primeiro; hls.js só onde não há HLS nativo.
-      if (ehHls(f.url) && !video.canPlayType('application/vnd.apple.mpegurl') && window.Hls && Hls.isSupported()) {
+      // O decodificador da própria TV vem primeiro; hls.js entra sem HLS nativo ou quando ele não abre a fonte.
+      var podeJs = ehHls(f.url) && window.Hls && Hls.isSupported();
+      if (podeJs && (peloJs || !video.canPlayType('application/vnd.apple.mpegurl'))) {
         hls = new Hls({ maxBufferLength: 30, backBufferLength: 30 });
         hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal && minha === vez) falhou(); });
         hls.loadSource(f.url); hls.attachMedia(video);
       } else {
+        reserva = podeJs;
         var s = el('source'); s.src = f.url;
         if (ehHls(f.url)) s.type = 'application/vnd.apple.mpegurl';
         s.addEventListener('error', function () { if (minha === vez) falhou(); });
@@ -629,6 +636,10 @@
       if (!aberto() || manual === 'fim') return;
       var pos = vivo ? 0 : (video.currentTime || alvoInicial);
       vez++; clearTimeout(tLimite);
+      if (reserva && !comecou) {
+        var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, true); }, 0);
+        return;
+      }
       if (++tentadas >= fontes.length) {
         manual = 'fim'; soltar();
         avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo' : 'Não foi possível abrir  ·  OK tenta de novo', 0);
@@ -638,7 +649,7 @@
       // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
       var v = vez; setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
     }
-    var alvoInicial = 0;
+    var alvoInicial = 0, reserva = false;   // reserva: a fonte atual ainda pode ser tentada pelo hls.js
     function iniciar(pos) {
       if (!aberto()) focoP = foco;
       k = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
