@@ -1,4 +1,9 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Media3 pede API 21; o app é minSdk 19. As classes do ExoPlayer só são
+         carregadas no caminho potente (API 23+), nunca no Android 4.4. -->
+    <uses-sdk tools:overrideLibrary="androidx.media3.exoplayer,androidx.media3.exoplayer.hls,androidx.media3.common,androidx.media3.container,androidx.media3.datasource,androidx.media3.decoder,androidx.media3.extractor,androidx.media3.database" />
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -106,6 +111,13 @@
 
         <activity
             android:name=".PlayerActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+
+        <!-- Player potente (ExoPlayer/Media3), acionado só em aparelhos API 23+. -->
+        <activity
+            android:name=".PlayerExoActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />

@@ -3,7 +3,6 @@ package app.tvtiles.iptv;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.graphics.Color;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -85,6 +84,7 @@ public class MainActivity extends Activity {
     /** "Todos de A a Z": índice de letras em cima da grade de capas. */
     private LinearLayout painelAZ;
     private LinearLayout letrasAZ;
+    private TextView tituloAZ;
     private Section azAberto;
     private TextView status;
     private List<Section> secoes;
@@ -137,63 +137,67 @@ public class MainActivity extends Activity {
         canalPendente = getIntent().getStringExtra(EXTRA_ABRIR_CANAL);
 
         FrameLayout raiz = new FrameLayout(this);
-        raiz.setBackgroundColor(Color.parseColor("#010D3C"));
+        raiz.setBackgroundColor(Tema.MARINHO);
 
         LinearLayout corpo = new LinearLayout(this);
         corpo.setOrientation(LinearLayout.HORIZONTAL);
 
-        int larguraSecoes = (int) (214 * getResources().getDisplayMetrics().density);
-
-        listaSecoes = new ListView(this);
-        listaSecoes.setBackgroundColor(Color.parseColor("#02195C"));
+        listaSecoes = new ListView(this) {
+            @Override
+            protected void onFocusChanged(boolean ganhou, int direcao, android.graphics.Rect anterior) {
+                // Sem o retângulo de origem, ◀ volta ao item ativo; com ele o ListView pularia
+                // para o item na mesma altura do botão (do banner, caía em "Ajustes").
+                super.onFocusChanged(ganhou, direcao, null);
+            }
+        };
         listaSecoes.setDivider(null);
         listaSecoes.setDividerHeight(0);
-        listaSecoes.setPadding(Tela.dp(this, 8), Tela.dp(this, 24), Tela.dp(this, 8), Tela.dp(this, 24));
-        listaSecoes.setClipToPadding(false);
+        listaSecoes.setVerticalScrollBarEnabled(false);
+        listaSecoes.setPadding(Tela.dp(this, 12), 0, Tela.dp(this, 12), 0);
         listaSecoes.setSelector(new android.graphics.drawable.ColorDrawable(0));
+        listaSecoes.setOnFocusChangeListener((v, foco) -> {
+            if (listaSecoes.getAdapter() != null) ((SectionAdapter) listaSecoes.getAdapter()).focar(foco);
+        });
+        listaSecoes.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> {
+            if (b - t != ob - ot) principal.post(() -> {
+                if (listaSecoes.getAdapter() != null) {
+                    ((SectionAdapter) listaSecoes.getAdapter()).altura(listaSecoes.getHeight());
+                }
+            });
+        });
         LinearLayout menu = new LinearLayout(this);
         menu.setOrientation(LinearLayout.VERTICAL);
-        menu.setBackgroundColor(Tema.PAINEL);
-        LinearLayout marca = new LinearLayout(this);
-        marca.setOrientation(LinearLayout.HORIZONTAL);
-        marca.setGravity(Gravity.CENTER_VERTICAL);
-        marca.setPadding(Tela.dp(this, 20), Tela.dp(this, 22), Tela.dp(this, 12), 0);
-        TextView nomeApp = new TextView(this);
-        nomeApp.setText(android.text.Html.fromHtml("MINHA <font color='#65D7FB'>TV</font>"));
-        nomeApp.setTextColor(Tema.TEXTO);
-        nomeApp.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
-        nomeApp.setTypeface(android.graphics.Typeface.create("sans-serif-condensed", android.graphics.Typeface.BOLD));
-        if (android.os.Build.VERSION.SDK_INT >= 21) nomeApp.setLetterSpacing(0.06f);
-        nomeApp.setPadding(0, 0, 0, Tela.dp(this, 2));
-        marca.addView(nomeApp);
-        menu.addView(marca);
-        menu.addView(listaSecoes, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+        menu.setBackgroundColor(Tema.RAIL);
+        menu.addView(SectionAdapter.marca(this));
+        LinearLayout.LayoutParams lpMenu = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f);
+        lpMenu.bottomMargin = Tema.margemY(this);
+        menu.addView(listaSecoes, lpMenu);
         corpo.addView(menu, new LinearLayout.LayoutParams(
-                larguraSecoes, ViewGroup.LayoutParams.MATCH_PARENT));
+                Tela.dp(this, SectionAdapter.LARGURA_DP), ViewGroup.LayoutParams.MATCH_PARENT));
 
         View divisoria = new View(this);
-        divisoria.setBackgroundColor(Color.parseColor("#000000"));
+        divisoria.setBackgroundColor(Tema.CONTORNO);
         corpo.addView(divisoria, new LinearLayout.LayoutParams(
-                Tela.dp(this, 4),
+                Tela.dp(this, 1),
                 ViewGroup.LayoutParams.MATCH_PARENT));
 
         listaCanais = new ListView(this);
-        listaCanais.setBackgroundColor(Color.parseColor("#010D3C"));
+        listaCanais.setBackgroundColor(Tema.MARINHO);
         listaCanais.setDivider(null);
         listaCanais.setDividerHeight(0);
-        listaCanais.setPadding(Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24), Tela.dp(this, 24));
+        listaCanais.setPadding(Tema.margemX(this), Tema.margemY(this), Tema.margemX(this), Tema.margemY(this));
         listaCanais.setClipToPadding(false);
         listaCanais.setSelector(R.drawable.row_selector);
 
         gradeFilmes = new GridView(this);
-        gradeFilmes.setBackgroundColor(Color.parseColor("#010D3C"));
-        gradeFilmes.setColumnWidth(Tela.dp(this, FilmeAdapter.LARGURA_DP));
+        gradeFilmes.setBackgroundColor(Tema.MARINHO);
+        gradeFilmes.setColumnWidth(Tela.dp(this, Poster.LARGURA_DP));
         gradeFilmes.setNumColumns(GridView.AUTO_FIT);
-        gradeFilmes.setStretchMode(GridView.STRETCH_SPACING_UNIFORM);
-        gradeFilmes.setVerticalSpacing(Tela.dp(this, 10));
+        gradeFilmes.setStretchMode(GridView.STRETCH_SPACING);
+        gradeFilmes.setVerticalSpacing(Tela.dp(this, 15));
         gradeFilmes.setGravity(Gravity.CENTER_HORIZONTAL);
-        gradeFilmes.setPadding(Tela.dp(this, 16), Tela.dp(this, 20), Tela.dp(this, 16), Tela.dp(this, 20));
+        gradeFilmes.setPadding(Tema.margemX(this), Tela.dp(this, 9), Tema.margemX(this), Tema.margemY(this));
         gradeFilmes.setClipToPadding(false);
         gradeFilmes.setSelector(R.drawable.row_selector);
         gradeFilmes.setDrawSelectorOnTop(true);
@@ -203,6 +207,7 @@ public class MainActivity extends Activity {
         telaInicio = new android.widget.ScrollView(this);
         telaInicio.setBackgroundColor(Tema.MARINHO);
         telaInicio.setVisibility(View.GONE);
+        telaInicio.setVerticalScrollBarEnabled(false);
         telaInicio.setFillViewport(true);
         direita.addView(telaInicio, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -212,8 +217,11 @@ public class MainActivity extends Activity {
         android.widget.HorizontalScrollView rolaLetras = new android.widget.HorizontalScrollView(this);
         rolaLetras.setHorizontalScrollBarEnabled(false);
         letrasAZ = new LinearLayout(this);
-        letrasAZ.setPadding(Tela.dp(this, 16), Tela.dp(this, 12), Tela.dp(this, 16), 0);
+        letrasAZ.setPadding(Tema.margemX(this), 0, Tema.margemX(this), 0);
         rolaLetras.addView(letrasAZ);
+        tituloAZ = Tema.umaLinha(Tema.texto(this, "", 26, Tema.TEXTO, Tema.display(this)));
+        tituloAZ.setPadding(Tema.margemX(this), Tema.margemY(this), Tema.margemX(this), Tela.dp(this, 9));
+        painelAZ.addView(tituloAZ);
         painelAZ.addView(rolaLetras);
         gradeFilmes.setVisibility(View.VISIBLE);
         painelAZ.addView(gradeFilmes, new LinearLayout.LayoutParams(
@@ -237,6 +245,7 @@ public class MainActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         telaPrateleira = new android.widget.ScrollView(this);
         telaPrateleira.setBackgroundColor(Tema.MARINHO);
+        telaPrateleira.setVerticalScrollBarEnabled(false);
         telaPrateleira.setVisibility(View.GONE);
         telaPrateleira.setFillViewport(true);
         direita.addView(telaPrateleira, new FrameLayout.LayoutParams(
@@ -248,9 +257,9 @@ public class MainActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         status = new TextView(this);
-        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
+        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         status.setTypeface(Tema.forte(this));
-        status.setTextColor(Color.WHITE);
+        status.setTextColor(Tema.TEXTO);
         status.setGravity(Gravity.CENTER);
         status.setPadding(Tela.dp(this, 32), Tela.dp(this, 24), Tela.dp(this, 32), Tela.dp(this, 24));
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
@@ -335,11 +344,6 @@ public class MainActivity extends Activity {
                 carregar();
             }
         }));
-        String endereco = ListaRede.endereco();
-        if (endereco != null && !modoKids()) {
-            android.widget.Toast.makeText(this, "Enviar lista pelo navegador: " + endereco,
-                    android.widget.Toast.LENGTH_LONG).show();
-        }
     }
 
     @Override
@@ -800,7 +804,10 @@ public class MainActivity extends Activity {
                 : Sections.construir(visiveis, Preferencias.conjuntoFavoritos(this));
         visiveisParaBusca = new ArrayList<>(visiveis);
         status.setVisibility(View.GONE);
-        listaSecoes.setAdapter(new SectionAdapter(this, secoes));
+        SectionAdapter menu = new SectionAdapter(this, secoes);
+        menu.altura(listaSecoes.getHeight());
+        menu.focar(listaSecoes.hasFocus());
+        listaSecoes.setAdapter(menu);
 
         if (tituloAntes != null) {
             for (int i = 0; i < secoes.size(); i++) {
@@ -841,6 +848,15 @@ public class MainActivity extends Activity {
         }
 
         setTitle("Canais TV · " + visiveis.size() + " canais · " + origemAtual);
+    }
+
+    /** "Minha lista" do banner: a tela é refeita, então o foco volta para o mesmo botão. */
+    private void favoritarDoBanner(Channel canal) {
+        alternarFavorito(canal);
+        telaInicio.post(() -> {
+            View botao = telaInicio.findViewWithTag(Inicio.BOTAO_LISTA);
+            if (botao != null) botao.requestFocus();
+        });
     }
 
     private void alternarFavorito(Channel canal) {
@@ -911,7 +927,8 @@ public class MainActivity extends Activity {
         if (secao.esCabecalho) return;
         secaoAtual = posicao;
 
-        esconderTelas();
+        esconderTelas(secao.esAoVivo ? gradeAoVivo : secao.esPrateleira ? telaPrateleira
+                : secao.esInicio ? telaInicio : null);
         if (secao.esAoVivo) {
             status.setVisibility(View.GONE);
             gradeAoVivo.setVisibility(View.VISIBLE);
@@ -936,7 +953,7 @@ public class MainActivity extends Activity {
             telaInicio.setVisibility(View.VISIBLE);
             if (inicioMontadoPara != secoes) {
                 inicioMontadoPara = secoes;
-                Inicio.montar(this, telaInicio, secoes, todos, this::abrirCanal);
+                Inicio.montar(this, telaInicio, secoes, todos, this::abrirCanal, this::favoritarDoBanner);
             }
             return;
         }
@@ -944,6 +961,7 @@ public class MainActivity extends Activity {
             status.setVisibility(View.GONE);
             painelAZ.setVisibility(View.VISIBLE);
             letrasAZ.setVisibility(View.GONE);
+            tituloAZ.setText(SectionAdapter.limpo(secao.titulo));
             if (!(gradeFilmes.getAdapter() instanceof FilmeAdapter)
                     || gradeFilmes.getAdapter().getCount() != secao.canais.size()) {
                 gradeFilmes.setAdapter(new FilmeAdapter(this, secao.canais, Preferencias.conjuntoFavoritos(this)));
@@ -958,7 +976,7 @@ public class MainActivity extends Activity {
                 startActivity(new Intent(this, BuscaActivity.class));
             } else {
                 status.setVisibility(View.VISIBLE);
-                status.setText("Pressione OK para buscar canais");
+                status.setText("Pressione OK para buscar canais, filmes e séries");
                 listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
             }
             return;
@@ -967,6 +985,7 @@ public class MainActivity extends Activity {
         if (secao.esAjustes) {
             if (abrirAcoes) {
                 startActivity(new Intent(this, AjustesActivity.class));
+                overridePendingTransition(0, 0); // mesmo rail: sem animação parece a mesma tela
             } else {
                 status.setVisibility(View.VISIBLE);
                 status.setText("Pressione OK para abrir os ajustes");
@@ -1002,12 +1021,13 @@ public class MainActivity extends Activity {
         }, "guia").start();
     }
 
-    private void esconderTelas() {
-        telaInicio.setVisibility(View.GONE);
+    /** ``manter`` fica como está: escondê-la, mesmo por um instante, derrubaria o foco dela. */
+    private void esconderTelas(View manter) {
+        if (manter != telaInicio) telaInicio.setVisibility(View.GONE);
         listaCanais.setVisibility(View.GONE);
         painelAZ.setVisibility(View.GONE);
-        gradeAoVivo.setVisibility(View.GONE);
-        telaPrateleira.setVisibility(View.GONE);
+        if (manter != gradeAoVivo) gradeAoVivo.setVisibility(View.GONE);
+        if (manter != telaPrateleira) telaPrateleira.setVisibility(View.GONE);
         azAberto = null;
     }
 
@@ -1026,7 +1046,34 @@ public class MainActivity extends Activity {
         public void verTodos(Section secao) {
             abrirAZ(secao);
         }
+
+        @Override
+        public void verTodosRelevancia(Section secao) {
+            abrirTodos(secao);
+        }
     };
+
+    /** Catálogo inteiro da seção na ordem de relevância (em alta/popularidade), sem índice A a Z. */
+    private void abrirTodos(Section secao) {
+        final List<Channel> ordem = new ArrayList<>();
+        java.util.Set<String> vistos = new java.util.HashSet<>();
+        for (Channel c : secao.canais) { // secao.canais já vem ordenado por relevância
+            String chave = c.name.replaceAll("\\s*[\\[(][^)\\]]*[)\\]]", "").trim()
+                    .toLowerCase(java.util.Locale.ROOT);
+            if (vistos.add(chave)) ordem.add(c);
+        }
+        telaPrateleira.setVisibility(View.GONE);
+        painelAZ.setVisibility(View.VISIBLE);
+        letrasAZ.setVisibility(View.GONE);
+        letrasAZ.removeAllViews();
+        gradeFilmes.setAdapter(new FilmeAdapter(this, ordem, Preferencias.conjuntoFavoritos(this)));
+        gradeFilmes.setSelection(0);
+        Section aberta = secoes.get(secaoAtual);
+        tituloAZ.setText(SectionAdapter.limpo(aberta.titulo)
+                + (aberta == secao ? "" : " · " + secao.titulo));
+        azAberto = aberta; // Voltar refaz a página da seção, não a do gênero escolhido
+        gradeFilmes.post(() -> gradeFilmes.requestFocus());
+    }
 
     /** Catálogo inteiro da seção em ordem alfabética, com as letras em cima para pular. */
     private void abrirAZ(Section secao) {
@@ -1037,19 +1084,20 @@ public class MainActivity extends Activity {
         telaPrateleira.setVisibility(View.GONE);
         painelAZ.setVisibility(View.VISIBLE);
         letrasAZ.setVisibility(View.VISIBLE);
+        tituloAZ.setText(SectionAdapter.limpo(secao.titulo));
         letrasAZ.removeAllViews();
         String[] letras = {"#", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O",
                 "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"};
         for (String l : letras) {
             TextView t = new TextView(this);
             t.setText(l);
-            t.setTextSize(18);
+            t.setTextSize(15);
             t.setTypeface(Tema.forte(this));
             t.setTextColor(Tema.TEXTO);
             t.setGravity(Gravity.CENTER);
             t.setFocusable(true);
             t.setClickable(true);
-            t.setBackground(Inicio.moldura(this));
+            t.setBackground(Tema.fundoCartao(this));
             t.setOnClickListener(v -> gradeFilmes.requestFocus());
             t.setOnFocusChangeListener((v, foco) -> {
                 if (!foco) return;
@@ -1063,7 +1111,9 @@ public class MainActivity extends Activity {
                     }
                 }
             });
-            letrasAZ.addView(t, new LinearLayout.LayoutParams(Tela.dp(this, 36), Tela.dp(this, 36)));
+            LinearLayout.LayoutParams lpLetra = new LinearLayout.LayoutParams(Tela.dp(this, 33), Tela.dp(this, 33));
+            lpLetra.rightMargin = Tela.dp(this, 4);
+            letrasAZ.addView(t, lpLetra);
         }
         gradeFilmes.setAdapter(new FilmeAdapter(this, ordem, Preferencias.conjuntoFavoritos(this)));
         gradeFilmes.setSelection(0);
@@ -1119,7 +1169,7 @@ public class MainActivity extends Activity {
         }
         if (keyCode == KeyEvent.KEYCODE_BACK && azAberto != null) {
             Section voltar = azAberto;
-            esconderTelas();
+            esconderTelas(null);
             telaPrateleira.setVisibility(View.VISIBLE);
             prateleiraMontada = voltar;
             listaSecoes.requestFocus();

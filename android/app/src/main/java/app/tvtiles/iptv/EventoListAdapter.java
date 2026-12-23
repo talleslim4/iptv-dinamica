@@ -1,8 +1,6 @@
 package app.tvtiles.iptv;
 
 import android.content.Context;
-import android.graphics.Color;
-import android.graphics.Typeface;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
@@ -51,8 +49,8 @@ public class EventoListAdapter extends BaseAdapter {
 
             hora = new TextView(contexto);
             hora.setTextSize(15);
-            hora.setTypeface(Typeface.DEFAULT_BOLD);
-            hora.setTextColor(Color.parseColor("#65D7FB"));
+            hora.setTypeface(Tema.mono(contexto));
+            hora.setTextColor(Tema.CIANO);
             hora.setPadding(0, Tela.dp(contexto, 4), Tela.dp(contexto, 22), 0);
             hora.setWidth((int) (120 * contexto.getResources().getDisplayMetrics().density));
             linha.addView(hora);
@@ -61,11 +59,11 @@ public class EventoListAdapter extends BaseAdapter {
             textos.setOrientation(LinearLayout.VERTICAL);
             confronto = new TextView(contexto);
             confronto.setTextSize(19);
-            confronto.setTypeface(Typeface.DEFAULT_BOLD);
-            confronto.setTextColor(Color.WHITE);
+            confronto.setTypeface(Tema.forte(contexto));
+            confronto.setTextColor(Tema.TEXTO);
             detalhe = new TextView(contexto);
             detalhe.setTextSize(13);
-            detalhe.setTextColor(Color.parseColor("#A9C4F5"));
+            detalhe.setTextColor(Tema.TEXTO_2);
             textos.addView(confronto);
             textos.addView(detalhe);
             linha.addView(textos);

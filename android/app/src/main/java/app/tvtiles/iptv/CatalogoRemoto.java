@@ -189,6 +189,48 @@ public final class CatalogoRemoto {
         return f;
     }
 
+    /**
+     * Sinopses em pt-BR (do TMDB, publicadas no Pages) em 256 arquivos pequenos: são mais de
+     * 30 mil títulos, e a TV só baixa e lê o pedaço do título que está na tela.
+     */
+    public static final String URL_SINOPSES = "https://talleslim4.github.io/iptv-dinamica/sinopses/";
+    private static final Map<String, String> SINOPSES =
+            java.util.Collections.synchronizedMap(new HashMap<String, String>());
+    private static final ExecutorService FILA_SINOPSES = Executors.newSingleThreadExecutor();
+
+    /** Põe a sinopse no texto quando ela chegar; sem sinopse, o texto fica escondido. */
+    public static void sinopse(Channel c, android.widget.TextView alvo) {
+        final String titulo = c.name.replaceAll(" \\(\\d{4}\\)$", "");
+        final String tipo = GRUPO_SERIES.equals(c.group) ? "s\t" : "f\t";
+        final String chave = tipo + c.name;
+        final Context ctx = alvo.getContext().getApplicationContext();
+        alvo.setTag(chave);
+        String pronta = SINOPSES.get(chave);
+        alvo.setText(pronta);
+        alvo.setVisibility(pronta == null || pronta.isEmpty() ? android.view.View.GONE : android.view.View.VISIBLE);
+        if (pronta != null) return;
+        FILA_SINOPSES.execute(() -> {
+            // Mesma conta do gerar_sinopses.py: o ano fica fora para os dois nomes caírem juntos.
+            String nome = String.format(java.util.Locale.ROOT, "%02x", titulo.hashCode() & 0xff);
+            String txt = baixarComCache(ctx, "sinopse-" + nome, URL_SINOPSES + nome + ".txt");
+            if (txt == null) return; // sem rede: tenta de novo quando o título voltar à tela
+            String exata = null, semAno = null;
+            for (String linha : txt.split("\n")) {
+                if (linha.startsWith(chave + "\t")) exata = linha.substring(chave.length() + 1).trim();
+                else if (linha.startsWith(tipo + titulo + "\t")) {
+                    semAno = linha.substring(tipo.length() + titulo.length() + 1).trim();
+                }
+            }
+            final String achada = exata != null ? exata : semAno != null ? semAno : "";
+            SINOPSES.put(chave, achada);
+            alvo.post(() -> {
+                if (!chave.equals(alvo.getTag()) || achada.isEmpty()) return;
+                alvo.setText(achada);
+                alvo.setVisibility(android.view.View.VISIBLE);
+            });
+        });
+    }
+
     private static void marcarInfantis(String fichas, String detalhes) {
         if (fichas == null) return;
         Map<String, String> idade = new HashMap<>();
@@ -399,6 +441,21 @@ public final class CatalogoRemoto {
     static Map<String, String> basesFilmes(Context contexto) {
         Fontes.atualizar(contexto);
         return CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
+    }
+
+    /** Texto de um endereço absoluto (fora do site de filmes), com cópia local de 6 h. */
+    private static String baixarComCache(Context contexto, String nome, String url) {
+        File cache = new File(contexto.getCacheDir(), "filmes-" + nome + ".cache");
+        if (fresco(cache)) {
+            String texto = ler(cache);
+            if (texto != null && texto.length() > 50) return texto;
+        }
+        String baixado = baixar(url);
+        if (baixado != null && baixado.length() > 50) {
+            gravar(cache, baixado);
+            return baixado;
+        }
+        return cache.exists() ? ler(cache) : null;
     }
 
     private static String textoComCache(Context contexto, String nome) {

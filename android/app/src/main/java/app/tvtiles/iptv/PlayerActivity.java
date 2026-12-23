@@ -58,6 +58,16 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     static List<Channel> zapLista;
     static int zapPos = -1;
 
+    /**
+     * Qual player usar neste aparelho: ExoPlayer/Media3 no potente (API 23+,
+     * mesma linha de Capacidade.PELO_HARDWARE), MediaPlayer no fraco (ex.: 4.4).
+     * O despacho é só pela classe-alvo do Intent; os EXTRA_*, o zap (zapLista/
+     * zapPos) e o contrato de resultado ("terminou") são compartilhados.
+     */
+    static Class<?> classeDoPlayer() {
+        return Capacidade.PELO_HARDWARE ? PlayerExoActivity.class : PlayerActivity.class;
+    }
+
     /** Intent que abre um canal (todas as fontes, na ordem). */
     static android.content.Intent intentPara(android.content.Context ctx, Channel canal) {
         int total = canal.fontes.size();
@@ -70,7 +80,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             agentes[i] = f.userAgent;
             qualidades[i] = f.qualidade;
         }
-        android.content.Intent abrir = new android.content.Intent(ctx, PlayerActivity.class);
+        android.content.Intent abrir = new android.content.Intent(ctx, classeDoPlayer());
         abrir.putExtra(EXTRA_NOME, canal.name);
         abrir.putExtra(EXTRA_CAPA, canal.logo);
         abrir.putExtra(EXTRA_URLS, urls);
@@ -105,34 +115,14 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private String rotuloCanal(int pos) {
         int n = zapLista.size();
         int i = (pos + n) % n;
-        return String.format(java.util.Locale.ROOT, "%03d", i + 1) + " · " + zapLista.get(i).name;
+        return String.format(java.util.Locale.ROOT, "%03d", i + 1) + " · " + GradeAoVivo.nomeLimpo(zapLista.get(i).name);
     }
 
-    /** Faixa 8 bit no canto: canal anterior, atual (grande) e seguinte; some em 4 s. */
+    /** Faixa no canto: canal anterior, atual (grande) e seguinte; some em 4 s. */
     private void mostrarFaixaCanal(FrameLayout raiz) {
         if (!podeZapear()) return;
-        TextView faixa = new TextView(this);
-        faixa.setTypeface(Tema.forte(this));
-        faixa.setTextColor(Tema.TEXTO);
-        faixa.setLineSpacing(0, 1.15f);
-        String txt = "<font color='#A9C4F5'>▲ " + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos - 1))
-                + "</font><br><big><big>" + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos))
-                + "</big></big><br><font color='#A9C4F5'>▼ "
-                + android.text.TextUtils.htmlEncode(rotuloCanal(zapPos + 1)) + "</font>";
-        faixa.setText(android.text.Html.fromHtml(txt));
-        faixa.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
-        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
-        fundo.setColor(0xF2010D3C);
-        fundo.setStroke(Tela.dp(this, 3), Tema.CIANO);
-        faixa.setBackground(fundo);
-        int p = Tela.dp(this, 16);
-        faixa.setPadding(p, Tela.dp(this, 12), p, Tela.dp(this, 12));
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
-        lp.gravity = Gravity.TOP | Gravity.START;
-        lp.leftMargin = Tela.dp(this, 28);
-        lp.topMargin = Tela.dp(this, 24);
-        raiz.addView(faixa, lp);
+        View faixa = ControlesPlayer.faixaCanal(raiz, rotuloCanal(zapPos - 1),
+                rotuloCanal(zapPos), rotuloCanal(zapPos + 1));
         relogio.postDelayed(() -> faixa.setVisibility(View.GONE), 4000);
     }
 
@@ -144,9 +134,9 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private static final int AVISO_MS = 2600;
 
     // Barra de reprodução (filmes e séries): progresso, tempo, avançar e voltar.
-    private FrameLayout barra;
+    private ControlesPlayer barra;
     private TextView barraTitulo;
-    private ProgressBar barraProgresso;
+    private BarraTempo barraProgresso;
     private TextView barraTempo;
     private TextView barraDica;
     private TextView barraSub;
@@ -246,7 +236,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         EntradaTv.liberarSom(this);
 
         if (fontes.isEmpty()) {
-            status.setText("Canal sem fonte.\nVoltar retorna à lista.");
+            status.setText("Sem transmissão agora.\nVoltar retorna à lista.");
         }
     }
 
@@ -304,17 +294,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         raiz.addView(cortina, new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
 
-        status = new TextView(this);
-        status.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
-        status.setTextColor(0xFFFFFFFF);
-        status.setBackgroundColor(0xB3000000);
-        status.setPadding(Tela.dp(this, 28), Tela.dp(this, 14), Tela.dp(this, 28), Tela.dp(this, 14));
+        status = ControlesPlayer.aviso(raiz);
         status.setText(mensagemSintonizando());
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
-        lp.gravity = Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL;
-        lp.bottomMargin = 48;
-        raiz.addView(status, lp);
 
         legenda = new TextView(this);
         legenda.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
@@ -336,75 +317,14 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     }
 
     private void montarBarra(FrameLayout raiz) {
-        barra = new FrameLayout(this);
-        android.graphics.drawable.GradientDrawable painelBarra = new android.graphics.drawable.GradientDrawable();
-        painelBarra.setColor(0xF2010D3C);
-        barra.setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[]{
-                new android.graphics.drawable.ColorDrawable(0xFF000000), painelBarra}));
-        ((android.graphics.drawable.LayerDrawable) barra.getBackground()).setLayerInset(1, 0, Tela.dp(this, 4), 0, 0);
-        android.widget.LinearLayout coluna = new android.widget.LinearLayout(this);
-        coluna.setOrientation(android.widget.LinearLayout.VERTICAL);
-        int m = Tela.dp(this, 40);
-        coluna.setPadding(m, Tela.dp(this, 20), m, Tela.dp(this, 22));
-
-        barraTitulo = new TextView(this);
-        barraTitulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 24);
-        barraTitulo.setTextColor(0xFFFFFFFF);
-        barraTitulo.setTypeface(Tema.forte(this));
-        barraTitulo.setSingleLine(true);
-        barraTitulo.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        coluna.addView(barraTitulo);
-        barraSub = new TextView(this);
-        barraSub.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        barraSub.setTextColor(Tema.TEXTO_2);
-        barraSub.setSingleLine(true);
-        coluna.addView(barraSub);
-
-        barraProgresso = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
-        barraProgresso.setMax(1000);
-        barraProgresso.setProgressDrawable(desenhoBarra());
-        android.widget.LinearLayout.LayoutParams lpBarra = new android.widget.LinearLayout.LayoutParams(
-                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, Tela.dp(this, 12));
-        lpBarra.topMargin = Tela.dp(this, 14);
-        coluna.addView(barraProgresso, lpBarra);
-
-        android.widget.LinearLayout linha = new android.widget.LinearLayout(this);
-        linha.setOrientation(android.widget.LinearLayout.HORIZONTAL);
-        linha.setPadding(0, Tela.dp(this, 10), 0, 0);
-        barraTempo = new TextView(this);
-        barraTempo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
-        barraTempo.setTextColor(0xFFFFFFFF);
-        barraTempo.setTypeface(Tema.forte(this));
-        linha.addView(barraTempo, new android.widget.LinearLayout.LayoutParams(
-                0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
-        barraDica = new TextView(this);
-        barraDica.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        barraDica.setTextColor(Tema.TEXTO_2);
-        linha.addView(barraDica);
-        coluna.addView(linha);
-
-        barra.addView(coluna, new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT,
-                Gravity.BOTTOM));
+        barra = new ControlesPlayer(this);
+        barraTitulo = barra.titulo;
+        barraSub = barra.sub;
+        barraTempo = barra.tempo;
+        barraDica = barra.dica;
+        barraProgresso = barra.progresso;
         barra.setVisibility(View.GONE);
-        raiz.addView(barra, new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT,
-                Gravity.BOTTOM));
-    }
-
-    private android.graphics.drawable.Drawable desenhoBarra() {
-        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
-        fundo.setColor(0xFF12306E);
-        fundo.setStroke(Tela.dp(this, 2), 0xFF000000);
-        android.graphics.drawable.GradientDrawable cheio = new android.graphics.drawable.GradientDrawable();
-        cheio.setColor(Tema.CORAL);
-        android.graphics.drawable.LayerDrawable camadas = new android.graphics.drawable.LayerDrawable(
-                new android.graphics.drawable.Drawable[]{fundo,
-                        new android.graphics.drawable.ClipDrawable(cheio, Gravity.START,
-                                android.graphics.drawable.ClipDrawable.HORIZONTAL)});
-        camadas.setId(0, android.R.id.background);
-        camadas.setId(1, android.R.id.progress);
-        return camadas;
+        raiz.addView(barra, new FrameLayout.LayoutParams(-1, -1));
     }
 
     /** Filme ou episódio (tem duração); canal ao vivo não tem. */
@@ -444,13 +364,14 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         try {
             long total = player.getDuration();
             long agora = alvoBusca >= 0 ? alvoBusca : player.getCurrentPosition();
-            barraProgresso.setProgress((int) (agora * 1000 / total));
+            barraProgresso.setFracao(agora / (float) total);
+        barra.pausado(pausadoPeloUsuario);
             String texto = tempo(agora) + " / " + tempo(total);
             if (alvoBusca >= 0) {
                 long dif = alvoBusca - player.getCurrentPosition();
                 texto += "    " + (dif >= 0 ? "+" : "−") + tempo(Math.abs(dif));
             } else if (pausadoPeloUsuario) {
-                texto += "    ❚❚ Pausado";
+                texto = "Pausado  " + texto;
             }
             barraTempo.setText(texto);
         } catch (IllegalStateException ignored) {
@@ -511,57 +432,15 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     }
 
     private void montarPainel(FrameLayout raiz) {
-        painel = new android.widget.LinearLayout(this);
-        painel.setOrientation(android.widget.LinearLayout.VERTICAL);
-        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
-        fundo.setColor(0xF202195C);
-        fundo.setStroke(Tela.dp(this, 4), 0xFF000000);
-        painel.setBackground(fundo);
-        int p = Tela.dp(this, 22);
-        painel.setPadding(p, p, p, p);
-        painel.setVisibility(View.GONE);
-        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(Tela.dp(this, 380),
-                FrameLayout.LayoutParams.MATCH_PARENT);
-        lp.gravity = Gravity.END;
-        raiz.addView(painel, lp);
+        painel = ControlesPlayer.painelLateral(raiz);
     }
 
     private TextView tituloPainel(String t) {
-        TextView v = new TextView(this);
-        v.setText(t);
-        v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
-        v.setTextColor(Tema.TEXTO_2);
-        v.setTypeface(Tema.forte(this));
-        v.setPadding(0, Tela.dp(this, 14), 0, Tela.dp(this, 8));
-        return v;
+        return ControlesPlayer.tituloPainel(this, t);
     }
 
     private TextView opcao(String texto, boolean marcada, View.OnClickListener acao) {
-        TextView v = new TextView(this);
-        v.setText((marcada ? "✓ " : "   ") + texto);
-        v.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
-        v.setTypeface(Tema.forte(this));
-        v.setTextColor(marcada ? Tema.CIANO : Tema.TEXTO);
-        v.setFocusable(true);
-        v.setClickable(true);
-        v.setPadding(Tela.dp(this, 14), Tela.dp(this, 10), Tela.dp(this, 14), Tela.dp(this, 10));
-        android.graphics.drawable.StateListDrawable s = new android.graphics.drawable.StateListDrawable();
-        android.graphics.drawable.GradientDrawable foco = new android.graphics.drawable.GradientDrawable();
-        foco.setColor(Tema.CIANO);
-        foco.setStroke(Tela.dp(this, 3), 0xFF000000);
-        android.graphics.drawable.GradientDrawable normal = new android.graphics.drawable.GradientDrawable();
-        normal.setColor(Tema.CARTAO);
-        normal.setStroke(Tela.dp(this, 3), 0xFF000000);
-        s.addState(new int[]{android.R.attr.state_focused}, foco);
-        s.addState(new int[]{}, normal);
-        v.setBackground(s);
-        v.setOnFocusChangeListener((x, tem) -> v.setTextColor(tem ? Tema.MARINHO : (marcada ? Tema.CIANO : Tema.TEXTO)));
-        v.setOnClickListener(acao);
-        android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
-                android.widget.LinearLayout.LayoutParams.MATCH_PARENT, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT);
-        lp.bottomMargin = Tela.dp(this, 6);
-        v.setLayoutParams(lp);
-        return v;
+        return ControlesPlayer.opcao(this, texto, marcada, acao);
     }
 
     /** ▼ com a barra aberta: legendas (faixas de texto da fonte) e áudio (faixas de som). */
@@ -598,7 +477,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     prefsLegenda().edit().putString("idioma", l == null || l.isEmpty() ? "*" : l).apply();
                 } catch (RuntimeException e) {
                     status.setVisibility(View.VISIBLE);
-                    status.setText("Essa legenda não abriu nesta fonte");
+                    status.setText("Essa legenda não abriu");
                 }
                 fecharPainel();
             });
@@ -610,9 +489,10 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
             aviso.setText(CatalogoFilmesSaimo.LEGENDADO.equals(q)
                     ? "Nesta versão a legenda já vem gravada na imagem."
-                    : "Esta fonte não traz legendas separadas. Para legenda, escolha a versão Legendado na página.");
+                    : "Este vídeo não tem legendas separadas. Para legenda, escolha Legendado na página do título.");
             aviso.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
             aviso.setTextColor(Tema.TEXTO_2);
+            aviso.setTypeface(Tema.corpo(this));
             painel.addView(aviso);
         }
 
@@ -641,7 +521,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     player.selectTrack(faixa);
                 } catch (RuntimeException e) {
                     status.setVisibility(View.VISIBLE);
-                    status.setText("Esse áudio não abriu nesta fonte");
+                    status.setText("Esse áudio não abriu");
                 }
                 fecharPainel();
             }));
@@ -655,6 +535,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         nota.setText("A escolha de legenda fica guardada. Voltar fecha.");
         nota.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
         nota.setTextColor(Tema.TEXTO_2);
+        nota.setTypeface(Tema.corpo(this));
         nota.setPadding(0, Tela.dp(this, 14), 0, 0);
         painel.addView(nota);
 
@@ -679,12 +560,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         if (rotulo != null && chave != null) sub.append(rotulo).append("  ·  ");
         String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
         if (q != null && !q.isEmpty()) sub.append(q).append("  ·  ");
-        sub.append("fonte ").append(indice + 1).append(" de ").append(fontes.size());
-        sub.append("  ·  Legendas: ").append(legendaAtual());
+        sub.append("Legendas: ").append(legendaAtual());
         barraSub.setText(sub.toString());
-        String dica = "◀ ▶ voltar e avançar";
-        if (fontes.size() > 1) dica += " · ▲ trocar fonte";
-        dica += " · ▼ áudio e legendas · OK pausa";
+        String dica = "◀ ▶ 10 s";
+        if (fontes.size() > 1) dica += "  ·  ▲ outra transmissão";
+        dica += "  ·  ▼ áudio e legendas  ·  OK pausa";
         barraDica.setText(dica);
         status.setVisibility(View.GONE);
         barra.setVisibility(View.VISIBLE);
@@ -768,38 +648,17 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     }
 
     private String mensagemSintonizando() {
-        if (fontes.isEmpty()) {
-            return "Sem fonte para " + nome + ".";
-        }
-        StringBuilder texto = new StringBuilder("Sintonizando ").append(nome).append('…');
-        StringBuilder detalhe = new StringBuilder();
-        if (fontes.size() > 1) {
-            detalhe.append("fonte ").append(indice + 1).append('/').append(fontes.size());
-        }
+        if (fontes.isEmpty()) return nome + " está sem transmissão agora.";
         String qualidade = fontes.get(indice).qualidade;
-        if (qualidade != null && !qualidade.isEmpty()) {
-            if (detalhe.length() > 0) {
-                detalhe.append(" · ");
-            }
-            detalhe.append(qualidade);
-        }
-        if (detalhe.length() > 0) {
-            texto.append(" (").append(detalhe).append(')');
-        }
-        return texto.toString();
+        return "Abrindo " + Poster.semAno(nome) + "…"
+                + (qualidade == null || qualidade.isEmpty() ? "" : " (" + qualidade + ")");
     }
 
     private String mensagemTocando() {
-        StringBuilder texto = new StringBuilder("Tocando · fonte ")
-                .append(indice + 1).append('/').append(fontes.size());
         String qualidade = fontes.get(indice).qualidade;
-        if (qualidade != null && !qualidade.isEmpty()) {
-            texto.append(" · ").append(qualidade);
-        }
-        if (fontes.size() > 1) {
-            texto.append("  ◀ ▶ troca");
-        }
-        return texto.toString();
+        return "Tocando" + (qualidade == null || qualidade.isEmpty() ? "" : " · " + qualidade)
+                + (fontes.size() > 1 && !getIntent().getBooleanExtra(EXTRA_VOD, false)
+                        ? "  ·  ◀ ▶ outra transmissão" : "");
     }
 
     private final Runnable esconderAviso = () -> {
@@ -906,8 +765,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     + Math.min(fontes.size(), Sonda.MAX_TESTADAS) + " de "
                     + fontes.size() + " fontes de " + nome);
             status.setVisibility(View.VISIBLE);
-            status.setText("Testando as fontes de " + nome + "… ("
-                    + Math.min(fontes.size(), Sonda.MAX_TESTADAS) + ")");
+            status.setText("Procurando a melhor transmissão de " + nome + "…");
             Sonda.testar(this, fontes, resultados -> {
                 emSonda = false;
                 if (isFinishing() || isDestroyed() || player != null) {
@@ -1223,8 +1081,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private void mostrarSemSinal() {
         preparando = false;
         status.setVisibility(View.VISIBLE);
-        status.setText("Sem sinal deste canal (" + fontes.size() + " fonte(s) tentada(s)).\n"
-                + "OK tenta de novo · ◀ ▶ escolhe a fonte · Voltar retorna à lista.");
+        status.setText("Sem sinal agora.\n"
+                + "OK tenta de novo  ·  ◀ ▶ outra transmissão  ·  Voltar retorna à lista");
     }
 
     /** Troca de fonte na mão, sem marcar falha. */

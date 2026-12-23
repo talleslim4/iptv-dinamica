@@ -3,10 +3,8 @@ package app.tvtiles.iptv;
 import android.app.Activity;
 import android.content.Intent;
 import android.graphics.drawable.GradientDrawable;
-import android.graphics.drawable.StateListDrawable;
 import android.os.Bundle;
 import android.text.TextUtils;
-import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.FrameLayout;
@@ -19,14 +17,15 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * Página do filme no visual 8 bit (esboço "Detalhe"): capa grande à direita,
- * título, ano, gêneros, classificação e nota; Assistir/Continuar, Do início,
- * Minha lista; e as versões (dublado/legendado com a qualidade) para escolher.
+ * Página do filme: capa grande à direita com escurecimento, selos, título, dados e
+ * sinopse; Assistir/Continuar, Do início, Minha lista; e o idioma de reprodução.
  */
 public class FilmeActivity extends Activity {
 
     /** O filme vem por aqui (mesmo processo); sem ele a tela fecha. */
     static Channel filme;
+    /** Já abre tocando ("Assistir agora" do Início); Voltar do player cai nesta página. */
+    static final String EXTRA_TOCAR = "tocar";
 
     private Channel canal;
     private LinearLayout botoes;
@@ -46,6 +45,7 @@ public class FilmeActivity extends Activity {
         if (fontesDe("dub").isEmpty()) versao = "leg";
         if (fontesDe("leg").isEmpty()) versao = "dub";
         montar();
+        if (savedInstanceState == null && getIntent().getBooleanExtra(EXTRA_TOCAR, false)) tocar(false);
     }
 
     @Override
@@ -75,162 +75,148 @@ public class FilmeActivity extends Activity {
     private void montar() {
         FrameLayout raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Tema.MARINHO);
-
-        // Capa grande à direita, com o marinho entrando por cima dela pela esquerda.
-        ImageView capa = new ImageView(this);
-        capa.setScaleType(ImageView.ScaleType.CENTER_CROP);
-        FrameLayout.LayoutParams lpCapa = new FrameLayout.LayoutParams(dp(420), -1);
-        lpCapa.gravity = Gravity.END;
-        raiz.addView(capa, lpCapa);
-        if (canal.logo != null) {
-            String grande = canal.logo.replace("/w185/", "/w342/");
-            LogoLoader.get().carregar(grande, capa);
-        }
-        View veu = new View(this);
-        veu.setBackground(new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
-                new int[]{Tema.MARINHO, 0xCC010D3C, 0x33010D3C}));
-        FrameLayout.LayoutParams lpVeu = new FrameLayout.LayoutParams(dp(420), -1);
-        lpVeu.gravity = Gravity.END;
-        raiz.addView(veu, lpVeu);
+        fundo(raiz, canal.logo, -1);
 
         LinearLayout coluna = new LinearLayout(this);
         coluna.setOrientation(LinearLayout.VERTICAL);
-        coluna.setPadding(dp(48), dp(30), dp(48), dp(24));
-        FrameLayout.LayoutParams lpCol = new FrameLayout.LayoutParams(-1, -1);
-        lpCol.rightMargin = dp(300);
-        raiz.addView(coluna, lpCol);
+        coluna.setPadding(Tema.margemX(this), Tema.margemY(this), 0, Tema.margemY(this));
+        raiz.addView(coluna, new FrameLayout.LayoutParams(dp(600), -1));
 
-        TextView voltar = texto("◀ Voltar", 15, Tema.TEXTO_2);
-        voltar.setTypeface(Tema.forte(this));
-        coluna.addView(voltar);
+        coluna.addView(Tema.voltar(this, v -> finish()), new LinearLayout.LayoutParams(-2, -2));
 
-        String nomeLimpo = canal.name.replaceAll(" \\(\\d{4}\\)$", "");
-        TextView titulo = texto(nomeLimpo, 38, Tema.TEXTO);
-        titulo.setTypeface(Tema.forte(this));
-        titulo.setMaxLines(2);
-        titulo.setEllipsize(TextUtils.TruncateAt.END);
-        titulo.setPadding(0, dp(10), 0, dp(8));
-        coluna.addView(titulo);
-
-        coluna.addView(linhaDados());
+        // O bloco do título fica centrado na altura que sobra.
+        coluna.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1f));
+        cabecalho(this, coluna, canal, qualidade(canal));
 
         botoes = new LinearLayout(this);
-        botoes.setOrientation(LinearLayout.HORIZONTAL);
         LinearLayout.LayoutParams lpB = new LinearLayout.LayoutParams(-2, -2);
-        lpB.topMargin = dp(26);
+        lpB.topMargin = dp(20);
         coluna.addView(botoes, lpB);
         montarBotoes();
 
-        TextView tituloVersao = texto("VERSÃO", 14, Tema.TEXTO_2);
-        tituloVersao.setTypeface(Tema.forte(this));
-        tituloVersao.setPadding(0, dp(28), 0, dp(8));
+        TextView tituloVersao = Tema.texto(this, "Idioma de reprodução", 14, Tema.TEXTO_2, Tema.forte(this));
+        tituloVersao.setPadding(0, dp(24), 0, dp(8));
         coluna.addView(tituloVersao);
         versoes = new LinearLayout(this);
-        versoes.setOrientation(LinearLayout.HORIZONTAL);
         coluna.addView(versoes);
         montarVersoes();
+        coluna.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1f));
 
-        TextView dica = texto("O legendado já vem com a legenda na imagem. Se uma fonte falhar, "
-                + "o app tenta a próxima sozinho.", 14, Tema.TEXTO_2);
-        dica.setPadding(0, dp(16), 0, 0);
-        coluna.addView(dica);
+        coluna.addView(Tema.texto(this, "Se uma transmissão oscilar, o app troca automaticamente "
+                + "para a melhor opção disponível.", 13, Tema.TEXTO_2, Tema.corpo(this)));
 
         setContentView(raiz);
         if (botoes.getChildCount() > 0) botoes.getChildAt(0).requestFocus();
     }
 
-    /** "2023 · Drama, História" + selo da classificação + nota. */
-    private View linhaDados() {
-        LinearLayout linha = new LinearLayout(this);
-        linha.setOrientation(LinearLayout.HORIZONTAL);
-        linha.setGravity(Gravity.CENTER_VERTICAL);
-        String[] f = CatalogoRemoto.ficha(canal);
-        StringBuilder t = new StringBuilder();
-        java.util.regex.Matcher ano = java.util.regex.Pattern.compile("\\((\\d{4})\\)$").matcher(canal.name);
-        if (f != null && !f[0].isEmpty()) t.append(f[0]);
-        else if (ano.find()) t.append(ano.group(1));
-        if (f != null && !f[3].isEmpty()) {
-            if (t.length() > 0) t.append("  ·  ");
-            String[] g = f[3].split("\\s*[,|/]\\s*");
-            for (int i = 0; i < g.length && i < 3; i++) {
-                if (i > 0) t.append(", ");
-                t.append(g[i]);
-            }
-        }
-        TextView dados = texto(t.toString(), 18, 0xFFDCE8FF);
-        linha.addView(dados);
+    /** Capa em tamanho grande à direita, escurecida em direção ao texto. Altura em px (-1 = tela toda). */
+    static void fundo(FrameLayout tela, String capa, int altura) {
+        android.content.Context ctx = tela.getContext();
+        FrameLayout raiz = new FrameLayout(ctx);
+        tela.addView(raiz, new FrameLayout.LayoutParams(-1, altura));
+        ImageView arte = new Inicio.ArteTopo(ctx);
+        raiz.addView(arte, new FrameLayout.LayoutParams(Tela.dp(ctx, 480), -1, Gravity.END));
+        LogoLoader.get().carregar(LogoLoader.grande(capa), arte);
+        View veu = new View(ctx);
+        veu.setBackground(Tema.veu(GradientDrawable.Orientation.LEFT_RIGHT, Tema.MARINHO));
+        FrameLayout.LayoutParams lv = new FrameLayout.LayoutParams(Tela.dp(ctx, 320), -1, Gravity.END);
+        lv.rightMargin = Tela.dp(ctx, 162);
+        raiz.addView(veu, lv);
+        View veuBaixo = new View(ctx);
+        veuBaixo.setBackground(Tema.veu(GradientDrawable.Orientation.BOTTOM_TOP, Tema.MARINHO));
+        raiz.addView(veuBaixo, new FrameLayout.LayoutParams(-1, Tela.dp(ctx, 200), Gravity.BOTTOM));
+    }
+
+    /** Selos, título, "2026 · Drama, História · ★ 7.4" e sinopse. Vale para filme e série. */
+    static void cabecalho(android.content.Context ctx, LinearLayout coluna, Channel c, String qualidade) {
+        String[] f = CatalogoRemoto.ficha(c);
+        LinearLayout selos = new LinearLayout(ctx);
+        LinearLayout.LayoutParams vao = new LinearLayout.LayoutParams(-2, -2);
+        vao.rightMargin = Tela.dp(ctx, 7);
+        if (!qualidade.isEmpty()) selos.addView(Tema.selo(ctx, qualidade, Tema.TRILHO, Tema.TEXTO), vao);
         if (f != null && !f[2].isEmpty()) {
-            linha.addView(selo(f[2], corIdade(f[2]), f[2].equals("L") ? Tema.MARINHO : Tema.TEXTO));
+            boolean claro = !f[2].equals("16") && !f[2].equals("18");
+            selos.addView(Tema.selo(ctx, idade(f[2]), corIdade(f[2]), claro ? 0xFF101010 : 0xFFFFFFFF), vao);
         }
-        if (tem4k()) linha.addView(selo("4K", Tema.CIANO, Tema.MARINHO));
-        else {
-            String q = Qualidade.selo(canal.fontes, null);
-            if (!q.isEmpty()) linha.addView(selo(q, Tema.ELETRICO, Tema.TEXTO));
-        }
-        if (f != null && !f[1].isEmpty()) {
+        if (selos.getChildCount() > 0) coluna.addView(selos);
+
+        TextView titulo = Tema.texto(ctx, Poster.semAno(c.name), 36, Tema.TEXTO, Tema.display(ctx));
+        titulo.setMaxLines(2);
+        titulo.setEllipsize(TextUtils.TruncateAt.END);
+        titulo.setPadding(0, Tela.dp(ctx, 8), 0, Tela.dp(ctx, 5));
+        coluna.addView(titulo);
+
+        String dados = Poster.dados(c, 3);
+        if (f != null) {
             try {
                 double nota = Double.parseDouble(f[1].replace(',', '.'));
-                if (nota > 0) {
-                    TextView n = texto(String.format(Locale.ROOT, "★ %.1f", nota), 18, Tema.CIANO);
-                    n.setTypeface(Tema.forte(this));
-                    n.setPadding(dp(14), 0, 0, 0);
-                    linha.addView(n);
-                }
+                if (nota > 0) dados = String.format(Locale.ROOT, "★ %.1f", nota) + (dados.isEmpty() ? "" : "  ·  " + dados);
             } catch (NumberFormatException ignorada) {
+                // sem nota
             }
         }
-        return linha;
+        if (!dados.isEmpty()) coluna.addView(Tema.umaLinha(Tema.texto(ctx, dados, 15, Tema.TEXTO_2, Tema.forte(ctx))));
+
+        TextView resumo = Tema.texto(ctx, "", 15, Tema.TEXTO, Tema.corpo(ctx));
+        resumo.setMaxLines(4);
+        resumo.setEllipsize(TextUtils.TruncateAt.END);
+        resumo.setLineSpacing(Tela.dp(ctx, 3), 1f);
+        resumo.setPadding(0, Tela.dp(ctx, 12), 0, 0);
+        coluna.addView(resumo);
+        CatalogoRemoto.sinopse(c, resumo);
     }
 
-    private boolean tem4k() {
-        for (Fonte f : canal.fontes) {
+    static String idade(String c) {
+        return c.equals("L") ? "Livre" : c.matches("\\d+") ? c + " anos" : c;
+    }
+
+    /** "4K", "Full HD", "HD" ou "" (não medido). */
+    static String qualidade(Channel c) {
+        for (Fonte f : c.fontes) {
             String u = (f.url + " " + f.qualidade).toLowerCase(Locale.ROOT);
-            if (u.contains("4k") || u.contains("2160") || u.contains("uhd")) return true;
+            if (u.contains("4k") || u.contains("2160") || u.contains("uhd")) return "4K";
         }
-        return false;
+        return porExtenso(Qualidade.selo(c.fontes, null));
     }
 
+    static String porExtenso(String selo) {
+        return "FHD".equals(selo) ? "Full HD" : selo;
+    }
+
+    /** Cores oficiais da classificação indicativa. */
     private static int corIdade(String c) {
         switch (c) {
             case "L": return 0xFF3FC75A;
             case "10": return 0xFF17A2E0;
             case "12": return 0xFFF2C200;
             case "14": return 0xFFF08A1C;
-            case "16": return 0xFFE2342B;
-            case "18": return 0xFF111111;
-            default: return Tema.CARTAO;
+            case "16": return 0xFFC62828;
+            case "18": return 0xFF000000;
+            default: return Tema.TEXTO_2;
         }
-    }
-
-    private TextView selo(String texto, int fundo, int cor) {
-        TextView s = texto(texto, 15, cor);
-        s.setTypeface(Tema.forte(this));
-        GradientDrawable d = new GradientDrawable();
-        d.setColor(fundo);
-        d.setStroke(dp(2), 0xFF000000);
-        s.setBackground(d);
-        s.setPadding(dp(8), dp(2), dp(8), dp(2));
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
-        lp.leftMargin = dp(14);
-        s.setLayoutParams(lp);
-        return s;
     }
 
     private void montarBotoes() {
         botoes.removeAllViews();
         long parou = getSharedPreferences("posicoes", MODE_PRIVATE).getLong(canal.name, 0);
         if (parou > 0) {
-            botoes.addView(botao("▶ Continuar de " + tempo(parou), true, v -> tocar(false)));
-            botoes.addView(botao("Do início", false, v -> tocar(true)));
+            botao(R.drawable.ic_play, "Continuar de " + tempo(parou), true, v -> tocar(false));
+            botao(R.drawable.ic_reiniciar, "Do início", false, v -> tocar(true));
         } else {
-            botoes.addView(botao("▶ Assistir", true, v -> tocar(false)));
+            botao(R.drawable.ic_play, "Assistir", true, v -> tocar(false));
         }
         boolean fav = Preferencias.ehFavorito(this, canal.name);
-        botoes.addView(botao(fav ? "★ Na minha lista" : "+ Minha lista", false, v -> {
+        botao(fav ? R.drawable.ic_certo : R.drawable.ic_mais, fav ? "Na minha lista" : "Minha lista", false, v -> {
             Preferencias.alternar(this, canal.name);
             montarBotoes();
             botoes.getChildAt(botoes.getChildCount() - 1).requestFocus();
-        }));
+        });
+    }
+
+    private void botao(int icone, String rotulo, boolean principal, View.OnClickListener acao) {
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
+        lp.rightMargin = dp(9);
+        botoes.addView(Tema.botao(this, icone, rotulo, principal, acao), lp);
     }
 
     private void montarVersoes() {
@@ -242,11 +228,13 @@ public class FilmeActivity extends Activity {
     private void addVersao(String qual, String nome) {
         List<Fonte> lista = fontesDe(qual);
         if (lista.isEmpty()) return;
-        String rotulo = (qual.equals(versao) ? "● " : "○ ") + nome + "  ·  "
-                + lista.size() + (lista.size() == 1 ? " fonte" : " fontes");
-        String q = Qualidade.selo(lista, null);
-        if (!q.isEmpty()) rotulo += "  ·  " + q;
-        TextView b = botao(rotulo, false, v -> {
+        String q = porExtenso(Qualidade.selo(lista, null));
+        boolean ativa = qual.equals(versao);
+        TextView b = Tema.novoChip(this, nome + (q.isEmpty() ? "" : " · " + q), ativa);
+        if (ativa) {
+            Tema.icone(b, R.drawable.ic_certo, b.getTextColors(), 16);
+        }
+        b.setOnClickListener(v -> {
             versao = qual;
             getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", qual).apply();
             montarVersoes();
@@ -255,33 +243,9 @@ public class FilmeActivity extends Activity {
             }
         });
         b.setTag(qual);
-        if (qual.equals(versao)) b.setTextColor(Tema.CIANO);
-        versoes.addView(b);
-    }
-
-    /** Botão 8 bit: cheio de ciano (principal) ou cartão; foco = borda ciano grossa. */
-    private TextView botao(String texto, boolean principal, View.OnClickListener acao) {
-        TextView b = texto(texto, 19, principal ? Tema.MARINHO : Tema.TEXTO);
-        b.setTypeface(Tema.forte(this));
-        b.setGravity(Gravity.CENTER);
-        b.setFocusable(true);
-        b.setClickable(true);
-        b.setPadding(dp(20), dp(11), dp(20), dp(11));
-        StateListDrawable s = new StateListDrawable();
-        GradientDrawable foco = new GradientDrawable();
-        foco.setColor(principal ? Tema.CIANO : 0xFF07307F);
-        foco.setStroke(dp(4), principal ? Tema.TEXTO : Tema.CIANO);
-        GradientDrawable normal = new GradientDrawable();
-        normal.setColor(principal ? 0xFF3FB4E0 : Tema.CARTAO);
-        normal.setStroke(dp(4), 0xFF000000);
-        s.addState(new int[]{android.R.attr.state_focused}, foco);
-        s.addState(new int[]{}, normal);
-        b.setBackground(s);
-        b.setOnClickListener(acao);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
-        lp.rightMargin = dp(14);
-        b.setLayoutParams(lp);
-        return b;
+        lp.rightMargin = dp(8);
+        versoes.addView(b, lp);
     }
 
     private void tocar(boolean doInicio) {
@@ -300,14 +264,6 @@ public class FilmeActivity extends Activity {
         return s >= 3600
                 ? String.format(Locale.ROOT, "%d:%02d:%02d", s / 3600, (s / 60) % 60, s % 60)
                 : String.format(Locale.ROOT, "%d:%02d", s / 60, s % 60);
-    }
-
-    private TextView texto(String conteudo, int tamanho, int cor) {
-        TextView t = new TextView(this);
-        t.setText(conteudo);
-        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, tamanho);
-        t.setTextColor(cor);
-        return t;
     }
 
     private int dp(int v) {

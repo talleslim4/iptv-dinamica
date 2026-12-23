@@ -2,9 +2,7 @@ package app.tvtiles.iptv;
 
 import android.app.Activity;
 import android.content.Intent;
-import android.graphics.Color;
 import android.graphics.drawable.Drawable;
-import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.StateListDrawable;
 import android.os.Bundle;
 import android.text.Editable;
@@ -19,7 +17,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
-import android.widget.ListView;
+import android.widget.GridView;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -49,7 +47,11 @@ public class BuscaActivity extends Activity {
 
     private EditText campo;
     private TextView dica;
-    private ListView lista;
+    private GridView lista;
+    private static final String[] FILTROS = {"Tudo", "Canais", "Filmes", "Séries"};
+    private LinearLayout chips;
+    /** Posição em {@link #FILTROS}. */
+    private int filtro;
     private TextView rodape;
     private Set<String> favoritos;
     private ChannelAdapter adaptador;
@@ -63,25 +65,24 @@ public class BuscaActivity extends Activity {
 
         LinearLayout raiz = new LinearLayout(this);
         raiz.setOrientation(LinearLayout.VERTICAL);
-        raiz.setBackgroundColor(Color.parseColor("#010D3C"));
-        int margem = dp(28);
-        raiz.setPadding(margem, dp(18), margem, dp(12));
+        raiz.setBackgroundColor(Tema.MARINHO);
+        raiz.setPadding(Tema.margemX(this), Tema.margemY(this), Tema.margemX(this), dp(18));
 
-        TextView titulo = new TextView(this);
-        titulo.setText("Buscar canal");
-        titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
-        titulo.setTypeface(Tema.forte(this));
-        titulo.setTextColor(Color.WHITE);
-        raiz.addView(titulo);
+        LinearLayout topo = new LinearLayout(this);
+        topo.setGravity(Gravity.CENTER_VERTICAL);
+        topo.addView(Tema.voltar(this, v -> finish()));
 
         // Clique do mouse ou OK no campo abre o teclado do aparelho.
         campo = new EditText(this);
-        campo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
-        campo.setTextColor(Color.WHITE);
-        campo.setHintTextColor(Color.parseColor("#6E6E78"));
-        campo.setHint("Digite o nome do canal");
+        campo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        campo.setTypeface(Tema.forte(this));
+        campo.setTextColor(Tema.TEXTO);
+        campo.setHintTextColor(Tema.DICA);
+        campo.setHint("Buscar canais, filmes e séries");
         campo.setBackground(fundoCampo());
-        campo.setPadding(dp(20), dp(10), dp(20), dp(10));
+        campo.setPadding(dp(15), dp(9), dp(15), dp(9));
+        Tema.icone(campo, R.drawable.ic_buscar, android.content.res.ColorStateList.valueOf(Tema.CIANO), 20);
+        campo.setCompoundDrawablePadding(dp(10));
         campo.setSingleLine(true);
         campo.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         campo.setImeOptions(EditorInfo.IME_ACTION_SEARCH | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
@@ -108,35 +109,48 @@ public class BuscaActivity extends Activity {
             irParaLista();
             return true;
         });
-        LinearLayout.LayoutParams lpCampo = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        lpCampo.topMargin = dp(10);
-        raiz.addView(campo, lpCampo);
+        LinearLayout.LayoutParams lpCampo = new LinearLayout.LayoutParams(0, dp(45), 1f);
+        lpCampo.leftMargin = dp(15);
+        lpCampo.rightMargin = dp(15);
+        topo.addView(campo, lpCampo);
+        dica = Tema.texto(this, "", 13, Tema.TEXTO_2, Tema.forte(this));
+        topo.addView(dica);
+        raiz.addView(topo);
 
-        dica = new TextView(this);
-        dica.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-        dica.setTextColor(Color.parseColor("#6E6E78"));
-        dica.setPadding(0, dp(4), 0, 0);
-        raiz.addView(dica);
+        LinearLayout linhaChips = new LinearLayout(this);
+        linhaChips.setGravity(Gravity.CENTER_VERTICAL);
+        linhaChips.setPadding(0, dp(15), 0, dp(12));
+        chips = new LinearLayout(this);
+        for (int i = 0; i < FILTROS.length; i++) {
+            final int qual = i;
+            TextView t = Tema.novoChip(this, FILTROS[i], i == 0);
+            t.setOnClickListener(v -> {
+                filtro = qual;
+                for (int j = 0; j < FILTROS.length; j++) Tema.chip((TextView) chips.getChildAt(j), j == qual);
+                filtrar(consulta.toString());
+            });
+            LinearLayout.LayoutParams lpChip = new LinearLayout.LayoutParams(-2, -2);
+            lpChip.rightMargin = dp(6);
+            chips.addView(t, lpChip);
+        }
+        linhaChips.addView(chips, new LinearLayout.LayoutParams(0, -2, 1f));
+        rodape = Tema.texto(this, "", 13, Tema.TEXTO_2, Tema.forte(this));
+        linhaChips.addView(rodape);
+        raiz.addView(linhaChips);
 
-        lista = new ListView(this);
-        lista.setBackgroundColor(Color.parseColor("#010D3C"));
-        lista.setDivider(null);
-        lista.setDividerHeight(0);
+        lista = new GridView(this);
+        lista.setNumColumns(2);
+        lista.setHorizontalSpacing(dp(12));
+        lista.setVerticalSpacing(dp(9));
         lista.setSelector(R.drawable.row_selector);
-        lista.setPadding(0, dp(6), 0, dp(6));
-        lista.setClipToPadding(false);
-        LinearLayout.LayoutParams lpLista = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f);
-        lpLista.topMargin = dp(6);
-        raiz.addView(lista, lpLista);
+        lista.setDrawSelectorOnTop(true);
+        lista.setVerticalScrollBarEnabled(false);
+        raiz.addView(lista, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 
-        rodape = new TextView(this);
-        rodape.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-        rodape.setTextColor(Color.parseColor("#A9C4F5"));
-        rodape.setGravity(Gravity.START);
-        rodape.setPadding(0, dp(8), 0, 0);
-        raiz.addView(rodape);
+        TextView ajuda = Tema.texto(this, "OK abre  ·  Segure OK para guardar na Minha lista  ·  Voltar sai da busca",
+                12, Tema.TEXTO_2, Tema.forte(this));
+        ajuda.setPadding(0, dp(9), 0, 0);
+        raiz.addView(ajuda);
 
         setContentView(raiz);
 
@@ -185,18 +199,26 @@ public class BuscaActivity extends Activity {
 
             // Campo em foco: o EditText / teclado do sistema cuida da digitação.
             if (campo.hasFocus()) {
-                if (tecla == KeyEvent.KEYCODE_DPAD_DOWN && !resultados.isEmpty()) {
+                if (tecla == KeyEvent.KEYCODE_DPAD_DOWN) {
                     esconderTecladoSistema();
-                    irParaLista();
+                    chips.getChildAt(filtro).requestFocus();
                     return true;
                 }
                 return super.dispatchKeyEvent(evento);
             }
 
-            // Sobe do topo da lista para o campo de texto.
+            // Da primeira linha sobe para os filtros; dos filtros, para o campo de texto.
             if (lista.hasFocus() && tecla == KeyEvent.KEYCODE_DPAD_UP
-                    && lista.getSelectedItemPosition() <= 0) {
+                    && lista.getSelectedItemPosition() < 2) {
+                chips.getChildAt(filtro).requestFocus();
+                return true;
+            }
+            if (chips.hasFocus() && tecla == KeyEvent.KEYCODE_DPAD_UP) {
                 campo.requestFocus();
+                return true;
+            }
+            if (chips.hasFocus() && tecla == KeyEvent.KEYCODE_DPAD_DOWN) {
+                irParaLista();
                 return true;
             }
 
@@ -220,9 +242,9 @@ public class BuscaActivity extends Activity {
 
     private void atualizarDica() {
         if (consulta.length() == 0) {
-            dica.setText("Clique no campo ou aperte OK para abrir o teclado");
+            dica.setText("Aperte OK para digitar");
         } else {
-            dica.setText("Seta para baixo vai aos canais · Voltar sai da busca");
+            dica.setText("▼ vai aos resultados");
         }
     }
 
@@ -237,17 +259,19 @@ public class BuscaActivity extends Activity {
     }
 
     private Drawable fundoCampo() {
+        int raio = Tema.raioBotao(this);
         StateListDrawable fundo = new StateListDrawable();
-        GradientDrawable focado = new GradientDrawable();
-        focado.setColor(Color.parseColor("#1A1A20"));
-        focado.setStroke(dp(2), Color.parseColor("#65D7FB"));
-        focado.setCornerRadius(dp(8));
-        fundo.addState(new int[]{android.R.attr.state_focused}, focado);
-        GradientDrawable normal = new GradientDrawable();
-        normal.setColor(Color.parseColor("#1A1A20"));
-        normal.setCornerRadius(dp(8));
-        fundo.addState(new int[]{}, normal);
+        fundo.addState(new int[]{android.R.attr.state_focused},
+                Tema.forma(this, Tema.CARTAO_ALTO, raio, Tema.CIANO, 2));
+        fundo.addState(new int[]{}, Tema.forma(this, Tema.CARTAO, raio, Tema.CONTORNO, 1));
         return fundo;
+    }
+
+    /** O item é do tipo escolhido nos chips? */
+    private boolean serve(Channel c) {
+        boolean filme = CatalogoRemoto.GRUPO_FILMES.equals(c.group);
+        boolean serie = CatalogoRemoto.GRUPO_SERIES.equals(c.group);
+        return filtro == 0 || (filtro == 1 ? !filme && !serie : filtro == 2 ? filme : serie);
     }
 
     /** Filtra por todos os termos digitados, ignorando acento e caixa. */
@@ -264,7 +288,7 @@ public class BuscaActivity extends Activity {
         List<Integer> achados = new ArrayList<>();
         for (int i = 0; i < chaves.length; i++) {
             String nome = chaves[i];
-            boolean combina = true;
+            boolean combina = serve(todos.get(i));
             for (String termo : termos) {
                 if (!nome.contains(termo)) {
                     combina = false;
@@ -299,21 +323,20 @@ public class BuscaActivity extends Activity {
         }
 
         if (todos.isEmpty()) {
-            rodape.setText("A lista ainda está carregando. Volte e tente de novo.");
+            rodape.setText("Ainda carregando. Volte e tente de novo.");
             return;
         }
         if (resultados.isEmpty()) {
-            rodape.setText("Nenhum canal encontrado para \"" + texto.trim() + "\"");
+            rodape.setText("Nada encontrado");
         } else {
-            rodape.setText(resultados.size() + (resultados.size() == 1 ? " canal" : " canais")
-                    + " · OK abre · OK longo favorita");
+            rodape.setText(resultados.size() + (resultados.size() == 1 ? " resultado" : " resultados"));
         }
     }
 
     private void alternarFavorito(Channel canal) {
         boolean virou = Preferencias.alternar(this, canal.name);
-        Toast.makeText(this, virou ? "★ " + canal.name + " nos favoritos"
-                : canal.name + " saiu dos favoritos", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, virou ? "★ " + canal.name + " na Minha lista"
+                : canal.name + " saiu da Minha lista", Toast.LENGTH_SHORT).show();
         favoritos = Preferencias.conjuntoFavoritos(this);
         adaptador = new ChannelAdapter(this, resultados, favoritos, this::alternarFavorito);
         lista.setAdapter(adaptador);

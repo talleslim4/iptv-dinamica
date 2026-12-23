@@ -1,8 +1,6 @@
 package app.tvtiles.iptv;
 
 import android.content.Context;
-import android.graphics.Color;
-import android.graphics.Typeface;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -58,57 +56,55 @@ public class ChannelAdapter extends BaseAdapter {
 
     @Override
     public View getView(int posicao, View reaproveitada, ViewGroup pai) {
-        LinearLayout linha;
-        ImageView logo;
-        TextView nome;
-        TextView grupo;
-
-        if (reaproveitada == null) {
-            linha = new LinearLayout(contexto);
-            linha.setOrientation(LinearLayout.HORIZONTAL);
-            linha.setGravity(Gravity.CENTER_VERTICAL);
-            linha.setPadding(Tela.dp(contexto, 28), Tela.dp(contexto, 14), Tela.dp(contexto, 28), Tela.dp(contexto, 14));
-
-            logo = new ImageView(contexto);
-            LinearLayout.LayoutParams lpLogo =
-                    new LinearLayout.LayoutParams(Tela.dp(contexto, 72), Tela.dp(contexto, 72));
-            lpLogo.setMargins(0, 0, Tela.dp(contexto, 24), 0);
-            logo.setLayoutParams(lpLogo);
-            logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-            linha.addView(logo);
-
-            LinearLayout textos = new LinearLayout(contexto);
-            textos.setOrientation(LinearLayout.VERTICAL);
-            nome = new TextView(contexto);
-            nome.setTextSize(21);
-            nome.setTypeface(Tema.forte(contexto));
-            nome.setTextColor(Color.WHITE);
-            grupo = new TextView(contexto);
-            grupo.setTextSize(13);
-            grupo.setTextColor(Color.parseColor("#A9C4F5"));
-            textos.addView(nome);
-            textos.addView(grupo);
-            linha.addView(textos);
-
-            linha.setTag(new Object[]{logo, nome, grupo});
-        } else {
-            linha = (LinearLayout) reaproveitada;
-            Object[] v = (Object[]) linha.getTag();
-            logo = (ImageView) v[0];
-            nome = (TextView) v[1];
-            grupo = (TextView) v[2];
-        }
+        LinearLayout linha = reaproveitada != null ? (LinearLayout) reaproveitada : novaLinha();
+        Object[] v = (Object[]) linha.getTag();
+        ImageView logo = (ImageView) v[0];
+        TextView nome = (TextView) v[1];
 
         Channel canal = canais.get(posicao);
+        boolean filme = CatalogoRemoto.GRUPO_FILMES.equals(canal.group);
+        boolean vod = filme || CatalogoRemoto.GRUPO_SERIES.equals(canal.group);
         boolean favorito = favoritos.contains(canal.name.trim().toLowerCase(Locale.ROOT));
-        nome.setText(favorito ? "★  " + canal.name : canal.name);
-        nome.setTextColor(favorito ? Color.parseColor("#65D7FB") : Color.WHITE);
-        grupo.setText(rotuloGrupo(canal.group) + sufixoFontes(canal.fontes.size()));
+        nome.setText((favorito ? "★ " : "") + (vod ? Poster.semAno(canal.name) : canal.name));
+        nome.setTextColor(favorito ? Tema.CIANO : Tema.TEXTO);
+        ((TextView) v[2]).setText(vod ? Poster.dados(canal, 2) : rotuloGrupo(canal.group));
+        ((TextView) v[3]).setText(filme ? "Filme" : vod ? "Série" : "Canal");
+        logo.setScaleType(vod ? ImageView.ScaleType.CENTER_CROP : ImageView.ScaleType.FIT_CENTER);
+        int m = vod ? 0 : Tela.dp(contexto, 5);
+        logo.setPadding(m, m, m, m);
         LogoLoader.get().carregar(canal.logo, logo);
 
         // Nada de listener na linha: uma linha clicável engole o clique do mouse/toque e o
         // OnItemClickListener da lista nunca dispara. O toque longo (favorito) fica com o
         // OnItemLongClickListener da lista, que vale para OK longo e para clique longo.
+        return linha;
+    }
+
+    private LinearLayout novaLinha() {
+        LinearLayout linha = new LinearLayout(contexto);
+        linha.setGravity(Gravity.CENTER_VERTICAL);
+        linha.setBackground(Tema.cartao(contexto));
+        int p = Tela.dp(contexto, 9);
+        linha.setPadding(p, p, Tela.dp(contexto, 12), p);
+
+        ImageView logo = new ImageView(contexto);
+        logo.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(contexto, 7)));
+        Tema.arredondar(logo, Tela.dp(contexto, 7));
+        linha.addView(logo, new LinearLayout.LayoutParams(Tela.dp(contexto, 87), Tela.dp(contexto, 60)));
+
+        LinearLayout textos = new LinearLayout(contexto);
+        textos.setOrientation(LinearLayout.VERTICAL);
+        TextView nome = Tema.umaLinha(Tema.texto(contexto, "", 16, Tema.TEXTO, Tema.forte(contexto)));
+        TextView grupo = Tema.umaLinha(Tema.texto(contexto, "", 13, Tema.TEXTO_2, Tema.corpo(contexto)));
+        textos.addView(nome);
+        textos.addView(grupo);
+        LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(0, -2, 1f);
+        lt.leftMargin = Tela.dp(contexto, 12);
+        lt.rightMargin = Tela.dp(contexto, 9);
+        linha.addView(textos, lt);
+        TextView tipo = Tema.selo(contexto, "", Tema.TRILHO, Tema.TEXTO_2);
+        linha.addView(tipo);
+        linha.setTag(new Object[]{logo, nome, grupo, tipo});
         return linha;
     }
 
@@ -122,13 +118,5 @@ public class ChannelAdapter extends BaseAdapter {
             return "";
         }
         return texto;
-    }
-
-    /** " · 7 fontes" mostra na hora que o canal tem failover configurado. */
-    private String sufixoFontes(int total) {
-        if (total <= 1) {
-            return "";
-        }
-        return " · " + total + " fontes";
     }
 }

@@ -10,9 +10,7 @@ import android.widget.TextView;
 
 import java.util.ArrayList;
 import java.util.Calendar;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Map;
 
 /**
  * Filmes, Séries, Infantil e Minha lista em fileiras, como na Roku: atalhos (Buscar, A a Z),
@@ -24,11 +22,11 @@ final class Prateleiras {
         void buscar();
 
         void verTodos(Section secao);
+
+        void verTodosRelevancia(Section secao);
     }
 
     private static final int POR_FILEIRA = 15;
-    private static final String[] GENEROS = {"Ação", "Aventura", "Comédia", "Drama", "Terror",
-            "Suspense", "Ficção científica", "Animação", "Romance", "Crime", "Família", "Documentário"};
 
     private Prateleiras() {
     }
@@ -38,15 +36,18 @@ final class Prateleiras {
         Inicio.Preguica pre = new Inicio.Preguica(tela);
         LinearLayout coluna = new LinearLayout(ctx);
         coluna.setOrientation(LinearLayout.VERTICAL);
-        coluna.setPadding(Tela.dp(ctx, 24), Tela.dp(ctx, 18), 0, Tela.dp(ctx, 24));
+        coluna.setPadding(0, Tema.margemY(ctx), 0, Tema.margemY(ctx));
         tela.addView(coluna, new ViewGroup.LayoutParams(-1, -2));
 
-        TextView titulo = new TextView(ctx);
-        titulo.setText(SectionAdapter.limpo(secao.titulo));
-        titulo.setTextColor(Tema.TEXTO);
-        titulo.setTextSize(28);
-        titulo.setTypeface(Tema.forte(ctx));
+        TextView titulo = Tema.texto(ctx, SectionAdapter.limpo(secao.titulo), 26, Tema.TEXTO, Tema.display(ctx));
+        titulo.setPadding(Tema.margemX(ctx), 0, 0, Tela.dp(ctx, 12));
         coluna.addView(titulo);
+        LinearLayout chips = new LinearLayout(ctx);
+        chips.setPadding(Tema.margemX(ctx), 0, Tema.margemX(ctx), 0);
+        android.widget.HorizontalScrollView rolagem = new android.widget.HorizontalScrollView(ctx);
+        rolagem.setHorizontalScrollBarEnabled(false);
+        rolagem.addView(chips);
+        coluna.addView(rolagem);
 
         List<Channel> filmes = new ArrayList<>(), series = new ArrayList<>(), vivos = new ArrayList<>();
         for (Channel c : secao.canais) {
@@ -55,50 +56,69 @@ final class Prateleiras {
             else vivos.add(c);
         }
 
-        // Atalhos: buscar e o catálogo inteiro em ordem alfabética.
-        LinearLayout atalhos = Inicio.fileira(ctx, coluna, "Explorar");
-        atalhos.addView(atalho(ctx, "Buscar", acoes::buscar));
-        if (secao.canais.size() > POR_FILEIRA) {
-            atalhos.addView(atalho(ctx, "Todos de A a Z  ·  " + secao.canais.size(), () -> acoes.verTodos(secao)));
-        }
-
         if (secao.titulo.equals(Sections.TITULO_MINHA_LISTA) || secao.titulo.equals(Sections.GRUPO_INFANTIL)) {
             boolean infantil = secao.titulo.equals(Sections.GRUPO_INFANTIL);
+            // Atalhos: buscar e o catálogo inteiro em ordem alfabética.
+            chip(chips, "Buscar", R.drawable.ic_buscar, acoes::buscar);
+            if (secao.canais.size() > POR_FILEIRA) {
+                chip(chips, "Todos de A a Z", 0, () -> acoes.verTodos(secao));
+            }
             fileira(ctx, coluna, infantil ? "Canais infantis ao vivo" : "Canais", vivos, acoes, pre);
             fileira(ctx, coluna, infantil ? "Filmes infantis" : "Filmes", filmes, acoes, pre);
             fileira(ctx, coluna, infantil ? "Séries e desenhos" : "Séries", series, acoes, pre);
             if (secao.canais.isEmpty()) {
-                TextView vazio = new TextView(ctx);
-                vazio.setText("Nada guardado ainda. Num canal, filme ou série, segure OK para guardar aqui.");
-                vazio.setTextColor(Tema.TEXTO_2);
-                vazio.setTextSize(18);
-                vazio.setPadding(Tela.dp(ctx, 4), Tela.dp(ctx, 16), Tela.dp(ctx, 24), 0);
+                TextView vazio = Tema.texto(ctx, "Nada guardado ainda. Num canal, filme ou série, segure OK "
+                        + "para guardar aqui.", 16, Tema.TEXTO_2, Tema.corpo(ctx));
+                vazio.setPadding(Tema.margemX(ctx), Tela.dp(ctx, 24), Tema.margemX(ctx), 0);
                 coluna.addView(vazio);
             }
             pre.ativar();
             return;
         }
 
-        // Filmes ou Séries: destaca os mais novos (antes pegava os primeiros do catálogo,
-        // sem métrica real, então título antigo aparecia como "em alta").
+        // Filmes ou Séries: seções no lugar da ordenação alfabética
+        // (ano vigente, no cinema/lançamento, todos por relevância).
         List<Channel> todos = secao.canais;
-        fileira(ctx, coluna, "Mais recentes", Inicio.recentes(todos, POR_FILEIRA), acoes, pre);
-        int ano = Calendar.getInstance().get(Calendar.YEAR);
-        List<Channel> lancamentos = new ArrayList<>();
-        Map<String, List<Channel>> porGenero = new LinkedHashMap<>();
-        for (String g : GENEROS) porGenero.put(g, new ArrayList<>());
+        boolean ehFilmes = !todos.isEmpty() && CatalogoRemoto.GRUPO_FILMES.equals(todos.get(0).group);
+        final int ano = Calendar.getInstance().get(Calendar.YEAR);
+
+        chip(chips, "Todos", 0, () -> acoes.verTodosRelevancia(secao));
+        chip(chips, "Lançamentos " + ano, 0, () -> acoes.verTodosRelevancia(
+                filtrada("Lançamentos " + ano, todos, c -> anoDe(c, null) == ano)));
+        for (String g : generosComuns(todos)) {
+            chip(chips, g, 0, () -> acoes.verTodosRelevancia(filtrada(g, todos, c -> temGenero(c, g))));
+        }
+
+        // Do ano vigente. "No cinema" usa a ordem de relevância do catálogo (em alta primeiro);
+        // "Ano vigente" mostra o mesmo recorte em ordem alfabética, pra não repetir os cartões.
+        List<Channel> doAno = new ArrayList<>();
+        List<Channel> emAlta = new ArrayList<>();
         for (Channel c : todos) {
-            String[] f = CatalogoRemoto.ficha(c);
-            int anoDele = anoDe(c, f);
-            if (anoDele >= ano - 1 && lancamentos.size() < POR_FILEIRA) lancamentos.add(c);
-            if (f == null || f[3].isEmpty()) continue;
-            for (Map.Entry<String, List<Channel>> e : porGenero.entrySet()) {
-                if (e.getValue().size() < POR_FILEIRA && f[3].contains(e.getKey())) e.getValue().add(c);
+            if (anoDe(c, null) == ano) {
+                emAlta.add(c);
+                doAno.add(c);
             }
         }
-        fileira(ctx, coluna, "Lançamentos", lancamentos, acoes, pre);
-        for (Map.Entry<String, List<Channel>> e : porGenero.entrySet()) {
-            if (e.getValue().size() >= 4) fileira(ctx, coluna, e.getKey(), e.getValue(), acoes, pre);
+        java.util.Collections.sort(doAno, (a, b) -> a.name.compareToIgnoreCase(b.name));
+        fileira(ctx, coluna, "Lançamentos " + ano, doAno, acoes, pre);
+        if (ehFilmes) {
+            fileira(ctx, coluna, "No cinema", emAlta, acoes, pre);
+        } else {
+            fileira(ctx, coluna, "Séries recentes", Inicio.recentes(todos, POR_FILEIRA), acoes, pre);
+        }
+
+        // Todos: os mais relevantes + acesso ao catálogo completo (sem índice A a Z).
+        LinearLayout rowTodos = Inicio.fileira(ctx, coluna, "Todos");
+        java.util.Set<String> vistosTodos = new java.util.HashSet<>();
+        for (int i = 0; i < todos.size() && vistosTodos.size() < POR_FILEIRA; i++) {
+            Channel c = todos.get(i);
+            if (!vistosTodos.add(c.name.replaceAll("\\s*[\\[(][^)\\]]*[)\\]]", "").trim()
+                    .toLowerCase(java.util.Locale.ROOT))) continue;
+            rowTodos.addView(Inicio.poster(ctx, c, null, -1f, acoes, pre));
+        }
+        if (secao.canais.size() > POR_FILEIRA) {
+            rowTodos.addView(atalho(ctx, "Ver tudo",
+                    () -> acoes.verTodosRelevancia(secao)));
         }
         pre.ativar();
     }
@@ -127,24 +147,59 @@ final class Prateleiras {
         }
     }
 
-    /** Cartão de ação (Buscar, A a Z) no tamanho de um canal 16:9. */
+    // ------------------------------------------------------------ chips de gênero
+
+    private interface Filtro {
+        boolean serve(Channel c);
+    }
+
+    private static Section filtrada(String titulo, List<Channel> todos, Filtro filtro) {
+        List<Channel> itens = new ArrayList<>();
+        for (Channel c : todos) if (filtro.serve(c)) itens.add(c);
+        return new Section(titulo, itens);
+    }
+
+    private static boolean temGenero(Channel c, String genero) {
+        String[] f = CatalogoRemoto.ficha(c);
+        return f != null && java.util.Arrays.asList(Poster.generos(f[3])).contains(genero);
+    }
+
+    /** Os 8 gêneros com mais títulos, do maior para o menor. */
+    private static List<String> generosComuns(List<Channel> todos) {
+        final java.util.Map<String, Integer> quantos = new java.util.HashMap<>();
+        for (Channel c : todos) {
+            String[] f = CatalogoRemoto.ficha(c);
+            if (f == null) continue;
+            for (String g : Poster.generos(f[3])) {
+                if (g.isEmpty()) continue;
+                Integer n = quantos.get(g);
+                quantos.put(g, n == null ? 1 : n + 1);
+            }
+        }
+        List<String> nomes = new ArrayList<>(quantos.keySet());
+        java.util.Collections.sort(nomes, (a, b) -> quantos.get(b) - quantos.get(a));
+        return nomes.subList(0, Math.min(8, nomes.size()));
+    }
+
+    private static void chip(LinearLayout chips, String rotulo, int icone, Runnable acao) {
+        Context ctx = chips.getContext();
+        TextView t = Tema.novoChip(ctx, rotulo, false);
+        Tema.icone(t, icone, t.getTextColors(), 16);
+        t.setOnClickListener(v -> acao.run());
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
+        lp.rightMargin = Tela.dp(ctx, 6);
+        chips.addView(t, lp);
+    }
+
+    /** Cartão de ação no fim da fileira, do tamanho de um pôster. */
     private static View atalho(Context ctx, String texto, Runnable acao) {
-        LinearLayout cartao = new LinearLayout(ctx);
-        int p = Tela.dp(ctx, 5);
-        cartao.setPadding(p, p, p, p);
-        cartao.setFocusable(true);
-        cartao.setClickable(true);
-        cartao.setBackground(Inicio.moldura(ctx));
-        cartao.setOnClickListener(v -> acao.run());
-        TextView t = new TextView(ctx);
-        t.setText(texto);
-        t.setTextColor(Tema.TEXTO);
-        t.setTextSize(17);
-        t.setTypeface(Tema.forte(ctx));
+        TextView t = Tema.texto(ctx, texto, 15, Tema.TEXTO, Tema.forte(ctx));
         t.setGravity(Gravity.CENTER);
-        t.setBackgroundColor(Tema.ROYAL);
-        t.setPadding(Tela.dp(ctx, 10), 0, Tela.dp(ctx, 10), 0);
-        cartao.addView(t, new LinearLayout.LayoutParams(Tela.dp(ctx, 200), Tela.dp(ctx, 74)));
-        return cartao;
+        t.setBackground(Tema.fundoCartao(ctx));
+        t.setFocusable(true);
+        t.setClickable(true);
+        t.setOnClickListener(v -> acao.run());
+        t.setLayoutParams(Inicio.medida(ctx, Poster.LARGURA_DP, Poster.ALTURA_DP));
+        return t;
     }
 }

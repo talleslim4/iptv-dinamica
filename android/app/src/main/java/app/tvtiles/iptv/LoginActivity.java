@@ -4,8 +4,6 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.graphics.Color;
-import android.graphics.Typeface;
 import android.os.Bundle;
 import android.text.InputType;
 import android.util.TypedValue;
@@ -38,11 +36,10 @@ public class LoginActivity extends Activity {
     public static final String MODO_CONTA = "conta";
     public static final String MODO_GRATIS = "gratis";
 
-    private static final int FUNDO = 0xFF010D3C;
-    private static final int CAMPO = 0xFF17171C;
-    private static final int DESTAQUE = 0xFF65D7FB;
-    private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFFA9C4F5;
+    private static final int FUNDO = Tema.MARINHO;
+    private static final int CAMPO = Tema.CARTAO;
+    private static final int TEXTO = Tema.TEXTO;
+    private static final int SUAVE = Tema.TEXTO_2;
 
     private EditText campoServidor;
     private EditText campoUsuario;
@@ -68,10 +65,11 @@ public class LoginActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         TextView titulo = new TextView(this);
-        titulo.setText("Canais TV");
-        titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 40);
+        titulo.setText(android.text.Html.fromHtml(Tema.MARCA));
+        titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 46);
         titulo.setTextColor(TEXTO);
-        titulo.setTypeface(Tema.forte(this));
+        titulo.setTypeface(Tema.logo(this));
+        if (android.os.Build.VERSION.SDK_INT >= 21) titulo.setLetterSpacing(0.04f);
         corpo.addView(titulo);
 
         TextView subtitulo = new TextView(this);
@@ -92,8 +90,9 @@ public class LoginActivity extends Activity {
         botao = new Button(this);
         botao.setText("Entrar");
         botao.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
-        botao.setTextColor(Color.BLACK);
-        botao.setBackgroundColor(DESTAQUE);
+        botao.setTypeface(Tema.forte(this));
+        botao.setTextColor(Tema.textoBotao(false));
+        botao.setBackground(Tema.fundoBotao(this, false));
         botao.setFocusable(true);
         botao.setFocusableInTouchMode(false);
         botao.setPadding(dp(24), dp(14), dp(24), dp(14));
@@ -113,8 +112,9 @@ public class LoginActivity extends Activity {
         Button semConta = new Button(this);
         semConta.setText("Usar a lista gratuita (sem conta)");
         semConta.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
-        semConta.setTextColor(0xFFDDDDDD);
-        semConta.setBackgroundColor(0xFF2A2A31);
+        semConta.setTypeface(Tema.forte(this));
+        semConta.setTextColor(Tema.textoBotao(false));
+        semConta.setBackground(Tema.fundoBotao(this, false));
         semConta.setFocusable(true);
         semConta.setFocusableInTouchMode(false);
         semConta.setPadding(dp(20), dp(12), dp(20), dp(12));
@@ -155,7 +155,7 @@ public class LoginActivity extends Activity {
 
         EditText campo = new EditText(this);
         campo.setHint(dica);
-        campo.setHintTextColor(0xFF5A5F6A);
+        campo.setHintTextColor(Tema.DICA);
         campo.setText(valor);
         campo.setTextColor(TEXTO);
         campo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
@@ -166,7 +166,11 @@ public class LoginActivity extends Activity {
                 || (tipo & InputType.TYPE_NUMBER_VARIATION_PASSWORD) != 0) {
             campo.setTransformationMethod(android.text.method.PasswordTransformationMethod.getInstance());
         }
-        campo.setBackgroundColor(CAMPO);
+        android.graphics.drawable.StateListDrawable fundo = new android.graphics.drawable.StateListDrawable();
+        fundo.addState(new int[]{android.R.attr.state_focused},
+                Tema.forma(this, Tema.CARTAO_ALTO, Tema.raioBotao(this), Tema.CIANO, 2));
+        fundo.addState(new int[]{}, Tema.forma(this, CAMPO, Tema.raioBotao(this), Tema.CONTORNO, 1));
+        campo.setBackground(fundo);
         campo.setPadding(dp(18), dp(14), dp(18), dp(14));
         campo.setFocusable(true);
         campo.setFocusableInTouchMode(false);
@@ -181,7 +185,7 @@ public class LoginActivity extends Activity {
         final String senha = campoSenha.getText().toString();
 
         if (servidor.isEmpty() || usuario.isEmpty() || senha.isEmpty()) {
-            status.setTextColor(0xFFFF8A80);
+            status.setTextColor(Tema.SOBRE_ERRO);
             status.setText("Preencha os três campos.");
             return;
         }
@@ -196,7 +200,7 @@ public class LoginActivity extends Activity {
                 if (!conta.ativa) {
                     runOnUiThread(() -> {
                         botao.setEnabled(true);
-                        status.setTextColor(0xFFFF8A80);
+                        status.setTextColor(Tema.SOBRE_ERRO);
                         status.setText("Conta não está ativa: " + conta.status);
                     });
                     return;
@@ -208,7 +212,7 @@ public class LoginActivity extends Activity {
                         .putString(K_MODO, MODO_CONTA)
                         .apply();
                 runOnUiThread(() -> {
-                    status.setTextColor(0xFF8BC34A);
+                    status.setTextColor(Tema.CIANO);
                     status.setText("Conectado · " + conta.conexoes + " conexão(ões) permitida(s)");
                     startActivity(new Intent(this, MainActivity.class));
                     finish();
@@ -216,7 +220,7 @@ public class LoginActivity extends Activity {
             } catch (Exception erro) {
                 runOnUiThread(() -> {
                     botao.setEnabled(true);
-                    status.setTextColor(0xFFFF8A80);
+                    status.setTextColor(Tema.SOBRE_ERRO);
                     status.setText("Não conectou: " + mensagem(erro));
                 });
             }

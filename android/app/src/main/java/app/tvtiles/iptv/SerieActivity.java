@@ -4,7 +4,6 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -74,73 +73,56 @@ public class SerieActivity extends Activity {
     }
 
     private void montarTela(String nome, String capa) {
+        final Channel serie = new Channel(nome == null ? titulo : nome, capa, CatalogoRemoto.GRUPO_SERIES,
+                new ArrayList<>());
+        FrameLayout moldura = new FrameLayout(this);
+        moldura.setBackgroundColor(Tema.MARINHO);
+        FilmeActivity.fundo(moldura, capa, dp(270)); // acaba onde começam os episódios
+
         LinearLayout raiz = new LinearLayout(this);
         raiz.setOrientation(LinearLayout.VERTICAL);
-        raiz.setBackgroundColor(0xFF010D3C);
-        int m = dp(40);
-        raiz.setPadding(m, dp(28), m, dp(20));
-
-        LinearLayout topo = new LinearLayout(this);
-        topo.setOrientation(LinearLayout.HORIZONTAL);
-        ImageView poster = new ImageView(this);
-        poster.setScaleType(ImageView.ScaleType.CENTER_CROP);
-        poster.setBackgroundColor(0xFF0A2466);
-        android.graphics.drawable.GradientDrawable borda = new android.graphics.drawable.GradientDrawable();
-        borda.setColor(Tema.CARTAO);
-        borda.setStroke(dp(4), 0xFF000000);
-        poster.setBackground(borda);
-        poster.setPadding(dp(4), dp(4), dp(4), dp(4));
-        topo.addView(poster, new LinearLayout.LayoutParams(dp(120), dp(180)));
-        if (capa != null) LogoLoader.get().carregar(capa, poster);
+        raiz.setPadding(Tema.margemX(this), Tema.margemY(this), Tema.margemX(this), dp(18));
+        raiz.addView(Tema.voltar(this, v -> finish()), new LinearLayout.LayoutParams(-2, -2));
 
         LinearLayout textos = new LinearLayout(this);
         textos.setOrientation(LinearLayout.VERTICAL);
-        textos.setPadding(dp(24), dp(10), 0, 0);
-        TextView voltar = texto("◀ Voltar", 14, Tema.TEXTO_2);
-        voltar.setTypeface(Tema.forte(this));
-        textos.addView(voltar);
-        TextView nomeView = texto(nome == null ? titulo : nome.replaceAll(" \\(\\d{4}\\)$", ""), 34, 0xFFFFFFFF);
-        nomeView.setTypeface(Tema.forte(this));
-        nomeView.setSingleLine(true);
-        nomeView.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        nomeView.setPadding(0, dp(6), 0, 0);
-        textos.addView(nomeView);
-        info = texto("Carregando episódios…", 16, 0xFFA9C4F5);
-        info.setPadding(0, dp(6), 0, 0);
+        textos.setPadding(0, dp(12), 0, 0);
+        FilmeActivity.cabecalho(this, textos, serie, "");
+        info = Tema.texto(this, "Carregando episódios…", 14, Tema.TEXTO_2, Tema.corpo(this));
+        info.setPadding(0, dp(3), 0, 0);
         textos.addView(info);
-        continuar = texto("", 19, Tema.MARINHO);
-        continuar.setTypeface(Tema.forte(this));
-        continuar.setFocusable(true);
-        continuar.setClickable(true);
-        continuar.setPadding(dp(20), dp(10), dp(20), dp(10));
-        android.graphics.drawable.StateListDrawable sb = new android.graphics.drawable.StateListDrawable();
-        android.graphics.drawable.GradientDrawable bf = new android.graphics.drawable.GradientDrawable();
-        bf.setColor(Tema.CIANO);
-        bf.setStroke(dp(4), 0xFFFFFFFF);
-        android.graphics.drawable.GradientDrawable bn = new android.graphics.drawable.GradientDrawable();
-        bn.setColor(0xFF3FB4E0);
-        bn.setStroke(dp(4), 0xFF000000);
-        sb.addState(new int[]{android.R.attr.state_focused}, bf);
-        sb.addState(new int[]{}, bn);
-        continuar.setBackground(sb);
-        continuar.setVisibility(View.GONE);
-        continuar.setOnClickListener(v -> {
+        raiz.addView(textos, new LinearLayout.LayoutParams(dp(560), -2));
+
+        LinearLayout botoes = new LinearLayout(this);
+        botoes.setPadding(0, dp(12), 0, 0);
+        continuar = Tema.botao(this, R.drawable.ic_play, "", true, v -> {
             if (atual != null) escolher(atual[0], atual[1]);
         });
+        continuar.setVisibility(View.GONE);
         LinearLayout.LayoutParams lpCont = new LinearLayout.LayoutParams(-2, -2);
-        lpCont.topMargin = dp(16);
-        textos.addView(continuar, lpCont);
-        topo.addView(textos, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-        raiz.addView(topo);
+        lpCont.rightMargin = dp(9);
+        botoes.addView(continuar, lpCont);
+        final TextView lista = Tema.botao(this, R.drawable.ic_mais, "Minha lista", false, null);
+        final Runnable pintarLista = () -> {
+            boolean fav = Preferencias.ehFavorito(this, serie.name);
+            lista.setText(fav ? "Na minha lista" : "Minha lista");
+            Tema.icone(lista, fav ? R.drawable.ic_certo : R.drawable.ic_mais, lista.getTextColors(), 18);
+        };
+        lista.setOnClickListener(v -> {
+            Preferencias.alternar(this, serie.name);
+            pintarLista.run();
+        });
+        pintarLista.run();
+        botoes.addView(lista);
+        raiz.addView(botoes);
 
         LinearLayout listas = new LinearLayout(this);
-        listas.setOrientation(LinearLayout.HORIZONTAL);
-        listas.setPadding(0, dp(18), 0, 0);
+        listas.setPadding(0, dp(15), 0, 0);
         listaTemporadas = lista();
         listaEpisodios = lista();
-        listas.addView(listaTemporadas, new LinearLayout.LayoutParams(dp(230), ViewGroup.LayoutParams.MATCH_PARENT));
+        listas.addView(listaTemporadas, new LinearLayout.LayoutParams(dp(180), ViewGroup.LayoutParams.MATCH_PARENT));
         LinearLayout.LayoutParams lpEp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1f);
-        lpEp.leftMargin = dp(20);
+        lpEp.leftMargin = dp(15);
         listas.addView(listaEpisodios, lpEp);
         raiz.addView(listas, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 
@@ -156,7 +138,6 @@ public class SerieActivity extends Activity {
         });
         listaTemporadas.setOnItemClickListener((pai, v, pos, id) -> listaEpisodios.requestFocus());
         listaEpisodios.setOnItemClickListener((pai, v, pos, id) -> escolher(temporadaAberta, pos));
-        FrameLayout moldura = new FrameLayout(this);
         moldura.addView(raiz, new FrameLayout.LayoutParams(-1, -1));
         camada = moldura;
         setContentView(moldura);
@@ -165,9 +146,10 @@ public class SerieActivity extends Activity {
     private ListView lista() {
         ListView l = new ListView(this);
         l.setDivider(null);
-        l.setDividerHeight(dp(4));
+        l.setDividerHeight(dp(6));
+        l.setVerticalScrollBarEnabled(false);
         l.setSelector(R.drawable.row_selector);
-        l.setDrawSelectorOnTop(false);
+        l.setDrawSelectorOnTop(true);
         l.setItemsCanFocus(false);
         return l;
     }
@@ -247,7 +229,7 @@ public class SerieActivity extends Activity {
         primeiras.addAll(episodios.get(0).leg);
         String q = Qualidade.selo(primeiras, titulo);
         info.setText(temporadas.size() + (temporadas.size() == 1 ? " temporada" : " temporadas")
-                + "  ·  " + episodios.size() + " episódios" + (q.isEmpty() ? "" : "  ·  " + q) + "\n◀ ▶ temporadas e episódios  ·  OK assiste");
+                + "  ·  " + episodios.size() + " episódios" + (q.isEmpty() ? "" : "  ·  " + FilmeActivity.porExtenso(q)));
         listaTemporadas.setAdapter(new Adaptador(true));
         // Abre onde parou: última temporada/episódio escolhidos nesta série.
         int ti = 0, ei = 0;
@@ -313,7 +295,7 @@ public class SerieActivity extends Activity {
         String[] opcoes = legPrimeiro
                 ? new String[]{"Legendado (português)", "Dublado em português"}
                 : new String[]{"Dublado em português", "Legendado (português)"};
-        new AlertDialog.Builder(this)
+        new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
                 .setTitle(e.nomeCurto)
                 .setItems(opcoes, (d, qual) -> {
                     boolean dub = opcoes[qual].startsWith("Dublado");
@@ -331,7 +313,7 @@ public class SerieActivity extends Activity {
             urls[i] = fontes.get(i).url;
             qs[i] = fontes.get(i).qualidade;
         }
-        Intent abrir = new Intent(this, PlayerActivity.class);
+        Intent abrir = new Intent(this, PlayerActivity.classeDoPlayer());
         abrir.putExtra(PlayerActivity.EXTRA_NOME, e.nomeCurto);
         abrir.putExtra(PlayerActivity.EXTRA_CHAVE, getIntent().getStringExtra(EXTRA_NOME));
         abrir.putExtra(PlayerActivity.EXTRA_CAPA, getIntent().getStringExtra(EXTRA_CAPA));
@@ -348,29 +330,25 @@ public class SerieActivity extends Activity {
     private Runnable tique;
     private final android.os.Handler relogio = new android.os.Handler(android.os.Looper.getMainLooper());
 
+    /** Contagem fixa do aviso "Próximo episódio em N" (sempre avisa; sem ajuste). */
+    private static final int CONTAGEM_PROXIMO = 8;
+
     /**
-     * Cartão 8 bit "Próximo episódio em N": começa sozinho no fim da contagem;
-     * OK assiste já, Voltar cancela. Segundos em Ajustes (prefs "series", "contagem"; 0 desliga).
+     * Cartão "Próximo episódio em N": começa sozinho no fim da contagem;
+     * OK assiste já, Voltar cancela. A contagem é automática (CONTAGEM_PROXIMO).
      */
     private void contagemProximo(Episodio prox, List<Fonte> fontes, int ti, int ei) {
-        int segundos = progresso().getInt("contagem", 10);
-        if (segundos <= 0) {
-            tocar(prox, fontes);
-            return;
-        }
+        int segundos = CONTAGEM_PROXIMO;
         LinearLayout cartao = new LinearLayout(this);
         cartao.setOrientation(LinearLayout.VERTICAL);
-        android.graphics.drawable.GradientDrawable fundo = new android.graphics.drawable.GradientDrawable();
-        fundo.setColor(Tema.PAINEL);
-        fundo.setStroke(Tela.dp(this, 4), 0xFF000000);
-        cartao.setBackground(fundo);
+        cartao.setBackground(Tema.painel(this));
         int p = Tela.dp(this, 20);
         cartao.setPadding(p, p, p, p);
         TextView rotulo = texto("PRÓXIMO EPISÓDIO", 13, Tema.TEXTO_2);
         rotulo.setTypeface(Tema.forte(this));
         cartao.addView(rotulo);
         TextView nomeEp = texto("T" + prox.temporada + " · Episódio " + prox.numero, 24, Tema.TEXTO);
-        nomeEp.setTypeface(Tema.forte(this));
+        nomeEp.setTypeface(Tema.subtitulo(this));
         cartao.addView(nomeEp);
         TextView conta = texto("", 17, Tema.CIANO);
         conta.setTypeface(Tema.forte(this));
@@ -381,14 +359,15 @@ public class SerieActivity extends Activity {
         for (int i = 0; i < segundos; i++) {
             b[i] = new View(this);
             b[i].setBackgroundColor(Tema.CIANO);
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, Tela.dp(this, 10), 1f);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, Tela.dp(this, 6), 1f);
             lp.rightMargin = Tela.dp(this, 3);
             blocos.addView(b[i], lp);
         }
         cartao.addView(blocos, new LinearLayout.LayoutParams(-1, -2));
-        TextView agora = texto("▶ Assistir agora", 20, Tema.MARINHO);
+        TextView agora = texto("▶ Assistir agora", 16, Tema.SOBRE_CIANO);
         agora.setTypeface(Tema.forte(this));
-        agora.setBackgroundColor(Tema.CIANO);
+        agora.setTextColor(Tema.textoBotao(false));
+        agora.setBackground(Tema.fundoBotao(this, false));
         agora.setGravity(Gravity.CENTER);
         agora.setFocusable(true);
         agora.setPadding(p, Tela.dp(this, 10), p, Tela.dp(this, 10));
@@ -400,8 +379,8 @@ public class SerieActivity extends Activity {
         cartao.addView(dica);
         FrameLayout.LayoutParams lpc = new FrameLayout.LayoutParams(Tela.dp(this, 380), -2);
         lpc.gravity = Gravity.BOTTOM | Gravity.END;
-        lpc.rightMargin = Tela.dp(this, 32);
-        lpc.bottomMargin = Tela.dp(this, 32);
+        lpc.rightMargin = Tema.margemX(this);
+        lpc.bottomMargin = Tema.margemY(this);
         camada.addView(cartao, lpc);
         final int[] resta = {segundos};
         final Runnable fechar = () -> {
@@ -426,7 +405,7 @@ public class SerieActivity extends Activity {
                 if (isFinishing()) return;
                 conta.setText("Começa em " + resta[0] + " s");
                 for (int i = 0; i < b.length; i++) {
-                    b[i].setBackgroundColor(i < resta[0] ? Tema.CIANO : 0xFF12306E);
+                    b[i].setBackgroundColor(i < resta[0] ? Tema.CIANO : Tema.TRILHO);
                 }
                 if (resta[0]-- <= 0) {
                     fechar.run();
@@ -520,23 +499,22 @@ public class SerieActivity extends Activity {
         @Override
         public View getView(int pos, View reuso, ViewGroup pai) {
             if (deTemporadas) {
-                TextView t = reuso instanceof TextView ? (TextView) reuso : texto("", 19, 0xFFDCE8FF);
-                t.setPadding(dp(16), dp(12), dp(16), dp(12));
-                t.setGravity(Gravity.CENTER_VERTICAL);
+                TextView t = reuso instanceof TextView ? (TextView) reuso : Tema.umaLinha(texto("", 15, Tema.TEXTO));
+                t.setPadding(dp(14), dp(9), dp(14), dp(10));
                 t.setTypeface(Tema.forte(SerieActivity.this));
                 int n = temporadas.get(pos);
                 boolean aberta = pos == temporadaAberta;
-                t.setText((aberta ? "▶ " : "   ") + (n == 0 ? "Especiais" : "Temporada " + n)
-                        + "  " + porTemporada.get(n).size() + " ep");
-                t.setTextColor(aberta ? Tema.MARINHO : 0xFFDCE8FF);
-                t.setBackgroundColor(aberta ? Tema.CIANO : 0);
+                t.setText(n == 0 ? "Especiais" : "Temporada " + n);
+                t.setTextColor(aberta ? Tema.SOBRE_ATIVO : Tema.TEXTO);
+                t.setBackground(aberta ? Tema.forma(Tema.ATIVO, Tema.raioCartao(SerieActivity.this))
+                        : Tema.cartao(SerieActivity.this));
                 return t;
             }
             return linhaEpisodio(episodiosAbertos().get(pos), reuso);
         }
     }
 
-    /** Linha do esboço: bloco "E4", título + versões, barra coral e situação à direita. */
+    /** Cartão do episódio: bloco "E4", título + versões, andamento e situação à direita. */
     private View linhaEpisodio(Episodio e, View reuso) {
         LinearLayout linha;
         if (reuso instanceof LinearLayout) {
@@ -545,42 +523,33 @@ public class SerieActivity extends Activity {
             linha = new LinearLayout(this);
             linha.setOrientation(LinearLayout.HORIZONTAL);
             linha.setGravity(Gravity.CENTER_VERTICAL);
-            linha.setPadding(dp(10), dp(8), dp(16), dp(8));
-            TextView num = texto("", 18, Tema.TEXTO);
-            num.setTypeface(Tema.forte(this));
+            linha.setPadding(dp(9), dp(7), dp(15), dp(7));
+            linha.setBackground(Tema.cartao(this));
+            TextView num = texto("", 14, Tema.TEXTO);
+            num.setTypeface(Tema.mono(this));
             num.setGravity(Gravity.CENTER);
-            android.graphics.drawable.GradientDrawable q = new android.graphics.drawable.GradientDrawable();
-            q.setColor(Tema.CARTAO);
-            q.setStroke(dp(3), 0xFF000000);
-            num.setBackground(q);
-            linha.addView(num, new LinearLayout.LayoutParams(dp(64), dp(52)));
+            num.setBackground(Tema.forma(Tema.TRILHO, dp(7)));
+            linha.addView(num, new LinearLayout.LayoutParams(dp(48), dp(39)));
             LinearLayout meio = new LinearLayout(this);
             meio.setOrientation(LinearLayout.VERTICAL);
-            meio.setPadding(dp(16), 0, dp(12), 0);
-            TextView tit = texto("", 19, Tema.TEXTO);
+            meio.setPadding(dp(14), 0, dp(12), 0);
+            TextView tit = texto("", 15, Tema.TEXTO);
             tit.setTypeface(Tema.forte(this));
             meio.addView(tit);
-            TextView sub = texto("", 14, Tema.TEXTO_2);
-            meio.addView(sub);
-            FrameLayout trilho = new FrameLayout(this);
-            trilho.setBackgroundColor(0xFF12306E);
-            View feito = new View(this);
-            feito.setBackgroundColor(Tema.CORAL);
-            trilho.addView(feito, new FrameLayout.LayoutParams(0, -1));
-            LinearLayout.LayoutParams lpT = new LinearLayout.LayoutParams(-1, dp(5));
-            lpT.topMargin = dp(6);
-            meio.addView(trilho, lpT);
+            meio.addView(texto("", 13, Tema.TEXTO_2));
+            LinearLayout.LayoutParams lpT = new LinearLayout.LayoutParams(-1, dp(3));
+            lpT.topMargin = dp(4);
+            meio.addView(new BarraTempo(this, false), lpT);
             linha.addView(meio, new LinearLayout.LayoutParams(0, -2, 1f));
-            TextView estado = texto("", 15, Tema.TEXTO_2);
+            TextView estado = texto("", 13, Tema.TEXTO_2);
             estado.setTypeface(Tema.forte(this));
-            linha.addView(estado, new LinearLayout.LayoutParams(dp(150), -2));
-            estado.setGravity(Gravity.END);
+            linha.addView(estado);
         }
         TextView num = (TextView) linha.getChildAt(0);
         LinearLayout meio = (LinearLayout) linha.getChildAt(1);
         TextView tit = (TextView) meio.getChildAt(0);
         TextView sub = (TextView) meio.getChildAt(1);
-        FrameLayout trilho = (FrameLayout) meio.getChildAt(2);
+        BarraTempo trilho = (BarraTempo) meio.getChildAt(2);
         TextView estado = (TextView) linha.getChildAt(2);
 
         num.setText("E" + e.numero);
@@ -591,17 +560,15 @@ public class SerieActivity extends Activity {
         long parou = pos.getLong(e.nomeCurto, 0), total = pos.getLong(e.nomeCurto + "#d", 0);
         boolean visto = progresso().getBoolean("visto_" + e.nomeCurto, false);
         float fracao = visto && parou == 0 ? 1f : (parou > 0 && total > 0 ? parou / (float) total : 0f);
-        int largura = trilho.getWidth() > 0 ? trilho.getWidth() : dp(560);
-        trilho.getChildAt(0).getLayoutParams().width = (int) (largura * fracao);
-        trilho.getChildAt(0).requestLayout();
-        trilho.setVisibility(fracao > 0 ? View.VISIBLE : View.INVISIBLE);
+        trilho.setFracao(fracao);
+        trilho.setVisibility(fracao > 0 ? View.VISIBLE : View.GONE);
         if (parou > 0) {
             long s = parou / 1000;
             estado.setText(String.format(java.util.Locale.ROOT, "Parou em %d:%02d", s / 60, s % 60));
-            estado.setTextColor(Tema.CORAL);
+            estado.setTextColor(Tema.CIANO);
         } else if (visto) {
             estado.setText("✓ Visto");
-            estado.setTextColor(Tema.CIANO);
+            estado.setTextColor(Tema.TEXTO_2);
         } else {
             estado.setText("");
         }
@@ -616,7 +583,7 @@ public class SerieActivity extends Activity {
         Episodio e = l.get(atual[1]);
         long parou = getSharedPreferences("posicoes", MODE_PRIVATE).getLong(e.nomeCurto, 0);
         String rot = "T" + e.temporada + " · E" + e.numero;
-        continuar.setText(parou > 0 ? "▶ Continuar " + rot : "▶ Assistir " + rot);
+        continuar.setText((parou > 0 ? "Continuar " : "Assistir ") + rot);
         continuar.setVisibility(View.VISIBLE);
     }
 
@@ -625,6 +592,7 @@ public class SerieActivity extends Activity {
         t.setText(conteudo);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, tamanho);
         t.setTextColor(cor);
+        t.setTypeface(Tema.corpo(this));
         return t;
     }
 

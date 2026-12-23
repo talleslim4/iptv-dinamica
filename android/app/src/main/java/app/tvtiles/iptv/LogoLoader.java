@@ -40,6 +40,14 @@ public final class LogoLoader {
     private static final int CACHE_KB = (int) Math.max(12 * 1024, Runtime.getRuntime().maxMemory() / 1024 / 8);
     private static final int MAX_BYTES = 3 * 1024 * 1024;
 
+    /** Tamanho de arte de fundo (banner e página do título): decodifica 3x maior que uma capa. */
+    private static final String GRANDE = "/w780/";
+
+    /** Mesmo pôster do TMDB em tamanho de arte de fundo; outras imagens voltam iguais. */
+    static String grande(String url) {
+        return url == null ? null : url.replaceFirst("/w\\d+/", GRANDE);
+    }
+
     private static final LogoLoader INSTANCIA = new LogoLoader();
 
     public static LogoLoader get() {
@@ -188,9 +196,10 @@ public final class LogoLoader {
                 return null;
             }
 
+            int alvoPx = url.contains(GRANDE) ? ALVO_PX * 3 : ALVO_PX;
             int escala = 1;
             int menor = Math.min(medidas.outWidth, medidas.outHeight);
-            while (menor / (escala * 2) >= ALVO_PX) {
+            while (menor / (escala * 2) >= alvoPx) {
                 escala *= 2;
             }
 

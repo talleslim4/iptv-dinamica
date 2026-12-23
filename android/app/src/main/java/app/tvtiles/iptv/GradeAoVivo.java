@@ -1,8 +1,6 @@
 package app.tvtiles.iptv;
 
 import android.content.Context;
-import android.graphics.drawable.GradientDrawable;
-import android.graphics.drawable.StateListDrawable;
 import android.text.TextUtils;
 import android.view.Gravity;
 import android.view.View;
@@ -33,6 +31,9 @@ final class GradeAoVivo extends LinearLayout {
         void alternarFavorito(Channel canal);
     }
 
+    /** Espaço entre as colunas Canal, Agora e A seguir. */
+    private static final int VAO = 18;
+
     private final LinearLayout abas;
     private final ListView lista;
     private final TextView relogio;
@@ -55,42 +56,44 @@ final class GradeAoVivo extends LinearLayout {
         this.ouvinte = ouvinte;
         setOrientation(VERTICAL);
         setBackgroundColor(Tema.MARINHO);
-        setPadding(Tela.dp(ctx, 24), Tela.dp(ctx, 18), Tela.dp(ctx, 24), 0);
+        setPadding(Tema.margemX(ctx), Tema.margemY(ctx), Tema.margemX(ctx), Tela.dp(ctx, 18));
 
         LinearLayout topo = new LinearLayout(ctx);
         topo.setGravity(Gravity.CENTER_VERTICAL);
-        TextView titulo = texto(ctx, "Ao vivo", 28, Tema.TEXTO, true);
-        topo.addView(titulo, new LayoutParams(0, -2, 1f));
-        relogio = texto(ctx, "", 22, Tema.TEXTO_2, true);
+        topo.addView(Tema.texto(ctx, "Ao vivo", 26, Tema.TEXTO, Tema.display(ctx)));
+        LayoutParams ls = new LayoutParams(-2, -2);
+        ls.leftMargin = Tela.dp(ctx, 12);
+        topo.addView(Tema.seloVivo(ctx), ls);
+        topo.addView(new View(ctx), new LayoutParams(0, 1, 1f));
+        relogio = Tema.texto(ctx, "", 18, Tema.TEXTO_2, Tema.mono(ctx));
         topo.addView(relogio);
         addView(topo);
 
         HorizontalScrollView rolagem = new HorizontalScrollView(ctx);
         rolagem.setHorizontalScrollBarEnabled(false);
         abas = new LinearLayout(ctx);
-        abas.setPadding(0, Tela.dp(ctx, 10), 0, Tela.dp(ctx, 10));
+        abas.setPadding(0, Tela.dp(ctx, 12), 0, Tela.dp(ctx, 12));
         rolagem.addView(abas);
         addView(rolagem);
 
         // Cabeçalho das colunas, alinhado com as linhas (mesmos pesos).
         LinearLayout colunas = new LinearLayout(ctx);
-        colunas.setPadding(Tela.dp(ctx, 12), Tela.dp(ctx, 4), Tela.dp(ctx, 12), Tela.dp(ctx, 6));
-        colunas.addView(texto(ctx, "CANAL", 13, Tema.TEXTO_2, true),
-                new LayoutParams(Tela.dp(ctx, 44 + 76 + 12), -2));
-        colunas.addView(new View(ctx), new LayoutParams(0, 1, 0.9f));
-        colunas.addView(texto(ctx, "AGORA", 13, Tema.CORAL, true), new LayoutParams(0, -2, 1.3f));
-        colunas.addView(texto(ctx, "A SEGUIR", 13, Tema.TEXTO_2, true), new LayoutParams(0, -2, 1f));
+        colunas.setPadding(Tela.dp(ctx, 12), 0, Tela.dp(ctx, 12), Tela.dp(ctx, 6));
+        LayoutParams lc = new LayoutParams(0, -2, 1f);
+        lc.rightMargin = Tela.dp(ctx, VAO);
+        colunas.addView(texto(ctx, "CANAL", 12, Tema.TEXTO_2, true), lc);
+        lc = new LayoutParams(0, -2, 1.1f);
+        lc.rightMargin = Tela.dp(ctx, VAO);
+        colunas.addView(texto(ctx, "AGORA", 12, Tema.CIANO, true), lc);
+        colunas.addView(texto(ctx, "A SEGUIR", 12, Tema.TEXTO_2, true), new LayoutParams(0, -2, 0.9f));
         addView(colunas);
-        View linha = new View(ctx);
-        linha.setBackgroundColor(Tema.CARTAO);
-        addView(linha, new LayoutParams(-1, Tela.dp(ctx, 3)));
 
         lista = new ListView(ctx);
         lista.setDivider(null);
-        lista.setDividerHeight(Tela.dp(ctx, 2));
+        lista.setDividerHeight(Tela.dp(ctx, 6));
         lista.setSelector(R.drawable.row_selector);
-        lista.setClipToPadding(false);
-        lista.setPadding(0, Tela.dp(ctx, 6), 0, Tela.dp(ctx, 24));
+        lista.setDrawSelectorOnTop(true);
+        lista.setVerticalScrollBarEnabled(false);
         lista.setOnItemClickListener((p, v, pos, id) -> ouvinte.abrir(canais.get(pos)));
         lista.setOnItemLongClickListener((p, v, pos, id) -> {
             ouvinte.alternarFavorito(canais.get(pos));
@@ -106,6 +109,10 @@ final class GradeAoVivo extends LinearLayout {
             return false;
         });
         addView(lista, new LayoutParams(-1, 0, 1f));
+        TextView dica = Tema.texto(ctx, "OK assiste ao canal  ·  Segure OK para favoritar  ·  ◀ Volta ao menu",
+                12, Tema.TEXTO_2, Tema.forte(ctx));
+        dica.setPadding(0, Tela.dp(ctx, 9), 0, 0);
+        addView(dica);
     }
 
     /** Mostra a seção "Ao vivo" (refeita quando os favoritos mudam). */
@@ -122,10 +129,7 @@ final class GradeAoVivo extends LinearLayout {
         for (int i = 0; i < secao.abas.size(); i++) {
             final int qual = i;
             Section aba = secao.abas.get(i);
-            TextView t = texto(getContext(), aba.titulo.replace("★ ", ""), 18, Tema.TEXTO, true);
-            t.setPadding(Tela.dp(getContext(), 14), Tela.dp(getContext(), 6), Tela.dp(getContext(), 14), Tela.dp(getContext(), 6));
-            t.setFocusable(true);
-            t.setClickable(true);
+            TextView t = Tema.novoChip(getContext(), aba.titulo.replace("★ ", ""), i == abaAtual);
             // Escolher a aba no simples mover do foco: como trocar de canal na grade.
             t.setOnFocusChangeListener((v, foco) -> {
                 if (foco && qual != abaAtual) escolher(qual);
@@ -147,23 +151,8 @@ final class GradeAoVivo extends LinearLayout {
 
     private void pintarAbas() {
         for (int i = 0; i < abas.getChildCount(); i++) {
-            TextView t = (TextView) abas.getChildAt(i);
-            boolean ativa = i == abaAtual;
-            t.setBackground(fundoAba(ativa));
-            t.setTextColor(ativa ? Tema.MARINHO : Tema.TEXTO);
+            Tema.chip((TextView) abas.getChildAt(i), i == abaAtual);
         }
-    }
-
-    private StateListDrawable fundoAba(boolean ativa) {
-        StateListDrawable s = new StateListDrawable();
-        GradientDrawable foco = new GradientDrawable();
-        foco.setColor(ativa ? Tema.CIANO : Tema.CARTAO);
-        foco.setStroke(Tela.dp(getContext(), 3), Tema.TEXTO);
-        GradientDrawable normal = new GradientDrawable();
-        normal.setColor(ativa ? Tema.CIANO : Tema.CARTAO);
-        s.addState(new int[]{android.R.attr.state_focused}, foco);
-        s.addState(new int[]{}, normal);
-        return s;
     }
 
     private void mostrarAba() {
@@ -206,12 +195,12 @@ final class GradeAoVivo extends LinearLayout {
                 c.get(java.util.Calendar.MINUTE)));
     }
 
-    private static TextView texto(Context ctx, String s, int sp, int cor, boolean pixel) {
+    private static TextView texto(Context ctx, String s, int sp, int cor, boolean forte) {
         TextView t = new TextView(ctx);
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(cor);
-        if (pixel) t.setTypeface(Tema.forte(ctx));
+        t.setTypeface(forte ? Tema.forte(ctx) : Tema.corpo(ctx));
         t.setSingleLine(true);
         t.setEllipsize(TextUtils.TruncateAt.END);
         return t;
@@ -241,90 +230,98 @@ final class GradeAoVivo extends LinearLayout {
 
         @Override
         public View getView(int pos, View velha, ViewGroup pai) {
-            Context ctx = getContext();
-            Object[] v;
-            LinearLayout linha;
-            if (velha == null) {
-                linha = new LinearLayout(ctx);
-                linha.setGravity(Gravity.CENTER_VERTICAL);
-                linha.setPadding(Tela.dp(ctx, 12), Tela.dp(ctx, 8), Tela.dp(ctx, 12), Tela.dp(ctx, 8));
-                TextView num = texto(ctx, "", 16, Tema.TEXTO_2, true);
-                linha.addView(num, new LayoutParams(Tela.dp(ctx, 44), -2));
-                FrameLayout bloco = new FrameLayout(ctx);
-                bloco.setBackgroundColor(Tema.CARTAO);
-                int m = Tela.dp(ctx, 4);
-                bloco.setPadding(m, m, m, m);
-                ImageView logo = new ImageView(ctx);
-                logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-                bloco.addView(logo, new FrameLayout.LayoutParams(-1, -1));
-                LayoutParams lb = new LayoutParams(Tela.dp(ctx, 76), Tela.dp(ctx, 44));
-                lb.rightMargin = Tela.dp(ctx, 12);
-                linha.addView(bloco, lb);
-                LinearLayout cNome = new LinearLayout(ctx);
-                cNome.setOrientation(VERTICAL);
-                TextView nome = texto(ctx, "", 17, Tema.TEXTO, true);
-                TextView sub = texto(ctx, "", 12, Tema.TEXTO_2, false);
-                cNome.addView(nome);
-                cNome.addView(sub);
-                LayoutParams ln = new LayoutParams(0, -2, 0.9f);
-                ln.rightMargin = Tela.dp(ctx, 10);
-                linha.addView(cNome, ln);
-                LinearLayout cAgora = new LinearLayout(ctx);
-                cAgora.setOrientation(VERTICAL);
-                TextView agora = texto(ctx, "", 15, Tema.TEXTO, false);
-                cAgora.addView(agora);
-                FrameLayout trilho = new FrameLayout(ctx);
-                trilho.setBackgroundColor(Tema.CARTAO);
-                View feito = new View(ctx);
-                feito.setBackgroundColor(Tema.CORAL);
-                trilho.addView(feito, new FrameLayout.LayoutParams(0, -1));
-                LayoutParams lt = new LayoutParams(-1, Tela.dp(ctx, 5));
-                lt.topMargin = Tela.dp(ctx, 4);
-                lt.rightMargin = Tela.dp(ctx, 16);
-                cAgora.addView(trilho, lt);
-                LayoutParams la = new LayoutParams(0, -2, 1.3f);
-                la.rightMargin = Tela.dp(ctx, 10);
-                linha.addView(cAgora, la);
-                TextView depois = texto(ctx, "", 14, Tema.TEXTO_2, false);
-                linha.addView(depois, new LayoutParams(0, -2, 1f));
-                v = new Object[]{num, logo, nome, sub, agora, trilho, feito, depois};
-                linha.setTag(v);
-            } else {
-                linha = (LinearLayout) velha;
-                v = (Object[]) linha.getTag();
-            }
+            LinearLayout linha = velha != null ? (LinearLayout) velha : novaLinha();
+            Object[] v = (Object[]) linha.getTag();
             Channel c = canais.get(pos);
-            ((TextView) v[0]).setText(String.format(Locale.ROOT, "%03d", pos + 1));
-            LogoLoader.get().carregar(c.logo, (ImageView) v[1]);
+            LogoLoader.get().carregar(c.logo, (ImageView) v[0]);
             boolean fav = favoritos != null && favoritos.contains(c.name.trim().toLowerCase(Locale.ROOT));
-            TextView nome = (TextView) v[2];
+            TextView nome = (TextView) v[1];
             nome.setText((fav ? "★ " : "") + nomeLimpo(c.name));
             nome.setTextColor(fav ? Tema.CIANO : Tema.TEXTO);
-            String cat = Sections.categoria(c);
-            int n = c.fontes.size();
-            ((TextView) v[3]).setText(cat + (n > 1 ? " · " + n + " fontes" : ""));
+            String q = qualidade(c.name);
+            ((TextView) v[2]).setText(Sections.categoria(c) + (q.isEmpty() ? "" : " · " + q));
+
             Guia.Programa[] p = Guia.agoraEDepois(c);
-            TextView agora = (TextView) v[4];
-            FrameLayout trilho = (FrameLayout) v[5];
-            View feito = (View) v[6];
-            TextView depois = (TextView) v[7];
+            TextView agora = (TextView) v[3];
+            LinearLayout andamento = (LinearLayout) v[4];
             if (p[0] != null) {
-                agora.setText(p[0].hora() + "  " + p[0].titulo);
+                agora.setText(p[0].titulo);
                 agora.setTextColor(Tema.TEXTO);
-                trilho.setVisibility(VISIBLE);
-                final float prog = p[0].progresso(System.currentTimeMillis() / 1000L);
-                trilho.post(() -> {
-                    ViewGroup.LayoutParams lp = feito.getLayoutParams();
-                    lp.width = (int) (trilho.getWidth() * Math.max(0.03f, prog));
-                    feito.setLayoutParams(lp);
-                });
+                ((TextView) andamento.getChildAt(0)).setText(p[0].hora());
+                ((BarraTempo) andamento.getChildAt(1)).setFracao(p[0].progresso(System.currentTimeMillis() / 1000L));
+                andamento.setVisibility(VISIBLE);
             } else {
-                agora.setText("Ao vivo");
+                agora.setText("Programação não informada");
                 agora.setTextColor(Tema.TEXTO_2);
-                trilho.setVisibility(INVISIBLE);
+                andamento.setVisibility(GONE);
             }
-            depois.setText(p[1] != null ? p[1].hora() + "  " + p[1].titulo : "");
+            ((TextView) v[5]).setText(p[1] != null ? p[1].titulo : "");
+            ((TextView) v[6]).setText(p[1] != null ? p[1].hora() : "");
             return linha;
         }
+    }
+
+    /** Cartão de um canal: logo, nome e categoria | programa, hora e andamento | o próximo. */
+    private LinearLayout novaLinha() {
+        Context ctx = getContext();
+        LinearLayout linha = new LinearLayout(ctx);
+        linha.setGravity(Gravity.CENTER_VERTICAL);
+        linha.setBackground(Tema.cartao(ctx));
+        linha.setPadding(Tela.dp(ctx, 12), 0, Tela.dp(ctx, 12), 0);
+        linha.setMinimumHeight(Tela.dp(ctx, 57));
+
+        LinearLayout cCanal = new LinearLayout(ctx);
+        cCanal.setGravity(Gravity.CENTER_VERTICAL);
+        FrameLayout bloco = new FrameLayout(ctx);
+        bloco.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(ctx, 7)));
+        int m = Tela.dp(ctx, 4);
+        bloco.setPadding(m, m, m, m);
+        ImageView logo = new ImageView(ctx);
+        logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        bloco.addView(logo, new FrameLayout.LayoutParams(-1, -1));
+        LayoutParams lb = new LayoutParams(Tela.dp(ctx, 60), Tela.dp(ctx, 39));
+        lb.rightMargin = Tela.dp(ctx, 12);
+        cCanal.addView(bloco, lb);
+        TextView nome = texto(ctx, "", 15, Tema.TEXTO, true);
+        TextView sub = texto(ctx, "", 12, Tema.TEXTO_2, true);
+        cCanal.addView(coluna(nome, sub), new LayoutParams(0, -2, 1f));
+        LayoutParams lp = new LayoutParams(0, -2, 1f);
+        lp.rightMargin = Tela.dp(ctx, VAO);
+        linha.addView(cCanal, lp);
+
+        TextView agora = texto(ctx, "", 14, Tema.TEXTO, true);
+        LinearLayout andamento = new LinearLayout(ctx);
+        andamento.setGravity(Gravity.CENTER_VERTICAL);
+        andamento.addView(texto(ctx, "", 12, Tema.TEXTO_2, true));
+        ((TextView) andamento.getChildAt(0)).setTypeface(Tema.mono(ctx));
+        LayoutParams lt = new LayoutParams(0, Tela.dp(ctx, 4), 1f);
+        lt.leftMargin = Tela.dp(ctx, 9);
+        andamento.addView(new BarraTempo(ctx, false), lt);
+        lp = new LayoutParams(0, -2, 1.1f);
+        lp.rightMargin = Tela.dp(ctx, VAO);
+        linha.addView(coluna(agora, andamento), lp);
+
+        TextView depois = texto(ctx, "", 14, Tema.TEXTO_2, true);
+        TextView hora = texto(ctx, "", 12, Tema.TEXTO_2, true);
+        hora.setTypeface(Tema.mono(ctx));
+        linha.addView(coluna(depois, hora), new LayoutParams(0, -2, 0.9f));
+        linha.setTag(new Object[]{logo, nome, sub, agora, andamento, depois, hora});
+        return linha;
+    }
+
+    private static LinearLayout coluna(View cima, View baixo) {
+        LinearLayout c = new LinearLayout(cima.getContext());
+        c.setOrientation(VERTICAL);
+        c.addView(cima);
+        c.addView(baixo, new LayoutParams(-1, -2));
+        return c;
+    }
+
+    /** Qualidade que vier no nome do canal ("Globo SP FHD" → "Full HD"). */
+    private static String qualidade(String nome) {
+        String n = " " + nome.toUpperCase(Locale.ROOT).replaceAll("[^A-Z0-9]", " ") + " ";
+        if (n.contains(" 4K ") || n.contains(" UHD ")) return "4K";
+        if (n.contains(" FHD ") || n.contains(" 1080P ")) return "Full HD";
+        return n.contains(" HD ") || n.contains(" 720P ") ? "HD" : "";
     }
 }

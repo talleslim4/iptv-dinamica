@@ -25,10 +25,10 @@ import java.util.List;
  */
 public class CentralActivity extends Activity {
 
-    private static final int FUNDO = 0xFF010D3C;
-    private static final int DESTAQUE = 0xFF65D7FB;
-    private static final int TEXTO = 0xFFFFFFFF;
-    private static final int SUAVE = 0xFFA9C4F5;
+    private static final int FUNDO = Tema.MARINHO;
+    private static final int DESTAQUE = Tema.CIANO;
+    private static final int TEXTO = Tema.TEXTO;
+    private static final int SUAVE = Tema.TEXTO_2;
 
     private final Handler tela = new Handler(Looper.getMainLooper());
     private LinearLayout corpo;
@@ -48,8 +48,8 @@ public class CentralActivity extends Activity {
         rolagem.addView(corpo, new ScrollView.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
-        TextView titulo = texto("Central de atualizações", 38, TEXTO);
-        titulo.setTypeface(Tema.forte(this));
+        TextView titulo = texto("Central de atualizações", 26, TEXTO);
+        titulo.setTypeface(Tema.display(this));
         corpo.addView(titulo);
 
         estado = texto("Procurando atualizações…", 18, SUAVE);
@@ -115,7 +115,7 @@ public class CentralActivity extends Activity {
             } else {
                 situacao = "em dia (" + rotuloInstalado + ")";
             }
-            TextView nome = texto(app.nome + " — " + situacao, 22, instalada >= app.versao ? TEXTO : DESTAQUE);
+            TextView nome = texto(app.nome + " — " + situacao, 17, instalada >= app.versao ? TEXTO : DESTAQUE);
             nome.setPadding(0, dp(14), 0, dp(4));
             lista.addView(nome);
             if (!app.notas.isEmpty()) {
@@ -190,6 +190,7 @@ public class CentralActivity extends Activity {
         t.setText(conteudo);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, tamanho);
         t.setTextColor(cor);
+        t.setTypeface(Tema.corpo(this));
         return t;
     }
 
@@ -198,14 +199,20 @@ public class CentralActivity extends Activity {
         botao.setText(texto);
         botao.setAllCaps(false);
         botao.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
-        botao.setTextColor(corTexto);
-        botao.setBackgroundColor(fundo);
+        botao.setTypeface(Tema.forte(this));
+        // Ação / aparelho atual (vinha com texto ciano): mantém o ciano como destaque.
+        boolean destaque = corTexto == DESTAQUE;
+        android.content.res.ColorStateList cores = destaque
+                ? new android.content.res.ColorStateList(
+                        new int[][]{new int[]{android.R.attr.state_focused}, new int[]{}},
+                        new int[]{Tema.SOBRE_CIANO, Tema.CIANO})
+                : Tema.textoBotao(false);
+        botao.setTextColor(cores);
+        botao.setBackground(Tema.fundoBotao(this, false));
         botao.setFocusable(true);
         botao.setFocusableInTouchMode(false);
         botao.setPadding(dp(22), dp(12), dp(22), dp(12));
         botao.setOnFocusChangeListener((v, foco) -> {
-            v.setScaleX(foco ? 1.04f : 1f);
-            v.setScaleY(foco ? 1.04f : 1f);
             v.setAlpha(foco ? 1f : 0.85f);
         });
         return botao;

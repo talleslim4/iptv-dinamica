@@ -141,7 +141,7 @@ public final class Preferencias {
 
     /** O padrão é ocultar: TV de sala não deve abrir com esse catálogo na cara. */
     public static boolean ocultarAdultos(Context contexto) {
-        return prefs(contexto).getBoolean(K_OCULTAR_ADULTOS, true);
+        return true; // sempre ligado: saiu dos Ajustes, e um "desligado" antigo não pode ficar preso
     }
 
     public static void definirOcultarAdultos(Context contexto, boolean ocultar) {
@@ -152,7 +152,7 @@ public final class Preferencias {
 
     /** Mesclar as listas da internet ao catálogo (padrão: ligado). */
     public static boolean listasExtras(Context contexto) {
-        return prefs(contexto).getBoolean(K_LISTAS_EXTRAS, true);
+        return true; // sempre ligado, como acima
     }
 
     public static void definirListasExtras(Context contexto, boolean juntar) {
