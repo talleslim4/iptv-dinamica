@@ -7,3 +7,4 @@ state.json
 cache-*.txt
 catalogo.txt.tmp
 .logos_cache.json
+sinopses_cache.json

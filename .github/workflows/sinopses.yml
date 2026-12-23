@@ -1,0 +1,37 @@
+name: Atualizar sinopses
+# Busca no TMDB a sinopse em português dos filmes e séries novos (gerar_sinopses.py) e
+# publica em docs/sinopses/. A chave fica no segredo TMDB_API_KEY do repositório.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 3,15 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sinopses
+  cancel-in-progress: false
+jobs:
+  sinopses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Buscar sinopses que faltam
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python gerar_sinopses.py
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sinopses
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualiza sinopses"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
