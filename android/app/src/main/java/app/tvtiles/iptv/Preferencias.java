@@ -65,6 +65,11 @@ public final class Preferencias {
         return new LinkedHashSet<>(favoritos(contexto));
     }
 
+    /** O usuário já tem lista própria? Se ele a esvaziou, ela fica vazia. */
+    public static boolean temLista(Context contexto) {
+        return prefs(contexto).contains(K_FAVORITOS);
+    }
+
     public static boolean ehFavorito(Context contexto, String nome) {
         return favoritos(contexto).contains(chave(nome));
     }

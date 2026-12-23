@@ -35,6 +35,10 @@ final class Inicio {
 
     interface Abrir {
         void abrir(Channel canal);
+
+        /** Segurou OK no cartão. continuar = cartão da fileira "Continuar assistindo". */
+        default void segurar(Channel canal, View cartao, boolean continuar) {
+        }
     }
 
     /** Itens por fileira: o resto fica na seção de cada um. */
@@ -209,7 +213,7 @@ final class Inicio {
         // Continuar assistindo: o que ficou pela metade, do mais recente para o mais antigo.
         List<String[]> pendentes = continuar(ctx);
         if (!pendentes.isEmpty()) {
-            LinearLayout fila = fileira(ctx, coluna, "Continuar assistindo");
+            LinearLayout fila = fileira(ctx, coluna, "Continuar assistindo", "Segure OK para remover");
             int n = 0;
             for (String[] p : pendentes) {
                 Channel c = porNome.get(p[0]);
@@ -224,7 +228,12 @@ final class Inicio {
                     prog = Float.parseFloat(p[1]);
                 } catch (NumberFormatException ignorada) {
                 }
-                fila.addView(poster(ctx, c, p[2], prog, abrir, pre));
+                View cartao = poster(ctx, c, p[2], prog, abrir, pre);
+                cartao.setOnLongClickListener(v -> {
+                    abrir.segurar(c, v, true);
+                    return true;
+                });
+                fila.addView(cartao);
                 if (++n >= POR_FILEIRA) break;
             }
             if (n == 0) coluna.removeViewAt(coluna.getChildCount() - 1);
@@ -465,6 +474,10 @@ final class Inicio {
 
     /** Título da fileira e a faixa que rola para o lado. */
     static LinearLayout fileira(Context ctx, LinearLayout coluna, String titulo) {
+        return fileira(ctx, coluna, titulo, null);
+    }
+
+    static LinearLayout fileira(Context ctx, LinearLayout coluna, String titulo, String dica) {
         // Ao receber foco mostra a fileira inteira, com o título, e não só o cartão.
         LinearLayout bloco = new LinearLayout(ctx) {
             @Override
@@ -476,7 +489,17 @@ final class Inicio {
         bloco.setOrientation(LinearLayout.VERTICAL);
         TextView t = Tema.texto(ctx, titulo, 20, Tema.TEXTO, Tema.subtitulo(ctx));
         t.setPadding(Tema.margemX(ctx), Tela.dp(ctx, 22), 0, Tela.dp(ctx, 10));
-        bloco.addView(t);
+        bloco.setTag(titulo);
+        if (dica == null) {
+            bloco.addView(t);
+        } else {
+            LinearLayout topo = new LinearLayout(ctx);
+            topo.addView(t);
+            TextView d = Tema.texto(ctx, dica, 13, Tema.TEXTO_2, Tema.corpo(ctx));
+            d.setPadding(Tela.dp(ctx, 12), 0, 0, 0);
+            topo.addView(d);
+            bloco.addView(topo);
+        }
         HorizontalScrollView rolagem = new HorizontalScrollView(ctx);
         rolagem.setHorizontalScrollBarEnabled(false);
         rolagem.setClipToPadding(false);
@@ -506,6 +529,10 @@ final class Inicio {
         p.setFocusable(true);
         p.setClickable(true);
         p.setOnClickListener(v -> abrir.abrir(c));
+        p.setOnLongClickListener(v -> {
+            abrir.segurar(c, v, false);
+            return true;
+        });
         p.setLayoutParams(medida(ctx, Poster.LARGURA_DP, Poster.ALTURA_DP));
         carregarEm(pre, p.capa, c.logo);
         return p;
@@ -518,6 +545,10 @@ final class Inicio {
         cartao.setFocusable(true);
         cartao.setClickable(true);
         cartao.setOnClickListener(v -> abrir.abrir(c));
+        cartao.setOnLongClickListener(v -> {
+            abrir.segurar(c, v, false);
+            return true;
+        });
 
         ImageView logo = new ImageView(ctx);
         logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
@@ -575,6 +606,31 @@ final class Inicio {
                     + "|" + System.currentTimeMillis() + "|" + (capa == null ? "" : capa));
         }
         e.apply();
+    }
+
+    /** Tira o título da fileira. A posição do vídeo continua salva na página dele. */
+    static void esquecer(Context ctx, String chave) {
+        ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(chave).apply();
+    }
+
+    /**
+     * Depois de refazer a tela, devolve o foco ao cartão que ficou no lugar do removido
+     * (ou à fileira seguinte, se aquela acabou).
+     */
+    static void focarNoLugar(ScrollView tela, Object fileira, int linha, int posicao) {
+        if (!(tela.getChildAt(0) instanceof LinearLayout)) return;
+        LinearLayout coluna = (LinearLayout) tela.getChildAt(0);
+        View bloco = coluna.findViewWithTag(fileira);
+        if (bloco instanceof LinearLayout) {
+            ViewGroup fila = (ViewGroup) ((ViewGroup) ((LinearLayout) bloco).getChildAt(1)).getChildAt(0);
+            if (fila.getChildCount() > 0) {
+                fila.getChildAt(Math.min(posicao, fila.getChildCount() - 1)).requestFocus();
+                return;
+            }
+        }
+        for (int i = Math.min(linha, coluna.getChildCount() - 1); i >= 0; i--) {
+            if (coluna.getChildAt(i).requestFocus()) return;
+        }
     }
 
     /** Chave do último canal AO VIVO assistido (um só), para o card do launcher. */

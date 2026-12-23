@@ -44,7 +44,8 @@ import java.util.Map;
  * fallback de fontes (RankingFontes + Sonda) e a mesma distinção ao vivo/VOD por
  * EXTRA_VOD. Diferenças: HTTPS nativo (sem ProxyHls), HLS/DASH robusto, HEVC/AV1,
  * recuperação de erro do próprio ExoPlayer — então não há as travas de 60fps/H.265
- * (isso é limite do aparelho fraco) nem o vigia de "travou/sem imagem" do MediaPlayer.
+ * (isso é limite do aparelho fraco). No ao vivo, queda no meio reabre a MESMA fonte antes
+ * de trocar (ver retomar).
  *
  * ◀ ▶ buscam no VOD (ou trocam de fonte no ao vivo). ▲ troca fonte (VOD) / zap (ao
  * vivo). ▼ abre barra e painel. OK toca/pausa. Voltar sai.
@@ -57,6 +58,15 @@ public class PlayerExoActivity extends Activity {
 
     private static final int TIMEOUT_PREPARO_MS = 20000;
     private static final int AVISO_MS = 2600;
+    /** Ao vivo: tempo sem dados até reabrir (igual ao LIMITE_BUFFER_MS da PlayerActivity). */
+    private static final int LIMITE_BUFFER_MS = 15000;
+    /** Reaberturas seguidas da mesma fonte, sem tocar ESTAVEL_MS entre elas, até ir para a próxima. */
+    private static final int MAX_RETOMADAS = 3;
+    private static final long ESTAVEL_MS = 20000;
+    /** Servidor que encerra antes disso só manda um pedaço: não adianta insistir nele. */
+    private static final long CURTA_MS = 10000;
+    /** Tocou isto sem cair: o servidor está firme. */
+    private static final long FIRME_MS = 60000;
     private static final int BARRA_MS = 4500;
 
     // --- superfície e overlays
@@ -75,6 +85,9 @@ public class PlayerExoActivity extends Activity {
     private boolean renderizou;
     private boolean pausadoPeloUsuario;
     private long inicioPreparo;
+    private int retomadas;
+    private long tocandoDesde;              // quando abriu ou voltou; 0 = ainda não voltou
+    private long caiuEm;
 
     // --- fontes / fallback
     private String nome = "Canal";
@@ -286,6 +299,8 @@ public class PlayerExoActivity extends Activity {
         renderizou = false;
         pausadoPeloUsuario = false;
         terminouJa = false;
+        retomadas = 0;
+        tocandoDesde = 0;
         inicioPreparo = System.currentTimeMillis();
         status.setVisibility(View.VISIBLE);
         status.setText(mensagemSintonizando());
@@ -327,10 +342,22 @@ public class PlayerExoActivity extends Activity {
     private final Player.Listener ouvinte = new Player.Listener() {
         @Override
         public void onPlaybackStateChanged(int state) {
+            relogio.removeCallbacks(semDados);
             if (state == Player.STATE_READY) {
+                if (tocandoDesde == 0) {
+                    tocandoDesde = android.os.SystemClock.elapsedRealtime();
+                    if (retomadas > 0) {
+                        status.setVisibility(View.GONE);
+                        android.util.Log.i("CanaisTV", "voltou (exo): " + nome + " fonte " + (indice + 1)
+                                + " em " + (tocandoDesde - caiuEm) + " ms");
+                    }
+                }
                 aplicarLegendaSalva();
+            } else if (state == Player.STATE_BUFFERING) {
+                if (renderizou && !ehVod()) relogio.postDelayed(semDados, LIMITE_BUFFER_MS);
             } else if (state == Player.STATE_ENDED) {
                 if (ehVod()) fimDoVideo("fim");
+                else if (renderizou) encerrou(); // ao vivo não acaba
             }
         }
 
@@ -352,7 +379,7 @@ public class PlayerExoActivity extends Activity {
                 player.prepare();
                 return;
             }
-            falhou("erro " + e.getErrorCodeName());
+            retomarOuFalhar("erro " + e.getErrorCodeName());
         }
 
         @Override
@@ -378,13 +405,88 @@ public class PlayerExoActivity extends Activity {
         }
     };
 
+    private final Runnable semDados = new Runnable() {
+        @Override
+        public void run() {
+            if (player == null) return;
+            if (!player.getPlayWhenReady()) relogio.postDelayed(this, LIMITE_BUFFER_MS); // pausado
+            else retomarOuFalhar("sem dados");
+        }
+    };
+
+    private final Runnable firme = new Runnable() {
+        @Override
+        public void run() {
+            if (player == null || ehVod()) return;
+            if (player.isPlaying() && tocandoDesde > 0
+                    && android.os.SystemClock.elapsedRealtime() - tocandoDesde >= FIRME_MS - 1000) {
+                RankingFontes.servidorFirme(PlayerExoActivity.this, fontes.get(indice).url);
+            }
+            relogio.postDelayed(this, FIRME_MS);
+        }
+    };
+
+    /** Servidor que cai em vários canais perde a vez, inclusive no resto desta fila. */
+    private void contarQueda() {
+        if (ehVod() || indice < 0 || indice >= fontes.size()) return;
+        if (!RankingFontes.servidorCaiu(this, fontes.get(indice).url)) return;
+        List<Fonte> resto = fontes.subList(indice + 1, fontes.size());
+        List<Fonte> ordem = new ArrayList<>(RankingFontes.ordenar(this, new ArrayList<>(resto)));
+        for (int i = 0; i < ordem.size(); i++) resto.set(i, ordem.get(i));
+    }
+
+    private void encerrou() {
+        long tocou = android.os.SystemClock.elapsedRealtime() - tocandoDesde;
+        if (tocou < CURTA_MS && fontes.size() > 1) falhou("encerrou com " + tocou + " ms");
+        else {
+            contarQueda();
+            retomarOuFalhar("o servidor encerrou com " + tocou + " ms");
+        }
+    }
+
+    /**
+     * Ao vivo que já estava tocando caiu: reabre a mesma fonte pelo endereço ORIGINAL. Muitos
+     * servidores redirecionam para um endereço de sessão que vence (404 em ~40 s), e o ExoPlayer
+     * só recarrega o já redirecionado. Só é falha de verdade se não voltar a tocar.
+     */
+    private void retomarOuFalhar(String motivo) {
+        long agora = android.os.SystemClock.elapsedRealtime();
+        if (tocandoDesde > 0 && agora - tocandoDesde >= ESTAVEL_MS) retomadas = 0;
+        if (ehVod() || !renderizou || player == null || retomadas >= MAX_RETOMADAS) {
+            falhou(motivo);
+            return;
+        }
+        retomadas++;
+        if (tocandoDesde > 0) caiuEm = agora;
+        tocandoDesde = 0;
+        android.util.Log.i("CanaisTV", "retomando (exo): " + nome + " fonte " + (indice + 1)
+                + " tentativa " + retomadas + " (" + motivo + ")");
+        relogio.removeCallbacks(semDados);
+        relogio.removeCallbacks(reabrir);
+        if (retomadas > 1) {
+            status.setVisibility(View.VISIBLE);
+            status.setText("Reconectando…");
+        }
+        relogio.postDelayed(reabrir, (retomadas - 1) * 2000L);
+    }
+
+    /** Sem cortina: o último quadro fica na tela enquanto a transmissão volta. */
+    private final Runnable reabrir = () -> {
+        if (player == null) return;
+        player.setMediaItem(MediaItem.fromUri(Uri.parse(fontes.get(indice).url)));
+        player.prepare();
+        relogio.removeCallbacks(semDados);
+        relogio.postDelayed(semDados, LIMITE_BUFFER_MS);
+    };
+
     /** Primeiro quadro na tela: a fonte é boa. */
     private void confirmarImagem() {
         relogio.removeCallbacks(timeoutPreparo);
         if (renderizou) return;
         renderizou = true;
         cortina.setVisibility(View.GONE);
-        android.util.Log.i("CanaisTV", "tocando (exo): " + nome + " fonte " + (indice + 1));
+        android.util.Log.i("CanaisTV", "tocando (exo): " + nome + " fonte " + (indice + 1)
+                + " (" + Uri.parse(fontes.get(indice).url).getHost() + ")");
 
         Fonte fonte = fontes.get(indice);
         long levou = System.currentTimeMillis() - inicioPreparo;
@@ -395,6 +497,8 @@ public class PlayerExoActivity extends Activity {
         status.setText(mensagemTocando());
         relogio.removeCallbacks(esconderAviso);
         relogio.postDelayed(esconderAviso, AVISO_MS);
+        relogio.removeCallbacks(firme);
+        relogio.postDelayed(firme, FIRME_MS);
 
         retomarPosicao();
     }
@@ -403,6 +507,7 @@ public class PlayerExoActivity extends Activity {
         android.util.Log.i("CanaisTV", "falhou (exo): " + nome + " fonte " + (indice + 1) + " (" + motivo + ")");
         Fonte fonte = indice >= 0 && indice < fontes.size() ? fontes.get(indice) : null;
         if (fonte != null) RankingFontes.marcarFalha(this, fonte.url);
+        contarQueda();
         liberar();
         indice++;
         if (indice < fontes.size()) iniciar();
@@ -423,6 +528,9 @@ public class PlayerExoActivity extends Activity {
 
     private void liberar() {
         relogio.removeCallbacks(timeoutPreparo);
+        relogio.removeCallbacks(semDados);
+        relogio.removeCallbacks(reabrir);
+        relogio.removeCallbacks(firme);
         relogio.removeCallbacks(esconderAviso);
         relogio.removeCallbacks(aplicarBusca);
         relogio.removeCallbacks(atualizaBarra);

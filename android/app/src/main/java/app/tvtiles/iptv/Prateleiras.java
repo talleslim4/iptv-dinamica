@@ -43,6 +43,7 @@ final class Prateleiras {
         titulo.setPadding(Tema.margemX(ctx), 0, 0, Tela.dp(ctx, 12));
         coluna.addView(titulo);
         LinearLayout chips = new LinearLayout(ctx);
+        chips.setGravity(Gravity.CENTER_VERTICAL);
         chips.setPadding(Tema.margemX(ctx), 0, Tema.margemX(ctx), 0);
         android.widget.HorizontalScrollView rolagem = new android.widget.HorizontalScrollView(ctx);
         rolagem.setHorizontalScrollBarEnabled(false);
@@ -62,6 +63,11 @@ final class Prateleiras {
             chip(chips, "Buscar", R.drawable.ic_buscar, acoes::buscar);
             if (secao.canais.size() > POR_FILEIRA) {
                 chip(chips, "Todos de A a Z", 0, () -> acoes.verTodos(secao));
+            }
+            if (!infantil && !secao.canais.isEmpty()) {
+                TextView dica = Tema.texto(ctx, "Segure OK num item para remover", 13, Tema.TEXTO_2, Tema.corpo(ctx));
+                dica.setPadding(Tela.dp(ctx, 9), 0, 0, 0);
+                chips.addView(dica);
             }
             fileira(ctx, coluna, infantil ? "Canais infantis ao vivo" : "Canais", vivos, acoes, pre);
             fileira(ctx, coluna, infantil ? "Filmes infantis" : "Filmes", filmes, acoes, pre);

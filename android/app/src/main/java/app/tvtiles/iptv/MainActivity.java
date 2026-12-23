@@ -801,7 +801,7 @@ public class MainActivity extends Activity {
 
         secoes = modoKids()
                 ? Sections.construirKids(visiveis)
-                : Sections.construir(visiveis, Preferencias.conjuntoFavoritos(this));
+                : Sections.construir(visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this));
         visiveisParaBusca = new ArrayList<>(visiveis);
         status.setVisibility(View.GONE);
         SectionAdapter menu = new SectionAdapter(this, secoes);
@@ -862,8 +862,8 @@ public class MainActivity extends Activity {
     private void alternarFavorito(Channel canal) {
         boolean virou = Preferencias.alternar(this, canal.name);
         android.widget.Toast.makeText(this,
-                virou ? "★ " + canal.name + " nos favoritos"
-                        : canal.name + " saiu dos favoritos",
+                virou ? canal.name + " está na Minha lista"
+                        : canal.name + " saiu da Minha lista",
                 android.widget.Toast.LENGTH_SHORT).show();
         reconstruir();
     }
@@ -953,7 +953,7 @@ public class MainActivity extends Activity {
             telaInicio.setVisibility(View.VISIBLE);
             if (inicioMontadoPara != secoes) {
                 inicioMontadoPara = secoes;
-                Inicio.montar(this, telaInicio, secoes, todos, this::abrirCanal, this::favoritarDoBanner);
+                Inicio.montar(this, telaInicio, secoes, todos, acoesPrateleira, this::favoritarDoBanner);
             }
             return;
         }
@@ -1031,7 +1031,63 @@ public class MainActivity extends Activity {
         azAberto = null;
     }
 
+    /** Segurar OK num cartão: guardar ou remover da Minha lista e do Continuar assistindo. */
+    private void menuDoCartao(Channel canal, View cartao, boolean continuar) {
+        if (modoKids()) return;
+        final android.widget.ScrollView tela = telaInicio.getVisibility() == View.VISIBLE ? telaInicio : telaPrateleira;
+        final ViewGroup fila = (ViewGroup) cartao.getParent();
+        final View bloco = (View) fila.getParent().getParent();
+        final int posicao = fila.indexOfChild(cartao);
+        final int linha = ((ViewGroup) tela.getChildAt(0)).indexOfChild(bloco);
+
+        final android.app.Dialog menu = new android.app.Dialog(this, android.R.style.Theme_Translucent_NoTitleBar);
+        LinearLayout caixa = new LinearLayout(this);
+        caixa.setOrientation(LinearLayout.VERTICAL);
+        caixa.setBackground(Tema.painel(this));
+        int p = Tela.dp(this, 24);
+        caixa.setPadding(p, p, p, p);
+        TextView titulo = Tema.texto(this, Poster.semAno(canal.name), 20, Tema.TEXTO, Tema.subtitulo(this));
+        titulo.setMaxLines(2);
+        titulo.setPadding(0, 0, 0, Tela.dp(this, 12));
+        caixa.addView(titulo);
+        if (continuar) {
+            opcaoDoCartao(caixa, menu, "Remover de Continuar assistindo", () -> {
+                Inicio.esquecer(this, canal.name);
+                inicioMontadoPara = null;
+                mostrarSecao(secaoAtual, false);
+                tela.post(() -> Inicio.focarNoLugar(tela, bloco.getTag(), linha, posicao));
+            });
+        }
+        opcaoDoCartao(caixa, menu, Preferencias.ehFavorito(this, canal.name)
+                ? "Remover da Minha lista" : "Guardar na Minha lista", () -> {
+            alternarFavorito(canal);
+            tela.post(() -> Inicio.focarNoLugar(tela, bloco.getTag(), linha, posicao));
+        });
+        opcaoDoCartao(caixa, menu, "Cancelar", () -> { });
+
+        FrameLayout fundo = new FrameLayout(this);
+        fundo.setBackgroundColor(0xB3000000);
+        fundo.addView(caixa, new FrameLayout.LayoutParams(Tela.dp(this, 380), -2, android.view.Gravity.CENTER));
+        menu.setContentView(fundo);
+        menu.show();
+        caixa.getChildAt(1).requestFocus();
+    }
+
+    private void opcaoDoCartao(LinearLayout caixa, android.app.Dialog menu, String rotulo, Runnable acao) {
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
+        lp.topMargin = Tela.dp(this, 9);
+        caixa.addView(Tema.botao(this, 0, rotulo, false, v -> {
+            menu.dismiss();
+            acao.run();
+        }), lp);
+    }
+
     private final Prateleiras.Acoes acoesPrateleira = new Prateleiras.Acoes() {
+        @Override
+        public void segurar(Channel canal, View cartao, boolean continuar) {
+            menuDoCartao(canal, cartao, continuar);
+        }
+
         @Override
         public void abrir(Channel canal) {
             abrirCanal(canal);

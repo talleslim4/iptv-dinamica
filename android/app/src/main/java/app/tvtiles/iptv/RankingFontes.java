@@ -34,6 +34,12 @@ public final class RankingFontes {
     /** Depois disso o registro é descartado. */
     private static final long EXPIRA_MS = 10L * 24L * 60L * 60L * 1000L;
 
+    /** Quedas seguidas para um servidor ser tratado como instável, e por quanto tempo. */
+    private static final int QUEDAS_SERVIDOR = 3;
+    private static final long INSTAVEL_MS = 10L * 60L * 1000L;
+    /** Registros de servidor ficam no mesmo mapa das URLs, com este prefixo. */
+    private static final String SERVIDOR = "srv:";
+
     private static final Pattern ALTURA = Pattern.compile("(2160|1080|720|576|480|360|240)");
     private static final Pattern TOKEN_ALTURA = Pattern.compile(
             "(?i)\\b(fhd|uhd|4k|8k|hd|sd|h\\.?26[45]|hevc|avc)\\b");
@@ -67,7 +73,12 @@ public final class RankingFontes {
         Collections.sort(copia, (a, b) -> {
             Saude sa = mapa.get(a.url);
             Saude sb = mapa.get(b.url);
-            int comparacao = Integer.compare(peso(sa, agora), peso(sb, agora));
+            // Servidor instável: depois de todo o resto, em qualquer canal.
+            int comparacao = Boolean.compare(instavel(mapa, a.url, agora), instavel(mapa, b.url, agora));
+            if (comparacao != 0) {
+                return comparacao;
+            }
+            comparacao = Integer.compare(peso(sa, agora), peso(sb, agora));
             if (comparacao != 0) {
                 return comparacao;
             }
@@ -112,11 +123,42 @@ public final class RankingFontes {
         long agora = System.currentTimeMillis();
         for (Fonte fonte : fontes) {
             Saude saude = mapa.get(fonte.url);
-            if (saude != null && peso(saude, agora) == 0) {
+            if (saude != null && peso(saude, agora) == 0 && !instavel(mapa, fonte.url, agora)) {
                 return true;
             }
         }
         return false;
+    }
+
+    private static String servidor(String url) {
+        String host = android.net.Uri.parse(url).getHost();
+        return host == null ? null : SERVIDOR + host.toLowerCase(java.util.Locale.ROOT);
+    }
+
+    private static boolean instavel(Map<String, Saude> mapa, String url, long agora) {
+        Saude s = mapa.get(servidor(url));
+        return s != null && s.falhas >= QUEDAS_SERVIDOR && agora - s.quando < INSTAVEL_MS;
+    }
+
+    /** Uma transmissão ao vivo deste servidor caiu ou não abriu. True = ele já é instável. */
+    public static synchronized boolean servidorCaiu(Context contexto, String url) {
+        String chave = servidor(url);
+        if (chave == null) return false;
+        Map<String, Saude> mapa = mapa(contexto);
+        Saude antiga = mapa.get(chave);
+        long agora = System.currentTimeMillis();
+        Saude s = new Saude();
+        s.quando = agora;
+        s.falhas = antiga == null || agora - antiga.quando > INSTAVEL_MS ? 1 : antiga.falhas + 1;
+        mapa.put(chave, s);
+        prefs.edit().putString(chave, codificar(s)).apply();
+        return s.falhas >= QUEDAS_SERVIDOR;
+    }
+
+    /** Tocou firme: o servidor volta à ordem normal. */
+    public static synchronized void servidorFirme(Context contexto, String url) {
+        String chave = servidor(url);
+        if (chave != null && mapa(contexto).remove(chave) != null) prefs.edit().remove(chave).apply();
     }
 
     /** 0 = boa agora, 1 = desconhecida/vencida, 2 = falhou agora há pouco. */

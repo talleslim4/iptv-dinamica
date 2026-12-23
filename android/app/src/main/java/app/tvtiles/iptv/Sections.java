@@ -148,15 +148,15 @@ public final class Sections {
     }
 
     public static List<Section> construir(List<Channel> canais) {
-        return construir(canais, java.util.Collections.emptySet());
+        return construir(canais, java.util.Collections.emptySet(), false);
     }
 
     /**
-     * @param favoritos chaves (nome normalizado) marcadas pelo usuário. Vazio
+     * @param favoritos chaves (nome normalizado) marcadas pelo usuário. Vazio sem temLista
      *                  cai na seleção curada abaixo, para o app não abrir sem
      *                  nenhum atalho no primeiro uso.
      */
-    public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos) {
+    public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos, boolean temLista) {
         // Filmes e séries do catálogo de um lado, canais ao vivo do outro.
         List<Channel> filmes = new ArrayList<>();
         List<Channel> series = new ArrayList<>();
@@ -175,7 +175,7 @@ public final class Sections {
                 if (favoritos.contains(canal.name.trim().toLowerCase(java.util.Locale.ROOT))) minhaLista.add(canal);
             }
         }
-        if (minhaLista.isEmpty()) {
+        if (minhaLista.isEmpty() && !temLista) {
             for (String nome : FAVORITOS) {
                 Channel achado = procurar(aoVivo, nome);
                 if (achado != null && !minhaLista.contains(achado)) minhaLista.add(achado);
