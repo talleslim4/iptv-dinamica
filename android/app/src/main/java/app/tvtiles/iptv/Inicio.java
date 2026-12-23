@@ -47,9 +47,6 @@ final class Inicio {
 
     /** Ano no fim do nome, ex. "Duna (2024)". Compilado uma vez (usado em milhares de itens). */
     private static final java.util.regex.Pattern ANO_NOME = java.util.regex.Pattern.compile("\\((\\d{4})\\)\\s*$");
-    /** Guarda o resultado de recentes() por lista: no resume a mesma lista não é reordenada de novo. */
-    private static final Map<List<Channel>, List<Channel>> CACHE_RECENTES = new WeakHashMap<>();
-
     private Inicio() {
     }
 
@@ -73,13 +70,15 @@ final class Inicio {
     }
 
     /**
-     * Os `limite` títulos mais novos (ano desc). Antes a fileira "em alta" pegava os
+     * Os POR_FILEIRA títulos mais novos (ano desc). Antes a fileira "em alta" pegava os
      * primeiros do catálogo, sem métrica real, então coisa antiga (ex. Malhação) subia.
-     * Itens sem ano conhecido entram depois, na ordem original. Resultado em cache por lista.
+     * Itens sem ano conhecido entram depois, na ordem original. Fica guardado na seção:
+     * a MainActivity chama em segundo plano, porque ordena o catálogo inteiro.
      */
-    static List<Channel> recentes(List<Channel> itens, int limite) {
-        List<Channel> pronto = CACHE_RECENTES.get(itens);
-        if (pronto != null && pronto.size() == Math.min(limite, itens.size())) return pronto;
+    static List<Channel> recentes(Section secao) {
+        if (secao.recentes != null) return secao.recentes;
+        List<Channel> itens = secao.canais;
+        int limite = POR_FILEIRA;
 
         final Map<Channel, Integer> anos = new java.util.IdentityHashMap<>();
         List<Channel> comAno = new ArrayList<>();
@@ -104,7 +103,7 @@ final class Inicio {
             if (saida.size() >= limite) break;
             saida.add(c);
         }
-        CACHE_RECENTES.put(itens, saida);
+        secao.recentes = saida;
         return saida;
     }
 
@@ -149,6 +148,11 @@ final class Inicio {
             if (antiga != null && antiga != this) antiga.soltar();
             raiz.getViewTreeObserver().addOnScrollChangedListener(aoRolar);
             raiz.post(this::aoMover); // após o 1º layout, carrega o que já está visível
+        }
+
+        /** Entraram cartões novos depois de ativar(). */
+        void maisItens() {
+            raiz.post(this::aoMover);
         }
 
         private void soltar() {
@@ -266,7 +270,7 @@ final class Inicio {
 
     private static void fileiraDe(Context ctx, LinearLayout coluna, Section secao, String titulo, Abrir abrir, Preguica pre, boolean porAno) {
         if (secao == null || secao.canais.isEmpty()) return;
-        List<Channel> lista = porAno ? recentes(secao.canais, POR_FILEIRA) : secao.canais;
+        List<Channel> lista = porAno ? recentes(secao) : secao.canais;
         LinearLayout fila = fileira(ctx, coluna, titulo);
         for (int i = 0; i < lista.size() && i < POR_FILEIRA; i++) {
             Channel c = lista.get(i);
@@ -613,6 +617,22 @@ final class Inicio {
         ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().remove(chave).apply();
     }
 
+    /** Onde está o foco nas fileiras, para repor depois de refazer a tela; null se está fora delas. */
+    static Runnable guardarFoco(ScrollView tela) {
+        View foco = tela.findFocus();
+        if (foco == null || foco == tela || !(tela.getChildAt(0) instanceof ViewGroup)) return null;
+        ViewGroup coluna = (ViewGroup) tela.getChildAt(0);
+        View bloco = foco;
+        while (bloco.getParent() != coluna) {
+            if (!(bloco.getParent() instanceof View)) return null;
+            bloco = (View) bloco.getParent();
+        }
+        final Object fileira = bloco.getTag();
+        final int linha = coluna.indexOfChild(bloco);
+        final int posicao = ((ViewGroup) foco.getParent()).indexOfChild(foco);
+        return () -> focarNoLugar(tela, fileira, linha, posicao);
+    }
+
     /**
      * Depois de refazer a tela, devolve o foco ao cartão que ficou no lugar do removido
      * (ou à fileira seguinte, se aquela acabou).
@@ -620,7 +640,7 @@ final class Inicio {
     static void focarNoLugar(ScrollView tela, Object fileira, int linha, int posicao) {
         if (!(tela.getChildAt(0) instanceof LinearLayout)) return;
         LinearLayout coluna = (LinearLayout) tela.getChildAt(0);
-        View bloco = coluna.findViewWithTag(fileira);
+        View bloco = fileira == null ? null : coluna.findViewWithTag(fileira);
         if (bloco instanceof LinearLayout) {
             ViewGroup fila = (ViewGroup) ((ViewGroup) ((LinearLayout) bloco).getChildAt(1)).getChildAt(0);
             if (fila.getChildCount() > 0) {

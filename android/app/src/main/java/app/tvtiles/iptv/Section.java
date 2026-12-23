@@ -22,6 +22,10 @@ public class Section {
     public List<Section> abas;
     /** Filmes, Séries, Infantil e Minha lista: fileiras (Em alta, gêneros) e A a Z. */
     public boolean esPrateleira;
+    /** O que Prateleiras.preparar calculou em segundo plano (null = ainda não). */
+    volatile Prateleiras.Resumo resumo;
+    /** Os mais novos, do Inicio.recentes (null = ainda não calculado). */
+    volatile List<Channel> recentes;
 
     public Section(String titulo, List<Channel> canais) {
         this(titulo, canais, false, false);

@@ -87,7 +87,7 @@ public class MainActivity extends Activity {
     private TextView tituloAZ;
     private Section azAberto;
     private TextView status;
-    private List<Section> secoes;
+    private volatile List<Section> secoes;
     private List<Evento> eventos;
     private final List<Channel> todos = new ArrayList<>();
     /** Cópia da última lista visível, usada pela tela de busca. */
@@ -491,12 +491,14 @@ public class MainActivity extends Activity {
                 if (copia != null && !copia.canais.isEmpty()) {
                     Compatibilidade.filtrar(copia.canais, Compatibilidade.incompativeis(MainActivity.this));
                     mostrouCopia = true;
+                    final int quandoCopia = montagens;
+                    final Montagem prontaCopia = calcular(copia.canais);
                     principal.post(() -> {
                         todos.clear();
                         todos.addAll(copia.canais);
                         origemAtual = copia.origem;
                         secaoAtual = 0;
-                        reconstruir();
+                        aplicarSeAtual(prontaCopia, quandoCopia);
                         focarInicio();
                     });
                     Thread.currentThread().setPriority(Thread.MIN_PRIORITY);
@@ -603,13 +605,16 @@ public class MainActivity extends Activity {
                 ListaPronta.salvar(MainActivity.this, canais, origem);
             }
 
+            final int quando = montagens;
+            final Montagem pronta = calcular(canais);
             principal.post(() -> {
                 if (atualizacao) {
                     // Já há lista na tela: troca o conteúdo sem mexer no foco.
                     todos.clear();
                     todos.addAll(canais);
                     origemAtual = fonte;
-                    reconstruir();
+                    if (quando == montagens) aplicar(pronta);
+                    else reconstruirEmFundo();
                     conferirFontes();
                     abrirCanalPendente();
                     return;
@@ -618,7 +623,7 @@ public class MainActivity extends Activity {
                 todos.addAll(canais);
                 origemAtual = fonte;
                 secaoAtual = 0;
-                reconstruir();
+                aplicarSeAtual(pronta, quando);
                 focarInicio();
                 conferirFontes();
                 abrirCanalPendente();
@@ -766,20 +771,91 @@ public class MainActivity extends Activity {
      * adultos e os favoritos, sem chamar o provedor de novo.
      */
     private void reconstruir() {
+        aplicar(calcular(todos));
+    }
+
+    /** Filtro e seções já calculados, prontos para a tela. */
+    private static final class Montagem {
+        List<Channel> visiveis = new ArrayList<>();
+        List<Section> secoes;
+    }
+
+    /** Muda a cada montagem: um cálculo feito em segundo plano pode ter ficado velho. */
+    private volatile int montagens;
+
+    /** A parte cara (dezenas de milhares de títulos). Pode rodar fora da thread principal. */
+    private Montagem calcular(List<Channel> base) {
+        Montagem m = new Montagem();
+        if (base.isEmpty()) return m;
+        Preferencias.favoritosIniciais(this, base);
+        boolean ocultar = modoKids() || Preferencias.ocultarAdultos(this);
+        for (Channel canal : base) {
+            if (!ocultar || !Preferencias.adulto(canal)) {
+                m.visiveis.add(canal);
+            }
+        }
+        if (!m.visiveis.isEmpty()) {
+            m.secoes = modoKids()
+                    ? Sections.construirKids(m.visiveis)
+                    : Sections.construir(m.visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this));
+            List<Section> antes = secoes;
+            for (Section s : m.secoes) {
+                if (!Prateleiras.pesada(s)) continue;
+                // Só os favoritos mudaram: o catálogo é o mesmo, aproveita o que já foi calculado.
+                if (antes != null) {
+                    for (Section a : antes) {
+                        if (a.titulo.equals(s.titulo) && a.canais.equals(s.canais)) {
+                            s.recentes = a.recentes;
+                            s.resumo = a.resumo;
+                        }
+                    }
+                }
+                Inicio.recentes(s);
+            }
+        }
+        return m;
+    }
+
+    /** Aplica o que foi calculado fora; se a lista mudou nesse meio-tempo, refaz. */
+    private void aplicarSeAtual(Montagem m, int quando) {
+        if (quando == montagens) aplicar(m);
+        else reconstruir();
+    }
+
+    private boolean guiaAntesDaLista;
+
+    private void reconstruirEmFundo() {
+        reconstruirEmFundo(null);
+    }
+
+    /** Refaz as seções sem segurar a tela; depois roda na thread principal, com tudo no lugar. */
+    private void reconstruirEmFundo(Runnable depois) {
+        final List<Channel> base = new ArrayList<>(todos);
+        final int quando = montagens;
+        new Thread(() -> {
+            Montagem pronta = calcular(base);
+            principal.post(() -> {
+                if (isFinishing()) return;
+                if (quando != montagens) {
+                    reconstruirEmFundo(depois);
+                    return;
+                }
+                aoVivoMontado = null;
+                aplicar(pronta);
+                if (depois != null) principal.post(depois);
+            });
+        }, "refaz-secoes").start();
+    }
+
+    private void aplicar(Montagem m) {
+        montagens++;
         if (todos.isEmpty()) {
             status.setText("Não foi possível carregar a lista.\nMENU abre a tela de conta.");
             status.setVisibility(View.VISIBLE);
             return;
         }
 
-        Preferencias.favoritosIniciais(this, todos);
-        boolean ocultar = modoKids() || Preferencias.ocultarAdultos(this);
-        List<Channel> visiveis = new ArrayList<>(todos.size());
-        for (Channel canal : todos) {
-            if (!ocultar || !Preferencias.adulto(canal)) {
-                visiveis.add(canal);
-            }
-        }
+        List<Channel> visiveis = m.visiveis;
         if (visiveis.isEmpty()) {
             status.setText("Nada para mostrar com os filtros atuais.");
             status.setVisibility(View.VISIBLE);
@@ -788,6 +864,8 @@ public class MainActivity extends Activity {
 
         int canalAntes = listaCanais.getSelectedItemPosition();
         boolean focoNaLista = listaCanais.hasFocus();
+        Runnable reporFoco = telaInicio.hasFocus() ? Inicio.guardarFoco(telaInicio)
+                : telaPrateleira.hasFocus() ? Inicio.guardarFoco(telaPrateleira) : null;
         int filmeAntes = gradeFilmes.getSelectedItemPosition();
         boolean focoNaGrade = gradeFilmes.hasFocus();
         gradeFilmes.setAdapter(null);
@@ -799,10 +877,14 @@ public class MainActivity extends Activity {
             tituloAntes = secoes.get(secaoAtual).titulo;
         }
 
-        secoes = modoKids()
-                ? Sections.construirKids(visiveis)
-                : Sections.construir(visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this));
+        secoes = m.secoes;
         visiveisParaBusca = new ArrayList<>(visiveis);
+        final List<Section> paraPreparar = secoes;
+        Thread preparo = new Thread(() -> {
+            for (Section s : paraPreparar) if (Prateleiras.pesada(s)) Prateleiras.preparar(s);
+        }, "prepara-secoes");
+        preparo.setPriority(Thread.MIN_PRIORITY);
+        preparo.start();
         status.setVisibility(View.GONE);
         SectionAdapter menu = new SectionAdapter(this, secoes);
         menu.altura(listaSecoes.getHeight());
@@ -836,6 +918,7 @@ public class MainActivity extends Activity {
             telaPrateleira.post(() -> telaPrateleira.requestFocus(View.FOCUS_RIGHT));
         }
 
+        if (reporFoco != null) reporFoco.run();
         if (focoNaGrade && gradeFilmes.getAdapter() != null) {
             int limite = gradeFilmes.getAdapter().getCount() - 1;
             gradeFilmes.setSelection(Math.max(0, Math.min(filmeAntes, limite)));
@@ -847,25 +930,33 @@ public class MainActivity extends Activity {
             listaCanais.requestFocus();
         }
 
+        if (guiaAntesDaLista) {
+            guiaAntesDaLista = false;
+            reconstruirEmFundo();
+        }
+
         setTitle("Canais TV · " + visiveis.size() + " canais · " + origemAtual);
     }
 
     /** "Minha lista" do banner: a tela é refeita, então o foco volta para o mesmo botão. */
     private void favoritarDoBanner(Channel canal) {
-        alternarFavorito(canal);
-        telaInicio.post(() -> {
+        alternarFavorito(canal, () -> {
             View botao = telaInicio.findViewWithTag(Inicio.BOTAO_LISTA);
             if (botao != null) botao.requestFocus();
         });
     }
 
     private void alternarFavorito(Channel canal) {
+        alternarFavorito(canal, null);
+    }
+
+    private void alternarFavorito(Channel canal, Runnable depois) {
         boolean virou = Preferencias.alternar(this, canal.name);
         android.widget.Toast.makeText(this,
                 virou ? canal.name + " está na Minha lista"
                         : canal.name + " saiu da Minha lista",
                 android.widget.Toast.LENGTH_SHORT).show();
-        reconstruir();
+        reconstruirEmFundo(depois);
     }
 
     /**
@@ -943,6 +1034,19 @@ public class MainActivity extends Activity {
             telaPrateleira.setVisibility(View.VISIBLE);
             if (prateleiraMontada != secao) {
                 prateleiraMontada = secao;
+                if (Prateleiras.pesada(secao) && secao.resumo == null) {
+                    // Abriu antes de o preparo terminar: monta assim que ficar pronto.
+                    telaPrateleira.removeAllViews();
+                    new Thread(() -> {
+                        Prateleiras.preparar(secao);
+                        principal.post(() -> {
+                            if (isFinishing() || prateleiraMontada != secao) return;
+                            Prateleiras.montar(this, telaPrateleira, secao, acoesPrateleira);
+                            telaPrateleira.scrollTo(0, 0);
+                        });
+                    }, "prepara-secao").start();
+                    return;
+                }
                 Prateleiras.montar(this, telaPrateleira, secao, acoesPrateleira);
                 telaPrateleira.scrollTo(0, 0);
             }
@@ -1013,9 +1117,12 @@ public class MainActivity extends Activity {
         new Thread(() -> {
             if (Guia.carregar(this)) {
                 principal.post(() -> {
-                    if (isFinishing() || secoes == null) return;
-                    aoVivoMontado = null;
-                    reconstruir();
+                    if (isFinishing()) return;
+                    if (secoes == null) {
+                        guiaAntesDaLista = true; // refaz depois que a lista aparecer
+                        return;
+                    }
+                    reconstruirEmFundo();
                 });
             }
         }, "guia").start();
@@ -1060,8 +1167,7 @@ public class MainActivity extends Activity {
         }
         opcaoDoCartao(caixa, menu, Preferencias.ehFavorito(this, canal.name)
                 ? "Remover da Minha lista" : "Guardar na Minha lista", () -> {
-            alternarFavorito(canal);
-            tela.post(() -> Inicio.focarNoLugar(tela, bloco.getTag(), linha, posicao));
+            alternarFavorito(canal, () -> Inicio.focarNoLugar(tela, bloco.getTag(), linha, posicao));
         });
         opcaoDoCartao(caixa, menu, "Cancelar", () -> { });
 

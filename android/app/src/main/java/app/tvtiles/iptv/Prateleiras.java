@@ -31,6 +31,35 @@ final class Prateleiras {
     private Prateleiras() {
     }
 
+    /** Recortes de um catálogo com dezenas de milhares de títulos: caro demais para a hora de abrir. */
+    static final class Resumo {
+        final List<Channel> doAno = new ArrayList<>(), emAlta = new ArrayList<>();
+        List<Channel> recentes;
+        List<String> generos;
+    }
+
+    /** Filmes e Séries: precisam do resumo antes de montar. */
+    static boolean pesada(Section secao) {
+        return secao.titulo.equals(CatalogoRemoto.GRUPO_FILMES) || secao.titulo.equals(CatalogoRemoto.GRUPO_SERIES);
+    }
+
+    /** Fora da thread principal. */
+    static void preparar(Section secao) {
+        synchronized (secao) {
+            if (secao.resumo != null) return;
+            Resumo r = new Resumo();
+            int ano = Calendar.getInstance().get(Calendar.YEAR);
+            for (Channel c : secao.canais) if (anoDe(c) == ano) r.emAlta.add(c);
+            r.doAno.addAll(r.emAlta);
+            java.util.Collections.sort(r.doAno, (a, b) -> a.name.compareToIgnoreCase(b.name));
+            r.generos = generosComuns(secao.canais);
+            if (!secao.titulo.equals(CatalogoRemoto.GRUPO_FILMES)) {
+                r.recentes = Inicio.recentes(secao);
+            }
+            secao.resumo = r;
+        }
+    }
+
     static void montar(Context ctx, ScrollView tela, Section secao, Acoes acoes) {
         tela.removeAllViews();
         Inicio.Preguica pre = new Inicio.Preguica(tela);
@@ -50,14 +79,13 @@ final class Prateleiras {
         rolagem.addView(chips);
         coluna.addView(rolagem);
 
-        List<Channel> filmes = new ArrayList<>(), series = new ArrayList<>(), vivos = new ArrayList<>();
-        for (Channel c : secao.canais) {
-            if (CatalogoRemoto.GRUPO_FILMES.equals(c.group)) filmes.add(c);
-            else if (CatalogoRemoto.GRUPO_SERIES.equals(c.group)) series.add(c);
-            else vivos.add(c);
-        }
-
         if (secao.titulo.equals(Sections.TITULO_MINHA_LISTA) || secao.titulo.equals(Sections.GRUPO_INFANTIL)) {
+            List<Channel> filmes = new ArrayList<>(), series = new ArrayList<>(), vivos = new ArrayList<>();
+            for (Channel c : secao.canais) {
+                if (CatalogoRemoto.GRUPO_FILMES.equals(c.group)) filmes.add(c);
+                else if (CatalogoRemoto.GRUPO_SERIES.equals(c.group)) series.add(c);
+                else vivos.add(c);
+            }
             boolean infantil = secao.titulo.equals(Sections.GRUPO_INFANTIL);
             // Atalhos: buscar e o catálogo inteiro em ordem alfabética.
             chip(chips, "Buscar", R.drawable.ic_buscar, acoes::buscar);
@@ -86,33 +114,48 @@ final class Prateleiras {
         // (ano vigente, no cinema/lançamento, todos por relevância).
         List<Channel> todos = secao.canais;
         boolean ehFilmes = !todos.isEmpty() && CatalogoRemoto.GRUPO_FILMES.equals(todos.get(0).group);
+        preparar(secao); // normalmente já pronto
+        final Resumo resumo = secao.resumo;
         final int ano = Calendar.getInstance().get(Calendar.YEAR);
 
         chip(chips, "Todos", 0, () -> acoes.verTodosRelevancia(secao));
         chip(chips, "Lançamentos " + ano, 0, () -> acoes.verTodosRelevancia(
-                filtrada("Lançamentos " + ano, todos, c -> anoDe(c, null) == ano)));
-        for (String g : generosComuns(todos)) {
+                filtrada("Lançamentos " + ano, todos, c -> anoDe(c) == ano)));
+        for (String g : resumo.generos) {
             chip(chips, g, 0, () -> acoes.verTodosRelevancia(filtrada(g, todos, c -> temGenero(c, g))));
         }
 
+        // Uma fileira por quadro: montar todas de uma vez congelava o menu.
         // Do ano vigente. "No cinema" usa a ordem de relevância do catálogo (em alta primeiro);
         // "Ano vigente" mostra o mesmo recorte em ordem alfabética, pra não repetir os cartões.
-        List<Channel> doAno = new ArrayList<>();
-        List<Channel> emAlta = new ArrayList<>();
-        for (Channel c : todos) {
-            if (anoDe(c, null) == ano) {
-                emAlta.add(c);
-                doAno.add(c);
-            }
-        }
-        java.util.Collections.sort(doAno, (a, b) -> a.name.compareToIgnoreCase(b.name));
-        fileira(ctx, coluna, "Lançamentos " + ano, doAno, acoes, pre);
-        if (ehFilmes) {
-            fileira(ctx, coluna, "No cinema", emAlta, acoes, pre);
-        } else {
-            fileira(ctx, coluna, "Séries recentes", Inicio.recentes(todos, POR_FILEIRA), acoes, pre);
-        }
+        emEtapas(tela, coluna, pre,
+                () -> fileira(ctx, coluna, "Lançamentos " + ano, resumo.doAno, acoes, pre),
+                () -> fileira(ctx, coluna, ehFilmes ? "No cinema" : "Séries recentes",
+                        ehFilmes ? resumo.emAlta : resumo.recentes, acoes, pre),
+                () -> fileiraTodos(ctx, coluna, secao, acoes, pre));
+    }
 
+    /** Roda um passo por quadro; para se a tela já mostra outra coisa. */
+    private static void emEtapas(ScrollView tela, View coluna, Inicio.Preguica pre, Runnable... passos) {
+        tela.postDelayed(new Runnable() {
+            private int i;
+
+            @Override
+            public void run() {
+                if (coluna.getParent() != tela) return;
+                passos[i++].run();
+                if (i == 1) pre.ativar();
+                else pre.maisItens();
+                if (i < passos.length) tela.postDelayed(this, 32);
+            }
+        }, ESPERA_MS);
+    }
+
+    /** Passar direto pelo menu não monta fileira nenhuma. */
+    private static final int ESPERA_MS = 120;
+
+    private static void fileiraTodos(Context ctx, LinearLayout coluna, Section secao, Acoes acoes, Inicio.Preguica pre) {
+        List<Channel> todos = secao.canais;
         // Todos: os mais relevantes + acesso ao catálogo completo (sem índice A a Z).
         LinearLayout rowTodos = Inicio.fileira(ctx, coluna, "Todos");
         java.util.Set<String> vistosTodos = new java.util.HashSet<>();
@@ -126,18 +169,20 @@ final class Prateleiras {
             rowTodos.addView(atalho(ctx, "Ver tudo",
                     () -> acoes.verTodosRelevancia(secao)));
         }
-        pre.ativar();
     }
 
-    private static int anoDe(Channel c, String[] ficha) {
-        try {
-            if (ficha != null && ficha[0].length() == 4) return Integer.parseInt(ficha[0]);
-            java.util.regex.Matcher m = java.util.regex.Pattern.compile("\\((\\d{4})\\)$").matcher(c.name);
-            if (m.find()) return Integer.parseInt(m.group(1));
-        } catch (NumberFormatException ignorada) {
-            // sem ano
+    /** O "(AAAA)" no fim do nome; 0 se não tem. Sem regex: roda em dezenas de milhares de itens. */
+    private static int anoDe(Channel c) {
+        String n = c.name;
+        int f = n.length();
+        if (f < 6 || n.charAt(f - 1) != ')' || n.charAt(f - 6) != '(') return 0;
+        int ano = 0;
+        for (int i = f - 5; i < f - 1; i++) {
+            int d = n.charAt(i) - '0';
+            if (d < 0 || d > 9) return 0;
+            ano = ano * 10 + d;
         }
-        return 0;
+        return ano;
     }
 
     private static void fileira(Context ctx, LinearLayout coluna, String titulo, List<Channel> itens, Acoes acoes, Inicio.Preguica pre) {
