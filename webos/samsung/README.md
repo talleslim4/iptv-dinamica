@@ -4,7 +4,7 @@ Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo
 
 ## Instalar pelo terminal (sem loja)
 
-Exemplo no Windows, com o Tizen Studio em `C:\tizen-studio`.
+No Windows, `instalar.bat` (ao lado da pasta `MinhaTV`) faz os passos 3 e 5 e instala a extensão de certificado. À mão, com o Tizen Studio em `C:\tizen-studio`.
 
 1. Na TV: Apps > App Settings, digite `12345`, ligue o **Developer mode**, informe o IP do PC e reinicie a TV.
 2. No PC: instale o `web-cli_Tizen_Studio_6.1` de https://download.tizen.org/sdk/Installer/tizen-studio_6.1/ e a extensão de certificado:
