@@ -132,6 +132,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private static final int PARADAS_PARA_TROCAR = 3;
     private static final long LIMITE_BUFFER_MS = 15000;
     private static final int AVISO_MS = 2600;
+    /** Queda no meio: reabre a mesma fonte até 4 vezes, por no máximo 30 s, antes de trocar. */
+    private static final int MAX_RETOMADAS = 4;
+    private static final long LIMITE_RETOMADA_MS = 30000;
+    private static final int TIMEOUT_RETOMADA_MS = 12000;
+    private static final long ESTAVEL_MS = 20000;
 
     // Barra de reprodução (filmes e séries): progresso, tempo, avançar e voltar.
     private ControlesPlayer barra;
@@ -163,6 +168,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     /** Última posição e duração vistas tocando (o aparelho pode zerar ao terminar). */
     private long ultimaPos = -1, ultimaDur = -1;
     private boolean terminouJa;
+    private int retomadas;       // reaberturas seguidas desta fonte
+    private boolean retomando;   // a abertura em andamento é volta de uma queda
+    private long tocandoDesde;   // 0 = ainda sem imagem
+    private long caiuEm;
+    private long pontoVod;       // onde o filme caiu, para reabrir ou trocar de fonte
 
     /** Anota posição/duração a cada segundo e percebe o fim quando o vídeo para nos últimos segundos. */
     private final Runnable vigiaFim = new Runnable() {
@@ -444,7 +454,32 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     }
 
     /** ▼ com a barra aberta: legendas (faixas de texto da fonte) e áudio (faixas de som). */
+    /** Fecha o app sozinho depois do tempo escolhido. */
+    private void abrirTimer() {
+        painel.removeAllViews();
+        painel.addView(tituloPainel("FECHAR O APP SOZINHO EM"));
+        View primeira = null;
+        for (int min : Sono.OPCOES) {
+            View o = opcao(Sono.rotulo(min), false, v -> escolherTimer(min));
+            painel.addView(o);
+            if (primeira == null) primeira = o;
+        }
+        if (Sono.ligado()) painel.addView(opcao("Desligar o timer", false, v -> escolherTimer(0)));
+        primeira.requestFocus();
+    }
+
+    private void escolherTimer(int min) {
+        Sono.ligar(min);
+        fecharPainel();
+        barra.setVisibility(View.GONE);
+        status.setVisibility(View.VISIBLE);
+        status.setText(min == 0 ? "Timer desligado" : "O app fecha sozinho em " + Sono.rotulo(min));
+        relogio.removeCallbacks(esconderAviso);
+        relogio.postDelayed(esconderAviso, AVISO_MS);
+    }
+
     private void abrirPainel() {
+        if (player == null || preparando) return;
         painel.removeAllViews();
         MediaPlayer.TrackInfo[] f = faixas();
         View primeira = null;
@@ -489,6 +524,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
             aviso.setText(CatalogoFilmesSaimo.LEGENDADO.equals(q)
                     ? "Nesta versão a legenda já vem gravada na imagem."
+                    : !ehFilme() ? "Este canal não tem legendas."
                     : "Este vídeo não tem legendas separadas. Para legenda, escolha Legendado na página do título.");
             aviso.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
             aviso.setTextColor(Tema.TEXTO_2);
@@ -531,6 +567,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             painel.addView(opcao(CatalogoFilmesSaimo.DUBLADO.equals(q) ? "Português (dublado)" : "Original",
                     true, v -> fecharPainel()));
         }
+        painel.addView(tituloPainel("TIMER DE SONO"));
+        painel.addView(opcao(Sono.resumo(), Sono.ligado(), v -> abrirTimer()));
         TextView nota = new TextView(this);
         nota.setText("A escolha de legenda fica guardada. Voltar fecha.");
         nota.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
@@ -564,7 +602,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         barraSub.setText(sub.toString());
         String dica = "◀ ▶ 10 s";
         if (fontes.size() > 1) dica += "  ·  ▲ outra transmissão";
-        dica += "  ·  ▼ áudio e legendas  ·  OK pausa";
+        dica += "  ·  ▼ áudio, legendas e timer  ·  OK pausa";
         barraDica.setText(dica);
         status.setVisibility(View.GONE);
         barra.setVisibility(View.VISIBLE);
@@ -634,10 +672,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     }
 
     private void retomarPosicao(MediaPlayer mp) {
-        long salva = posicoes().getLong(nome, 0);
+        long salva = pontoVod > 0 ? pontoVod : posicoes().getLong(nome, 0);
         try {
-            if (salva > 0 && mp.getDuration() > salva + 60000) {
+            if (salva > 0 && mp.getDuration() > salva + (pontoVod > 0 ? 0 : 60000)) {
                 mp.seekTo((int) salva);
+                if (retomando) return;
                 status.setVisibility(View.VISIBLE);
                 status.setText("Continuando de " + tempo(salva) + " · ◀ volta");
                 relogio.removeCallbacks(esconderAviso);
@@ -657,8 +696,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private String mensagemTocando() {
         String qualidade = fontes.get(indice).qualidade;
         return "Tocando" + (qualidade == null || qualidade.isEmpty() ? "" : " · " + qualidade)
-                + (fontes.size() > 1 && !getIntent().getBooleanExtra(EXTRA_VOD, false)
-                        ? "  ·  ◀ ▶ outra transmissão" : "");
+                + (fontes.size() > 1 && !ehFilme() ? "  ·  ◀ ▶ outra transmissão" : "")
+                + (ehFilme() ? "" : "  ·  Segure OK: opções");
     }
 
     private final Runnable esconderAviso = () -> {
@@ -669,7 +708,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     private final Runnable timeoutPreparo = () -> {
         if (preparando) {
-            falhou("demorou para abrir");
+            retomarOuFalhar("demorou para abrir");
         }
     };
 
@@ -683,14 +722,14 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                 if (emBuffer) {
                     // Stream aberto mas sem entregar dados: não espera para sempre.
                     if (System.currentTimeMillis() - desdeBuffer > LIMITE_BUFFER_MS) {
-                        falhou("carregando");
+                        retomarOuFalhar("carregando");
                         return;
                     }
                 } else if (!player.isPlaying()) {
                     // Parou sozinho e ninguém pausou: dá uma segunda chance curta.
                     paradas++;
                     if (paradas >= 2) {
-                        falhou("parou");
+                        retomarOuFalhar("parou");
                         return;
                     }
                 } else {
@@ -701,7 +740,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                         if (posicao == ultimaPosicao) {
                             paradas++;
                             if (paradas >= PARADAS_PARA_TROCAR) {
-                                falhou("travou");
+                                retomarOuFalhar("travou");
                                 return;
                             }
                         } else {
@@ -842,7 +881,10 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             return;
         }
 
+        boolean voltando = retomando; // liberar() zera
         liberar();
+        retomando = voltando;
+        tocandoDesde = 0;
         cortina.setVisibility(View.VISIBLE);
         preparando = true;
         renderizou = false;
@@ -854,7 +896,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         paradas = 0;
 
         status.setVisibility(View.VISIBLE);
-        status.setText(mensagemSintonizando());
+        status.setText(retomando ? "Reconectando…" : mensagemSintonizando());
 
         Fonte fonte = fontes.get(indice);
         final int minha = geracao;
@@ -900,7 +942,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                 retomarPosicao(mp);
                 aplicarLegendaSalva(mp);
             } catch (IllegalStateException e) {
-                falhou("não iniciou");
+                retomarOuFalhar("não iniciou");
                 return;
             }
             timeoutImagem = () -> {
@@ -911,7 +953,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                     confirmarImagem(fonte, mp);
                     return;
                 }
-                falhou("sem imagem");
+                retomarOuFalhar("sem imagem");
             };
             relogio.postDelayed(timeoutImagem, TIMEOUT_IMAGEM_MS);
         });
@@ -932,7 +974,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         });
 
         novo.setOnCompletionListener(mp -> {
-            if (minha != geracao || !renderizou || !ehVod()) return;
+            if (minha != geracao || !renderizou) return;
+            if (!ehVod()) {
+                retomarOuFalhar("o servidor encerrou");
+                return;
+            }
             try {
                 long dur = mp.getDuration(), pos = mp.getCurrentPosition();
                 if (dur > 0 && pos > 0) {
@@ -944,6 +990,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             // Fim do filme/episódio: não é falha de fonte. Alguns aparelhos zeram a
             // posição ao terminar, por isso vale a última anotada.
             if (pertoDoFim()) fimDoVideo("completou");
+            else retomarOuFalhar("acabou antes da hora");
         });
 
         novo.setOnErrorListener((mp, what, extra) -> {
@@ -955,7 +1002,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
                 fimDoVideo("erro no fim " + what + "/" + extra);
                 return true;
             }
-            falhou("erro " + what + "/" + extra);
+            retomarOuFalhar("erro " + what + "/" + extra);
             return true;
         });
 
@@ -979,7 +1026,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             }
             novo.prepareAsync();
             player = novo;
-            relogio.postDelayed(timeoutPreparo, TIMEOUT_PREPARO_MS);
+            relogio.postDelayed(timeoutPreparo, retomando ? TIMEOUT_RETOMADA_MS : TIMEOUT_PREPARO_MS);
         } catch (IOException | IllegalArgumentException e) {
             novo.release();
             falhou("endereço inválido");
@@ -1000,7 +1047,11 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         preparando = false;
         cortina.setVisibility(View.GONE);
         relogio.removeCallbacks(timeoutPreparo);
-        android.util.Log.i("CanaisTV", "tocando: " + nome + " fonte " + (indice + 1));
+        tocandoDesde = android.os.SystemClock.elapsedRealtime();
+        boolean voltou = retomando;
+        retomando = false;
+        android.util.Log.i("CanaisTV", (voltou ? "voltou em " + (tocandoDesde - caiuEm) + " ms: " : "tocando: ")
+                + nome + " fonte " + (indice + 1));
         if (timeoutImagem != null) {
             relogio.removeCallbacks(timeoutImagem);
         }
@@ -1015,7 +1066,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         RankingFontes.marcarSucesso(this, fonte.url, levou, altura);
 
         status.setVisibility(View.VISIBLE);
-        status.setText(mensagemTocando());
+        status.setText(voltou ? "Voltou" : mensagemTocando());
         relogio.removeCallbacks(esconderAviso);
         relogio.postDelayed(esconderAviso, AVISO_MS);
         ultimaPosicao = -1;
@@ -1052,8 +1103,61 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         }
     }
 
+    /** Filme ou série, mesmo sem player aberto (ehVod só responde com ele pronto). */
+    private boolean ehFilme() {
+        return getIntent().getBooleanExtra(EXTRA_VOD, false);
+    }
+
+    /**
+     * O que já tocava caiu: reabre a mesma fonte, no mesmo ponto, antes de passar para outra.
+     * Fonte que nunca mostrou imagem não ganha nova chance: troca na hora.
+     */
+    private void retomarOuFalhar(String motivo) {
+        long agora = android.os.SystemClock.elapsedRealtime();
+        if (tocandoDesde > 0) {
+            if (agora - tocandoDesde >= ESTAVEL_MS) retomadas = 0;
+            // Logo depois de voltar, a posição ainda pode ser a de antes do pulo.
+            if (ehFilme() && ultimaPos > 0 && (retomadas == 0 || agora - tocandoDesde > 5000)) pontoVod = ultimaPos;
+            guardarPosicao();
+            if (retomadas == 0) caiuEm = agora;
+            tocandoDesde = 0;
+        } else if (!retomando) {
+            falhou(motivo);
+            return;
+        }
+        // Ao vivo com outra fonte na fila: insistir muito só alonga a tela parada.
+        int maximo = !ehFilme() && indice + 1 < fontes.size() ? 2 : MAX_RETOMADAS;
+        if (retomadas >= maximo || agora - caiuEm > LIMITE_RETOMADA_MS
+                || ProxyHls.incompatibilidadeAtual() != null) {
+            // Só faltavam os créditos: segue para o próximo em vez de dar erro.
+            if (ehFilme() && pertoDoFim()) fimDoVideo("caiu no fim: " + motivo);
+            else falhou(motivo);
+            return;
+        }
+        retomadas++;
+        android.util.Log.i("CanaisTV", "retomando: " + nome + " fonte " + (indice + 1)
+                + " tentativa " + retomadas + " (" + motivo + ")");
+        liberar();
+        retomando = true;
+        status.setVisibility(View.VISIBLE);
+        status.setText("Reconectando…");
+        relogio.postDelayed(reabrir, (retomadas - 1) * 3000L);
+    }
+
+    private final Runnable reabrir = () -> {
+        if (player == null && !isFinishing() && superficieValida()) iniciarMidia();
+    };
+
+    /** Escolha da pessoa ou fonte nova: as tentativas recomeçam do zero. */
+    private void zerarRetomada() {
+        retomando = false;
+        retomadas = 0;
+        tocandoDesde = 0;
+    }
+
     /** Uma fonte falhou: registra e desce para a próxima. */
     private void falhou(String motivo) {
+        zerarRetomada();
         preparando = false;
         renderizou = false;
         emBuffer = false;
@@ -1091,6 +1195,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             return;
         }
         indice = (indice + passo + fontes.size()) % fontes.size();
+        zerarRetomada();
+        pontoVod = 0; // vale a posição que acabou de ser guardada
         if (superficieValida()) {
             iniciar();
         } else {
@@ -1102,6 +1208,8 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     private void liberar() {
         geracao++;
         relogio.removeCallbacks(timeoutPreparo);
+        relogio.removeCallbacks(reabrir);
+        retomando = false;
         if (timeoutImagem != null) {
             relogio.removeCallbacks(timeoutImagem);
             timeoutImagem = null;
@@ -1126,6 +1234,7 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
 
     private void alternar() {
         if (player == null) {
+            if (retomando) return; // já está reconectando
             indice = 0;
             if (superficieValida()) {
                 iniciar();
@@ -1237,6 +1346,12 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
             case KeyEvent.KEYCODE_DPAD_CENTER:
             case KeyEvent.KEYCODE_ENTER:
             case KeyEvent.KEYCODE_NUMPAD_ENTER:
+                event.startTracking(); // pausa ao soltar; segurar abre as opções
+                return true;
+            case KeyEvent.KEYCODE_INFO:
+            case KeyEvent.KEYCODE_MENU:
+                abrirPainel();
+                return true;
             case KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE:
             case KeyEvent.KEYCODE_MEDIA_PAUSE:
             case KeyEvent.KEYCODE_MEDIA_PLAY:
@@ -1248,9 +1363,32 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
         return super.onKeyDown(keyCode, event);
     }
 
+    private static boolean ehOk(int tecla) {
+        return tecla == KeyEvent.KEYCODE_DPAD_CENTER || tecla == KeyEvent.KEYCODE_ENTER
+                || tecla == KeyEvent.KEYCODE_NUMPAD_ENTER;
+    }
+
+    @Override
+    public boolean onKeyLongPress(int tecla, KeyEvent event) {
+        if (!ehOk(tecla) || painel.getVisibility() == View.VISIBLE) return super.onKeyLongPress(tecla, event);
+        abrirPainel();
+        return true;
+    }
+
+    @Override
+    public boolean onKeyUp(int tecla, KeyEvent event) {
+        if (ehOk(tecla) && event.isTracking() && !event.isCanceled()) {
+            alternar();
+            return true;
+        }
+        return super.onKeyUp(tecla, event);
+    }
+
     @Override
     protected void onPause() {
         super.onPause();
+        // Ao voltar para o app, vale a posição guardada, não a de uma queda antiga.
+        if (tocandoDesde > 0) pontoVod = 0;
         // Sair da tela pausa o canal: o vigia não pode confundir isso com travamento.
         guardarPosicao();
         pausadoPeloUsuario = true;
