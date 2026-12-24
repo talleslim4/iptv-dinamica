@@ -47,9 +47,7 @@
   "15:TVE RS": {
     "last_good": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
   },
-  "16:Rede Minas": {
-    "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
-  },
+  "16:Rede Minas": {},
   "17:Rede Brasil": {
     "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
   },
@@ -77,10 +75,10 @@
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
-    "last_good": "https://sbtnews.maissbt.com/index.m3u8"
+    "last_good": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
   },
   "29:BM&C News": {},
   "30:Times Brasil": {
@@ -104,8 +102,12 @@
   "36:CazéTV": {
     "last_good": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
-  "37:ESPN": {},
-  "38:ESPN 4": {},
+  "37:ESPN": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598912.ts"
+  },
+  "38:ESPN 4": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts"
+  },
   "39:FIFA+": {},
   "40:Red Bull TV": {
     "last_good": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
@@ -116,7 +118,9 @@
   },
   "43:Nickelodeon Clássico": {},
   "44:Nickelodeon Teen": {},
-  "45:Cartoon Network": {},
+  "45:Cartoon Network": {
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8698.ts"
+  },
   "46:Pluto TV Junior": {},
   "47:Pluto TV Kids": {},
   "48:Kids Club": {},
@@ -178,5 +182,7 @@
   "78:TV UFOP": {
     "last_good": "https://app.tvufop.com.br/hls/tvufop.m3u8"
   },
-  "79:TV Rio Sul HD": {}
+  "79:TV Rio Sul HD": {
+    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts"
+  }
 }
