@@ -2,20 +2,24 @@
 
 Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo. Ainda não rodou em TV real.
 
-## Instalar (sem loja)
+## Instalar pelo terminal (sem loja)
 
-1. No PC: instale o Tizen Studio com as extensões de TV e **Samsung Certificate Extension**.
-2. Na TV: Apps > App Settings, digite `12345`, ligue o **Developer mode**, informe o IP do PC e reinicie a TV.
-3. No Tizen Studio: Tools > Device Manager > Remote Device Manager > `+`, com o IP da TV (porta 26101). Ligue a conexão.
-4. Tools > Certificate Manager > `+` > Samsung > TV. Crie o certificado de autor e o de distribuidor, com o DUID da TV. Guarde uma cópia do certificado de autor.
-5. No terminal, dentro da pasta que contém `MinhaTV`:
+Exemplo no Windows, com o Tizen Studio em `C:\tizen-studio`.
 
-        tizen package -t wgt -s NOME_DO_PERFIL -- MinhaTV
-        sdb devices
-        tizen install -s SERIAL_DA_TV --name "Minha TV.wgt" -- MinhaTV
-        tizen run -s SERIAL_DA_TV -p MinhaTV001.MinhaTV
+1. Na TV: Apps > App Settings, digite `12345`, ligue o **Developer mode**, informe o IP do PC e reinicie a TV.
+2. No PC: instale o `web-cli_Tizen_Studio_6.1` de https://download.tizen.org/sdk/Installer/tizen-studio_6.1/ e a extensão de certificado:
 
-   Confira o nome do `.wgt` que o primeiro comando mostrar. Erro 1010 costuma ser certificado sem o DUID desta TV.
+        C:\tizen-studio\package-manager\package-manager-cli.exe install --accept-license Certificate-Manager,cert-add-on
+
+3. Conecte: `C:\tizen-studio\tools\sdb.exe connect IP_DA_TV` e confira com `sdb.exe devices`.
+4. Abra o Certificate Manager > `+` > Samsung > TV e crie o perfil `minhatv` com o DUID da TV. É a única parte com janela, porque pede login na conta Samsung. Guarde uma cópia do certificado de autor.
+5. Na pasta que contém `MinhaTV`:
+
+        C:\tizen-studio\tools\ide\bin\tizen.bat package -t wgt -s minhatv -- MinhaTV
+        C:\tizen-studio\tools\ide\bin\tizen.bat install -s IP_DA_TV:26101 --name "Minha TV.wgt" -- MinhaTV
+        C:\tizen-studio\tools\ide\bin\tizen.bat run -s IP_DA_TV:26101 -p MinhaTV001.MinhaTV
+
+   Erro 1010 costuma ser certificado sem o DUID desta TV.
 
 A pasta `MinhaTV` é gerada por `python3 samsung/montar.py`.
 
