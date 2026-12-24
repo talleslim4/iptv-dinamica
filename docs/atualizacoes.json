@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 31,
-      "rotulo": "1.9.2",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.2/canais-tv-1.9.2.apk",
-      "notas": "Filmes e Séries abrem sem travar. O app também abre mais liso, e guardar ou remover itens da Minha lista não segura mais a tela."
+      "versao": 32,
+      "rotulo": "1.9.3",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.3/canais-tv-1.9.3.apk",
+      "notas": "Filme que cai volta sozinho do mesmo ponto, o volume fica mais parecido entre os canais e há um timer de sono (no canal, segure OK)."
     },
     {
       "id": "launcher",
