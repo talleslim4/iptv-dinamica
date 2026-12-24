@@ -10,8 +10,6 @@ Verificador de disponibilidade e failover para uma lista M3U com fontes cadastra
 - Gera `docs/playlist.m3u` e `docs/status.json`.
 - GitHub Actions agenda verificações a cada 30 minutos (minutos 07 e 37 UTC).
 
-**Segurança:** o sistema não busca retransmissões aleatórias na internet, não renova tokens privados e não contorna DRM, login ou geobloqueio. Cadastre apenas fontes que você tem autorização para usar e redistribuir. Não coloque URLs privadas, tokens ou credenciais em um repositório público.
-
 ## Configuração
 1. Edite `input/canais.m3u` e adicione seus canais autorizados.
 2. Edite `sources.json` para cadastrar alternativas autorizadas por nome exato do canal.
