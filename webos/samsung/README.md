@@ -16,7 +16,8 @@ No Windows, `instalar.bat` (ao lado da pasta `MinhaTV`) faz os passos 3 e 5 e in
 5. Na pasta que contém `MinhaTV`:
 
         C:\tizen-studio\tools\ide\bin\tizen.bat package -t wgt -s minhatv -- MinhaTV
-        C:\tizen-studio\tools\ide\bin\tizen.bat install -s IP_DA_TV:26101 --name "Minha TV.wgt" -- MinhaTV
+        move "MinhaTV\Minha TV.wgt" MinhaTV.wgt
+        C:\tizen-studio\tools\ide\bin\tizen.bat install -s IP_DA_TV:26101 --name MinhaTV.wgt -- .
         C:\tizen-studio\tools\ide\bin\tizen.bat run -s IP_DA_TV:26101 -p MinhaTV001.MinhaTV
 
    Erro 1010 costuma ser certificado sem o DUID desta TV.

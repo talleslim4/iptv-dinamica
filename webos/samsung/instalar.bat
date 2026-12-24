@@ -28,10 +28,14 @@ echo [3/4] Assinando o app...
 if exist "MinhaTV\Minha TV.wgt" del "MinhaTV\Minha TV.wgt"
 call "%TZ%\tools\ide\bin\tizen.bat" package -t wgt -s %PERFIL% -- MinhaTV
 if not exist "MinhaTV\Minha TV.wgt" goto semwgt
+move /y "MinhaTV\Minha TV.wgt" MinhaTV.wgt >nul
 
 echo.
 echo [4/4] Instalando e abrindo na TV...
-call "%TZ%\tools\ide\bin\tizen.bat" install -s %IP%:26101 --name "Minha TV.wgt" -- MinhaTV
+call "%TZ%\tools\ide\bin\tizen.bat" install -s %IP%:26101 --name MinhaTV.wgt -- "%CD%" >instalar.log 2>&1
+type instalar.log
+findstr /I /C:"Failed to install" instalar.log >nul
+if not errorlevel 1 goto recusou
 call "%TZ%\tools\ide\bin\tizen.bat" run -s %IP%:26101 -p MinhaTV001.MinhaTV
 echo.
 echo Terminou. Se a TV nao abriu o app, copie as mensagens acima.
@@ -59,6 +63,15 @@ echo.
 echo Agora abra o Certificate Manager pelo menu Iniciar e clique em + / Samsung / TV.
 echo Use o nome %PERFIL%, entre na conta Samsung e inclua o DUID da TV.
 echo Depois rode este arquivo de novo.
+goto fim
+
+:recusou
+echo.
+echo A TV recusou. Perguntando o motivo...
+"%TZ%\tools\sdb.exe" -s %IP%:26101 push MinhaTV.wgt /home/owner/share/tmp/sdk_tools/tmp/MinhaTV.wgt
+"%TZ%\tools\sdb.exe" -s %IP%:26101 shell 0 vd_appinstall MinhaTV001.MinhaTV /home/owner/share/tmp/sdk_tools/tmp/MinhaTV.wgt
+echo.
+echo Copie as mensagens acima, a partir de [4/4].
 goto fim
 
 :semwgt
