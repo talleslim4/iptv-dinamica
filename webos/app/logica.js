@@ -45,6 +45,16 @@
     return parseInt(q, 10) || 600;
   }
 
+  /* "Filme (Dublado)", "Filme [L]"... -> versão e nome sem a marca. */
+  function versaoDe(nome) {
+    var v = /[\[(\s-](dublado|dub)[\])]?\s*$/i.test(nome) ? 'dub' : /[\[(\s-](legendado|leg)[\])]?\s*$/i.test(nome) || /[\[(]L[\])]\s*$/.test(nome) ? 'leg' : '';
+    return { versao: v, nome: v ? nome.replace(/[\s-]*[\[(\s-](dublado|dub|legendado|leg|L)[\])]?\s*$/i, '') || nome : nome };
+  }
+  /* Endereço do guia que a própria lista informa no cabeçalho. */
+  function guiaDaLista(texto) {
+    var m = /^\uFEFF?#EXTM3U[^\n]*?(?:x-tvg-url|url-tvg)="([^"]+)"/i.exec(texto);
+    return m ? m[1].split(',')[0].trim() : '';
+  }
   function lerM3u(texto) {
     var saida = [], linhas = String(texto).split(/\r?\n/), at = null;
     for (var i = 0; i < linhas.length; i++) {
@@ -94,9 +104,10 @@
   function montar(entradas) {
     var itens = [], porId = {};
     entradas.forEach(function (e) {
-      var tipo = tipoDe(e), nome = e.nome, ep = null;
+      var tipo = tipoDe(e), nome = e.nome, ep = null, ver = '';
+      if (tipo !== 'canal') { var vn = versaoDe(nome); ver = vn.versao; nome = vn.nome; }
       if (tipo === 'serie') {
-        var m = EPISODIO.exec(e.nome);
+        var m = EPISODIO.exec(nome);
         if (m && m[1].trim()) { nome = m[1].replace(/[\s\-–|:]+$/, ''); ep = { t: +m[2], n: +m[3] }; }
         else ep = { t: 1, n: 0 };
       }
@@ -109,7 +120,7 @@
         itens.push(it);
       }
       if (!it.logo) it.logo = e.logo;
-      var fonte = { url: e.url, qualidade: e.qualidade, cabecalho: e.cabecalho }, alvo = it;
+      var fonte = { url: e.url, qualidade: e.qualidade, cabecalho: e.cabecalho, versao: ver }, alvo = it;
       if (ep) {
         alvo = null;
         if (!ep.n) ep.n = it.eps.length + 1;
@@ -128,6 +139,92 @@
   function ordenar(fontes) {
     fontes.forEach(function (f, i) { f.i = i; });
     fontes.sort(function (a, b) { return (a.cabecalho - b.cabecalho) || altura(b.qualidade) - altura(a.qualidade) || a.i - b.i; });
+  }
+
+  /* Fontes na versão preferida; sem ela, todas. */
+  function naVersao(fontes, v) {
+    var f = fontes.filter(function (x) { return x.versao === v; });
+    return f.length ? f : fontes;
+  }
+  function temDuas(fontes) {
+    return fontes.some(function (f) { return f.versao === 'dub'; }) && fontes.some(function (f) { return f.versao === 'leg'; });
+  }
+  function adulto(it) { return /\b(adultos?|xxx|porno?|erotic[oa]?)\b|\+ ?18|18 ?\+/.test(normalizar(it.grupo + ' ' + it.nome)); }
+  function letraDe(it) { var c = normalizar(it.nome).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; }
+  function alfabetica(itens) {
+    return itens.map(function (it) { return { it: it, c: normalizar(it.nome) }; })
+      .sort(function (a, b) { return a.c < b.c ? -1 : a.c > b.c ? 1 : 0; }).map(function (x) { return x.it; });
+  }
+
+  /* ---------------------------------------------------------------- guia (mesma regra do Guia.java) */
+  var DESCARTAR = ' hd fhd uhd sd 4k h264 h265 hevc tv ao vivo oficial ';
+  var PRACAS = ' sp rj mg df rs pr ba pe ce go am pa sc es mt ms rn pb al se pi ma to ro ac ap rr brasilia nacional interior capital rio paulo sao ';
+  function candidatas(nome) {
+    var s = String(nome || '').toLowerCase();
+    if (s.normalize) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    s = s.trim().replace(/^[^\/]{2,40}\/[a-z]{2}\s+/, '').replace(/[(\[][^)\]]*[)\]]/g, ' ')
+      .replace(/\+/g, ' plus ').replace(/&/g, ' e ').replace(/ and /g, ' e ');
+    var p = (s.match(/[a-z0-9]+/g) || []).filter(function (x) { return DESCARTAR.indexOf(' ' + x + ' ') < 0 && !/^\d{3,4}p$/.test(x); });
+    while (p.length > 1 && PRACAS.indexOf(' ' + p[p.length - 1] + ' ') >= 0) p.pop();
+    var base = [p.join('')], r = [];
+    if (p.length > 1 && /^(rede|canal|the)$/.test(p[0])) base.push(p.slice(1).join(''));
+    base.forEach(function (t) {
+      [t, /tv$/.test(t) && t.length > 4 ? t.slice(0, -2) : '', /channel$/.test(t) && t.length > 9 ? t.slice(0, -7) : '']
+        .forEach(function (k) { if (k && r.indexOf(k) < 0) r.push(k); });
+    });
+    return r;
+  }
+  function hora(s) {
+    var m = /^(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)(\d\d)?\s*([+-])?(\d\d)?(\d\d)?/.exec(s || '');
+    if (!m) return 0;
+    var t = Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)) / 1000;
+    return m[7] ? t - (m[7] === '-' ? -1 : 1) * (m[8] * 3600 + m[9] * 60) : t;
+  }
+  function semXml(t) {
+    return t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').trim();
+  }
+  /* Lê o guia em fatias, para a TV não travar. Aceita XMLTV e o guia.txt do app Android. pronto({chave: [{i,f,t}]}) */
+  function lerGuia(texto, agora, pronto) {
+    var guia = {}, de = agora - 6 * 3600, ate = agora + 12 * 3600, m;
+    if (texto.indexOf('<tv') < 0) {
+      var atual = null;
+      texto.split('\n').forEach(function (l) {
+        if (l.charAt(0) === '@') { atual = guia['$' + l.slice(1).trim()] = []; return; }
+        var c = l.split('\t');
+        if (atual && c.length >= 3 && +c[1] > de) atual.push({ i: +c[0], f: +c[1], t: c.slice(2).join(' ').trim() });
+      });
+      return pronto(guia);
+    }
+    var porCanal = {}, canais = /<channel\s[^>]*?id="([^"]*)"[^>]*>([\s\S]*?)<\/channel>/g;
+    while ((m = canais.exec(texto))) {
+      var lista = [], nomes = m[2].match(/<display-name[^>]*>[\s\S]*?<\/display-name>/g) || [];
+      porCanal['$' + m[1]] = lista;
+      nomes.forEach(function (n) { candidatas(semXml(n)).forEach(function (k) { if (!guia['$' + k]) guia['$' + k] = lista; }); });
+    }
+    var progs = /<programme\s([^>]*)>([\s\S]*?)<\/programme>/g;
+    (function fatia() {
+      for (var n = 0; n < 1500; n++) {
+        if (!(m = progs.exec(texto))) {
+          Object.keys(porCanal).forEach(function (k) { porCanal[k].sort(function (a, b) { return a.i - b.i; }); });
+          return pronto(guia);
+        }
+        var c = /channel="([^"]*)"/.exec(m[1]), a = /start="([^"]*)"/.exec(m[1]), z = /stop="([^"]*)"/.exec(m[1]), t = /<title[^>]*>([\s\S]*?)<\/title>/.exec(m[2]);
+        if (!c || !a || !z || !t || !porCanal['$' + c[1]]) continue;
+        var i = hora(a[1]), f = hora(z[1]);
+        if (f > de && i < ate) porCanal['$' + c[1]].push({ i: i, f: f, t: semXml(t[1]) });
+      }
+      setTimeout(fatia, 0);
+    })();
+  }
+  function agoraEDepois(guia, nome, agora) {
+    var ks = candidatas(nome), l = null, i;
+    for (i = 0; i < ks.length && !l; i++) l = guia['$' + ks[i]];
+    for (i = 0; l && i < l.length; i++) {
+      if (l[i].i <= agora && agora < l[i].f) return [l[i], l[i + 1] || null];
+      if (l[i].i > agora) return [null, l[i]];
+    }
+    return [null, null];
   }
 
   function grupos(itens) {
@@ -204,6 +301,8 @@
 
   var L = { normalizar: normalizar, nomeLimpo: nomeLimpo, semAno: semAno, mestre: mestre, utilizavel: utilizavel, lerM3u: lerM3u,
     montar: montar, grupos: grupos, infantil: infantil, recentes: recentes, buscar: buscar, base: base, api: api,
-    doXtream: doXtream, episodiosXtream: episodiosXtream, tempo: tempo };
+    doXtream: doXtream, episodiosXtream: episodiosXtream, tempo: tempo,
+    guiaDaLista: guiaDaLista, naVersao: naVersao, temDuas: temDuas, adulto: adulto, letraDe: letraDe, alfabetica: alfabetica,
+    lerGuia: lerGuia, agoraEDepois: agoraEDepois };
   if (typeof module !== 'undefined' && module.exports) module.exports = L; else raiz.L = L;
 })(this);

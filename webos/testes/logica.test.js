@@ -37,3 +37,23 @@ test('Xtream', () => {
   a.equal(r[0].fontes[0].url, 'http://x.com:80/live/u%40/p%2F1/7.m3u8');
   a.equal(L.episodiosXtream(c, { episodes: { 1: [{ id: 9, episode_num: 1, title: 'E', container_extension: 'mkv' }] } })[0].fontes[0].url, 'http://x.com:80/series/u%40/p%2F1/9.mkv');
 });
+test('dublado e legendado viram versões do mesmo título', () => {
+  const i = L.montar(L.lerM3u('#EXTM3U\n#EXTINF:-1,Filme Y (2020) (Dublado)\nhttp://x/d.mp4\n#EXTINF:-1,Filme Y (2020) [L]\nhttp://x/l.mp4\n#EXTINF:-1,Serie Z S01E01 Legendado\nhttp://x/z.mp4'));
+  a.deepEqual(i.map(x => x.nome), ['Filme Y (2020)', 'Serie Z']);
+  a.ok(L.temDuas(i[0].fontes));
+  a.equal(L.naVersao(i[0].fontes, 'leg')[0].url, 'http://x/l.mp4');
+  a.equal(i[1].eps[0].fontes[0].versao, 'leg');
+});
+test('guia XMLTV e guia.txt', async () => {
+  const t = Date.UTC(2026, 0, 1, 12) / 1000;
+  const x = '<tv><channel id="a"><display-name>TV Canal Um HD</display-name></channel><programme start="20260101083000 -0300" stop="20260101093000 -0300" channel="a"><title>Jornal &amp; Cia</title></programme><programme start="20260101093000 -0300" stop="20260101103000 -0300" channel="a"><title><![CDATA[Filme]]></title></programme></tv>';
+  const g = await new Promise(ok => L.lerGuia(x, t, ok));
+  a.deepEqual(L.agoraEDepois(g, 'Canal Um SP FHD', t).map(p => p.t), ['Jornal & Cia', 'Filme']);
+  const g2 = await new Promise(ok => L.lerGuia(`@um\n${t - 60}\t${t + 60}\tAgora\n`, t, ok));
+  a.equal(L.agoraEDepois(g2, 'Canal Um', t)[0].t, 'Agora');
+  a.equal(L.guiaDaLista('#EXTM3U url-tvg="http://g/x.xml"\n'), 'http://g/x.xml');
+});
+test('filtro adulto não pega infantil', () => {
+  a.ok(L.adulto({ grupo: 'Adultos', nome: 'x' })); a.ok(L.adulto({ grupo: 'Canais', nome: 'Canal +18' }));
+  a.ok(!L.adulto({ grupo: 'Infantil', nome: 'Hot Wheels' }));
+});

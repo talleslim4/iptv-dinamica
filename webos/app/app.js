@@ -1,9 +1,18 @@
-/* Minha TV para webOS: telas, foco do controle remoto e player. ES5 de propósito (webOS 3 = Chrome 38). */
+/* Minha TV para LG (webOS) e Samsung (Tizen): telas, foco do controle remoto e player. ES5 de propósito (webOS 3 = Chrome 38). */
 (function () {
   'use strict';
   var POR_FILEIRA = 16;
   var T = { ESQ: 37, CIMA: 38, DIR: 39, BAIXO: 40, OK: 13, VOLTAR: 461, CHMAIS: 33, CHMENOS: 34,
     PLAY: 415, PAUSA: 19, PARAR: 413, RECUAR: 412, AVANCAR: 417 };
+  /* Códigos da Samsung -> os da LG, que o app usa. 65376/65385: Pronto e Cancelar do teclado na tela. */
+  var SAMSUNG = { 10009: T.VOLTAR, 427: T.CHMAIS, 428: T.CHMENOS, 65376: T.OK, 65385: T.VOLTAR };
+  var PLAY_PAUSA = 10252;
+  if (window.tizen && tizen.tvinputdevice) {
+    // A Samsung só entrega estas teclas depois de registradas.
+    ['MediaPlay', 'MediaPause', 'MediaPlayPause', 'MediaStop', 'MediaRewind', 'MediaFastForward', 'ChannelUp', 'ChannelDown'].forEach(function (t) {
+      try { tizen.tvinputdevice.registerKey(t); } catch (e) { /* controle sem essa tecla */ }
+    });
+  }
 
   /* ------------------------------------------------------------ utilidades */
   function $(id) { return document.getElementById(id); }
@@ -54,6 +63,18 @@
   var favoritos = ler('favoritos', []);
   var continuar = ler('continuar', []);       // [{id, ep, nome, logo, pos, dur}] mais recente primeiro
 
+  var fonteBoa = ler('fonteBoa', {});         // canal -> endereço da última fonte que tocou
+  var versao = ler('versao', 'dub');
+  var semAdulto = ler('semAdulto', true);
+  var todosItens = [], guia = {}, tGuia;
+
+  function agora() { return Date.now() / 1000; }
+  function abrirGuia(url) {
+    clearTimeout(tGuia);
+    if (!url) { guia = {}; return; }
+    baixar(url, function (t) { L.lerGuia(t, agora(), function (g) { guia = g; if (secao && secao.id === 'aovivo' && gradeCanais) gradeCanais.trocar(gradeCanais.dados, true); }); }, function () {});
+    tGuia = setTimeout(function () { abrirGuia(url); }, 3600000);
+  }
   function favorito(it) { return favoritos.indexOf(it.id) >= 0; }
   function alternarFavorito(it) {
     var i = favoritos.indexOf(it.id);
@@ -64,18 +85,23 @@
   function doTipo(t) { return itens.filter(function (i) { return i.tipo === t; }); }
   function meus() { return favoritos.map(function (id) { return porId['$' + id]; }).filter(Boolean); }
   function receber(novos) {
-    itens = novos; porId = {};
+    todosItens = novos;
+    itens = semAdulto ? novos.filter(function (i) { return !L.adulto(i); }) : novos; porId = {};
     itens.forEach(function (i) { porId['$' + i.id] = i; });
     carregando = false; erroLista = '';
   }
   function carregar(c, pronto, falha) {
     if (c.tipo === 'teste') return setTimeout(function () { pronto(L.montar(L.lerM3u(window.LISTA_TESTE))); }, 0);
     if (c.tipo === 'm3u') {
-      baixar(c.url, function (t) {
-        var novos = L.montar(L.lerM3u(t));
-        if (!novos.length) return falha('nenhum canal encontrado nesse endereço');
-        pronto(novos);
-      }, falha);
+      (function tentar(url, reserva) {
+        function ruim(m) { if (reserva) tentar(reserva, ''); else falha(m); }
+        baixar(url, function (t) {
+          var novos = L.montar(L.lerM3u(t));
+          if (!novos.length) return ruim('nenhum canal encontrado nesse endereço');
+          abrirGuia(c.guia || L.guiaDaLista(t));
+          pronto(novos);
+        }, ruim);
+      })(c.url, c.reserva);
       return;
     }
     baixarJson(L.api(c), function (r) {
@@ -85,7 +111,7 @@
       var partes = [['canal', 'get_live_categories', 'get_live_streams'], ['filme', 'get_vod_categories', 'get_vod_streams'],
         ['serie', 'get_series_categories', 'get_series']], tudo = [], k = 0;
       (function proxima() {
-        if (k === partes.length) return tudo.length ? pronto(tudo) : falha('a conta não tem canais');
+        if (k === partes.length) return tudo.length ? (abrirGuia(L.base(c.servidor) + '/xmltv.php?username=' + encodeURIComponent(c.usuario) + '&password=' + encodeURIComponent(c.senha)), pronto(tudo)) : falha('a conta não tem canais');
         var p = partes[k++];
         function seguir(cats, lista) { tudo = tudo.concat(L.doXtream(c, p[0], cats, lista)); proxima(); }
         baixarJson(L.api(c, '&action=' + p[1]), pedir, function () { pedir([]); });
@@ -139,6 +165,11 @@
       if (c === foco || !c.offsetWidth) continue;
       if (raiz === $('app') && tem(c, $('rail')) !== noRail) continue;
       var b = c.getBoundingClientRect(), d, lado;
+      if (c.vg) {                                     // só conta a parte do cartão visível na grade
+        var cx = c.vg.caixa.getBoundingClientRect();
+        if (b.bottom < cx.top + 10 || b.top > cx.bottom - 10) continue;
+        b = { left: b.left, right: b.right, top: Math.max(b.top, cx.top), bottom: Math.min(b.bottom, cx.bottom) };
+      }
       if (dir === T.ESQ || dir === T.DIR) {
         d = dir === T.DIR ? b.left - a.right : a.left - b.right;
         lado = Math.max(0, Math.max(a.top, b.top) - Math.min(a.bottom, b.bottom));
@@ -204,6 +235,7 @@
     this.caixa.addEventListener('scroll', function () { self.pintar(); });
   }
   Grade.prototype.trocar = function (dados, manter) {
+    var tinhaFoco = foco && foco.vg === this ? foco.i : -1;
     this.dados = dados;
     for (var k in this.cels) this.dentro.removeChild(this.cels[k]);
     this.cels = {};
@@ -211,6 +243,7 @@
     if (!manter) { this.ultimo = 0; this.caixa.scrollTop = 0; }
     this.ultimo = Math.max(0, Math.min(this.ultimo, dados.length - 1));
     this.pintar();
+    if (manter && tinhaFoco >= 0 && this.cels[tinhaFoco]) focar(this.cels[tinhaFoco], true);
   };
   Grade.prototype.pintar = function () {
     var l0 = Math.max(0, Math.floor(this.caixa.scrollTop / this.alt) - 1);
@@ -283,12 +316,21 @@
       p.querySelector('.t').textContent = (favorito(it) ? '★ ' : '') + L.semAno(it.nome);
     });
   }
+  function relogio(s) { var h = new Date(s * 1000); return ('0' + h.getHours()).slice(-2) + ':' + ('0' + h.getMinutes()).slice(-2); }
   function linhaCanal(it, lista) {
     var l = el('div', 'linha'), lg = el('div', 'logo'), n = el('div', 'n uma');
     fundo(lg, it.logo);
     function nome() { limpar(n); if (favorito(it)) n.appendChild(el('span', 'estrela', '★ ')); n.appendChild(document.createTextNode(it.nome)); }
     nome();
-    por(l, lg, n, el('div', 'g uma', it.grupo));
+    var p = L.agoraEDepois(guia, it.nome, agora()), c1 = el('div', 'c1'), c2 = el('div', 'c2'), c3 = el('div', 'c3');
+    por(c1, n, el('div', 'nota uma', it.grupo));
+    por(c2, el('div', 'uma' + (p[0] ? '' : ' nota'), p[0] ? p[0].t : 'Programação não informada'));
+    if (p[0]) {
+      var b = el('div', 'barra'), i = el('i'); i.style.width = 100 * (agora() - p[0].i) / (p[0].f - p[0].i) + '%';
+      por(c2, por(el('div', 'and'), el('span', 'hr', relogio(p[0].i)), por(b, i)));
+    }
+    if (p[1]) por(c3, el('div', 'nota uma prox', p[1].t), el('div', 'hr', relogio(p[1].i)));
+    por(l, lg, c1, c2, c3);
     l.style.width = '1440px';
     return focavel(l, function () { abrir(it, lista()); }, function () { alternarFavorito(it); nome(); });
   }
@@ -410,21 +452,28 @@
     return c;
   }
 
-  var tRelogio;
+  var tRelogio, gradeCanais = null;
   function vistaAoVivo() {
     var v = el('div', 'vista'), canais = doTipo('canal'), tp = topo('Ao vivo');
     if (!canais.length) return por(v, tp, vazio('A lista não tem canais ao vivo.'));
     var rel = el('div', 'relogio');
-    function hora() { var h = new Date(); rel.textContent = ('0' + h.getHours()).slice(-2) + ':' + ('0' + h.getMinutes()).slice(-2); }
-    hora(); clearInterval(tRelogio); tRelogio = setInterval(hora, 20000);
+    var minuto = '';
+    function hora() {
+      var h = relogio(agora());
+      if (h === minuto) return;
+      var primeira = !minuto; minuto = h; rel.textContent = h;
+      if (!primeira && !P.aberto() && document.body.contains(g.caixa)) g.trocar(g.dados, true);   // anda a barra do programa
+    }
+    clearInterval(tRelogio); tRelogio = setInterval(hora, 20000);
     por(tp, el('span', 'selo vivo', 'AO VIVO'), el('div', 'cresce'), rel);
     var abas = [{ titulo: 'Todos', itens: canais }].concat(L.grupos(canais));
     var fav = meus().filter(function (i) { return i.tipo === 'canal'; });
     if (fav.length) abas.unshift({ titulo: 'Favoritos', itens: fav });
     var inicial = fav.length ? 1 : 0;
-    var g = new Grade(770, 1, 1440, 124, function (it) { return linhaCanal(it, function () { return g.dados; }); });
-    g.trocar(abas[inicial].itens);
-    return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { g.trocar(abas[i].itens); }, inicial), g.caixa,
+    var g = gradeCanais = new Grade(744, 1, 1440, 124, function (it) { return linhaCanal(it, function () { return g.dados; }); });
+    g.trocar(abas[inicial].itens); hora();
+    var cab = por(el('div', 'cab'), el('div', 'c1', 'CANAL'), el('div', 'c2', 'AGORA'), el('div', 'c3', 'A SEGUIR'));
+    return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { g.trocar(abas[i].itens); }, inicial), cab, g.caixa,
       el('div', 'nota', 'OK assiste ao canal  ·  Segure OK para favoritar  ·  ◀ Volta ao menu'));
   }
   function gradePosters(altura) {
@@ -440,10 +489,28 @@
     if (!lista.length) return por(v, tp, vazio(dica || 'Nada por aqui: a lista não tem itens desta seção.'));
     var abas = [{ titulo: 'Todos', itens: lista }].concat(L.grupos(lista));
     if (abas.length === 2) abas.pop();
-    var g = gradePosters(824);
+    var az = lista.length > POR_FILEIRA;
+    if (az) abas.splice(1, 0, { titulo: 'A a Z' });
+    var g = gradePosters(824), letras = el('div', 'chips rola oculto'), ordenados = null, primeira = {};
+    function escolher(a) {
+      var eAZ = !a.itens;
+      if (eAZ && !ordenados) {
+        ordenados = L.alfabetica(lista);
+        ordenados.forEach(function (it, i) { var l = L.letraDe(it); if (primeira[l] == null) primeira[l] = i; });
+        '#ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(function (l) {
+          if (primeira[l] == null) return;
+          var x = focavel(el('div', 'chip', l), function () { g.focar(primeira[l]); });
+          x.aoFocar = function () { g.caixa.scrollTop = Math.floor(primeira[l] / g.cols) * g.alt; g.ultimo = primeira[l]; g.pintar(); };
+          letras.appendChild(x);
+        });
+      }
+      mostrar(letras, eAZ);
+      g.altura = eAZ ? 738 : 824; g.caixa.style.height = g.altura + 'px';
+      g.trocar(eAZ ? ordenados : a.itens);
+    }
     g.trocar(lista);
     por(tp, el('div', 'cresce'), el('span', 'nota', lista.length + ' títulos'));
-    return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { g.trocar(abas[i].itens); }), g.caixa);
+    return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { escolher(abas[i]); }), letras, g.caixa);
   }
 
   /* ------------------------------------------------------------ busca e formulários */
@@ -475,15 +542,17 @@
     function pintar() {
       limpar(f);
       var cs;
-      if (modo === 'm3u') cs = [rotulado('Endereço da lista (M3U)', campo(c.url, 'https://…/lista.m3u'))];
+      if (modo === 'm3u') cs = [rotulado('Endereço da lista (M3U)', campo(c.url, 'https://…/lista.m3u')),
+        rotulado('Endereço reserva, se o primeiro não abrir (opcional)', campo(c.reserva, 'https://…')),
+        rotulado('Guia de programação XMLTV (opcional)', campo(c.guia, 'usa o que a lista informar'))];
       else {
         cs = [rotulado('Servidor', campo(c.servidor, 'http://servidor.com:8080')), rotulado('Usuário', campo(c.usuario, 'seu usuário')), rotulado('Senha', campo(c.senha, 'sua senha'))];
         cs[2].type = 'password';
       }
       function salvar() {
-        var ok = cs.every(function (x) { return x.value.trim(); });
-        if (!ok) { estado.textContent = 'Preencha todos os campos.'; return; }
-        var nova = modo === 'm3u' ? { tipo: 'm3u', url: L.base(cs[0].value) } : { tipo: 'xtream', servidor: cs[0].value.trim(), usuario: cs[1].value.trim(), senha: cs[2].value };
+        var ok = modo === 'm3u' ? cs[0].value.trim() : cs.every(function (x) { return x.value.trim(); });
+        if (!ok) { estado.textContent = modo === 'm3u' ? 'Informe o endereço da lista.' : 'Preencha todos os campos.'; return; }
+        var nova = modo === 'm3u' ? { tipo: 'm3u', url: L.base(cs[0].value), reserva: L.base(cs[1].value), guia: L.base(cs[2].value) } : { tipo: 'xtream', servidor: cs[0].value.trim(), usuario: cs[1].value.trim(), senha: cs[2].value };
         abrirLista(nova);
       }
       function abrirLista(nova) {
@@ -501,8 +570,11 @@
       })));
     }
     pintar();
+    var filtro = botao('', function () { semAdulto = !semAdulto; gravar('semAdulto', semAdulto); receber(todosItens); rotular(); });
+    function rotular() { filtro.textContent = 'Conteúdo adulto: ' + (semAdulto ? 'oculto' : 'visível'); }
+    rotular(); filtro.style.marginTop = '24px';
     return por(v, topo('Ajustes'), chips(['Lista M3U', 'Conta Xtream'], function (i) { modo = i ? 'xtream' : 'm3u'; estado.textContent = ''; pintar(); }, modo === 'xtream' ? 1 : 0),
-      f, estado, el('div', 'nota', 'Os dados ficam só nesta TV. Segure OK num canal, filme ou série para guardar na Minha lista.'));
+      f, estado, filtro, el('div', 'nota', 'Os dados ficam só nesta TV. Segure OK num canal, filme ou série para guardar na Minha lista.'));
   }
 
   /* ------------------------------------------------------------ filme e série */
@@ -523,15 +595,22 @@
       var b = botao(favorito(it) ? '★ Na Minha lista' : 'Minha lista', function () { alternarFavorito(it); b.textContent = favorito(it) ? '★ Na Minha lista' : 'Minha lista'; });
       return b;
     }
+    function botaoVersao() {
+      var duas = it.tipo === 'filme' ? L.temDuas(it.fontes) : (it.eps || []).some(function (e) { return L.temDuas(e.fontes); });
+      if (!duas) return;
+      var b = botao('', function () { versao = versao === 'dub' ? 'leg' : 'dub'; gravar('versao', versao); rotulo(); });
+      function rotulo() { b.textContent = 'Versão: ' + (versao === 'dub' ? 'Dublado em português' : 'Legendado'); }
+      rotulo(); ac.appendChild(b);
+    }
     if (it.tipo === 'filme') {
       if (c) por(ac, botao('Continuar de ' + L.tempo(c.pos), function () { P.tocarVod(it, null, c.pos); }, true, 'play'), botao('Do início', function () { P.tocarVod(it, null, 0); }));
       else por(ac, botao('Assistir', function () { P.tocarVod(it); }, true, 'play'));
-      por(ac, lista());
+      por(ac, lista()); botaoVersao();
       if (it.xid && !it.sinopse && config && config.tipo === 'xtream') baixarJson(L.api(config, '&action=get_vod_info&vod_id=' + it.xid), function (r) {
         it.sinopse = (r && r.info && (r.info.plot || r.info.description)) || ''; if (detalheAtual === it) sin.textContent = it.sinopse;
       }, function () {});
     } else {
-      por(ac, lista());
+      por(ac, lista()); botaoVersao();
       if (it.eps) episodios();
       else {
         eps.appendChild(el('div', 'estado', 'Carregando episódios…'));
@@ -593,12 +672,22 @@
       por(tela, video, por(pc, tit, sub, tm, b, dica), faixa);
       video.addEventListener('playing', function () {
         if (!comecou) tentadas = 0;
+        if (!comecou) desde = Date.now();
         comecou = true; clearTimeout(tLimite); avisar('');
+        if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
       });
       video.addEventListener('waiting', function () { if (comecou && vivo) limite(20000); });
       video.addEventListener('timeupdate', function () { clearTimeoutSeAndou(); pintar(); if (!vivo && Date.now() - ultimaGravacao > 10000) guardar(); });
-      video.addEventListener('error', function () { if (video.getAttribute('src') || video.firstChild) falhou(); });
-      video.addEventListener('ended', function () { if (vivo) falhou(); else acabou(); });
+      video.addEventListener('error', function () { if (!doJs && (video.getAttribute('src') || video.firstChild)) falhou(); });
+      video.addEventListener('ended', function () { var d = video.duration; if (vivo || (isFinite(d) && video.currentTime < d - 30)) falhou(); else acabou(); });
+      tVigia = tVigia || setInterval(vigiar, 3000);
+    }
+    /* Imagem parada sem erro nenhum: a posição não anda por 15 s com o vídeo em "tocando". */
+    var tVigia = null, posVigia = -1, parado = 0;
+    function vigiar() {
+      if (!aberto() || !video || !comecou || video.paused || document.hidden || manual === 'fim' || alvoBusca != null || !video.currentTime) { parado = 0; return; }
+      if (video.currentTime !== posVigia) { posVigia = video.currentTime; parado = 0; return; }
+      if (++parado >= 5) { parado = 0; falhou(); }
     }
     var tAnt = -1;
     function clearTimeoutSeAndou() { if (comecou && video.currentTime !== tAnt) { tAnt = video.currentTime; clearTimeout(tLimite); } }
@@ -615,14 +704,20 @@
       var f = fontes[k], minha = ++vez;
       avisar('Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
       limite(vivo ? 15000 : 30000);
-      reserva = false;
+      reserva = false; consertos = 0; doJs = false; desde = 0;
       if (pos) video.addEventListener('loadedmetadata', function () { video.currentTime = pos; });
       // O decodificador da própria TV vem primeiro; hls.js entra sem HLS nativo ou quando ele não abre a fonte.
       var podeJs = ehHls(f.url) && window.Hls && Hls.isSupported();
       if (podeJs && (peloJs || !video.canPlayType('application/vnd.apple.mpegurl'))) {
         hls = new Hls({ maxBufferLength: 30, backBufferLength: 30 });
-        hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal && minha === vez) falhou(); });
-        hls.loadSource(f.url); hls.attachMedia(video);
+        hls.on(Hls.Events.ERROR, function (e, d) { if (!d.fatal || minha !== vez) return;
+          // Tropeço no meio: o hls.js retoma sozinho até 3 vezes.
+          if (comecou && consertos < 3 && (d.type === 'networkError' || d.type === 'mediaError')) {
+            consertos++; limite(15000);
+            if (d.type === 'mediaError') hls.recoverMediaError(); else hls.startLoad();
+          } else falhou();
+        });
+        doJs = true; hls.loadSource(f.url); hls.attachMedia(video);
       } else {
         reserva = podeJs;
         var s = el('source'); s.src = f.url;
@@ -635,11 +730,27 @@
     function falhou() {
       if (!aberto() || manual === 'fim') return;
       var pos = vivo ? 0 : (video.currentTime || alvoInicial);
+      alvoInicial = pos;
       vez++; clearTimeout(tLimite);
       if (reserva && !comecou) {
         var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, true); }, 0);
         return;
       }
+      // Já estava tocando: reabre a mesma fonte até 3 vezes antes de trocar, como no Android.
+      if (comecou && Date.now() - desde > 60000) reaberturas = 0;
+      if (comecou && reaberturas < 3) {
+        var z = vez, espera = reaberturas++ * 2000;
+        avisar('Reconectando…', 0);
+        setTimeout(function () { if (aberto() && z === vez) tocar(pos); }, espera);
+        return;
+      }
+      if (!comecou && reaberturas && reaberturas < 3) {
+        var y = vez, pausa = reaberturas++ * 2000;
+        avisar('Reconectando…', 0);
+        setTimeout(function () { if (aberto() && y === vez) tocar(pos); }, pausa);
+        return;
+      }
+      reaberturas = 0;
       if (++tentadas >= fontes.length) {
         manual = 'fim'; soltar();
         avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo' : 'Não foi possível abrir  ·  OK tenta de novo', 0);
@@ -649,19 +760,19 @@
       // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
       var v = vez; setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
     }
-    var alvoInicial = 0, reserva = false;   // reserva: a fonte atual ainda pode ser tentada pelo hls.js
-    function iniciar(pos) {
+    var alvoInicial = 0, reserva = false, reaberturas = 0, desde = 0, consertos = 0, doJs = false;   // reserva: a fonte atual ainda pode ser tentada pelo hls.js
+    function iniciar(pos, qual) {
       if (!aberto()) focoP = foco;
-      k = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
+      k = Math.max(0, qual || 0); reaberturas = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
       mostrar(tela, true); tocar(pos);
     }
     function tocarCanal(it, l) {
       if (!it.fontes.length) return avisar('Canal sem fonte compatível');
-      vivo = true; item = it; ep = null; lista = l; fontes = it.fontes; iniciar(0); mostrarFaixa();
+      vivo = true; item = it; ep = null; lista = l; fontes = it.fontes; iniciar(0, fontes.map(function (f) { return f.url; }).indexOf(fonteBoa[it.id])); mostrarFaixa();
     }
     function tocarVod(it, e, pos) {
       if (it.tipo === 'serie' && !e) return;
-      vivo = false; item = it; ep = e || null; fontes = (e || it).fontes;
+      vivo = false; item = it; ep = e || null; fontes = L.naVersao((e || it).fontes, versao);
       if (!fontes.length) return avisar('Sem fonte compatível');
       iniciar(pos);
     }
@@ -683,7 +794,7 @@
     function trocar(d) {
       if (fontes.length < 2) return avisar('Este item só tem uma fonte');
       var pos = vivo ? 0 : video.currentTime || alvoInicial;
-      k = (k + d + fontes.length) % fontes.length; tentadas = 0; tocar(pos);
+      k = (k + d + fontes.length) % fontes.length; tentadas = 0; reaberturas = 0; tocar(pos);
     }
     function barraVisivel() { return !pc.classList.contains('oculto'); }
     function mostrarBarra(fixa) {
@@ -710,7 +821,7 @@
       tBusca = setTimeout(function () { if (alvoBusca != null) video.currentTime = alvoBusca; alvoBusca = null; }, 500);
     }
     function ok() {
-      if (manual === 'fim') { tentadas = 0; return tocar(alvoInicial); }
+      if (manual === 'fim') { tentadas = 0; reaberturas = 0; return tocar(alvoInicial); }
       if (video.paused) { var p = video.play(); if (p && p['catch']) p['catch'](function () {}); mostrarBarra(); }
       else { video.pause(); mostrarBarra(true); guardar(); }
     }
@@ -792,7 +903,8 @@
   /* ------------------------------------------------------------ teclas */
   var okAlvo = null, okTempo, okLongo = false;
   document.addEventListener('keydown', function (ev) {
-    var c = ev.keyCode;
+    var c = SAMSUNG[ev.keyCode] || ev.keyCode;
+    if (c === PLAY_PAUSA) c = P.aberto() ? T.OK : 0;
     if (c === 27 || (c === 8 && document.activeElement.tagName !== 'INPUT')) c = T.VOLTAR;   // teclado, no simulador
     var at = document.activeElement;
     if (at && at.tagName === 'INPUT') {
@@ -811,7 +923,7 @@
     else if (c === T.VOLTAR) { ev.preventDefault(); voltar(); }
   });
   document.addEventListener('keyup', function (ev) {
-    if (ev.keyCode !== T.OK || !okAlvo) return;
+    if ((SAMSUNG[ev.keyCode] || ev.keyCode) !== T.OK || !okAlvo) return;
     clearTimeout(okTempo);
     var a = okAlvo; okAlvo = null;
     if (!okLongo && a.aoOk && a === foco) a.aoOk();
@@ -820,6 +932,7 @@
     if (!$('detalhe').classList.contains('oculto')) return fecharDetalhe();
     if (!tem(foco, $('rail'))) return focar(secao.item);
     if (secao.id !== 'inicio') return irPara('inicio');
+    if (window.tizen && tizen.application) return tizen.application.getCurrentApplication().exit();
     var so = window.webOSSystem || window.PalmSystem;
     if (so && so.platformBack) so.platformBack(); else window.close();
   }

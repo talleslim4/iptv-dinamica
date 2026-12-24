@@ -45,6 +45,14 @@ h1{font:52px Display,sans-serif;font-weight:normal}
 .linha.foco{background:#1e274e;border-color:#5ce1ff}
 .linha .logo{width:120px;height:76px;margin-right:28px;-webkit-flex-shrink:0;flex-shrink:0;background:#010a32 center/contain no-repeat;border-radius:12px}
 .linha .n{-webkit-flex:1;flex:1;min-width:0;font-size:32px}
+.linha .c1,.cab .c1{width:436px}.linha .c2,.cab .c2{width:450px;margin-left:36px}.linha .c3,.cab .c3{width:270px;margin-left:36px}
+.linha .and{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.linha .and .barra{-webkit-flex:1;flex:1;margin:0 0 0 18px}
+.linha .c3 .prox{font-size:28px}
+.linha .c1 .n{font-size:30px}
+.hr{font:24px Mono,monospace;color:#bcc9cd}
+.cab{display:-webkit-flex;display:flex;height:44px;font-size:24px;color:#bcc9cd;padding-left:28px}
+.cab .c1{width:584px}.cab .c2{color:#5ce1ff}
 .linha .g{width:380px;color:#bcc9cd;font-size:26px;text-align:right;margin-left:24px}
 .estrela{color:#5ce1ff}
 .poster{width:258px;height:388px;border-radius:24px;background:#121d43;border:4px solid #2b3766;overflow:hidden;position:relative;display:inline-block;vertical-align:top;white-space:normal}
