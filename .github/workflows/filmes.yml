@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - 'gerar_filmes.py'
+      - 'gerar_m3u_filmes.py'
       - 'medir_qualidade.py'
       - '.github/workflows/filmes.yml'
       - 'docs/fontes.json'
@@ -44,6 +45,12 @@ jobs:
         run: |
           curl -fsSL --max-time 300 https://raw.githubusercontent.com/notfakelucas/Iptv-Brasil-2026/main/Filmes-Series.m3u8.gz -o /tmp/filmes-series.m3u8.gz
           gzip -dc /tmp/filmes-series.m3u8.gz > saida/filmes-series.m3u8
+      # M3U8 próprio: filmes e episódios de séries a partir do nosso catálogo.
+      # https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/nosso-filmes-series.m3u8
+      - name: Gerar M3U8 próprio de filmes e séries
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python gerar_m3u_filmes.py saida
       - name: Publicar no ramo filmes
         run: |
           cd saida
