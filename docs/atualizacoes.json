@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 33,
-      "rotulo": "1.9.4",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.4/canais-tv-1.9.4.apk",
-      "notas": "Na TV box e em TVs antigas, o canal ou filme que cai tenta voltar sozinho antes de trocar, e há um timer de sono (segure OK)."
+      "versao": 34,
+      "rotulo": "1.9.5",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.5/canais-tv-1.9.5.apk",
+      "notas": "Aqui na Central agora dá para ver, trocar e baixar os links das listas. Se o link dos canais cair, o backup assume sozinho."
     },
     {
       "id": "launcher",
