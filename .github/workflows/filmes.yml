@@ -36,6 +36,14 @@ jobs:
         run: |
           sudo apt-get install -y -qq ffmpeg > /dev/null
           python medir_qualidade.py saida
+      # Lista M3U8 de filmes e séries, publicada junto no ramo "filmes":
+      # https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/filmes-series.m3u8
+      - name: Baixar lista M3U8 de filmes e séries
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          curl -fsSL --max-time 300 https://raw.githubusercontent.com/notfakelucas/Iptv-Brasil-2026/main/Filmes-Series.m3u8.gz -o /tmp/filmes-series.m3u8.gz
+          gzip -dc /tmp/filmes-series.m3u8.gz > saida/filmes-series.m3u8
       - name: Publicar no ramo filmes
         run: |
           cd saida
