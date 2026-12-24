@@ -10,6 +10,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.provider.Settings;
 import android.util.TypedValue;
+import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.LinearLayout;
@@ -33,7 +34,11 @@ public class CentralActivity extends Activity {
     private final Handler tela = new Handler(Looper.getMainLooper());
     private LinearLayout corpo;
     private LinearLayout lista;
+    private LinearLayout links;
+    private LinearLayout aparelhos;
+    private Button trocarCanais;
     private TextView estado;
+    private boolean conferindo;
     private Atualizacoes.Manifesto manifesto;
     private boolean baixando;
 
@@ -59,6 +64,19 @@ public class CentralActivity extends Activity {
         lista = new LinearLayout(this);
         lista.setOrientation(LinearLayout.VERTICAL);
         corpo.addView(lista);
+
+        links = new LinearLayout(this);
+        links.setOrientation(LinearLayout.VERTICAL);
+        corpo.addView(links);
+        mostrarLinks(null);
+
+        aparelhos = new LinearLayout(this);
+        aparelhos.setOrientation(LinearLayout.VERTICAL);
+        corpo.addView(aparelhos);
+
+        Button fechar = botao("Voltar", 0xFF2A2A31, TEXTO);
+        fechar.setOnClickListener(v -> finish());
+        corpo.addView(fechar, larguraCheia(dp(24)));
 
         setContentView(rolagem);
         carregar();
@@ -133,7 +151,8 @@ public class CentralActivity extends Activity {
 
         TextView trocar = texto("Aparelho errado? Escolha qual é este:", 16, SUAVE);
         trocar.setPadding(0, dp(28), 0, dp(4));
-        lista.addView(trocar);
+        aparelhos.removeAllViews();
+        aparelhos.addView(trocar);
         LinearLayout linha = new LinearLayout(this);
         linha.setOrientation(LinearLayout.HORIZONTAL);
         for (Atualizacoes.Aparelho a : manifesto.aparelhos) {
@@ -148,12 +167,138 @@ public class CentralActivity extends Activity {
             lp.rightMargin = dp(10);
             linha.addView(b, lp);
         }
-        lista.addView(linha);
+        aparelhos.addView(linha);
 
-        Button fechar = botao("Voltar", 0xFF2A2A31, TEXTO);
-        fechar.setOnClickListener(v -> finish());
-        lista.addView(fechar, larguraCheia(dp(24)));
-        (primeiro != null ? primeiro : fechar).requestFocus();
+        if (primeiro != null) primeiro.requestFocus();
+        else if (!(getCurrentFocus() instanceof Button)) trocarCanais.requestFocus();
+    }
+
+    // ------------------------------------------------------------------ links das listas
+
+    /** aviso: o que acabou de acontecer (ou null). */
+    private void mostrarLinks(String aviso) {
+        int foco = links.getFocusedChild() == null ? -1 : links.indexOfChild(links.getFocusedChild());
+        links.removeAllViews();
+        TextView titulo = texto("Listas", 20, TEXTO);
+        titulo.setTypeface(Tema.display(this));
+        titulo.setPadding(0, dp(28), 0, 0);
+        links.addView(titulo);
+        TextView resumo = texto(aviso != null ? aviso
+                : "O link fica salvo. Se o dos canais não responder, o backup assume sozinho.", 16, aviso != null ? DESTAQUE : SUAVE);
+        resumo.setPadding(0, dp(4), 0, 0);
+        links.addView(resumo);
+        linhaDoLink("Canais", Links.CANAIS);
+        linhaDoLink("Filmes e séries", Links.FILMES);
+        Button baixar = botao(conferindo ? "Baixando…" : "Baixar listas agora", 0xFF2A2A31, TEXTO);
+        baixar.setOnClickListener(v -> {
+            if (conferindo) return;
+            emEspera("Baixando as listas…", () -> {
+                Links.baixarAgora(this);
+                if (Links.caiu(this, Links.CANAIS)) return "Pronto. O link dos canais não respondeu e o backup assumiu.";
+                if (Links.caiu(this, Links.FILMES)) return "Os canais estão em dia. O link de filmes e séries não respondeu.";
+                return "Pronto. As listas estão em dia.";
+            });
+        });
+        links.addView(baixar, larguraCheia(dp(18)));
+        if (foco >= 0) {
+            View alvo = links.getChildAt(Math.min(foco, links.getChildCount() - 1));
+            if (alvo == null || !alvo.requestFocus()) baixar.requestFocus();
+        }
+    }
+
+    private void linhaDoLink(String nome, String tipo) {
+        TextView t = texto(nome + " — " + Links.situacao(this, tipo), 17,
+                Links.caiu(this, tipo) ? DESTAQUE : TEXTO);
+        t.setPadding(0, dp(16), 0, dp(2));
+        links.addView(t);
+        TextView url = texto(Links.atual(this, tipo), 15, SUAVE);
+        url.setSingleLine(true);
+        url.setEllipsize(android.text.TextUtils.TruncateAt.MIDDLE);
+        links.addView(url);
+        LinearLayout linha = new LinearLayout(this);
+        Button trocar = botao("Trocar link", 0xFF2A2A31, TEXTO);
+        trocar.setOnClickListener(v -> pedirLink(nome, tipo));
+        if (Links.CANAIS.equals(tipo)) trocarCanais = trocar;
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.rightMargin = dp(10);
+        linha.addView(trocar, lp);
+        if (!Links.trocado(this, tipo).isEmpty()) {
+            Button original = botao("Voltar ao link original", 0xFF2A2A31, TEXTO);
+            original.setOnClickListener(v -> {
+                if (conferindo) return;
+                emEspera("Voltando ao link original…", () -> {
+                    Links.trocar(this, tipo, "");
+                    Links.baixarAgora(this);
+                    return "Pronto. " + nome + ": voltou ao link original.";
+                });
+            });
+            linha.addView(original, new LinearLayout.LayoutParams(lp));
+        }
+        LinearLayout.LayoutParams alto = larguraCheia(dp(8));
+        links.addView(linha, alto);
+    }
+
+    private void pedirLink(String nome, String tipo) {
+        if (conferindo) return;
+        final android.widget.EditText campo = new android.widget.EditText(this);
+        campo.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_VARIATION_URI);
+        campo.setSingleLine(true);
+        campo.setText(Links.trocado(this, tipo).isEmpty() ? "https://" : Links.trocado(this, tipo));
+        campo.setSelection(campo.length());
+        campo.setTextColor(TEXTO);
+        campo.setBackgroundColor(Tema.MARINHO);
+        campo.setPadding(dp(16), dp(12), dp(16), dp(12));
+        campo.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_DONE);
+        final android.app.AlertDialog caixa = new android.app.AlertDialog.Builder(this)
+                .setTitle("Novo link: " + nome)
+                .setView(campo)
+                .setPositiveButton("Salvar", (d, w) -> {
+                    String link = Links.arrumar(tipo, campo.getText().toString());
+                    if (link.isEmpty()) {
+                        mostrarLinks("Esse endereço não está completo. O link de antes continua valendo.");
+                        return;
+                    }
+                    emEspera("Conferindo o link novo…", () -> {
+                        if (!Links.serve(tipo, link)) {
+                            return "Não achei uma lista nesse link. O de antes continua valendo.";
+                        }
+                        Links.trocar(this, tipo, link);
+                        Links.baixarAgora(this);
+                        return "Link novo salvo. " + nome + " já usa ele.";
+                    });
+                })
+                .setNegativeButton("Cancelar", null)
+                .show();
+        // O ✓ do teclado já salva: sem isto o foco ia parar em "Cancelar".
+        campo.setOnEditorActionListener((v, acao, tecla) -> {
+            if (tecla != null && tecla.getAction() != android.view.KeyEvent.ACTION_DOWN) return true;
+            caixa.getButton(android.app.AlertDialog.BUTTON_POSITIVE).performClick();
+            return true;
+        });
+    }
+
+    private interface Tarefa {
+        String fazer();
+    }
+
+    private void emEspera(String aviso, Tarefa tarefa) {
+        conferindo = true;
+        mostrarLinks(aviso);
+        new Thread(() -> {
+            String fim;
+            try {
+                fim = tarefa.fazer();
+            } catch (Exception e) {
+                fim = "Não deu certo. Confira a internet e tente de novo.";
+            }
+            final String resposta = fim;
+            AjustesActivity.RECARREGAR = true;
+            tela.post(() -> {
+                conferindo = false;
+                if (!isFinishing()) mostrarLinks(resposta);
+            });
+        }, "links").start();
     }
 
     private void baixarEInstalar(Atualizacoes.App app, Button botao) {

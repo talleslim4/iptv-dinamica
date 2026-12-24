@@ -20,6 +20,7 @@ final class Fontes {
     private static final long VALIDADE_MS = 2L * 60L * 60L * 1000L;
     private static volatile String canais = "https://canais-saimo.pages.dev/";
     private static volatile String filmes = "https://filmes-saimo.pages.dev/";
+    private static volatile String pessoal = "";
     private static volatile boolean lido;
 
     private Fontes() {
@@ -29,12 +30,25 @@ final class Fontes {
         return canais;
     }
 
+    /** Link dos filmes informado pelo dono do app; vale até alguém trocar na Central. */
+    static final String FILMES_PRINCIPAL = "https://mix-filmes.pages.dev/";
+
     static String filmes() {
+        return pessoal.isEmpty() ? FILMES_PRINCIPAL : pessoal;
+    }
+
+    /** O endereço do fontes.json, usado quando o link em uso está fora do ar. */
+    static String filmesReserva() {
         return filmes;
+    }
+
+    static boolean filmesTemReserva() {
+        return !filmes().equals(filmes);
     }
 
     /** Atualiza os endereços (rede; chamar fora da thread da tela). Usa a cópia se a rede falhar. */
     static synchronized void atualizar(Context contexto) {
+        pessoal = Links.trocado(contexto, Links.FILMES);
         File copia = new File(contexto.getFilesDir(), "fontes.json");
         String texto = null;
         boolean fresca = copia.exists() && System.currentTimeMillis() - copia.lastModified() < VALIDADE_MS;

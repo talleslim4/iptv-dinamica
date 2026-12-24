@@ -1,0 +1,2327 @@
+s	O Futuro	
+s	Pokémon	
+s	Patrulha Canina	
+s	Sítio do Picapau Amarelo	
+s	Go!	
+s	Miraculous: As Aventuras de Ladybug	
+s	Apenas um Show	
+s	Phineas e Ferb	
+f	Esqueceram de Mim (1990)	/AeaRJ5a4SxFJSo4AHOLKpr3PEyi.jpg
+s	Peppa Pig	
+s	Hora de Aventura	
+s	Naruto	
+s	A Série Pokémon: Horizontes	
+s	Pokemon Horizontes A Serie	
+s	The House	
+s	The Loud House	
+s	Yu-Gi-Oh!	
+s	Star vs. As Forças do Mal	
+s	Super Wings	
+s	Ursos Sem Curso	
+s	Blaze and the Monster Machines	
+s	A Feiticeira	
+s	Steven Universo	
+s	O Mundo de Greg	
+s	O Show de Tom e Jerry	
+s	As Tartarugas Ninjas	
+s	Aikatsu!	
+s	Bluey	
+s	The Nanny	
+s	O Laboratório de Dexter	
+s	Os Smurfs	
+s	Ei Arnold!	
+s	Gravity Falls: Um Verão de Mistérios	
+s	Sabrina, a Aprendiz de Feiticeira	
+s	Sailor Moon	
+s	a Aprendiz de Feiticeira	
+s	iCarly	
+s	Batman: Os Bravos e Destemidos	
+s	Três é Demais	
+s	Looney Tunes Cartoons	
+s	O Incrível Mundo de Gumball	
+s	Justiça Jovem	
+s	Animaniacs	
+s	As Meninas Superpoderosas	
+s	Caillou	
+s	Beyblade Burst	
+s	Beyblade Burst Rise	
+s	Beyblade Burst Turbo	
+s	Beyblade: Metal Fusion	
+s	Anos Incríveis	
+s	Aria The Animation	
+s	Batman: A Série Animada	
+s	Ninjago: Ascensão dos Dragões	
+s	Os Flintstones	
+s	As Aventuras de Jackie Chan	
+s	Os Pioneiros	
+s	Kuroko's Basketball	
+s	A Vaca e o Frango	
+s	Doutora Brinquedos	
+s	As Terríveis Aventuras de Billy e Mandy	
+s	Garfield e Seus Amigos	
+s	Henry Danger	
+s	Kim Possible	
+s	Mr. Bean: A Série Animada	
+s	Acampamento de Verão	
+s	Beyblade X	
+f	Esqueceram de Mim 2: Perdido em Nova York (1992)	/qffLHZU9mU0zqmOISnjir2oDEsR.jpg
+s	O Show do Patrick Estrela	
+s	Star Wars: Rebels	
+f	A Viagem (2011)	/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg
+f	A Viagem (2012)	/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg
+f	A Viagem de Chihiro (2001)	/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg
+s	Os Pinguins de Madagascar	
+s	Que Chegue a Você: Kimi ni Todoke	
+s	Spidey e Seus Amigos Espetaculares	
+s	Chaves	
+s	DuckTales: Os Caçadores de Aventuras	
+s	Beyblade	
+s	Zatch Bell!	
+f	Homem-Aranha: Através do Aranhaverso (2023)	/fBS6y0LYX4kU6pPSBYMdQy6SIHX.jpg
+s	Hannah Montana	
+s	Perdida no Tempo	
+s	Power Rangers	
+s	Power Rangers Beast Morphers	
+s	Power Rangers Dino Fury	
+s	Power Rangers Forca do Tempo	
+s	Power Rangers Furia Cosmica	
+s	Alvinnn!!! E os Esquilos	
+s	Carinha de Anjo	
+f	O Grinch (2000)	/iVvFVBcdUMPgPCnLFICzBEwZxgZ.jpg
+s	A Lenda de Korra	
+s	ALF, o ETeimoso	
+s	Avatar A Lenda De Korra	
+s	Samurai Jack	
+s	o ETeimoso	
+s	As Tartarugas Mutantes Ninja	
+s	CatDog	
+s	Digimon	
+s	Digimon Digital Monsters	
+s	Digimon Zero Two	
+s	Everwood: Uma Segunda Chance	
+s	Homem-Aranha: A Série Animada	
+s	Hora de Aventura com Fionna e Cake	
+s	a Aranha	
+s	Croods,o Início	
+s	Cúmplices de um Resgate	
+s	Johnny Bravo	
+s	Masha e o Urso	
+s	O Marinheiro Popeye	
+s	O Show do Garfield	
+s	Aladdin: A Série Animada	
+s	Dragões: Corrida até o Limite	
+s	Princesinha Sofia	
+f	Toy Story 5 (2026)	/sssrBhdvDcczgMQYDc8oCoSuFEJ.jpg
+s	Blue Box	
+s	Cardcaptor Sakura	
+s	O Batman	
+s	O Clube das Winx	
+s	Papel e Tesoura	
+s	Pedra, Papel e Tesoura	
+s	Puppy Dog Pals	
+s	Shaun, o Carneiro	
+s	The Great North	
+s	o Carneiro	
+s	A Hora do Arrepio	
+s	Boa Sorte, Charlie!	
+s	Johnny Test	
+s	O Mundo é dos Jovens	
+s	Oggy e as Baratas Tontas	
+s	Transformers: Prime	
+s	Victor	
+f	O Grinch (2018)	/hGnQmQARgtXtoesIGAsmmTbMKfH.jpg
+s	A Casa da Raven	
+s	Elena de Avalor	
+s	Família Dinossauros	
+s	O Acampamento de Lazlo	
+s	O Bombeiro Sam	
+s	Pocoyo	
+f	Your name. (2016)	/bMOKAjTU1TNUjRSF7icldbii06u.jpg
+s	Adolepeixes	
+s	Cyberchase: A Corrida do Espaço	
+s	Os Feiticeiros de Waverly Place	
+s	Scooby-Doo! Mistério SA	
+s	Unigata	
+f	Coyote vs. Acme (2026)	/lHeOVToC56gaTsWUrlGXGP26NHi.jpg
+f	Homem-Aranha no Aranhaverso (2018)	/ybQSBSrINtjWsJQ6Ih8sva8HlEZ.jpg
+s	A Casa Coruja	
+s	Amphibia	
+s	Ben 10	
+s	Coração de Estudante	
+s	Daniel Tigre	
+s	Kid vs. Kat	
+s	O Canto do Pássaro	
+s	Sou Luna	
+s	X-Men Serie Animada	
+f	Zootopia 2 (2025)	/sOgzzmyHJ3uWjEU509AwrcXoE71.jpg
+s	As Trapalhadas de Flapjack	
+s	Brilhante Victória	
+s	Dinosaur	
+s	Kung Fu Panda: Lendas do Dragão Guerreiro	
+s	Marvel - Guardiões da Galáxia	
+s	O Show dos Looney Tunes	
+s	Os Ursinhos Gummi	
+s	Violetta	
+s	Avatar: A Lenda de Aang	
+s	Batwheels	
+s	Dicky e Dawn	
+s	He-Man e Os Defensores do Universo	
+s	Hora do Recreio	
+s	Marvel: Homem-Aranha	
+s	Nicky, Ricky, Dicky e Dawn	
+s	Operacao Big Hero	
+s	Operação Big Hero: A Série	
+s	Os Thundermans	
+s	Um Maluco no Pedaço	
+s	Zack & Cody: Gêmeos em Ação	
+f	Zootopia: Essa Cidade e o Bicho (2016)	/27Ko4be7CeFmq2hVN7lp7TWG1sd.jpg
+s	Jessie	
+s	Rubble e Sua Turma	
+s	ThunderCats	
+f	Um Duende em Nova York (2003)	/zZVJr3jAueYRSiaKx98gzzRpFGp.jpg
+s	Aaahh!!! Monstros	
+s	As Novas Aventuras de Gasparzinho	
+s	Capitao Tsubasa	
+s	Captain Tsubasa	
+s	Doug	
+s	Floribella	
+s	Garota da Lua e o Dinossauro Demônio	
+s	Grizzy e os Lemmings	
+s	Mickey: Aventuras sobre Rodas	
+s	O Pequeno Urso	
+s	Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	
+s	Talking Tom and Friends	
+f	Viva - A Vida é uma Festa (2017)	/6oNm06TPz2vGiPc2I52oXW3JwPS.jpg
+s	A Nova Escola do Imperador	
+s	Ana Pimentinha	
+s	Batman do Futuro	
+s	Blossom	
+s	Carrossel	
+s	Franklin	
+s	Super Choque	
+s	o Pimentinha	
+f	Monstros S.A. (2001)	/5p6cdAeUevsLOX0oI1T4JIul4QO.jpg
+f	O Castelo Animado (2004)	/1hTfaEWktMJPxCk5nZNtK7F86C9.jpg
+f	O Expresso Polar (2004)	/adXE99ie9wBdpdvdrB2HDpl9aoV.jpg
+f	Robô	/gAHNIZKG8fmK7njOTpMmLKJXiag.jpg
+f	Robô Selvagem (2024)	/gAHNIZKG8fmK7njOTpMmLKJXiag.jpg
+f	Selvagem	/gAHNIZKG8fmK7njOTpMmLKJXiag.jpg
+f	Toy Story - Um Mundo de Aventuras (1995)	/686F0CEPmI4ZXjFbWtIHQOBwnfI.jpg
+s	A Familia Addams	
+s	As Aventuras do Gato de Botas	
+s	As Novas Aventuras do Ursinho Puff	
+s	Ben 10: Supremacia Alienígena	
+s	Dragões: Os Nove Reinos	
+s	Esquadrilha Parafuso	
+s	Garota Conhece o Mundo	
+s	Lab Rats	
+s	Ursinhos em Curso	
+f	Divertida Mente 2 (2024)	/lHKNS35r4RTa9GO72vdadMLxoiV.jpg
+f	Shrek (2001)	/wxeqfC221YMptRRdzxlijAh7q8l.jpg
+f	WALL-E (2008)	/qNiwJPVCO4cgiM8LVtxwPV2HxHS.jpg
+s	A Xerife Callie no Oeste	
+s	Bebê a Bordo	
+s	Danny Phantom	
+s	Perninha em Obras	
+s	Rocket Power	
+s	Scooby-Doo e Scooby-Loo	
+s	She-Ra e as Princesas do Poder	
+s	Turbo FAST	
+s	Vampirina	
+f	Divertida Mente (2015)	/62SAZfLfzhxJWUFJvfIPMw6QUpE.jpg
+f	Procurando Nemo (2003)	/djbivExXSZb0sTO8uYaaQC5vMRM.jpg
+f	Super Mario Galaxy: O Filme (2026)	/b3WeTp42eJSRuE4UZfyPCOJW4c.jpg
+s	A Caverna Encantada	
+s	Baby Looney Tunes	
+s	Barbapapa Uma Grande Familia	
+s	Darkwing Duck	
+s	Duck Dodgers	
+s	Esquadrão Bizarro	
+s	Galera do Barulho	
+s	Liga da Justiça Sem Limites	
+s	Liv e Maddie	
+s	Os Jetsons	
+s	Os Mistérios de Frajola e Piu-Piu	
+s	Star Detective Precure	
+s	Tico e Teco: Defensores da Lei	
+f	Como Magica (2026)	/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg
+f	Frozen: Uma Aventura Congelante (2013)	/hOZKUJGN0m717LRSQDxhgABqWrf.jpg
+f	Uma Aventura Congelante	/hOZKUJGN0m717LRSQDxhgABqWrf.jpg
+s	Austin & Ally	
+s	Dokidoki! Precure	
+s	Ginger	
+s	Jurassic World: Acampamento Jurássico	
+s	Medabots	
+s	Muppet Show	
+s	O Espetacular Homem-Aranha	
+s	O11ZE	
+s	Os Empoderados	
+s	Saúdem Todos o Rei Julien	
+s	Yo Kai Watch	
+f	A Felicidade Não Se Compra (1946)	/u9oQTcUTcWxJwv60JkGVjIBzfuB.jpg
+f	Branca de Neve (2025)	/mVCNoUc3d1XRAtxwhTdsTyhnnRO.jpg
+f	Cara de Um, Focinho de Outro (2026)	/1ixjQv1TzT96WDzvh6YywlHlZPx.jpg
+f	Focinho de Outro	/1ixjQv1TzT96WDzvh6YywlHlZPx.jpg
+f	Minions & Monstros (2026)	/hTowtXrkCY7FJyoj4p91JckrJSE.jpg
+f	O Estranho Mundo de Jack (1993)	/g6zcll9bcAmoVNiMxt4wmVwTl5f.jpg
+f	O Rei (2019)	/8aIvm8OaJISOpVTt7rMIh7X35G5.jpg
+f	O Rei Leão (1994)	/8aIvm8OaJISOpVTt7rMIh7X35G5.jpg
+f	Operação Big Hero (2014)	/5EodFesjReSDlX1c0I5ANZijBFy.jpg
+f	Super Mario Bros.: O Filme (2023)	/ij8sapIEbLf2g8npOu6XgsQS2w0.jpg
+f	Up: Altas Aventuras (2009)	/oo5gvGDIiPwbXc3R0snZIuOc517.jpg
+s	A Guarda do Leão	
+s	A Turma do Pateta	
+s	Eu, a Patroa e as Crianças	
+s	Hyouka	
+s	No Ritmo	
+s	O Novo Pica-Pau	
+s	O Novo Show do Pica-Pau	
+s	Scooby-Doo e Convidados	
+s	Smile Precure	
+s	Sonic Boom	
+s	Star Trek: Prodigy	
+s	Star Wars: Aventuras dos Jovens Jedi	
+s	Superbook	
+f	Klaus (2019)	/guyZW9AQdTMp2F4esttjyIMMK1k.jpg
+f	Ratatouille (2007)	/41Co0TRUJNyvjr2vHBEcAKAEFpX.jpg
+s	Bonkers: De Astro a Tira	
+s	Breadwinners	
+s	Gundam Build Fighters	
+s	Jellystone!	
+s	O Despertar das Tartarugas Ninja	
+s	Os Guerreiros Wasabi	
+s	Papai	
+s	Sonic X	
+s	Uma Turma Genial	
+f	Como Treinar o Seu Dragão (2010)	/vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg
+f	Como Treinar o Seu Dragão (2025)	/vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg
+f	Dragão	/vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg
+f	Guerreiras do K-Pop (2025)	/gbdMa7woiuF7IiEB5Spwv5od4oo.jpg
+f	Meu Malvado Favorito (2010)	/rYZzutMXxvirK9gK01iLo3Blaj3.jpg
+f	Meu Malvado Favorito (2024)	/rYZzutMXxvirK9gK01iLo3Blaj3.jpg
+f	O Dragão	/vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg
+f	Toy Story 2 (1999)	/xVhEI1WCgNCCa5I86AqiwuZoog3.jpg
+f	Toy Story 3 (2010)	/rf67AeS9nP8DD7dZYbvhjEVoIBf.jpg
+s	A Rocha Encantada	
+s	Agora é Que São Elas	
+s	Big Time Rush	
+s	DC Super Hero Girls	
+s	Digimon Xros Wars	
+s	Dragon Ball Z Kai	
+s	E Agora	
+s	Gretel e o Hamster	
+s	Kamp Koral: Bob Esponja, Primeiros Anos!	
+s	Kenan e Kel	
+s	Molly McGee e o Fantasma	
+s	No 1 Sentai Gozyuger	
+s	Os Backyardigans	
+s	Os Casagrandes	
+s	Os Feiticeiros Além de Waverly Place	
+s	Primeiros Anos	
+s	Programa de Talentos	
+s	Scooby-Doo, Cadê Você	
+s	Stan,o Cão Blogueiro	
+s	Umamusume: Pretty Derby	
+f	A Era do Gelo (2002)	/dlqC2gJs02gc23XvyOjoz52ToRI.jpg
+f	A Fantastica Fábrica de Chocolate (2005)	/vSl1u0z4TCKL4VPVyr6KDtZibYT.jpg
+f	A Fantástica Fábrica de Chocolate (1971)	/vSl1u0z4TCKL4VPVyr6KDtZibYT.jpg
+f	Chocolate	/vSl1u0z4TCKL4VPVyr6KDtZibYT.jpg
+f	E.T. O Extraterrestre	/8j5igb0iuV9TYudw9SuMV5GT9K9.jpg
+f	Enrolados (2010)	/wZzVkdnc0kw20lSJc13ZmgTPah3.jpg
+f	Kung Fu Panda (2008)	/1YMs3zCt5kICK28RvVgDL1UUtkA.jpg
+f	Meu Amigo	/23KKTxDg6rxZVc66bloQQdPSr29.jpg
+f	Meu Amigo Totoro (1988)	/23KKTxDg6rxZVc66bloQQdPSr29.jpg
+f	Os Incríveis (2004)	/z8k5EhZZTLsCRF8NWjSe6snWNZg.jpg
+f	Soul (2020)	/1G7QNn1sUShae0Rf9k9D99wVFg5.jpg
+f	Um Filme Minecraft (2025)	/a227F8PnXDABR1JJTuasmJmxEhf.jpg
+s	A Infância de Romeu e Julieta	
+s	Eu Sou o Máximo	
+s	Meu Amigo da Escola é um Macaco	
+s	Minhas Aventuras com o Superman	
+s	Pingu	
+s	Star Wars: A Resistência	
+s	Teatro dos Contos de Fada	
+s	X-Men: Evolution	
+f	Carros 3 (2017)	/oEmdfjqQnAWe1t23WiiW0icFhGv.jpg
+f	Moana (2026)	/92clN62AIYMOAKaSlkJyZmGQM4R.jpg
+f	Sonic The Hedgehog	/eOC0FSGqyzcnnx7XFgLazI9nACT.jpg
+f	Sonic: O Filme (2020)	/eOC0FSGqyzcnnx7XFgLazI9nACT.jpg
+s	As Enroladas Aventuras da Rapunzel	
+s	Me Encontra em Paris	
+s	O Que Há de Novo, Scooby-Doo	
+s	Samurai Warriors	
+s	T.O.T.S. – Serviço de Entrega de Filhotes	
+f	A Bela e a Fera (1991)	/is4c02QuP70BCVLp27SSlDeByoe.jpg
+f	A Bela e a Fera (2010)	/is4c02QuP70BCVLp27SSlDeByoe.jpg
+f	A Ilha	/af0DhFJCsHZuq7AHueOpTdtgHeJ.jpg
+f	A Ilha Esquecida (2026)	/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg
+f	Bela	/is4c02QuP70BCVLp27SSlDeByoe.jpg
+f	Cinderela (2015)	/x8MnNc8zaKMPo5W4TuWN0xVIbNy.jpg
+f	Como Treinar o seu Dragão 2 (2014)	/bj6DeGQeaJa3ert4bjCBqLSZdHz.jpg
+f	Madagascar (2005)	/9OFYnKQBdSfoSunwkImoTtYo9S9.jpg
+f	Meu Malvado Favorito 4 (2024)	/s8BefU3RIJrfipTpsDtOiatlp8j.jpg
+f	Wonka (2023)	/uQWEomz2wLoijrvoFaJt2gUMXRu.jpg
+s	A Árvore Familiar dos Croods	
+s	Anne Shirley	
+s	As Aventuras de Tintim	
+s	Delicious Party Pretty Cure	
+s	High School Musical: A Série: O Musical	
+s	Hulk e os Agentes de S.M.A.S.H	
+s	Hulk e os Agentes de SMASH	
+s	Maguila, o Gorila	
+s	Minnie Toons	
+s	Monstros no Trabalho	
+s	Ok KO Vamos Ser Herois	
+s	Ok, K.O.! Vamos Ser Heróis	
+s	Par de Reis	
+s	Pinky e o Cérebro	
+s	Poliana Moça	
+s	Sonic Prime	
+s	Tintin	
+s	Ultraman	
+s	Wakfu	
+s	Yin Yang Yo!	
+s	o Gorila	
+f	A Bela e a Fera (2009)	/8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg
+f	A Bela e a Fera (2017)	/8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg
+f	A Fera	/8JkXzfzwpZNZV72vSbG5c3Vn6Tt.jpg
+f	Fantasmas (2010)	/1qhU3VJo10sISkHIyANLsHioq0Y.jpg
+f	Moana 2 (2024)	/dnqgkKoIGf6hErzRm6VtaK1OJrD.jpg
+f	Os Fantasmas de Scrooge (2009)	/1qhU3VJo10sISkHIyANLsHioq0Y.jpg
+f	Os Pinguins de Madagascar (2014)	/w9jno0ySammISRGvc0RZREjYUvg.jpg
+f	Shrek 2 (2004)	/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg
+f	Sonic 2: O Filme (2022)	/f4SvCKIUrC2cDR7Xo4k1kaGAqQ2.jpg
+f	Uma Noite no Museu (2006)	/Pca1hVNgPAUcp6zVHldlboh80R.jpg
+s	A Casa Mágica da Gabby	
+s	A Pior das Bruxas	
+s	Alegrifes e Rabujos	
+s	As Aventuras de Tom e Jerry	
+s	Ashita No Nadja	
+s	Digimon Tamers	
+s	Força Danger	
+s	Freakazoid: Alto Forte e Maluco	
+s	Lanterna Verde: A Série Animada	
+s	Mutante Rex	
+s	O Chefinho: De Volta aos Negócios	
+s	O Segredo Além do Jardim	
+s	Shurato	
+s	Tamako Market	
+s	Trem Infinito	
+s	Wedding Peach	
+f	Carros 2 (2011)	/fIKaabvE40T39nOIngcZPcPJeYe.jpg
+f	Flow (2024)	/o16J2ezv2rITe0ubuQOBen1L2Hk.jpg
+f	Gato de Botas 2: O Último Pedido (2023)	/atJxZfCaQ7kXRFSfbm8cqAKkns7.jpg
+f	Mulan (1998)	/bmM6nAva9zzNn4PAzJpQsEJxD9G.jpg
+f	O Conto de Natal dos Muppets	/19cvLHClTd0lbxjt7NKPoR9N6v3.jpg
+f	O Menino e a Garça (2023)	/dYwihSnQmCVuIQbuG9n18BK5Iqd.jpg
+f	O Mágico de Oz (1939)	/skT3EcFUSWSCpe7XUKTQR8ZTp57.jpg
+f	O Rei Leão (2019)	/wrHr8eEJYDAA7WYybyH162s4oZ4.jpg
+f	O Serviço de Entregas da Kiki (1989)	/eM4mDoXpOTwqMldmCy76cftok9m.jpg
+f	Toy Story 4 (2019)	/csiyO6q8rR74pfgJDjwINzhoick.jpg
+f	Um Herói de Brinquedo (1996)	/qaH5cSngqtY70pxhsPC838ucVUU.jpg
+s	A Corrida Maluca	
+s	A Pequena Sereia	
+s	A Place Further Than the Universe	
+s	Akebi's Sailor Uniform	
+s	Alice na Doceria das Maravilhas	
+s	Araguaia	
+s	Barakamon	
+s	Boruto: Naruto Next Generations	
+s	Cachorro. Vai!	
+s	Carmen Sandiego	
+s	Dinossauro Rei	
+s	Dom Pixote	
+s	Homem de Ferro e seus Amigos Incríveis	
+s	Kirakira Precure A La Mode	
+s	Minha Babá é Uma Vampira	
+s	O Curioso Mundo de James	
+s	Rusty Rivets	
+s	Sam e Cat	
+s	Sandy & Junior	
+s	Sandy e Junior	
+s	Supergatinhos	
+s	Trolls: O ritmo continua!	
+s	mono	
+f	A Nova Onda do Imperador (2000)	/iN4nsXWzASSjYUIHUkwSJQ6b2UW.jpg
+f	Aladdin (1992)	/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg
+f	Aladdin (2019)	/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg
+f	Alice (2022)	/rtBRW9xkP94PRuyDa9zTZahuo27.jpg
+f	Alice (2024)	/rtBRW9xkP94PRuyDa9zTZahuo27.jpg
+f	Alice no País das Maravilhas	/rtBRW9xkP94PRuyDa9zTZahuo27.jpg
+f	Detona Ralph (2012)	/9OGpoSaGGwbWSFQVFaVGakLyaoK.jpg
+f	Esqueceram de Mim 3	/2KFSpBBHbVf4lHiwPL2c8bwbwLJ.jpg
+f	Frozen II (2019)	/yK9wazsgpZ9QfmITC96biaMzndV.jpg
+f	Meu Malvado Favorito 2 (2013)	/7mYMq6OQyum1wAiUI7i6w78YKEO.jpg
+f	Operação Presente (2011)	/8eOg1Yrb3ASxWqw1xj4zBP9s1rq.jpg
+f	Shrek Terceiro (2007)	/abw1mIJIjG9X3xSEffE9siLcOkN.jpg
+s	Bizaardvark	
+s	Black Kamen Rider	
+s	Club 57	
+s	Comando Estelar Flashman	
+s	Deltora Quest	
+s	Digimon Frontier	
+s	Eu Sou Groot	
+s	Invasor Zim	
+s	LazyTown	
+s	Mucha Lucha	
+s	O Mundo Maravilhosamente Estranho de Gumball	
+s	Reboot	
+s	Ruri Rocks	
+s	Santiago dos Mares	
+s	Sunny entre Estrelas	
+s	Wylde Pak	
+s	ZOMBIES: A Série Reanimada	
+f	A Era do Gelo 3 (2009)	/kaXQMlurbJ6n5u33TRePTXWxPHY.jpg
+f	A Novica Rebelde	/nF9wgSkAvjzJi6fF4oa8GcojTof.jpg
+f	A Pequena Sereia (1989)	/5SLa56lfNinhVgqpMIHvsOKG775.jpg
+f	A Princesa e o Sapo (2009)	/5JQbaVcFd9x5snwWT9gquNKmDC.jpg
+f	Branca de Neve e os Sete Anoes	/5l0dsoLXP2eifLQ0lFCYNC5Lcv0.jpg
+f	Encanto (2021)	/uWwgb89vSbNNtSPCpIKdbxqi5if.jpg
+f	Incredibles 2	/6et98yxnctR6uH16x3uJuIVKsPf.jpg
+f	Lilo & Stitch (2002)	/ottRXMCQ9jPB318syTcfIdtJWIE.jpg
+f	Monstros vs Alienígenas (2009)	/vs70zYYuEbBTAHxqz5AyUBxbYUR.jpg
+f	Music (2021)	/nF9wgSkAvjzJi6fF4oa8GcojTof.jpg
+f	Os Incríveis 2 (2018)	/6et98yxnctR6uH16x3uJuIVKsPf.jpg
+f	Patrulha Canina: Uma Aventura Dino (2026)	/zyQ0KOfyuTyBYHAQ7wl7XrrOBH2.jpg
+f	Red: Crescer é Uma Fera (2022)	/cow7tGV4dkfck35iC8P3QVyccLf.jpg
+f	Sing - Quem Canta Seus Males Espanta (2016)	/rkPf3AH4DPJC1T26T8CwAjBHHvc.jpg
+f	Sing Sing (2024)	/rkPf3AH4DPJC1T26T8CwAjBHHvc.jpg
+f	Um Cabra Bom de Bola (2026)	/x0SRTrltSJi1iQiIAUpyvkxnr41.jpg
+f	Uma Aventura Lego (2014)	/yFAP5ePJuKaiFNm0h3hi3P3p19E.jpg
+f	Uma Noite no Museu 3: O Segredo da Tumba (2014)	/cfrWSuTUhu6nEhzU4ysnlaLm0fQ.jpg
+f	VIDA (2008)	/vvlbdBCuLt7nkQG7anNE6xHNbAO.jpg
+f	Valente (2012)	/gYbCpjAsyJ0uO0rKcvJ295INZZp.jpg
+f	Vida de Inseto (1998)	/vvlbdBCuLt7nkQG7anNE6xHNbAO.jpg
+s	2 Cachorros Bobos	
+s	4 Mulheres e 1 Marido	
+s	A Madrasta	
+s	A Misteriosa Sociedade Benedict	
+s	Big Nate	
+s	Caverna do Dragão	
+s	DORA	
+s	Digimon Data Squad	
+s	Digimon Savers	
+s	Itazura na Kiss	
+s	Jentry Chau contra O Submundo	
+s	Meu Papai Ainda é Noel	
+s	Meu Papai é Noel	
+s	My Love	
+s	My Love Story!!	
+s	O Meu Pai é um Caçador de Recompensas!	
+s	O Mundo dos Centauros	
+s	Odo	
+s	Rainbow High	
+s	Super Onze: Ares no Tenbin	
+s	Swat Kats: O Esquadrão Radical	
+s	Tiny Toons Looniversidade	
+s	Uma Pitada de Magia	
+s	Uma Vizinha de Outro Mundo	
+s	Usagi Drop	
+f	Alvin e os Esquilos (2007)	/o2WoeYJv9ISS9bw0kKD2cvmg9xN.jpg
+f	Crônicas de Natal (2018)	/5I4CIFCK1sqORlmM2xvkYmcucYN.jpg
+f	Elementos (2023)	/tsfaRkZfUl5Ve9GMV8oY0UuLH52.jpg
+f	Hércules (1997)	/gjWApgKrmg6s10GxIcni64dDzOE.jpg
+f	Hércules (2014)	/gjWApgKrmg6s10GxIcni64dDzOE.jpg
+f	Kung Fu Panda 4 (2024)	/aNK6MA5EApIo0UJE7ZWSYcZBJKy.jpg
+f	Lilo & Stitch (2025)	/bLQN6DUNYN4NVzSY3Q53JwBRlgV.jpg
+f	Lilo e Stitch (2002)	/bLQN6DUNYN4NVzSY3Q53JwBRlgV.jpg
+f	Megamente (2010)	/juB6OgnyYQa9lCPhaiTBlciibK6.jpg
+f	Milagre na Rua 34 (1994)	/jXijZbmVxln5xwlzsaKzaZmVNId.jpg
+f	O Fantástico Sr. Raposo (2009)	/1Ey4LYUzTqzizPNjcBi20pU9joC.jpg
+f	O Lorax: Em Busca da Trúfula Perdida (2012)	/3rfClKuMmhFawkdCJXMEV3OGOJ3.jpg
+f	Patrulha Canina: Um Filme Superpoderoso (2023)	/9DLaS8YmKbMJhVkI5iw4O8Bm04g.jpg
+f	Ponte para Terabítia (2007)	/oWGPG1i9mUEyeQ01KJMQBt6KrhC.jpg
+f	Rango (2011)	/nGNuSPMpyRtYroj1yM0Bhk6K3fR.jpg
+f	Sing 2 (2021)	/3GR2a4IGp83ekkKQLB08IcUmc2S.jpg
+f	Tá Chovendo Hambúrguer (2009)	/czEUatnzoLXjCDZjTKHyjcKBTFy.jpg
+s	A Casa do Mickey Mouse Mais	
+s	A Vida e Aventuras de Juniper Lee	
+s	As Épicas Aventuras do Capitão Cueca	
+s	Asobi Asobase - workshop of fun -	
+s	Beakman's World: O Mundo de Beakman	
+s	Big Shot: Treinador de Elite	
+s	Caixa de Jogos	
+s	Castelo Ra Tim Bum	
+s	Chaves Em Desenho Animado	
+s	Chibiverso	
+s	Corrida Maluca	
+s	Disney Junior Ariel	
+s	Erementar Gerad	
+s	Food for the Soul	
+s	Go Diego Go	
+s	JONAS	
+s	Mega Med	
+s	Meu Pedacinho de Chão	
+s	Molang	
+s	Moranguinho na Cidade Grande	
+s	O Mundo de Beakman	
+s	O Programa do Cheiroso e Sujinho	
+s	Os Desafios de Hailey	
+s	Os Super Patos	
+s	Primavera Azul	
+s	Segredos em Sulphur Springs	
+s	Squid Girl	
+s	Team Umizoomi	
+s	Teletubbies	
+s	Um Cãozinho Genial	
+s	Watashi no Ashinaga Ojisan	
+f	A Era do Gelo 2 (2006)	/5BSEXwvi0xDC2CbMkZQ0LngaVOh.jpg
+f	Alice no Pais das Maravilhas (1951)	/lgnBkVe1PNLgFRgaeBeB2Vgb63M.jpg
+f	Alice no País das Maravilhas (2010)	/lgnBkVe1PNLgFRgaeBeB2Vgb63M.jpg
+f	Bob Esponja O Filme (2004)	/ea6uWDaT8o480EUtg42aw6fFNMx.jpg
+f	Carros (2006)	/A7nssMRIPauZhEVf2dzwsf4EALO.jpg
+f	Cinderela (1950)	/Acj5mmoZQ5lKLNpU2y0XQCt5rNb.jpg
+f	Cinderella	/Acj5mmoZQ5lKLNpU2y0XQCt5rNb.jpg
+f	Como Treinar o Seu Dragão 3 (2019)	/5uqxMHM7YLKk6yni4bOE0D6DVz8.jpg
+f	Gato	/doGqNxkbvJ5igyWWDRA0B0bmZnw.jpg
+f	Guardiões (2021)	/hLiI13YstciHqiuHCkD786wpIYn.jpg
+f	Hook: A Volta do Capitão Gancho (1991)	/3xvJUSXz9wo97kvgABUDgBCsUNp.jpg
+f	Hotel Transilvânia (2012)	/i9kAWShk7qrqril2dLboP0hi8I2.jpg
+f	How to Train Your Dragon The Hidden World Legendado	/5uqxMHM7YLKk6yni4bOE0D6DVz8.jpg
+f	Kung Fu Panda 3 (2016)	/ztaU1LyB4IpBSvdZ0p1RntQkfhQ.jpg
+f	Lego Batman: O Filme	/jUZAAKHfHwZj8bEvghaY9MrGCRG.jpg
+f	Luca (2021)	/m6Ockf2oYhxXoBIBaRLDwCOE410.jpg
+f	Madagascar 2 (2008)	/xBOKF6ks8aFtvanyKPRfeZWErm.jpg
+f	Malévola (2014)	/ga1I9MwWnqXpbVBwE5NO1xTrpZS.jpg
+f	Minions 2: A Origem de Gru (2022)	/iTP3mMw0AoqmScYzDoMmYeKxYe.jpg
+f	Minions A Origem de Gru	/iTP3mMw0AoqmScYzDoMmYeKxYe.jpg
+f	Mufasa: O Rei Leão (2024)	/iMVuv6Gz5fj7vZ51IjRF3AiW87y.jpg
+f	O Gato	/doGqNxkbvJ5igyWWDRA0B0bmZnw.jpg
+f	O Rei Leao 2	/iMVuv6Gz5fj7vZ51IjRF3AiW87y.jpg
+f	Operação Cupido	/3VUKjD23w6nnmTTjCc2AqBefQzt.jpg
+f	Pets: A Vida Secreta dos Bichos 2 (2019)	/lLfEOjuzNK7c8c0PpQL3UDZRde0.jpg
+f	Tarzan (1999)	/ce4mU4yyubjP1uXcz48fMndCZni.jpg
+f	The Lego Batman Movie	/jUZAAKHfHwZj8bEvghaY9MrGCRG.jpg
+f	The Trap	/3VUKjD23w6nnmTTjCc2AqBefQzt.jpg
+f	Transformers (2007)	/9yPuNAZQd5m5iKpQV2MDAfcwW9N.jpg
+f	Transformers: O Início (2024)	/9yPuNAZQd5m5iKpQV2MDAfcwW9N.jpg
+f	Trolls 2 (2020)	/4aOyZTiybSidipdjtv7xpeO4TZp.jpg
+f	Trolls World Tour (2020)	/4aOyZTiybSidipdjtv7xpeO4TZp.jpg
+s	Andy e Seu Esquilo	
+s	Bokura ga Ita	
+s	Esquilo Sem Grilo	
+s	Eu Sou Franky	
+s	Futebol de Rua	
+s	Hakumei to Mikochi	
+s	Hora de Aventura: Missões Secundárias	
+s	Isshuukan Friends.	
+s	Mahou no Shimai Lulutto Lilly	
+s	O Chefinho: De Volta ao Berço	
+s	O Mundo Maravilhoso de Mickey Mouse	
+s	Os Novos Filmes do Scooby-Doo	
+s	Simon	
+s	Space Ghost	
+s	Star Wars: Ewoks	
+s	TRON: A Resistência	
+s	Take Dois com Phineas e Ferb	
+s	WondLa - A Trilogia	
+s	ZatsuTabi -That's Journey-	
+f	A Era do Gelo 4 (2012)	/dWiHLqARtyAAOy0nLvXIxRYkfNA.jpg
+f	A Era do Gelo: O Big Bang (2016)	/e7R8ULZLdiKO2uYtXqifwf2pJfy.jpg
+f	A Família Addams (2019)	/mDCIHb6BJ27PhdAz36JWc4chKlb.jpg
+f	Angry Birds	/awL1XD7ukn3Lg3GDJDyP3MZwyz8.jpg
+f	Angry Birds: O Filme (2016)	/awL1XD7ukn3Lg3GDJDyP3MZwyz8.jpg
+f	Ao Seu Lado	/x1wvmDOD6OBBNhoTAFNfZ5eRofa.jpg
+f	Bee Movie A História de uma Abelha (2007)	/puW6ynGLcCowqiYvhPhdbNH8Zzj.jpg
+f	Dois Irmãos: Uma Jornada Fantástica (2020)	/jsi2UM64Mhr6NmY1LKeeCuZOaCo.jpg
+f	Elio (2025)	/2H8k54MWPQtsxWkQhR2HVfT34ty.jpg
+f	Extraordinário (2017)	/nOrbHUrzrRKmnkET8xL6tzckX5I.jpg
+f	Gato de Botas (2011)	/kc7TJHzlLOsN0M6srM67BXdGmhn.jpg
+f	Horton e o Mundo dos Quem!	/tsPgNqb9QHb6e2pn6YnWef2ooeU.jpg
+f	Hotel Transilvania 3	/3ji1aJB052iPLnnzL082It683Nr.jpg
+f	Hotel Transilvânia 3: Férias Monstruosas (2018)	/3ji1aJB052iPLnnzL082It683Nr.jpg
+f	Karatê Kid (2010)	/uC57SSZAkkLBCuWVsEfbqYkRda5.jpg
+f	Kung Fu Panda 2 (2011)	/dSF0v3XPCzKb30zv3fLeuoJuTRv.jpg
+f	Malévola Dona do Mal (2019)	/llHTFUeUCWmkW5fR4J9kpa6Asep.jpg
+f	Matilda (1996)	/anKGylXCQ8NUv41TusuxIxbA06i.jpg
+f	O Espanta Tubarões (2004)	/1tPhFqGScPYbaLuczBnlFGjNUqj.jpg
+f	O Galinho Chicken Little	/fUCBkuNWpAIfH6yhuRzujy5Zjv0.jpg
+f	O Gigante	/qxPusltlonoWMUD5ClEZfdGW0pt.jpg
+f	O Gigante de Ferro	/qxPusltlonoWMUD5ClEZfdGW0pt.jpg
+f	O Pequeno Stuart Little (1999)	/oRaBrLCeOPv96RDuAoA0Tjf1bH1.jpg
+f	O Poderoso Chefinho 2: Negócios da Família (2021)	/olnWkuNwCDHPYTkLKktUnFLyHFg.jpg
+f	O Príncipe do Egito (1998)	/5jco6VjKwjAyN8HElg4F3dXGfT8.jpg
+f	Onward	/jsi2UM64Mhr6NmY1LKeeCuZOaCo.jpg
+f	Os Caras Malvados (2022)	/aiJxdTjQdupyeMxnsmXOqDuw7qq.jpg
+f	Os Croods 2: Uma Nova Era (2020)	/f7BIa9xIerwviSMsa9BEY28sC3Y.jpg
+f	Os Goonies	/6YGlQxEzEqQ5VYj64NvzbItXKPX.jpg
+f	Os Sem-Floresta (2006)	/cNPhs8Gkm1SJ4vuZDnytZnj1EsY.jpg
+f	Planeta do Tesouro (2002)	/4GJnKM1CLylmp8phkyiITiwu7L.jpg
+f	Ponyo - Uma Amizade que Veio do Mar (2008)	/cvpsmNWc8nyePJMbyMc9X5lLN6L.jpg
+f	Raya e o Último Dragão (2021)	/w3fnXZoHK9aFuvC9566SAtZuhAp.jpg
+f	Rio (2011)	/qs1W2Dbdx9awa4zMB7P4i7yRzJe.jpg
+f	Sempre ao Seu Lado (2009)	/x1wvmDOD6OBBNhoTAFNfZ5eRofa.jpg
+f	Shrek Para Sempre (2010)	/iFXVU0ni6YWgQNSPkoGO1Tk5L3g.jpg
+f	The Croods A New Age (2020)	/f7BIa9xIerwviSMsa9BEY28sC3Y.jpg
+f	Tomorrowland: Um Lugar Onde Nada É Impossível (2015)	/t3h8Z5mJUEufEdccm3QNEgfrhjf.jpg
+f	Universidade Monstros (2013)	/uHiklaxCoZcQqzsj5l1IgyieWgp.jpg
+f	WiFi Ralph: Quebrando a Internet (2018)	/uZCR7Vt3gTpj8hCNybFcNThFYTA.jpg
+f	Wish: O Poder dos Desejos (2023)	/temIXpcua7j5v4FipOxmzTfrB06.jpg
+s	Ana	
+s	Deer Squad	
+s	Diário das Fadas	
+s	Dragões: Equipe de Resgate ‑ Heróis do Céu	
+s	Escola do Rock	
+s	Gigantossauro	
+s	Magic Kaito 1412	
+s	Nosso Planeta	
+s	O Clube das Babás	
+s	O Fantasma Escritor	
+s	Pequenas Histórias com Bluey	
+s	Rua Dálmatas 101	
+s	Say \"I love you.\"	
+s	SilverHawks	
+s	Snoopy Vai Acampar	
+s	Sortilégio	
+s	The InBESTigators	
+s	ThunderCats Roar	
+s	Virando o Jogo dos Campeões	
+s	Yabba-Dabba Dinossauros	
+s	Zoe e Raven	
+f	101 Dalmatas (1996)	/aq0MURghFbEKgHYGWyurtuwGzdx.jpg
+f	A Bela Adormecida (1959)	/2MjuCYa6RkhNHmNDl4MqktxK8XH.jpg
+f	A Família Mitchell e a Revolta das Máquinas (2021)	/k1p10mLm1uM1jqR7RlzB0SalD00.jpg
+f	A Pequena Sereia (2023)	/yeo0MKX2cAE0Ge7qoeRCiMWvSjV.jpg
+f	Amigos Imaginários (2024)	/wIs9ktN8SztPNYVMm3grZzWetAO.jpg
+f	As Aventuras de Paddington (2014)	/5OkckWBfVPajkIye5PqommeLtDS.jpg
+f	As Tartarugas Ninja: Caos Mutante (2023)	/gwrFZLMPox82lsPT8MHpAYmFjw9.jpg
+f	Bolt - Supercão (2008)	/puAIiFICbqLehrE8X884ZbNxI8N.jpg
+f	Cada Um na Sua Casa (2015)	/kkBE1yz6a7aXuUv76ZGeFKIURml.jpg
+f	Encantada (2007)	/dv3I9Zhn6Y1CGDyyrNEX9KFFdXR.jpg
+f	Esqueceram de Mim 4	/7D1anhTEVsBjgAEihUEFHx5PbF7.jpg
+f	Gasparzinho, o Fantasminha Camarada (1995)	/dbmPaZqKa9VP2PB9khdlXd1EsXU.jpg
+f	Hotel Transilvânia 2 (2015)	/prBkRebn3rgLVboyxmEpjKaDJ1x.jpg
+f	Madagascar 3 (2012)	/bPRvFj9MGeLeqidaTniUf8yQ0PW.jpg
+f	Madagascar 3: Os Procurados (2012)	/bPRvFj9MGeLeqidaTniUf8yQ0PW.jpg
+f	Mary Poppins (1964)	/o4Wsby4ydIXhWmtmfvb451D5Np1.jpg
+f	Meu Papai é Noel 2 (2002)	/7MrehY2d7NnCUbweEHwy3Uuy9Mr.jpg
+f	Mogli: O Menino Lobo (1967)	/ikqAxUAEH4BloLjVgR8MWNX3qtU.jpg
+f	O Bom Dinossauro (2015)	/h85jXVapDFhsDvlsrmuMJkfvXSj.jpg
+f	O Diario Da Princesa 1	/7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg
+f	O Diário da Princesa (2001)	/7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg
+f	O Mundo dos Pequeninos	/yovlgDFP53N7IW7O4irM6INBxmp.jpg
+f	Os Caras Malvados 2 (2025)	/dbpNAldCtWjotI4vEiphPrz8DJh.jpg
+f	Os Croods (2013)	/7k9w3RgKYoJ9MCwdBY0ZBxC323L.jpg
+f	Paddington	/5OkckWBfVPajkIye5PqommeLtDS.jpg
+f	Patrulha Canina: O Filme (2021)	/cl3JWmv9HbSx43TDsYyUkABKV3M.jpg
+f	Pinóquio (1940)	/rJTpz9LJFmDflvibkY2Y7IFOGua.jpg
+f	Por Água Abaixo (2006)	/w6ODQ3TOsBtI1gDRYfQ4nucA1Qj.jpg
+f	Spirit: O Corcel Indomável (2002)	/jycgp5AdZFKj2Qh2VACG9ilK93l.jpg
+f	Trolls (2016)	/qVbNDmPrbnfgINfEoAMx41N7IfH.jpg
+f	Um Natal Muito, Muito Louco (2004)	/8mXEPimqwnF2edMXPIRc5vdDnS.jpg
+f	Uma Noite no Museu 2 (2009)	/36QBO6MzM6FIGaT36GHA6E2TPMY.jpg
+f	o Fantasminha Camarada	/dbmPaZqKa9VP2PB9khdlXd1EsXU.jpg
+s	A CQ: Confusões Ao Quadrado	
+s	A Rocha Encantada: De Volta à Caverna	
+s	Aishiteruze Baby	
+s	Beethoven	
+s	DOM	
+s	Estrela fascinante Patrine	
+s	Farejando Novos Mundos	
+s	FriendZSpace	
+s	Gato Falsificado	
+s	Hilda	
+s	Hot Wheels: Velocidade Máxima!	
+s	Irmão do Jorel	
+s	Kally's Mashup	
+s	Kallys Mashup	
+s	Kirby Buckets	
+s	Knuckles	
+s	Momonstros	
+s	Niko e a Espada da Luz	
+s	O Bicho Vai Pegar: O Chamado da Natureza	
+s	O Clube das Coisas Mágicas	
+s	Ookami Shoujo to Kuro Ouji	
+s	Planeta Sheen	
+s	Porto Papel	
+s	The Morose Mononokean	
+s	Vilões de Valley View	
+s	Zootopia+	
+f	A Fuga das Galinhas (2000)	/hp5shw8xyuYId322rT9am3HrKCQ.jpg
+f	A Garota que Conquistou o Tempo	/lMPLkktsjYmSM1LdtBecxi5m3jD.jpg
+f	A Lenda de Hei	/vmlg5d0oF2Ehe19Cz83oEMKhM6e.jpg
+f	Alice Através do Espelho (2016)	/xHANJfW7hk2weM532IpUthgAQfo.jpg
+f	Alvin e os Esquilos 3 (2011)	/1yk43x6M0PAq7tVsksOIcWi9k3Y.jpg
+f	Angry Birds 2: O Filme (2019)	/pMqAjEyj234escPleCthcmh84ka.jpg
+f	Aristogatas (1970)	/feu311aXpDoSQC7tNZ6HpE7I1aw.jpg
+f	As Aristogatas	/feu311aXpDoSQC7tNZ6HpE7I1aw.jpg
+f	As Aventuras de Paddington 2	/RVoZ9zEGwmw7bEs6TWTcEQFdla.jpg
+f	As Aventuras de Peter Pan (1953)	/bcmbrRVVs0RxNczCFC57onjHmkJ.jpg
+f	As Aventuras de Tintim	/y657pYSYV2qdvra4v9e7LYVqXzK.jpg
+f	As Tartarugas Ninja Fora das Sombras (2016)	/1jqHFGTprvVvBpl2SdIsBH8QsWF.jpg
+f	Atlantis: O Reino Perdido (2001)	/w1vzOcucm5O2SrIQZDmhb0RCioh.jpg
+f	Bambi (1942)	/dpgRyhfvS2ieJbS50z7vDrHrTXb.jpg
+f	Bambi 1	/dpgRyhfvS2ieJbS50z7vDrHrTXb.jpg
+f	Bob Esponja: Em Busca da Calça Quadrada (2025)	/obDYToEfPFNMKW6x0eamCrjTMzK.jpg
+f	Crônicas de Natal: Parte Dois (2020)	/axIreLP9hr0ENvr5kR1sncxuYue.jpg
+f	Descendentes A Ascensão de Copas (2024)	/kaqlByxgkoUQAIxOO2BOIqv9nB5.jpg
+f	Dinossauro (2000)	/9aYipPdXLJO2d7Aoa9gnLXHlQfz.jpg
+f	Escola de Rock (2003)	/13Yfl9rgkipRAZriIpcm21sjySz.jpg
+f	Garfield - Fora de Casa (2024)	/rC5RqXtFoTkBhNWE1dczwi4dZrX.jpg
+f	Hotel Transilvania 4: Transformonstrao (2022)	/9PbtCo5IIkd26WPQfZUpPyn6fTz.jpg
+f	Hotel Transilvânia: Transformonstrão (2022)	/9PbtCo5IIkd26WPQfZUpPyn6fTz.jpg
+f	Karatê Kid: A Hora da Verdade (1984)	/b2VqAf0GSkPJ6AwzVC64VoXLxzs.jpg
+f	Kubo e as Cordas Mágicas (2016)	/ict1oX2qqv59k2NKnlAX4rXdGeg.jpg
+f	Meu Papai é Noel 3 A Fuga do Papai Noel (2006)	/3Z4Tqo0WVLYTE0lZ7UOJTVNdiyb.jpg
+f	O Conto da Princesa Kaguya	/cerV9QJhSdDlnUigrsKZQfOeTpA.jpg
+f	O Corcunda de Notre Dame (1996)	/9bhwBtct6jc3Nzqtx6j3xlZXAza.jpg
+f	O Melhor Espetáculo de Natal de Todos os Tempos (2024)	/4fnJJTyuMgBvRFgLfSMKz8qkO1z.jpg
+f	Paddington 2	/RVoZ9zEGwmw7bEs6TWTcEQFdla.jpg
+f	Paddington: Uma Aventura na Floresta (2024)	/CGbayx5xToznAJhHJ3TTEHd4Sb.jpg
+f	Patos! (2023)	/wXWnUhdnSuADRp9w7aAZNHx682v.jpg
+f	Peter Pan	/bcmbrRVVs0RxNczCFC57onjHmkJ.jpg
+f	Procurando Dory (2016)	/5MOyKnmtE2hd778bIybw9v8HkiP.jpg
+f	Rio 2 (2014)	/e0CKmNlKfWwc8LSgfyf4gYsTjjP.jpg
+f	Robôs (2005)	/3PkV4woflbyKEyNGHPjsKftJPvQ.jpg
+f	Smurfs (2025)	/cUCvHtgwa0qtOmFqVlG6sWFc9sJ.jpg
+f	Tá Chovendo Hambúrguer 2 (2013)	/jyIWUZCtt3pRxi727NxFjhcdzNd.jpg
+f	Tá Dando Onda (2007)	/edR3BjwAwUGHtOQMXJTWRfMYBvt.jpg
+f	Uma Aventura LEGO 2 (2019)	/naoItRpLWdEPe8CJUNy4r04HHSa.jpg
+f	Uma Babá Quase Perfeita (1993)	/zrZsqBnGl1zd7T8zxB3OiBOJWcj.jpg
+f	Uma Cilada para Roger Rabbit	/1sNM9NOJrdVhJUkWQkbcekoLiic.jpg
+s	Academia de Dança	
+s	Ame-iro Cocoa	
+s	As Aventuras de Gortimer Gibbon na Rua Normal	
+s	As Crônicas de Usagi: O Coelho Samurai	
+s	BIA	
+s	Barbie Dreamhouse Adventures: Go Team Roberts	
+s	Bee e o Gatiorrinho	
+s	Carros na Estrada	
+s	Chaotic	
+s	Chip e Potato	
+s	Disney Twisted Wonderland A Serie	
+s	Extreme Hearts	
+s	Geek Girl	
+s	Guardiões da Floresta	
+s	Heidi	
+s	Homem X Bebê	
+s	Hora de Aventura: Terras Distantes	
+s	Inari,Konkon,Koi Iroha.	
+s	Kenan	
+s	LEGO Masters	
+s	LEGO Star Wars All Stars	
+s	Maebashi Witches	
+s	Monstro do Amor	
+s	O Gato Félix	
+s	O Vazio	
+s	Os Pequenos Johnstons	
+s	Poder de Princesa	
+s	Projeto Zeta	
+s	Rã e Sapo	
+s	Se Der um Biscoito a um Rato	
+s	See You Tomorrow at the Food Court	
+s	Shounen Maid	
+s	Show do Elmo	
+s	Sora no Method	
+s	Sr. Crocodilo	
+s	Steven Universo: Futuro	
+s	The Yuzuki Family's Four Sons	
+s	Theodosia	
+s	Udon no Kuni no Kiniro Kemari	
+s	Ultraman Omega	
+s	Zeke e Luther	
+f	A Dama e o Vagabundo (1955)	/qKBA03V9LvfpvcNfUgAwdydRSA1.jpg
+f	A Família do Futuro (2007)	/uR9rV69x4saB2vh9yfgQ5PA5E0r.jpg
+f	A Fera do Mar (2022)	/4MIUmy5Qp32xznFo6gSR0m2mD1W.jpg
+f	A História sem Fim (1984)	/4rECno5B9vPPTE1BA1WBOGqNHDB.jpg
+f	A Invenção de Hugo Cabret	/df4KBKhswf9GODVQqBAsHVJP5HG.jpg
+f	A Maravilhosa Árvore Encantada (2026)	/a21jFmzFUVCw2anR8YIhwACOuJM.jpg
+f	A Nova Cinderela (2004)	/bf9pjFID3iPmKp31gVRiHN0nK1R.jpg
+f	Alvin e os Esquilos 2 (2009)	/9L9Cgl6VUlHrnjcJCBj0S338Kuo.jpg
+f	Anastasia (1997)	/bppGWGA8zq1sRvTdDJnUzVW9GcH.jpg
+f	As Aventuras do Capitao Cueca	/wKkfJQSijg4Ur35AGtgbBhcozCF.jpg
+f	As Aventuras do Capitão Cueca - O Filme (2017)	/wKkfJQSijg4Ur35AGtgbBhcozCF.jpg
+f	As Férias de Mr. Bean	/xzv9PbBGTQChXinU6bIPfz1cqPb.jpg
+f	As Memórias de Marnie	/q8dKK0OdBR91gEJWRdo9osvxvM6.jpg
+f	Bob Esponja - Um Heroi Fora dagua	/60kq0Ew6oNNQaMcXvHhTTne5WZC.jpg
+f	DC Liga dos Superpets (2022)	/k7WPHoOczduva8rI0UPnnrOTRXH.jpg
+f	Da Colina Kokuriko	/7cc5arxYOqHfFS9iMEPV2ucEP5p.jpg
+f	Desventuras em Série (2004)	/uwyMKPAG56T8SkiwMrmkkB6Gqmc.jpg
+f	Diário de um Banana (2010)	/tY58gmX8031nEX76v76acQyqi6U.jpg
+f	Dolittle (2020)	/tsa2NZ3QzR6zHg2e20yJfSOhUnS.jpg
+f	Dumbo (1941)	/nGvMq9dEQwYrIbZe2N9OvVMBVSL.jpg
+f	Emoji: O Filme (2017)	/g4LW0JOeHyOFRsN6PAyWrH4qbG.jpg
+f	Happy Feet - O Pinguim (2006)	/vd5OoU5rhfKblLoLwaCK5QU0yJS.jpg
+f	Irmão Urso (2003)	/pFRQgHiZwHTX7LmHEI0hwocuBC3.jpg
+f	LEGO NinjaGo O Filme	/49aJiVFvPGB4rD2s0hNhqdXUfT7.jpg
+f	Lupin III: O Castelo de Cagliostro	/ljUAzMUhEVf2qXKgCBm61WJmV0J.jpg
+f	Mary e a Flor da Feiticeira (2017)	/rRVcNahAM4edrPhgldrz5Ac5td6.jpg
+f	Memórias de Ontem (1991)	/nnQe2jO91wjszUOebEGeJlZeoBP.jpg
+f	Meu Malvado Favorito 3 (2017)	/6z0KlRIrXfkgNz3IJOCAQxdVXAg.jpg
+f	Mogli - O Menino Lobo (1990)	/kNbTwTn0YLm03XrCMa2XUgcyKm8.jpg
+f	Mogli: O Menino Lobo (2016)	/kNbTwTn0YLm03XrCMa2XUgcyKm8.jpg
+f	O Bom Gigante Amigo (2016)	/tAbbJPbRnY8TRwFure08S7SWnM9.jpg
+f	O Quebra-Nozes e os Quatro Reinos (2018)	/qQziRQeYUIc9I3lVEcdwQJGy5dS.jpg
+f	O Rei Leao 2: O Reino de Simba (1998)	/kYrl3Sy7moKcSqvA7qXsucGeiXo.jpg
+f	O Rei Leão II: O Reino de Simba (1998)	/kYrl3Sy7moKcSqvA7qXsucGeiXo.jpg
+f	Olaf em Uma Nova Aventura Congelante de Frozen (2017)	/uOdHOiubRFcmOABsc7s5gTDqqie.jpg
+f	Os Batutinhas (1994)	/dj2ZDfh7oi2zY1V957tQ42G8aim.jpg
+f	Os Flintstones	/tmYUwoDwuIIHK3yVQlvVN0J3CKh.jpg
+f	Os Smurfs (2011)	/uu0UMXjkBQTUGX8g2Iwn6JzsTiM.jpg
+f	Oz, Mágico e Poderoso (2013)	/oh4J8VEdORbZkajRlJDQqHvM5tj.jpg
+f	Pocahontas (1995)	/q5MYFXVy8UQ1ds76fdJs6AJbMzv.jpg
+f	Pocahontas - O Encontro de Dois Mundos (1995)	/q5MYFXVy8UQ1ds76fdJs6AJbMzv.jpg
+f	Sexta-Feira Muito Louca (2003)	/cbKNSZX2jz4EfD8yfQBJDEZqrHL.jpg
+f	Space Jam: Um Novo Legado (2021)	/itN4fscYy1hIQy5lSdv44SddsoG.jpg
+f	Turbo (2013)	/inTKQni4YW8syrfgnXHwzmNeSo4.jpg
+f	Um Espião Animal (2019)	/aAOKVhTESY4tMqjDPn3KW4ugnFn.jpg
+f	Viagem ao Centro da Terra	/35AI4Bmo1JrEzgMOxOARRUT9Pn6.jpg
+f	Viagem ao Centro da Terra: O Filme (2008)	/35AI4Bmo1JrEzgMOxOARRUT9Pn6.jpg
+f	Wallace & Gromit A Batalha dos Vegetais	/o06EMgTpbObtQabzKCHwU1QS0Y6.jpg
+s	44 Gatos	
+s	A Escola do Alem	
+s	Angry Birds: A Ilha Misteriosa	
+s	As Aventuras de Blinky Bill	
+s	Bananya	
+s	Blinky Bill	
+s	Bozo Show	
+s	Bucky	
+s	Buddy Thunderstruck	
+s	Caçadores de Bugs	
+s	Clube do Terror	
+s	Cultural Exchange with a Game Centre Girl	
+s	Daniel, o Caçador de Magia	
+s	Guardiões da Mansão do Terror	
+s	Ichigo Mashimaro	
+s	Ilha das Formas	
+s	Jonny Quest	
+s	Lu & the Bally Bunch	
+s	Meio-heróis	
+s	Muppets e o Caos Elétrico	
+s	Oh Suddenly Egyptian God	
+s	Otome Yokai Zakuro	
+s	Perdidos em Oz	
+s	Peter Punk	
+s	Popeye e Filho	
+s	Power Players	
+s	RILAKKUMA	
+s	Rocketeer	
+s	Sanrio Boys	
+s	Tubacão	
+s	Zou	
+s	o Caçador de Magia	
+f	A Bela e a Fera: O Natal Encantado (1997)	/bkNjZN0gQtlsA0ZkAr3weIh9m7C.jpg
+f	A Era do Gelo: As Aventuras de Buck (2022)	/qeP3p3T6PWZXpoYLBbdeL6rfT5W.jpg
+f	A Espada Era a Lei (1963)	/skbkDIP7QW1QJzT8P778bmqxp2Y.jpg
+f	A Fuga das Galinhas: A Ameaça dos Nuggets (2023)	/8SACSOWpE1v15FcPIA4fK0mFKSE.jpg
+f	Aconteceu no Natal do Mickey (1999)	/bpumZmxDpepWRvghV49gB1MXAAk.jpg
+f	Alvin e os Esquilos: Na Estrada (2015)	/1XuMjOFkfSpMz0ID6SSG2ISawVP.jpg
+f	Aquele Natal (2024)	/xGmEaO6EeohksoWB9LNVi96yKfy.jpg
+f	Arthur e os Minimoys (2006)	/4h8zDLrDJhZISdYVWVNLPl9WuW5.jpg
+f	As Aventuras de Peabody e Sherman (2014)	/ndGl3yPRbHlem0PuDJuUvUuY9dQ.jpg
+f	As Aventuras de Tadeo e a Lâmpada Mágica (2026)	/sczKkd1Sw7kXU7ZvEUA3C3nFuhE.jpg
+f	As Crônicas de Spiderwick (2008)	/7YABWxerZXH705J34qaUbvJLXVz.jpg
+f	As Peripécias de um Ratinho Detetive	/TBn5DRkFl5VaogycjbQXYuJXqk.jpg
+f	As Tartarugas Ninja (1990)	/nwfK3An4hoXU3eojgZQ8Ef76KpS.jpg
+f	Avioes (2013)	/4KrnsveRY7O6YR2X0j1vGrEksIZ.jpg
+f	Bernardo e Bianca (1977)	/wQzrtMYlWgiirWSx9Sf19UUtkV0.jpg
+f	Cinderela 2: Os Sonhos Se Realizam (2002)	/vZRdNagaEzgZh7UXOm1I0rZ3v5K.jpg
+f	Dennis,O Pimentinha (1993)	/A9zJyQvF8yXC5HPTMB24hMeQFq1.jpg
+f	Descendentes (2015)	/i36xiPRiRgy8x261fk80CyVcaYF.jpg
+f	Descendentes: País das Maravilhas Malvado (2026)	/2IdGPF5ALnkPbDBqxuzjdTuCOFC.jpg
+f	Deu a Louca na Chapeuzinho (2005)	/9fgIhvFgpgzawR0IflGXIQmyn8s.jpg
+f	Din e o Dragão Genial (2021)	/adMEchtX54dTtRUybd6fnWSSyWk.jpg
+f	Dragon Ball Z: O Renascimento de Freeza (2015)	/oth0VBziwe25mDzkJ6XzwmUCCDC.jpg
+f	Dumbo (2019)	/4EoFz2i2h2OYtv51dAddVYeZXcj.jpg
+f	Esqueceram de Mim no Lar, Doce Lar (2021)	/exMwWR4b80r6V6MJKtTnmQ6SseO.jpg
+f	Eu Posso Ouvir o Oceano (1993)	/7xNEkYR9EkcBG1EjiOwyl0oXLU7.jpg
+f	Fantasia (1940)	/hKg8Zpm4fMOy7KmrBHdo4YCT5dS.jpg
+f	Fantasia (2000)	/hKg8Zpm4fMOy7KmrBHdo4YCT5dS.jpg
+f	Formiguinhaz	/edagYz47uS6qUNsaZtuRO4odILA.jpg
+f	Garfield: O Filme (2004)	/sFkRpWVC9PDop5IGvcHF1ZeGqIQ.jpg
+f	Guerras de Verão	/eF1OVmCjHqpx7zqNrJq0NiKWSXR.jpg
+f	Hop: Rebelde Sem Páscoa (2011)	/9C4lCayKoFB6hwVvgalz6rtcyOn.jpg
+f	James e o Pessego Gigante (1996)	/nojnXRyJzw7vRR8zXIDlkjCoIcX.jpg
+f	Juntos Novamente	/pUq0VtmlyAm9pFvoKWPBieEOcU8.jpg
+f	Leo	/gSOVog7ydsaF1YpgAqBqnKYFGY.jpg
+f	Lightyear (2022)	/quK8xFFhFsAlPTjxEL6CXytuYCr.jpg
+f	Mundo Estranho (2022)	/uAlwqJbFqMRWXUA45E1aw1Pacun.jpg
+f	Mundo Estranho (2023)	/uAlwqJbFqMRWXUA45E1aw1Pacun.jpg
+f	My Little Pony - O Filme (2017)	/kaZPzYhSwf7sUYeX2h1K4BcgCNa.jpg
+f	Nanny McPhee A Babá Encantada	/iQqAZR5yr1G7qSacpG5d6kz0rDV.jpg
+f	O Bicho Vai Pegar (2006)	/t6n81JDmbKnjjdagHmPx3gSGVNr.jpg
+f	O Bicho Vai Pegar 1	/t6n81JDmbKnjjdagHmPx3gSGVNr.jpg
+f	O Bicho Vai Pegar 2 (2008)	/itTdFkQd8WdGirR2ooNgWgJPqkS.jpg
+f	O Caminho para El Dorado (2000)	/oaj2kKqOyFEo4Mj2Y12rwbjgv8u.jpg
+f	O Diario Da Princesa 2	/5MoDnvPW64Sfw3QZ6ADnCYopnTv.jpg
+f	O Diário da Princesa 2: Casamento Real (2004)	/5MoDnvPW64Sfw3QZ6ADnCYopnTv.jpg
+f	O Homem-Cão (2025)	/iBZlbYSVOYjBJDwg4D3bcK0hE8F.jpg
+f	O Menino, a Toupeira, a Raposa e o Cavalo (2022)	/765XUik0cbyWHITgE22FhpA8elG.jpg
+f	O Pimentinha	/A9zJyQvF8yXC5HPTMB24hMeQFq1.jpg
+f	O Rei Leao 1	/vtX3wirmv2VkQi1u4C9cSdHTXQn.jpg
+f	O Rei Leao 3	/vtX3wirmv2VkQi1u4C9cSdHTXQn.jpg
+f	O Rei Leão 3: Hakuna Matata (2004)	/vtX3wirmv2VkQi1u4C9cSdHTXQn.jpg
+f	O Retorno de Mary Poppins (2018)	/8g1P4sxOitwFaf3UBeT8n4F5sBy.jpg
+f	O Touro Ferdinando (2017)	/23tuePH2zkuRXqzWp3yrmWyF5NQ.jpg
+f	Os Boxtrolls	/7lga3oUNYL0BNRaefWvYegUyX52.jpg
+f	Os Smurfs 2 (2013)	/52p2PtBAebB0HwvfY5YIowT7sFI.jpg
+f	Pateta: O Filme (1995)	/mxwh5kE32hARoAo7rABSD82AVYT.jpg
+f	Pequenos Grandes Heróis (2020)	/qz8V4opEXdcY7qeU5djTdrfmuhX.jpg
+f	Peter Pan (2003)	/awEvZFJf4ZZneqIaN9Nvw1zFcWQ.jpg
+f	Quatro Vidas de um Cachorro (2017)	/3W5jF8z5GkOHEslaIv89Ncp06J4.jpg
+f	Quem Vê Cara (2024)	/jsGvtmss0RvDhYeD66GP4lDRS6V.jpg
+f	Quem Vê Cara Não Vê Coração	/jsGvtmss0RvDhYeD66GP4lDRS6V.jpg
+f	Reino Escondido (2013)	/pwtlAQWMXLosi1gLBbdBqy5VT76.jpg
+f	Robin Hood (1973)	/xWxrRsgHxmdPKtZg6f5Mftvvjw9.jpg
+f	Sinbad - A Lenda dos Sete Mares (2003)	/xuIZnkO5q1gonbIlGb8w3uBsanM.jpg
+f	Snoopy & Charlie Brown: Peanuts, o Filme (2015)	/vE9raSE6rm55xaRGO371PLQTqLq.jpg
+f	Space Jam: O Jogo do Século (1996)	/zgenqfTIvoEs6jcmokKfbi1ZURS.jpg
+f	Speed Racer (2008)	/arJV6ypZidAn4qiJXrvow3KbBqZ.jpg
+f	The Last: Naruto O Filme (2014)	/sKn9V7hvkxJqFWBhNLHStbpHUIN.jpg
+f	Tico e Teco: Defensores da Lei (2022)	/bOYRRVe9jhlwU8hAZ53Kg0vhIH4.jpg
+f	Tinker Bell 1	/ulNCLIjwiH3QpO1HeQa89HpapRo.jpg
+f	Tinker Bell 3	/a4XtmRHjpcN8r4ZUn7g3kGEE3F4.jpg
+f	Tinker Bell: O Segredo das Fadas (2012)	/a4XtmRHjpcN8r4ZUn7g3kGEE3F4.jpg
+f	Tinker Bell: Uma Aventura no Mundo das Fadas (2008)	/ulNCLIjwiH3QpO1HeQa89HpapRo.jpg
+f	Tom & Jerry - O Filme (2021)	/9NvYyM8H6d5KAVGqpyFV9YPO5cU.jpg
+f	Trolls 3 - Juntos Novamente (2023)	/pUq0VtmlyAm9pFvoKWPBieEOcU8.jpg
+f	Uma Invenção de Natal	/2bryTroo6Z188ku0fpOWR94N3TT.jpg
+f	Wolfwalkers (2020)	/gCa0yDjBb6zHgy2dhbud9mfsTLK.jpg
+f	Zathura: Uma Aventura Espacial (2005)	/ufvBPlygnMSjjbv62ufRR6EKwdZ.jpg
+f	a raposa e o cavalo	/765XUik0cbyWHITgE22FhpA8elG.jpg
+s	A Vida de Dug	
+s	As Aventuras Escolhidas	
+s	As Aventuras de Kid Danger	
+s	As Meninas de Surfside	
+s	B Daman Crossfire	
+s	BanG Dream! It's MyGO!!!!!	
+s	Betrothed to My Sister's Ex	
+s	Clubinho Pikwik	
+s	Costume Quest	
+s	Criaturinhas	
+s	Danger & Eggs	
+s	Deepa e Anoop	
+s	Deixa Rolar	
+s	Doze Anos Para Sempre	
+s	Eu Love Arlo	
+s	Gigablaster	
+s	Go! Go! Cory Carson	
+s	Hot Wheels Battle Force 5	
+s	Julie and the Phantoms	
+s	Magias & Miados	
+s	Morphle e os Bichinhos Mágicos	
+s	Mundo da Lua	
+s	Muquiranas	
+s	My Melody & Kuromi	
+s	Ninin ga Shinobuden	
+s	O Ônibus Mágico Decola Novamente	
+s	Oh My Baby	
+s	Os Apuros de Penélope Charmosa	
+s	Os Herculóides	
+s	Puffin Rock	
+s	Rei Lobo	
+s	Ridley Jones	
+s	RÉ & MI	
+s	Sem Sentido	
+s	Sheriff Labrador	
+s	Stargate Infinity	
+s	The Helpful Fox Senko-san	
+s	Transformers Cyberverse	
+s	Uncle's Obsession with Cute Things	
+s	Unicorn: Warriors Eternal	
+s	Ursinhos Carinhosos: Libere a Magia	
+s	Yumekui Merry	
+f	101 Dálmatas 2 - A Aventura de Patch em Londres (2003)	/bsyBBR0B5N4qI6zlHfydukzlNi9.jpg
+f	A Bailarina (2016)	/xKPMlQ3v6KJD3u6ik3urzGesh5g.jpg
+f	A Caminho De Casa (2019)	/qWUTDVedmpG4RTFZ8oTy5IyG1jh.jpg
+f	A Casa Mágica da Gabby: O Filme (2025)	/uI06eThZ4ELei2VzTicHHQb21ld.jpg
+f	A Estrela de Belém (2017)	/fqfmEDJpTa8qjwtNxCX6NYQs9Pr.jpg
+f	A Missão de Sandy Bochechas (2024)	/f2uhFiADjUFDHXpeUlw1lxgywMN.jpg
+f	A Volta do Todo Poderoso (2007)	/yWI70Xl5PqmUuCsikSK54qY6uyO.jpg
+f	Abominable	/sY796LAG9W7UwuX1ianxGqRaNZ0.jpg
+f	Abominável (2019)	/sY796LAG9W7UwuX1ianxGqRaNZ0.jpg
+f	Aconteceu de Novo no Natal do Mickey	/59DqC4c4Ho35YSoP1wY6R1NY1eh.jpg
+f	Aladdin - O Retorno de Jafar (1994)	/f7cOd8UI3QJepdIU26Pi300fjs3.jpg
+f	As Aventuras de Sharkboy e Lavagirl (2005)	/6WUV2wPCFDX2LRQY5Iv6ElxdDe6.jpg
+f	Astro Boy (2009)	/6AK3uOHaIbl6EDaytHYe4FinZMu.jpg
+f	Avioes 2	/61OQPchvsTPr7pQPggGLbTgG7vY.jpg
+f	Aviões 2: Heróis do Fogo ao Resgate (2014)	/61OQPchvsTPr7pQPggGLbTgG7vY.jpg
+f	Babe, o Porquinho Atrapalhado (1995)	/1JCaSMPbvGBFZTenMy3F0XzDo1.jpg
+f	Batman A Máscara do Fantasma	/opeo3R9l1AgbiIgPqpp1rtPXBwb.jpg
+f	Ben 10: Corrida Contra o Tempo (2008)	/zTdYoROAO5T8IsUodUgrnceT3Y1.jpg
+f	Bob Esponja: O Incrível Resgate (2020)	/d88x4Jnyhr4xErOYeJCspcxI34h.jpg
+f	Christopher Robin: Um Reencontro Inesquecível (2018)	/zTlGXx2A1JwdaLvLQXmb0lYBdDt.jpg
+f	Clifford, o Gigante Cão Vermelho (2021)	/g51VeVAIM7q9ZqpZRlPEqqhLThR.jpg
+f	Compramos um Zoológico (2011)	/c2iq6EV5Q7PHJX3GSn0SbwOLMKT.jpg
+f	Desencantada (2022)	/8tuvxhScKT6qs8Js7ghLCLG5gxD.jpg
+f	Dora e a Cidade Perdida (2019)	/zn6uvrCTymyl9dYkoU2XDODC8IC.jpg
+f	Doze é Demais (2003)	/8TytUmOaJbI3O7pedgGErvdcVOV.jpg
+f	Dragon Ball Z A Batalha dos Deuses (2013)	/sF8ZL7ALPQWqvlg0FPE2fgdXOkR.jpg
+f	Em Busca do Vale Encantado (1988)	/AgdpO2FE5B1pqOa6e9PPaDeFl3U.jpg
+f	Eragon (2006)	/mNu6QLUnKqPIjRA3pgEb5dkJye6.jpg
+f	Festa no Ceu (2014)	/xeYYskD0dABW0drkgvWNIb4OqAy.jpg
+f	Forca G (2009)	/mebBWpOzmwEwdMfcQV8NjKXL5Ff.jpg
+f	Frankenweenie (2012)	/qO99WPv2uULFcIhtk68UCElSJ0k.jpg
+f	Herbie: Meu Fusca Turbinado (2005)	/z3dDSU387L19TNEJkYhYAMjU4Sr.jpg
+f	Karatê Kid 2: A Hora da Verdade Continua (1986)	/4Mx62yRDa1g2VrPgvrursLkOXFI.jpg
+f	Karatê Kid 3: O Desafio Final (1989)	/1RQdaRkkwqieJytCJv0Abl8SrtB.jpg
+f	Link Perdido (2019)	/b2hayCDCuzoG99LmWIMqB619iJu.jpg
+f	Marley & Eu (2008)	/pwRypr5XwMJFztJ5DfS8qK10V4t.jpg
+f	Mestres do Universo (1987)	/9B2bRNm4jtGj3h55M51LiH1BPs3.jpg
+f	Meu Amigo Robo (2023)	/zmgx7H51Tq9wgpW0DZxSGzXURZy.jpg
+f	Minions (2015)	/jUVLEzVFyLXiDc9sCiBvrlzGoQ2.jpg
+f	Miraculous: As Aventuras de Ladybug - O Filme (2023)	/gXRIIEYESr2WprmBIQW9J5sAZGv.jpg
+f	Mogli: O Menino Lobo 2 (2003)	/zstbgvIgwtwzynBnHBGORDloFbf.jpg
+f	Mr. Bean - O Filme (1997)	/2rdWcRYKXPN8T5Xf1GGocc53QSb.jpg
+f	Nanny McPhee 2 E as Licoes Magicas (2010)	/4vXaOv2VjSyMAQY4duNALobiYPj.jpg
+f	Ninguém Segura Este Bebê (1994)	/dOpzTdejvtegkHGk5Uf5ILspXVe.jpg
+f	Noelle (2019)	/18VK2h2TUQRTnWRMn9ecqFGXov0.jpg
+f	O Bicho Vai Pegar 3 (2010)	/cwPUGK0THXrgqaFf4QnG5pdmnJw.jpg
+f	O Calhambeque Mágico	/mMvD7uEKO1hwKTlZtDqiCK323sQ.jpg
+f	O Cão e a Raposa (1981)	/efIxA3aIzYaKamMUbIC4I8hJTAL.jpg
+f	O Diário de um Banana: As Regras do Rodrick (2022)	/1EeicO2JheHtL7kVe5OOro6tfIe.jpg
+f	O Filho do Máskara (2005)	/dYiQoSOtnKqdlpIqNGr3JS7xKBx.jpg
+f	O Pequeno Príncipe (2015)	/AeWqkAp2bAZEoj1GGd2jLc6R0LD.jpg
+f	O Rei dos Reis (2025)	/bkU5XUKhTZNWVsGAjgko9iDYCKa.jpg
+f	O Segredo dos Animais (2006)	/nG4eJPNA4M4odMPR9bso3RZUKOL.jpg
+f	Olhos de Gato (2020)	/xoMN4exFcNZNCpTLCzv3IP6xULV.jpg
+f	Os Pinguins do Papai (2011)	/m5CQex1Y1OAidPIhd3HJAxA5PPY.jpg
+f	Os Smurfs e a Vila Perdida (2017)	/7DtiMnR55uSRIUAaIpnEMwYdGFD.jpg
+f	ParaNorman (2012)	/7D00TwSTRxxkfkDIkJxgv8sdBmY.jpg
+f	Pedro Coelho (2018)	/f9Yp41eDDrx4HxFKW8vt9xKPobB.jpg
+f	Pedro Coelho 2: O Fugitivo (2021)	/pxdSJCpqMOp3gakScrzHgGDEvVr.jpg
+f	Pequenos Espioes (2001)	/h7GC3f0YBKw6DrLXxdFNMZ1BhwR.jpg
+f	Peter Pan (2015)	/dlV2y53liGAFhjDDh4EydvIoLvp.jpg
+f	Peter Pan 2 - De Volta à Terra do Nunca (2002)	/4kUlxkWZ2GaMBNf85yEkIxIJ9Qg.jpg
+f	Pinóquio (2022)	/2nvHcplURnWLL2RX6SQlwM63wu3.jpg
+f	Planeta 51 (2009)	/cQqvFrUBOitSvw0kXehYq3vOY1G.jpg
+f	Pokémon o Filme: Eu Escolho Você! (2017)	/Aip9h0zIzKHTdSxoZHdOWweQTrI.jpg
+f	Pooh e o Efalante (2005)	/qHSFzewdx2pdX0B9oJWIRgXtG0T.jpg
+f	Querida Encolhi as Crianças (1989)	/mU8FZkP0xMmpuavLkdh4OLDsw8G.jpg
+f	Red Shoes And The Seven Dwarfs	/eqrSjDbIN4beOs7BwpZJNM3OpBr.jpg
+f	Ruby Marinho - Monstro Adolescente (2023)	/nNcxpjCtcawf8wQmTwnA0u1jukC.jpg
+f	Sapatinho Vermelho e os Sete Anões (2019)	/eqrSjDbIN4beOs7BwpZJNM3OpBr.jpg
+f	Scoob	/p7RjlzDLV4KksrWtyve1Rg40nLv.jpg
+f	Scooby! O Filme (2020)	/p7RjlzDLV4KksrWtyve1Rg40nLv.jpg
+f	Sky High: Super Escola de Heróis (2005)	/mUVPAWrszwEy1TNblitVkuYyb7I.jpg
+f	Super Nacho (2006)	/bzKGUvSAUzKcF7ZsUq3jG4avQZw.jpg
+f	The Prince	/5jco6VjKwjAyN8HElg4F3dXGfT8.jpg
+f	Tinker Bell 2	/1a1dN1Em2mfoVASRJuYC3cnOSKq.jpg
+f	Tinker Bell e o Monstro da Terra do Nunca (2014)	/rWC9LUDVrGNRZvzFEqrSt9mJcBA.jpg
+f	Tinker Bell e o Tesouro Perdido (2009)	/1a1dN1Em2mfoVASRJuYC3cnOSKq.jpg
+f	Trocados (2023)	/qvzfsE88SJAKql3IGl2Y2KdQpAV.jpg
+f	Um Conto de Natal (2022)	/2jR1JmDCOKbOIfTc3a9pQV36EpZ.jpg
+f	Um Faz de Conta que Acontece (2008)	/7FSdMPfs8GEFTcW0HVymB7jmBFN.jpg
+f	Um Menino Chamado Natal (2021)	/ik7x3QS4LVfZPMV4lAIFtoh7ASS.jpg
+f	Uma Dobra no Tempo	/wbevoY1JitEd1EmSAaZOsozCUND.jpg
+f	Uma Garota Encantada (2004)	/oyahakcrmCYpL4piDYUG3YMCH0n.jpg
+f	Uma Sexta-Feira Mais Louca Ainda (2025)	/zAeOSpIY5FfaF4RhuZgUWyWF0VH.jpg
+f	Wallace & Gromit - Avengança (2024)	/lD6b0UkdviQw9N3LpSDqAOQKu8i.jpg
+f	o Gigante Cão Vermelho	/g51VeVAIM7q9ZqpZRlPEqqhLThR.jpg
+s	Agora Muppets	
+s	As Trigêmeas	
+s	Classic Stars	
+s	Contos Futurísticos	
+s	Dot	
+s	Dragon Ball	
+s	Dragon Ball Classico	
+s	Eu e Mickey	
+s	Família em Concerto	
+s	Ferinha e a Fábrica de Tudo	
+s	Gêmeos	
+s	Heróis por Dentro	
+s	Hey A.J.!	
+s	Homem Chorao	
+s	IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas	
+s	Jinrui wa Suitai Shimashita	
+s	Kinokoinu Mushroom Pup	
+s	LEGO Pixar: BrickToons	
+s	Mangirl!	
+s	Mouse	
+s	NooBees	
+s	Nyanko Days	
+s	O Mundo de Karma	
+s	O Terráqueo	
+s	ONI: A Lenda do Deus do Trovão	
+s	Os Grandiosos Irmãos Robôs	
+s	Os Sete Monstrinhos	
+s	Peixonauta	
+s	Pestinha e Feroz	
+s	Petronix Defenders	
+s	Pinha e Pony	
+s	Project Mc	
+s	Super Fofos Aventura na Cidade	
+s	The A List	
+s	Three Leaves,Three Colors	
+s	Turma CoComelon	
+s	Tutubarão	
+s	Virei Vampira	
+s	Wolverine e os X-Men	
+s	Young Love	
+f	A Dama e o Vagabundo (2019)	/vnBl7huZPEPsxD2ZmqZqRBI3efr.jpg
+f	A Dama e o Vagabundo 2: As Aventuras de Banze (2001)	/r8kqvSoshJobn1zdZhJM0Gnj1kx.jpg
+f	A Familia Addams 2: Pe na Estrada (2021)	/kGSZSlmJqshcxh6Usgx9Um0utK0.jpg
+f	A Fuga do Planeta Terra (2013)	/bvAc19zBSi10JzMqjtN8f3LkTAs.jpg
+f	A Incrivel Jornada (1993)	/rc5kUxRYVKXb4ja98ffUp6ytnEW.jpg
+f	A Jornada de Vivo (2021)	/fWH2BOa9sqJUGXfMVvcikHg7Owo.jpg
+f	A Lenda dos Guardiões (2010)	/zWx7qwzT0WDRUaJafnotACJDX3e.jpg
+f	A Nova Onda do Kronk (2005)	/7g5Y8bLhThN91pqhJs7KVylwIXi.jpg
+f	A Ratinha Valente (1982)	/ydHOcvSIZNgp80r5fCrJf8jBevR.jpg
+f	A Revolução dos Bichos (2026)	/k8gLdDCymMWSHivaxoWy7eOzdjQ.jpg
+f	Aladdin e os 40 Ladrões (1996)	/qOXlD75Is9T11tdDxfzrsIFg10w.jpg
+f	Altamente Imperfeitos (2019)	/wb2sj1VrDYgcgtxCXHWsUXEhRYT.jpg
+f	Aquamarine (2006)	/ygaNIj6w1BWOeMFcgRBw9q168RG.jpg
+f	Arco (2025)	/agkPfqKgwA8M3OSkrkTGk9zzm72.jpg
+f	As Muitas Aventuras do Ursinho Pooh	/drmonezw1z24j1LD5haP56QRIbs.jpg
+f	As Tartarugas Ninja O Retorno	/vNSwMohSS0XMXXbcmw3RsBaE35q.jpg
+f	As Viagens de Gulliver (2010)	/v1kwJwgFnS8dE3AdMhuw1ZFdfqE.jpg
+f	Asterix nos Jogos Olímpicos	/6v8JYUOXK7xzhigOc0InkLIFVNt.jpg
+f	Atlantis 2 O Retorno de Milo (2003)	/541LAj7Usd5SdgCuDCh0OnnJcmi.jpg
+f	Balto	/vytLPTTIc82m9KAcuqk8svwqdoL.jpg
+f	Bons de Bico (2013)	/k4QhfbV2ptqos6pC9kcrFMg1pHV.jpg
+f	Cada um Tem a Gêmea que Merece (2011)	/cklXRmdNUmXSkM0gMAz30pkzGGx.jpg
+f	Cegonhas - A História que Não te Contaram (2016)	/el6x9YlHw4zc5rdYhVDqZkbgLdQ.jpg
+f	Como Cães e Gatos (2001)	/5UmSAUg8ZwdzGcBFhYHv45VhueM.jpg
+f	Como Treinar o Seu Dragão: Volta ao Lar (2019)	/xZbfgH0pXsv0I3LWYlEc8LSrNcd.jpg
+f	Coração de Tinta: O Livro Mágico (2008)	/4VxEXnbDUdxOGAqdf5NjpR7WIiP.jpg
+f	Davi: Nasce Um Rei (2025)	/4GK7WiXuIaLecQDJZkmL8xieTIa.jpg
+f	Descendentes 2 (2017)	/by4Cmcn9nYwhvAe0CLHSQF1XMto.jpg
+f	Descendentes 3 (2019)	/moyDQs4U4D4b0kG7vfqt8DKskkI.jpg
+f	Dia do Sim (2021)	/wiluKb3NgB6QmuN8hWLKIUxBxxU.jpg
+f	Diario de um Banana A Gota dAgua (2025)	/l2d5qlzHPwdbpjQZb0BAqms7Dqg.jpg
+f	Diário de um Banana 4 Caindo na Estrada	/dsVyfkAdTDZWNMiaY39nYwrheZQ.jpg
+f	Diário de um Banana: A Gota d'Água (2025)	/l2d5qlzHPwdbpjQZb0BAqms7Dqg.jpg
+f	Donald e Pateta Os Três Mosqueteiros	/euce4fzdZOLM0ytoQJv5ZJCorhy.jpg
+f	Dragon Ball Z O Ataque do Dragão (1995)	/3HKCZmoTK3gwYJAFBTvJETaaDFt.jpg
+f	Dragon Ball Z: Uma Nova Fusão (1995)	/fwTazcLR8ApguyLHGDWkSPKmnB0.jpg
+f	Dragon Ball: A Lenda de Shenlong (1986)	/9CxRXbiutg7vn2rNTPFN3wGVyRe.jpg
+f	DuckTales: O Filme - O Tesouro da Lâmpada Perdida (1990)	/wsLP8ULSWhauYHynFn3n8zU03Io.jpg
+f	Em Busca do Vale Encantado 2 (1994)	/o8oBw8UCxsYVjj0pul0j1GGNJbk.jpg
+f	Em Guerra com o Vovô (2020)	/ewvz24Ck6OwWoEGOzUkTksDA9TB.jpg
+f	Enfeitiçados (2024)	/wdo883ETxtJCsjKBNY1y0UNu4bz.jpg
+f	Enrolados para Sempre	/gm8i0RvcDCbqjHWZNzTxONlNxWo.jpg
+f	Epa! Cade o Noe? (2015)	/pw3FZEhg3mHKdLHJhT3Pdk4Ey3D.jpg
+f	Era uma Vez um Estúdio (2023)	/s9kAmpg4F95vJXx1BD3T7zC9oYT.jpg
+f	Espelho Espelho Meu (2012)	/9tD7I870GryZLl6vIUCSTzNm5EF.jpg
+f	Espelho Meu	/9tD7I870GryZLl6vIUCSTzNm5EF.jpg
+f	Flash Gordon	/eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg
+f	Flummels: Extintos! (2021)	/9AMJnitm4Kmw7ZrC7EnwXpYpwFK.jpg
+f	Free Willy (1993)	/9iBgd9gi9ztWiVcYSG6zl8wDFBN.jpg
+f	George, O Rei da Floresta (1997)	/k76jWkmnRY2hiT6ycuQitzHxmjf.jpg
+f	Hannah Montana O Filme	/efjanadOQRhCUacHviLGL2ODhSK.jpg
+f	Happy Feet 2 - O Pinguim (2011)	/kp8ADtdIyNDUqEQRBxtUgj5zefz.jpg
+f	Heidi (2015)	/mTpclHKeEYPsrlTSexSP5HHjT3k.jpg
+f	High School Musical (2006)	/1DGmWZjUJPeKGFRHGCA6VPFUBML.jpg
+f	High School Musical 2	/kqImEYXsDIlzPpu0KxyTXIx7smW.jpg
+f	Irmão Urso 2 (2006)	/r4kOIrwYMXInmFH8eaJ6kDoAkUW.jpg
+f	Jack e a Mecanica do Coracao (2014)	/6kYcmBkPpqunZw0Za0MRzZwlX7M.jpg
+f	Jumanji (1995)	/cHfIIcumOjNvXMqobR94jCg9sPI.jpg
+f	Karatê Kid 4: A Nova Aventura (1994)	/uYLW0WvEVEmmsFQMDEIkbrUkEox.jpg
+f	Lilo & Stitch 2: Stitch Deu Defeito (2005)	/7XH0o8IJp0YKubgEee2vuPrJ1wk.jpg
+f	Lições Para Toda Vida (2003)	/9grvX9u3DpXksoleM74yIhtYM3o.jpg
+f	Looney Tunes - O Filme: O Dia Que a Terra Explodiu (2024)	/tNaUrIxvAVlJNF49r5pCH8Gtu6F.jpg
+f	Looney Tunes: De Volta a Acao (2003)	/24p3ThN0TvLeSsZMFQZIorSIPU8.jpg
+f	Marte Precisa de Mães (2011)	/uCT6HwfN2xPvmrIT7OCxpKnNFtQ.jpg
+f	Matilda: O Musical (2022)	/x5GR75CM0FbATtHjnAaE7WwUXkX.jpg
+f	Meu Amigo, O Dragão	/gozblxrP4IhkEWXNjsRWpFmny04.jpg
+f	Mickey, Donald e Pateta – Os Três Mosqueteiros (2004)	/euce4fzdZOLM0ytoQJv5ZJCorhy.jpg
+f	Miraculous World: Londres, Corrida Contra o Tempo (2024)	/wcoHmWbTRNp0HSttto4faQL1MKG.jpg
+f	Mulan 2	/lWcoRhckk3F1v1HvaMvIyc9faZA.jpg
+f	Mulan 2: A Lenda Continua (2004)	/lWcoRhckk3F1v1HvaMvIyc9faZA.jpg
+f	Natal Em 8 Bits	/3xFPddNa8640HnD48i62ELZf6RH.jpg
+f	Nem Que a Vaca Tussa (2004)	/h6Sm61aFV7UVFMHWrzrSRRjVhiD.jpg
+f	Nos Seus Sonhos (2025)	/zHPgL2f9nZaYUkOXZNsV1Nq9Tt1.jpg
+f	O Bicho Vai Pegar 4 (2015)	/z2dwEPtt8xBP6DSehwuwOGskokL.jpg
+f	O Filme O Tesouro da Lâmpada Perdida	/wsLP8ULSWhauYHynFn3n8zU03Io.jpg
+f	O Lendário Cão Guerreiro (2022)	/zwS6boYHEUOgQUMVrAFAPk9J0zF.jpg
+f	O Menino Que Queria Ser Rei (2019)	/bu0BurnKgnobJoCEXUsHKxvlXd4.jpg
+f	O Misterio dos Escavadores (2003)	/kxdmkyKXS31wOjGAhJFYkj2KnBg.jpg
+f	O Peixe Pout-Pout (2026)	/k0QYAzCteuuw4whzHZhWyr4Vljh.jpg
+f	O Que Sera de Nozes 2 (2017)	/mYdF23DN5K9enPqF6VlihO0aMJY.jpg
+f	O Som do Coração (2007)	/r9QmZp0oOGS7ouyLoJIc3J91njP.jpg
+f	O Unicórnio	/MRHFtXTjxC74MGCzHACcuqvHiw.jpg
+f	O Vôo do Navegador	/b5JF37cP5Hj7AeNdBevDpjy1aOf.jpg
+f	O Zelador Animal (2011)	/k8XEkCbaBwjdHMhBgG3PLEmY0sv.jpg
+f	Oliver e Sua Turma (1988)	/AqjEHCoGou8QjY5Yh9JyQ57ut9Z.jpg
+f	Onde Vivem os Monstros (2009)	/iHsJoZcv9qrQwUP2zZ0Eur0zOb5.jpg
+f	One Piece Gold O Filme	/pHuiZmj4aaThV8akzsA5zMcTtox.jpg
+f	Operação Babá (2005)	/K1DaD3dlJTnpj8q6f64mb58DgN.jpg
+f	Orion e o Escuro (2024)	/ulUmkLFtT1Y0YGtmO6lBkMwLsBR.jpg
+f	Os Feiticeiros de Waverly Place: O Filme (2009)	/iLH4qYOgfpSrvZAnGAKuIS2feqN.jpg
+f	Os Jovens Titãs em Ação! Nos Cinemas (2018)	/y8sTpoYcjvFut9DtemQcppAQr9s.jpg
+f	Os Muppets (2011)	/A4nLttpOU7FK2KhjNdapRZ45jVt.jpg
+f	Pagemaster - O Mestre da Fantasia	/vmcMQXT4QN36AoYSqXKBnGouLPI.jpg
+f	Pateta 2: Radicalmente Pateta (2000)	/6R9fbKe3A3cyVdNO9G1HPtysFrH.jpg
+f	Pato Pato Ganso	/lDk0dvwjBi6bGBOqgOXc5W5T7Qk.jpg
+f	Percy Jackson e o Mar de Monstros (2013)	/izLw6mf5coAJZV6n9wDfbYWXXHW.jpg
+f	Peter Pan & Wendy (2023)	/AkWxiUsc32qJHLwt7vt5AvUFNlx.jpg
+f	Pets: A Vida Secreta dos Bichos (2016)	/xKpQ8fDDu1qCvBl5bF2vpsZPSUj.jpg
+f	Plankton: O Filme (2025)	/xODFawcWmxx2vn7rCw3KrdZmtmy.jpg
+f	Pokémon, o Filme: Segredos da Selva (2020)	/eqw2liU8vZivyShbVhOFRISYIkp.jpg
+f	Pokémon: Mewtwo Contra-Ataca! Evolução (2019)	/54TouWa5dWkxPtuzoqVEbgUWBVT.jpg
+f	Próxima Parada: Lar Doce Lar (2021)	/6kvuQ6wbGURDIA8RALxL5jjVDfA.jpg
+f	Pé Pequeno (2018)	/c0K6BijP7r3ee9SfBixZPxdfhZg.jpg
+f	Resgate Abaixo de Zero (2006)	/zosoSArQi0hxH3RJMe9u63XtVgs.jpg
+f	Shaun the Sheep The Flight Before Christmas	/abpuFVeGnhvYGxIxpiB1cU8xHtl.jpg
+f	Sonhos no Gelo	/m07qLRm1YHnd50NyiCtmtBhl8pN.jpg
+f	Steven Universo	/xSmtEs771Czn1cU3PwgYqDuwCgA.jpg
+f	Steven Universo - O Filme (2019)	/xSmtEs771Czn1cU3PwgYqDuwCgA.jpg
+f	Super Mario Bros.	/yt5bbMfKpg1nRr4k5edxs7tPK2m.jpg
+f	The War With Grandpa	/ewvz24Ck6OwWoEGOzUkTksDA9TB.jpg
+f	Tigrão – O Filme (2000)	/3nxLh8WuOt2GCRjrk11fKjz77bJ.jpg
+f	Tinker Bell 5	/e9OYTVqqQRWWeTur8MExfFvtIkq.jpg
+f	Tinker Bell e o Resgate da Fada (2010)	/yY69Kxm9QP9mHL9Awswxgqr3q1C.jpg
+f	Tinker Bell: Fadas e Piratas (2014)	/e9OYTVqqQRWWeTur8MExfFvtIkq.jpg
+f	Tom & Jerry: Uma Aventura no Museu (2025)	/eqQpR3H0bIMiLnjTt0YLVKfS1hI.jpg
+f	Toy Story - Esquecidos pelo Tempo (2014)	/rjI4AJIIiCvA2YfZCfngG5l7Z90.jpg
+f	Treinando o Papai (2007)	/ikQBghrihLICc1E9CjvNkek0MQw.jpg
+f	UglyDolls	/wb2sj1VrDYgcgtxCXHWsUXEhRYT.jpg
+f	Um Robô em Curto Circuito	/5IOdsnPPaDtE3paa04HlkMZGA7e.jpg
+f	Uma Quedinha de Natal (2022)	/p9wwj23RF3Nqjj0EzxsDx0s2aV7.jpg
+f	Violet Evergarden Gaiden Eternidade e a Boneca de Automemória	/u0dwtMz4WNwr6nAFwrrtbIPZwnC.jpg
+f	Vivo	/fWH2BOa9sqJUGXfMVvcikHg7Owo.jpg
+f	ZOMBIES 4: A Era dos Vampiros (2025)	/7hkr3teBIjkgIYXTk0V36CThSVL.jpg
+f	Zombies 4 (2025)	/7hkr3teBIjkgIYXTk0V36CThSVL.jpg
+f	Zoom: Academia de Super-Heróis (2006)	/72jIErd8SMsEmqfhFqTadusECvL.jpg
+f	o Filme Segredos da Selva	/eqw2liU8vZivyShbVhOFRISYIkp.jpg
+f	o Vagabundo	/vnBl7huZPEPsxD2ZmqZqRBI3efr.jpg
+s	A Escola de Susto do Gasparzinho	
+s	A Menina e o Porquinho	
+s	A Vida Segundo Ella	
+s	Armorsaurs	
+s	Arnold	
+s	As Aventuras de Bernie	
+s	As Lendas: Mestres dos Mitos	
+s	Brincando com o Ursinho Pooh	
+s	Dino Girl Gauko	
+s	Dragon Ball GT	
+s	Ghost Force	
+s	Goldie	
+s	Hanbun no Tsuki ga Noboru Sora	
+s	Homem Formiga Curtas	
+s	Irmãos Construtores e a Fábrica de Sonhos	
+s	Jack! – Um programa sobre gentileza	
+s	Josie e as Gatinhas no Espaço	
+s	Kitti Katz	
+s	LEGO Elves: Segredos de Elvendale	
+s	Lab Rats: Força Elite	
+s	Lucky Fred	
+s	Luluzinha	
+s	Mebius Dust	
+s	Meka Builders	
+s	Muppet Babies: Dia de Brincadeiras	
+s	Mya Go	
+s	Os 7 Ursos	
+s	Os Camundongos Aventureiros	
+s	Oswaldo	
+s	Patrulha Salvadora	
+s	Patrulheiros em Ação	
+s	Polos Opostos	
+s	Pucca	
+s	Quando Toca o Sino	
+s	Resgate em Malibu - A Série	
+s	Sabores da Fazenda com Molly	
+s	Senryuu Shoujo	
+s	Sou Luna: De Volta à Pista	
+s	Supa Strikas	
+s	Supercães	
+s	Tara Duncan	
+s	Thundarr, O bárbaro	
+s	Transformers: War for Cybertron: O Cerco	
+s	Vamos Rodar com Otis	
+s	Violetta Momentos Favoritos	
+s	WWW.WAGNARIA!!	
+s	Zé Coleta	
+f	100 Percent Wolf	/n1oFUoYmj4JuJl5T417VQnZNCgB.jpg
+f	100% Lobo (2020)	/n1oFUoYmj4JuJl5T417VQnZNCgB.jpg
+f	102 Dalmatas (2000)	/yOiw3ssvgWkc9Kp1v4onuIIuE0a.jpg
+f	A Abelha Maya: O Filme (2014)	/smg2Uf596BuwztwQmb8lt2wAzDk.jpg
+f	A Caminho da Lua (2020)	/3ufzsrhrIIdvkP1jz0t7ipppQil.jpg
+f	A Canção do Sul (1946)	/en2EQM7Iv5VMcCN3tWPV5mf7plh.jpg
+f	A Creche do Papai (2003)	/cronZR4Q3fSPT1jg97gaBUN7qDo.jpg
+f	A Elefanta do Mágico (2023)	/g7weieVLynnkcFqOWA5WAmjffNB.jpg
+f	A Estranha Vida de Timothy Green (2012)	/yDXXtI8ocUkQ8O95XLEdPE5qArp.jpg
+f	A Família Buscapé (1993)	/1yEKkVxRHhHBG1Wk6kxxhMN5nhX.jpg
+f	A Forja – O Poder da Transformação (2024)	/uMM2o08s3BFUic2nWIEdHgQsG8Z.jpg
+f	A Guerra do Hambúrguer (1997)	/lnEUl6BUdcApsJ6v0OW5geURLyN.jpg
+f	A Incrivel Jornada 2: Perdidos em São Francisco (1996)	/jLXVbePFwsDthEFRmmThUV4A9R0.jpg
+f	A Lenda de Oz	/u5lqfdWj4vR82lDn2BJdT8b2hyf.jpg
+f	A Liga de Monstros (2021)	/oFD3haaWBJe4tMxUAEtcGMioayC.jpg
+f	A Magia Começa na Rocha Encantada (2025)	/uw4AM4MBb1UgpGJeFBnshNf9LSv.jpg
+f	A Menina e o Dragão (2024)	/m6Hc2Ta5PiMaqMLeudG9dOIAAOp.jpg
+f	A Menina e o Leão (2018)	/mU6uKlTEi00KG3TdRNeuHONHiZi.jpg
+f	A Pequena Amélie	/fSGMCWbFXzfWHLnoaJBnm74viGo.jpg
+f	A Princesa e a Plebeia: Nova Aventura (2020)	/4PdBXLcLb75cHtdxd7EVo8fL60h.jpg
+f	Abril e o Mundo Extraordinário	/wRHhFDpRXL1tluLvmVYSApo935E.jpg
+f	American Underdog A História de Kurt Warner	/cscZSRVWzUNC36pPyOg22dGhYQe.jpg
+f	Apenas um Show: O Filme (2015)	/7VY8E8COGt8SMN0BMjhuq5pr6eK.jpg
+f	Artemis Fowl	/avb3THg1FTxBc79h2QECsuwjujY.jpg
+f	Artemis Fowl: O Mundo Secreto (2020)	/avb3THg1FTxBc79h2QECsuwjujY.jpg
+f	Arthur e a Guerra dos Dois Mundos	/fu7luWwrs8uKiOjTv9aCvJ9pYrB.jpg
+f	Arthur e a Vinganca de Maltazard (2009)	/qQ5I4Pwrtp4TBHdt7qIG0uguNRM.jpg
+f	As Aventuras De Shadybug e Claw Noir (2023)	/cfmSz4LezJSHpitaT21ZASNor5T.jpg
+f	As Aventuras de Robinson Crusoe (2016)	/hDd30gFdkZh3U3pf6m4yEFtX41U.jpg
+f	As Aventuras de Tadeo (2012)	/aDzLeKUiCqsZewE6HXndTxr5WgL.jpg
+f	As Aventuras de Tadeo 2	/awqEAcGkY274kboyv51e93KO1n7.jpg
+f	As Aventuras de Tadeo 2: E o Segredo do Rei Midas (2017)	/awqEAcGkY274kboyv51e93KO1n7.jpg
+f	As Feras da Música	/rZpwnXQpkFskq1SFNTn5vQ5JO9N.jpg
+f	As Grandes Aventuras de Pee-wee	/dwF82WRNRVwhLwA21aSAnMrUevc.jpg
+f	As Meninas Superpoderosas O Filme	/qUW6cgfzc7Sg2WG337HENcELiF0.jpg
+f	Aya To Majo	/3xgAhWu3v78zP6GIAbVHjcaBOR2.jpg
+f	Aya e a Bruxa (2021)	/3xgAhWu3v78zP6GIAbVHjcaBOR2.jpg
+f	Bambi 2 (2006)	/wpvRZcuWVT8LxQGzT5PJPWKiB5r.jpg
+f	Barbie Fairytopia (2005)	/a0VPQHpLNCWWmiXwjD7aJVRaH78.jpg
+f	Batman - Silêncio (2019)	/5fepR3N7FtTaZp5aiLrrYiQUH0A.jpg
+f	Batman vs. As Tartarugas Ninjas	/taY4vESo77uuVLf0qHtIIUgjXmN.jpg
+f	Beethoven: O Magnífico (1992)	/tKs4z6DLqu1F541leNhIXdE4wyH.jpg
+f	Ben 10 Contra o Universo: O Filme (2020)	/eWSPQSIZqc38SYRCvbIU0j5HFqj.jpg
+f	Ben 10: O Segredo do Omnitrix	/4zUfZVgrt4l6TgGbldfVXGCPwaQ.jpg
+f	Big Pai, Big Filho (2017)	/3XLGpjNkqjkHOD4AbMApJSJIbfT.jpg
+f	Bio-Broly	/vYENLK3LUDGyqz9t2G4wivDMR3W.jpg
+f	Boa Sorte, Charlie! É Natal! (2011)	/lAjKvEv1cu0LPlqMaKw4Rp4t6nW.jpg
+f	Brincando com Fogo (2019)	/208tLx5mT93a42ydPvNcI2wHKmN.jpg
+f	CJ7 - O Brinquedo Mágico	/dPPMfNgrSLmsQ5MQ9gCy53ZHrX5.jpg
+f	Caminhando com Dinossauros (2013)	/lPWg4tgJpyPAuViHQnQHaGBPH8h.jpg
+f	Camp Rock (2008)	/7IXMqZnwccogptThay3togKIFWw.jpg
+f	Caninos Brancos (1991)	/b2UKezk9tzGRc9lAjvDcapjFuKj.jpg
+f	Charlie: O Super Cão (2025)	/uvXHs10CYWRyerGSX2WuN2dzxse.jpg
+f	Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)	/e8hmNAAcRCUa1jJBLl5J10oBTBf.jpg
+f	Como é Bom se Divertir (1947)	/tGOVtD7F6WYb0n3dR4PLauS6wj.jpg
+f	Coração de Fogo (2022)	/bBYfhuIOld8UafUF5rDScxroLit.jpg
+f	Corgi: Top Dog (2019)	/bADPrYHUtPv6tTUaEiU03JuYEJc.jpg
+f	Desafio do Destino	/lNB0paBNvexdpSOOIQEt6ilEcm9.jpg
+f	Deu A Louca Na Cinderela	/iQHANwF0Gd1aY9bbbtspzFdMun9.jpg
+f	Deu a Louca na Chapeuzinho 2 (2011)	/7gDPL7IajxEr9rrXCESmyovsbDG.jpg
+f	Diário de um Banana 3: Dias de Cão (2012)	/86kXUydkWpE7TezCn1LCPwvE2VI.jpg
+f	Diário de um Banana no Natal: Casa dos Horrores (2023)	/3U187F1wGlmRYtZR2JqGoT2pvgj.jpg
+f	Doze é Demais 2 (2005)	/pWycE2t6Vu4X8QWbJLzq4Wx0aO6.jpg
+f	Dragon Ball Z Devolva me Gohan (1989)	/bgSKtVLW8RPSQc4ovtXLrpReCAT.jpg
+f	Dragon Ball Z O Combate Final - Bio Broly (1994)	/vYENLK3LUDGyqz9t2G4wivDMR3W.jpg
+f	Dragon Ball Z: Gohan e Trunks, os Guerreiros do Futuro	/yprvCrZcdWNvoGmhkEy93l5NRDW.jpg
+f	Dragões: O Presente do Fúria da Noite (2011)	/4t0fdGGLEg94AFGlBHATqSb8OGy.jpg
+f	Duas Vidas (2000)	/5N2lniI07omhti7Oxa3THrCrPhs.jpg
+f	Em Busca do Vale Encantado 4 (1996)	/pucOq39RqQitWcfLW6GQpLsMFmS.jpg
+f	EncrenCão (2019)	/aSzY7xjIWyLN5WJUle0v4MnL2Rn.jpg
+f	Ewoks A Batalha de Endor (1985)	/nmiu6FQsFZCtBZlzcnn5vbUG5CW.jpg
+f	Fada Madrinha (2020)	/3NGfIT0w5twxgkvSTA7lQpW2K14.jpg
+f	Ferngully - As Aventuras de Zack e Crysta na Floresta Tropical	/xkJxdeaibcrcsi1XHvT0IuOjdzB.jpg
+f	Fora de Mim (2024)	/3iPtA4K60algk14NnBHS20tTgvE.jpg
+f	Frangoelho e o Hamster das Trevas (2022)	/5aDBCUzbsWrFZ7h2t3iZcYCxX7O.jpg
+f	Frozen Febre Congelante	/gowwCKxLvqnkMzlImDW3ONJWMu1.jpg
+f	Garfield 2	/bXwKOr1LnYMetY7mROBQ3MFhb1a.jpg
+f	Harold	/8LV7FJmmuFXA6468yTBIUDsszBc.jpg
+f	Harold e o Lápis Mágico (2024)	/8LV7FJmmuFXA6468yTBIUDsszBc.jpg
+f	Heróis da Galáxia - Ratchet e Clank (2016)	/jzOjwElhT20l0bl2KzTqUMWCZ41.jpg
+f	High School Musical 3	/jljfQ8J1WJz0438hbOF6SIQiTFk.jpg
+f	High School Musical 3: Ano da Formatura (2008)	/jljfQ8J1WJz0438hbOF6SIQiTFk.jpg
+f	Inspetor Bugiganga	/hyx5A5jmHOyiBkovVbrgWl3D2iS.jpg
+f	Jasão e o Velo de Ouro	/AqDQD2NgJkXImKmhbrYwuDfznJn.jpg
+f	Jornada Para Belém (2023)	/n0XsEdHp25k4La6r7Hst6H0WBac.jpg
+f	Kung Fu Panda Especial de Natal	/fAAkf4cPAOk7XNRgfxmK72Awzdp.jpg
+f	LEGO Disney Princesa: Aventura no Castelo (2023)	/tbPkvDVY06gdQlxgowQebOHQGGK.jpg
+f	LEGO Marvel Vingadores Missão Demolição	/nylT8v3H6Amnc7UakIp8ZhIAZXj.jpg
+f	LEGO Star Wars The Mandalorian (2026)	/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg
+f	Lanterna Verde: Cavaleiros Esmeralda (2011)	/qyeoW0JGhdt0tULJuBKC7ip1t0E.jpg
+f	Leroy & Stitch (2006)	/1LCfRArffse3PnqkACooOHkWcry.jpg
+f	Lilo, Lilo, Crocodilo (2022)	/v4cqxZz2mHS0iyXvladOVltjJLQ.jpg
+f	Lizzie McGuire: Um Sonho Popstar (2003)	/qgPaGDE00m895H8DjkvHVL1W7XU.jpg
+f	Magia Estranha	/4VQcLPXlJJZhNDYdjvOcw2KylUF.jpg
+f	Mamãe, Virei Um Peixe! (2000)	/gHLKVcEcqIazjqoE20Hgyl2zS5S.jpg
+f	Manual de Caca a Monstros (2020)	/vEKwyhgdAfw41zcMc9VAuKOdNN8.jpg
+f	Mavka: Aventura na Floresta (2023)	/adyriBXnBuhdRgAllYAurnDQtQb.jpg
+f	Megamente Vs. O Sindicato da Perdição (2024)	/60x76Yb6nMPFwEZ3um5yhUwCga.jpg
+f	Meu Monstro de Estimação	/bwnaWwmYSaTaW5NSUzeaXjC2aNw.jpg
+f	Milagres do Paraíso (2016)	/uPt56D7a55ZNn1yJqKWgBHhqJQ3.jpg
+f	Minha Vida de Abobrinha (2016)	/4jsmf7rlHvHN0oxuXZPH8xrBt39.jpg
+f	Miraculous World: Paris, As Aventuras De Shadybug e Claw Noir (2023)	/cfmSz4LezJSHpitaT21ZASNor5T.jpg
+f	Miraculous World: Xangai, a Lenda de Ladydragon (2021)	/qStibJTjjgriA7nqrA1LVCeNMIu.jpg
+f	Missao Quase Impossivel (2010)	/ccoL6SB1efI9epaLrqxwHVZ8uKN.jpg
+f	Moana: Um Mar de Aventuras (2016)	/4rxEeTzN1oZPJo1GBoPOnA3NeJv.jpg
+f	Monster High: O Filme (2022)	/9dUOgkKhmPjsJ4pi5QkES5AubRP.jpg
+f	Mune, O Guardião da Lua (2015)	/lUuHaAgU5NmWlpQeeRgFPH0uexP.jpg
+f	Muppets 2 Procurados e Amados (2014)	/aiEWfjDgYnCe5Nvvd6KnaEXgu5g.jpg
+f	Muppets O Filme	/9mq54oHD0uCUG0Rt7WI6bXAaPD7.jpg
+f	My Little Pony: Nova Geração (2021)	/gsd8CzmWi4daZbEvuH4rgWbu5yT.jpg
+f	Norm e os Invencíveis (2016)	/9Bi0jaHDqKKIKLCGdRc3rPWhLcF.jpg
+f	Nós Somos os Campeões (1992)	/qnDtm74JkcAlqzPaTfO0ChwRNZJ.jpg
+f	O Chefinho: Bônus de Natal (2022)	/i6HDYVK2qubLKtcjS1WtN8bch6c.jpg
+f	O Corcunda de Notre Dame II – O Segredo do Sino (2002)	/rveweT36Sv05MMvOrviu09WhNJ8.jpg
+f	O Cão e a Raposa 2 (2006)	/p7tPn2knHDMTlgr63L5bdPBPZf7.jpg
+f	O Filme Candace Contra o Universo	/xNYCXgfBZiFdPcSY5h1AGxly7W8.jpg
+f	O Filme Looney, Looney, Looney do Pernalonga (1981)	/jLClJrQiJDr5997n5cAXmLSV9av.jpg
+f	O Grande Dave (2008)	/sEzO5ls8mjsUbgdcYEbg57FQr7v.jpg
+f	O Grande Ivan (2020)	/iLqOH0SSJ1hy3Y1POl5cr6H1RtL.jpg
+f	O Homem das Cavernas	/o8dMhhcO92QhGlMy7eROcZjjphJ.jpg
+f	O Milagre Veio do Espaço	/wvZtGm6gndgIr2vOQ4T8z2rGh0V.jpg
+f	O Parque dos Sonhos (2019)	/sxybUNiRTGSCkOOWtOf3kDse43v.jpg
+f	O Pestinha 2 (1991)	/8IHLYVF7Pl7GflinQh2TW8cnN8m.jpg
+f	O Poderoso Chefinho (2017)	/6rctP6SAW7caWbx9NgxGnn3fU07.jpg
+f	O Rei Macaco (2023)	/b3XDlfPDFMrjGgei0PTJLdBeyn7.jpg
+f	O Reino Gelado	/8hqdB3xYhvn1yC180n5vbthLGfb.jpg
+f	O Show dos Muppets (2026)	/rVnxHAbQVtNbuz1ig3oSNyltj4I.jpg
+f	Os Dinossauros Voltaram	/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg
+f	Os Flintstones em Viva Rock Vegas (2000)	/glaxFaAVF1fekZXttOlWB1VomYY.jpg
+f	Os Jogos no Refúgio das Fadas	/uAC5CuzOjfKbSmBoEmzYYWZjtnl.jpg
+f	Os Pestes (2025)	/1xw2Nl7QykRxZEQF07tI5arpwbO.jpg
+f	Os Seus, Os Meus, Os Nossos	/5AQ9RLdv5Po91B7s7MNPQmqHtjt.jpg
+f	PLOEY: Você Nunca Voará Sozinho (2018)	/2ioAymnfrJ28kIyUge2lWN83G5h.jpg
+f	Palavras que Borbulham como Refrigerante (2021)	/pllQTZ2HbiZdqaA7er7CgredhH8.jpg
+f	Perdido pra Cachorro (2008)	/aKpkqpVYyUYqV8ahTAspbu7cCJw.jpg
+f	Perdido pra Cachorro 2 (2011)	/czTdyOQmxRmziru9e4ZElHM7rhB.jpg
+f	Pica Pau: O Filme (2017)	/vJXWViokoejHZqEn7GWdNMQ4BRv.jpg
+f	Pica-Pau: As Férias no Acampamento (2024)	/dtZcntP9YCOi04iga6tR6UnZqAO.jpg
+f	Piratas Pirados! (2012)	/8ay09pdmUj5PUOkbrp7iJeVqcTI.jpg
+f	Playmobil - O Filme (2019)	/iOtzxWZbveKez2wUGLlH9QkIA5E.jpg
+f	Programa de Proteção para Princesas (2009)	/zuQDHKbFgtBMtFqUMX0J8orEfAT.jpg
+f	Querem Acabar Comigo (2005)	/bPkocQB1hW6IZbZBOmx9lV7M5P6.jpg
+f	Querida, Estiquei o Bebê (1992)	/gbFeKn4lNwASNlHLWXW0nmhBA1B.jpg
+f	Ramona!	/fZfj166LV0d12ynxlOEhl5GNl7f.jpg
+f	STAND BY ME Doraemon	/fJIhrvIuiz2uUYNc1Yqa5U0hi4E.jpg
+f	Scooby-Doo! A Máscara do Falcão Azul	/ghH7KNij80B7SzBsKiXCNEBPRrc.jpg
+f	Scooby-Doo! Acampamento Assustador (2010)	/9DXm5pj961mL0Zt77PyhmNADlBQ.jpg
+f	Se Meu Fusca Falasse (1968)	/fAPiPlFQwBTYPIq30fxFKlTZ24d.jpg
+f	Se Minha Cama Voasse (1971)	/AtfzAzkMyB6DM6dE0iH0xagCJf0.jpg
+f	Snoopy Apresenta: A Inigualável Marcie (2023)	/reHrpuhshGwE6GmYk5VZdvB10V2.jpg
+f	Soul Surfer: Coragem de Viver (2011)	/q1Lj4O99guQTPNsPGiUgsxfFvXK.jpg
+f	Spirit Untamed	/dSFaiG2xgwq2Z0ceUXPyfxnITC8.jpg
+f	Spirit: O Indomável (2021)	/dSFaiG2xgwq2Z0ceUXPyfxnITC8.jpg
+f	Star Wars: A Guerra dos Clones (2008)	/cOPlN7s32Unwh0ZveLB54z6glBQ.jpg
+f	Stitch! O Filme	/rnTWmgv2o0pS6FcZTDHzjFNeI7X.jpg
+f	Stuart Little 2 (2002)	/5JEDi0zjtJeLSL0IQb3H0MMbCCI.jpg
+f	Tarzan 2: A Lenda Começa	/8gpBvzDwph6GAmdFmx0K5HDhidk.jpg
+f	Tarzan: A Evolução da Lenda	/su68nrElPaykcVGJpklNK3Tpd8F.jpg
+f	Teen Beach Movie	/sKrGe5EmDSyVaWM0uj7rJDQHRjB.jpg
+f	Teen Beach: O Filme (2013)	/sKrGe5EmDSyVaWM0uj7rJDQHRjB.jpg
+f	Terra dos Sonhos (2022)	/pKul2I03FI6QYxHnhMOkQ72EDPE.jpg
+f	The Loud House: O Filme (2021)	/hTZe8H3vhgmGEyxvhcoEuFFGEtU.jpg
+f	The Muppet Show	/rVnxHAbQVtNbuz1ig3oSNyltj4I.jpg
+f	The One And Only Ivan (2020)	/iLqOH0SSJ1hy3Y1POl5cr6H1RtL.jpg
+f	The Secret Garden (2020)	/fVeMN35BExINaKiO78ThVTwn1xS.jpg
+f	Tinker Bell 4	/uAC5CuzOjfKbSmBoEmzYYWZjtnl.jpg
+f	Tom e Jerry - Velozes e Ferozes	/dlKofOSw1fY9BUCy03UOca0OIJg.jpg
+f	Tom e Jerry em O Quebra-Nozes O Filme	/rdvXemWx3LuIQ0c2UMk4dQJ9KJ2.jpg
+f	Twitches: As Bruxinhas Gêmeas (2005)	/gh38WKlXn3GX3ujh8gxsGvCC4iV.jpg
+f	Um Natal Magico (1989)	/g3JfCGX9fgHwmmKFhRzu7BYc29d.jpg
+f	Uma Aventura de Babás (2016)	/5Q2MceOewWKwvfkkgBvIzqKnHDv.jpg
+f	Uma Noite no Museu: O Retorno de Kahmunrah (2022)	/7M19SPS4iv5rP73fuUB1VF1eano.jpg
+f	Valiant: Um Herói que Vale a Pena	/r9VNtY1qUflzWIWgOvPe3PUKMi0.jpg
+f	Vira Lata (2007)	/lcedkHKYYatdNrUE91CMDahxAg9.jpg
+f	Virei Um Peixe!	/gHLKVcEcqIazjqoE20Hgyl2zS5S.jpg
+f	Wallace & Gromit: As Calças Erradas	/t9IccU2ePBNUDBrA2sUMuq3DfmF.jpg
+f	Z-O-M-B-I-E-S 3 (2022)	/vqzdv4nArhuZxd7il0boKaVxQMF.jpg
+f	Zé Colmeia : O Filme (2010)	/fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg
+f	a Lenda de Lady Dragon	/qStibJTjjgriA7nqrA1LVCeNMIu.jpg
+f	os Guerreiros do Futuro	/yprvCrZcdWNvoGmhkEy93l5NRDW.jpg
+s	3Hz	
+s	A Surda Absurda	
+s	Agente Binky ao Resgate	
+s	Alien TV	
+s	Amber Brown	
+s	Any Malu Show	
+s	As Aventuras de Sunny Bunnies	
+s	As Novas Aventuras de Jonny Quest	
+s	BEARBRICK	
+s	Barbie: It Takes Two	
+s	Bom-Bom e Mau-Mau	
+s	Cachorrinhos do Outro Mundo	
+s	Chapolin e Os Colorados	
+s	Cleo & Cuquin	
+s	Cocoricó	
+s	Esquadrão de Confeiteiros	
+s	Eu e o Ursinho Pooh	
+s	Fast Layne	
+s	Galáxia Criativa	
+s	Hello Kitty Super Style	
+s	Histórias de Verão	
+s	Jogo da Lava	
+s	Jovem Davi	
+s	Kick Kick Kick Kick	
+s	Let's Go Karaoke!	
+s	Lovely Little Farm	
+s	Muito Assustador Mesmo	
+s	O Resort Zoobak	
+s	Oi Ninja	
+s	Os Astronautas	
+s	Pais Por Acidente	
+s	Pequena Ellen	
+s	Perdido nas Estrelas	
+s	Players	
+s	Projeto K-Pop	
+s	SOS Cachorrinhos	
+s	Super Gatinhos: Miauvilhosamente Recarregados	
+s	Tainá e os Guardiões da Amazônia	
+s	Um Passo de Cada Vez	
+s	Uma Pitada de Magia: Cidade Misteriosa	
+s	Waffles + Mochi	
+s	Warped!	
+s	Yo Gabba Gabbalândia!	
+s	o Coelhinho Perdido	
+f	A Abelhinha Maya: O Filme (2018)	/68ot38BwgfZjkIYRiuvXCtKDxCL.jpg
+f	A Bruxinha e o Dragão	/f9BRalJkaFevceSKIe8NxnzYBUY.jpg
+f	A Cinderela	/mBJf38leGVqbFkEm5VFJITpXBOI.jpg
+f	A Cratera (2023)	/65CXDhp2Y0ro847Lzq9l1iQ9Hn6.jpg
+f	A Era do Gelo - A Grande Caçada aos Ovos de Páscoa (2016)	/1ElCrTKMsWVmt9WPgfxMQr0l8PG.jpg
+f	A Espada Mágica: A Lenda de Camelot (1998)	/kcCQvWUBRQzKB3kgjnJm4I6RRy5.jpg
+f	A Extraordinária Garota Chamada Estrela (2020)	/zYvD1TZfGF2RHe1078MULl78nsV.jpg
+f	A História Sem Fim 2	/j4gWN48UnwMaxZ5NBA2JIjIJBpi.jpg
+f	A História Sem Fim 3	/vPfnatBgrz0nv4Q2slKDOUg3quP.jpg
+f	A Hora da Virada (2005)	/lzKhuEM6bf4ypZb4uQqQOqqyPXa.jpg
+f	A Ilha da Imaginação (2008)	/d9Mh46LsVMDdzVQvQudoJID65lv.jpg
+f	A Jogada de Chang (2023)	/x4bsfG5GcGJLwvQEvUVugLUmyuw.jpg
+f	A Pata de Um Milhão de Dólares (1971)	/8pFtpO9XKMEvKyieLNOjxqBHypz.jpg
+f	A Pequena Sereia (2018)	/fK2UnoO7PhWsCVDF1y0cXd0A7Kh.jpg
+f	A Sabiá Sabiazinha	/aNh44s4NuVpZO0hOzs2o3pAx59B.jpg
+f	A Volta ao Mundo em 80 Dias (2021)	/kuaBfUCrp1RBmdq1FsFHVe5eQO9.jpg
+f	A Última Cruzada do Fusca	/4HizgXDEUCdihhSXnsBJbM6Nc92.jpg
+f	Adeus Christopher Robin (2017)	/4fsq61jMU7jXzfKD7mYMedSgqlW.jpg
+f	Agente 00-Gato (2019)	/nqLdu8Rsmn7G4vsTC53hkJkOZvr.jpg
+f	Agentes Selvagens (2020)	/tRbKCQxQ6PF9GWMWknN3LVm9sCZ.jpg
+f	Ainbo: A Guerreira da Amazônia (2021)	/xGkmm8YB1HzM3GaQ3FBv1NTwWxS.jpg
+f	Alberto	/zh7dmSa6qTC65PlAi2Mt1vF3Rvp.jpg
+f	Alexandre e a Viagem Terrível, Horrível, Espantosa e Horrorosa (2025)	/6tkZERPpbqMzAuGu2YMLC8V4wSP.jpg
+f	Alô, Amigos	/dWWITF02c1M1w6Q4jTFuC5KqTc7.jpg
+f	Amazônia	/spHMuvgrZnP0AqtwdeHaHlUUsHN.jpg
+f	Amigos Alienígenas (2018)	/y0Sj5vBlVYfykPTDJtAsY5MHy9q.jpg
+f	Animais em Apuros (2018)	/kiz3KNsePwMi9A5CYCkID6hi0C4.jpg
+f	Apresentando, Nate	/rGDKEbrblKMXrHOgPO0w7tDsbzV.jpg
+f	Aqui Estamos Nós: notas sobre como viver no planeta Terra (2020)	/dYakRmxzy1QnokUVQt8W6opEo9Q.jpg
+f	As Aventuras de Azur e Asmar	/wRubk6Wv4njMyglt6Tnexswg1CI.jpg
+f	As Aventuras de Tadeo 3 A Tabua de Esmeralda (2022)	/9KADuZT3KwmCYIrmarPuGyGTriw.jpg
+f	As Aventuras de Tadeo e a Tábua de Esmeralda (2022)	/9KADuZT3KwmCYIrmarPuGyGTriw.jpg
+f	As Aventuras de Timmy Failure (2020)	/j5kPYU5d1HkczR0UtKFV9MVz1Ft.jpg
+f	As Múmias e o Anel Perdido (2023)	/olT9HuXfnMVFqDGjLhllKe5EuQP.jpg
+f	As Novas Aventuras de Pippi Meia-Longa	/a9o3WEzGjr36YjqTnzuikxHvyET.jpg
+f	As Novas Aventuras do Fusca (1974)	/2owUFcJsLJw7e6k6CliDRWkoGX4.jpg
+f	Bao (2018)	/tKz7XRXvdy1i7pW4eotaWZSrAx2.jpg
+f	Barbie Em Um Mundo de Video Game (2017)	/oG7k645sHlGCvsVGfalFJblIKcv.jpg
+f	Barbie Fairytopia - A Magia do Arco-Íris (2007)	/lmpV251dgf9EZ4TIBxOQDCRq6kX.jpg
+f	Barbie Fairytopia: Mermaidia (2006)	/uBCvRThFwjvwNQeS3Vy7xMPc0Rh.jpg
+f	Barbie e suas Irmãs em uma Aventura de Cavalos (2013)	/e7pCbv0usfvd7ZWv7rQX02dyG1A.jpg
+f	Batalha por T.E.R.R.A	/ixNnmd0kcbm1z5xR0pw14GvGxWM.jpg
+f	Batman: O Misterio da Mulher Morcego (2003)	/pJCDOMdjmy3yyClzJxGkJesyCiU.jpg
+f	Beethoven 2	/wuUgNKfWh6zVlF19YrZFuMI6sg6.jpg
+f	Beethoven Aventura de Natal	/vW5MjIsekVyGA8BugPQKCl8Nidb.jpg
+f	Big Filho 2	/6Wqr1Jthqs801DAsNI71PnrPjdX.jpg
+f	Big Pai, Big Filho 2 (2020)	/6Wqr1Jthqs801DAsNI71PnrPjdX.jpg
+f	Capitão Cueca - Feliz Mega natal	/8bpfkBHPTvJBBKey9de0TnmqP74.jpg
+f	Capitão Dentes de Sabre e o Diamante Mágico (2020)	/mhxWyLscNxa2cSIkr3OzCA0QKKV.jpg
+f	Caravana da Coragem: Uma Aventura Ewok (1984)	/gpcfyJyb7208pLWxNcLayIS9VDR.jpg
+f	Caçadores de Dragões	/m32peFDjg0GLBYq6n88hX9EKa6Q.jpg
+f	Charlie Brown (1992)	/jkdKj5QFRVHwAMWhLqLZtWpo695.jpg
+f	Como Criar o Garoto Perfeito	/s1yzmxUhRiyJ5fqZGQfVcW1zukM.jpg
+f	Companhia das Focas (2021)	/swLTLv0IcmXTLF0BzjYd8W9mcD4.jpg
+f	Corrida Maluca (2023)	/jNkFUC28vdSYXYpSyUEsiBenekc.jpg
+f	D2 - Nós Somos os Campeões	/1mxurJNKvQujUVm1yKkYCZ28fmo.jpg
+f	Dalia e o Livro Vermelho (2024)	/4LCpqQxa95g9VniypAuGC6jbHaB.jpg
+f	Desenhos (2025)	/pVNUoueDS6aZxZ7vMma7sbzGCMw.jpg
+f	Deu a Louca na História O Filme	/joJGjHPtqgZs8RhcrIRWKdRIJJB.jpg
+f	Digimon: O Filme	/amGVHkX9evwDdwPQFn9QONPFMiO.jpg
+f	Distante da Árvore (2021)	/i6aKCvYBCSVzkrJtd9mXZNvunn2.jpg
+f	Doug: O Filme	/AbkT7xbD7TMw1Ez33Yolrp95boh.jpg
+f	Dragon Ball Z A Árvore do Poder (1990)	/sIdT0MMmpDoiviPw0YSLajj5cHP.jpg
+f	Dragon Ball: Uma Aventura Mística (1988)	/aG5Vq24AD4TEFvQjPWOQyQKZTri.jpg
+f	Dragon Rider	/v8O3Sk7xw50LMLpxYNhEY4gTZvd.jpg
+f	Dragões: Equipe de Resgate: Os segredos do Melo-Draco	/f9Y38VLC7G6YFrM67ukncM688f3.jpg
+f	Echo	/gdfI4yVrtJIrHSWubkeBM4wcdKw.jpg
+f	Em Busca de 'Ohana (2021)	/vcQY8T1owyMMRmp9dZiUTUQVxKW.jpg
+f	Em Busca do Vale Encantado 13 (2006)	/8LGMXtvokMHkUVL3uj4TWk87XVZ.jpg
+f	Em Busca do Vale Encantado 3 (1995)	/b0M9VrgfnTfCkYZXRYxKvrOWIWN.jpg
+f	Em Busca do Vale Encantado 5	/5qO9Vow7VJSFn6pcrGt8s20lYb1.jpg
+f	Em Busca do Vale Encantado 6 (1998)	/tm4tCx29uJ0HKAO0WPzE9Edt8c0.jpg
+f	Em Busca do Vale Encantado IX Viagem à Água Grande	/76KW3XYGLcDqN0mBeUVudAd0avY.jpg
+f	Em Busca do Vale Encantado V: A Ilha Misteriosa (1997)	/5qO9Vow7VJSFn6pcrGt8s20lYb1.jpg
+f	Em Busca do Vale Encantado XI A Invasão dos Minissauros	/ozRfPkimgp4zmH9hnPNT1Waxvnm.jpg
+f	Em Busca do Vale Encantado XII O Grande Dia dos Voadores	/1ti4gUlkYfxQqupXTLvIHySlY2W.jpg
+f	Epa! Cade o Noe? 2 (2020)	/ukfzshUEvxX81X199zx3xItOk1h.jpg
+f	Era uma Vez um Boneco de Neve (2020)	/334CebHp60Kg8xhMnJrrTtgiRxK.jpg
+f	Espantosa e Horrorosa	/6tkZERPpbqMzAuGu2YMLC8V4wSP.jpg
+f	Estarei em Casa para o Natal (2016)	/rVZlGfQRDARwvi6NAfkehl5ked5.jpg
+f	Flora e Ulysses (2021)	/zv1NUGF2nv3smvfsLDIXEwstWpC.jpg
+f	Frankie e os Monstros (2025)	/nS6Va6wpH7dvRTBpUhZh6zNrXil.jpg
+f	Franklin!	/6dwcPO0s16ku9EjYVgnfSLGoNVB.jpg
+f	Futebol em Apuros (2022)	/1WHeh743USzQoCrzPQYUKEDsTjZ.jpg
+f	Grand Prix of Europe (2025)	/cStiqpPNuzvjCzzI8voKhtsxjoL.jpg
+f	Grand Prix: A Toda Velocidade (2025)	/cStiqpPNuzvjCzzI8voKhtsxjoL.jpg
+f	Grande Albert	/2hsBugHWnLXa2tDMR8jcseBNCWM.jpg
+f	Grandes Astros: Superman (2011)	/gCXgzah59pQI3hJAkuW7epGMBHG.jpg
+f	He-Man e She-Ra: O Segredo da Espada Mágica	/p335FjriOL0PH0pCmq9U75p2udQ.jpg
+f	Herbie: Um Fusca em Monte Carlo (1977)	/1clBIEF4yfPDm0malqbmZIAO9kw.jpg
+f	Hitpig!	/qi5uj0LOm9N4ewGdndquv8jTBEe.jpg
+f	Homem de Ferro e Hulk - Super-Herois Unidos (2013)	/w1mmwDv8srLzCAOX7qvHmNr3tb7.jpg
+f	Hora do Recreio: O Filme (2001)	/aNqRmUjIei16VJvSKlCLaKSCCM.jpg
+f	Invasor Zim e o Florpus (2019)	/lYy5EBxl8cwpyejcy85LgSdf34m.jpg
+f	Irmã de Neve (2024)	/ljS93csJXgVP35RpDQgaT03y3LY.jpg
+f	Justin e a Espada da Coragem	/pvYIRImxL1kDRdu2mxvZmYtolWC.jpg
+f	Kazaam	/k6kXq27UVxf7zGCWSvygYYIp9eP.jpg
+f	Kung Fu Panda: Segredos do Pergaminho (2016)	/kZ6fJveHGPrenHBMVA7mNMcS0fa.jpg
+f	LEGO DC: Aquaman – A Fúria de Atlântida (2018)	/l1j8HormdXdbZZ2BJWJb9HG0LwQ.jpg
+f	LEGO Disney Princesa: Vilões Unidos (2025)	/bVQBNjzcqflF5neeWGt87DGJ4tL.jpg
+f	LEGO Marvel Vingadores: Código Vermelho (2023)	/bhs2CZWqoee3JFMvSZd1Vg7HLfL.jpg
+f	LEGO Star Wars: Especial de Festas (2020)	/9kqN43yygrJM2ckpnYBdtJRmn1b.jpg
+f	LEGO Star Wars: Férias de Verão (2022)	/i56VuUUxgDUQB6SzJ9xfW60Rsy1.jpg
+f	LEGO Super Heróis DC: O Flash (2018)	/eCGkQ9PNrr93qklsj3wh9C8Ni1M.jpg
+f	Lego DC Batman Assuntos de Familia	/9lhrNJdqMV9nPwML00bUlr4AMxm.jpg
+f	Lego DC Batman: Assunto de Família (2019)	/9lhrNJdqMV9nPwML00bUlr4AMxm.jpg
+f	Lego DC Super Hero Girls: Controle Mental	/aJOvuFnDREK9UThM79fGrvE2EXa.jpg
+f	Lego Scooby-Doo! Hollywood Assombrada	/39WM0w6AvjVhrzR8lwom1ticY7U.jpg
+f	Lego Scooby-Doo! O Golpe da Praia	/A3LL3XqTqqucEIUa8kAGAHpU9Gm.jpg
+f	Lifi,uma Galinha na Selva	/8oPQ8MbgMKxKSNWguOPSDcvyQP6.jpg
+f	Loud House: Sem Tempo Para Espionar (2024)	/eXVflCGYGUbNSN4TmkLqQqM1rXc.jpg
+f	Lulu, a Rinoceronte (2025)	/7QjwzyFGW60xA4H6lFvIx6AE9uV.jpg
+f	Magia Invertida (2020)	/1WXhpygouqZ0eOAUKhrlSVonyBi.jpg
+f	Magic Camp	/q9HpD5BzdWtIYAplALJ3x2FdVne.jpg
+f	Manda-Chuva: O Filme (2011)	/yKLuExp4jmSiHFQWq1CTIS3LonF.jpg
+f	Marnie E Os Amigos	/nqLdu8Rsmn7G4vsTC53hkJkOZvr.jpg
+f	Meu Amigo Lutcha (2023)	/9CbBbgftaC2fQYwHYMfrSXkKML0.jpg
+f	Meu Amigo Pinguim (2024)	/ftNBZMJWl9ECHtOwZ8p5Lmkksc5.jpg
+f	Meu Melhor Amigo (2005)	/42jWj3mHHrfPYWbWBFcE6qY6Pff.jpg
+f	Minha Amiga Palma (2021)	/zSPMIVPsV25N2eww4AfE7JEHpOE.jpg
+f	Minutemen: Viajantes do Tempo (2008)	/7aWTk1pgVddhtRG4stLQBM9KeGY.jpg
+f	Minúsculos O Filme	/i4jh6wHn9S8j1iYVVNmY4x0rM8G.jpg
+f	Miss Potter	/fecGKwGABfZdMbiH1WQN9zMcOkS.jpg
+f	Missão Cegonha	/6VTYZiDRHBMEEtzv7CPwr0ZruPn.jpg
+f	Missão Pet (2025)	/vjAq9TmDtER4D4vt9gxRHaLzANq.jpg
+f	Missão Presente de Natal	/p9Zc23R39A8Q128o56yjZXl35h8.jpg
+f	Monster High: Monster Fusion (2014)	/rZLksXFruhQYUXzCgixkB9y2ms5.jpg
+f	Monster High: Scaris, a Cidade Sem Luz (2013)	/hqh1lONDj2JClXmOCKXbPu1PsJr.jpg
+f	Mortadelo e Salaminho Missao Inacreditavel (2014)	/mBKoXlVMGol8YpoMgbqcBU33bZc.jpg
+f	Mr. Magoo (1997)	/po5CfSBmmATuCNIt7M1G7xOPuUK.jpg
+f	Mulher-Maravilha: Linhagem de Sangue (2019)	/bjwO46qdVwq2WxoYT4qlKpuaGxX.jpg
+f	Muppets Haunted Mansion: A Festa Aterrorizante (2021)	/z2ztLZI9TAfXvVR6ZA9v5h4jVra.jpg
+f	Nate	/rGDKEbrblKMXrHOgPO0w7tDsbzV.jpg
+f	Next Gen (2018)	/hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg
+f	Ninjago: Mestres do Spinjitzu - Dia da Despedida (2016)	/wu6xVgzMq20j1M2YCQi3ZIHfniL.jpg
+f	Nossa Vida com Cães (2018)	/mJoFG7M9edUIkh8y6tYnLCRHZyO.jpg
+f	Nosso Natal na Fazenda (2022)	/kW8HI9wOfUvcBemr5NHW2N5V7W8.jpg
+f	Nível Hard (2020)	/lwDNwvzXkPslQTRRCEoPNnNo76T.jpg
+f	Nós Somos os Campeões 2	/1mxurJNKvQujUVm1yKkYCZ28fmo.jpg
+f	O Agente Teen (2003)	/5xZT6yFv6hhTJVJYHZrZA9bJkJJ.jpg
+f	O Aprendiz do Tigre (2024)	/dJOIVQoyjoK0hPlmh0nDFsFROvW.jpg
+f	O Ataque de Zezé	/6m3oBLhUs0Yl9jIwwrbdzb5GHj9.jpg
+f	O Cachorro Mágico	/s7Yzy2Yrw4JQXD2IWCQdGpeQZbC.jpg
+f	O Cavaleiro do Dragão (2020)	/v8O3Sk7xw50LMLpxYNhEY4gTZvd.jpg
+f	O Corcel Negro (1979)	/cksQ9J7nECLlSQ9JMNHvDeGQntJ.jpg
+f	O Desejo de Natal de Mickey e Minnie	/mmfcnU42ghEdxySVi2HLynvXZxl.jpg
+f	O Encontro de Carl (2023)	/6qKO0zNdKe1r4A9zY091KClfmcS.jpg
+f	O Feitiço do Natal (2018)	/nK1HlQmh7876NPFXzHqVZQJgYFp.jpg
+f	O Grande Mauricinho (2022)	/qcCZnuFQv6faxbXUb9pa8Le5ujB.jpg
+f	O Grande Mentiroso (2002)	/hRfa79dwJkLtVJjYLnCoPNLPz5.jpg
+f	O Imaginário (2023)	/m2SAArWDXMUIH4Kip7D63Ik2bpW.jpg
+f	O Maravilhoso Outono do Mickey Mouse (2022)	/aLVcwkgQ0nPLlE8lg0XbFxPdX5t.jpg
+f	O Menino e o Mestre (2024)	/238wu3QBbHxWiXkn3BmOrBesnwW.jpg
+f	O Natal de Angela	/iUUPFgIkYGb0okY1siub2wDg5Ly.jpg
+f	O Natal do Zé Coleta (2020)	/tKjUMnq7uZsS6JjNPJu5CAodSvg.jpg
+f	O Presente de Natal de Angela (2020)	/6TFKcVSIfIFDffi91XztloA6X7o.jpg
+f	O Príncipe do Natal: O Bebê Real (2019)	/3K0pmPNutVzuZ0gmy4din6kMKhw.jpg
+f	O Reino Gelado 2	/nGoJ7EqZo2EC4NKnnFhSJcR8C2R.jpg
+f	O Resgate da Princesa	/jc7mGP1Ceg9vupqmla4qVd0uVC7.jpg
+f	O Resgate de Ruby (2022)	/uvhYsuo1tsPkfFzYljCKjCkxL1T.jpg
+f	Octonautas e o Círculo de Fogo (2021)	/aGFtQaLlhpQ2zmmx9dcx8dNYLuI.jpg
+f	Oi, Alberto (2021)	/zh7dmSa6qTC65PlAi2Mt1vF3Rvp.jpg
+f	Os Caras Malvados: Assalto Assombrado (2024)	/tbR70ceR2Qw2fNMDj1cvOhmTfwa.jpg
+f	Os Casagrandes: O Filme (2024)	/yRD3xPQuEbANBcSWiEfiydKQRkz.jpg
+f	Os Cavaleiros do Zodíaco A Lenda do Santuário	/ozSUEsKgMNOdL4em13Xd7uKf9TW.jpg
+f	Os Cavaleiros do Zodíaco: Os Guerreiros do Armagedon	/cXCWqtb7oRtkQfpxjdPS4G2c3RR.jpg
+f	Os Inseparáveis (2023)	/agmVK43JaFqp7P9dALQyJnCg66T.jpg
+f	Os Irmãos Willoughby (2020)	/8DnmmpThvdY1PrOAJoL3rDEI4el.jpg
+f	Os Jetsons - O Filme (1990)	/fhoaVpxMvm7jLIFc2uICfeV4SeC.jpg
+f	Os Jovens Titãs Missão Tóquio	/oGBqTcA3sTLbcUy4s07RIYcGy2J.jpg
+f	Os Jovens Titãs em Ação! e DC Super Hero Girls Caos no Multiverso (2022)	/jx6Bgp55TadD0NoFJ8QnAdnfYX.jpg
+f	Os Simpsons: O Bem, o Bart e o Loki (2021)	/5hO4RYsWZqP7U9ikLZquJAB3oSH.jpg
+f	Papai Noel & Cia	/hI1RWLi2qdAhqXb7hDs1wUXMMxn.jpg
+f	Pequenos Espiões: Apocalipse (2023)	/cwCKYjIPXapuBtO51S81GNhoGxV.jpg
+f	Perdido pra Cachorro 3 (2012)	/hcvzgsNPoS2ImrSkWCRl2bxMdbA.jpg
+f	Pesos Pesados (1995)	/9asfY7y9qhonc888JdTrYRNXjE8.jpg
+f	Pets Unidos (2019)	/fPhPXOL1wN1OPTqoCCcLJnHbgyn.jpg
+f	Pets em Ação! (2024)	/15qZcDm6v9QB8Wcx8su3KNOPKH2.jpg
+f	Pocahontas II Uma Jornada Para o Novo Mundo	/xNsHnGRoGYziVpz0D6hS4x78y2A.jpg
+f	Poderoso Joe	/d5s4IxeF83h9Gz5b1F096nPGZov.jpg
+f	Power Rangers: Agora e Sempre (2023)	/lB1psIWct40ZSJPLp8wsQ98y0dI.jpg
+f	Preparação e Pouso Operação Bola de Neve	/sD0uez68rYfRavx5qKO6etkwh1g.jpg
+f	Princesinha Sofia: Era Uma Vez	/5MGUoGtlOK646iHo8sJLyDSrpDC.jpg
+f	Quebrando o Gelo	/jxSla2FHVUHnhQF5EXMiGQL4Dsd.jpg
+f	Quem é você, Charlie Brown? (2021)	/jaqRr7OigmkLE5aV6bit5kVRNPC.jpg
+f	Saara	/lhrdcA2Grmsqorp2iOm2rfoWHE5.jpg
+f	Sakura Card Captors: A Carta Selada (2000)	/eYzuGrMJUoEHqzYOW6hZUwlj41h.jpg
+f	Scooby-Doo e a Espada do Samurai	/thzMM3VVO5ovNB9w9s6VC2NsIM0.jpg
+f	Scooby-Doo e o Abominável Homem das Neves	/tOlvwlIImnHTjH1KmiPdJU2LagX.jpg
+f	Scooby-Doo! A Lenda do Fantasmossauro	/eXg3h8i4wHGUoTfIZdRWhqr7vTx.jpg
+f	Scooby-Doo! E a Bruxa Fantasma	/3AqyZvWDRxVJDwwLJIIEMAsenmo.jpg
+f	Scooby-Doo! E o Combate do Salsicha (2017)	/3HWpOXBWlcaMUbYyCGAnuuRIb2R.jpg
+f	Scooby-Doo! E o Monstro do México	/lYdXJgjoj2Q7BB9pXCeR9nipRma.jpg
+f	Scooby-Doo! Estrela do Circo	/uUA1nAEQA47mN4hM7Lb2DrOP9Xz.jpg
+f	Scooby-Doo! Natal Assombrado	/h6U4DivlNfBorJjpyGPqCYiX4yH.jpg
+f	Scooby-Doo! Piratas a Bordo (2006)	/k7tebx1uIIHLbL6jle9g6pe9US1.jpg
+f	Scooby-Doo! e a Espad‪a‬ (2021)	/2ylRZmNKmSL6jRJrPPCJWSleocy.jpg
+f	Scooby-Doo! e o Fantasma Gourmet	/izIxXz7oWmqZagyp5PHEhfinp1V.jpg
+f	Scooby-Doo! e os Irmãos Boo	/u2uYg6XLSnEwQX4oOrxit2VrFD8.jpg
+f	ScoobyDoo E o Monstro do Mexico (2003)	/lYdXJgjoj2Q7BB9pXCeR9nipRma.jpg
+f	ScoobyDoo e Kiss O Misterio do Rock and Roll (2015)	/1nwAmfjtUIzlvF5uCamc8R2Aio7.jpg
+f	ScoobyDoo e o Rei dos Duendes (2008)	/tFybltSYMrbJlwgRmSjphZWkIKD.jpg
+f	Simbad e a Princesa	/j3iZy4nbUxMgL5TrroxeUvcTowg.jpg
+f	Sing: Thriller (2024)	/g0PZr8TYqIhSWq1EPmTisIqfr0K.jpg
+f	Snoopy Apresenta - Não Há Nada Como a Nossa Casa, Snoopy (2026)	/6Ucmnt3nUaYY5rLfMjntK5WObNA.jpg
+f	Snoopy Apresenta: Feliz Ano Novo Lucy! (2021)	/bqx5WTWPX4H4g9LUCmnrtg9BIPZ.jpg
+f	Snoopy Apresenta: Seja Bem-vindo, Franklin! (2024)	/6dwcPO0s16ku9EjYVgnfSLGoNVB.jpg
+f	Space Chimps - Micos no Espaço	/wIuXcCT1EyZx8k7HTLBuuIpXjvS.jpg
+f	Spycies Agentes Selvagens	/tRbKCQxQ6PF9GWMWknN3LVm9sCZ.jpg
+f	Stuart Little 3 (2005)	/5BeiCNKNtAtN3tqzVtqhn1hyoKI.jpg
+f	Superman Contra a Elite	/b91YamgXMk7WXQokBZhnuzxkgvf.jpg
+f	The Cheetah Girls 2: As Feras da Música	/otR1PwUd6I4EDkY2wgM5CZdaGl0.jpg
+f	The Elephant Queen (2019)	/2abZpw9BA2anG2qHKZekrrd6aAX.jpg
+f	Thelma, O Unicórnio (2024)	/dli52SBON2KpzW5CCWhHBP1GuHr.jpg
+f	Time do Coração (2022)	/A3FKclpL2p5JsW5U70boHtNhZfr.jpg
+f	Tom & Jerry no Velho Oeste (2022)	/khy44zoKUqInUSWhdzzcQZKDU0P.jpg
+f	Tom & Jerry: De Volta À Oz	/so0orzDTAeat2p6oZeaHYmTo4U1.jpg
+f	Tom and Jerry Back to Oz	/so0orzDTAeat2p6oZeaHYmTo4U1.jpg
+f	Tom e Jerry Uma Aventura com Sherlock Holmes	/gk8EpbhbeFJJw10W4QPRHZ5R7ws.jpg
+f	Tom e Jerry no Velho Oeste	/khy44zoKUqInUSWhdzzcQZKDU0P.jpg
+f	Tom e Jerry: Aventura com o Gigante (2013)	/7jAuWL84wwgu8Mks8sJOiC1MpRC.jpg
+f	Ultraman: A Ascensão (2024)	/aQ2MhjWQtVOTDbqKvIkQp0xXjtv.jpg
+f	Um Chamado Natalino (2023)	/cLqDHsjImc96QSsyLTx8mr9CL6k.jpg
+f	Um Gato de Sorte (2024)	/nn7raMhfVvhyvLIUdYg2ObQgowX.jpg
+f	Um Robô em Curto Circuito 2	/ezE46s5IESUpvg8wE39r9v66sBz.jpg
+f	Um Time Show de Bola (2013)	/ldYiXptB25zvCv6ZQwbmZLxJDB0.jpg
+f	Uma História Quase de Natal	/yYXHQuW8tDKJmuEDYhJecIMnV1m.jpg
+f	Uma Viagem Extraordinaria (2013)	/iwghCDjSoP8dw5r3YYDKgesrrpk.jpg
+f	Upside-Down Magic: Escola de Magia (2020)	/1WXhpygouqZ0eOAUKhrlSVonyBi.jpg
+f	Ursinho Pooh Tempo de Agradecimento	/xOYPqqJf66gvOVmdEjpXpVXtBd1.jpg
+f	Voando para Casa (1996)	/6Rm0hq4Voz0kEmpQhdhA55drDHP.jpg
+f	Voando para Casa (2014)	/6Rm0hq4Voz0kEmpQhdhA55drDHP.jpg
+f	Você Já Foi à Bahia? (1944)	/wllGcOAeh4bVNVNLK5H0thC74Cx.jpg
+f	Who Are You Charlie Brown	/jaqRr7OigmkLE5aV6bit5kVRNPC.jpg
+f	Xico, O Cachorro Mágico (2020)	/s7Yzy2Yrw4JQXD2IWCQdGpeQZbC.jpg
+f	Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	/zrOts4zqd0B8i1Gt6IasYtTMQZb.jpg
+f	a Cidade Sem Luz	/hqh1lONDj2JClXmOCKXbPu1PsJr.jpg
+f	a Rinoceronte	/7QjwzyFGW60xA4H6lFvIx6AE9uV.jpg
+f	o Bart e o Loki	/5hO4RYsWZqP7U9ikLZquJAB3oSH.jpg
+f	É Natal de Novo	/jkdKj5QFRVHwAMWhLqLZtWpo695.jpg
+f	É o Bicho! (2017)	/oNjj2sW0zpg5aa8bzsv8HDxmDPs.jpg
+s	Acampamento Mágico	
+s	Aquaman King of Atlantis	
+s	Aquaman: Rei de Atlântida	
+s	As Aventuras de Horton	
+s	As Lendas	
+s	Bem-vindo à Família Plath	
+s	Blippi Wonders	
+s	Bob Zoom	
+s	Cantando com Ping e Pong	
+s	Chibi Tiny Tales	
+s	Cidade de Fantasmas	
+s	Cãezinhos no Passeio	
+s	Diários de Armário: Descendentes	
+s	Família Larva	
+s	Franjinha e Milena Em Busca da Ciencia	
+s	Headspace Meditação Guiada	
+s	Henry Monstrinho	
+s	Jorels Brother Shostners Show	
+s	Larva Island	
+s	Lucas, a Aranha	
+s	Minha Receita	
+s	Não é uma Caixa	
+s	O Anuário de Darwin	
+s	O Jardim da Clarilu	
+s	O Lab da Emily	
+s	O Picapau Amarelo	
+s	O Portal do Ollie	
+s	O Último Ônibus do Mundo	
+s	Os Arquivos da Doutora Brinquedos	
+s	RIV4LIDADES	
+s	Salish e Jordan Matter	
+s	Sigmund e os Monstros Marinhos	
+s	Supa Strikas Rookie Season	
+s	Supernormal	
+s	Turma da Monica Jovem	
+s	Turma da Mônica - A Série	
+s	Uma Só Voz Cantando	
+s	Ursinhos Carinhosos e Seus Primos	
+s	Vamos Brincar com a Turma da Mônica	
+s	Vampirina O Show das Sinistras	
+s	Zuzubalândia	
+f	200% Wolf (2024)	/euv7pScUHGekVkq3yBzeA3IxDb7.jpg
+f	A Abelhinha Maya e O Ovo Dourado (2021)	/nA6Jg8fLhJtabQYozYOUM3GzXs7.jpg
+f	A Academia do Sr. Kleks (2024)	/ykZvwO1YvWCTV4XajuYBUXeubHA.jpg
+f	A Fabulosa Gilly Hopkins	/76T9xMGbXOu3Nb3BMUMmhOmFqFC.jpg
+f	A Família Noel (2020)	/xOkrJgY9oHl0FMkR8VqOgYEmp7f.jpg
+f	A Festa do Garfield	/cXetPAQ9m9g6OiVeV9kmDU7DcoJ.jpg
+f	A Fita Cassete (2021)	/zs3o9kLwM2M9akZ5dvD4jQDVkis.jpg
+f	A História de Nessie	/pvSdPkQSsXVHCLWE92RMvZcB8GA.jpg
+f	A Jornada Mágica de Emily (2020)	/8bhp4YgYqHFMgEVdUOouDjqZ2bu.jpg
+f	A Pequena Sereia - Um Oceano de Aventuras (2023)	/nla5BEXPoZOmxeIlyntZqEL9HcM.jpg
+f	A Pequena Sereia 2 - O Retorno Para o Mar (2000)	/jMRyt4mMKRJhiW62yvznQeKNJd4.jpg
+f	A Pequena Sereia II - O Retorno Para o Mar (2000)	/jMRyt4mMKRJhiW62yvznQeKNJd4.jpg
+f	A Princesa Encantada: Era Uma Vez… (2023)	/pfMgyj2afebT8LVrDVYHniDk3XJ.jpg
+f	A Tartaruga Manuelita	/9iXEm3924lrvcX0t7qtWd3EWuY6.jpg
+f	A Ursa Polar (2022)	/4mJhqONvdgUMz8rOMO5NZdn8HQS.jpg
+f	A Viagem de Ernesto e Celestine (2022)	/eQjSaDD33BphfGZJrN82Q9Mp55w.jpg
+f	A Vida Moderna de Rocko: Volta ao Lar (2019)	/mR68oX7S5nS6V2hCEsZzWoagH0x.jpg
+f	Academia Sobrenatural: Nascimento da Marca do Dragão (2026)	/ljbyeRsG0dntIdL0khvQyZ877ji.jpg
+f	Acampamento do Papai (2007)	/49WGTyuelJ32NEbMo21bIOZWIvO.jpg
+f	Acampamento em Família (2022)	/qG9fOheV8chlcKjQdUgJaJXrzkf.jpg
+f	Acquária (2003)	/15VmIvC923t6l2WJdneHdGG20oH.jpg
+f	Animais Unidos Jamais Serao Vencidos (2010)	/5SuOYTxp8fx2Wt4pVVp7R2qzzbM.jpg
+f	Arca de Noe (2024)	/iI79rRbcwPKVlbEN5Sc4EwppRpa.jpg
+f	As Aventuras do Coelho Brer	/q8K6Ry03ZZq18ZTECkqpJBbizE3.jpg
+f	As Cores do Amor	/mKkfxvjnZstMmQCbolFDWREhxCX.jpg
+f	As Feras da Música 3: Um Mundo (2008)	/pR7dcmH631XUZZJScGjoR7o5qtj.jpg
+f	As Férias do Pequeno Nicolau	/iJrYOfZkC12NNmmEUWyDGScPwwP.jpg
+f	As Irmãs Encantadas	/3puDk9b9OBAeoRNF3kq2qMuxwRF.jpg
+f	Authentic Games: No Império Desconectado (2026)	/9xkEKCOfVC44Awe2gHJQrt02eak.jpg
+f	Aventuras de Betty (2020)	/gMZRPm4tcwdzfx7xu3sVzdNPVYi.jpg
+f	Aventuras no Fundo do Mar	/nZp3wSY9VaDYAFjFuKPyThVy8Xa.jpg
+f	BIA: Um Mundo do Avesso (2021)	/v7ir53ADGUa4Y0VMcXhaSRbnwfT.jpg
+f	Baby Shark - O Grande Filme (2024)	/vtqU6qr2N2JXxEKHwMGCsKbZvxd.jpg
+f	Bambi, Uma Aventura na Floresta (2024)	/pm4eFHE5hL0YennQkmQftofTEmd.jpg
+f	Barbie Aventura da Princesa (2020)	/qg7kRQ7Sn3GTUz9j3ca2nfaOwnq.jpg
+f	Barbie Butterfly e a Princesa Fairy (2013)	/4KqzZZLf9sWPJiAFlRCH8kNEUky.jpg
+f	Barbie Dreamtopia: Festival da Alegria (2017)	/z2yMr33rR7LwGGgDNkyEuIjzgfc.jpg
+f	Barbie e Teresa: Receita Para Amizade (2025)	/uDVsBMUE3QI0lZE44vfqpIojqRg.jpg
+f	Barbie e o Portal Secreto (2014)	/oAw5nwR12RFBIcbO6VQD5yN3umM.jpg
+f	Barbie: Super Princesa (2015)	/oqKtENqN7JjPQYR8PyNiahAxcPC.jpg
+f	Beethoven e o Tesouro Secreto (2014)	/4BtT7jD7jhj80dxEsAbt1cnMmgX.jpg
+f	Bem-Vindo ao Mundo dos Ogglies (2022)	/lQpEQKVtBqIQrYFccdoxGxQkDvJ.jpg
+f	Bem-vindo ao Mundo	/lQpEQKVtBqIQrYFccdoxGxQkDvJ.jpg
+f	Bernardo e Bianca na Terra dos Cangurus (1990)	/uRYhDfnXrkRhUr76bBUO0AqXN9p.jpg
+f	Best Player Guerreiros Virtuais	/hIVXQM0X4rawgKa6VFPb84NBqKX.jpg
+f	Beto - O Travesso	/fbjWCoOfdMvVUIvZjxWHXxc9rJr.jpg
+f	Billy Stone e o Medalhão Mágico	/5HyJLsMXxlXJUiVUTW1YUVgONlf.jpg
+f	Blush (2021)	/vbQ5CVld2AjH8DEo0L8Wz8ag3Xy.jpg
+f	Boogey Um Monstro Adorável	/mghRagZrG8ZGVmmc72o09k98COR.jpg
+f	Boonie Bears: Aventura em Miniatura (2018)	/2ffiPWRHrTqLvfknRKnzUo1Msyz.jpg
+f	Cadê Você Agora!	/g6EY2DyW42jLNsUTXedFR488c9C.jpg
+f	Caninos Brancos (2018)	/povP2eGK2dF4q43spHUtqsbVOZD.jpg
+f	Cantando de Galo O Resgate dos Ovinhos	/crPmQKdQMS2DGbvMS3oDYG3Xe92.jpg
+f	Capitã Nova (2021)	/ktBMme7oOHPi2oY8t02OifrrYC1.jpg
+f	Charlie Brown (1981)	/yyMhJC2JlSpG9KvLAGwvxhmRZVD.jpg
+f	Chef Jack O Cozinheiro Aventureiro (2023)	/4gIHOuxO94QJ6Bg7e1kNuiHdKQ.jpg
+f	Chico Bento e a Goiabeira Maraviosa (2025)	/a5AuXy70HjNy7RJexXwNpoBGkg0.jpg
+f	Child of Kamiari Month	/giByHdz551UBfwNQQZ0hBR2MeHk.jpg
+f	Chumbo Quente e Pé Frio	/pkIpcJ3VmGUK6buvrkAViZ3zAEl.jpg
+f	Cinderela e o Príncipe Secreto (2018)	/caMtietnPdDz8EHSgH3nzijhEws.jpg
+f	Cirque du Soleil: Outros Mundos (2012)	/fIyOrVzesRYxadeJjo9LUTFuMdp.jpg
+f	Com Deus no Caminho (2018)	/gf8UorHYHxTR8hZAgElXGHLWMDF.jpg
+f	Contos da Noite	/2pCUisdjGMjG7vR7waQWxeVpMBS.jpg
+f	Crescer Não é Brincadeira (2022)	/c8HEdeEEp9KL30t4ws7dz6npakc.jpg
+f	Daisy Quokka: O Animal Mais Feroz Do Mundo (2021)	/xXNPv6xSu7fLnuBBq0o8CJwMWu1.jpg
+f	Dally e Spanky: Uma Amizade Improvável (2019)	/2hA414cDBnXnhjVGAk1QBinKmDv.jpg
+f	De Novo Natal (2021)	/mo13I9sQURkQCkGxbNjMSiUkGsI.jpg
+f	Deu a Louca nos Bichos	/zX95nyovPV4vV8UHR25IfnpjSSw.jpg
+f	Dino King Viagem à Montanha do Fogo	/6kPqYNZFQVEv0AJIdA0MOSwLLrn.jpg
+f	Diretamente de Lugar Nenhum: Scooby-Doo Encontra Coragem (2021)	/kIzMlyaIFWWkFDVbla2O10kYe1b.jpg
+f	Donkey Xote	/qPV50xo1jrYjLeEbJosN3vFoVHI.jpg
+f	Dora e a Busca pelo Sol Dourado (2025)	/3A0xtSvnwa7BikiWr55AQLPWMvs.jpg
+f	Dragon Quest: Sua História	/pXREn8JShDBa7IEhD1Iyb4b9UEs.jpg
+f	Em Busca da Carta Proibida (2017)	/knrIT27GVsP2gUDOVS4kUo0b6ie.jpg
+f	Entre Penas e Bicadas	/3BIc3S5Z383n9A621qljPchychE.jpg
+f	Era Uma Vez Um Casamento	/6AvDenAws6MmF4Y6ZahRINYLbud.jpg
+f	Esqueceram de Nós (2021)	/ajlDyFFJcl55oMcnYexvPg2Crls.jpg
+f	Ethel & Ernest	/aXIrOeS81jXR1ZyYq73yrqHALzT.jpg
+f	Fantástica - Uma Aventura no Mundo Boonie Bears (2017)	/tg2ixwNGT1FHsKpGVWSBw49aF8y.jpg
+f	Fazenda dos Cisnes	/6g5XBL6R7ueNFH4SylHjTn7yBkW.jpg
+f	Freaky Friday: Sexta-Feira Muito Louca (2018)	/zhu2Qy6S7dX204NXsUxToY2Njv.jpg
+f	Fuga da Biblioteca do Sr. Lemoncello	/fXlVRhyFlxk1rKlZBQEPUKbHYHs.jpg
+f	Gaby Estrella O Filme	/9sXkwWLlDVqNV4LfGvClw4wN5Rp.jpg
+f	Galinha Pintadinha	/3cQd75WvcnWF3V0RWjSkcc4S2GF.jpg
+f	Garotos em Guerra	/ajN39RQfotbMynhCFOKDliYbOwe.jpg
+f	Gigantes (2024)	/t1NFp7n2h2CTVC1KD5x2ZYFNfHl.jpg
+f	Gênio Desafiando a Gravidade e o Amor	/h53ESIVF4VboUgnyR1pWleXKqee.jpg
+f	Hachiko: Para Sempre (2023)	/w5GeWMEEWJBMKXSeDB5BpcowEBn.jpg
+f	He-Man and She-Ra: Especial de Natal	/bGlEur4jMg52IJUgLG1voTIDimm.jpg
+f	Honey Girls: Garotas Talentosas (2021)	/rQnQoqQNcxkGeDGpOIbTHBsHCwf.jpg
+f	Hotel Transylvania 1	/sNxIazoQqDQukfQqkYxTgx9DRbu.jpg
+f	Inspetor Bugiganga 2	/iIy2CIWZbclTSfHRV3fYmLnbpzA.jpg
+f	Irmãos Urso: Uma Viagem de Volta para Casa	/mv8ryYC9KI9Fz9gbmvKA3QfbQHQ.jpg
+f	Ivy e Bean Entram na Dança (2022)	/33rar2W6gp0ErhHxFMYzQkbqFpD.jpg
+f	Ivy e Bean: O Fantasma do Banheiro (2022)	/3E6qOU3ClxrkWM5Cz5NHHTqGtos.jpg
+f	Juntos Novamente (2021)	/auQ1qgmJF3yry56cLJBKw4xv43t.jpg
+f	Kart Nervoso (2020)	/fMFh6ESVe4m1iHQilNybOpScjYB.jpg
+f	Kayara - A Princesa Inca (2025)	/1F9XXHadJR2as6YAi9hkG6bkDEE.jpg
+f	Kikoriki - Agência de Viagens Deja-Vu (2018)	/cC0IbNhWN1QQQkOJQsxXaud6eBh.jpg
+f	King - Meu Melhor Amigo (2022)	/ac0qZT3oYnehEVJ2wtG5QSfKVs4.jpg
+f	L.O.L. Surprise! - O Filme	/vbc8H3SR3BM6TZkJw6UBN4ekdjK.jpg
+f	LEGO Liga da Justiça - Combate Cosmico (2016)	/lxO2VxlzrgoW59Ox92HQWoVZy1Y.jpg
+f	LEGO Star Wars: Contos Aterrorizantes (2021)	/fUOPfnGknCYmdTbAsrWsgvwR7Ah.jpg
+f	LEGO Super Heroes: DC Liga da Justiça - Revolta em Gotham	/d0gKdr8l33o5np3H1jG3LIfvqBp.jpg
+f	Lampo: O Cão Viajante (2023)	/hsVelaWRcxb1mM5uAqAz1DeVoev.jpg
+f	Lego Star Wars: A Ameaça Padawan	/bCDa9memHnETeRrJWXzImTZdMal.jpg
+f	Leo Da Vinci Missão Mona Lisa	/vyJBGnjaSHCgmgbx5YsLjDhOuJu.jpg
+f	Let It Shine (2012)	/gyc3IwSLf41GXdyg84Z738mrW0D.jpg
+f	Lino: Uma Aventura de Sete Vidas (2017)	/9ZvnI8u0J7pKDj8SSBKz9ZVImK1.jpg
+f	Lista de Desejos de Natal	/3eezsAYkURLq3kwUPKiiw0zt5KV.jpg
+f	Lost on a Mountain in Maine	/620FhRxTk7e9GBXwtYv8Wk3DRJf.jpg
+f	Mariah Carey: Desejo de Natal	/uxilQ6nRvO9ruF4raghv3n7MBOY.jpg
+f	Marvel Rising: Coração de Ferro (2019)	/j2UPS5hPBFgRN1Zbs7RKvn0iipu.jpg
+f	Meu Amigo Robô (2019)	/3YLaOOTiRtTeErBIU7k1uZk1xmd.jpg
+f	Meu Marido Virou um Cachorro (2022)	/geGmY1YtD3Xp0cimMPQWIL0d8zZ.jpg
+f	Meus Pais Foram Abduzidos (e Agora Me Sinto um Completo Estranho)	/aRlHTQamlkXgaQ1OpcXQzV8lcdQ.jpg
+f	Mickey Salva o Natal (2022)	/mA9L8p26slLfDaZ3AUBXGf9JpLy.jpg
+f	Milagre Azul (2021)	/8TR3pYZEwAI80okH8sMCVT7aL6S.jpg
+f	Missão Catmandu - As Aventuras de Nelly e Simon (2017)	/oeEdKE0Pk0iLvsfcQdLrGV98aVy.jpg
+f	Monster High Fuga da Ilha do Esqueleto (2012)	/4tnA14gRuukK7dvpIpln0igVqHa.jpg
+f	Monster High: Bem-Vindos a Monster High (2016)	/8HWvsB4pjym9Cu8B08YnLPeTDfo.jpg
+f	Moranguinho e o Monstro do Pântano (2023)	/87cENafkhZ1DjoKWWChYTu5j54e.jpg
+f	My Next Life as a Villainess All Routes Lead to Doom! O Filme	/fC6Bs81pR72e6gCXXP0yDgSAZNe.jpg
+f	Na Batida do Coracao (2012)	/gyc3IwSLf41GXdyg84Z738mrW0D.jpg
+f	Natal dos Sonhos (2021)	/uP0q3jgvUKX0PhnWQFCCgFaLycw.jpg
+f	Natal em Evergreen Cartas ao Papai Noel	/xomRdiSwPuksuXuy8BwBZI5TWYN.jpg
+f	Nicky e o Feitiço do Dragão	/8BMipaETpMxHUCnyvbpAgrtC0jJ.jpg
+f	Nina: A Heroína dos Sete Mares (2023)	/hCRZCkQScaK0cg2tfgqNZKYgff4.jpg
+f	O Caminho para a Eternidade (2010)	/w6R4s7pLz8vxfK7YU76iUkwoVUi.jpg
+f	O Casamento da Avó	/hKbQjE5ZcZUpuzApEjyoVCUWwdx.jpg
+f	O Coelhinho de Veludo (2023)	/nR0yGzpfJItaIGhYsBFZgv9wgiV.jpg
+f	O Despertar do Tigre	/w2efaHolCVmubFWZDxFgkc0ZKnx.jpg
+f	O Fantástico Halloween do Tubacão	/5gzWwHX8k3KtIzyRNDdwQONTlk2.jpg
+f	O Filho do Ace Ventura	/68peVUQJWAq2JGuhWSMorcewVoP.jpg
+f	O Futebol ou Eu (2017)	/5dl0B6Hetwr5ZZqNsxFK5fBw6EV.jpg
+f	O Garoto Formiga (2013)	/fdCz4EO46osXxZ93MNO4Uvb33mr.jpg
+f	O Garoto Formiga 2 (2014)	/aaczjMc3BJZBfqMULxgvHz1nkGW.jpg
+f	O Grande Urso	/sX563ahs4W9udg8J1nLeYk89yB9.jpg
+f	O Mar Não Está Prá Peixe: Tubarões à Vista	/eGqWxA0FFAExWJKDszwJiuUXm4.jpg
+f	O Maravilhoso Mágico de Oz - Parte 1 (2025)	/s4pK8Cpna56SbYbmFGgKyBvLj7A.jpg
+f	O Medalhão Perdido (2013)	/5HyJLsMXxlXJUiVUTW1YUVgONlf.jpg
+f	O Menino de Ouro	/7NrJ2OCTtTlcgGJA2PBNgnAi6UB.jpg
+f	O Menino e o Mundo	/pNdqVuROes4tdWSbHPu4sKnmlaJ.jpg
+f	O Que de Verdade Importa (2017)	/3e4w4EJKTLmdHc63y3oG6GYcv7N.jpg
+f	O Reino Gelado 3	/2Hr5ueymkkJPMPRF01gEPCkye8S.jpg
+f	O Reino Gelado: A Terra dos Espelhos (2018)	/r9o9YYuS1MKv1jsYu47hnWqqkC3.jpg
+f	O Ritmo da Selva: O Filme (2020)	/eRCfJ7jItEnk0AnLUHTuWA2dT1U.jpg
+f	O X do Natal	/A3QhzdgLaYtuxapMrl43mMAqpdL.jpg
+f	Octonautas e As Cavernas de Sac Actun	/wlizMbZByBYPOC4i2AN64e4W1iM.jpg
+f	Os Irmãos Guardiões	/aXBEMz3Y0cWL7ER5QsnvfCHUCoU.jpg
+f	Os Jovens Titãs Assistem A Space Jam (2021)	/7bdNPv3vsLXhUTrVhweTSGiqEwp.jpg
+f	Os Octonautas e As Cavernas de Sac Actun (2020)	/wlizMbZByBYPOC4i2AN64e4W1iM.jpg
+f	Os Peludos (2022)	/q0poNkSayOtlwRzY6MKHTQcBauq.jpg
+f	Os Smurfs e a Flauta Mágica	/qHMA03s2zf9SWjNsdYfNKZkZOoI.jpg
+f	Os Tênis Encantados (2022)	/ju8duC4TXVqRTePcEww9VVtXbxU.jpg
+f	Pachamama	/9MP51jJ3ksNy0zXqkuhF8mgOPMJ.jpg
+f	Pai a Gente Só Tem Um (2019)	/9nXZlC30NAusrgxbWXahRs8zKfC.jpg
+f	Pai a Gente Só Tem Um 2: Uma Sogra no Ninho (2020)	/m23iy242Sz0ei9D9NrEnBEZlSFm.jpg
+f	Pai em Dobro (2021)	/y9k5MjbLsCftyrQ4ec6bPmRtORf.jpg
+f	Paisagem de Natal	/m7R867EpnhrmKPywym7EEf5YEyp.jpg
+f	Paraíso Perdido: O Caminho para Eternidade 2	/nHRiCbGRtNLnX0r3vOcKTbg3XUn.jpg
+f	Patas, Ossos e Rock ’n’ Roll (2015)	/yQqEHbFCZFgRxmxhqCOMK3IS3dO.jpg
+f	Patolino: A Ilha Fantástica	/gxUjv0g1BkNdVQkvBE99Y918DpN.jpg
+f	Pee-wee's Big Holiday	/k5bZS2NsgVswuThBfyJYaV6T6zu.jpg
+f	Perdido na Montanha (2024)	/620FhRxTk7e9GBXwtYv8Wk3DRJf.jpg
+f	Perlimps (2023)	/fhb1IwiU2vO1MXMYRRIjF5NPAXt.jpg
+f	Pinocchio O Menino de Madeira	/5B5dWRlUOpmHjtvY0jQlsdMbHhY.jpg
+f	Piu-Piu Da a Volta ao Mundo (2000)	/uN5eJDFF5VuL8IuPVUdjI3Oe9Yd.jpg
+f	Poli II - O Fusquinha da Polícia	/bxw14KauuXSj4C2fZi0jlGkq2l4.jpg
+f	Projeto Natal dos Sonhos	/3MxP1rjMaTIuGCSXbH1GvC9RJxx.jpg
+f	Quando as Metralhadoras Cospem	/3J3yL1PGIIppDg80hsYzmVis6Zs.jpg
+f	Quem Vai Salvar o Natal 2 (2025)	/72rWDqGgOkEcKxf4iQqHwzF7JDE.jpg
+f	Rabbids: A Invasão - Missão Para Marte (2021)	/3hUhVddNyhKPPphivineFbXQi4.jpg
+f	Racetime - Hora da Corrida (2018)	/ql1LTDbfa5InwtvIdkzORxUZdTL.jpg
+f	Rainha do Natal (2021)	/2EiFqwRpT434FFdKYD6wIZAqlM1.jpg
+f	Romeu: O Vira Lata Atrapalhado	/tkeZApwgdXLjZPiGb1jVl489LoS.jpg
+f	Scooby-Doo - A Ameaça do Meca-Chorro	/1NTbTbimfGSeT2zGCdQgVvX0LCt.jpg
+f	Scooby-Doo! Abracadabra-Doo (2010)	/58oLctrdVbjq6Wk8zfyFsq2PSAg.jpg
+f	Scooby-Doo! Gol de Fantasma	/mxIH63VTEYXhpycuHCaYq95jAhK.jpg
+f	Scooby-Doo! Jogos Assombrados	/6bi8bBWfZKBvAgewRCcdNApIkon.jpg
+f	Scooby-Doo! Loucura do Monstro da Lua	/85RYP3F4tr1BVbw6btzJey9CClU.jpg
+f	Scooby-Doo! Mistério na Lutamania (2014)	/rZnIj2r5OPqJBy7XuVhOUyzG4ui.jpg
+f	Scooby-Doo! e a Maldição do Frankenstein	/ywa5freRQyA7GrV9Dvi4YjIMxfh.jpg
+f	Snoopy	/q6Y1vzn2BhOvHeniE9u933NjOAi.jpg
+f	Snoopy Apresenta: A Escola da Lucy (2022)	/agmU7id6kD3KO3GifVqO350rjBv.jpg
+f	Snoopy Apresenta: Para Mamãe Com Amor (2022)	/so0EzfHLZBUxb0gtpbA7ZpQNlz0.jpg
+f	Snoopy Apresenta: São as Pequenas Coisas, Charlie Brown (2022)	/h7RGXfOtMnMds1G2TdaCKuS0Rqw.jpg
+f	Spidey e Homem de Ferro: Vingadores Unidos! (2025)	/fFHJ5KY6uYg6AHNpYcz0ufBeQBE.jpg
+f	Super Wings: Em Velocidade Máxima (2023)	/2ZHdux1976LH4rKeggaX9DCbahB.jpg
+f	Tainá Uma Aventura na Amazônia	/1eWXD2818d5VVHhayLIOvyTI9wy.jpg
+f	Teen Beach 2	/dw6MPw55CKQWhme6nv2LmX6mNYK.jpg
+f	Teen Titans Go! See Space Jam	/7bdNPv3vsLXhUTrVhweTSGiqEwp.jpg
+f	Tem Alienígenas no meu Quarto (2018)	/25KcoQPWwftvPzRRGGFB3I8Cnx8.jpg
+f	The Cheetah Girls Um Mundo	/pR7dcmH631XUZZJScGjoR7o5qtj.jpg
+f	Thor - A Lenda de Valhalla (2011)	/wiGjq96N1oGpFLCnBLO7Tu65BcM.jpg
+f	Tito e os Pássaros (2019)	/3ymTnRmZ9F7WICOAmYNMECF7bgQ.jpg
+f	Turma da Mônica: Laços (2019)	/mZ9BeuuvvurtCcZpUtwmxUtNK0i.jpg
+f	Turma da Mônica: Lições (2021)	/gzaLnQ2CctXaHqatSlRbSVp8Bh4.jpg
+f	Um Acampamento do Barulho (2017)	/3MKctBpU3fobuCpFsjN3xBwUcDh.jpg
+f	Um Mistério de Natal (2022)	/2NXBuV3xsweIIZeE89O8qFkoZDZ.jpg
+f	Uma Troca de Natal (2018)	/bv2VM4BR6JOayiH8RoRnKE6kTDC.jpg
+f	Uma Turma Divertida: A Caminho de Casa	/kOSoIudxBZWfeoBS0SHmeb5XoQC.jpg
+f	Under Wraps: Uma Múmia no Halloween 2 (2022)	/gLUmgjn4MxkciKeSLbirX4Jr8Zj.jpg
+f	Viagem Gelada: O Resgate do Urso Polar (2022)	/4TwxIbnEwvoRAWyHrIU66HUiOKP.jpg
+f	Victoria e Mistério (2021)	/dLPNyA7ijz3T3cu2tLSkSQajXwY.jpg
+f	Wheely - Velozes e Divertidos	/dv3bCotHeaIrXEtqZGCEsnwe9zQ.jpg
+f	Zambezia	/kWn5Ky57rwSi4utp5geFefLwK6M.jpg
+f	Zoe e Raven: Os Doze Presentes de Natal (2018)	/o8lQpqYMY9CW4MvhLbb9sesXZxy.jpg
+f	Zog e os Doutores Voadores (2021)	/fEQRCAScwpr6PwEhk6VXqtkBz8P.jpg
+f	Zoo: Uma Amizade Maior que a Vida (2018)	/cMcKGUEKXeNZwhJizfsmNcFp6F0.jpg
+s	A Cara do Pai	
+s	A Terra dos Meninos Pelados	
+s	Acorda, Carlo!	
+s	Acredite e Verdade	
+s	Ba Da Bean	
+s	Bake Off Brasil - Cereja do Bolo	
+s	Biduzidos	
+s	Clara e o Chuveiro do Tempo	
+s	Criadores de Diversão	
+s	Desapegue Se For Capaz	
+s	Deu a Louca no Tempo	
+s	Gecko's Garage	
+s	Go Buster!	
+s	Headspace - Guia para Dormir Melhor	
+s	José Comilão	
+s	L Pop	
+s	Little Angel	
+s	Lupi e Baduki	
+s	Milo	
+s	Minha Mãe Cozinha Melhor Que a Sua	
+s	Missao 347	
+s	Morko e Mali	
+s	Morphle	
+s	Mundo Mistério	
+s	Nivis: Amigos de Outro Mundo	
+s	O Menino Maluquinho	
+s	O Pequeno Furry	
+s	O Relogio da Aventura	
+s	O Show da Luna	
+s	Os Mistérios de Rock Island	
+s	Os Sustos Ocultos de Frankelda	
+s	Pipoca da Ivete	
+s	Remy & Boo	
+s	Seja Nosso Chef	
+s	Shasha e Milo	
+s	Silly Sundays	
+s	TV Colosso	
+s	Terra dos Meninos Pelados	
+s	Troy o Trem	
+s	Tuca, o Mestre Cuca	
+f	10 Horas Para o Natal (2020)	/zQF84E6xXSPur1gEbyKJ2P1BECp.jpg
+f	A Criação (2023)	/bk68yiDGr4saE6ICqdBWvt48CmG.jpg
+f	A Estrelinha Mágica	/vW6Lfqd7GdL3VvXTS4meCg7xxCg.jpg
+f	A Garota Invisível (2020)	/msJs7UwmWUd7iql36JoN4Rp0hoK.jpg
+f	A Língua do Amor (2021)	/tHQfvbxUHlkHKAhraRBIdSUA5Xd.jpg
+f	A Magia de Sonhar (2022)	/m0kNfI6RnLzoH2e7l2dButHKF9T.jpg
+f	A Oração Não Falha (2016)	/pP4c1hBnWFbjEOLsHtzCdi1sCWW.jpg
+f	A Outra Filha	/haEmcKQbGeIyrEVQMmWK2dtSM0A.jpg
+f	A Pequena Sereia: A História de Ariel (2008)	/qW6uvSFzHIJm9Y8ZfFuTl71HxMh.jpg
+f	A Princesa e o Feitiço do Tempo (2022)	/t6Q6B0Iv3n9Vrrc4VcYgYS8y28y.jpg
+f	A Profecia	/kXqgL16ywoURIOj0gJQeCLJc28W.jpg
+f	A Travessia (2021)	/kF1btKfOUj28DMX7H9QOsMmuIoV.jpg
+f	A Viagem Encantada	/vWNsfLp5jyVdAHtPZluqAzHm5m1.jpg
+f	A Virada (2003)	/gP8SLm29PL31W8Un77BANx0m3Dx.jpg
+f	Abelhinhas	/x0GWPChe0bZTpDIPJjsYnlaIDnt.jpg
+f	Abá e Sua Banda (2025)	/2494cJdyc8AM0UubMlmJWibbTHw.jpg
+f	Aladim e a Lâmpada Maravilhosa	/qLSJZGAABk04NgdPzWWy8dm1Oj8.jpg
+f	Alice dos Anjos	/1eaNYp8sgO0SUPoolQPIzICvvfM.jpg
+f	Alice no Mundo da Internet (2022)	/5TFbrqLvB6eCXSbe208SUVzAyBd.jpg
+f	Além da Lenda (2022)	/mV7o1s7q60nIAAqPHo0rHzAFyy5.jpg
+f	Além da Lenda - O Filme	/mV7o1s7q60nIAAqPHo0rHzAFyy5.jpg
+f	As Aventuras de Fujiwara Manchester O Filme	/4qDfyJ9BucztiShYjZLszxsILj5.jpg
+f	As Aventuras de Poliana: O Filme (2023)	/ndeBRNkeWLIjf842eJBp3tWWLw3.jpg
+f	As Aventuras de Porco e Amendoim (2022)	/9JeqMDjMWyv6Dnr7jTZi73Q2o9I.jpg
+f	As Aventuras do Avião Vermelho	/bm36yywO5Dhz9G6MYWuGLjMA993.jpg
+f	As aventuras de stinky dog	/bToyfmalpcAd5jZFnv8XcWu644L.jpg
+f	Batman Lego: O Filme - Super Heróis Se Unem	/kMULqTVLgbrjfcLzSsSWAjlc6Tj.jpg
+f	Beatriz Vira-folhas	/vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg
+f	Bobbleheads: O Filme (2020)	/tGm4xo1fVDzXYBm5La0VeZkbmLW.jpg
+f	Bonga, o Vagabundo	/9CK9QCIf01XeZfHTwg1unBUcjCu.jpg
+f	Carrossel - O Filme (2015)	/7mFT1RnjzI83o65kh6NRsg2P8V8.jpg
+f	Carrossel 2: O Sumiço de Maria Joaquina (2016)	/D5L9rLe9rWEA9wNXOtJt2jo1J1.jpg
+f	Chip e Potato: A Viagem de Férias	/d1SCYgPFoqJzNO43HVramHMPkMb.jpg
+f	Conni e o Gato (2020)	/mRhxrKZ68iTrI8VjJlNBBExkVjZ.jpg
+f	Contra Corrente	/9aBI8bEh9PvrCBjaicggTxuAede.jpg
+f	Coração de Pai	/cwUjKVme08yeezWOvCQfwkYYB59.jpg
+f	Crazy Racing (2021)	/i99kjvBWWwH1qtUDt3TBIFz6gAz.jpg
+f	D.P.A. 3: O Filme - Uma Aventura no Fim do Mundo (2022)	/orXhDQCtC086ccqUdkwOwZqN0kQ.jpg
+f	D.P.A. 4: O Fantástico Reino de Ondion (2025)	/nbof7tfNUpLsecCuYAKTBq27TDz.jpg
+f	D.P.A. Detetives do Prédio Azul - O Filme (2017)	/4ezEwZp2gUCfiT5STguLWNV4BYR.jpg
+f	D.P.A. e a Biblioteca Banida (2023)	/2jQ7Wtm6MNNn5J8rleBJrwSkedu.jpg
+f	David e os Duendes de Natal	/bGAkhpLoDsNddSRybFsrNM6kfAF.jpg
+f	De Portas Abertas Para o Natal	/unx4NqfNrgjQakldngLN8fIDxYX.jpg
+f	Detetives do Predio Azul	/2LH9E43vriqJNO8YMGENmfE0uhK.jpg
+f	Detetives do Predio Azul 2	/2LH9E43vriqJNO8YMGENmfE0uhK.jpg
+f	Deu Preguiça (2024)	/9esVIoVu17eqOBuZM8yDIDw6j5R.jpg
+f	Dragon Ball Super: Broly (2018)	/tuay76gZt7kOIb806hTzIktsQDT.jpg
+f	E Agora Mamãe Saiu de Férias 2… E Levou A Família	/b8m6uEOnTB1bqDQVl0Fu4XNxXAv.jpg
+f	E Agora? A Mamãe Saiu de Férias! 2... E Levou a Família (2020)	/b8m6uEOnTB1bqDQVl0Fu4XNxXAv.jpg
+f	Em Busca do Anel Perdido (2023)	/ge3TbVIHZrnaWz2LKwtK5My7Flq.jpg
+f	Em Busca do Barco Perdido (2021)	/5tx9EVz5p7WAvqzCdY5VrgukX1v.jpg
+f	Enaldinho e o Mistério da Lagoa (2023)	/mRnthkrCp0hbsTY06Wa5u9LWyxS.jpg
+f	Enfrentando a Barra	/foMww5B4dbQdoqVeYI4hIDKIDRz.jpg
+f	Entre Pais e Filhos	/mBDcrIfS05tey1qF575wxMICqSy.jpg
+f	Eu e Meu Avô Nihonjin (2025)	/v0h1ag6nwXHDP1hNpxDgtgPNc7P.jpg
+f	Fabulosos João e Maria	/3jrUTMpGk8k2i7djywahU3mtQZp.jpg
+f	Fala Sério, Mãe! (2017)	/p4YiseA6zPrXQMAJ7dj9GxCTHmo.jpg
+f	Foodiverso Uma Galáxia em Perigo	/ccqk2sgua9GChsWL7PEExiK7SP5.jpg
+f	Fuga pela Fronteira (2020)	/yTrKZdCoARyXmuDBX7rahgrydhm.jpg
+f	Galinha Pintadinha 1	/bIZRBnn8djbEvi8AI8MymPqqekl.jpg
+f	Gump 2 - Aventura em Dobro (2024)	/3zjnqMQTdtJojKerQkMRDH2SOgk.jpg
+f	Hora do Blec - Planeta Blec	/zF8bgoahgNOaHtZDTmExapsfiN6.jpg
+f	Irmão do Jorel - Especial Carnaval Bruttal (2022)	/z5PaKPZ6UQUH4XMW4r1kt33m0KU.jpg
+f	Irmão do Jorel Especial de Natal Irmão do Noel	/mxW52O017kOnxRob4Df8sSMYt8S.jpg
+f	Joey e Anna - Mundo de Aventuras (2022)	/15Nz91i5zCBvh8LiHgZs6L1Whhu.jpg
+f	Juvenal e o Dragão (2024)	/swOOaq4Qp3dChOXk60uWkKUKQif.jpg
+f	Laura e a Estrela	/3bB2cZWSuoUfK3jK74myRxayuSz.jpg
+f	Lua de Cristal	/ykEm0EvCtGI0727XK6xt7fCbUlQ.jpg
+f	Luccas Neto em Duas Babás Muito Esquisitas	/1qR5zAj6d0r7qoB9ONEV52l8EoY.jpg
+f	Luccas Neto em O Hotel Mágico 2	/wEUlxyFHZ838xnjWk1MrWeumVWw.jpg
+f	Luccas Neto em: 2 Babás Muito Esquisitas (2021)	/1qR5zAj6d0r7qoB9ONEV52l8EoY.jpg
+f	Luccas Neto em: A Gincana Na Netoland (2022)	/pX0diuVyLlOOs6YiqXrdpDVEQoX.jpg
+f	Luccas Neto em: Acampamento de Férias 3 (2021)	/nTmYMM7divfQx6CrGUEnU0EbLEZ.jpg
+f	Luccas Neto em: Dia das Crianças (2019)	/2X72qzoUWB92tdtZfFNn7e3ARkA.jpg
+f	Luccas Neto em: O Fim do Natal (2019)	/qvbG8HGZADCUBhZyy8f029KviKW.jpg
+f	Luccas Neto em: O Hotel Mágico (2020)	/ggVEV9z7k3Fd2DqnDiSudVCgCU3.jpg
+f	Luccas Neto em: O Mapa do Tesouro 2 (2021)	/qhMv2uDyraW3s9t30FFfkauDyI9.jpg
+f	Luccas Neto em: O Meu Aniversário (2023)	/jYvm8UD5ETdiUJ4rFGgfFdedgcS.jpg
+f	Luccas Neto em: O Plano dos Vilões (2022)	/p4ck2CY4r01FXkOXz4TwJcaSiPf.jpg
+f	Luccas Neto em: Perdidos na Noite de Natal (2018)	/sCHCa1y3JpR5KynKtsR53ngFAql.jpg
+f	Marco e Nonno	/lgEnZXUE2U6dqXZPU8fZbuBkViB.jpg
+f	Masha e o Urso (2016)	/zZZDHukS9VOpicduVl8oR4imSSt.jpg
+f	Masha e o Urso O Filme	/zZZDHukS9VOpicduVl8oR4imSSt.jpg
+f	Meninas Não Choram (2024)	/gdX8St8uRIeTtwvRQMI3wQCpknb.jpg
+f	Meu Amigãozão: O Filme (2022)	/arTxhqrL5gbIdZh4My7PZceTdpq.jpg
+f	Milagros: Uma Ursa Extraordinária (2023)	/srGK179sVHiuk4gwIQKGvnRtVJs.jpg
+f	Minhocas	/75DzWw4XBC61sdBsIqR6DviT9qe.jpg
+f	Na Rédea Curta (2022)	/rkGIrww1XY61uKVHi3jPW3HCSN8.jpg
+f	Natal sem Filtro (2022)	/ovsE4gTvEetIRaZQnCa52otOVU9.jpg
+f	Natal, Reforma e Amor (2022)	/qMCtOm0GNaO4qUeV76XEPwzyhLJ.jpg
+f	No Meio da Rua	/khPz8KAy889M5DKePL8lMcz1UFM.jpg
+f	O Cinderelo Trapalhão (1979)	/r7rTd4fzL9NgrslkYOZBGKAhja1.jpg
+f	O Clube do Tesouro (2024)	/shKztvANU0Lqo1WB4QU6wT0cuft.jpg
+f	O Começo	/69OXF3xeC6jVbnlLpOl31vofJxY.jpg
+f	O Despertar dos Poderes	/8WqHHfh4n7xMaYPF9wHq6Q4Tzk1.jpg
+f	O Fusquinha de Polícia	/nh65HisHokHajVOtdwIs02s6nQI.jpg
+f	O Garoto de Ouro	/tbcNJAsBXZqgRQ6xnMMSyFz76ob.jpg
+f	O Grilo e a Formiga (2023)	/9U4oa0E53WcEERxqOLl0enyzH2J.jpg
+f	O Incrível Monstro Trapalhão (1980)	/m7iUJv3KGBnTOAbbacnMpje1esf.jpg
+f	O Jardim da Fé (2021)	/9Y2OMKaJ6e6byrum4irkJ5wGzMG.jpg
+f	O Legado (2020)	/rpJt3tnGA2zCYSlHIpH8rgDiP8z.jpg
+f	O Melhor da Neve (2022)	/g8yTNX5aaDZdpg5FG73cLWSWA1y.jpg
+f	O Meu Pé de Laranja Lima	/byQdlUKvtQImx2p1voT9cXN07rA.jpg
+f	O Noviço Rebelde (1997)	/p2mNObUhU3DJXyQtDL1ZsKsiScv.jpg
+f	O Pergaminho Vermelho (2020)	/7W8sLUGJqe2jByIe4cAYZFwTZL6.jpg
+f	O Radicão (2018)	/AqH1hjH7sAmPGuFoK9zugLmPsr9.jpg
+f	O Relógio Encantado (2020)	/4k0WZtJOzO5xIR9AhVwrrfbHXRt.jpg
+f	O Segredo dos Anjos (2014)	/jOgGvbVrlcCcnmRByHbzJWtGPVo.jpg
+f	O Segredo dos Diamantes (2014)	/1ltS2h0XBKCyw6kEOs0cKLQ39DP.jpg
+f	O Show da Luna – Das Ilhas ao Continente	/lbc7jVWjJc3FZX8vSDnmGCVNVEr.jpg
+f	O Show da Luna: Bichos na Fazenda (2019)	/bbECz3sNhmj3eSzBVtj13CnZ5e4.jpg
+f	O Sonho de Clarice	/5vZaN787XwW5l49eJ8rPz5qvyhf.jpg
+f	O Tesouro Perdido (2020)	/jBHbH1qPhksi4SWfXIS02bbRyEL.jpg
+f	O Trapalhão e a Luz Azul (1999)	/8U7ZBMPIuFHT9AuOLYWUVbFwsO0.jpg
+f	O Trapalhão na Arca de Noé (1983)	/2iTCBIpdgAlLxVycmyZ5ZTafxeT.jpg
+f	O Trapalhão na Ilha do Tesouro (1975)	/cR9tU9Y2TL7yjf7WRzNtA2ekpSf.jpg
+f	Os Aventureiros – A Origem (2023)	/qKyfHivRX3wRbY4zgN1oFdjqBqH.jpg
+f	Os Barkers e Os Gatos (2020)	/3GaPpXt40bBnvjEIDaTdyUnSad2.jpg
+f	Os Heróis Trapalhões - Uma Aventura na Selva (1988)	/lzMEN8amxrPMN4TlENgH7DOi0q3.jpg
+f	Os Trapalhões e o Rei do Futebol (1986)	/Sj5cH5kJa79fvA2Pw5nL3n5Ouu.jpg
+f	Os Trapalhões na Guerra dos Planetas (1978)	/cU1M9bCqxrHZZvP2p9C79L8iZ5.jpg
+f	Os Trapalhões na Serra Pelada	/wYwUK4lmYx5bhb2Mprxy3j1tJ8q.jpg
+f	Os Trapalhões na Terra dos Monstros	/bfzIrFwrYMq36TnHsGxj3IYXyL6.jpg
+f	Os Trapalhões no Rabo do Cometa (1986)	/2DGNbWQKpTwbugIOIRuMiMG1Gmv.jpg
+f	Os Três Mosqueteiros Trapalhões (1980)	/aWvE2QfjyRMQVUPiiiU0CLVO8xL.jpg
+f	Os Vagabundos Trapalhões	/ujUGAGdxM7fPc0LwooYq7FyG8Qq.jpg
+f	Passagem Secreta (2022)	/1NB89sWY4coysIN9xyKMmJ3H7s0.jpg
+f	Peixe Vivo	/ahRYsk9P2jiYiLR2elUujtMBvbT.jpg
+f	Pinguins: Vida ao Extremo (2020)	/gliWtVkDZ3PrVAzbd4cqNv0SWEn.jpg
+f	Placa-mãe	/mQytxHlGSqSs2oVQuC9ns91iiqk.jpg
+f	Poropopó	/h8BArXgNdlOwm21P3aF5OoNgvcQ.jpg
+f	Pororo - Aventuras no Castelo do Dragão	/thtzHB72hdrsrKSm5kYVr3MMEM3.jpg
+f	Presente de Natal (2020)	/mSmFm8KkCnF0eOaOgmmJDDN7gse.jpg
+f	Purl	/A8to7TlVMBwMuDgi2DJ9rVJsobE.jpg
+f	Reforma e Amor	/qMCtOm0GNaO4qUeV76XEPwzyhLJ.jpg
+f	Riki: O Rinoceronte Corajoso (2020)	/gUcmK9VcMLRMPvpbaKW0Rqekrcx.jpg
+f	Roubo do Cão	/qDfWnbel7HW9TCXmtnoK0iuflsm.jpg
+f	Se Liga na Turma da Mônica, Vol. 1 (2011)	/i93lsJBkxspmxkevghgLDgh6n4F.jpg
+f	Sebastiana	/oSb3z4oWXdNIUCPnxIWaqSfEGSj.jpg
+f	Smilinguido em Histórias de Formiga	/mazUHv8yTxulJXLgMk6ooFOwKi6.jpg
+f	Smilinguido em Histórias de Formiga 2	/9YCBpbPbKrWJFmCTPnjbWWrT2mq.jpg
+f	Smilinguido em Moda Amarela	/kJqKXPHNbwWuOzULFSyVk5BcO3J.jpg
+f	Sobre Rodas (2017)	/2U4dpEdHlRO19jaSu6QecSSsTaO.jpg
+f	Sparkle: Um Conto Mágico (2023)	/cS1XzPqKJqgVBp78Ijth3SEtVwX.jpg
+f	StarBeam - Aventura de Ano-Novo	/mKsXvzNdMJ6MhqNsO45zLdnyncS.jpg
+f	Super Monstros Salvam o Natal (2019)	/vsevvBL09foTh3Ljbh9fn3Sky5z.jpg
+f	Super Urso Um Resgate na Cidade Grande (2019)	/mOQEn51mD518IXuILNWezEwyOAE.jpg
+f	Super Xuxa Contra Baixo Astral (1988)	/11cU6Ni4opBaPWrb9orC1yPhOUc.jpg
+f	Tainá 2: A Aventura Continua (2004)	/aIBdGH3AV2Hni30KWwuq76XN1ty.jpg
+f	Tainá 3: A Origem (2011)	/rl4PLInhMLGxRS8sjYQhmnteU71.jpg
+f	Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul	/jT3NbEB4gZAct1FmLNVKyuj1DcW.jpg
+f	Tarsilinha	/szoK1qZ0YThXajLnkE8l7wygXpG.jpg
+f	Teca e Tuti Uma Noite na Biblioteca	/714PRioheNIkcVCVvhDr03hpMCx.jpg
+f	Toy Story de Terror! (2013)	/l322MKyX8QDXd0ndsXKf8YObfl2.jpg
+f	Tromba Trem: O Filme (2022)	/oZiUVkDFsda2AZBQmuFkKlrYuA0.jpg
+f	Tromba Trem: O Filme (2023)	/oZiUVkDFsda2AZBQmuFkKlrYuA0.jpg
+f	Turma da Mônica Apresenta: Cebolinha	/gT5LyBtrwoIOQffnEuS0BGbg4yN.jpg
+f	Turma da Mônica em Cine Gibi 3: Planos Infalíveis	/tgQH0Z2dFxgVN6l9mh94720J6ad.jpg
+f	Turma da Mônica em Uma Aventura no Tempo	/4gtgUYAngSN6NlFX2ybJSDKCSVE.jpg
+f	Um Amor com Sabor de Natal (2022)	/kIV1ZYWl0EFbB0TXI2MNre6uLUV.jpg
+f	Um Mundo Encantado	/r3RRu2joBRWoKh5Qb4vdLuBpcPm.jpg
+f	Um Paparazzi Animal	/7yeHtZDBVD6DiMQYSb2OJIPKQLM.jpg
+f	Um Tio Quase Perfeito (2017)	/vxBG1DIwfnNTzq6BIHIkWIXdR4t.jpg
+f	Um Tio Quase Perfeito 2 (2021)	/7tsMon5xC1pJI8dbJ2NpWCq3CnC.jpg
+f	Uma Escola Atrapalhada (1990)	/w6alKvMWu6od35k1rZalHL6pPRx.jpg
+f	Vera - Sonhos de Inverno	/oBUKoeZNhHppEmGlhbNZPDBTgiW.jpg
+f	Xuxa e os Duendes	/v69LPA006babc7fS12PT2fvEAnK.jpg
+f	Xuxa e os Duendes 2 No Caminho das Fadas (2002)	/iwiUW35R0NXLA9sGUg5MW9Veomp.jpg
+f	Zoando na TV	/6RUfwLVTuAjCQsoC3itgcwqUGm3.jpg
+f	Zuzubalândia - O Filme (2024)	/gVCdrPZcWR5YemkyogkZywtUOr1.jpg
+s	7 Chances Para...	
+s	A Casa do Mickey Mouse	
+s	A Pracinha	
+s	A Tropa da Roça	
+s	Academia Unicórnio	
+s	Agente K.C	
+s	Angry Birds- Summer Madness	
+s	Animacars	
+s	Antiks	
+s	Arvolândia	
+s	As Aventuras de Minuano Kid	
+s	Barbearia do Pão	
+s	Beorne Show	
+s	Beyblade Burst: Surge	
+s	Bob, o Construtor	
+s	Bubu e as Corujinhas	
+s	Buuu - Um chamado para a aventura	
+s	Catalendas	
+s	Conheça Homem de Ferro e seus Amigos Incríveis	
+s	Cosmo O Cosmonauta	
+s	D.P.A. - Detetives do Prédio Azul	
+s	Dino the Dinosaur	
+s	Diário de Pilar	
+s	Dora e Seus Amigos: Na Cidade!	
+s	Dora, a Aventureira	
+s	Doug - O Robô Curioso	
+s	Em que lugar da Terra está Carmen Sandiego	
+s	Ethan o Caminhão Basculante	
+s	Eva, a Coruja	
+s	George, O Curioso	
+s	Gus: O Pequeno Cavaleiro	
+s	High School Musical: A Série: O Musical: Cante Com A Gente	
+s	Histórias Assustadoras do Mickey	
+s	Homem-Aranha: Ação Sem Limites	
+s	Irmã ao Quadrado	
+s	Kick Buttowski: Um Projeto de Dublê	
+s	Kung Fu Panda: O Cavaleiro Dragão	
+s	MYTIKAH O Livro dos Heróis	
+s	Maya e os 3 Guerreiros	
+s	Mega Man- Fully Charged	
+s	Megamente Domina!	
+s	Mestres do Universo: Histórias de Eternia	
+s	Metalder, o Homem Máquina	
+s	Metegol: Underdogs United	
+s	Miliki Family	
+s	Mini Caminhões	
+s	Mira, a Detetive do Reino	
+s	Mistérios Animais	
+s	Mundo Bita	
+s	O Cãozinho Esperto	
+s	Os Ho-ho-límpicos	
+s	Os Invencíveis CarrosMonstros	
+s	Os Padrinhos Mágicos: Mais Mágicos Que Nunca	
+s	Os Padrinhos Mágicos: Um Novo Desejo	
+s	Pergunte aos StoryBots	
+s	Pindorama	
+s	Power Rangers: Força Animal	
+s	Power Rangers: Ninja Storm	
+s	Pretzel e os filhotes	
+s	Rugrats	
+s	S.M.A.S.H.! Acampamento de Super-Heróis	
+s	Salsicha e Scooby Atrás das Pistas	
+s	Sereno: O Panda Zen	
+s	Simba: O Rei Leão	
+s	StoryBots: Hora da Resposta	
+s	Superman: A Série Animada	
+s	Superzoo	
+s	The Pink Panther Show	
+s	Tigue e Lupa: Os Detetives	
+s	Toontorial	
+s	Tordesilhas	
+s	Transformers: A Centelha da Terra	
+s	Um Dia em Família com a Disney	
+s	Uma Maldição de Família	
+s	Zack e Cody: Gêmeos a Bordo	
+s	Zouk a Bruxinha	
+s	cientista	

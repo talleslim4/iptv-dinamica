@@ -231,8 +231,25 @@ public final class CatalogoRemoto {
         });
     }
 
-    private static void marcarInfantis(String fichas, String detalhes) {
-        if (fichas == null) return;
+    /** Sem as fichas do site, vale a lista de títulos infantis que vem no app. */
+    private static void infantisDoApp(Context ctx) {
+        try (java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(
+                ctx.getAssets().open("infantil.txt"), "UTF-8"))) {
+            String linha;
+            while ((linha = r.readLine()) != null) {
+                String[] c = linha.split("\t", -1);
+                if (c.length > 1) INFANTIS.add(c[0] + ":" + c[1]);
+            }
+        } catch (java.io.IOException e) {
+            android.util.Log.w("CatalogoRemoto", "infantil.txt", e);
+        }
+    }
+
+    private static void marcarInfantis(Context ctx, String fichas, String detalhes) {
+        if (fichas == null) {
+            infantisDoApp(ctx);
+            return;
+        }
         Map<String, String> idade = new HashMap<>();
         if (detalhes != null) {
             for (String linha : detalhes.split("\n")) {
@@ -266,72 +283,30 @@ public final class CatalogoRemoto {
     public static List<Channel> carregarFilmes(Context contexto) {
         Fontes.atualizar(contexto);
         // Capas (TMDB), popularidade e "Em alta": arquivos do mesmo site, com cache de 6 h.
-        Map<String, String> capas = new HashMap<>();
         String fichas = textoComCache(contexto, "fichas");
         String detalhes = textoComCache(contexto, "detalhes");
-        marcarInfantis(fichas, detalhes);
-        String baseCapa = lerCapas(fichas, capas);
+        marcarInfantis(contexto, fichas, detalhes);
         Map<String, Integer> popularidade = lerPopularidade(detalhes);
         Map<String, Integer> emAlta = lerEmAlta(textoComCache(contexto, "destaques"));
-        Map<String, String> bases = CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
         Qualidade.carregar(contexto);
-        // Tela de 720p não precisa do pôster de 342 px: o de 185 px baixa 3x mais rápido.
-        if (baseCapa != null && alturaInterface() <= 720) {
-            baseCapa = baseCapa.replace("/w342", "/w185");
-        }
-
         final List<Channel> filmes = new ArrayList<>();
         final Map<Channel, Integer> ordem = new HashMap<>();
-        String[] letras = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"};
-        for (String letra : letras) {
-            String url = Fontes.filmes() + "filmes-" + letra + ".txt?v=" + System.currentTimeMillis();
-            String texto = baixar(url);
-            if (texto == null || texto.length() < 80) continue;
-            List<CatalogoFilmesSaimo.Filme> lista = CatalogoFilmesSaimo.parse(texto, bases);
-            for (CatalogoFilmesSaimo.Filme f : lista) {
-                String titulo = f.titulo;
-                if (f.ano != null && !f.ano.isEmpty()) titulo = titulo + " (" + f.ano + ")";
-                String caminho = capas.get(titulo);
-                if (caminho == null) caminho = capas.get(f.titulo);
-                String capa = (caminho == null || baseCapa == null) ? null : baseCapa + caminho;
-                // Melhor resolução medida primeiro (Qualidade): o player tenta nessa ordem.
-                List<Fonte> fontes = new ArrayList<>(f.fontes);
-                Qualidade.ordenar(fontes, null, bases.values());
-                Channel filme = new Channel(titulo, capa, GRUPO_FILMES, fontes);
-                Integer alta = emAlta.get(titulo);
-                Integer pop = popularidade.get(titulo);
-                // "Em alta" primeiro, na ordem do site; depois os mais populares; sem capa por último.
-                int peso = alta != null ? 1_000_000_000 - alta
-                        : (pop == null ? 0 : Math.min(pop, 900_000_000)) - (capa == null ? 1 : 0);
-                ordem.put(filme, peso);
-                filmes.add(filme);
-            }
+        basesFilmes(contexto); // confere o link e guarda a situação para a Central
+        String site = Fontes.filmes();
+        String indice = indiceValido(baixar(site + "indice.txt"));
+        if (indice == null && Fontes.filmesTemReserva()) {
+            site = Fontes.filmesReserva();
+            indice = indiceValido(baixar(site + "indice.txt"));
         }
+        if (indice != null) filmesDoLink(site, indice, fichas, filmes, ordem, popularidade, emAlta);
         Collections.sort(filmes, (a, b) -> Integer.compare(ordem.get(b), ordem.get(a)));
-        android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size()
-                + " (" + capas.size() + " capas)");
+        android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size());
         return filmes;
     }
 
     private static int alturaInterface() {
         android.util.DisplayMetrics m = android.content.res.Resources.getSystem().getDisplayMetrics();
         return Math.min(m.widthPixels, m.heightPixels);
-    }
-
-    /** fichas.txt: "capa: base" e linhas "f\ttítulo\tid\tpôster\tgêneros". Devolve a base. */
-    private static String lerCapas(String texto, Map<String, String> capas) {
-        String base = null;
-        if (texto == null) return null;
-        for (String linha : texto.split("\n")) {
-            if (linha.startsWith("capa:")) {
-                base = linha.substring(5).trim();
-                continue;
-            }
-            if (!linha.startsWith("f\t")) continue;
-            String[] c = linha.split("\t", -1);
-            if (c.length >= 4 && c[3].startsWith("/")) capas.put(c[1], c[3].trim());
-        }
-        return base;
     }
 
     /** detalhes.txt: "f\ttítulo\tano\tnota\tclassificação\tpopularidade\tpaís". */
@@ -430,7 +405,7 @@ public final class CatalogoRemoto {
             String texto = ler(cache);
             if (texto != null && texto.length() > 50) return texto;
         }
-        String baixado = baixar(Fontes.filmes() + nome);
+        String baixado = baixarFilmes(nome);
         if (baixado != null && baixado.length() > 50) {
             gravar(cache, baixado);
             return baixado;
@@ -440,7 +415,87 @@ public final class CatalogoRemoto {
 
     static Map<String, String> basesFilmes(Context contexto) {
         Fontes.atualizar(contexto);
-        return CatalogoFilmesSaimo.lerBases(textoComCache(contexto, "indice"));
+        File cache = new File(contexto.getCacheDir(), "filmes-indice.cache");
+        String texto = fresco(cache) ? ler(cache) : null;
+        if (texto == null || texto.length() < 50) {
+            // O índice é pequeno e todo mundo precisa dele: serve de teste do link.
+            texto = indiceValido(baixar(Fontes.filmes() + "indice.txt"));
+            int como = texto != null ? Links.PELO_LINK : Links.BACKUP;
+            if (texto == null && Fontes.filmesTemReserva()) {
+                texto = indiceValido(baixar(Fontes.filmesReserva() + "indice.txt"));
+            }
+            if (texto != null) gravar(cache, texto);
+            else {
+                como = Links.COPIA;
+                texto = cache.exists() ? ler(cache) : null;
+            }
+            Links.marcar(contexto, Links.FILMES, como, 0);
+        }
+        return CatalogoFilmesSaimo.lerBases(texto);
+    }
+
+    private static String indiceValido(String texto) {
+        return texto != null && texto.contains("base:") ? texto : null;
+    }
+
+    /** Arquivo do site de filmes: primeiro o link salvo; se ele caiu, o oficial. */
+    private static String baixarFilmes(String nome) {
+        String texto = baixar(Fontes.filmes() + nome);
+        if (texto != null && texto.trim().startsWith("<")) texto = null; // página de erro
+        if ((texto == null || texto.length() <= 50) && Fontes.filmesTemReserva()) {
+            texto = baixar(Fontes.filmesReserva() + nome);
+        }
+        return texto;
+    }
+
+    /** Os filmes vêm só do link salvo na Central (ou do oficial, quando ele não responde). */
+    private static void filmesDoLink(String site, String indice, String fichas, List<Channel> filmes,
+                                     Map<Channel, Integer> ordem, Map<String, Integer> popularidade,
+                                     Map<String, Integer> emAlta) {
+        Map<String, String> bases = CatalogoFilmesSaimo.lerBases(indice);
+        Map<String, Channel> porTitulo = new HashMap<>();
+        for (Channel c : filmes) porTitulo.put(c.name, c);
+        Map<String, String> capas = new HashMap<>();
+        if (fichas != null) {
+            for (String linha : fichas.split("\n")) {
+                String[] c = linha.split("\t", -1);
+                if (c.length >= 4 && c[0].equals("f") && c[3].startsWith("/")) capas.put(c[1], c[3].trim());
+            }
+        }
+        String baseCapa = "https://image.tmdb.org/t/p/" + (alturaInterface() > 720 ? "w342" : "w185");
+        for (char letra : "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".toCharArray()) {
+            String nome = "filmes-" + (letra == '#' ? "%23" : String.valueOf(letra)) + ".txt";
+            String texto = baixar(site + nome);
+            if (texto == null || texto.length() < 80) continue;
+            for (CatalogoFilmesSaimo.Filme f : CatalogoFilmesSaimo.parse(texto, bases)) {
+                String titulo = f.ano == null || f.ano.isEmpty() ? f.titulo : f.titulo + " (" + f.ano + ")";
+                Channel tem = porTitulo.get(titulo);
+                if (tem != null) {
+                    java.util.Set<String> urls = new java.util.HashSet<>();
+                    for (Fonte x : f.fontes) urls.add(x.url);
+                    for (int i = tem.fontes.size() - 1; i >= 0; i--) {
+                        if (urls.contains(tem.fontes.get(i).url)) tem.fontes.remove(i);
+                    }
+                    tem.fontes.addAll(0, f.fontes);
+                    continue;
+                }
+                String caminho = capas.get(titulo);
+                // Melhor resolução medida primeiro (Qualidade): o player tenta nessa ordem.
+                Qualidade.ordenar(f.fontes, null, bases.values());
+                Channel novo = new Channel(titulo, caminho == null ? null : baseCapa + caminho, GRUPO_FILMES, f.fontes);
+                Integer pop = popularidade.get(titulo);
+                Integer alta = emAlta.get(titulo);
+                ordem.put(novo, alta != null ? 1_000_000_000 - alta
+                        : (pop == null ? 0 : Math.min(pop, 900_000_000)) - (caminho == null ? 1 : 0));
+                porTitulo.put(titulo, novo);
+                filmes.add(novo);
+            }
+        }
+    }
+
+    /** A playlist do link salvo; se ele caiu, a oficial e, por fim, a última cópia. */
+    static String lerPlaylist(Context contexto) {
+        return carregarFonte(contexto, 7);
     }
 
     /** Texto de um endereço absoluto (fora do site de filmes), com cópia local de 6 h. */
@@ -465,7 +520,7 @@ public final class CatalogoRemoto {
             String texto = ler(cache);
             if (texto != null && texto.length() > 500) return texto;
         }
-        String baixado = baixar(Fontes.filmes() + nome + ".txt");
+        String baixado = baixarFilmes(nome + ".txt");
         if (baixado != null && baixado.length() > 500) {
             gravar(cache, baixado);
             return baixado;
@@ -474,6 +529,7 @@ public final class CatalogoRemoto {
     }
 
     private static String carregarFonte(Context contexto, int indice) {
+        final boolean playlist = URL_PLAYLIST.equals(FONTES[indice].url);
         File cache = arquivoCache(contexto, indice);
 
         if (cache != null && fresco(cache)) {
@@ -485,7 +541,13 @@ public final class CatalogoRemoto {
 
         String endereco = "Saimo".equals(FONTES[indice].nome)
                 ? Fontes.canais() + "catalogo.txt" : FONTES[indice].url;
-        String baixado = baixar(endereco);
+        String trocado = playlist ? Links.trocado(contexto, Links.CANAIS) : "";
+        String baixado = trocado.isEmpty() ? baixar(endereco) : baixarPuro(trocado);
+        int como = Links.PELO_LINK;
+        if (!trocado.isEmpty() && Links.contarCanais(baixado) == 0) {
+            como = Links.BACKUP;
+            baixado = baixar(endereco);
+        }
         android.util.Log.i("CatalogoRemoto", FONTES[indice].nome + ": "
                 + (baixado == null ? "sem resposta" : (baixado.length() / 1024) + " KB")
                 + (valido(baixado, FONTES[indice].catalogo) ? "" : " (inválida)"));
@@ -493,10 +555,12 @@ public final class CatalogoRemoto {
             if (cache != null) {
                 gravar(cache, baixado);
             }
+            if (playlist) Links.marcar(contexto, Links.CANAIS, como, Links.contarCanais(baixado));
             return baixado;
         }
 
         String antigo = cache == null ? null : ler(cache);
+        if (playlist) Links.marcar(contexto, Links.CANAIS, Links.COPIA, Links.contarCanais(antigo));
         return valido(antigo, FONTES[indice].catalogo) ? antigo : null;
     }
 
@@ -517,7 +581,7 @@ public final class CatalogoRemoto {
 
     /** Evita gravar página de erro ou resposta truncada. */
     private static boolean valido(String texto, boolean catalogo) {
-        if (texto == null || texto.length() < 500) {
+        if (texto == null || texto.length() < (catalogo ? 500 : 40)) {
             return false;
         }
         if (catalogo) {
@@ -536,14 +600,19 @@ public final class CatalogoRemoto {
             }
             return false;
         }
-        return texto.contains("#EXTM3U") && texto.contains("#EXTINF");
+        return texto.contains("#EXTINF");
     }
 
     /** Também usado pelo ListaRede para o "Baixar pela TV". */
     static String baixar(String endereco) {
+        return baixarPuro(endereco + (endereco.contains("?") ? "&" : "?") + "t=" + System.currentTimeMillis());
+    }
+
+    /** Sem nada a mais no endereço: um link trocado pela pessoa pode ser assinado. */
+    static String baixarPuro(String endereco) {
         HttpURLConnection conexao = null;
         try {
-            URL url = new URL(endereco + (endereco.contains("?") ? "&" : "?") + "t=" + System.currentTimeMillis());
+            URL url = new URL(endereco);
             conexao = (HttpURLConnection) url.openConnection();
             conexao.setConnectTimeout(7000);
             conexao.setReadTimeout(20000);
