@@ -44,8 +44,8 @@ import java.util.Map;
  * fallback de fontes (RankingFontes + Sonda) e a mesma distinção ao vivo/VOD por
  * EXTRA_VOD. Diferenças: HTTPS nativo (sem ProxyHls), HLS/DASH robusto, HEVC/AV1,
  * recuperação de erro do próprio ExoPlayer — então não há as travas de 60fps/H.265
- * (isso é limite do aparelho fraco). No ao vivo, queda no meio reabre a MESMA fonte antes
- * de trocar (ver retomar).
+ * (isso é limite do aparelho fraco). Queda ou imagem congelada no meio reabre a MESMA
+ * fonte antes de trocar (ver retomarOuFalhar); filme volta no ponto em que estava.
  *
  * ◀ ▶ buscam no VOD (ou trocam de fonte no ao vivo). ▲ troca fonte (VOD) / zap (ao
  * vivo). ▼ abre barra e painel. OK toca/pausa. Voltar sai.
@@ -60,6 +60,11 @@ public class PlayerExoActivity extends Activity {
     private static final int AVISO_MS = 2600;
     /** Ao vivo: tempo sem dados até reabrir (igual ao LIMITE_BUFFER_MS da PlayerActivity). */
     private static final int LIMITE_BUFFER_MS = 15000;
+    /** Filme: mais folga, porque um avanço longo em servidor lento demora sem ter caído. */
+    private static final int LIMITE_BUFFER_VOD_MS = 30000;
+    /** O player diz que toca, mas a imagem ou o tempo não anda por este tanto: congelou. */
+    private static final int CONGELADO_MS = 12000;
+    private static final int INTERVALO_VIGIA_MS = 3000;
     /** Reaberturas seguidas da mesma fonte, sem tocar ESTAVEL_MS entre elas, até ir para a próxima. */
     private static final int MAX_RETOMADAS = 3;
     private static final long ESTAVEL_MS = 20000;
@@ -88,6 +93,8 @@ public class PlayerExoActivity extends Activity {
     private int retomadas;
     private long tocandoDesde;              // quando abriu ou voltou; 0 = ainda não voltou
     private long caiuEm;
+    private long quadrosVistos, posVista, andouEm; // vigia de imagem congelada
+    private long pontoVod;                  // onde o filme caiu, para reabrir ou trocar de fonte
 
     // --- fontes / fallback
     private String nome = "Canal";
@@ -104,6 +111,8 @@ public class PlayerExoActivity extends Activity {
     // --- fim de VOD
     private boolean terminouJa;
     private long ultimaPos = -1, ultimaDur = -1;
+    private boolean arquivo;                // a conexão já insiste sozinha (RetomaDataSource)
+    private long maiorDur;                  // duração do filme nesta fonte (a lista pode encolher numa queda)
 
     private int faixaLegendaAtiva = -1; // só para o rótulo "Legendas:" da barra
 
@@ -299,6 +308,7 @@ public class PlayerExoActivity extends Activity {
         renderizou = false;
         pausadoPeloUsuario = false;
         terminouJa = false;
+        maiorDur = 0;
         retomadas = 0;
         tocandoDesde = 0;
         inicioPreparo = System.currentTimeMillis();
@@ -316,8 +326,10 @@ public class PlayerExoActivity extends Activity {
                 .setKeepPostFor302Redirects(true);
         if (!props.isEmpty()) http.setDefaultRequestProperties(props);
 
-        ExoPlayer novo = new ExoPlayer.Builder(this)
-                .setMediaSourceFactory(new DefaultMediaSourceFactory(http))
+        // Arquivo (não .m3u8): corte de conexão é refeito por baixo, sem parar a imagem.
+        arquivo = ehVod() && !fonte.url.toLowerCase(java.util.Locale.ROOT).contains(".m3u8");
+        ExoPlayer novo = new ExoPlayer.Builder(this, VolumeIgual.fabrica(this, nome))
+                .setMediaSourceFactory(new DefaultMediaSourceFactory(arquivo ? RetomaDataSource.fabrica(http) : http))
                 .build();
         novo.setVideoSurfaceView(surface);
         novo.addListener(ouvinte);
@@ -344,6 +356,7 @@ public class PlayerExoActivity extends Activity {
         public void onPlaybackStateChanged(int state) {
             relogio.removeCallbacks(semDados);
             if (state == Player.STATE_READY) {
+                medirDuracao();
                 if (tocandoDesde == 0) {
                     tocandoDesde = android.os.SystemClock.elapsedRealtime();
                     if (retomadas > 0) {
@@ -354,9 +367,10 @@ public class PlayerExoActivity extends Activity {
                 }
                 aplicarLegendaSalva();
             } else if (state == Player.STATE_BUFFERING) {
-                if (renderizou && !ehVod()) relogio.postDelayed(semDados, LIMITE_BUFFER_MS);
+                if (renderizou) relogio.postDelayed(semDados, limiteBuffer());
             } else if (state == Player.STATE_ENDED) {
-                if (ehVod()) fimDoVideo("fim");
+                if (ehVod() && maiorDur > 0 && !pertoDoFim()) retomarOuFalhar("acabou antes da hora");
+                else if (ehVod()) fimDoVideo("fim");
                 else if (renderizou) encerrou(); // ao vivo não acaba
             }
         }
@@ -409,10 +423,59 @@ public class PlayerExoActivity extends Activity {
         @Override
         public void run() {
             if (player == null) return;
-            if (!player.getPlayWhenReady()) relogio.postDelayed(this, LIMITE_BUFFER_MS); // pausado
+            if (!player.getPlayWhenReady()) relogio.postDelayed(this, limiteBuffer()); // pausado
             else retomarOuFalhar("sem dados");
         }
     };
+
+    private int limiteBuffer() {
+        return ehVod() ? LIMITE_BUFFER_VOD_MS : LIMITE_BUFFER_MS;
+    }
+
+    /** O ExoPlayer não avisa quando a imagem para e o som (ou o relógio) segue: confere os quadros. */
+    private final Runnable vigia = new Runnable() {
+        @Override
+        public void run() {
+            if (player == null) return;
+            relogio.postDelayed(this, INTERVALO_VIGIA_MS);
+            long agora = android.os.SystemClock.elapsedRealtime();
+            long pos = player.getCurrentPosition(), quadros = -1;
+            androidx.media3.exoplayer.DecoderCounters c = player.getVideoDecoderCounters();
+            if (c != null) {
+                c.ensureUpdated();
+                quadros = c.renderedOutputBufferCount;
+            }
+            medirDuracao();
+            // Nos créditos a imagem pode acabar antes do som: basta o relógio andar.
+            boolean andou = pos != posVista && (quadros < 0 || quadros != quadrosVistos || ehVod() && pertoDoFim());
+            posVista = pos;
+            quadrosVistos = quadros;
+            if (andou || !player.isPlaying() || !surface.getHolder().getSurface().isValid()) {
+                andouEm = agora;
+            } else if (agora - andouEm >= CONGELADO_MS) {
+                andouEm = agora;
+                player.stop(); // solta o decodificador, que pode ser quem travou
+                retomarOuFalhar("imagem congelada");
+            }
+        }
+    };
+
+    private void medirDuracao() {
+        if (ehVod() && player != null && player.getDuration() > maiorDur) maiorDur = player.getDuration();
+    }
+
+    /** Falta menos de 60 s (ou 3%) para o fim: mesma conta da PlayerActivity. */
+    private boolean pertoDoFim() {
+        long pos = player == null ? 0 : player.getCurrentPosition();
+        if (pos <= 0) pos = pontoVod;
+        return maiorDur > 0 && pos > 0 && (maiorDur - pos < 60000 || pos > maiorDur * 0.97);
+    }
+
+    private void marcarPonto() {
+        if (ehVod() && renderizou && player != null && player.getCurrentPosition() > 0) {
+            pontoVod = player.getCurrentPosition();
+        }
+    }
 
     private final Runnable firme = new Runnable() {
         @Override
@@ -444,15 +507,25 @@ public class PlayerExoActivity extends Activity {
         }
     }
 
+    private int maxRetomadas() {
+        return arquivo && indice + 1 < fontes.size() ? 1 : MAX_RETOMADAS;
+    }
+
     /**
-     * Ao vivo que já estava tocando caiu: reabre a mesma fonte pelo endereço ORIGINAL. Muitos
+     * O que já estava tocando caiu: reabre a mesma fonte pelo endereço ORIGINAL. Muitos
      * servidores redirecionam para um endereço de sessão que vence (404 em ~40 s), e o ExoPlayer
      * só recarrega o já redirecionado. Só é falha de verdade se não voltar a tocar.
      */
     private void retomarOuFalhar(String motivo) {
         long agora = android.os.SystemClock.elapsedRealtime();
         if (tocandoDesde > 0 && agora - tocandoDesde >= ESTAVEL_MS) retomadas = 0;
-        if (ehVod() || !renderizou || player == null || retomadas >= MAX_RETOMADAS) {
+        marcarPonto();
+        if (tocandoDesde > 0) guardarPosicao();
+        if (renderizou && ehVod() && retomadas >= maxRetomadas() && pertoDoFim()) {
+            fimDoVideo("caiu no fim: " + motivo); // só faltavam os créditos: segue para o próximo
+            return;
+        }
+        if (!renderizou || player == null || retomadas >= maxRetomadas()) {
             falhou(motivo);
             return;
         }
@@ -473,10 +546,12 @@ public class PlayerExoActivity extends Activity {
     /** Sem cortina: o último quadro fica na tela enquanto a transmissão volta. */
     private final Runnable reabrir = () -> {
         if (player == null) return;
-        player.setMediaItem(MediaItem.fromUri(Uri.parse(fontes.get(indice).url)));
+        MediaItem midia = MediaItem.fromUri(Uri.parse(fontes.get(indice).url));
+        if (ehVod()) player.setMediaItem(midia, pontoVod);
+        else player.setMediaItem(midia);
         player.prepare();
         relogio.removeCallbacks(semDados);
-        relogio.postDelayed(semDados, LIMITE_BUFFER_MS);
+        relogio.postDelayed(semDados, limiteBuffer());
     };
 
     /** Primeiro quadro na tela: a fonte é boa. */
@@ -499,6 +574,9 @@ public class PlayerExoActivity extends Activity {
         relogio.postDelayed(esconderAviso, AVISO_MS);
         relogio.removeCallbacks(firme);
         relogio.postDelayed(firme, FIRME_MS);
+        andouEm = android.os.SystemClock.elapsedRealtime();
+        relogio.removeCallbacks(vigia);
+        relogio.postDelayed(vigia, INTERVALO_VIGIA_MS);
 
         retomarPosicao();
     }
@@ -527,6 +605,8 @@ public class PlayerExoActivity extends Activity {
     }
 
     private void liberar() {
+        marcarPonto();
+        relogio.removeCallbacks(vigia);
         relogio.removeCallbacks(timeoutPreparo);
         relogio.removeCallbacks(semDados);
         relogio.removeCallbacks(reabrir);
@@ -559,8 +639,8 @@ public class PlayerExoActivity extends Activity {
     }
 
     private void retomarPosicao() {
-        long salva = posicoes().getLong(nome, 0);
-        if (salva > 0 && temDuracao() && player.getDuration() > salva + 60000) {
+        long salva = pontoVod > 0 ? pontoVod : posicoes().getLong(nome, 0);
+        if (salva > 0 && temDuracao() && player.getDuration() > salva + (pontoVod > 0 ? 0 : 60000)) {
             player.seekTo(salva);
             status.setVisibility(View.VISIBLE);
             status.setText("Continuando de " + tempo(salva) + " · ◀ volta");
@@ -654,7 +734,7 @@ public class PlayerExoActivity extends Activity {
         barraSub.setText(sub.toString());
         String dica = "◀ ▶ 10 s";
         if (fontes.size() > 1) dica += "  ·  ▲ outra transmissão";
-        dica += "  ·  ▼ áudio e legendas  ·  OK pausa";
+        dica += "  ·  ▼ áudio, legendas e timer  ·  OK pausa";
         barraDica.setText(dica);
         status.setVisibility(View.GONE);
         barra.setVisibility(View.VISIBLE);
@@ -789,6 +869,7 @@ public class PlayerExoActivity extends Activity {
             String q = indice < fontes.size() ? fontes.get(indice).qualidade : null;
             aviso.setText(CatalogoFilmesSaimo.LEGENDADO.equals(q)
                     ? "Nesta versão a legenda já vem gravada na imagem."
+                    : !ehVod() ? "Este canal não tem legendas."
                     : "Este vídeo não tem legendas separadas. Para legenda, escolha Legendado na página do título.");
             aviso.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
             aviso.setTextColor(Tema.TEXTO_2);
@@ -823,6 +904,8 @@ public class PlayerExoActivity extends Activity {
             painel.addView(opcao(CatalogoFilmesSaimo.DUBLADO.equals(q) ? "Português (dublado)" : "Original",
                     true, v -> fecharPainel()));
         }
+        painel.addView(tituloPainel("TIMER DE SONO"));
+        painel.addView(opcao(Sono.resumo(), Sono.ligado(), v -> abrirTimer()));
         TextView nota = new TextView(this);
         nota.setText("A escolha de legenda fica guardada. Voltar fecha.");
         nota.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
@@ -834,6 +917,32 @@ public class PlayerExoActivity extends Activity {
         relogio.removeCallbacks(esconderBarra);
         painel.setVisibility(View.VISIBLE);
         primeira.requestFocus();
+    }
+
+    /** Fecha o app sozinho depois do tempo escolhido. */
+    private void abrirTimer() {
+        painel.removeAllViews();
+        painel.addView(tituloPainel("FECHAR O APP SOZINHO EM"));
+        View primeira = null;
+        for (int min : Sono.OPCOES) {
+            View o = opcao(Sono.rotulo(min), false, v -> escolherTimer(min));
+            painel.addView(o);
+            if (primeira == null) primeira = o;
+        }
+        if (Sono.ligado()) {
+            painel.addView(opcao("Desligar o timer", false, v -> escolherTimer(0)));
+        }
+        primeira.requestFocus();
+    }
+
+    private void escolherTimer(int min) {
+        Sono.ligar(min);
+        fecharPainel();
+        barra.setVisibility(View.GONE);
+        status.setVisibility(View.VISIBLE);
+        status.setText(min == 0 ? "Timer desligado" : "O app fecha sozinho em " + Sono.rotulo(min));
+        relogio.removeCallbacks(esconderAviso);
+        relogio.postDelayed(esconderAviso, AVISO_MS);
     }
 
     private void fecharPainel() {
@@ -947,6 +1056,12 @@ public class PlayerExoActivity extends Activity {
             case KeyEvent.KEYCODE_DPAD_CENTER:
             case KeyEvent.KEYCODE_ENTER:
             case KeyEvent.KEYCODE_NUMPAD_ENTER:
+                event.startTracking(); // pausa ao soltar; segurar abre as opções
+                return true;
+            case KeyEvent.KEYCODE_INFO:
+            case KeyEvent.KEYCODE_MENU:
+                abrirPainel();
+                return true;
             case KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE:
             case KeyEvent.KEYCODE_MEDIA_PAUSE:
             case KeyEvent.KEYCODE_MEDIA_PLAY:
@@ -956,6 +1071,27 @@ public class PlayerExoActivity extends Activity {
                 break;
         }
         return super.onKeyDown(keyCode, event);
+    }
+
+    private static boolean ehOk(int tecla) {
+        return tecla == KeyEvent.KEYCODE_DPAD_CENTER || tecla == KeyEvent.KEYCODE_ENTER
+                || tecla == KeyEvent.KEYCODE_NUMPAD_ENTER;
+    }
+
+    @Override
+    public boolean onKeyLongPress(int tecla, KeyEvent event) {
+        if (!ehOk(tecla) || painel.getVisibility() == View.VISIBLE) return super.onKeyLongPress(tecla, event);
+        abrirPainel();
+        return true;
+    }
+
+    @Override
+    public boolean onKeyUp(int tecla, KeyEvent event) {
+        if (ehOk(tecla) && event.isTracking() && !event.isCanceled()) {
+            alternar();
+            return true;
+        }
+        return super.onKeyUp(tecla, event);
     }
 
     private String mensagemSintonizando() {
@@ -969,7 +1105,8 @@ public class PlayerExoActivity extends Activity {
         String qualidade = fontes.get(indice).qualidade;
         return "Tocando" + (qualidade == null || qualidade.isEmpty() ? "" : " · " + qualidade)
                 + (fontes.size() > 1 && !getIntent().getBooleanExtra(PlayerActivity.EXTRA_VOD, false)
-                        ? "  ·  ◀ ▶ outra transmissão" : "");
+                        ? "  ·  ◀ ▶ outra transmissão" : "")
+                + (ehVod() ? "" : "  ·  Segure OK: opções");
     }
 
     // ------------------------------------------------------------------ ciclo de vida

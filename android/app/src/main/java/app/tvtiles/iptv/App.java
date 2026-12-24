@@ -9,5 +9,6 @@ public class App extends Application {
     public void onCreate() {
         super.onCreate();
         Tls12.instalar(this);
+        Sono.acompanhar(this);
     }
 }

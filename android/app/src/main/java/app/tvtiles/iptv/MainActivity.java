@@ -425,19 +425,28 @@ public class MainActivity extends Activity {
 
     /** Se há um canal pendente (deep-link) e o catálogo já carregou, toca-o. */
     private void abrirCanalPendente() {
+        abrirCanalPendente(true);
+    }
+
+    private void abrirCanalPendente(boolean listaCompleta) {
         android.util.Log.i("CanaisTV", "abrirCanalPendente: pend=" + canalPendente + " todos=" + todos.size());
         if (canalPendente == null || canalPendente.isEmpty() || todos.isEmpty()) return;
+        Channel achado = null;
         for (Channel c : todos) {
-            if (canalPendente.equals(c.name)
-                    && !CatalogoRemoto.GRUPO_FILMES.equals(c.group)
-                    && !CatalogoRemoto.GRUPO_SERIES.equals(c.group)) {
-                canalPendente = null;
-                tocarCanal(c);
-                return;
+            if (CatalogoRemoto.GRUPO_FILMES.equals(c.group) || CatalogoRemoto.GRUPO_SERIES.equals(c.group)) continue;
+            if (canalPendente.equals(c.name)) {
+                achado = c;
+                break;
             }
+            // Os atalhos pedem "CNN Brasil"; na lista pode estar "CNN Brasil (1080p)".
+            if (achado == null && canalPendente.equalsIgnoreCase(GradeAoVivo.nomeLimpo(c.name))) achado = c;
         }
-        // Catálogo pronto mas sem o canal (saiu da lista): desiste, fica na grade.
-        canalPendente = null;
+        if (achado != null) {
+            canalPendente = null;
+            tocarCanal(achado);
+        } else if (listaCompleta) {
+            canalPendente = null; // saiu da lista: desiste, fica na grade.
+        }
     }
 
     /**
@@ -500,6 +509,7 @@ public class MainActivity extends Activity {
                         secaoAtual = 0;
                         aplicarSeAtual(prontaCopia, quandoCopia);
                         focarInicio();
+                        abrirCanalPendente(false); // sem esperar a lista completa
                     });
                     Thread.currentThread().setPriority(Thread.MIN_PRIORITY);
                 }
