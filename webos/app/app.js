@@ -672,7 +672,7 @@
       por(tela, video, por(pc, tit, sub, tm, b, dica), faixa);
       video.addEventListener('playing', function () {
         if (!comecou) tentadas = 0;
-        if (!comecou) desde = Date.now();
+        if (!comecou) { desde = Date.now(); anotarTempo(); }
         comecou = true; clearTimeout(tLimite); avisar('');
         if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
       });
@@ -698,18 +698,44 @@
       if (video) { video.pause(); limpar(video); video.removeAttribute('src'); video.load(); }
     }
     function ehHls(url) { return /\.m3u8($|\?)/i.test(url) || (vivo && !/\.(ts|mp4|mkv)($|\?)/i.test(url)); }
-    function tocar(pos, peloJs) {
+    /* Os dois players: 'tv' (nativo) e 'js' (hls.js). Mede quanto cada um leva para abrir em cada servidor
+       e usa o mais rápido. O que falha onde o outro abre fica com tempo RUIM. Vale por 7 dias. */
+    var tempos = ler('tempos', {}), RUIM = 99999, modo = 'tv', inicio = 0, trocouModo = false;
+    function servidor(url) { return url.split('/')[2] || url; }
+    function outro(m) { return m === 'js' ? 'tv' : 'js'; }
+    function melhorModo(url) {
+      var t = tempos[servidor(url)];
+      if (!t || Date.now() - t.em > 7 * 86400000) return 'tv';
+      if (!reaberturas && t.tv == null) return 'tv';
+      if (!reaberturas && t.js == null) return 'js';
+      return (t.js == null ? RUIM : t.js) < (t.tv == null ? RUIM : t.tv) ? 'js' : 'tv';
+    }
+    function anotarTempo() {
+      if (!podeTrocar) return;
+      var h = servidor(fontes[k].url), t = tempos[h];
+      if (!t || Date.now() - t.em > 7 * 86400000) t = tempos[h] = { em: Date.now() };
+      t[modo] = Date.now() - inicio;
+      if (trocouModo) t[outro(modo)] = RUIM;
+      var hs = Object.keys(tempos);
+      if (hs.length > 200) delete tempos[hs[0]];
+      gravar('tempos', tempos);
+    }
+    var podeTrocar = false;
+    function tocar(pos, forcado) {
       soltar(); montar();
       comecou = false; manual = false; tAnt = -1;
       var f = fontes[k], minha = ++vez;
       avisar('Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
-      limite(vivo ? 15000 : 30000);
-      reserva = false; consertos = 0; doJs = false; desde = 0;
+      consertos = 0; doJs = false; desde = 0;
       if (pos) video.addEventListener('loadedmetadata', function () { video.currentTime = pos; });
-      // O decodificador da própria TV vem primeiro; hls.js entra sem HLS nativo ou quando ele não abre a fonte.
-      var podeJs = ehHls(f.url) && window.Hls && Hls.isSupported();
-      if (podeJs && (peloJs || !video.canPlayType('application/vnd.apple.mpegurl'))) {
-        hls = new Hls({ maxBufferLength: 30, backBufferLength: 30 });
+      var podeJs = ehHls(f.url) && window.Hls && Hls.isSupported(), nativo = !!video.canPlayType('application/vnd.apple.mpegurl');
+      podeTrocar = podeJs && nativo; trocouModo = !!forcado; inicio = Date.now();
+      modo = !podeJs ? 'tv' : !nativo ? 'js' : forcado || melhorModo(f.url);
+      reserva = podeTrocar && !forcado;
+      // Com outro player para tentar, a espera é curta.
+      limite(reserva ? (vivo ? 7000 : 12000) : vivo ? 15000 : 30000);
+      if (modo === 'js') {
+        hls = new Hls({ maxBufferLength: 30, backBufferLength: 30, startFragPrefetch: true });
         hls.on(Hls.Events.ERROR, function (e, d) { if (!d.fatal || minha !== vez) return;
           // Tropeço no meio: o hls.js retoma sozinho até 3 vezes.
           if (comecou && consertos < 3 && (d.type === 'networkError' || d.type === 'mediaError')) {
@@ -719,7 +745,6 @@
         });
         doJs = true; hls.loadSource(f.url); hls.attachMedia(video);
       } else {
-        reserva = podeJs;
         var s = el('source'); s.src = f.url;
         if (ehHls(f.url)) s.type = 'application/vnd.apple.mpegurl';
         s.addEventListener('error', function () { if (minha === vez) falhou(); });
@@ -733,7 +758,7 @@
       alvoInicial = pos;
       vez++; clearTimeout(tLimite);
       if (reserva && !comecou) {
-        var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, true); }, 0);
+        var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, outro(modo)); }, 0);
         return;
       }
       // Já estava tocando: reabre a mesma fonte até 3 vezes antes de trocar, como no Android.
@@ -760,7 +785,7 @@
       // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
       var v = vez; setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
     }
-    var alvoInicial = 0, reserva = false, reaberturas = 0, desde = 0, consertos = 0, doJs = false;   // reserva: a fonte atual ainda pode ser tentada pelo hls.js
+    var alvoInicial = 0, reserva = false, reaberturas = 0, desde = 0, consertos = 0, doJs = false;   // reserva: a fonte atual ainda pode ser tentada pelo outro player
     function iniciar(pos, qual) {
       if (!aberto()) focoP = foco;
       k = Math.max(0, qual || 0); reaberturas = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
@@ -789,7 +814,7 @@
       item = lista[(lista.indexOf(item) + d + lista.length) % lista.length];
       vez++; soltar(); mostrarFaixa(); avisar('');
       // Segurando ▲ ▼ só o canal em que parar é aberto.
-      clearTimeout(tZap); tZap = setTimeout(function () { if (aberto()) tocarCanal(item, lista); }, 450);
+      clearTimeout(tZap); tZap = setTimeout(function () { if (aberto()) tocarCanal(item, lista); }, 300);
     }
     function trocar(d) {
       if (fontes.length < 2) return avisar('Este item só tem uma fonte');

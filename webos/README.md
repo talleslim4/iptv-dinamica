@@ -12,7 +12,7 @@ Port do app Android para webOS TV 3 ou mais novo, em HTML/JS (ES5, sem etapa de 
 
     npm install -g @webos-tools/cli
     ares-package --no-minify app
-    ares-install --device minhatv app.tvtiles.minhatv_1.1.0_all.ipk
+    ares-install --device minhatv app.tvtiles.minhatv_1.1.1_all.ipk
     ares-launch --device minhatv app.tvtiles.minhatv
 
 ## Diferenças para o app Android
