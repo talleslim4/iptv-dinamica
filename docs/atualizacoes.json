@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 32,
-      "rotulo": "1.9.3",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.3/canais-tv-1.9.3.apk",
-      "notas": "Filme que cai volta sozinho do mesmo ponto, o volume fica mais parecido entre os canais e há um timer de sono (no canal, segure OK)."
+      "versao": 33,
+      "rotulo": "1.9.4",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.9.4/canais-tv-1.9.4.apk",
+      "notas": "Na TV box e em TVs antigas, o canal ou filme que cai tenta voltar sozinho antes de trocar, e há um timer de sono (segure OK)."
     },
     {
       "id": "launcher",
