@@ -4,7 +4,7 @@ Para Samsung, veja `samsung/README.md`.
 
 Port do app Android para webOS TV 3 ou mais novo e Tizen 3.0 ou mais novo, em HTML/JS (ES5, sem etapa de build).
 
-## O que já vem pronto (versão 1.7.0)
+## O que já vem pronto (versão 1.7.1)
 
 Ao abrir pela primeira vez, o app já está no modo **Canais, filmes e séries** e carrega sozinho as mesmas fontes do app Android:
 
@@ -15,11 +15,11 @@ Ao abrir pela primeira vez, o app já está no modo **Canais, filmes e séries**
 
 A lista Ramys (76 MB, quase toda filmes repetidos) fica de fora de propósito: no navegador da TV não dá para baixar só um pedaço dela.
 
-Novidades da 1.7.0:
+Novidades da 1.7.x:
 
 - **Ordenação em Filmes e Séries**: abaixo das letras há “A–Z”, “Ano: mais novos” e “Ano: mais antigos”. A ordem escolhida fica guardada e vale para a letra aberta na hora; títulos sem ano ficam no fim.
 - **Sinopse nos filmes e séries**: ao abrir um título, o app busca a sinopse em português (mesmo texto do Android) e mostra antes dos botões. Se não houver sinopse para aquele título, o espaço fica escondido.
-- **Playback de filmes e séries na Samsung**: antes de abrir, o app descobre o endereço final quando o link redireciona (302) e entrega esse endereço direto ao player; o vídeo MP4/MKV vai direto no `<video>` em vez de um `<source>` criado na hora. Se ainda assim não abrir, a mensagem de erro diz o motivo (demora do servidor, falha de rede, vídeo não decodificado ou endereço não aceito pela TV). Canais ao vivo continuam como antes.
+- **Playback de filmes e séries na Samsung**: antes de abrir, o app sonda a fonte (só até chegarem os cabeçalhos). Fonte que não responde em 4 s, dá erro ou devolve página em vez de vídeo é pulada na hora, e a tela mostra “Tentando a fonte 2 de 4…”. A fonte que responde bem tem o endereço final (depois dos redirecionamentos 302) entregue direto ao player, e o MP4/MKV vai direto no `<video>` em vez de um `<source>` criado na hora. Cada fonte tem 10 s para começar (antes eram 30 s); se a TV recusar o play automático, o app tenta de novo quando o vídeo fica pronto. Se nenhuma abrir, a mensagem de erro diz o motivo (demora do servidor, falha de rede, vídeo não decodificado ou endereço não aceito pela TV). Canais ao vivo continuam como antes.
 
 Em **Ajustes** (aba “Canais, filmes e séries”) dá para trocar só o endereço do catálogo, se quiser. Quem preferir a sua própria lista M3U ou conta Xtream continua usando as abas **Lista M3U** e **Conta Xtream**, como antes. “Vídeos de teste” abre só os vídeos públicos de teste.
 
@@ -36,7 +36,7 @@ O campo de endereço de filmes e séries não é mais pré-preenchido com lista 
 
     npm install -g @webos-tools/cli
     ares-package --no-minify app
-    ares-install --device minhatv app.tvtiles.minhatv_1.7.0_all.ipk
+    ares-install --device minhatv app.tvtiles.minhatv_1.7.1_all.ipk
     ares-launch --device minhatv app.tvtiles.minhatv
 
 ## Diferenças para o app Android

@@ -1000,9 +1000,13 @@
     var tela = $('player'), video, hls, item, ep, lista = [], fontes = [], k = 0, tentadas = 0, vivo = false, comecou = false, manual = false;
     var tLimite, tBarra, tFaixa, tZap, tBusca, alvoBusca = null, passos = 0, ultimaGravacao = 0, vez = 0, focoP;
     var pc, tit, sub, tm, bar, dica, faixa;
-    var resolvidas = {}, ultimoErro = 0;
+    var sondas = {}, pedidosSonda = {}, ultimoErro = 0, pausado = false;
 
     function aberto() { return !tela.classList.contains('oculto'); }
+    function tentarTocar() {
+      if (!video || !aberto() || manual === 'fim' || pausado) return;
+      var pr = video.play(); if (pr && pr['catch']) pr['catch'](function () {});
+    }
     function montar() {
       limpar(tela);
       video = el('video'); video.autoplay = true; video.preload = 'auto';
@@ -1011,10 +1015,14 @@
       var b = el('div', 'barra'); bar = el('i'); b.appendChild(bar); b.style.height = '12px';
       faixa = el('div', 'faixa oculto');
       por(tela, video, por(pc, tit, sub, tm, b, dica), faixa);
+      // Em algumas TVs o play() feito depois de uma espera (fora do aperto do botão) é recusado; tenta de novo quando o vídeo fica pronto.
+      video.addEventListener('loadedmetadata', function () { if (!comecou) tentarTocar(); });
+      video.addEventListener('loadeddata', function () { if (!comecou) tentarTocar(); });
+      video.addEventListener('canplay', function () { if (!comecou) tentarTocar(); });
       video.addEventListener('playing', function () {
         if (!comecou) tentadas = 0;
         if (!comecou) { desde = Date.now(); anotarTempo(); }
-        comecou = true; clearTimeout(tLimite); avisar('');
+        comecou = true; pausado = false; clearTimeout(tLimite); avisar('');
         if (vivo) precarregarProximo();
         if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
       });
@@ -1038,7 +1046,18 @@
     }
     var tAnt = -1;
     function clearTimeoutSeAndou() { if (comecou && video.currentTime !== tAnt) { tAnt = video.currentTime; clearTimeout(tLimite); } }
-    function limite(ms) { clearTimeout(tLimite); tLimite = setTimeout(function () { if (!ultimoErro) ultimoErro = -1; falhou(); }, ms); }
+    function limite(ms) {
+      clearTimeout(tLimite);
+      tLimite = setTimeout(function () {
+        // O vídeo já carregou mas ficou parado (a TV recusou o play automático): tenta tocar de novo antes de trocar de fonte.
+        if (!vivo && !pausado && video && !comecou && video.readyState >= 2 && video.paused) {
+          tentarTocar();
+          tLimite = setTimeout(function () { if (!comecou) { if (!ultimoErro) ultimoErro = -1; falhou(); } }, 6000);
+          return;
+        }
+        if (!ultimoErro) ultimoErro = -1; falhou();
+      }, ms);
+    }
     function soltar() {
       clearTimeout(tLimite);
       if (hls) { hls.destroy(); hls = null; }
@@ -1068,34 +1087,57 @@
       gravar('tempos', tempos);
     }
     var podeTrocar = false;
-    /* Filmes e séries: antes de abrir, descobre o endereço final quando o link redireciona (302 etc.).
-       Na TV o player às vezes para no redirecionamento; o pedido de teste para assim que chegam os cabeçalhos. */
-    function resolver(url, aoPronto) {
-      var c = resolvidas['$' + url];
-      if (c && Date.now() - c.em < 600000) return aoPronto(c.url);
-      if (!/^https?:\/\//i.test(url)) return aoPronto(url);
-      var x = new XMLHttpRequest(), pronto = false, t = setTimeout(function () { terminar(url); }, 5000);
-      function terminar(final) {
+    /* Filmes e séries: antes de abrir, sonda o endereço (só até chegarem os cabeçalhos).
+       - 'ok': respondeu vídeo; guarda o endereço final (depois de redirecionamentos) para entregar direto ao player;
+       - 'ruim': não respondeu em 4,5 s, deu erro HTTP ou devolveu página/html em vez de vídeo → pula para a próxima fonte na hora;
+       - 'talvez': o teste foi barrado (CORS/rede); tenta o endereço original no player, como antes.
+       O resultado fica guardado 5 min, então trocar de fonte depois é imediato. */
+    var SONDA_MS = 4000, SONDA_VALIDA = 300000;
+    function sondar(url, aoFim) {
+      var chave = '$' + url, c = sondas[chave];
+      if (c && Date.now() - c.em < SONDA_VALIDA) return aoFim(c);
+      if (!/^https?:\/\//i.test(url)) return aoFim({ estado: 'talvez', url: url, em: Date.now() });
+      var fila = pedidosSonda[chave];
+      if (fila) { fila.push(aoFim); return; }
+      fila = pedidosSonda[chave] = [aoFim];
+      var x = new XMLHttpRequest(), pronto = false;
+      function fim(r) {
         if (pronto) return; pronto = true; clearTimeout(t);
         try { x.abort(); } catch (e) { /* já parado */ }
-        final = String(final || url).replace(/#.*$/, '');
-        if (final && final !== url) resolvidas['$' + url] = { url: final, em: Date.now() };
-        aoPronto(final || url);
+        r.em = Date.now(); r.url = String(r.url || url).replace(/#.*$/, '') || url;
+        delete pedidosSonda[chave]; sondas[chave] = r;
+        fila.forEach(function (fn) { try { fn(r); } catch (e) { /* segue para os outros */ } });
       }
-      x.onreadystatechange = function () { if (x.readyState >= 2) terminar(x.responseURL || url); };
-      x.onerror = x.ontimeout = x.onabort = function () { terminar(url); };
-      try { x.open('GET', url, true); x.timeout = 5000; x.send(); } catch (e) { terminar(url); }
+      var t = setTimeout(function () { fim({ estado: 'ruim', motivo: 'tempo', url: url }); }, SONDA_MS + 600);
+      x.onreadystatechange = function () {
+        if (pronto || x.readyState < 2) return;
+        var st = x.status, ct = ''; try { ct = String(x.getResponseHeader('Content-Type') || '').toLowerCase(); } catch (e) { /* sem cabeçalho legível */ }
+        var final = x.responseURL || url;
+        if (st >= 200 && st < 400) {
+          if (/text\/html|application\/json|text\/plain|application\/xhtml/.test(ct)) return fim({ estado: 'ruim', motivo: 'nao e video', url: final });
+          return fim({ estado: 'ok', url: final });
+        }
+        if (st >= 400) return fim({ estado: 'ruim', motivo: 'http ' + st, url: final });
+        if (x.readyState === 4) return fim({ estado: 'talvez', url: url });
+      };
+      x.onerror = function () { fim({ estado: 'talvez', url: url }); };
+      x.ontimeout = function () { fim({ estado: 'ruim', motivo: 'tempo', url: url }); };
+      try { x.open('GET', url, true); x.timeout = SONDA_MS; x.send(); } catch (e) { fim({ estado: 'talvez', url: url }); }
     }
     function tocar(pos, forcado) {
       soltar(); montar();
-      comecou = false; manual = false; tAnt = -1; ultimoErro = 0;
+      comecou = false; manual = false; tAnt = -1; ultimoErro = 0; pausado = false; reserva = false;
       var f = fontes[k], minha = ++vez;
-      avisar('Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
+      avisar(k > 0 ? 'Tentando a fonte ' + (k + 1) + ' de ' + fontes.length + '…'
+        : 'Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
       consertos = 0; doJs = false; desde = 0;
       if (vivo) return abrirFonte(f.url, pos, forcado, minha);
-      resolver(f.url, function (real) {
+      // Já vai sondando as outras fontes de fundo, para a troca ser rápida se a atual falhar.
+      for (var i = 0; i < fontes.length; i++) if (i !== k) sondar(fontes[i].url, function () {});
+      sondar(f.url, function (r) {
         if (minha !== vez || !aberto()) return;
-        abrirFonte(real || f.url, pos, forcado, minha);
+        if (r.estado === 'ruim') { ultimoErro = r.motivo === 'tempo' ? -1 : 4; return falhou(); }
+        abrirFonte(r.estado === 'ok' ? r.url : f.url, pos, forcado, minha);
       });
     }
     function abrirFonte(url, pos, forcado, minha) {
@@ -1105,8 +1147,8 @@
       podeTrocar = podeJs && nativo; trocouModo = !!forcado; inicio = Date.now();
       modo = !podeJs ? 'tv' : !nativo ? 'js' : forcado || melhorModo(url);
       reserva = podeTrocar && !forcado;
-      // Com outro player para tentar, a espera é curta.
-      limite(reserva ? (vivo ? 7000 : 12000) : vivo ? 15000 : 30000);
+      // Com outro player para tentar, a espera é curta. Filmes/séries em MP4: 10 s por fonte (antes eram 30 s).
+      limite(reserva ? (vivo ? 7000 : 10000) : vivo ? 15000 : 10000);
       if (modo === 'js') {
         // startLevel 0: começa pela qualidade mais baixa e o hls.js sobe sozinho depois.
         // Buffer maior e folga de 3 segmentos da borda ao vivo: menos travadas. Teto de qualidade: ver abaixo.
@@ -1128,27 +1170,29 @@
         s.addEventListener('error', function () { if (minha === vez) falhou(); });
         video.appendChild(s); video.load();
       }
-      var pr = video.play(); if (pr && pr['catch']) pr['catch'](function () {});
+      tentarTocar();
     }
     function falhou() {
       if (!aberto() || manual === 'fim') return;
       var pos = vivo ? 0 : (video.currentTime || alvoInicial);
       alvoInicial = pos;
       vez++; clearTimeout(tLimite);
-      if (fontes[k]) delete resolvidas['$' + fontes[k].url];
+      if (fontes[k]) delete sondas['$' + fontes[k].url];
       if (reserva && !comecou) {
+        reserva = false;
         var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, outro(modo)); }, 0);
         return;
       }
-      // Já estava tocando: reabre a mesma fonte até 3 vezes antes de trocar, como no Android.
+      // Já estava tocando: reabre a mesma fonte até 3 vezes (ao vivo) ou 1 vez (filme/série) antes de trocar, como no Android.
+      var maxReab = vivo ? 3 : 1;
       if (comecou && Date.now() - desde > 60000) reaberturas = 0;
-      if (comecou && reaberturas < 3) {
+      if (comecou && reaberturas < maxReab) {
         var z = vez, espera = reaberturas++ * 2000;
         avisar('Reconectando…', 0);
         setTimeout(function () { if (aberto() && z === vez) tocar(pos); }, espera);
         return;
       }
-      if (!comecou && reaberturas && reaberturas < 3) {
+      if (!comecou && reaberturas && reaberturas < maxReab) {
         var y = vez, pausa = reaberturas++ * 2000;
         avisar('Reconectando…', 0);
         setTimeout(function () { if (aberto() && y === vez) tocar(pos); }, pausa);
@@ -1157,6 +1201,7 @@
       reaberturas = 0;
       if (++tentadas >= fontes.length) {
         manual = 'fim'; soltar();
+        fontes.forEach(function (f) { delete sondas['$' + f.url]; });   // ao tentar de novo (OK), sonda tudo de novo
         var motivo = ultimoErro === -1 ? 'o servidor demorou para responder'
           : ultimoErro === 2 ? 'falha de rede'
           : ultimoErro === 3 ? 'o vídeo não pôde ser decodificado'
@@ -1172,6 +1217,7 @@
     var alvoInicial = 0, reserva = false, reaberturas = 0, desde = 0, consertos = 0, doJs = false;   // reserva: a fonte atual ainda pode ser tentada pelo outro player
     function iniciar(pos, qual) {
       if (!aberto()) focoP = foco;
+      fontes.forEach(function (f) { delete sondas['$' + f.url]; });
       k = Math.max(0, qual || 0); reaberturas = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
       mostrar(tela, true); tocar(pos);
     }
@@ -1244,9 +1290,9 @@
       tBusca = setTimeout(function () { if (alvoBusca != null) video.currentTime = alvoBusca; alvoBusca = null; }, 500);
     }
     function ok() {
-      if (manual === 'fim') { tentadas = 0; reaberturas = 0; return tocar(alvoInicial); }
-      if (video.paused) { var p = video.play(); if (p && p['catch']) p['catch'](function () {}); mostrarBarra(); }
-      else { video.pause(); mostrarBarra(true); guardar(); }
+      if (manual === 'fim') { tentadas = 0; reaberturas = 0; pausado = false; return tocar(alvoInicial); }
+      if (video.paused) { pausado = false; tentarTocar(); mostrarBarra(); }
+      else { pausado = true; video.pause(); mostrarBarra(true); guardar(); }
     }
     function guardar() {
       if (vivo || !comecou) return;
