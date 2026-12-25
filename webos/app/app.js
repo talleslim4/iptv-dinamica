@@ -1014,6 +1014,8 @@
     var tLimite, tBarra, tFaixa, tZap, tBusca, alvoBusca = null, passos = 0, ultimaGravacao = 0, vez = 0, focoP;
     var pc, tit, sub, tm, bar, dica, faixa;
     var sondas = {}, pedidosSonda = {}, ultimoErro = 0, pausado = false, espera = null;
+    var rodada = 0, sondou = {}, visitada = {}, usada = {}, corrida = false, tTalvez = null, tTroca = null, candTroca = -1, inicioTentativa = 0;
+    var GRACE_TROCA = 350, GRACE_TALVEZ = 1600;
 
     function aberto() { return !tela.classList.contains('oculto'); }
     function tentarTocar() {
@@ -1035,7 +1037,7 @@
       video.addEventListener('playing', function () {
         if (!comecou) tentadas = 0;
         if (!comecou) { desde = Date.now(); anotarTempo(); if (!vivo) anotarVod(fontes[k].url, true); }
-        comecou = true; pausado = false; espera = null; clearTimeout(tLimite); avisar('');
+        comecou = true; pausado = false; espera = null; clearTimeout(tLimite); clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1; avisar('');
         if (vivo) precarregarProximo();
         if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
       });
@@ -1125,10 +1127,11 @@
       var fila = pedidosSonda[chave];
       if (fila) { fila.push(aoFim); return; }
       fila = pedidosSonda[chave] = [aoFim];
-      var x = new XMLHttpRequest(), pronto = false;
+      var x = new XMLHttpRequest(), pronto = false, comeco = Date.now();
       function fim(r) {
         if (pronto) return; pronto = true; clearTimeout(t);
         try { x.abort(); } catch (e) { /* já parado */ }
+        if (r.ms == null) r.ms = Date.now() - comeco;
         r.em = Date.now(); r.url = String(r.url || url).replace(/#.*$/, '') || url;
         delete pedidosSonda[chave]; sondas[chave] = r;
         fila.forEach(function (fn) { try { fn(r); } catch (e) { /* segue para os outros */ } });
@@ -1143,24 +1146,118 @@
           return fim({ estado: 'ok', url: final });
         }
         if (st >= 400) return fim({ estado: 'ruim', motivo: 'http ' + st, url: final });
-        if (x.readyState === 4) return fim({ estado: 'talvez', url: url });
+        if (x.readyState === 4) {
+          // Alguns navegadores entregam o tempo esgotado aqui (status 0) antes do ontimeout.
+          if (Date.now() - comeco >= SONDA_MS - 80) return fim({ estado: 'ruim', motivo: 'tempo', url: url });
+          return fim({ estado: 'talvez', url: url });
+        }
       };
       x.onerror = function () { fim({ estado: 'talvez', url: url }); };
       x.ontimeout = function () { fim({ estado: 'ruim', motivo: 'tempo', url: url }); };
       try { x.open('GET', url, true); x.timeout = SONDA_MS; x.send(); } catch (e) { fim({ estado: 'talvez', url: url }); }
     }
+    function sondaFresca(url) {
+      var c = sondas['$' + url];
+      return c && Date.now() - c.em < SONDA_VALIDA ? c : null;
+    }
+    function sondaRuim(url) {
+      var c = sondaFresca(url);
+      return !!c && c.estado === 'ruim';
+    }
+    function temOutraFonte() {
+      for (var i = 0; i < fontes.length; i++) {
+        if (i === k || usada[i]) continue;
+        if (!sondaRuim(fontes[i].url)) return true;
+      }
+      return false;
+    }
+    function podeTrocarAgora() {
+      return !vivo && corrida && aberto() && !document.hidden && !comecou && manual !== 'fim' && !pausado &&
+        !(video && video.readyState >= 1 && !video._erro);
+    }
+    /* Filmes e séries: sonda todas as fontes de uma vez (só até os cabeçalhos, sem baixar o vídeo).
+       Quem responder primeiro vira candidato; a fonte atual continua tocando e só é trocada se ainda
+       não tiver dado imagem. Assim uma fonte morta ou lenta não prende o player por 10 s. */
+    function sondarTodas() {
+      if (vivo || !fontes.length) return;
+      var r = rodada;
+      fontes.forEach(function (f, i) {
+        if (sondou[i] || usada[i]) return;
+        sondou[i] = true;
+        sondar(f.url, function (res) {
+          if (r !== rodada || vivo || document.hidden || !aberto() || manual === 'fim') return;
+          if (!fontes[i] || usada[i]) return;
+          if (i !== k) aoResponderOutra(i);
+          // A fonte atual tem o próprio tratamento em tocar().
+        });
+      });
+    }
+    function aoResponderOutra(i) {
+      var c = sondaFresca(fontes[i].url);
+      if (!c || c.estado !== 'ok' || visitada[i]) return;
+      if (!podeTrocarAgora()) return;
+      var falta = GRACE_TROCA - (Date.now() - inicioTentativa);
+      if (falta <= 0) { candTroca = -1; return trocarPara(i); }
+      if (candTroca === i) return;
+      var atual = candTroca >= 0 && fontes[candTroca] ? sondaFresca(fontes[candTroca].url) : null;
+      if (atual && atual.estado === 'ok' && atual.ms <= c.ms) return;
+      clearTimeout(tTroca); candTroca = i;
+      tTroca = setTimeout(function () { conferirTroca(i); }, falta);
+    }
+    function conferirTroca(i) {
+      if (i !== candTroca) return;
+      candTroca = -1;
+      if (usada[i] || !fontes[i] || !podeTrocarAgora()) return;
+      var c = sondaFresca(fontes[i].url);
+      if (!c || c.estado !== 'ok') return;
+      var falta = GRACE_TROCA - (Date.now() - inicioTentativa);
+      if (falta > 0) { candTroca = i; tTroca = setTimeout(function () { conferirTroca(i); }, falta); return; }
+      trocarPara(i);
+    }
+    function trocarPara(i) {
+      if (i < 0 || i >= fontes.length || usada[i] || !podeTrocarAgora()) return;
+      clearTimeout(tTroca); candTroca = -1;
+      k = i;
+      var v = ++vez;
+      // Fora da pilha do callback, para não desmontar o vídeo no meio de um evento.
+      setTimeout(function () { if (aberto() && v === vez) tocar(alvoInicial); }, 0);
+    }
+    /* Sondagem barrada (CORS/rede) não condena a fonte: o player ainda pode tocá-la. Dá 1,6 s para
+       aparecer imagem; se houver outra fonte para tentar, parte para ela sem esperar os 10 s. */
+    function agendarTalvez(url, minha) {
+      clearTimeout(tTalvez);
+      if (vivo || fontes.length < 2) return;
+      tTalvez = setTimeout(function () {
+        if (minha !== vez || !aberto() || comecou || manual === 'fim') return;
+        if (!fontes[k] || fontes[k].url !== url) return;
+        if (video && video._erro) { falhou(); return; }
+        if (video && video.readyState >= 1) return;
+        if (!temOutraFonte()) return;
+        ultimoErro = 2; falhou();
+      }, GRACE_TALVEZ);
+    }
     function tocar(pos, forcado) {
       soltar(); montar();
       comecou = false; manual = false; tAnt = -1; ultimoErro = 0; pausado = false; reserva = false;
+      clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1;
       var f = fontes[k], minha = ++vez;
-      avisar(k > 0 ? 'Tentando a fonte ' + (k + 1) + ' de ' + fontes.length + '…'
-        : 'Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
+      inicioTentativa = Date.now(); visitada[k] = true;
+      var texto;
+      if (vivo) texto = k > 0 ? 'Tentando a fonte ' + (k + 1) + ' de ' + fontes.length + '…'
+        : 'Abrindo ' + item.nome + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…';
+      else texto = tentadas > 0 ? 'Tentativa ' + Math.min(tentadas + 1, fontes.length) + ' de ' + fontes.length + ' · buscando uma fonte que funcione…'
+        : k > 0 && !forcado && corrida ? 'Conectando pela fonte ' + (k + 1) + ' de ' + fontes.length + '…'
+        : 'Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…';
+      avisar(texto, 0);
       consertos = 0; doJs = false; desde = 0;
       if (vivo) return abrirFonte(f.url, pos, forcado, minha);
-      var c = sondas['$' + f.url];
-      if (c && Date.now() - c.em < SONDA_VALIDA) {
+      sondarTodas();
+      var c = sondaFresca(f.url);
+      if (c) {
         if (c.estado === 'ruim') { ultimoErro = c.motivo === 'tempo' ? -1 : 4; return falhou(); }
-        return abrirFonte(c.estado === 'ok' ? c.url : f.url, pos, forcado, minha);
+        abrirFonte(c.estado === 'ok' ? c.url : f.url, pos, forcado, minha);
+        if (c.estado === 'talvez') agendarTalvez(f.url, minha);
+        return;
       }
       // Começa a carregar já pelo endereço original, sem esperar a sondagem; ela corre em paralelo.
       espera = f.url;
@@ -1170,13 +1267,18 @@
         // Se o player já está carregando ou tocando pelo endereço original, não mexe (o redirecionamento funcionou).
         if (comecou || (video && video.readyState >= 1 && !video._erro)) {
           if (espera === f.url) espera = null;
-          if (r.estado === 'ruim') sondas['$' + f.url] = { estado: 'ok', url: f.url, em: Date.now() };
+          if (r.estado === 'ruim') sondas['$' + f.url] = { estado: 'ok', url: f.url, em: Date.now(), ms: r.ms };
           return;
         }
         if (espera === f.url) espera = null;
         // Ainda sem imagem: fonte que não responde é pulada; fonte boa com redirecionamento recebe o endereço final.
         if (r.estado === 'ruim') { ultimoErro = r.motivo === 'tempo' ? -1 : 4; return falhou(); }
         if (r.estado === 'ok' && r.url && r.url !== f.url) return abrirFonte(r.url, pos, forcado, minha);
+        if (r.estado === 'talvez') {
+          if (video && video._erro) { ultimoErro = 2; return falhou(); }
+          return agendarTalvez(f.url, minha);
+        }
+        if (r.estado === 'ok') clearTimeout(tTalvez);
         if (video && video._erro) return falhou();
       });
     }
@@ -1212,11 +1314,54 @@
       }
       tentarTocar();
     }
+    function encerrarFontes() {
+      manual = 'fim'; soltar();
+      clearTimeout(tTroca); clearTimeout(tTalvez); candTroca = -1;
+      fontes.forEach(function (f) { delete sondas['$' + f.url]; });   // ao tentar de novo (OK), sonda tudo de novo
+      sondou = {};
+      var motivo = ultimoErro === -1 ? 'o servidor demorou para responder'
+        : ultimoErro === 2 ? 'falha de rede'
+        : ultimoErro === 3 ? 'o vídeo não pôde ser decodificado'
+        : ultimoErro === 4 ? 'endereço ou formato não aceito pela TV' : '';
+      avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo'
+        : 'Não foi possível abrir' + (motivo ? ' (' + motivo + ')' : '') + '  ·  OK tenta de novo', 0);
+    }
+    /* Escolhe a próxima fonte do filme/série. Se alguma já respondeu que tem vídeo, vai direto na mais
+       rápida; senão segue a ordem, pulando as que a sonda já reprovou. */
+    function avancar(pos) {
+      var escolhida = -1, melhor = Infinity, i, j, n, c, p;
+      for (i = 0; i < fontes.length; i++) {
+        if (usada[i]) continue;
+        c = sondaFresca(fontes[i].url);
+        if (c && c.estado === 'ok') {
+          p = c.ms == null ? 99999 : c.ms;
+          if (p < melhor) { melhor = p; escolhida = i; }
+        }
+      }
+      if (escolhida < 0) {
+        for (n = 1; n <= fontes.length; n++) {
+          j = (k + n) % fontes.length;
+          if (usada[j]) continue;
+          if (sondaRuim(fontes[j].url)) {
+            usada[j] = true; tentadas++;
+            anotarVod(fontes[j].url, false);
+            delete sondas['$' + fontes[j].url];
+            continue;
+          }
+          escolhida = j; break;
+        }
+      }
+      if (escolhida < 0) return encerrarFontes();
+      k = escolhida;
+      var v = vez;
+      // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
+      setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
+    }
     function falhou() {
       if (!aberto() || manual === 'fim') return;
       var pos = vivo ? 0 : (video.currentTime || alvoInicial);
       alvoInicial = pos;
-      vez++; clearTimeout(tLimite); espera = null;
+      vez++; clearTimeout(tLimite); clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1; espera = null;
       if (fontes[k]) delete sondas['$' + fontes[k].url];
       if (reserva && !comecou) {
         reserva = false;
@@ -1227,37 +1372,36 @@
       var maxReab = vivo ? 3 : 1;
       if (comecou && Date.now() - desde > 60000) reaberturas = 0;
       if (comecou && reaberturas < maxReab) {
-        var z = vez, espera = reaberturas++ * 2000;
+        var z = vez, pausa = reaberturas++ * 2000;
         avisar('Reconectando…', 0);
-        setTimeout(function () { if (aberto() && z === vez) tocar(pos); }, espera);
+        setTimeout(function () { if (aberto() && z === vez) tocar(pos); }, pausa);
         return;
       }
       if (!comecou && reaberturas && reaberturas < maxReab) {
-        var y = vez, pausa = reaberturas++ * 2000;
+        var y = vez, tempo = reaberturas++ * 2000;
         avisar('Reconectando…', 0);
-        setTimeout(function () { if (aberto() && y === vez) tocar(pos); }, pausa);
+        setTimeout(function () { if (aberto() && y === vez) tocar(pos); }, tempo);
         return;
       }
       reaberturas = 0;
-      if (!vivo && fontes[k] && !comecou) anotarVod(fontes[k].url, false);
-      if (++tentadas >= fontes.length) {
-        manual = 'fim'; soltar();
-        fontes.forEach(function (f) { delete sondas['$' + f.url]; });   // ao tentar de novo (OK), sonda tudo de novo
-        var motivo = ultimoErro === -1 ? 'o servidor demorou para responder'
-          : ultimoErro === 2 ? 'falha de rede'
-          : ultimoErro === 3 ? 'o vídeo não pôde ser decodificado'
-          : ultimoErro === 4 ? 'endereço ou formato não aceito pela TV' : '';
-        avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo'
-          : 'Não foi possível abrir' + (motivo ? ' (' + motivo + ')' : '') + '  ·  OK tenta de novo', 0);
+      if (vivo) {
+        tentadas++;
+        if (tentadas >= fontes.length) return encerrarFontes();
+        k = (k + 1) % fontes.length;
+        // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
+        var v = vez; setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
         return;
       }
-      k = (k + 1) % fontes.length;
-      // Fora da pilha do evento de erro, para não desmontar o vídeo dentro dele.
-      var v = vez; setTimeout(function () { if (aberto() && v === vez) tocar(pos); }, 0);
+      if (fontes[k] && !comecou) anotarVod(fontes[k].url, false);
+      if (fontes[k]) usada[k] = true;
+      tentadas++;
+      avancar(pos);
     }
     var alvoInicial = 0, reserva = false, reaberturas = 0, desde = 0, consertos = 0, doJs = false;   // reserva: a fonte atual ainda pode ser tentada pelo outro player
     function iniciar(pos, qual) {
       if (!aberto()) focoP = foco;
+      rodada++; clearTimeout(tTroca); clearTimeout(tTalvez); candTroca = -1;
+      sondou = {}; visitada = {}; usada = {}; corrida = true;
       fontes.forEach(function (f) { delete sondas['$' + f.url]; });
       k = Math.max(0, qual || 0); reaberturas = 0; tentadas = 0; alvoInicial = pos || 0; alvoBusca = null; ultimaGravacao = Date.now();
       mostrar(tela, true); tocar(pos);
@@ -1305,6 +1449,8 @@
     function trocar(d) {
       if (fontes.length < 2) return avisar('Este item só tem uma fonte');
       var pos = vivo ? 0 : video.currentTime || alvoInicial;
+      // Escolha manual: não deixa a corrida automática puxar de volta para outra fonte enquanto carrega.
+      corrida = false; usada = {}; clearTimeout(tTroca); candTroca = -1;
       k = (k + d + fontes.length) % fontes.length; tentadas = 0; reaberturas = 0; tocar(pos);
     }
     function barraVisivel() { return !pc.classList.contains('oculto'); }
@@ -1332,7 +1478,11 @@
       tBusca = setTimeout(function () { if (alvoBusca != null) video.currentTime = alvoBusca; alvoBusca = null; }, 500);
     }
     function ok() {
-      if (manual === 'fim') { tentadas = 0; reaberturas = 0; pausado = false; return tocar(alvoInicial); }
+      if (manual === 'fim') {
+        pausado = false;
+        if (vivo) { tentadas = 0; reaberturas = 0; return tocar(alvoInicial); }
+        return iniciar(alvoInicial);
+      }
       if (video.paused) { pausado = false; tentarTocar(); mostrarBarra(); }
       else { pausado = true; video.pause(); mostrarBarra(true); guardar(); }
     }
@@ -1354,7 +1504,8 @@
       fechar();
     }
     function fechar() {
-      guardar(); vez++; clearTimeout(tZap); clearTimeout(tBusca); clearTimeout(tBarra);
+      guardar(); vez++; rodada++; clearTimeout(tTroca); clearTimeout(tTalvez); candTroca = -1;
+      clearTimeout(tZap); clearTimeout(tBusca); clearTimeout(tBarra);
       fecharPainel(); soltar(); mostrar(tela, false); limpar(tela); avisar('');
       if (detalheAtual) abrirDetalhe(detalheAtual);
       else { focoAntes = focoP; voltarAoFoco(); }
@@ -1407,7 +1558,11 @@
     document.addEventListener('visibilitychange', function () {
       if (!aberto()) return;
       if (document.hidden) { guardar(); alvoInicial = vivo ? 0 : video.currentTime || alvoInicial; vez++; soltar(); }
-      else { tentadas = 0; tocar(alvoInicial); }
+      else {
+        // A TV pode ter cortado a rede em segundo plano; não deixa uma sondagem antiga condenar a fonte atual.
+        if (fontes[k]) delete sondas['$' + fontes[k].url];
+        tentadas = 0; tocar(alvoInicial);
+      }
     });
     return { aberto: aberto, tocarCanal: tocarCanal, tocarVod: tocarVod, tecla: tecla, ok: ok, video: function () { return video; } };
   })();

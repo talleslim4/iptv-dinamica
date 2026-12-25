@@ -230,4 +230,20 @@ test('fontes de filmes/séries: ordem pelos servidores que abrem rápido nesta T
   a.deepEqual(hosts(L.ordenarFontes(fontes, h2, agora)).slice(0, 1), ['nixplay.lat']);
   a.deepEqual([h2['nixplay.lat'].ms, h2['nixplay.lat'].ok, h2['lento.example'].falhas], [4000, 1, 2]);
   a.deepEqual(hosts(L.ordenarFontes([], hist, agora)), []);
+  const comFalha = {
+    'bom.example': { ok: 3, falhas: 1, ms: 1200, em: agora - 1000 },
+    'ruim.example': { ok: 0, falhas: 2, ms: 0, em: agora - 1000 }
+  };
+  const fs2 = [
+    { url: 'http://novo1.example/a.mp4' },
+    { url: 'http://bom.example/a.mp4' },
+    { url: 'http://ruim.example/a.mp4' },
+    { url: 'http://novo2.example/a.mp4' }
+  ];
+  a.deepEqual(hosts(L.ordenarFontes(fs2, comFalha, agora)), ['bom.example', 'novo1.example', 'novo2.example', 'ruim.example']);
+  const fs3 = [{ url: 'http://bom.example/a.mp4' }, { url: 'http://outro.example/a.mp4' }];
+  const recente = { 'bom.example': { ok: 3, falhas: 3, ms: 1200, em: agora - 1000 }, 'outro.example': { ok: 3, falhas: 0, ms: 8000, em: agora - 1000 } };
+  const antigo = { 'bom.example': { ok: 3, falhas: 3, ms: 1200, em: agora - 8 * 86400000 }, 'outro.example': { ok: 3, falhas: 0, ms: 8000, em: agora - 1000 } };
+  a.deepEqual(hosts(L.ordenarFontes(fs3, recente, agora)), ['outro.example', 'bom.example']);
+  a.deepEqual(hosts(L.ordenarFontes(fs3, antigo, agora)), ['bom.example', 'outro.example']);
 });

@@ -183,18 +183,21 @@
     }
     return hist;
   }
-  /* Ordem para tentar as fontes de um filme/série: primeiro os servidores que já abriram rápido nesta TV,
-     depois os ainda desconhecidos (na ordem original), depois os que já abriram mas falharam e, por último,
-     os que só falharam. Registro com mais de 30 dias é ignorado. */
+  /* Ordem para tentar as fontes de um filme/série: primeiro os servidores que já abriram nesta TV
+     (os mais rápidos primeiro; falhas recentes pesam no tempo, mas não derrubam um bom servidor para
+     trás dos desconhecidos), depois os ainda desconhecidos (na ordem original) e, por último, os que só
+     falharam. Registro com mais de 30 dias é ignorado; falhas com mais de 7 dias pesam pela metade. */
   function ordenarFontes(fontes, hist, agora) {
     hist = hist || {}; agora = agora || Date.now();
     function peso(f) {
       var t = hist[hostDe(f.url)];
       if (!t || agora - (t.em || 0) > 30 * 86400000) return [1, 0];
       var ok = t.ok || 0, falhas = t.falhas || 0;
-      if (ok > 0 && !falhas) return [0, t.ms || 0];
-      if (ok > 0) return [2, (t.ms || 0) + falhas * 3000];
-      return [3, -falhas];
+      if (ok > 0) {
+        var castigo = (agora - (t.em || 0) > 7 * 86400000 ? Math.ceil(falhas / 2) : falhas) * 3000;
+        return [0, (t.ms || 0) + castigo];
+      }
+      return [2, -falhas];
     }
     return (fontes || []).map(function (f, i) { return { f: f, i: i, p: peso(f) }; })
       .sort(function (a, b) { return a.p[0] - b.p[0] || a.p[1] - b.p[1] || a.i - b.i; })

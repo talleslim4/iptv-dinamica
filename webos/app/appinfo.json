@@ -1,6 +1,6 @@
 {
   "id": "app.tvtiles.minhatv",
-  "version": "1.7.3",
+  "version": "1.7.4",
   "vendor": "tvtiles",
   "type": "web",
   "main": "index.html",
