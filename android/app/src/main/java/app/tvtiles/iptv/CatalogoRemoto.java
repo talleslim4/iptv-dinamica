@@ -487,10 +487,10 @@ public final class CatalogoRemoto {
         String texto = fresco(cache) ? ler(cache) : null;
         if (texto == null || texto.length() < 50) {
             // O índice é pequeno e todo mundo precisa dele: serve de teste do link.
-            texto = indiceValido(baixar(Fontes.filmes() + "indice.txt"));
+            texto = indiceValido(baixarPuro(Fontes.filmes() + "indice.txt"));
             int como = texto != null ? Links.PELO_LINK : Links.BACKUP;
             if (texto == null && Fontes.filmesTemReserva()) {
-                texto = indiceValido(baixar(Fontes.filmesReserva() + "indice.txt"));
+                texto = indiceValido(baixarPuro(Fontes.filmesReserva() + "indice.txt"));
             }
             if (texto != null) gravar(cache, texto);
             else {
@@ -508,10 +508,11 @@ public final class CatalogoRemoto {
 
     /** Arquivo do site de filmes: primeiro o link salvo; se ele caiu, o oficial. */
     private static String baixarFilmes(String nome) {
-        String texto = baixar(Fontes.filmes() + nome);
+        // Sem "?t=": o filmes-saimo.pages.dev responde 404 quando o endereço tem query string.
+        String texto = baixarPuro(Fontes.filmes() + nome);
         if (texto != null && texto.trim().startsWith("<")) texto = null; // página de erro
         if ((texto == null || texto.length() <= 50) && Fontes.filmesTemReserva()) {
-            texto = baixar(Fontes.filmesReserva() + nome);
+            texto = baixarPuro(Fontes.filmesReserva() + nome);
         }
         return texto;
     }

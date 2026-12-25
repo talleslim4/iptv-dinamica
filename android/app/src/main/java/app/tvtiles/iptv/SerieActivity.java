@@ -158,7 +158,7 @@ public class SerieActivity extends Activity {
         new Thread(() -> {
             Map<String, String> bases = CatalogoRemoto.basesFilmes(this);
             Qualidade.carregar(this);
-            String arquivo = "series-" + letra + "-" + parte + ".txt";
+            String arquivo = "series-" + letra.replace("#", "%23") + "-" + parte + ".txt";
             String texto = CatalogoRemoto.arquivoFilmes(this, arquivo);
             List<Episodio> episodios = texto == null ? new ArrayList<>() : ler(texto, bases);
             tela.post(() -> mostrar(episodios));
