@@ -159,6 +159,47 @@
   function temDuas(fontes) {
     return fontes.some(function (f) { return f.versao === 'dub'; }) && fontes.some(function (f) { return f.versao === 'leg'; });
   }
+  /* Memória de quais servidores abrem rápido os filmes/séries nesta TV (guardada no aparelho).
+     Cada servidor guarda: ok = quantas vezes abriu, ms = média até começar, falhas = vezes que não abriu. */
+  function hostDe(url) {
+    var m = /^[a-z]+:\/\/([^\/]+)/i.exec(url || '');
+    return m ? m[1].toLowerCase().replace(/:(80|443)$/, '') : '';
+  }
+  function anotarFonte(hist, url, ok, ms) {
+    hist = hist || {};
+    var h = hostDe(url); if (!h) return hist;
+    var t = hist[h] || { ok: 0, falhas: 0, ms: 0, em: 0 };
+    if (ok) {
+      var n = t.ok || 0;
+      t.ms = Math.round(((t.ms || 0) * n + (ms || 0)) / (n + 1));
+      t.ok = n + 1;
+    } else t.falhas = (t.falhas || 0) + 1;
+    t.em = Date.now();
+    hist[h] = t;
+    var hs = Object.keys(hist);
+    if (hs.length > 100) {
+      hs.sort(function (a, b) { return (hist[a].em || 0) - (hist[b].em || 0); });
+      for (var i = 0; i < hs.length - 100; i++) delete hist[hs[i]];
+    }
+    return hist;
+  }
+  /* Ordem para tentar as fontes de um filme/série: primeiro os servidores que já abriram rápido nesta TV,
+     depois os ainda desconhecidos (na ordem original), depois os que já abriram mas falharam e, por último,
+     os que só falharam. Registro com mais de 30 dias é ignorado. */
+  function ordenarFontes(fontes, hist, agora) {
+    hist = hist || {}; agora = agora || Date.now();
+    function peso(f) {
+      var t = hist[hostDe(f.url)];
+      if (!t || agora - (t.em || 0) > 30 * 86400000) return [1, 0];
+      var ok = t.ok || 0, falhas = t.falhas || 0;
+      if (ok > 0 && !falhas) return [0, t.ms || 0];
+      if (ok > 0) return [2, (t.ms || 0) + falhas * 3000];
+      return [3, -falhas];
+    }
+    return (fontes || []).map(function (f, i) { return { f: f, i: i, p: peso(f) }; })
+      .sort(function (a, b) { return a.p[0] - b.p[0] || a.p[1] - b.p[1] || a.i - b.i; })
+      .map(function (x) { return x.f; });
+  }
   function adulto(it) { return /\b(adultos?|xxx|porno?|erotic[oa]?)\b|\+ ?18|18 ?\+/.test(normalizar(it.grupo + ' ' + it.nome)); }
   function letraDe(it) { var c = normalizar(it.nome).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; }
   function alfabetica(itens) {
@@ -585,6 +626,7 @@
     montar: montar, grupos: grupos, infantil: infantil, recentes: recentes, buscar: buscar, base: base, api: api,
     doXtream: doXtream, episodiosXtream: episodiosXtream, tempo: tempo,
     guiaDaLista: guiaDaLista, naVersao: naVersao, temDuas: temDuas, adulto: adulto, letraDe: letraDe, alfabetica: alfabetica,
+    hostDe: hostDe, anotarFonte: anotarFonte, ordenarFontes: ordenarFontes,
     ordenarCatalogo: ordenarCatalogo, hashJava: hashJava, arquivoSinopse: arquivoSinopse, lerSinopses: lerSinopses,
     lerGuia: lerGuia, agoraEDepois: agoraEDepois,
     lerLinhas: lerLinhas, lerCatalogo: lerCatalogo, lerBases: lerBases, lerEpisodios: lerEpisodios, resolverLinks: resolverLinks,

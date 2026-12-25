@@ -209,3 +209,25 @@ test('sinopses: hash do Java, arquivo e leitura com ano ou sem ano', () => {
   a.equal(L.lerSinopses(txt, 'serie', 'A Academia'), 'Sinopse da série.');
   a.equal(L.lerSinopses(txt, 'filme', 'Não Existe (2020)'), '');
 });
+test('fontes de filmes/séries: ordem pelos servidores que abrem rápido nesta TV', () => {
+  const fontes = [
+    { url: 'http://lento.example/movie/1.mp4' },
+    { url: 'https://nixplay.lat/movie/saimo-vods/1/2.mp4' },
+    { url: 'http://z.newlive.cfd:80/movie/x/y/3.mp4' }
+  ];
+  const agora = 1800000000000;
+  let hist = { 'lento.example': { ok: 0, falhas: 2, ms: 0, em: agora - 1000 } };
+  hist = L.anotarFonte(hist, 'https://nixplay.lat/movie/saimo-vods/1/2.mp4', true, 4000);
+  hist = L.anotarFonte(hist, 'http://z.newlive.cfd/movie/a/b/9.mp4', true, 1500);
+  hist = L.anotarFonte(hist, 'http://z.newlive.cfd/movie/a/b/8.mp4', true, 2500);
+  const hosts = l => l.map(f => L.hostDe(f.url));
+  a.deepEqual(hosts(L.ordenarFontes(fontes, hist, agora)), ['z.newlive.cfd', 'nixplay.lat', 'lento.example']);
+  a.deepEqual(hosts(fontes), ['lento.example', 'nixplay.lat', 'z.newlive.cfd']);
+  a.deepEqual(hosts(L.ordenarFontes(fontes, hist, agora + 31 * 86400000)), ['lento.example', 'nixplay.lat', 'z.newlive.cfd']);
+  a.equal(L.hostDe('http://dbonline.tech-cdn.top:80/movie/x.mp4'), 'dbonline.tech-cdn.top');
+  a.deepEqual(hist['z.newlive.cfd'], { ok: 2, falhas: 0, ms: 2000, em: hist['z.newlive.cfd'].em });
+  const h2 = L.anotarFonte(JSON.parse(JSON.stringify(hist)), 'http://z.newlive.cfd/x.mp4', false, 0);
+  a.deepEqual(hosts(L.ordenarFontes(fontes, h2, agora)).slice(0, 1), ['nixplay.lat']);
+  a.deepEqual([h2['nixplay.lat'].ms, h2['nixplay.lat'].ok, h2['lento.example'].falhas], [4000, 1, 2]);
+  a.deepEqual(hosts(L.ordenarFontes([], hist, agora)), []);
+});
