@@ -28,6 +28,19 @@ import urllib.request
 
 import json as _json
 
+import ocultos
+
+
+def _visivel_texto(texto: str, estado: dict) -> bool:
+    """Linha de busca/cat (tipo primeiro) ou de fileira (nome da fileira primeiro): some se o filme estiver oculto."""
+    c = texto.split("\t")
+    if c and c[0] not in ("f", "s"):
+        c = c[1:]
+    if len(c) < 5 or c[0] != "f":
+        return True
+    primeiros = [s.split()[0] for s in (c[3], c[4]) if s.strip()]
+    return not primeiros or any(not ocultos.oculto(estado, u) for u in primeiros)
+
 
 def _site_filmes() -> str:
     """Primeiro endereço de filmes em docs/fontes.json (mantido pelo descobrir_fontes.py)."""
@@ -278,6 +291,18 @@ def main() -> int:
         print(f"só {len(filmes)} filmes: o site deve estar fora; nada gravado", file=sys.stderr)
         return 1
 
+    # Ocultar (não apagar): testa os links de cada versão. Um filme some do app quando todas as
+    # versões falham FALHAS_PARA_OCULTAR testes seguidos, e volta sozinho quando um link abre de novo.
+    estado = ocultos.carregar_estado()
+    urls_teste = []
+    for linha in filmes.values():
+        for campo in (linha[3], linha[4]):
+            if campo.strip():
+                urls_teste.append(campo.split()[0])
+    estado, abriram, testados = ocultos.atualizar(estado, urls_teste)
+    print(f"ocultos: {abriram} de {testados} links testados abriram")
+    filmes = {k: v for k, v in filmes.items() if _visivel_texto("\t".join(v), estado)}
+
     # Procurar o item do catálogo correspondente a um título do destaques.txt. O título pode
     # vir sem ano (foi completado pelo detalhes.txt) ou com um ano que não bate com o do catálogo.
     por_base_filme: dict[str, list[str]] = {}
@@ -379,9 +404,11 @@ def main() -> int:
                 n += 1
 
     def gravar(nome: str, linhas: list[str]) -> None:
+        linhas = [l for l in linhas if _visivel_texto(l, estado)]
         with open(os.path.join(saida, nome), "w", encoding="utf-8", newline="\n") as arquivo:
             arquivo.write("\n".join(linhas))
 
+    gravar("estado-links.txt", ocultos.escrever_estado(estado).splitlines())
     gravar("linhas.txt", [str(int(time.time()))] + fileiras)
     gravar("busca.txt", todos)
     for chave, linhas in por_letra.items():

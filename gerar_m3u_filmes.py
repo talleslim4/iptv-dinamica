@@ -54,6 +54,13 @@ def main() -> int:
         entradas.append(f'#EXTINF:-1{logo} group-title="{grupo}",{nome}')
         entradas.append(url)
 
+    # Mesmo estado do gerar_filmes.py nesta execução: versões com link oculto ficam de fora.
+    caminho_estado = os.path.join(saida, "estado-links.txt")
+    estado = {}
+    if os.path.exists(caminho_estado):
+        with open(caminho_estado, encoding="utf-8") as f:
+            estado = g.ocultos.ler_estado(f.read())
+
     filmes = 0
     for letra in g.LETRAS:
         for bruta in arquivos.get("filmes-" + letra + ".txt", "").splitlines():
@@ -65,7 +72,7 @@ def main() -> int:
             sem_ano = g.ANO.sub("", titulo).strip()
             capa = capas.get("f|" + titulo) or capas.get("f|" + sem_ano) or ""
             for chave, rotulo in (("dub", "Dublado"), ("leg", "Legendado")):
-                if v[chave]:
+                if v[chave] and not g.ocultos.oculto(estado, v[chave][0]):
                     emitir(f"{titulo} ({rotulo})", "Filmes | " + rotulo, capa, v[chave])
                     filmes += 1
 
