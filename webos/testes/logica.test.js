@@ -176,3 +176,36 @@ test('canais ao vivo: lista fraca tem teto de 6 fontes por canal e extras anexam
   a.deepEqual(le[2].fontes.map(f => f.url), ['http://x/novo1.m3u8', 'http://x/novo2.m3u8']);
   a.deepEqual([le[2].grupo, le[2].logo, le[2].tipo, le[2].id], ['Descobertos', 'http://x/logo.png', 'canal', 'canal:canal novo']);
 });
+test('catálogo: ordenação A–Z, ano mais novos e mais antigos (sem ano no fim)', () => {
+  const itens = [
+    { nome: 'Árvore (2005)', ano: 2005 },
+    { nome: 'Bola (2020)', ano: 2020 },
+    { nome: 'Casa', ano: 0 },
+    { nome: 'Anjo (1999)', ano: 1999 },
+    { nome: 'Dama (2020)', ano: 2020 }
+  ];
+  const nomes = l => l.map(x => x.nome);
+  const az = ['Anjo (1999)', 'Árvore (2005)', 'Bola (2020)', 'Casa', 'Dama (2020)'];
+  a.deepEqual(nomes(L.ordenarCatalogo(itens, 'az')), az);
+  a.deepEqual(nomes(L.ordenarCatalogo(itens, 'novos')), ['Bola (2020)', 'Dama (2020)', 'Árvore (2005)', 'Anjo (1999)', 'Casa']);
+  a.deepEqual(nomes(L.ordenarCatalogo(itens, 'antigos')), ['Anjo (1999)', 'Árvore (2005)', 'Bola (2020)', 'Dama (2020)', 'Casa']);
+  a.deepEqual(nomes(L.ordenarCatalogo(itens, 'outra')), az);
+  a.deepEqual(itens.map(x => x.nome), ['Árvore (2005)', 'Bola (2020)', 'Casa', 'Anjo (1999)', 'Dama (2020)']);
+});
+test('sinopses: hash do Java, arquivo e leitura com ano ou sem ano', () => {
+  a.equal(L.hashJava(''), 0);
+  a.equal(L.hashJava('abc'), 96354);
+  a.equal(L.hashJava('hello'), 99162322);
+  a.equal(L.hashJava('polygenelubricants'), -2147483648);
+  a.equal(L.arquivoSinopse('polygenelubricants'), '00');
+  a.equal(L.arquivoSinopse('3 Ninjas Contra-Atacam (1994)'), '23');
+  const txt = ['# Sinopses em pt-BR (dados do TMDB): tipo, título, sinopse',
+    'f\tDuna: Parte Três (2026)\tSinopse com ano.',
+    'f\tDuna: Parte Três\tSinopse sem ano.',
+    's\tA Academia\tSinopse da série.',
+    'f\tOutro Filme\tSinopse de outro.'].join('\n');
+  a.equal(L.lerSinopses(txt, 'filme', 'Duna: Parte Três (2026)'), 'Sinopse com ano.');
+  a.equal(L.lerSinopses(txt, 'filme', 'Duna: Parte Três (2024)'), 'Sinopse sem ano.');
+  a.equal(L.lerSinopses(txt, 'serie', 'A Academia'), 'Sinopse da série.');
+  a.equal(L.lerSinopses(txt, 'filme', 'Não Existe (2020)'), '');
+});

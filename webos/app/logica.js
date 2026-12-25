@@ -165,6 +165,38 @@
     return itens.map(function (it) { return { it: it, c: normalizar(it.nome) }; })
       .sort(function (a, b) { return a.c < b.c ? -1 : a.c > b.c ? 1 : 0; }).map(function (x) { return x.it; });
   }
+  /* Ordem das seções Filmes e Séries: 'az' (padrão), 'novos' (ano maior primeiro) ou 'antigos' (ano menor primeiro).
+     Quem não tem ano fica no fim nas ordens por ano; empate desempata por nome. */
+  function ordenarCatalogo(itens, ordem) {
+    if (ordem !== 'novos' && ordem !== 'antigos') return alfabetica(itens || []);
+    var sinal = ordem === 'novos' ? -1 : 1;
+    return (itens || []).map(function (it) { return { it: it, c: normalizar(it.nome), a: it.ano || anoDe(it.nome) || 0 }; })
+      .sort(function (x, y) {
+        if (x.a && y.a && x.a !== y.a) return (x.a - y.a) * sinal;
+        if (!x.a !== !y.a) return x.a ? -1 : 1;
+        return x.c < y.c ? -1 : x.c > y.c ? 1 : 0;
+      }).map(function (x) { return x.it; });
+  }
+
+  /* ---------------------------------------------------------------- sinopses (mesma conta do app Android / gerar_sinopses.py) */
+  /* String.hashCode() do Java: soma h = 31*h + código da letra, com inteiro de 32 bits. */
+  function hashJava(texto) {
+    var s = String(texto || ''), h = 0;
+    for (var i = 0; i < s.length; i++) h = (31 * h + s.charCodeAt(i)) | 0;
+    return h;
+  }
+  /* Arquivo de sinopses do título: dois dígitos hexadecimais do hash do título sem o ano. */
+  function arquivoSinopse(nome) { return ('0' + (hashJava(semAno(nome)) & 0xff).toString(16)).slice(-2); }
+  /* Lê o arquivo de sinopses (linhas "tipo<TAB>título<TAB>texto"): procura primeiro o título com ano; depois sem ano. */
+  function lerSinopses(texto, tipo, nome) {
+    var prefixo = (tipo === 'serie' ? 's' : 'f') + '\t', completo = String(nome || ''), titulo = semAno(completo);
+    var chave = prefixo + completo, chaveSem = prefixo + titulo, exata = null, semAnoAchada = null;
+    String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (linha) {
+      if (linha.indexOf(chave + '\t') === 0) exata = linha.slice(chave.length + 1).trim();
+      else if (linha.indexOf(chaveSem + '\t') === 0) semAnoAchada = linha.slice(chaveSem.length + 1).trim();
+    });
+    return exata != null ? exata : semAnoAchada != null ? semAnoAchada : '';
+  }
 
   /* ---------------------------------------------------------------- guia (mesma regra do Guia.java) */
   var DESCARTAR = ' hd fhd uhd sd 4k h264 h265 hevc tv ao vivo oficial ';
@@ -553,6 +585,7 @@
     montar: montar, grupos: grupos, infantil: infantil, recentes: recentes, buscar: buscar, base: base, api: api,
     doXtream: doXtream, episodiosXtream: episodiosXtream, tempo: tempo,
     guiaDaLista: guiaDaLista, naVersao: naVersao, temDuas: temDuas, adulto: adulto, letraDe: letraDe, alfabetica: alfabetica,
+    ordenarCatalogo: ordenarCatalogo, hashJava: hashJava, arquivoSinopse: arquivoSinopse, lerSinopses: lerSinopses,
     lerGuia: lerGuia, agoraEDepois: agoraEDepois,
     lerLinhas: lerLinhas, lerCatalogo: lerCatalogo, lerBases: lerBases, lerEpisodios: lerEpisodios, resolverLinks: resolverLinks,
     candidatas: candidatas, lerCatalogoCanais: lerCatalogoCanais, lerEntradasCanais: lerEntradasCanais, aplicarExtras: aplicarExtras };

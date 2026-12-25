@@ -9,6 +9,7 @@
  *   no navegador da TV não dá para baixar só um pedaço e ela atrasaria a abertura.
  * EXTRAS_PADRAO: reservas e canais "Descobertos" (o mesmo extras.txt que o Android lê).
  * GUIA_PADRAO: programação dos canais (guia.txt). O campo em Ajustes continua vazio; ele só é usado se você preencher outro.
+ * SINOPSES_URL: sinopses em pt-BR (TMDB), 256 arquivos pequenos; o app baixa só o do título aberto (mesmo esquema do Android).
  * LISTA_PADRAO: endereço M3U (opcional; fica valendo quando não há catálogo).
  * Vazio = usa a LISTA_TESTE abaixo, só com vídeos públicos de teste. */
 window.CATALOGO_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/';
@@ -24,6 +25,7 @@ window.FONTES_AO_VIVO = [
 ];
 window.EXTRAS_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/listas/extras.txt';
 window.GUIA_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/guia/guia.txt';
+window.SINOPSES_URL = 'https://talleslim4.github.io/iptv-dinamica/sinopses/';
 window.LISTA_PADRAO = '';
 window.LISTA_TESTE = [
   '#EXTM3U',

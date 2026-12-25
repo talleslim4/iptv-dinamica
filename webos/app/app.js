@@ -723,34 +723,49 @@
     por(tp, el('div', 'cresce'), el('span', 'nota', lista.length + ' títulos'));
     return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { escolher(abas[i]); }), letras, g.caixa);
   }
-  /* Filmes e séries do catálogo: uma letra por vez. Passar o foco pelas letras não baixa nada; OK baixa a letra escolhida. */
+  /* Filmes e séries do catálogo: uma letra por vez. Passar o foco pelas letras não baixa nada; OK baixa a letra escolhida.
+     A segunda fileira de botões ordena os títulos da letra: A–Z, ano mais novo primeiro ou ano mais antigo primeiro. */
+  var ORDENS_CAT = [{ id: 'az', nome: 'A–Z' }, { id: 'novos', nome: 'Ano: mais novos' }, { id: 'antigos', nome: 'Ano: mais antigos' }];
+  var ordensCat = ler('ordensCat', {});
   function vistaCatalogo(tipo) {
     var titulo = tipo === 'filme' ? 'Filmes' : 'Séries', v = el('div', 'vista'), tp = topo(titulo);
     if (!catalogo) return por(v, tp, vazio('Abra o catálogo em Ajustes.'));
-    var nota = el('span', 'nota', ''), g = gradePosters(824), atual = -1;
+    var nota = el('span', 'nota', ''), g = gradePosters(738), atual = -1, itensLetra = null;
+    var chaveOrdem = tipo === 'filme' ? 'f' : 's', ordem = ordensCat['$' + chaveOrdem] || 'az';
+    if (!ORDENS_CAT.some(function (o) { return o.id === ordem; })) ordem = 'az';
     por(tp, el('div', 'cresce'), nota);
-    var chipBox = el('div', 'chips rola');
+    var chipBox = el('div', 'chips rola'), sortBox = el('div', 'chips rola');
+    sortBox.style.margin = '0 0 16px';
     function marcar(i) {
       var cs = chipBox.querySelectorAll('.chip');
       for (var k = 0; k < cs.length; k++) cs[k].classList[k === i ? 'add' : 'remove']('ativo');
     }
+    function marcarOrdem() {
+      var cs = sortBox.querySelectorAll('.chip');
+      for (var k = 0; k < cs.length; k++) cs[k].classList[ORDENS_CAT[k].id === ordem ? 'add' : 'remove']('ativo');
+    }
+    function mostrarItens() {
+      if (!itensLetra) return;
+      nota.textContent = itensLetra.length + ' títulos';
+      g.trocar(L.ordenarCatalogo(itensLetra, ordem));
+    }
     function escolher(i, irParaGrade) {
-      var letra = LETRAS_CAT[i], reg = catalogo.letras[tipo === 'filme' ? 'f' : 's'];
+      var letra = LETRAS_CAT[i], reg = catalogo.letras[chaveOrdem];
       atual = i; marcar(i);
       if (reg['$' + letra] && reg['$' + letra].estado === 'ok') {
-        var prontos = semAdultos(reg['$' + letra].itens);
-        nota.textContent = prontos.length + ' títulos';
-        g.trocar(prontos);
-        if (irParaGrade) mover(T.BAIXO);
+        itensLetra = semAdultos(reg['$' + letra].itens);
+        mostrarItens();
+        if (irParaGrade && g.dados.length) g.focar(0);
         return;
       }
+      itensLetra = null;
       nota.textContent = 'Carregando…';
       g.trocar([]);
       carregarLetra(tipo, letra, function (lista) {
         if (atual !== i) return;
-        nota.textContent = lista.length + ' títulos';
-        g.trocar(lista);
-        if (irParaGrade && foco && foco.parentNode === chipBox) mover(T.BAIXO);
+        itensLetra = lista;
+        mostrarItens();
+        if (irParaGrade && foco && foco.parentNode === chipBox && g.dados.length) g.focar(0);
       }, function (m) {
         if (atual !== i) return;
         nota.textContent = 'Não carregou (' + m + '). Aperte OK para tentar de novo.';
@@ -760,7 +775,16 @@
       var x = focavel(el('div', 'chip' + (i === 0 ? ' ativo' : ''), l === '0' ? '#' : l), function () { escolher(i, true); });
       chipBox.appendChild(x);
     });
-    por(v, tp, chipBox, g.caixa);
+    ORDENS_CAT.forEach(function (o) {
+      var x = focavel(el('div', 'chip' + (o.id === ordem ? ' ativo' : ''), o.nome), function () { mover(T.BAIXO); });
+      x.aoFocar = function () {
+        if (ordem === o.id) return;
+        ordem = o.id; ordensCat['$' + chaveOrdem] = ordem; gravar('ordensCat', ordensCat);
+        marcarOrdem(); mostrarItens();
+      };
+      sortBox.appendChild(x);
+    });
+    por(v, tp, chipBox, sortBox, g.caixa);
     escolher(0, false);
     return v;
   }
@@ -852,13 +876,41 @@
   }
 
   /* ------------------------------------------------------------ filme e série */
+  /* Sinopses (mesmo esquema do app Android): um arquivo pequeno por letra do hash do título sem o ano.
+     O título exato (com ano) tem preferência; se não estiver, vale o título sem ano. Sem sinopse, o texto fica escondido. */
+  var textosSinopse = {}, pedidosSinopse = {}, sinopses = {};
+  function carregarSinopse(it, aoPronto) {
+    if (!it || (it.tipo !== 'filme' && it.tipo !== 'serie')) return;
+    var tipo = it.tipo === 'serie' ? 's' : 'f', chave = tipo + '\t' + it.nome;
+    if (it.sinopse != null) { if (aoPronto) aoPronto(it.sinopse); return; }
+    if (sinopses.hasOwnProperty('$' + chave)) { it.sinopse = sinopses['$' + chave]; if (aoPronto) aoPronto(it.sinopse); return; }
+    var base = window.SINOPSES_URL; if (!base) return;
+    var arq = L.arquivoSinopse(it.nome), fila = pedidosSinopse['$' + arq];
+    function entregar(txt) {
+      var s = L.lerSinopses(txt, it.tipo, it.nome);
+      sinopses['$' + chave] = s; it.sinopse = s;
+      if (aoPronto) aoPronto(s);
+    }
+    if (textosSinopse.hasOwnProperty('$' + arq)) return entregar(textosSinopse['$' + arq]);
+    if (fila) { fila.push(entregar); return; }
+    fila = pedidosSinopse['$' + arq] = [entregar];
+    baixar(base + arq + '.txt', function (t) {
+      textosSinopse['$' + arq] = t;
+      delete pedidosSinopse['$' + arq];
+      fila.forEach(function (fn) { try { fn(t); } catch (e) { /* segue para os outros títulos */ } });
+    }, function () { delete pedidosSinopse['$' + arq]; }, 12000);
+  }
   var focoAntes = null, detalheAtual = null;
   function abrirDetalhe(it) {
     var d = $('detalhe');
     if (d.classList.contains('oculto')) focoAntes = foco;
     limpar(d); detalheAtual = it;
-    var bg = el('div', 'fundo'), cp = el('div', 'capa'), info = el('div', 'info'), sin = el('div', 'sin', it.sinopse || '');
+    var bg = el('div', 'fundo'), cp = el('div', 'capa'), info = el('div', 'info'), sin = el('div', 'sin' + (it.sinopse ? '' : ' oculto'), it.sinopse || '');
     fundo(bg, it.logo); fundo(cp, it.logo);
+    function mostrarSinopse(txt) {
+      if (detalheAtual !== it || !txt) return;
+      sin.textContent = txt; mostrar(sin, true);
+    }
     var ac = el('div'), eps = el('div');
     por(info, el('h1', '', L.semAno(it.nome)), el('div', 'nota', subtitulo(it)), sin, ac, eps);
     var voltar = botao('Voltar', fecharDetalhe, false, 'voltar'); voltar.classList.add('voltar');
@@ -883,11 +935,15 @@
       if (c) por(ac, botao('Continuar de ' + L.tempo(c.pos), function () { P.tocarVod(it, null, c.pos); }, true, 'play'), botao('Do início', function () { P.tocarVod(it, null, 0); }));
       else por(ac, botao('Assistir', function () { P.tocarVod(it); }, true, 'play'));
       por(ac, lista()); botaoVersao();
-      if (it.xid && !it.sinopse && config && config.tipo === 'xtream') baixarJson(L.api(config, '&action=get_vod_info&vod_id=' + it.xid), function (r) {
-        it.sinopse = (r && r.info && (r.info.plot || r.info.description)) || ''; if (detalheAtual === it) sin.textContent = it.sinopse;
-      }, function () {});
+      if (!it.sinopse) {
+        if (it.xid && config && config.tipo === 'xtream') baixarJson(L.api(config, '&action=get_vod_info&vod_id=' + it.xid), function (r) {
+          it.sinopse = (r && r.info && (r.info.plot || r.info.description)) || ''; mostrarSinopse(it.sinopse);
+        }, function () {});
+        else carregarSinopse(it, mostrarSinopse);
+      }
     } else {
       por(ac, lista()); botaoVersao();
+      if (!it.sinopse) carregarSinopse(it, mostrarSinopse);
       if (it.eps) episodios();
       else if (it.xid && config && config.tipo === 'xtream') {
         eps.appendChild(el('div', 'estado', 'Carregando episódios…'));
@@ -944,11 +1000,13 @@
     var tela = $('player'), video, hls, item, ep, lista = [], fontes = [], k = 0, tentadas = 0, vivo = false, comecou = false, manual = false;
     var tLimite, tBarra, tFaixa, tZap, tBusca, alvoBusca = null, passos = 0, ultimaGravacao = 0, vez = 0, focoP;
     var pc, tit, sub, tm, bar, dica, faixa;
+    var resolvidas = {}, ultimoErro = 0;
 
     function aberto() { return !tela.classList.contains('oculto'); }
     function montar() {
       limpar(tela);
-      video = el('video'); video.autoplay = true;
+      video = el('video'); video.autoplay = true; video.preload = 'auto';
+      video.setAttribute('playsinline', ''); video.setAttribute('webkit-playsinline', '');
       pc = el('div', 'pc oculto'); tit = el('div', 't uma'); sub = el('div', 's uma'); tm = el('div', 'tm'); dica = el('div', 'dica');
       var b = el('div', 'barra'); bar = el('i'); b.appendChild(bar); b.style.height = '12px';
       faixa = el('div', 'faixa oculto');
@@ -962,7 +1020,12 @@
       });
       video.addEventListener('waiting', function () { if (comecou && vivo) limite(20000); });
       video.addEventListener('timeupdate', function () { clearTimeoutSeAndou(); pintar(); if (!vivo && Date.now() - ultimaGravacao > 10000) guardar(); });
-      video.addEventListener('error', function () { if (!doJs && (video.getAttribute('src') || video.firstChild)) falhou(); });
+      video.addEventListener('error', function () {
+        if (!doJs && (video.getAttribute('src') || video.firstChild)) {
+          var e = video.error; ultimoErro = e && e.code ? e.code : 0;
+          falhou();
+        }
+      });
       video.addEventListener('ended', function () { var d = video.duration; if (vivo || (isFinite(d) && video.currentTime < d - 30)) falhou(); else acabou(); });
       tVigia = tVigia || setInterval(vigiar, 3000);
     }
@@ -975,7 +1038,7 @@
     }
     var tAnt = -1;
     function clearTimeoutSeAndou() { if (comecou && video.currentTime !== tAnt) { tAnt = video.currentTime; clearTimeout(tLimite); } }
-    function limite(ms) { clearTimeout(tLimite); tLimite = setTimeout(falhou, ms); }
+    function limite(ms) { clearTimeout(tLimite); tLimite = setTimeout(function () { if (!ultimoErro) ultimoErro = -1; falhou(); }, ms); }
     function soltar() {
       clearTimeout(tLimite);
       if (hls) { hls.destroy(); hls = null; }
@@ -1005,16 +1068,42 @@
       gravar('tempos', tempos);
     }
     var podeTrocar = false;
+    /* Filmes e séries: antes de abrir, descobre o endereço final quando o link redireciona (302 etc.).
+       Na TV o player às vezes para no redirecionamento; o pedido de teste para assim que chegam os cabeçalhos. */
+    function resolver(url, aoPronto) {
+      var c = resolvidas['$' + url];
+      if (c && Date.now() - c.em < 600000) return aoPronto(c.url);
+      if (!/^https?:\/\//i.test(url)) return aoPronto(url);
+      var x = new XMLHttpRequest(), pronto = false, t = setTimeout(function () { terminar(url); }, 5000);
+      function terminar(final) {
+        if (pronto) return; pronto = true; clearTimeout(t);
+        try { x.abort(); } catch (e) { /* já parado */ }
+        final = String(final || url).replace(/#.*$/, '');
+        if (final && final !== url) resolvidas['$' + url] = { url: final, em: Date.now() };
+        aoPronto(final || url);
+      }
+      x.onreadystatechange = function () { if (x.readyState >= 2) terminar(x.responseURL || url); };
+      x.onerror = x.ontimeout = x.onabort = function () { terminar(url); };
+      try { x.open('GET', url, true); x.timeout = 5000; x.send(); } catch (e) { terminar(url); }
+    }
     function tocar(pos, forcado) {
       soltar(); montar();
-      comecou = false; manual = false; tAnt = -1;
+      comecou = false; manual = false; tAnt = -1; ultimoErro = 0;
       var f = fontes[k], minha = ++vez;
       avisar('Abrindo ' + (ep ? 'episódio ' + ep.n : item.nome) + (fontes.length > 1 ? '  ·  fonte ' + (k + 1) + ' de ' + fontes.length : '') + '…', 0);
       consertos = 0; doJs = false; desde = 0;
+      if (vivo) return abrirFonte(f.url, pos, forcado, minha);
+      resolver(f.url, function (real) {
+        if (minha !== vez || !aberto()) return;
+        abrirFonte(real || f.url, pos, forcado, minha);
+      });
+    }
+    function abrirFonte(url, pos, forcado, minha) {
+      ultimoErro = 0;
       if (pos) video.addEventListener('loadedmetadata', function () { video.currentTime = pos; });
-      var podeJs = ehHls(f.url) && window.Hls && Hls.isSupported(), nativo = !!video.canPlayType('application/vnd.apple.mpegurl');
+      var podeJs = ehHls(url) && window.Hls && Hls.isSupported(), nativo = !!video.canPlayType('application/vnd.apple.mpegurl');
       podeTrocar = podeJs && nativo; trocouModo = !!forcado; inicio = Date.now();
-      modo = !podeJs ? 'tv' : !nativo ? 'js' : forcado || melhorModo(f.url);
+      modo = !podeJs ? 'tv' : !nativo ? 'js' : forcado || melhorModo(url);
       reserva = podeTrocar && !forcado;
       // Com outro player para tentar, a espera é curta.
       limite(reserva ? (vivo ? 7000 : 12000) : vivo ? 15000 : 30000);
@@ -1030,10 +1119,12 @@
             if (d.type === 'mediaError') hls.recoverMediaError(); else hls.startLoad();
           } else falhou();
         });
-        doJs = true; hls.loadSource(f.url); hls.attachMedia(video);
+        doJs = true; hls.loadSource(url); hls.attachMedia(video);
+      } else if (!ehHls(url)) {
+        // MP4/MKV direto: o endereço vai no próprio <video>. O <source> criado na hora nem sempre é aceito na Samsung.
+        video.src = url; video.load();
       } else {
-        var s = el('source'); s.src = f.url;
-        if (ehHls(f.url)) s.type = 'application/vnd.apple.mpegurl';
+        var s = el('source'); s.src = url; s.type = 'application/vnd.apple.mpegurl';
         s.addEventListener('error', function () { if (minha === vez) falhou(); });
         video.appendChild(s); video.load();
       }
@@ -1044,6 +1135,7 @@
       var pos = vivo ? 0 : (video.currentTime || alvoInicial);
       alvoInicial = pos;
       vez++; clearTimeout(tLimite);
+      if (fontes[k]) delete resolvidas['$' + fontes[k].url];
       if (reserva && !comecou) {
         var w = vez; setTimeout(function () { if (aberto() && w === vez) tocar(pos, outro(modo)); }, 0);
         return;
@@ -1065,7 +1157,12 @@
       reaberturas = 0;
       if (++tentadas >= fontes.length) {
         manual = 'fim'; soltar();
-        avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo' : 'Não foi possível abrir  ·  OK tenta de novo', 0);
+        var motivo = ultimoErro === -1 ? 'o servidor demorou para responder'
+          : ultimoErro === 2 ? 'falha de rede'
+          : ultimoErro === 3 ? 'o vídeo não pôde ser decodificado'
+          : ultimoErro === 4 ? 'endereço ou formato não aceito pela TV' : '';
+        avisar(vivo ? 'Sem sinal neste canal  ·  ▲ ▼ outro canal  ·  OK tenta de novo'
+          : 'Não foi possível abrir' + (motivo ? ' (' + motivo + ')' : '') + '  ·  OK tenta de novo', 0);
         return;
       }
       k = (k + 1) % fontes.length;

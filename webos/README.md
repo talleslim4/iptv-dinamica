@@ -4,7 +4,7 @@ Para Samsung, veja `samsung/README.md`.
 
 Port do app Android para webOS TV 3 ou mais novo e Tizen 3.0 ou mais novo, em HTML/JS (ES5, sem etapa de build).
 
-## O que já vem pronto (versão 1.6.0)
+## O que já vem pronto (versão 1.7.0)
 
 Ao abrir pela primeira vez, o app já está no modo **Canais, filmes e séries** e carrega sozinho as mesmas fontes do app Android:
 
@@ -15,13 +15,19 @@ Ao abrir pela primeira vez, o app já está no modo **Canais, filmes e séries**
 
 A lista Ramys (76 MB, quase toda filmes repetidos) fica de fora de propósito: no navegador da TV não dá para baixar só um pedaço dela.
 
+Novidades da 1.7.0:
+
+- **Ordenação em Filmes e Séries**: abaixo das letras há “A–Z”, “Ano: mais novos” e “Ano: mais antigos”. A ordem escolhida fica guardada e vale para a letra aberta na hora; títulos sem ano ficam no fim.
+- **Sinopse nos filmes e séries**: ao abrir um título, o app busca a sinopse em português (mesmo texto do Android) e mostra antes dos botões. Se não houver sinopse para aquele título, o espaço fica escondido.
+- **Playback de filmes e séries na Samsung**: antes de abrir, o app descobre o endereço final quando o link redireciona (302) e entrega esse endereço direto ao player; o vídeo MP4/MKV vai direto no `<video>` em vez de um `<source>` criado na hora. Se ainda assim não abrir, a mensagem de erro diz o motivo (demora do servidor, falha de rede, vídeo não decodificado ou endereço não aceito pela TV). Canais ao vivo continuam como antes.
+
 Em **Ajustes** (aba “Canais, filmes e séries”) dá para trocar só o endereço do catálogo, se quiser. Quem preferir a sua própria lista M3U ou conta Xtream continua usando as abas **Lista M3U** e **Conta Xtream**, como antes. “Vídeos de teste” abre só os vídeos públicos de teste.
 
 O campo de endereço de filmes e séries não é mais pré-preenchido com lista de terceiros: não existe `LISTA_VOD_PADRAO`.
 
 ## Arquivos
 
-- `app/config.js`: fontes que já vêm instaladas (canais ao vivo, extras, guia, catálogo, bases de séries) e a lista de vídeos de teste.
+- `app/config.js`: fontes que já vêm instaladas (canais ao vivo, extras, guia, catálogo, bases de séries, sinopses) e a lista de vídeos de teste.
 - `app/logica.js`: leitura de M3U, catalogo.txt de canais, extras, catálogo de filmes/séries, agrupamento, guia e Xtream. Testes: `node testes/logica.test.js`.
 - `app/app.js`: telas, foco do controle e player (hls.js com buffer de 60 s, começa pela qualidade mais baixa e sobe sozinho, 3 segmentos de folga ao vivo, troca automática de fonte e pré-carrega o próximo canal).
 - `app/hls.min.js`: hls.js 1.7.5 (Apache-2.0).
@@ -30,11 +36,11 @@ O campo de endereço de filmes e séries não é mais pré-preenchido com lista 
 
     npm install -g @webos-tools/cli
     ares-package --no-minify app
-    ares-install --device minhatv app.tvtiles.minhatv_1.6.0_all.ipk
+    ares-install --device minhatv app.tvtiles.minhatv_1.7.0_all.ipk
     ares-launch --device minhatv app.tvtiles.minhatv
 
 ## Diferenças para o app Android
 
 - Não há agenda esportiva, timer de sono, volume igual nem atualização pelo app.
 - Páginas web não podem definir Referer e User-Agent: fontes que exigem isso ficam por último e podem não abrir.
-- O catálogo é carregado em pedaços (fileiras e letras) para caber na memória de TVs mais fracas; não há sinopses do catálogo.
+- O catálogo é carregado em pedaços (fileiras e letras) para caber na memória de TVs mais fracas. As sinopses de filmes e séries vêm dos mesmos arquivos pequenos do Android (`sinopses/{hash}.txt`), baixados só quando você abre um título.
