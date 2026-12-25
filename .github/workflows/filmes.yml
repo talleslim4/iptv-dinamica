@@ -5,6 +5,7 @@ name: Gerar catálogo de filmes e séries
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'gerar_filmes.py'
       - 'gerar_m3u_filmes.py'
