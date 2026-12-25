@@ -9,6 +9,7 @@ on:
     paths:
       - 'gerar_filmes.py'
       - 'gerar_m3u_filmes.py'
+      - 'ocultos.py'
       - 'medir_qualidade.py'
       - '.github/workflows/filmes.yml'
       - 'docs/fontes.json'
