@@ -1,0 +1,32 @@
+name: Gerar IPK webOS
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Branch de onde empacotar webos/app'
+        required: false
+        default: 'claude/webos-lg'
+permissions:
+  contents: read
+jobs:
+  empacotar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch || 'claude/webos-lg' }}
+          sparse-checkout: webos/app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar @webos-tools/cli
+        run: npm install -g @webos-tools/cli
+      - name: Gerar IPK
+        run: |
+          ares-package --no-minify webos/app
+          ls -lh *.ipk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: minhatv-webos-ipk
+          path: '*.ipk'
