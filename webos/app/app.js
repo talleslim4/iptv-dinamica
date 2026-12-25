@@ -260,6 +260,13 @@
         catalogo = novoCat;
         if (canais.length) abrirGuia(c.guia || window.GUIA_PADRAO || '');
         ok(canais.concat(novoCat.home));
+        // Deixa o ano vigente pronto na memória: ao abrir Filmes ou Séries, a lista aparece sem espera.
+        setTimeout(function () {
+          if (catalogo !== novoCat) return;
+          var ano = String(new Date().getFullYear());
+          carregarLetra('filme', ano, null, null);
+          carregarLetra('serie', ano, null, null);
+        }, 700);
       };
       carregarCanaisPadrao(function (lista) { canais = lista; juntarTudo(); }, function (m) { erroCanais = m; juntarTudo(); });
       baixar(base + '/linhas.txt', function (t) {
@@ -723,8 +730,10 @@
     por(tp, el('div', 'cresce'), el('span', 'nota', lista.length + ' títulos'));
     return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { escolher(abas[i]); }), letras, g.caixa);
   }
-  /* Filmes e séries do catálogo: uma letra por vez. Passar o foco pelas letras não baixa nada; OK baixa a letra escolhida.
-     A segunda fileira de botões ordena os títulos da letra: A–Z, ano mais novo primeiro ou ano mais antigo primeiro. */
+  /* Filmes e séries do catálogo: primeiro botão = ano vigente (cat-f-2026.txt / cat-s-2026.txt, tudo numa
+     requisição só, já deixado pronto na memória ao abrir o app); depois as letras (cat-f-A.txt...). Passar o foco
+     pelos botões não baixa nada; OK baixa o que foi escolhido. Se o arquivo do ano não existir, cai na letra #.
+     A segunda fileira de botões ordena os títulos: A–Z, ano mais novo primeiro ou ano mais antigo primeiro. */
   var ORDENS_CAT = [{ id: 'az', nome: 'A–Z' }, { id: 'novos', nome: 'Ano: mais novos' }, { id: 'antigos', nome: 'Ano: mais antigos' }];
   var ordensCat = ler('ordensCat', {});
   function vistaCatalogo(tipo) {
@@ -733,6 +742,8 @@
     var nota = el('span', 'nota', ''), g = gradePosters(738), atual = -1, itensLetra = null;
     var chaveOrdem = tipo === 'filme' ? 'f' : 's', ordem = ordensCat['$' + chaveOrdem] || 'az';
     if (!ORDENS_CAT.some(function (o) { return o.id === ordem; })) ordem = 'az';
+    var anoAtual = String(new Date().getFullYear());
+    var opcoes = [anoAtual].concat(LETRAS_CAT);   // a chave também é o nome do arquivo: "2026" ou a letra
     por(tp, el('div', 'cresce'), nota);
     var chipBox = el('div', 'chips rola'), sortBox = el('div', 'chips rola');
     sortBox.style.margin = '0 0 16px';
@@ -750,29 +761,31 @@
       g.trocar(L.ordenarCatalogo(itensLetra, ordem));
     }
     function escolher(i, irParaGrade) {
-      var letra = LETRAS_CAT[i], reg = catalogo.letras[chaveOrdem];
+      var chave = opcoes[i], reg = catalogo.letras[chaveOrdem];
       atual = i; marcar(i);
-      if (reg['$' + letra] && reg['$' + letra].estado === 'ok') {
-        itensLetra = semAdultos(reg['$' + letra].itens);
+      if (reg['$' + chave] && reg['$' + chave].estado === 'ok') {
+        itensLetra = semAdultos(reg['$' + chave].itens);
         mostrarItens();
         if (irParaGrade && g.dados.length) g.focar(0);
         return;
       }
+      if (i === 0 && reg['$' + chave] && reg['$' + chave].estado === 'erro') { escolher(1, irParaGrade); return; }   // catálogo antigo, sem o arquivo do ano
       itensLetra = null;
       nota.textContent = 'Carregando…';
       g.trocar([]);
-      carregarLetra(tipo, letra, function (lista) {
+      carregarLetra(tipo, chave, function (lista) {
         if (atual !== i) return;
         itensLetra = lista;
         mostrarItens();
         if (irParaGrade && foco && foco.parentNode === chipBox && g.dados.length) g.focar(0);
       }, function (m) {
         if (atual !== i) return;
+        if (i === 0) { escolher(1, irParaGrade); return; }   // sem o arquivo do ano: abre a letra #
         nota.textContent = 'Não carregou (' + m + '). Aperte OK para tentar de novo.';
       });
     }
-    LETRAS_CAT.forEach(function (l, i) {
-      var x = focavel(el('div', 'chip' + (i === 0 ? ' ativo' : ''), l === '0' ? '#' : l), function () { escolher(i, true); });
+    opcoes.forEach(function (chave, i) {
+      var x = focavel(el('div', 'chip' + (i === 0 ? ' ativo' : ''), i === 0 ? chave : (chave === '0' ? '#' : chave)), function () { escolher(i, true); });
       chipBox.appendChild(x);
     });
     ORDENS_CAT.forEach(function (o) {

@@ -1,6 +1,6 @@
 # Minha TV para Samsung (Tizen)
 
-Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo. A versão 1.7.2 já vem com as mesmas fontes do app Android: canais ao vivo, extras, guia, filmes e séries com ordenação A–Z/ano, sinopse e reprodução mais rápida na TV (o vídeo começa a carregar na hora, a fonte é sondada em paralelo e o app aprende quais servidores abrem rápido nesta TV) (veja `webos/README.md`).
+Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo. A versão 1.7.3 já vem com as mesmas fontes do app Android: canais ao vivo, extras, guia, filmes e séries com ordenação A–Z/ano, sinopse e reprodução mais rápida na TV (o vídeo começa a carregar na hora, a fonte é sondada em paralelo e o app aprende quais servidores abrem rápido nesta TV). Em Filmes e Séries, o primeiro botão é o ano vigente (2026), já baixado em segundo plano ao abrir o app: centenas de títulos aparecem na hora, numa requisição só (veja `webos/README.md`).
 
 ## Instalar pelo terminal (sem loja)
 
