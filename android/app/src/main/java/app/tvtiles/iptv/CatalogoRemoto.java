@@ -282,7 +282,14 @@ public final class CatalogoRemoto {
 
     public static List<Channel> carregarFilmes(Context contexto) {
         Fontes.atualizar(contexto);
-        // Capas (TMDB), popularidade e "Em alta": arquivos do mesmo site, com cache de 6 h.
+        Qualidade.carregar(contexto);
+        // Catálogo novo: o mesmo ramo "filmes" que a TV Samsung usa (cat-f-0/A..Z.txt).
+        List<Channel> catalogoNovo = carregarFilmesGithub(contexto);
+        if (!catalogoNovo.isEmpty()) {
+            android.util.Log.i("CatalogoRemoto", "filmes carregados: " + catalogoNovo.size() + " (catálogo GitHub)");
+            return catalogoNovo;
+        }
+        // Reserva: formato antigo do site de filmes, com cache de 6 h.
         String fichas = textoComCache(contexto, "fichas");
         String detalhes = textoComCache(contexto, "detalhes");
         marcarInfantis(contexto, fichas, detalhes);
@@ -302,6 +309,67 @@ public final class CatalogoRemoto {
         Collections.sort(filmes, (a, b) -> Integer.compare(ordem.get(b), ordem.get(a)));
         android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size());
         return filmes;
+    }
+
+    /**
+     * Catálogo novo de filmes (o mesmo da TV Samsung), publicado no ramo "filmes":
+     * cat-f-0.txt e cat-f-A.txt .. cat-f-Z.txt. Cada linha:
+     * f[TAB]título[TAB]capa[TAB]links dublados[TAB]links legendados[TAB]selo.
+     */
+    private static List<Channel> carregarFilmesGithub(Context contexto) {
+        final List<Channel> filmes = new ArrayList<>();
+        File pasta = contexto.getCacheDir();
+        // "Em alta" e "Filmes populares" (linhas.txt) definem a ordem: primeiro os destaques.
+        final Map<String, Integer> ordem = new HashMap<>();
+        String linhas = textoGithub(new File(pasta, "filmes-catalogo-linhas.cache"), "linhas.txt");
+        if (linhas != null) {
+            int n = 0;
+            for (String linha : linhas.split("\r?\n")) {
+                String[] c = linha.split("\t", -1);
+                if (c.length < 6 || !"f".equals(c[1].trim())) continue;
+                String titulo = c[2].trim();
+                if (!titulo.isEmpty() && !ordem.containsKey(titulo)) ordem.put(titulo, n++);
+            }
+        }
+        final boolean grande = alturaInterface() > 720;
+        String[] letras = {"0", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+                "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"};
+        java.util.Set<String> vistos = new java.util.HashSet<>();
+        for (String letra : letras) {
+            String texto = textoGithub(new File(pasta, "filmes-cat-f-" + letra + ".cache"), "cat-f-" + letra + ".txt");
+            if (texto == null || texto.length() < 10) continue;
+            for (String linha : texto.split("\r?\n")) {
+                String[] c = linha.split("\t", -1);
+                if (c.length < 5 || !"f".equals(c[0].trim())) continue;
+                String titulo = c[1].trim();
+                if (titulo.isEmpty() || !vistos.add(titulo)) continue;
+                String capa = c[2].trim();
+                if (capa.isEmpty()) {
+                    capa = null;
+                } else if (grande) {
+                    capa = capa.replace("/w185/", "/w342/");
+                }
+                List<Fonte> fontes = new ArrayList<>();
+                acrescentarFontes(fontes, c[3], CatalogoFilmesSaimo.DUBLADO);
+                acrescentarFontes(fontes, c[4], CatalogoFilmesSaimo.LEGENDADO);
+                if (fontes.isEmpty()) continue; // sem link que o player abra
+                Qualidade.ordenar(fontes, null, null);
+                filmes.add(new Channel(titulo, capa, GRUPO_FILMES, fontes));
+            }
+        }
+        if (!filmes.isEmpty()) {
+            Collections.sort(filmes, (a, b) -> {
+                Integer oa = ordem.get(a.name), ob = ordem.get(b.name);
+                return Integer.compare(oa == null ? Integer.MAX_VALUE : oa, ob == null ? Integer.MAX_VALUE : ob);
+            });
+        }
+        return filmes;
+    }
+
+    private static void acrescentarFontes(List<Fonte> fontes, String campo, String versao) {
+        for (String u : campo.trim().split("\\s+")) {
+            if (!u.isEmpty() && Fonte.utilizavel(u)) fontes.add(new Fonte(u, null, null, versao));
+        }
     }
 
     private static int alturaInterface() {
