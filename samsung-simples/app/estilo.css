@@ -1,0 +1,126 @@
+/* Tema do app Android ("Tema.java") em quadro 1920x1080: 1 dp = 2 px. Sem gap/inset/variáveis (Chrome 38). */
+@font-face{font-family:Logo;src:url(fonts/sztylet.otf)}
+@font-face{font-family:Display;src:url(fonts/wix-700.ttf)}
+@font-face{font-family:Sub;src:url(fonts/wix-600.ttf)}
+@font-face{font-family:Forte;src:url(fonts/radio-600.ttf)}
+@font-face{font-family:Corpo;src:url(fonts/radio-400.ttf)}
+@font-face{font-family:Mono;src:url(fonts/source-600.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#051037;color:#dde1ff;font:28px Forte,sans-serif;-webkit-user-select:none;user-select:none}
+.oculto{display:none!important}
+#app{position:absolute;top:0;left:0;width:1920px;height:1080px}
+.tela{position:absolute;top:0;left:0;width:1920px;height:1080px;background:#051037}
+.uma{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+svg{fill:currentColor;display:block}
+#rail{position:absolute;left:0;top:0;width:336px;height:1080px;background:#010a32;border-right:2px solid #2b3766;padding:0 24px}
+.marca{font:42px Logo,sans-serif;padding:62px 0 40px 20px;white-space:nowrap}
+.marca b{font-weight:normal;color:#5ce1ff}
+.mi{height:70px;margin-bottom:8px;border-radius:18px;border:4px solid transparent;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:0 20px;color:#bcc9cd}
+.mi svg{width:40px;height:40px;margin-right:20px;-webkit-flex-shrink:0;flex-shrink:0}
+.mi.ativo{background:#214195;color:#ccf3ff}
+.mi.foco{border-color:#5ce1ff;color:#dde1ff}
+.mi.rodape{position:absolute;bottom:54px;left:24px;width:286px;margin:0}
+#conteudo{position:absolute;left:336px;top:0;width:1584px;height:1080px}
+.vista{position:absolute;top:0;left:0;width:1584px;height:1080px;padding:54px 72px 0}
+.rola{overflow:hidden;position:relative}
+h1{font:52px Display,sans-serif;font-weight:normal}
+.topo{height:70px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.topo .cresce{-webkit-flex:1;flex:1}
+.selo{display:inline-block;font-size:24px;border-radius:10px;padding:4px 14px 6px;background:#5ce1ff;color:#003640}
+.vivo{background:#e53935;color:#101010;margin-left:24px}
+.relogio{font:36px Mono,monospace;color:#bcc9cd}
+.nota{color:#bcc9cd;font-size:24px}
+.chips{white-space:nowrap;margin:24px 0;height:62px}
+.chip{display:inline-block;height:60px;line-height:50px;border-radius:30px;border:4px solid #2b3766;background:#121d43;padding:0 28px;margin-right:12px;vertical-align:top}
+.chip.ativo{background:#214195;border-color:#214195;color:#ccf3ff}
+.chip.foco{background:#1e274e;border-color:#5ce1ff}
+.chip.ativo.foco{background:#5ce1ff;color:#003640}
+.botao{display:inline-block;height:76px;line-height:68px;border:4px solid #2b3766;border-radius:38px;background:#1e274e;padding:0 40px;margin-right:18px;font-size:30px;vertical-align:top}
+.botao.principal{background:#214195;border-color:#214195;color:#ccf3ff}
+.botao.foco{background:#5ce1ff;border-color:#5ce1ff;color:#003640}
+.botao svg{display:inline-block;width:36px;height:36px;vertical-align:middle;margin:-6px 14px 0 -8px}
+.vgrid .dentro{position:relative}
+.vgrid .cel{position:absolute}
+.linha{height:112px;border-radius:24px;background:#121d43;border:4px solid #2b3766;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:0 24px}
+.linha.foco{background:#1e274e;border-color:#5ce1ff}
+.linha .logo{width:120px;height:76px;margin-right:28px;-webkit-flex-shrink:0;flex-shrink:0;background:#010a32 center/contain no-repeat;border-radius:12px}
+.linha .n{-webkit-flex:1;flex:1;min-width:0;font-size:32px}
+.linha .c1,.cab .c1{width:436px}.linha .c2,.cab .c2{width:450px;margin-left:36px}.linha .c3,.cab .c3{width:270px;margin-left:36px}
+.linha .and{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.linha .and .barra{-webkit-flex:1;flex:1;margin:0 0 0 18px}
+.linha .c3 .prox{font-size:28px}
+.linha .c1 .n{font-size:30px}
+.hr{font:24px Mono,monospace;color:#bcc9cd}
+.cab{display:-webkit-flex;display:flex;height:44px;font-size:24px;color:#bcc9cd;padding-left:28px}
+.cab .c1{width:584px}.cab .c2{color:#5ce1ff}
+.linha .g{width:380px;color:#bcc9cd;font-size:26px;text-align:right;margin-left:24px}
+.estrela{color:#5ce1ff}
+.poster{width:258px;height:388px;border-radius:24px;background:#121d43;border:4px solid #2b3766;overflow:hidden;position:relative;display:inline-block;vertical-align:top;white-space:normal}
+.poster.foco{border-color:#5ce1ff}
+.poster .capa{position:absolute;top:0;left:0;width:250px;height:380px;background:center/cover no-repeat}
+.poster.tcanal .capa{top:24px;left:28px;width:194px;height:220px;background-size:contain}
+.poster .veu{position:absolute;left:0;bottom:0;width:100%;height:208px;background:linear-gradient(to top,#010a32,rgba(1,10,50,.8) 50%,rgba(1,10,50,0))}
+.poster .txt{position:absolute;left:18px;right:18px;bottom:16px}
+.poster .t{font-size:28px;line-height:34px;max-height:68px;overflow:hidden}
+.poster .d{font-size:24px;color:#bcc9cd;margin-top:4px}
+.barra{height:8px;border-radius:4px;background:#29325a;margin-top:10px;overflow:hidden}
+.barra i{display:block;height:100%;background:#5ce1ff;width:0}
+.fileira{margin-top:44px}
+.fileira h2{font:36px Sub,sans-serif;font-weight:normal;margin-bottom:20px}
+.fileira h2 span{font:24px Forte;color:#bcc9cd;margin-left:20px}
+.pista{white-space:nowrap;height:388px}
+.pista .poster{margin-right:24px}
+.banner{height:600px;border-radius:30px;background:#010a32;border:2px solid #2b3766;position:relative;overflow:hidden}
+.banner .arte{position:absolute;right:0;top:0;width:900px;height:600px;background:center 20%/cover no-repeat}
+.banner .v1{position:absolute;right:320px;top:0;width:582px;height:600px;background:linear-gradient(to right,#010a32,rgba(1,10,50,.8) 50%,rgba(1,10,50,0))}
+.banner .corpo{position:absolute;left:48px;top:48px;bottom:48px;width:860px}
+.banner h1{font-size:68px;line-height:76px;max-height:152px;overflow:hidden;margin:18px 0 12px}
+.banner .acoes{position:absolute;bottom:0;left:0;white-space:nowrap}
+.campo{height:90px;border-radius:18px;border:4px solid #2b3766;background:#121d43;color:#dde1ff;font:36px Forte;padding:0 30px;width:100%;outline:none;display:block}
+.campo.foco,.campo:focus{border-color:#5ce1ff}
+.rotulo{margin:26px 0 10px;color:#bcc9cd}
+.form{width:1100px}
+.form .acoes{margin-top:36px}
+.estado{margin-top:26px;font-size:30px;color:#5ce1ff;min-height:40px}
+.vazio{padding-top:200px;text-align:center;color:#bcc9cd;font-size:34px;line-height:50px}
+#detalhe .fundo{position:absolute;right:0;top:0;width:1100px;height:1080px;background:center 20%/cover no-repeat;opacity:.28}
+#detalhe .veu{position:absolute;right:0;top:0;width:1102px;height:1080px;background:linear-gradient(to right,#051037,rgba(5,16,55,0))}
+#detalhe .capa{position:absolute;left:72px;top:150px;width:440px;height:660px;border-radius:30px;background:#121d43 center/cover no-repeat;border:2px solid #2b3766}
+#detalhe .info{position:absolute;left:580px;top:150px;width:1260px}
+#detalhe .info h1{font-size:68px;line-height:80px;max-height:160px;overflow:hidden}
+#detalhe .sin{font:30px/44px Corpo;color:#bcc9cd;margin:24px 0 32px;max-height:176px;overflow:hidden}
+#detalhe .episodios{height:480px}
+#detalhe .voltar{position:absolute;left:72px;top:46px}
+#player{background:#000}
+#player video{position:absolute;top:0;left:0;width:1920px;height:1080px;background:#000}
+#player .pc{position:absolute;left:72px;right:72px;bottom:54px;padding:30px 40px;border-radius:30px;background:#0e183f;border:2px solid #2b3766}
+#player .pc .t{font:40px Sub}
+#player .pc .s{font:28px Corpo;color:#bcc9cd}
+#player .pc .tm{position:absolute;right:40px;top:34px;font:30px Mono}
+#player .pc .dica{color:#bcc9cd;font-size:26px;margin-top:16px;text-align:right}
+#player .faixa{position:absolute;left:72px;top:54px;min-width:500px;max-width:1200px;padding:24px 36px;border-radius:30px;background:#0e183f;border:2px solid #2b3766;color:#bcc9cd}
+#player .faixa .at{font:44px Sub;color:#dde1ff;margin:10px 0 12px}
+#player .faixa .selo{margin:0 20px 0 0;vertical-align:middle;font-family:Forte}
+#painel{position:absolute;right:72px;top:54px;bottom:54px;width:640px;border-radius:30px;background:#0e183f;border:2px solid #2b3766;padding:36px}
+.opcao{height:78px;line-height:70px;border-radius:18px;background:#1e274e;border:4px solid transparent;padding:0 28px;margin-bottom:12px}
+.opcao.marcada{background:#214195;color:#ccf3ff}
+.opcao.foco{border-color:#5ce1ff}
+#aviso{position:absolute;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);bottom:54px;background:#0e183f;border:2px solid #2b3766;border-radius:30px;padding:22px 42px;font-size:32px;max-width:1500px;text-align:center;z-index:9}
+
+/* Banner de canais (Início): logo à esquerda, programa no ar à direita. */
+.banner.canal{height:300px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:0 56px;box-sizing:border-box}
+.banner.canal .esq{-webkit-flex:none;flex:none;width:500px;height:220px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+.banner.canal .esq img{max-width:500px;max-height:220px;object-fit:contain;display:block}
+.banner.canal .esq h1{font-size:60px;line-height:68px;text-align:center;margin:0}
+.banner.canal .dir{-webkit-flex:1;flex:1;height:220px;padding-left:48px;margin-left:40px;border-left:2px solid #2b3766;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center;overflow:hidden;box-sizing:border-box}
+.banner.canal .dir .selo{-webkit-align-self:flex-start;align-self:flex-start;margin-bottom:12px}
+.banner.canal .dir h1{font-size:56px;line-height:64px;max-height:128px;overflow:hidden;margin:8px 0 10px}
+.banner.canal .acoes{position:relative;bottom:auto;left:auto;margin-top:18px;white-space:nowrap}
+.banner.canal .dir .nota{white-space:normal}
+/* Altura pelo conteúdo: logo ocupa 25%, o texto usa o resto; nome longo corta em 2 linhas. */
+.banner.canal{height:auto;min-height:300px;padding:36px 56px}
+.banner.canal .esq{width:25%;height:auto;min-height:200px;-webkit-flex:0 0 25%;flex:0 0 25%}
+.banner.canal .esq img{max-width:100%;max-height:200px}
+.banner.canal .dir{height:auto;min-width:0;overflow:visible}
+.banner.canal .dir h1{max-height:none;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-wrap:break-word}
+
