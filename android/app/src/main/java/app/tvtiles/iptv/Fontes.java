@@ -30,11 +30,12 @@ final class Fontes {
         return canais;
     }
 
-    /** Link dos filmes informado pelo dono do app; vale até alguém trocar na Central. */
-    static final String FILMES_PRINCIPAL = "https://mix-filmes.pages.dev/";
+    /** Link de filmes reserva (o mesmo do fontes.json); na Central a pessoa pode trocar. */
+    static final String FILMES_PRINCIPAL = "https://filmes-saimo.pages.dev/";
 
+    /** Link dos filmes: o salvo na Central ou o primeiro do fontes.json (o mesmo da TV Samsung). */
     static String filmes() {
-        return pessoal.isEmpty() ? FILMES_PRINCIPAL : pessoal;
+        return pessoal.isEmpty() ? filmes : pessoal;
     }
 
     /** O endereço do fontes.json, usado quando o link em uso está fora do ar. */
