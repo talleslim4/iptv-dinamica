@@ -37,10 +37,10 @@
     try { var v = JSON.parse(localStorage.getItem(chave)); return v == null ? padrao : v; } catch (e) { return padrao; }
   }
   function gravar(chave, v) { try { localStorage.setItem(chave, JSON.stringify(v)); } catch (e) { /* cheio */ } }
-  function baixar(url, ok, falha) {
+  function baixar(url, ok, falha, ms) {
     var x = new XMLHttpRequest();
     x.open('GET', url, true);
-    x.timeout = 45000;
+    x.timeout = ms || 45000;
     x.onload = function () { if (x.status === 200 || (x.status === 0 && x.responseText)) ok(x.responseText); else falha('o servidor respondeu ' + x.status); };
     x.onerror = function () { falha('sem resposta do endereço'); };
     x.ontimeout = function () { falha('demorou demais'); };
@@ -58,10 +58,14 @@
   }
 
   /* ------------------------------------------------------------ dados */
-  var itens = [], porId = {}, carregando = false, erroLista = '';
-  var config = ler('config', null) || (window.LISTA_PADRAO ? { tipo: 'm3u', url: window.LISTA_PADRAO } : { tipo: 'teste' });
+  var itens = [], porId = {}, carregando = false, erroLista = '', canaisErro = '';
+  var config = ler('config', null) || (window.CATALOGO_PADRAO ? { tipo: 'catalogo', base: window.CATALOGO_PADRAO }
+    : (window.LISTA_PADRAO ? { tipo: 'm3u', url: window.LISTA_PADRAO } : { tipo: 'teste' }));
+  var catalogo = null;        // config.tipo === 'catalogo': { base, fileiras, letras: {f: {}, s: {}}, home, canais }
   var favoritos = ler('favoritos', []);
   var continuar = ler('continuar', []);       // [{id, ep, nome, logo, pos, dur}] mais recente primeiro
+  var lembretes = ler('lembretes', {});       // id -> resumo do item (Minha lista/Continuar sem baixar o catálogo inteiro)
+  var basesSeries = ler('basesSeries', null) || { em: 0, urls: [] };
 
   var fonteBoa = ler('fonteBoa', {});         // canal -> endereço da última fonte que tocou
   var versao = ler('versao', 'dub');
@@ -69,6 +73,124 @@
   var todosItens = [], guia = {}, tGuia;
 
   function agora() { return Date.now() / 1000; }
+  function ehCatalogo() { return !!config && config.tipo === 'catalogo'; }
+
+  /* No catálogo em pedaços nem todo título está na memória: guarda um resumo dos favoritos e de "Continuar assistindo". */
+  function resumo(it) {
+    var r = { id: it.id, tipo: it.tipo, nome: it.nome, logo: it.logo, grupo: it.grupo, ano: it.ano, fontes: it.fontes || [] };
+    if (it.catalogoLetra != null) { r.catalogoLetra = it.catalogoLetra; r.catalogoParte = it.catalogoParte; }
+    if (it.sinopse) r.sinopse = it.sinopse;
+    if (it.xid) r.xid = it.xid;
+    return r;
+  }
+  function lembrar(it) {
+    if (!ehCatalogo() || !it || !it.id) return;
+    lembretes['$' + it.id] = resumo(it);
+    var chaves = Object.keys(lembretes);
+    if (chaves.length > 120) {
+      var uteis = {}, ids = favoritos.concat(continuar.map(function (c) { return c.id; }));
+      chaves.forEach(function (k) { if (ids.indexOf(k.slice(1)) >= 0) uteis[k] = lembretes[k]; });
+      uteis['$' + it.id] = resumo(it);
+      lembretes = uteis;
+    }
+    gravar('lembretes', lembretes);
+  }
+  function lembreteDe(id) { return lembretes['$' + id] || null; }
+  function itemDeId(id) { return porId['$' + id] || (ehCatalogo() ? lembreteDe(id) : null); }
+  function semAdultos(lista) { return semAdulto ? lista.filter(function (i) { return !L.adulto(i); }) : lista; }
+
+  /* Catálogo: baixa só o arquivo da letra pedida (cat-f-A.txt, cat-s-A.txt...) e junta ao que já está na memória. */
+  var LETRAS_CAT = '0ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  function letraDoTitulo(txt) { var c = L.normalizar(txt).charAt(0).toUpperCase(); return /^[A-Z]$/.test(c) ? c : '0'; }
+  function acrescentar(novos) {
+    var entrou = false;
+    (novos || []).forEach(function (it) {
+      if (!it || porId['$' + it.id] || (semAdulto && L.adulto(it))) return;
+      itens.push(it); porId['$' + it.id] = it;
+      if (!todosItens.some(function (x) { return x.id === it.id; })) todosItens.push(it);
+      entrou = true;
+    });
+    return entrou;
+  }
+  function carregarLetra(tipo, letra, ok, falha) {
+    if (!catalogo) { if (falha) falha('catálogo não carregado'); return; }
+    var reg = catalogo.letras[tipo === 'filme' ? 'f' : 's'], atual = reg['$' + letra];
+    if (atual && atual.estado === 'erro') { delete reg['$' + letra]; atual = null; }
+    if (atual) {
+      if (atual.estado === 'ok') { if (ok) ok(semAdultos(atual.itens)); }
+      else atual.espera.push({ ok: ok, falha: falha });
+      return;
+    }
+    atual = reg['$' + letra] = { estado: 'carregando', itens: [], espera: [{ ok: ok, falha: falha }] };
+    baixar(catalogo.base + '/' + (tipo === 'filme' ? 'cat-f-' : 'cat-s-') + letra + '.txt', function (t) {
+      var novos = L.lerCatalogo(t);
+      if (!novos.length) {
+        atual.estado = 'erro'; atual.erro = 'nenhum título encontrado';
+        atual.espera.forEach(function (w) { if (w.falha) w.falha(atual.erro); });
+      } else {
+        atual.estado = 'ok'; atual.itens = novos; acrescentar(novos);
+        atual.espera.forEach(function (w) { if (w.ok) w.ok(semAdultos(novos)); });
+      }
+      atual.espera = [];
+    }, function (m) {
+      atual.estado = 'erro'; atual.erro = m;
+      atual.espera.forEach(function (w) { if (w.falha) w.falha(m); });
+      atual.espera = [];
+    });
+  }
+
+  /* Episódios das séries: indice.txt (servidores dos códigos "N:id") + series-LETRA-PARTE.txt no site de filmes. */
+  var indiceSeries = { em: 0, bases: null, pedindo: [] }, atualizandoBases = false;
+  function urlsDosEpisodios() {
+    var urls = [];
+    ((basesSeries && basesSeries.urls) || []).concat(window.SERIES_BASES || []).forEach(function (u) {
+      u = L.base(u); if (u && urls.indexOf(u) < 0) urls.push(u);
+    });
+    return urls;
+  }
+  function atualizarBasesSeries() {
+    if (atualizandoBases || (basesSeries.em && Date.now() - basesSeries.em < 7200000 && basesSeries.urls.length)) return;
+    atualizandoBases = true;
+    baixarJson('https://talleslim4.github.io/iptv-dinamica/fontes.json', function (j) {
+      atualizandoBases = false;
+      var urls = [];
+      ((j && j.filmes) || []).concat(window.SERIES_BASES || []).forEach(function (u) { u = L.base(u); if (u && urls.indexOf(u) < 0) urls.push(u); });
+      if (urls.length) { basesSeries = { em: Date.now(), urls: urls }; gravar('basesSeries', basesSeries); }
+    }, function () { atualizandoBases = false; });
+  }
+  function basesDosLinks(ok) {
+    if (indiceSeries.bases && Date.now() - indiceSeries.em < 7200000) return ok(indiceSeries.bases);
+    indiceSeries.pedindo.push(ok);
+    if (indiceSeries.pedindo.length > 1) return;
+    var fila = urlsDosEpisodios();
+    (function tentar() {
+      if (!fila.length) return entregar(indiceSeries.bases || {});
+      baixar(fila.shift() + '/indice.txt', function (t) {
+        var b = L.lerBases(t);
+        if (!Object.keys(b).length) return tentar();
+        indiceSeries.em = Date.now(); indiceSeries.bases = b;
+        entregar(b);
+      }, tentar);
+    })();
+    function entregar(b) {
+      var espera = indiceSeries.pedindo; indiceSeries.pedindo = [];
+      espera.forEach(function (fn) { try { fn(b); } catch (e) { /* segue para os outros */ } });
+    }
+  }
+  function carregarEpisodios(it, ok, falha) {
+    if (it.eps) return ok(it.eps);
+    basesDosLinks(function (bases) {
+      var fila = urlsDosEpisodios(), letra = it.catalogoLetra || '0', parte = it.catalogoParte || '0', ultimo = '';
+      (function tentar() {
+        if (!fila.length) return falha(ultimo || 'os servidores de episódios não responderam');
+        baixar(fila.shift() + '/series-' + letra + '-' + parte + '.txt', function (t) {
+          var eps = L.lerEpisodios(t, it.nome, bases);
+          if (eps.length) { it.eps = eps; return ok(eps); }
+          ultimo = 'episódios não encontrados'; tentar();
+        }, function (m) { ultimo = m; tentar(); });
+      })();
+    });
+  }
   function abrirGuia(url) {
     clearTimeout(tGuia);
     if (!url) { guia = {}; return; }
@@ -78,40 +200,95 @@
   function favorito(it) { return favoritos.indexOf(it.id) >= 0; }
   function alternarFavorito(it) {
     var i = favoritos.indexOf(it.id);
-    if (i >= 0) favoritos.splice(i, 1); else favoritos.unshift(it.id);
+    if (i >= 0) favoritos.splice(i, 1); else { favoritos.unshift(it.id); lembrar(it); }
     gravar('favoritos', favoritos);
     avisar(i >= 0 ? 'Removido da Minha lista' : '★ Guardado na Minha lista');
   }
   function doTipo(t) { return itens.filter(function (i) { return i.tipo === t; }); }
-  function meus() { return favoritos.map(function (id) { return porId['$' + id]; }).filter(Boolean); }
+  function meus() { return favoritos.map(itemDeId).filter(Boolean); }
   function receber(novos) {
     todosItens = novos;
     itens = semAdulto ? novos.filter(function (i) { return !L.adulto(i); }) : novos; porId = {};
     itens.forEach(function (i) { porId['$' + i.id] = i; });
     carregando = false; erroLista = '';
   }
+  /* Canais ao vivo das mesmas fontes que o app Android já traz: catalogo.txt do Saimo e do GitHub, listas M3U públicas,
+     extras.txt (reservas + Descobertos) e o guia. Cada lista tem seu tempo; a que falhar fica de fora sem travar as outras. */
+  function carregarCanaisPadrao(ok, falha) {
+    var fontes = window.FONTES_AO_VIVO || [], porFonte = [], extras = '', faltam = fontes.length + (window.EXTRAS_PADRAO ? 1 : 0), entregue = false;
+    if (!faltam) return falha('nenhuma fonte de canais configurada');
+    function terminar() {
+      if (--faltam > 0 || entregue) return;
+      entregue = true;
+      var entradas = [];
+      fontes.forEach(function (f, i) { if (porFonte[i]) entradas = entradas.concat(porFonte[i]); });
+      var canais;
+      try {
+        canais = L.montar(entradas, 'canal');
+        if (canais.length && extras) L.aplicarExtras(canais, extras);
+      } catch (e) { return falha('não foi possível montar a lista de canais'); }
+      if (canais.length) ok(canais);
+      else falha('nenhuma lista de canais respondeu');
+    }
+    if (window.EXTRAS_PADRAO) baixar(window.EXTRAS_PADRAO, function (t) { extras = t; terminar(); }, terminar, 20000);
+    fontes.forEach(function (f, i) {
+      baixar(f.url, function (t) {
+        try { porFonte[i] = L.lerEntradasCanais(t, !!f.catalogo, f.confiavel !== false); } catch (e) { porFonte[i] = []; }
+        terminar();
+      }, terminar, 25000);
+    });
+  }
+
+  var carga = 0;   // cada abertura de lista ganha um número; resposta atrasada de uma abertura antiga é ignorada
   function carregar(c, pronto, falha) {
-    if (c.tipo === 'teste') return setTimeout(function () { pronto(L.montar(L.lerM3u(window.LISTA_TESTE))); }, 0);
+    var meu = ++carga;
+    function ok(x) { if (meu === carga) pronto(x); }
+    function erro(m) { if (meu === carga) falha(m); }
+    if (c.tipo === 'teste') return setTimeout(function () { ok(L.montar(L.lerM3u(window.LISTA_TESTE))); }, 0);
+    if (c.tipo === 'catalogo') {
+      var base = L.base(c.base || window.CATALOGO_PADRAO), novoCat = { base: base, fileiras: [], letras: { f: {}, s: {} }, home: [], canais: [] };
+      if (!base) return erro('endereço do catálogo não informado');
+      atualizarBasesSeries();
+      var canais = [], erroCanais = '', erroCat = '', prontos = 0;
+      var juntarTudo = function () {
+        if (++prontos < 2 || meu !== carga) return;
+        canaisErro = canais.length ? '' : (erroCanais || 'os canais ao vivo não carregaram');
+        if (!canais.length && !novoCat.home.length) {
+          return erro(erroCanais && erroCat ? 'canais: ' + erroCanais + '; catálogo: ' + erroCat : (erroCat || erroCanais || 'as fontes não responderam'));
+        }
+        novoCat.canais = canais; novoCat.erro = erroCat || '';
+        catalogo = novoCat;
+        if (canais.length) abrirGuia(c.guia || window.GUIA_PADRAO || '');
+        ok(canais.concat(novoCat.home));
+      };
+      carregarCanaisPadrao(function (lista) { canais = lista; juntarTudo(); }, function (m) { erroCanais = m; juntarTudo(); });
+      baixar(base + '/linhas.txt', function (t) {
+        var lido = L.lerLinhas(t);
+        if (!lido.itens.length) { erroCat = 'nenhum filme ou série encontrado no catálogo'; return juntarTudo(); }
+        novoCat.fileiras = lido.fileiras; novoCat.home = lido.itens; juntarTudo();
+      }, function (m) { erroCat = m; juntarTudo(); });
+      return;
+    }
     if (c.tipo === 'm3u') {
       (function tentar(url, reserva) {
-        function ruim(m) { if (reserva) tentar(reserva, ''); else falha(m); }
+        function ruim(m) { if (reserva) tentar(reserva, ''); else erro(m); }
         baixar(url, function (t) {
           var novos = L.montar(L.lerM3u(t));
           if (!novos.length) return ruim('nenhum canal encontrado nesse endereço');
-          abrirGuia(c.guia || L.guiaDaLista(t));
-          pronto(novos);
+          abrirGuia(c.guia || L.guiaDaLista(t) || window.GUIA_PADRAO || '');
+          ok(novos);
         }, ruim);
       })(c.url, c.reserva);
       return;
     }
     baixarJson(L.api(c), function (r) {
       var u = r && r.user_info;
-      if (!u) return falha('o servidor não respondeu como Xtream');
-      if (String(u.auth) === '0' || /banned|disabled|expired/i.test(u.status || '')) return falha('conta não está ativa');
+      if (!u) return erro('o servidor não respondeu como Xtream');
+      if (String(u.auth) === '0' || /banned|disabled|expired/i.test(u.status || '')) return erro('conta não está ativa');
       var partes = [['canal', 'get_live_categories', 'get_live_streams'], ['filme', 'get_vod_categories', 'get_vod_streams'],
         ['serie', 'get_series_categories', 'get_series']], tudo = [], k = 0;
       (function proxima() {
-        if (k === partes.length) return tudo.length ? (abrirGuia(L.base(c.servidor) + '/xmltv.php?username=' + encodeURIComponent(c.usuario) + '&password=' + encodeURIComponent(c.senha)), pronto(tudo)) : falha('a conta não tem canais');
+        if (k === partes.length) return tudo.length ? (abrirGuia(L.base(c.servidor) + '/xmltv.php?username=' + encodeURIComponent(c.usuario) + '&password=' + encodeURIComponent(c.senha)), ok(tudo)) : erro('a conta não tem canais');
         var p = partes[k++];
         function seguir(cats, lista) { tudo = tudo.concat(L.doXtream(c, p[0], cats, lista)); proxima(); }
         baixarJson(L.api(c, '&action=' + p[1]), pedir, function () { pedir([]); });
@@ -119,7 +296,7 @@
           baixarJson(L.api(c, '&action=' + p[2]), function (l) { seguir(cats, l); }, function () { seguir(cats, []); });
         }
       })();
-    }, falha);
+    }, erro);
   }
 
   /* ------------------------------------------------------------ foco */
@@ -343,9 +520,11 @@
   var SECOES = [
     { id: 'inicio', nome: 'Início', vista: vistaInicio },
     { id: 'aovivo', nome: 'Ao vivo', vista: vistaAoVivo },
-    { id: 'filmes', nome: 'Filmes', vista: function () { return vistaPosters('Filmes', doTipo('filme')); } },
-    { id: 'series', nome: 'Séries', vista: function () { return vistaPosters('Séries', doTipo('serie')); } },
-    { id: 'infantil', nome: 'Infantil', vista: function () { return vistaPosters('Infantil', itens.filter(L.infantil)); } },
+    { id: 'filmes', nome: 'Filmes', vista: function () { return ehCatalogo() ? vistaCatalogo('filme') : vistaPosters('Filmes', doTipo('filme')); } },
+    { id: 'series', nome: 'Séries', vista: function () { return ehCatalogo() ? vistaCatalogo('serie') : vistaPosters('Séries', doTipo('serie')); } },
+    { id: 'infantil', nome: 'Infantil', vista: function () {
+      return vistaPosters('Infantil', itens.filter(L.infantil), ehCatalogo() ? 'Nenhum canal infantil nas fontes ao vivo.' : '');
+    } },
     { id: 'lista', nome: 'Minha lista', vista: function () { return vistaPosters('Minha lista', meus(), 'Segure OK num canal, filme ou série para guardar aqui.'); } },
     { id: 'buscar', nome: 'Buscar', vista: vistaBusca },
     { id: 'ajustes', nome: 'Ajustes', vista: vistaAjustes }
@@ -365,6 +544,11 @@
       s.item = m;
       $('menu').appendChild(m);
     });
+    ajustarMenu();
+  }
+  function ajustarMenu() {
+    // No modo padrão (catálogo + fontes ao vivo) o Infantil mostra os canais infantis das fontes ao vivo.
+    SECOES.forEach(function (s) { if (s.item) mostrar(s.item, true); });
   }
   function aplicarSecao() {
     clearTimeout(tSecao);
@@ -384,6 +568,7 @@
 
   function vistaInicio() {
     var v = el('div', 'vista rola');
+    if (ehCatalogo()) return vistaInicioCatalogo(v);
     if (!itens.length) return por(v, vazio('A lista está vazia.'));
     var filmes = doTipo('filme');
     var destaques = L.recentes(filmes.filter(function (f) { return f.logo; }), 3);
@@ -405,6 +590,32 @@
     if (series.length) fileira(v, 'Séries recentes', L.recentes(series, POR_FILEIRA), poster1);
     var inf = itens.filter(L.infantil);
     if (inf.length) fileira(v, 'Infantil', inf, function (i) { return poster(i, { lista: inf }); });
+    v.appendChild(por(el('div'), el('div'))).style.height = '80px';
+    return v;
+  }
+  /* Início do modo padrão: canais ao vivo das fontes pré-instaladas + fileiras de linhas.txt ("Em alta", "Filmes populares", "Séries populares"). */
+  function vistaInicioCatalogo(v) {
+    if (!itens.length) return por(v, vazio('O catálogo está vazio.'));
+    var canais = doTipo('canal'), vivos = meus().filter(function (i) { return i.tipo === 'canal'; });
+    if (vivos.length) fileira(v, 'Ao vivo agora', vivos, function (i) { return poster(i, { lista: vivos }); });
+    else if (canais.length) fileira(v, 'Canais ao vivo', canais, function (i) { return poster(i, { lista: canais }); });
+    var base = catalogo && catalogo.fileiras.length ? catalogo.fileiras[0].itens : itens.filter(function (i) { return i.tipo !== 'canal'; });
+    var destaques = L.recentes(base.filter(function (f) { return f.tipo === 'filme' && f.logo; }), 3);
+    if (destaques.length) v.appendChild(banner(destaques));
+    var seguir = continuar.map(function (c) { return { c: c, it: itemDeId(c.id) }; }).filter(function (x) { return x.it; });
+    if (seguir.length) {
+      fileira(v, 'Continuar assistindo', seguir, function (x) {
+        return poster(x.it, { sub: x.c.ep ? 'T' + x.c.ep.t + ' · Episódio ' + x.c.ep.n : null, prog: x.c.dur ? x.c.pos / x.c.dur : 0,
+          segurar: function () { tirarContinuar(x.c.id); desenhar(); focar($('conteudo').querySelector('.f')); avisar('Removido de Continuar assistindo'); } });
+      }, 'Segure OK para remover');
+    }
+    var favor = meus();
+    if (favor.length) fileira(v, 'Minha lista', favor, poster1);
+    var inf = canais.filter(L.infantil);
+    if (inf.length) fileira(v, 'Infantil', inf, function (i) { return poster(i, { lista: inf }); });
+    (catalogo ? catalogo.fileiras : []).forEach(function (f) {
+      if (f.itens.length) fileira(v, f.titulo, f.itens, poster1);
+    });
     v.appendChild(por(el('div'), el('div'))).style.height = '80px';
     return v;
   }
@@ -455,7 +666,7 @@
   var tRelogio, gradeCanais = null;
   function vistaAoVivo() {
     var v = el('div', 'vista'), canais = doTipo('canal'), tp = topo('Ao vivo');
-    if (!canais.length) return por(v, tp, vazio('A lista não tem canais ao vivo.'));
+    if (!canais.length) return por(v, tp, vazio(ehCatalogo() ? (canaisErro || 'Nenhum canal ao vivo carregou agora. Confira a internet da TV e abra o app de novo.') : 'A lista não tem canais ao vivo.'));
     var rel = el('div', 'relogio');
     var minuto = '';
     function hora() {
@@ -512,6 +723,47 @@
     por(tp, el('div', 'cresce'), el('span', 'nota', lista.length + ' títulos'));
     return por(v, tp, chips(abas.map(function (a) { return a.titulo; }), function (i) { escolher(abas[i]); }), letras, g.caixa);
   }
+  /* Filmes e séries do catálogo: uma letra por vez. Passar o foco pelas letras não baixa nada; OK baixa a letra escolhida. */
+  function vistaCatalogo(tipo) {
+    var titulo = tipo === 'filme' ? 'Filmes' : 'Séries', v = el('div', 'vista'), tp = topo(titulo);
+    if (!catalogo) return por(v, tp, vazio('Abra o catálogo em Ajustes.'));
+    var nota = el('span', 'nota', ''), g = gradePosters(824), atual = -1;
+    por(tp, el('div', 'cresce'), nota);
+    var chipBox = el('div', 'chips rola');
+    function marcar(i) {
+      var cs = chipBox.querySelectorAll('.chip');
+      for (var k = 0; k < cs.length; k++) cs[k].classList[k === i ? 'add' : 'remove']('ativo');
+    }
+    function escolher(i, irParaGrade) {
+      var letra = LETRAS_CAT[i], reg = catalogo.letras[tipo === 'filme' ? 'f' : 's'];
+      atual = i; marcar(i);
+      if (reg['$' + letra] && reg['$' + letra].estado === 'ok') {
+        var prontos = semAdultos(reg['$' + letra].itens);
+        nota.textContent = prontos.length + ' títulos';
+        g.trocar(prontos);
+        if (irParaGrade) mover(T.BAIXO);
+        return;
+      }
+      nota.textContent = 'Carregando…';
+      g.trocar([]);
+      carregarLetra(tipo, letra, function (lista) {
+        if (atual !== i) return;
+        nota.textContent = lista.length + ' títulos';
+        g.trocar(lista);
+        if (irParaGrade && foco && foco.parentNode === chipBox) mover(T.BAIXO);
+      }, function (m) {
+        if (atual !== i) return;
+        nota.textContent = 'Não carregou (' + m + '). Aperte OK para tentar de novo.';
+      });
+    }
+    LETRAS_CAT.forEach(function (l, i) {
+      var x = focavel(el('div', 'chip' + (i === 0 ? ' ativo' : ''), l === '0' ? '#' : l), function () { escolher(i, true); });
+      chipBox.appendChild(x);
+    });
+    por(v, tp, chipBox, g.caixa);
+    escolher(0, false);
+    return v;
+  }
 
   /* ------------------------------------------------------------ busca e formulários */
   function campo(valor, dica, aoEnviar) {
@@ -525,10 +777,22 @@
   function vistaBusca() {
     var v = el('div', 'vista'), tipos = ['', 'canal', 'filme', 'serie'], tipo = '', t, nota = el('div', 'nota');
     var g = gradePosters(740);
+    /* No catálogo a busca não baixa o busca.txt inteiro (10 MB): procura no que já está carregado e pede só a letra inicial digitada. */
+    function pedirLetra(termo) {
+      if (!ehCatalogo() || !catalogo) return;
+      var letra = letraDoTitulo(termo);
+      [['filme', 'f'], ['serie', 's']].forEach(function (p) {
+        if (catalogo.letras[p[1]]['$' + letra]) return;
+        carregarLetra(p[0], letra, function () { if (document.body.contains(c)) filtrar(); }, function () { if (document.body.contains(c)) filtrar(); });
+      });
+    }
     function filtrar() {
-      var r = L.buscar(itens, c.value, tipo);
+      var termo = c.value.trim();
+      if (termo) pedirLetra(termo);
+      var r = L.buscar(itens, termo, tipo);
       g.trocar(r);
-      nota.textContent = !c.value.trim() ? 'Aperte OK para digitar' : r.length ? r.length + ' resultados  ·  ▼ vai aos resultados' : 'Nada encontrado';
+      nota.textContent = !termo ? 'Aperte OK para digitar' : r.length ? r.length + ' resultados  ·  ▼ vai aos resultados'
+        : ehCatalogo() ? 'Nada encontrado. Em filmes e séries, a busca carrega a letra inicial do título digitado.' : 'Nada encontrado';
     }
     var c = campo(ultimaBusca, 'Buscar canais, filmes e séries', function () { mover(T.BAIXO); });
     c.addEventListener('input', function () { ultimaBusca = c.value; clearTimeout(t); t = setTimeout(filtrar, 200); });
@@ -537,35 +801,44 @@
     return v;
   }
   function vistaAjustes() {
-    var v = el('div', 'vista rola'), c = config || { tipo: 'm3u' }, modo = c.tipo === 'xtream' ? 'xtream' : 'm3u', f = el('div', 'form'), estado = el('div', 'estado');
+    var v = el('div', 'vista rola'), c = config || (window.CATALOGO_PADRAO ? { tipo: 'catalogo' } : { tipo: 'm3u' });
+    var modo = c.tipo === 'catalogo' ? 'catalogo' : c.tipo === 'xtream' ? 'xtream' : 'm3u', f = el('div', 'form'), estado = el('div', 'estado');
     function rotulado(nome, cp) { por(f, el('div', 'rotulo', nome), cp); return cp; }
     function pintar() {
       limpar(f);
       var cs;
-      if (modo === 'm3u') cs = [rotulado('Endereço da lista (M3U)', campo(c.url, 'https://…/lista.m3u')),
+      if (modo === 'catalogo') {
+        cs = [rotulado('Endereço do catálogo de filmes e séries (opcional)', campo(c.base || window.CATALOGO_PADRAO || '', 'https://…/filmes'))];
+        por(f, el('div', 'nota', 'Este é o modo padrão e já vem pronto: canais ao vivo, guia de programação, filmes e séries das mesmas fontes do app Android. Aqui você só troca o catálogo de filmes e séries, se quiser.'));
+      } else if (modo === 'm3u') cs = [rotulado('Endereço da lista (M3U)', campo(c.url, 'https://…/lista.m3u')),
         rotulado('Endereço reserva, se o primeiro não abrir (opcional)', campo(c.reserva, 'https://…')),
-        rotulado('Guia de programação XMLTV (opcional)', campo(c.guia, 'usa o que a lista informar'))];
+        rotulado('Guia de programação XMLTV (opcional)', campo(c.guia, 'usa o guia do app ou o da lista'))];
       else {
         cs = [rotulado('Servidor', campo(c.servidor, 'http://servidor.com:8080')), rotulado('Usuário', campo(c.usuario, 'seu usuário')), rotulado('Senha', campo(c.senha, 'sua senha'))];
         cs[2].type = 'password';
       }
       function salvar() {
-        var ok = modo === 'm3u' ? cs[0].value.trim() : cs.every(function (x) { return x.value.trim(); });
-        if (!ok) { estado.textContent = modo === 'm3u' ? 'Informe o endereço da lista.' : 'Preencha todos os campos.'; return; }
-        var nova = modo === 'm3u' ? { tipo: 'm3u', url: L.base(cs[0].value), reserva: L.base(cs[1].value), guia: L.base(cs[2].value) } : { tipo: 'xtream', servidor: cs[0].value.trim(), usuario: cs[1].value.trim(), senha: cs[2].value };
+        var ok = modo === 'catalogo' ? !!(cs[0].value.trim() || window.CATALOGO_PADRAO) : modo === 'm3u' ? !!cs[0].value.trim() : cs.every(function (x) { return x.value.trim(); });
+        if (!ok) { estado.textContent = modo === 'm3u' ? 'Informe o endereço da lista.' : modo === 'catalogo' ? 'Informe o endereço do catálogo.' : 'Preencha todos os campos.'; return; }
+        var nova = modo === 'catalogo' ? { tipo: 'catalogo', base: L.base(cs[0].value.trim() || window.CATALOGO_PADRAO) }
+          : modo === 'm3u' ? { tipo: 'm3u', url: L.base(cs[0].value), reserva: L.base(cs[1].value), guia: L.base(cs[2].value) }
+          : { tipo: 'xtream', servidor: cs[0].value.trim(), usuario: cs[1].value.trim(), senha: cs[2].value };
         abrirLista(nova);
       }
       function abrirLista(nova) {
         estado.textContent = 'Abrindo a lista…';
         carregar(nova, function (novos) {
-          config = nova; gravar('config', nova); receber(novos);
-          estado.textContent = 'Pronto: ' + novos.length + ' itens.';
+          config = nova; gravar('config', nova);
+          if (nova.tipo !== 'catalogo') catalogo = null;
+          receber(novos); ajustarMenu();
+          var nc = 0; novos.forEach(function (x) { if (x.tipo === 'canal') nc++; });
+          estado.textContent = nova.tipo === 'catalogo' ? 'Pronto: ' + nc + ' canais ao vivo, ' + (novos.length - nc) + ' filmes e séries.' : 'Pronto: ' + novos.length + ' itens.';
           avisar('Lista carregada');
         }, function (m) { estado.textContent = 'Não abriu: ' + m + '.'; });
       }
       cs.forEach(function (x, i) { x.aoEnviar = function () { focar(cs[i + 1] || f.querySelector('.botao')); }; });
-      por(f, por(el('div', 'acoes'), botao('Salvar e abrir', salvar, true), botao('Vídeos de teste', function () { abrirLista({ tipo: 'teste' }); }), botao('Apagar lista', function () {
-        config = null; localStorage.removeItem('config'); receber([]); c = { tipo: modo }; pintar(); focar(f.querySelector('.f'));
+      por(f, por(el('div', 'acoes'), botao(modo === 'catalogo' ? 'Abrir catálogo' : 'Salvar e abrir', salvar, true), botao('Vídeos de teste', function () { abrirLista({ tipo: 'teste' }); }), botao('Apagar lista', function () {
+        config = null; catalogo = null; localStorage.removeItem('config'); ajustarMenu(); receber([]); c = { tipo: modo }; pintar(); focar(f.querySelector('.f'));
         estado.textContent = 'Lista apagada. Favoritos mantidos.';
       })));
     }
@@ -573,7 +846,8 @@
     var filtro = botao('', function () { semAdulto = !semAdulto; gravar('semAdulto', semAdulto); receber(todosItens); rotular(); });
     function rotular() { filtro.textContent = 'Conteúdo adulto: ' + (semAdulto ? 'oculto' : 'visível'); }
     rotular(); filtro.style.marginTop = '24px';
-    return por(v, topo('Ajustes'), chips(['Lista M3U', 'Conta Xtream'], function (i) { modo = i ? 'xtream' : 'm3u'; estado.textContent = ''; pintar(); }, modo === 'xtream' ? 1 : 0),
+    var modos = ['m3u', 'xtream', 'catalogo'];
+    return por(v, topo('Ajustes'), chips(['Lista M3U', 'Conta Xtream', 'Canais, filmes e séries'], function (i) { modo = modos[i]; estado.textContent = ''; pintar(); }, modo === 'm3u' ? 0 : modo === 'xtream' ? 1 : 2),
       f, estado, filtro, el('div', 'nota', 'Os dados ficam só nesta TV. Segure OK num canal, filme ou série para guardar na Minha lista.'));
   }
 
@@ -595,9 +869,12 @@
       var b = botao(favorito(it) ? '★ Na Minha lista' : 'Minha lista', function () { alternarFavorito(it); b.textContent = favorito(it) ? '★ Na Minha lista' : 'Minha lista'; });
       return b;
     }
+    var temBotaoVersao = false;
     function botaoVersao() {
-      var duas = it.tipo === 'filme' ? L.temDuas(it.fontes) : (it.eps || []).some(function (e) { return L.temDuas(e.fontes); });
+      if (temBotaoVersao) return;
+      var duas = it.tipo === 'filme' ? L.temDuas(it.fontes || []) : (it.eps || []).some(function (e) { return L.temDuas(e.fontes); });
       if (!duas) return;
+      temBotaoVersao = true;
       var b = botao('', function () { versao = versao === 'dub' ? 'leg' : 'dub'; gravar('versao', versao); rotulo(); });
       function rotulo() { b.textContent = 'Versão: ' + (versao === 'dub' ? 'Dublado em português' : 'Legendado'); }
       rotulo(); ac.appendChild(b);
@@ -612,11 +889,17 @@
     } else {
       por(ac, lista()); botaoVersao();
       if (it.eps) episodios();
-      else {
+      else if (it.xid && config && config.tipo === 'xtream') {
         eps.appendChild(el('div', 'estado', 'Carregando episódios…'));
         baixarJson(L.api(config, '&action=get_series_info&series_id=' + it.xid), function (r) {
-          it.eps = L.episodiosXtream(config, r); if (detalheAtual === it) episodios();
+          it.eps = L.episodiosXtream(config, r); botaoVersao(); if (detalheAtual === it) episodios();
         }, function (m) { eps.firstChild.textContent = 'Não carregou: ' + m; });
+      } else if (it.catalogoLetra != null) {
+        eps.appendChild(el('div', 'estado', 'Carregando episódios…'));
+        carregarEpisodios(it, function () { botaoVersao(); if (detalheAtual === it) episodios(); },
+          function (m) { if (detalheAtual === it && eps.firstChild) eps.firstChild.textContent = 'Não carregou: ' + m; });
+      } else {
+        eps.appendChild(el('div', 'estado', 'Sem episódios.'));
       }
     }
     function episodios() {
@@ -674,6 +957,7 @@
         if (!comecou) tentadas = 0;
         if (!comecou) { desde = Date.now(); anotarTempo(); }
         comecou = true; clearTimeout(tLimite); avisar('');
+        if (vivo) precarregarProximo();
         if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
       });
       video.addEventListener('waiting', function () { if (comecou && vivo) limite(20000); });
@@ -735,7 +1019,10 @@
       // Com outro player para tentar, a espera é curta.
       limite(reserva ? (vivo ? 7000 : 12000) : vivo ? 15000 : 30000);
       if (modo === 'js') {
-        hls = new Hls({ maxBufferLength: 30, backBufferLength: 30, startFragPrefetch: true });
+        // startLevel 0: começa pela qualidade mais baixa e o hls.js sobe sozinho depois.
+        // Buffer maior e folga de 3 segmentos da borda ao vivo: menos travadas. Teto de qualidade: ver abaixo.
+        hls = new Hls({ maxBufferLength: 60, backBufferLength: 30, startFragPrefetch: true, startLevel: 0,
+          liveSyncDurationCount: 3, capLevelToPlayerSize: true, nudgeMaxRetry: 5 });
         hls.on(Hls.Events.ERROR, function (e, d) { if (!d.fatal || minha !== vez) return;
           // Tropeço no meio: o hls.js retoma sozinho até 3 vezes.
           if (comecou && consertos < 3 && (d.type === 'networkError' || d.type === 'mediaError')) {
@@ -801,6 +1088,20 @@
       if (!fontes.length) return avisar('Sem fonte compatível');
       iniciar(pos);
     }
+    /* Depois que o canal começa, busca só o endereço (playlist) do próximo da lista.
+       Assim, ao trocar de canal, a conexão com o servidor já está quente. Não toca nada. */
+    function precarregarProximo() {
+      var n = lista.length;
+      if (n < 2 || !item) return;
+      var prox = lista[(lista.indexOf(item) + 1) % n];
+      if (!prox || !prox.fontes || !prox.fontes.length) return;
+      var u = fonteBoa[prox.id] || prox.fontes[0].url;
+      if (!u) return;
+      var x = new XMLHttpRequest();
+      x.open('GET', u, true); x.timeout = 8000;
+      x.onload = x.onerror = x.ontimeout = function () {};
+      x.send();
+    }
     function mostrarFaixa() {
       var i = lista.indexOf(item), n = lista.length;
       limpar(faixa);
@@ -859,6 +1160,7 @@
       if (d && t > d * 0.95) return;
       continuar.unshift({ id: item.id, ep: ep ? { t: ep.t, n: ep.n } : null, pos: Math.floor(t), dur: Math.floor(d) });
       continuar = continuar.slice(0, 40); gravar('continuar', continuar);
+      lembrar(item);
     }
     function acabou() {
       tirarContinuar(item.id);

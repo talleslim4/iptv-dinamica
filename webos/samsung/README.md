@@ -1,6 +1,6 @@
 # Minha TV para Samsung (Tizen)
 
-Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo. Ainda não rodou em TV real.
+Usa os mesmos arquivos de `webos/app`. Pede Tizen 3.0 (TVs de 2017) ou mais novo. A versão 1.6.0 já vem com as mesmas fontes do app Android: canais ao vivo, extras, guia, filmes e séries (veja `webos/README.md`).
 
 ## Instalar pelo terminal (sem loja)
 
@@ -22,15 +22,17 @@ No Windows, `instalar.bat` (ao lado da pasta `MinhaTV`) faz os passos 3 e 5 e in
 
    Erro 1010 costuma ser certificado sem o DUID desta TV.
 
+   Para atualizar, rode `instalar.bat` de novo: a instalação por cima mantém os favoritos e a configuração (não é preciso desinstalar).
+
 A pasta `MinhaTV` é gerada por `python3 samsung/montar.py`.
 
 ## O que não é igual ao Android
 
 É uma reescrita em HTML/JS: o APK não roda no Tizen. Não tem:
 
-- as listas e o catálogo embutidos (a lista é informada em Ajustes; vem com vídeos de teste);
 - agenda de jogos, Central de atualizações e o launcher Início TV;
-- tela Kids separada (há a seção Infantil);
-- sinopses para listas M3U (com conta Xtream, vêm do servidor);
+- tela Kids separada (há a seção Infantil, com os canais infantis das fontes ao vivo);
+- sinopses para listas M3U nem para o catálogo (com conta Xtream, vêm do servidor);
 - o que entrou no Android depois da 1.9.2: timer de sono, volume igual e retomada de arquivo no mesmo byte;
-- Referer e User-Agent por fonte: página web não pode definir.
+- Referer e User-Agent por fonte: página web não pode definir (essas fontes ficam por último);
+- a lista Ramys entre as fontes ao vivo (76 MB; no navegador da TV não dá para baixar só um pedaço).

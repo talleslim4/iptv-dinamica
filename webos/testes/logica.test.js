@@ -57,3 +57,122 @@ test('filtro adulto não pega infantil', () => {
   a.ok(L.adulto({ grupo: 'Adultos', nome: 'x' })); a.ok(L.adulto({ grupo: 'Canais', nome: 'Canal +18' }));
   a.ok(!L.adulto({ grupo: 'Infantil', nome: 'Hot Wheels' }));
 });
+test('catálogo: linhas.txt vira fileiras e itens (filmes e séries)', () => {
+  const txt = [
+    '1798130433',
+    ['Em alta', 'f', 'Duna: Parte Três (2026)', 'https://image.tmdb.org/t/p/w185/a.jpg', 'http://srv/f1.mp4 https://srv/f2.mp4', 'https://srv/leg.mp4', '', 'FHD'].join('\t'),
+    ['Em alta', 'f', 'Sem Link', 'https://image.tmdb.org/t/p/w185/b.jpg', '', '', '', 'HD'].join('\t'),
+    ['Em alta', 's', 'Frisco King', 'https://image.tmdb.org/t/p/w185/c.jpg', 'F', '2', '2026', 'FHD'].join('\t'),
+    ['Filmes populares', 'f', 'Duna: Parte Três (2026)', 'https://image.tmdb.org/t/p/w185/a.jpg', 'http://srv/f1.mp4', '', '', 'FHD'].join('\t'),
+    ['Filmes populares', 'f', 'Outro (2001)', 'https://image.tmdb.org/t/p/w185/d.jpg', 'http://srv/o.mpd http://srv/o.mp4', '', '', ''].join('\t'),
+    '', 'quebrada'].join('\n');
+  const r = L.lerLinhas(txt);
+  a.deepEqual(r.fileiras.map(f => f.titulo), ['Em alta', 'Filmes populares']);
+  a.deepEqual(r.fileiras[0].itens.map(i => i.nome), ['Duna: Parte Três (2026)', 'Frisco King']);
+  a.deepEqual(r.fileiras[1].itens.map(i => i.nome), ['Duna: Parte Três (2026)', 'Outro (2001)']);
+  a.equal(r.itens.length, 3);
+  const duna = r.fileiras[0].itens[0];
+  a.equal(duna.tipo, 'filme');
+  a.equal(duna.id, 'filme:duna parte tres 2026');
+  a.equal(duna.ano, 2026);
+  a.equal(duna.logo, 'https://image.tmdb.org/t/p/w342/a.jpg');
+  a.deepEqual(duna.fontes.map(f => [f.url, f.versao]), [['http://srv/f1.mp4', 'dub'], ['https://srv/f2.mp4', 'dub'], ['https://srv/leg.mp4', 'leg']]);
+  a.ok(L.temDuas(duna.fontes));
+  a.equal(L.naVersao(duna.fontes, 'leg')[0].url, 'https://srv/leg.mp4');
+  const frisco = r.fileiras[0].itens[1];
+  a.equal(frisco.tipo, 'serie');
+  a.equal(frisco.catalogoLetra, 'F'); a.equal(frisco.catalogoParte, '2'); a.equal(frisco.ano, 2026);
+  a.deepEqual(frisco.fontes, []);
+  a.equal(r.fileiras[0].itens[0], r.fileiras[1].itens[0]);      // mesmo título nas duas fileiras = mesmo item
+  a.deepEqual(r.itens[2].fontes.map(f => f.url), ['http://srv/o.mp4']);   // link .mpd não entra
+});
+test('catálogo: arquivo por letra (cat-f-A, cat-s-A)', () => {
+  const txt = [
+    ['f', 'A 100 Passos de Um Sonho (2014)', 'https://image.tmdb.org/t/p/w185/x.jpg', 'http://a/1.mp4 http://a/2.mp4', '', ''].join('\t'),
+    ['s', 'A Academia', 'https://image.tmdb.org/t/p/w185/y.jpg', 'A', '0', '2024'].join('\t'),
+    ['f', 'A 100 Passos de Um Sonho (2014)', 'https://image.tmdb.org/t/p/w185/x.jpg', 'http://a/1.mp4', '', ''].join('\t'),
+    ['x', 'ignorado', '', '', '', ''].join('\t'), 'quebrada'].join('\n');
+  const i = L.lerCatalogo(txt);
+  a.deepEqual(i.map(x => [x.tipo, x.nome]), [['filme', 'A 100 Passos de Um Sonho (2014)'], ['serie', 'A Academia']]);
+  a.equal(i[0].fontes.length, 2);
+  a.equal(i[0].logo, 'https://image.tmdb.org/t/p/w342/x.jpg');
+  a.equal(i[1].catalogoLetra, 'A'); a.equal(i[1].catalogoParte, '0');
+  a.equal(L.letraDe(i[0]), 'A');
+  a.equal(L.buscar(i, 'passos', 'filme')[0].nome, 'A 100 Passos de Um Sonho (2014)');
+});
+test('catálogo: indice.txt, códigos de link e blocos de episódios', () => {
+  const bases = L.lerBases(['base: 19 https://nixplay.lat/series/saimo-vods/221097/', 'base: 0 http://desativado.invalid/up/',
+    'base: 3 http://srv:80/series/u/p/', 'lixo'].join('\n'));
+  a.deepEqual(bases, { '19': 'https://nixplay.lat/series/saimo-vods/221097/', '3': 'http://srv:80/series/u/p/' });
+  a.deepEqual(L.resolverLinks('19:250713/1/1, 3:999, http://direto/x.mp4, 0:1, 19:250713/1/1, http://direto/x.mp4', bases),
+    ['https://nixplay.lat/series/saimo-vods/221097/250713/1/1.mp4', 'http://srv:80/series/u/p/999.mp4', 'http://direto/x.mp4']);
+  const txt = ['@Outra Série\t2020', '1\t1\tdub\t19:1', '@A Academia\t2024', '2\t2\tleg\t19:250713/2/2,http://direto/e.mp4',
+    '1\t1\tdub\t19:250713/1/1', '1\t1\tleg\t19:250713/1/1-leg', 'lixo', 'x\t3\tdub\t19:9', '@Outra Série\t2020', '1\t1\tdub\t19:1',
+    '@A Academia\t2024', '9\t9\tdub\t19:9', '@A Antartida\t2024', '1\t1\tdub\t19:ant', '@Fullmetal Alchemist Brotherhood', '1\t1\tleg\t19:fma'].join('\n');
+  const eps = L.lerEpisodios(txt, 'A Academia', bases);
+  a.deepEqual(eps.map(e => e.t + 'x' + e.n), ['1x1', '2x2']);
+  a.equal(eps[0].nome, 'Episódio 1');
+  a.deepEqual(eps[0].fontes.map(f => [f.url, f.versao]), [
+    ['https://nixplay.lat/series/saimo-vods/221097/250713/1/1.mp4', 'dub'],
+    ['https://nixplay.lat/series/saimo-vods/221097/250713/1/1-leg.mp4', 'leg']]);
+  a.ok(L.temDuas(eps[0].fontes));
+  a.deepEqual(eps[1].fontes.map(f => [f.url, f.versao]), [
+    ['https://nixplay.lat/series/saimo-vods/221097/250713/2/2.mp4', 'leg'], ['http://direto/e.mp4', 'leg']]);
+  a.deepEqual(L.lerEpisodios(txt, 'Não Existe', bases), []);
+  a.deepEqual(L.lerEpisodios('', 'A Academia', bases), []);
+  // o título do catálogo pode vir com acento/pontuação diferente do bloco
+  a.equal(L.lerEpisodios(txt, 'A Antártida', bases)[0].fontes[0].url, 'https://nixplay.lat/series/saimo-vods/221097/ant.mp4');
+  a.equal(L.lerEpisodios(txt, 'Fullmetal Alchemist- Brotherhood', bases)[0].fontes[0].versao, 'leg');
+});
+test('canais ao vivo: catalogo.txt vira entradas e o nome do canal não perde o estado (RJ)', () => {
+  a.deepEqual([L.nomeLimpo('Band (720p)'), L.nomeLimpo('Record (Brasil) FHD'), L.nomeLimpo('Globo RJ (RJ)'), L.nomeLimpo('A&E FHD H.265')],
+    ['Band', 'Record', 'Globo RJ (RJ)', 'A&E']);
+  const cat = ['# comentario', 'canal: Globo RJ', 'categoria: TV Aberta', 'logo: http://x/g.png',
+    'fonte: http://srv/globo1.m3u8', 'qualidade: FHD – 1920x1080', 'referer: http://site/', 'agente: Mozilla/5.0',
+    'fonte: http://srv/globo2.m3u8', 'qualidade: HD – 1280x720',
+    'fonte: http://srv/a.mpd', 'fonte: http://srv/globo4.m3u8',
+    'canal: Band', 'categoria: TV Aberta', 'fonte: http://srv/band.m3u8',
+    'canal: Globo SP', 'categoria: TV Aberta', 'fonte: http://srv/globosp.m3u8',
+    'canal: Sem Fonte', 'categoria: Outros'].join('\n');
+  const ce = L.lerCatalogoCanais(cat);
+  a.deepEqual(ce.map(x => x.nome), ['Globo RJ', 'Globo RJ', 'Globo RJ', 'Band', 'Globo SP']);
+  a.deepEqual([ce[0].url, ce[0].cabecalho, ce[0].qualidade, ce[0].grupo, ce[0].logo],
+    ['http://srv/globo1.m3u8', true, 'FHD – 1920x1080', 'TV Aberta', 'http://x/g.png']);
+  a.deepEqual([ce[1].url, ce[1].cabecalho, ce[1].qualidade, ce[2].url, ce[3].cabecalho, ce[4].cabecalho],
+    ['http://srv/globo2.m3u8', false, 'HD – 1280x720', 'http://srv/globo4.m3u8', false, false]);
+  const ce2 = L.lerCatalogoCanais(['canal: Com Cabecalho', 'referer: http://canal/', 'fonte: http://srv/c1.m3u8',
+    'fonte: http://srv/c2.m3u8', 'agente: Mozilla', 'fonte: http://srv/c3.m3u8'].join('\n'));
+  a.deepEqual(ce2.map(x => x.cabecalho), [true, true, true]);
+  const ci = L.montar([
+    { nome: 'Globo RJ (Brasil)', logo: '', grupo: 'TV Aberta', qualidade: 'HD', cabecalho: false, url: 'http://a/g1.m3u8' },
+    { nome: 'Globo RJ FHD', logo: 'http://x/g.png', grupo: 'TV Aberta', qualidade: 'FHD – 1920x1080', cabecalho: false, url: 'http://b/g2.m3u8' },
+    { nome: 'Globo RJ (720p)', logo: '', grupo: 'TV Aberta', qualidade: 'HD', cabecalho: false, url: 'http://b/g2.m3u8' },
+    { nome: 'Globo RJ (RJ)', logo: '', grupo: 'TV Aberta', qualidade: 'HD', cabecalho: false, url: 'http://a/grj.m3u8' },
+    { nome: 'Filme Qualquer', logo: '', grupo: 'Filmes', qualidade: 'HD', cabecalho: false, url: 'http://c/movie/x.mp4' }
+  ], 'canal');
+  a.deepEqual(ci.map(x => [x.tipo, x.nome]), [['canal', 'Globo RJ'], ['canal', 'Globo RJ (RJ)'], ['canal', 'Filme Qualquer']]);
+  a.deepEqual(ci[0].fontes.map(f => f.url), ['http://b/g2.m3u8', 'http://a/g1.m3u8']);
+  a.equal(ci[0].logo, 'http://x/g.png');
+  a.equal(ci[1].id, 'canal:globo rj rj');
+});
+test('canais ao vivo: lista fraca tem teto de 6 fontes por canal e extras anexam reservas e Descobertos', () => {
+  let fraca = '#EXTM3U\n';
+  for (let fi = 1; fi <= 8; fi++) fraca += '#EXTINF:-1,Sinal X (720p)\nhttp://srv/x' + fi + '.m3u8\n';
+  a.equal(L.lerEntradasCanais(fraca, false, false).length, 6);
+  a.equal(L.lerEntradasCanais(fraca, false, true).length, 8);
+  const lista = L.montar([
+    { nome: 'A Crítica', logo: '', grupo: 'TV Aberta', qualidade: 'HD', cabecalho: false, url: 'http://a/acritica.m3u8' },
+    { nome: 'Globo RJ', logo: '', grupo: 'TV Aberta', qualidade: 'HD', cabecalho: false, url: 'http://a/globo.m3u8' }
+  ], 'canal');
+  const txt = ['# comentario', '=acritica', '+http://x/acritica1.m3u8\tiptv-org-br\t70', '+http://a/acritica.m3u8\tiptv-org-br\t70',
+    '+http://x/acritica2.m3u8\tiptv-org-br\t70', '=naoexiste', '+http://x/n.m3u8\tiptv\t90',
+    '*Canal Novo (720p)\thttp://x/logo.png\t', '+http://x/novo1.m3u8\tiptv-org-br\t85', '+http://x/novo2.m3u8\tiptv-org-br\t80',
+    '*Canal Fraco', '+http://x/fraco.m3u8\tiptv\t40', '*Globo RJ', '+http://x/globorepetido.m3u8\tiptv\t99',
+    '*Outro Novo', '+http://x/outro.m3u8\tiptv\t90', '+http://x/outro2.m3u8\tiptv\t90'].join('\n');
+  const le = L.aplicarExtras(lista, txt);
+  a.deepEqual(le.map(x => x.nome), ['A Crítica', 'Globo RJ', 'Canal Novo', 'Outro Novo']);
+  a.deepEqual(le[0].fontes.map(f => f.url), ['http://a/acritica.m3u8', 'http://x/acritica1.m3u8', 'http://x/acritica2.m3u8']);
+  a.equal(le[1].fontes.length, 1);
+  a.deepEqual(le[2].fontes.map(f => f.url), ['http://x/novo1.m3u8', 'http://x/novo2.m3u8']);
+  a.deepEqual([le[2].grupo, le[2].logo, le[2].tipo, le[2].id], ['Descobertos', 'http://x/logo.png', 'canal', 'canal:canal novo']);
+});

@@ -1,5 +1,29 @@
-/* Lista que o app abre quando nenhuma foi informada em Ajustes.
- * LISTA_PADRAO: endereço M3U. Vazio = usa a LISTA_TESTE abaixo, só com vídeos públicos de teste. */
+/* Fontes que o app já traz instaladas, iguais às do app Android.
+ *
+ * CATALOGO_PADRAO: catálogo de filmes e séries em pedaços (ramo "filmes" do GitHub). É o padrão:
+ *   abre linhas.txt (fileiras da tela inicial) e só baixa cat-f-LETRA.txt / cat-s-LETRA.txt quando a letra é escolhida.
+ *   Os episódios das séries ficam em indice.txt e series-LETRA-PARTE.txt nestes sites (o primeiro que responder vale).
+ * FONTES_AO_VIVO: canais ao vivo, na mesma ordem de prioridade do app Android. "catalogo: true" = formato canal:/fonte:
+ *   do Saimo/talleslim4; "catalogo: false" = lista M3U. "confiavel: false" = lista com muitos espelhos mortos, que só
+ *   completa os canais (no máximo 6 fontes por canal). A lista Ramys (76 MB, quase toda filmes repetidos) fica de fora:
+ *   no navegador da TV não dá para baixar só um pedaço e ela atrasaria a abertura.
+ * EXTRAS_PADRAO: reservas e canais "Descobertos" (o mesmo extras.txt que o Android lê).
+ * GUIA_PADRAO: programação dos canais (guia.txt). O campo em Ajustes continua vazio; ele só é usado se você preencher outro.
+ * LISTA_PADRAO: endereço M3U (opcional; fica valendo quando não há catálogo).
+ * Vazio = usa a LISTA_TESTE abaixo, só com vídeos públicos de teste. */
+window.CATALOGO_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/';
+window.SERIES_BASES = ['https://filmes-saimo.pages.dev/', 'https://mix-filmes.pages.dev/'];
+window.FONTES_AO_VIVO = [
+  { nome: 'playlist-dinamica', url: 'https://talleslim4.github.io/iptv-dinamica/playlist.m3u', catalogo: false, confiavel: true },
+  { nome: 'talleslim4', url: 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/main/catalogo.txt', catalogo: true, confiavel: true },
+  { nome: 'Saimo', url: 'https://canais-saimo.pages.dev/catalogo.txt', catalogo: true, confiavel: true },
+  { nome: 'iptv-org', url: 'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u', catalogo: false, confiavel: true },
+  { nome: 'iptv-com', url: 'https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u', catalogo: false, confiavel: true },
+  { nome: 'Free-TV', url: 'https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8', catalogo: false, confiavel: true },
+  { nome: 'canais-m3u', url: 'https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/catalogo.txt', catalogo: true, confiavel: false }
+];
+window.EXTRAS_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/listas/extras.txt';
+window.GUIA_PADRAO = 'https://raw.githubusercontent.com/talleslim4/iptv-dinamica/guia/guia.txt';
 window.LISTA_PADRAO = '';
 window.LISTA_TESTE = [
   '#EXTM3U',

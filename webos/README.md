@@ -1,21 +1,40 @@
-# Minha TV para LG (webOS)
+# Minha TV para LG (webOS) e Samsung (Tizen)
 
 Para Samsung, veja `samsung/README.md`.
 
-Port do app Android para webOS TV 3 ou mais novo, em HTML/JS (ES5, sem etapa de build).
+Port do app Android para webOS TV 3 ou mais novo e Tizen 3.0 ou mais novo, em HTML/JS (ES5, sem etapa de build).
 
-- `app/config.js`: lista inicial. Vem com vídeos públicos de teste; a sua vai em Ajustes.
-- `app/logica.js`: leitura de M3U, agrupamento e Xtream. Testes: `node testes/logica.test.js`.
-- `app/app.js`: telas, foco do controle e player. `app/hls.min.js`: hls.js 1.7.5 (Apache-2.0).
+## O que já vem pronto (versão 1.6.0)
 
-## Gerar e instalar
+Ao abrir pela primeira vez, o app já está no modo **Canais, filmes e séries** e carrega sozinho as mesmas fontes do app Android:
+
+- **Canais ao vivo** (`app/config.js` → `FONTES_AO_VIVO`): playlist-dinamica, talleslim4, Saimo, iptv-org, iptv-com, Free-TV e canais-m3u. Vêm todos os canais e espelhos; a lista fraca entra com no máximo 6 fontes por canal. A TV tenta a melhor qualidade primeiro e troca de fonte/canal sozinha.
+- **Extras** (`EXTRAS_PADRAO`): reservas novas para os canais que já existem e canais “Descobertos” (confiança 80 ou mais).
+- **Guia de programação** (`GUIA_PADRAO`): o guia.txt do repositório. O campo em Ajustes continua vazio; só é usado se você digitar outro.
+- **Filmes e séries** (`CATALOGO_PADRAO`): as fileiras de `linhas.txt` (“Em alta”, “Filmes populares”, “Séries populares”) e as letras `cat-f-*.txt` / `cat-s-*.txt` carregadas só quando você escolhe a letra. Os episódios vêm de `indice.txt` + `series-*.txt`. A busca não baixa o `busca.txt` inteiro (10 MB): procura no que já está na tela e carrega a letra inicial do título digitado.
+
+A lista Ramys (76 MB, quase toda filmes repetidos) fica de fora de propósito: no navegador da TV não dá para baixar só um pedaço dela.
+
+Em **Ajustes** (aba “Canais, filmes e séries”) dá para trocar só o endereço do catálogo, se quiser. Quem preferir a sua própria lista M3U ou conta Xtream continua usando as abas **Lista M3U** e **Conta Xtream**, como antes. “Vídeos de teste” abre só os vídeos públicos de teste.
+
+O campo de endereço de filmes e séries não é mais pré-preenchido com lista de terceiros: não existe `LISTA_VOD_PADRAO`.
+
+## Arquivos
+
+- `app/config.js`: fontes que já vêm instaladas (canais ao vivo, extras, guia, catálogo, bases de séries) e a lista de vídeos de teste.
+- `app/logica.js`: leitura de M3U, catalogo.txt de canais, extras, catálogo de filmes/séries, agrupamento, guia e Xtream. Testes: `node testes/logica.test.js`.
+- `app/app.js`: telas, foco do controle e player (hls.js com buffer de 60 s, começa pela qualidade mais baixa e sobe sozinho, 3 segmentos de folga ao vivo, troca automática de fonte e pré-carrega o próximo canal).
+- `app/hls.min.js`: hls.js 1.7.5 (Apache-2.0).
+
+## Gerar e instalar (LG)
 
     npm install -g @webos-tools/cli
     ares-package --no-minify app
-    ares-install --device minhatv app.tvtiles.minhatv_1.1.1_all.ipk
+    ares-install --device minhatv app.tvtiles.minhatv_1.6.0_all.ipk
     ares-launch --device minhatv app.tvtiles.minhatv
 
 ## Diferenças para o app Android
 
-- Não há agenda esportiva, catálogo próprio, timer de sono, volume igual nem atualização pelo app.
+- Não há agenda esportiva, timer de sono, volume igual nem atualização pelo app.
 - Páginas web não podem definir Referer e User-Agent: fontes que exigem isso ficam por último e podem não abrir.
+- O catálogo é carregado em pedaços (fileiras e letras) para caber na memória de TVs mais fracas; não há sinopses do catálogo.

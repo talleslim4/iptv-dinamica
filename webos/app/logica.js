@@ -5,6 +5,8 @@
   var QUALIDADE_NO_NOME = /\b(fhd|uhd|4k|8k|hd|sd|h\.?265|h\.?264|hevc|avc|1080[pi]?|720[pi]?|576[pi]?|480[pi]?|360[pi]?|240[pi]?)\b/ig;
   var EPISODIO = /^(.*?)[\s._-]*\bS(\d{1,2})\s*[\s._-]?E(\d{1,4})\b/i;
   var LIMITE_FONTES = 24;
+  var TETO_FRACAS = 6;      // listas com muitos espelhos mortos contribuem com no máximo 6 fontes por canal
+  var ESTADOS = /^(ac|al|ap|am|ba|ce|df|es|go|ma|mt|ms|mg|pa|pb|pr|pe|pi|rj|rn|rs|ro|rr|sc|sp|se|to)$/;
   var TRADUCOES = {
     news: 'Notícias', sports: 'Esportes', movies: 'Filmes', series: 'Séries', entertainment: 'Entretenimento',
     kids: 'Infantil', animation: 'Animação', documentary: 'Documentário', documentaries: 'Documentário',
@@ -18,10 +20,17 @@
     if (s.normalize) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     return s.replace(/[^a-z0-9+&]+/g, ' ').trim();
   }
+  /* Tira "(Brasil)", "(Opção 1)", "(720p)" do nome, mas preserva "(RJ)", "(SP)" etc., que diferenciam os regionais. */
+  function removerGrupos(texto) {
+    return String(texto).replace(/[\[(]([^)\]]*)[\])]/g, function (t, dentro) {
+      var sem = String(dentro).replace(QUALIDADE_NO_NOME, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+      return ESTADOS.test(sem) ? ' (' + sem.toUpperCase() + ') ' : ' ';
+    });
+  }
   function nomeLimpo(nome) {
-    var s = String(nome || '').replace(/[\[(]\s*(not 24\/7|geo-blocked)\s*[\])]/ig, '')
-      .replace(QUALIDADE_NO_NOME, '').replace(/[\[(]\s*[\])]/g, '').replace(/[¹²³]/g, '')
-      .replace(/\s{2,}/g, ' ').trim();
+    var s = String(nome || '').replace(/[\[(]\s*(not 24\/7|geo-blocked)\s*[\])]/ig, '');
+    s = removerGrupos(s).replace(QUALIDADE_NO_NOME, '').replace(/[\[(]\s*[\])]/g, '')
+      .replace(/[¹²³⁰-⁹]/g, ' ').replace(/\s{2,}/g, ' ').trim();
     return s || String(nome || '');
   }
   function semAno(nome) { return String(nome).replace(/\s*\(\d{4}\)\s*$/, ''); }
@@ -38,10 +47,10 @@
   }
   function altura(q) {
     q = String(q || '').toLowerCase();
-    if (q === '4k' || q === 'uhd') return 2160;
-    if (q === 'fhd') return 1080;
-    if (q === 'hd') return 720;
-    if (q === 'sd') return 480;
+    if (/4k|uhd|2160/.test(q)) return 2160;
+    if (/fhd|full ?hd|1080/.test(q)) return 1080;
+    if (/hd|720/.test(q)) return 720;
+    if (/sd|576|480|360/.test(q)) return 480;
     return parseInt(q, 10) || 600;
   }
 
@@ -100,11 +109,12 @@
     return 'canal';
   }
 
-  /* Entradas da lista -> itens; o mesmo nome vira um item só, com várias fontes. */
-  function montar(entradas) {
+  /* Entradas da lista -> itens; o mesmo nome vira um item só, com várias fontes.
+     tipoForcado = 'canal' nas listas ao vivo: tudo ali é canal, mesmo com nome ou link de filme. */
+  function montar(entradas, tipoForcado) {
     var itens = [], porId = {};
     entradas.forEach(function (e) {
-      var tipo = tipoDe(e), nome = e.nome, ep = null, ver = '';
+      var tipo = tipoForcado || tipoDe(e), nome = e.nome, ep = null, ver = '';
       if (tipo !== 'canal') { var vn = versaoDe(nome); ver = vn.versao; nome = vn.nome; }
       if (tipo === 'serie') {
         var m = EPISODIO.exec(nome);
@@ -120,7 +130,7 @@
         itens.push(it);
       }
       if (!it.logo) it.logo = e.logo;
-      var fonte = { url: e.url, qualidade: e.qualidade, cabecalho: e.cabecalho, versao: ver }, alvo = it;
+      var fonte = { url: e.url, qualidade: e.qualidade || '', cabecalho: !!e.cabecalho, versao: ver }, alvo = it;
       if (ep) {
         alvo = null;
         if (!ep.n) ep.n = it.eps.length + 1;
@@ -299,10 +309,252 @@
     return (h ? h + ':' : '') + d(Math.floor(s / 60) % 60) + ':' + d(s % 60);
   }
 
+  /* ---------------------------------------------------------------- catálogo em pedaços (filmes e séries) */
+  /* Formato gerado por gerar_filmes.py no ramo "filmes" do GitHub. Colunas separadas por TAB.
+     Filme: tipo "f", título, capa, links dublados (separados por espaço), links legendados, vazio[, selo FHD/HD].
+     Série: tipo "s", título, capa, letra do arquivo de episódios, parte, ano.
+     linhas.txt: fileira, tipo, título, capa, a, b, c[, selo]; a 1ª linha é o horário (epoch) e é ignorada. */
+  function anoDaSerie(valor, titulo) { return parseInt(valor, 10) || anoDe(titulo); }
+  function capaCatalogo(capa) { return String(capa || '').trim().replace('/w185/', '/w342/'); }   // capa maior para tela grande
+  function itemDeFilme(titulo, capa, dub, leg) {
+    titulo = String(titulo || '').trim();
+    if (!titulo) return null;
+    var fontes = [];
+    function juntarUrls(texto, ver) {
+      String(texto || '').split(/\s+/).forEach(function (u) {
+        u = u.trim();
+        if (!u || !utilizavel(u)) return;
+        if (fontes.some(function (f) { return f.url === u && f.versao === ver; })) return;
+        fontes.push({ url: u, qualidade: '', cabecalho: false, versao: ver });
+      });
+    }
+    juntarUrls(dub, 'dub'); juntarUrls(leg, 'leg');
+    if (!fontes.length) return null;               // filme sem link que a TV consiga abrir
+    return { id: 'filme:' + (normalizar(titulo) || titulo), tipo: 'filme', nome: titulo, logo: capaCatalogo(capa),
+      grupo: 'Filme', ano: anoDe(titulo), fontes: fontes };
+  }
+  function itemDeSerie(titulo, capa, letra, parte, ano) {
+    titulo = String(titulo || '').trim();
+    if (!titulo) return null;
+    return { id: 'serie:' + (normalizar(titulo) || titulo), tipo: 'serie', nome: titulo, logo: capaCatalogo(capa),
+      grupo: 'Série', ano: anoDaSerie(ano, titulo), fontes: [],
+      catalogoLetra: String(letra || '').trim() || '0', catalogoParte: String(parte || '').trim() || '0' };
+  }
+  function lerLinhas(texto) {
+    var fileiras = [], porFileira = {}, itens = [], unicos = {};
+    String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (linha) {
+      if (!linha) return;
+      var c = linha.split('\t');
+      if (c.length < 6) return;                     // epoch e linhas quebradas ficam de fora
+      var fileira = c[0].trim(), tipo = c[1].trim(), it = null;
+      if (tipo === 'f') it = itemDeFilme(c[2], c[3], c[4], c[5]);
+      else if (tipo === 's') it = itemDeSerie(c[2], c[3], c[4], c[5], c[6]);
+      if (!it || !fileira) return;
+      // O mesmo título pode estar em "Em alta" e em "Populares": o item é um só, mas aparece nas duas fileiras.
+      if (unicos['$' + it.id]) it = unicos['$' + it.id];
+      else { unicos['$' + it.id] = it; itens.push(it); }
+      var f = porFileira['$' + fileira];
+      if (!f) { f = porFileira['$' + fileira] = { titulo: fileira, itens: [] }; fileiras.push(f); }
+      if (f.itens.indexOf(it) < 0) f.itens.push(it);
+    });
+    return { fileiras: fileiras, itens: itens };
+  }
+  function lerCatalogo(texto) {
+    var itens = [], vistos = {};
+    String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (linha) {
+      if (!linha) return;
+      var c = linha.split('\t');
+      if (c.length < 6) return;
+      var tipo = c[0].trim(), it = null;
+      if (tipo === 'f') it = itemDeFilme(c[1], c[2], c[3], c[4]);
+      else if (tipo === 's') it = itemDeSerie(c[1], c[2], c[3], c[4], c[5]);
+      if (!it || vistos['$' + it.id]) return;
+      vistos['$' + it.id] = true; itens.push(it);
+    });
+    return itens;
+  }
+  /* indice.txt: "base: N endereço/" — os códigos "N:id" dos episódios apontam para esses servidores. */
+  function lerBases(texto) {
+    var bases = {};
+    String(texto || '').split(/\r?\n/).forEach(function (linha) {
+      if (linha.indexOf('base:') !== 0) return;
+      var p = linha.slice(5).trim().split(/\s+/);
+      if (p.length >= 2 && p[1].indexOf('desativado.invalid') < 0) bases[p[0]] = p[1];
+    });
+    return bases;
+  }
+  /* Links do episódio: códigos primeiro (servidores sem limite), depois os diretos. */
+  function resolverLinks(valor, bases) {
+    var porCodigo = [], diretos = [];
+    String(valor || '').split(',').forEach(function (parte) {
+      var p = parte.trim();
+      if (!p) return;
+      if (/^https?:\/\//i.test(p)) { if (diretos.indexOf(p) < 0) diretos.push(p); return; }
+      var dois = p.indexOf(':');
+      if (dois <= 0) return;
+      var base = bases ? bases[p.slice(0, dois)] : null, id = p.slice(dois + 1);
+      if (!base || !id) return;
+      if (id.slice(id.lastIndexOf('/') + 1).indexOf('.') < 0) id += '.mp4';
+      var url = base + id;
+      if (porCodigo.indexOf(url) < 0) porCodigo.push(url);
+    });
+    return porCodigo.concat(diretos);
+  }
+  /* series-LETRA-PARTE.txt: blocos "@Título[TAB ano]" e linhas "temporada TAB episódio TAB dub|leg TAB links". */
+  function chaveTitulo(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function lerEpisodios(texto, titulo, bases) {
+    var eps = [], porChave = {}, alvo = String(titulo || '').trim(), alvoN = chaveTitulo(alvo);
+    var linhas = String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/), blocos = [], atual = null, i, j;
+    for (i = 0; i < linhas.length; i++) {
+      var linha = linhas[i];
+      if (linha.charAt(0) === '@') {
+        var nome = linha.slice(1), tab = nome.indexOf('\t');
+        if (tab >= 0) nome = nome.slice(0, tab);
+        atual = { nome: nome.trim(), linhas: [] }; blocos.push(atual);
+      } else if (atual && linha) atual.linhas.push(linha);
+    }
+    // O título do catálogo e o do bloco às vezes diferem em acento, maiúscula ou pontuação.
+    var bloco = null;
+    for (i = 0; i < blocos.length && !bloco; i++) if (blocos[i].nome === alvo) bloco = blocos[i];
+    for (i = 0; i < blocos.length && !bloco && alvoN; i++) if (chaveTitulo(blocos[i].nome) === alvoN) bloco = blocos[i];
+    if (!bloco) return eps;
+    for (j = 0; j < bloco.linhas.length; j++) {
+      var c = bloco.linhas[j].split('\t');
+      if (c.length < 4) continue;
+      var t = parseInt(c[0], 10), n = parseInt(c[1], 10);
+      if (!(t > 0) || !(n > 0)) continue;
+      var ver = c[2].trim().toLowerCase();
+      if (ver !== 'dub' && ver !== 'leg') continue;
+      var chave = t + 'x' + n, ep = porChave['$' + chave];
+      if (!ep) { ep = porChave['$' + chave] = { t: t, n: n, nome: 'Episódio ' + n, fontes: [] }; eps.push(ep); }
+      resolverLinks(c[3], bases).forEach(function (url) {
+        if (ep.fontes.some(function (f) { return f.url === url && f.versao === ver; })) return;
+        ep.fontes.push({ url: url, qualidade: '', cabecalho: false, versao: ver });
+      });
+    }
+    eps.sort(function (a, b) { return a.t - b.t || a.n - b.n; });
+    return eps;
+  }
+
+  /* ---------------------------------------------------------------- canais ao vivo (mesmas fontes do app Android) */
+  /* catalogo.txt do Saimo e do GitHub: um bloco por "canal:", com categoria, logo, fonte, qualidade, referer e agente.
+     referer/agente valem para a fonte logo acima; se vierem antes de qualquer fonte, valem para o canal todo.
+     Vira o mesmo formato de entrada do lerM3u, e o montar(..., 'canal') junta os espelhos pelo nome do canal. */
+  function lerCatalogoCanais(texto) {
+    var saida = [], nome = null, logo = '', grupo = '', refCanal = '', agCanal = '', fonte = null;
+    function fecharFonte() {
+      if (!fonte) return;
+      var u = String(fonte.url || '').trim();
+      if (nome && u && utilizavel(u)) {
+        var ref = fonte.temRef ? fonte.ref : refCanal, ag = fonte.temAg ? fonte.ag : agCanal;
+        saida.push({ nome: nome, logo: logo, grupo: grupo, qualidade: fonte.qualidade, cabecalho: !!(ref || ag), url: mestre(u) });
+      }
+      fonte = null;
+    }
+    String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (bruta) {
+      var linha = bruta.trim();
+      if (!linha || linha.charAt(0) === '#') return;
+      var p = linha.indexOf(':');
+      if (p <= 0) return;
+      var chave = linha.slice(0, p).trim().toLowerCase(), valor = linha.slice(p + 1).trim();
+      if (chave === 'canal') {
+        fecharFonte(); nome = valor; logo = ''; grupo = ''; refCanal = ''; agCanal = ''; fonte = null;
+      } else if (chave === 'categoria') { grupo = valor; }
+      else if (chave === 'logo') { logo = valor; }
+      else if (chave === 'fonte') { fecharFonte(); fonte = { url: valor, qualidade: '', ref: '', ag: '', temRef: false, temAg: false }; }
+      else if (chave === 'qualidade') { if (fonte) fonte.qualidade = valor; }
+      else if (chave === 'referer' || chave === 'referrer') { if (fonte) { fonte.ref = valor; fonte.temRef = true; } else { refCanal = valor; } }
+      else if (chave === 'agente' || chave === 'user-agent') { if (fonte) { fonte.ag = valor; fonte.temAg = true; } else { agCanal = valor; } }
+    });
+    fecharFonte();
+    return saida;
+  }
+  /* Lê uma fonte de canais ao vivo (catalogo.txt ou M3U). Lista pouco confiável entra com no máximo 6 fontes por canal,
+     para não gastar as 24 vagas do canal com espelhos que nunca abrem. */
+  function lerEntradasCanais(texto, ehCatalogo, confiavel) {
+    var entradas = ehCatalogo ? lerCatalogoCanais(texto) : lerM3u(texto);
+    if (confiavel) return entradas;
+    var contagem = {}, saida = [];
+    entradas.forEach(function (e) {
+      var k = normalizar(nomeLimpo(e.nome));
+      if (!k) return;
+      if ((contagem['$' + k] || 0) >= TETO_FRACAS) return;
+      contagem['$' + k] = (contagem['$' + k] || 0) + 1;
+      saida.push(e);
+    });
+    return saida;
+  }
+  /* extras.txt (ramo "listas" do iptv-dinamica), no mesmo formato que o Extras.java do Android lê:
+       =chave1 chave2 ...   +url<TAB>origem<TAB>confiança   -> reservas de um canal nosso
+       *nome<TAB>logo<TAB>categoria  +url<TAB>origem<TAB>confiança -> canal "Descoberto" (confiança >= 80)
+     Anexa até 6 reservas novas no fim das fontes de cada canal (a nossa continua sendo a primeira) e
+     acrescenta os Descobertos que ainda não existem. Modifica e devolve a lista de canais. */
+  function aplicarExtras(itens, texto) {
+    var MAX_EXTRA = 6, CONF_MINIMA = 80, blocos = [], atual = null;
+    String(texto || '').replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (linha) {
+      if (!linha || linha.charAt(0) === '#') return;
+      var t = linha.charAt(0);
+      if (t === '=') {
+        atual = { chaves: linha.slice(1).trim().split(/\s+/).filter(Boolean), nome: '', logo: '', fontes: [], conf: 0 };
+        blocos.push(atual);
+      } else if (t === '*') {
+        var c = linha.slice(1).split('\t');
+        atual = { chaves: [], nome: (c[0] || '').trim(), logo: (c[1] || '').trim(), fontes: [], conf: 0 };
+        blocos.push(atual);
+      } else if (t === '+' && atual) {
+        var d = linha.slice(1).split('\t'), u = (d[0] || '').trim();
+        if (!u || !utilizavel(u)) return;
+        atual.fontes.push(mestre(u));
+        var conf = parseInt((d[2] || '').trim(), 10) || 0;
+        if (conf > atual.conf) atual.conf = conf;
+      }
+    });
+    var porChave = {}, nossas = {};
+    itens.forEach(function (it) {
+      candidatas(it.nome).forEach(function (k) {
+        nossas['$' + k] = true;
+        if (!porChave['$' + k]) porChave['$' + k] = it;
+      });
+    });
+    function anexar(alvo, novas) {
+      var somadas = 0;
+      novas.forEach(function (u) {
+        if (somadas >= MAX_EXTRA) return;
+        if (alvo.fontes.some(function (f) { return f.url === u; })) return;
+        alvo.fontes.push({ url: u, qualidade: '', cabecalho: false, versao: '' });
+        somadas++;
+      });
+      return somadas > 0;
+    }
+    var descobertos = [];
+    blocos.forEach(function (b) {
+      if (b.chaves.length) {
+        var alvo = null;
+        for (var i = 0; i < b.chaves.length && !alvo; i++) alvo = porChave['$' + b.chaves[i]] || null;
+        if (alvo) anexar(alvo, b.fontes);
+      } else if (b.conf >= CONF_MINIMA && b.fontes.length && b.nome) {
+        var repetido = candidatas(b.nome).some(function (k) { return nossas['$' + k]; });
+        if (repetido) return;
+        b.fontes.slice(0, MAX_EXTRA).forEach(function (u) {
+          descobertos.push({ nome: b.nome, logo: b.logo, grupo: 'Descobertos', qualidade: '', cabecalho: false, url: u });
+        });
+      }
+    });
+    montar(descobertos, 'canal').forEach(function (it) {
+      var ja = null;
+      for (var i = 0; i < itens.length && !ja; i++) if (itens[i].id === it.id) ja = itens[i];
+      if (ja) anexar(ja, it.fontes.map(function (f) { return f.url; }));
+      else itens.push(it);
+    });
+    return itens;
+  }
+
   var L = { normalizar: normalizar, nomeLimpo: nomeLimpo, semAno: semAno, mestre: mestre, utilizavel: utilizavel, lerM3u: lerM3u,
     montar: montar, grupos: grupos, infantil: infantil, recentes: recentes, buscar: buscar, base: base, api: api,
     doXtream: doXtream, episodiosXtream: episodiosXtream, tempo: tempo,
     guiaDaLista: guiaDaLista, naVersao: naVersao, temDuas: temDuas, adulto: adulto, letraDe: letraDe, alfabetica: alfabetica,
-    lerGuia: lerGuia, agoraEDepois: agoraEDepois };
+    lerGuia: lerGuia, agoraEDepois: agoraEDepois,
+    lerLinhas: lerLinhas, lerCatalogo: lerCatalogo, lerBases: lerBases, lerEpisodios: lerEpisodios, resolverLinks: resolverLinks,
+    candidatas: candidatas, lerCatalogoCanais: lerCatalogoCanais, lerEntradasCanais: lerEntradasCanais, aplicarExtras: aplicarExtras };
   if (typeof module !== 'undefined' && module.exports) module.exports = L; else raiz.L = L;
 })(this);
