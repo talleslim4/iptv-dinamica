@@ -21,11 +21,9 @@
     "last_good": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
   },
   "7:TV Brasil": {
-    "last_good": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8"
+    "last_good": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
   },
-  "8:TV Brasil Oeste": {
-    "last_good": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-  },
+  "8:TV Brasil Oeste": {},
   "9:TV Gazeta": {
     "last_good": "http://186.219.52.187/gazeta/index.m3u8"
   },
@@ -49,7 +47,7 @@
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
+    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -78,7 +76,7 @@
     "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
-    "last_good": "https://sbtnews.maissbt.com/index.m3u8"
+    "last_good": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
   },
   "29:BM&C News": {},
   "30:Times Brasil": {
@@ -90,9 +88,7 @@
   "32:TV Brusque": {
     "last_good": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
   },
-  "33:TV Zoom": {
-    "last_good": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
-  },
+  "33:TV Zoom": {},
   "34:VEJA+ TV": {
     "last_good": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
   },
@@ -102,12 +98,8 @@
   "36:CazéTV": {
     "last_good": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
-  "37:ESPN": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598916.ts"
-  },
-  "38:ESPN 4": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/21647.ts"
-  },
+  "37:ESPN": {},
+  "38:ESPN 4": {},
   "39:FIFA+": {},
   "40:Red Bull TV": {
     "last_good": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
@@ -118,9 +110,7 @@
   },
   "43:Nickelodeon Clássico": {},
   "44:Nickelodeon Teen": {},
-  "45:Cartoon Network": {
-    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8698.ts"
-  },
+  "45:Cartoon Network": {},
   "46:Pluto TV Junior": {},
   "47:Pluto TV Kids": {},
   "48:Kids Club": {},
@@ -182,7 +172,5 @@
   "78:TV UFOP": {
     "last_good": "https://app.tvufop.com.br/hls/tvufop.m3u8"
   },
-  "79:TV Rio Sul HD": {
-    "last_good": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts"
-  }
+  "79:TV Rio Sul HD": {}
 }
