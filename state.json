@@ -21,9 +21,11 @@
     "last_good": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
   },
   "7:TV Brasil": {
-    "last_good": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+    "last_good": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8"
   },
-  "8:TV Brasil Oeste": {},
+  "8:TV Brasil Oeste": {
+    "last_good": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+  },
   "9:TV Gazeta": {
     "last_good": "http://186.219.52.187/gazeta/index.m3u8"
   },
@@ -37,17 +39,13 @@
   "13:TV Clube": {
     "last_good": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
   },
-  "14:TVE Bahia": {
-    "last_good": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
-  },
-  "15:TVE RS": {
-    "last_good": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
-  },
+  "14:TVE Bahia": {},
+  "15:TVE RS": {},
   "16:Rede Minas": {
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
+    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -76,7 +74,7 @@
     "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
-    "last_good": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+    "last_good": "https://sbtnews.maissbt.com/index.m3u8"
   },
   "29:BM&C News": {},
   "30:Times Brasil": {
@@ -98,8 +96,12 @@
   "36:CazéTV": {
     "last_good": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
-  "37:ESPN": {},
-  "38:ESPN 4": {},
+  "37:ESPN": {
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/598917.ts"
+  },
+  "38:ESPN 4": {
+    "last_good": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8828.ts"
+  },
   "39:FIFA+": {},
   "40:Red Bull TV": {
     "last_good": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
