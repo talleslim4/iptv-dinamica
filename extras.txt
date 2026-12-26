@@ -1,0 +1,873 @@
+# gerado-em 2026-12-26T11:54:49Z  nossos 176  descobertos 255
+=1001noites
++https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8	iptv-org-br	70
+=acritica
++https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8	iptv-org-br	70
+=adesso
++https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8	iptv-org-br	70
+=agrocanal
++http://186.219.52.187/agro_canal/index.m3u8	iptv-org-br	70
+=agromais
++http://45.177.114.115/agromais/index.m3u8	iptv-org-br	70
+=aldeia
++https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8	iptv-org-br	70
+=aliancacatarinense
++https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8	iptv-org-br	70
+=alternativa
++https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8	iptv-org-br	70
+=amazonsat
++https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8	iptv-org-br	70
+=aparecida
++http://45.177.114.115/TV_APARECIDA_HD/index.m3u8	iptv-org-br	70
+=arapuan
++https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8	iptv-org-br	70
+=araruna
++https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8	iptv-org-br	70
+=aratuon
++https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8	iptv-org-br	70
+=arte1
++http://45.177.114.115/ARTE1/index.m3u8	iptv-org-br	70
+=awtv
++https://awtv.nuvemplay.live/hls/stream.m3u8	iptv-org-br	70
+=axn
++http://170.83.16.50/AXN/index.m3u8	iptv-org-br	70
++http://188.115.15.121:8000/play/a02z	iptv-org-por	60
+=bahia
++http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8	iptv-org-br	70
+=band
++http://170.84.165.204/BAND_HD/index.m3u8	iptv-org-br	70
+=bandnews
++https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8	iptv-org-br	70
+=bandsports
++https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8	iptv-org-br	70
+=bemmais
++https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8	iptv-org-br	70
+=boasnovas
++https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8	iptv-org-br	70
+=brasiloeste
++https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8	iptv-org-br	70
+=brusque
++https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8	iptv-org-br	70
+=camara
++https://stream3.camara.gov.br/tv1/manifest.m3u8	iptv-org-br	70
+=canal25jundiai 25jundiai
++https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8	iptv-org-br	70
+=canal38 38
++https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8	iptv-org-br	70
+=canalbrasil brasil
++http://45.177.114.115/TV_BRASIL/index.m3u8	iptv-org-br	70
+=canaldoboi doboi
++http://170.83.16.50/CANAL_DO_BOI/index.m3u8	iptv-org-br	70
+=canaleducacao educacao
++http://45.177.114.115/CANAL_EDUCACAO/index.m3u8	iptv-org-br	70
+=canalfutura futura
++http://170.83.16.50/FUTURA/index.m3u8	iptv-org-br	70
+=canalgov gov
++http://45.177.114.115/TV_BRASIL_2/index.m3u8	iptv-org-br	70
+=canalmetropolitanodenoticias metropolitanodenoticias
++https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8	iptv-org-br	70
+=canalrural rural
++http://186.219.52.187/canal_rural/index.m3u8	iptv-org-br	70
+=canalsete sete
++http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8	iptv-org-br	70
+=canaluol uol
++https://video24.mais.uol.com.br/live/6146.m3u8	iptv-org-br	70
+=cancaonova
++http://170.83.16.50/CANCAO_NOVA/index.m3u8	iptv-org-br	70
+=caravelas
++https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8	iptv-org-br	70
+=catve2
++https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8	iptv-org-br	70
+=catvefm
++https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8	iptv-org-br	70
+=catvemaster
++https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8	iptv-org-br	70
+=chroma
++https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8	iptv-org-br	70
+=cidadeverdecuiaba
++https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8	iptv-org-br	70
+=classique
++https://stmv1.srvif.com/classique/classique/playlist.m3u8	iptv-org-br	70
+=clube
++https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8	iptv-org-br	70
+=cnnbrasil
++https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8	iptv-org-br	70
+=combate
++http://143.14.134.107/167/index.m3u8	iptv-org-br	70
+=combrasil
++https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8	iptv-org-br	70
+=comedycentralbrasil
++https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8	iptv-org-br	70
+=comunitaria
++https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=	iptv-org-br	70
+=conectamais
++https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8	iptv-org-br	70
+=conectvbrasil
++https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8	iptv-org-br	70
+=conexao
++https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8	iptv-org-br	70
+=cultura
++http://45.177.114.115/TV_CULTURA/index.m3u8	iptv-org-br	70
+=culturafast
++https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8	iptv-org-br	70
+=curuca
++https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8	iptv-org-br	70
+=demais
++https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8	iptv-org-br	70
+=despertar
++https://br.conectmy.com.br/DespertarTV/index.m3u8	iptv-org-br	70
+=difusao
++https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8	iptv-org-br	70
+=elementalchannel
++https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8	iptv-org-br	70
+=elytv ely
++https://stmv1.srvsite.com/ely/ely/playlist.m3u8	iptv-org-br	70
+=espn
++http://181.78.197.59:8000/play/a07z/index.m3u8	iptv-org-br	70
+=espn3
++http://190.83.2.182:8090/ESPN3/index.m3u8	iptv-org-br	70
+=espn4
++http://181.78.197.59:8000/play/a07n/index.m3u8	iptv-org-br	70
+=eutv
++https://srt01.logicahost.com.br/kc_eutv/index.m3u8	iptv-org-br	70
+=evangelizar
++http://170.83.16.50/TV_EVANGELIZAR/index.m3u8	iptv-org-br	70
+=falalitoral
++https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8	iptv-org-br	70
+=fish
++http://170.83.16.50/FISH_TV/index.m3u8	iptv-org-br	70
+=fonte
++https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8	iptv-org-br	70
+=gazeta
++http://186.219.52.187/gazeta/index.m3u8	iptv-org-br	70
+=globo
++https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq	iptv-org-br	70
++http://79.127.238.228:14173	iptv-org-br	70
++http://170.84.165.204/Globo_HD/index.m3u8	iptv-org-br	70
+=globonews
++http://79.127.238.228:14093	iptv-org-br	70
+=globoplaynovelas
++http://79.127.238.228:14455	iptv-org-br	70
+=gloob
++http://45.235.0.78/Gloob/playlist.m3u8	iptv-org-br	70
+=gnt
++http://170.82.202.31/GNT/index.m3u8	iptv-org-br	70
+=gospelcartoon
++https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8	iptv-org-br	70
+=gospelmovie
++https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8	iptv-org-br	70
+=guara
++https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8	iptv-org-br	70
+=guarapari
++https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8	iptv-org-br	70
+=history
++http://45.177.114.114/HISTORY/index.m3u8	iptv-org-br	70
+=impdworldwide
++https://igrejamundial.nuvemplay.live/hls/stream.m3u8	iptv-org-por	60
+=istv
++https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8	iptv-org-br	70
+=j3news
++https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8	iptv-org-br	70
+=jovempannews
++http://186.219.52.187/jp_news/index.m3u8	iptv-org-br	70
+=justica
++http://170.83.16.50/TV_JUSTICA/index.m3u8	iptv-org-br	70
+=kpoptvplay
++https://live.kpoptv.top/cdn/index.m3u8	iptv-org-br	70
+=kuriakos
++https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8	iptv-org-por	60
+=kuriakoscine
++https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8	iptv-org-por	60
+=kuriakoskids
++https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8	iptv-org-br	70
+=lamorerockshowwebtv lamorerockshowweb
++https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8	iptv-org-br	70
+=lifeamerica
++https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8	iptv-org-br	70
+=lke
++https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8	iptv-org-br	70
+=loading
++https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8	iptv-org-br	70
+=maanaim
++https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8	iptv-org-br	70
+=maismarica
++https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8	iptv-org-br	70
+=marajoara
++https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8	iptv-org-br	70
+=masterchef
++https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8	iptv-org-br	95
+=megabrejo
++https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8	iptv-org-br	70
+=metropole
++https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8	iptv-org-br	70
+=nickelodeon
++https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8	iptv-org-br	70
+=novaera
++http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8	iptv-org-br	70
+=novotempo
++http://186.219.52.187/novo_tempo/index.m3u8	iptv-org-br	70
+=ntv
++https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8	iptv-org-br	70
+=odia
++https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8	iptv-org-br	70
+=paieterno
++http://186.219.52.187/pai_eterno/index.m3u8	iptv-org-br	70
+=paranaturismo
++http://200.189.113.201/hls/tve.m3u8	iptv-org-br	70
+=passofundo
++https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8	iptv-org-br	70
+=petlovers
++https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8	iptv-org-br	70
+=petropolis
++https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8	iptv-org-br	70
+=play
++http://45.177.114.115/PLAY_TV/index.m3u8	iptv-org-br	70
+=plena
++https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8	iptv-org-br	70
+=plenitude
++https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8	iptv-org-br	70
+=plusmaisum
++https://stream.ichibansys.com:3230/hybrid/play.m3u8	iptv-org-br	70
+=pluspet
++https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8	iptv-org-br	70
+=portocanal
++https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8	iptv-org-por	60
+=primer
++http://200.194.238.229:8383/live/primer/playlist.m3u8	iptv-org-br	70
+=ratimbum
++http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8	iptv-org-br	70
+=rbatv rba
++https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8	iptv-org-br	70
+=record
++http://170.84.165.204/Record_HD/index.m3u8	iptv-org-br	70
+=recordnews
++http://45.177.114.115/RECORD_NEWS/index.m3u8	iptv-org-br	70
+=recordtv record
++http://200.77.176.130:8000/udp/224.0.0.4:49152	iptv-org-br	70
++https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8	iptv-org-br	70
+=rede
++http://170.83.16.50/REDE_TV/index.m3u8	iptv-org-br	70
+=redebrasil brasil
++https://redebrasil.nuvemplay.live/hls/stream.m3u8	iptv-org-br	70
+=redecntriodejaneiro cntriodejaneiro
++http://170.84.165.204/CNT_HD/index.m3u8	iptv-org-br	70
+=redefamilia familia
++http://186.219.52.187/rede_familia/index.m3u8	iptv-org-br	70
+=redegospel gospel
++https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8	iptv-org-br	70
+=redeimpactogospel impactogospel
++https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8	iptv-org-por	60
+=redemais mais
++https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8	iptv-org-br	70
+=redemeionorte meionorte
++https://maystreaming.cloudecast.com/redemeio/index.m3u8	iptv-org-br	70
+=redeminas minas
++https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8	iptv-org-br	70
+=redengt ngt
++https://isaocorp.cloudecast.com/ngt/index.m3u8	iptv-org-br	70
+=redeseculo21 seculo21
++http://186.219.52.187/seculo21/index.m3u8	iptv-org-br	70
+=redesptv sptv redesp
++https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8	iptv-org-br	70
+=redetvparana
++https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8	iptv-org-br	70
+=redevida vida
++http://46.151.196.223:14244	iptv-org-br	70
+=rit
++https://acesso.ecast.site:3648/live/ritlive.m3u8	iptv-org-br	70
+=saoraimundo
++https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8	iptv-org-br	70
+=sbt
++https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8	iptv-org-br	70
++https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8	iptv-org-br	70
+=sbtnews
++https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8	iptv-org-br	70
+=sbtnovamutum
++https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8	iptv-org-br	70
+=senado
++http://170.83.16.50/TV_SENADO/index.m3u8	iptv-org-br	70
+=sesc
++https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8	iptv-org-br	70
+=showfortaleza
++https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8	iptv-org-por	60
+=sic
++https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8	iptv-org-br	70
++https://sic.live.impresa.pt/sic.m3u8	iptv-org-por	60
+=sonychannel
++http://170.83.16.50/SONY_CHANNEL/index.m3u8	iptv-org-br	70
+=sonymovies
++http://45.177.114.115/SONY_MOVIES/index.m3u8	iptv-org-br	70
+=sou
++https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8	iptv-org-br	70
+=sportv2
++http://195.178.110.110/sportv2/index.m3u8	iptv-org-br	70
+=sportv3
++http://195.178.110.110/sportv3/index.m3u8	iptv-org-br	70
+=stz
++https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8	iptv-org-br	70
+=tcm10
++https://live.tcm10.com.br/tcm10hd/stream.m3u8	iptv-org-br	70
+=telecineaction
++http://46.151.196.223:14326	iptv-org-br	70
+=telecinecult
++http://45.185.15.154:9080/stream/64/index.m3u8	iptv-org-br	70
+=telecinefun
++http://45.185.15.154:9080/stream/63/index.m3u8	iptv-org-br	70
+=telecinepremium
++http://45.185.15.154:9080/stream/28/index.m3u8	iptv-org-br	70
+=telecinetouch
++http://45.185.15.154:9080/stream/29/index.m3u8	iptv-org-br	70
+=terceiroanjo
++https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8	iptv-org-br	70
+=terraviva
++http://45.177.114.115/TERRAVIVA/index.m3u8	iptv-org-br	70
+=timesbrasil
++https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8	iptv-org-br	70
+=tooncastbrasil
++https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8	iptv-org-br	70
+=tvcommaceio
++https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8	iptv-org-br	70
+=tve
++https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8	iptv-org-br	70
+=tvideonews
++https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8	iptv-org-br	70
+=tvitape
++https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8	iptv-org-br	70
+=tvlatinasat
++https://www.latinasat.com.br/hls/live/stream/index.m3u8	iptv-org-br	70
+=tvnbn
++https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8	iptv-org-br	70
+=ufop
++https://app.tvufop.com.br/hls/tvufop.m3u8	iptv-org-br	70
+=uma
++https://umatv.nuvemplay.live/hls/stream.m3u8	iptv-org-br	70
+=unisul
++https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=	iptv-org-br	70
+=universal
++https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8	iptv-org-br	70
+=vejaplus
++https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8	iptv-org-br	70
+=vicosa
++http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8	iptv-org-br	70
+=vilareal
++https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8	iptv-org-br	70
+=woohoo
++http://170.83.16.50/WOOHOO/index.m3u8	iptv-org-br	70
+=xsports
++http://186.219.52.187/zoomoo/index.m3u8	iptv-org-br	70
+=zoom
++https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8	iptv-org-br	70
+*TV 3 Curitiba (720p)	https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png	
++https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8	iptv-org-br	70
+*ADB TV (1080p)	https://i.ibb.co/HGfTJwt/ADBTV.jpg	
++https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8	iptv-org-por	60
+*Adrenalina Pura TV Brazil	https://i.imgur.com/Pvid2iH.png	
++https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8	iptv-org-br	95
+*A&E Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png	
++http://79.127.238.228:14551	iptv-org-br	70
+*AgroBrasil TV (720p) [Not 24/7]	https://i.imgur.com/aNkP7Zd.png	
++http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8	iptv-org-br	70
+*Alpha Channel (720p)	https://i.imgur.com/c1QqslA.png	
++https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8	iptv-org-br	70
+*Angel TV Portuguese (720p)	https://i.imgur.com/qKLEGU7.png	
++https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8	iptv-org-br	70
+*ARTV (720p) [Not 24/7]	https://i.imgur.com/y00t9hr.png	
++https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8	iptv-org-por	60
+*TV Assembleia Ceara (720p)	https://i.imgur.com/UPa1tjs.png	
++https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8	iptv-org-br	70
+*TV Assembleia Piaui	https://i.imgur.com/eMguSjM.png	
++https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8	iptv-org-br	70
+*Avatar: A lenda de Aang	https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png	
++https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8	iptv-org-br	95
+*AXN Movies (720p)	https://i.imgur.com/tJQckal.png	
++http://50.7.120.34:8080/AXN_BLACK/index.m3u8	iptv-org-por	60
+*AXN White (United States) Portugal (576p)	https://i.imgur.com/47IKxmt.png	
++http://188.115.15.121:8000/play/a01u	iptv-org-por	60
+*BabyFirst (720p)	https://i.imgur.com/WxLHBwu.png	
++https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8	iptv-org-por	60
+*BET Pluto TV BR	https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png	
++https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8	iptv-org-br	95
+*TV Birigui (640p)	https://i.imgur.com/z7VlNLR.png	
++https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org-br	70
+*Blitstv	https://i.imgur.com/FO4QTRf.jpeg	
++https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8	iptv-org-br	70
+*BM&C News (720p)	https://i.imgur.com/pOUY2Uz.png	
++https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8	iptv-org-br	95
+*Bob Esponja Calca Quadrada (720p)	https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png	
++https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8	iptv-org-br	95
+*TV BRICS Portuguese (1080p)	https://i.imgur.com/vLpm8tN.png	
++https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8	iptv-org-br	70
+*Cabo Frio TV (720p)	https://i.imgur.com/mPi6Wp3.png	
++https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8	iptv-org-br	70
+*TV Camara Salvador (288p) [Not 24/7]	https://i.imgur.com/VEXEzSx.png	
++https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8	iptv-org-br	70
+*Canal do Criador (1080p)	https://i.imgur.com/k29So6X.png	
++https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8	iptv-org-br	70
+*Canal FDR (1080p)	https://i.imgur.com/7SE4CkE.png	
++https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8	iptv-org-br	70
+*Canal Libras (720p)	https://i.imgur.com/LnWWKzP.png	
++https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8	iptv-org-br	70
+*Canal Macau (720p) [Not 24/7]	https://i.imgur.com/oFPUZ97.png	
++https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8	iptv-org-por	60
+*Canal Ricos (480p)	https://i.imgur.com/hs2YVJ3.png	
++https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8	iptv-org-br	70
+*Canal Saude	https://i.imgur.com/ht4tUOc.png	
++https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8	iptv-org-br	70
+*Cartoonito Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png	
++https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8	iptv-org-br	70
+*Cartoon Network Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png	
++https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8	iptv-org-br	70
+*Cartoon Network (United States) West (1080p) [Geo-blocked]	https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png	
++http://212.5.144.156:8080/cartoon/index.m3u8	iptv-org-por	60
+*TV Cidade	https://i.imgur.com/gmSu21X.jpg	
++https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8	iptv-org-por	60
+*Cine Terror BR	https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png	
++https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8	iptv-org-br	95
+*Cinturao Verde	https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png	
++https://play.redecinturaoverde.com.br/playlist.m3u8	iptv-org-br	70
+*CNN Portugal (720p)	https://i.imgur.com/bc6tYVZ.png	
++https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8	iptv-org-por	60
+*Comedy Central Pluto TV BR	https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png	
++https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8	iptv-org-br	95
+*Comedy Central South Park	https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png	
++https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8	iptv-org-br	95
+*CSI: Miami BR	https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png	
++https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8	iptv-org-br	95
+*Cultura Para (720p)	https://i.imgur.com/5jPEI5c.png	
++http://170.84.165.204/CANAL_21_HD/index.m3u8	iptv-org-br	70
+*TV das Artes (360p)	https://i.imgur.com/fSWaiKt.png	
++http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8	iptv-org-br	70
+*TV Destak (360p)	https://i.imgur.com/YoCVrav.png	
++http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8	iptv-org-br	70
+*Detetives Medicos	https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png	
++https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8	iptv-org-br	95
+*TV Diario Macapa (1080p) [Not 24/7]	https://i.imgur.com/yAW2Z5j.jpg	
++https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8	iptv-org-br	70
+*Diff'rent Strokes Arnold	https://i.imgur.com/jkmouY3.png	
++https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8	iptv-org-br	95
+*TV Digital Birigui (640p)	https://i.imgur.com/B5ZTMzY.png	
++http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org-br	70
+*Discovery Kids Latin America Brazil (720p)	https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png	
++https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8	iptv-org-br	70
+*Discovery World Brazil (720p) [Geo-blocked]	https://i.imgur.com/yNFmUkE.png	
++http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8	iptv-org-br	70
+*Disney Channel (Portugal) (1080p)	https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg	
++http://151.80.18.177:86/Disney_Channel_HD/index.m3u8	iptv-org-por	60
+*Disney Channel Latin America (1080p)	https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg	
++http://38.250.174.39:8199/play/a03h/index.m3u8	iptv-org-por	60
+*Disney Channel Latin America Mexico (720p)	https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg	
++http://45.166.93.156:9999/play/a0f3/index.m3u8	iptv-org-por	60
+*DreamWorks Channel Latin America Brazil (720p)	https://i.imgur.com/mZnH8ep.png	
++https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8	iptv-org-br	70
+*EbS (1080p)	https://i.imgur.com/DIIRPNN.png	
++https://streams.prd.commavservices.eu/live/ebs/index.m3u8	iptv-org-por	60
+*EbS+ (1080p)	https://i.imgur.com/7V012zQ.png	
++https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8	iptv-org-por	60
+*EcoTV (1080i)	https://i.imgur.com/1V6VENw.png	
++https://streaming.ecotv.co.mz/hls/index.m3u8	iptv-org-por	60
+*TV Empire (720p)	https://i.imgur.com/tT1NVfV.png	
++https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8	iptv-org-br	70
+*TV Encontro das Aguas		
++https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8	iptv-org-br	70
+*Eurochannel	https://i.imgur.com/yXAtmI6.png	
++http://45.186.240.164:9000/stream/54/index.m3u8	iptv-org-por	60
+*Euronews Portuguese (720p)	https://i.imgur.com/8t9mdg9.png	
++https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8	iptv-org-por	85
+*Eurosport 1 Portugal	https://i.imgur.com/olQJgm7.png	
++http://185.228.163.146:8000/play/a03z/index.m3u8	iptv-org-por	60
+*Eurosport 2 Portugal	https://i.imgur.com/f56dHgR.png	
++http://185.228.163.146:8000/play/a048/index.m3u8	iptv-org-por	60
+*FailArmy Brazil	https://i.imgur.com/VIpQJxL.png	
++https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8	iptv-org-br	95
+*Famatv (1080p) [Not 24/7]	https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg	
++https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8	iptv-org-por	60
+*FIFA+ Portuguese (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png	
++https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8	iptv-org-br	70
+*Filmes Suspense	https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png	
++https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8	iptv-org-br	95
+*Food Network EMEA (1080p)	https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png	
++http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8	iptv-org-por	60
+*Food Network Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png	
++https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8	iptv-org-br	70
+*Fora Tedio TV (720p)	https://i.imgur.com/R9ul4T1.png	
++https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8	iptv-org-br	70
+*Geekdot (720p)	https://i.imgur.com/jML1u4O.png	
++https://stream.ichibantv.com:3764/hybrid/play.m3u8	iptv-org-br	70
+*Ghost TV (712p) [Not 24/7]	https://i.imgur.com/ZVO8GVI.png	
++https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8	iptv-org-br	70
+*TV Gideoes (1080p) [Not 24/7]	https://i.imgur.com/dDomKND.png	
++https://streaming01.zas.media/gideoes/programacao/playlist.m3u8	iptv-org-br	70
+*TV GRANDE NATAL HDTV BRASIL (1080p)	https://i.imgur.com/MTuErdw.png	
++http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8	iptv-org-br	70
+*History 2 Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png	
++http://45.177.114.114/HISTORY_2/index.m3u8	iptv-org-br	70
+*iCarly	https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png	
++https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8	iptv-org-br	95
+*TV Interlagos (360p)	https://i.imgur.com/iuQVDpq.jpg	
++https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8	iptv-org-br	70
+*Investigation Discovery Europe (1080p)	https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png	
++http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8	iptv-org-por	60
+*JimJam Europe (720p) [Geo-blocked]	https://i.imgur.com/ODhkYyx.png	
++http://212.5.144.156:8080/jimjam/index.m3u8	iptv-org-por	60
+*Jornada nas Estrelas: A Nova Geracao	https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png	
++https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8	iptv-org-br	95
+*Jornada nas Estrelas: Deep Space Nine	https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoPNG_1766066526851.png	
++https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8	iptv-org-br	95
+*Jornada nas Estrelas: Voyager	https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png	
++https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8	iptv-org-br	95
+*Kenan & Kel BR	https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png	
++https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8	iptv-org-br	95
+*KK TV (1080p)	https://i.imgur.com/jWOB0oU.png	
++https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8	iptv-org-por	60
+*Kuriakos Music (1080p)	https://i.imgur.com/Zl40NYi.jpg	
++http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8	iptv-org-por	60
+*Lifetime Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png	
++http://170.83.16.50/LIFETIME/index.m3u8	iptv-org-br	70
+*MacGyver	https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png	
++https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8	iptv-org-br	95
+*TV Mackenzie (480p)	https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png	
++https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8	iptv-org-br	70
+*TV Mana 1 (1080p)	https://i.imgur.com/6jNqpTP.png	
++https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8	iptv-org-por	60
+*TV Mana 2 (1080p)	https://i.imgur.com/VYNjVov.png	
++https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8	iptv-org-por	60
+*TV Mana Brasil (1080p)	https://i.imgur.com/AFb712e.png	
++https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8	iptv-org-br	70
+*Mana Igreja Online (1080p) [Not 24/7]	https://i.imgur.com/0IUvfcJ.png	
++https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8	iptv-org-por	60
+*TV Mana Mocambique (1080p)	https://i.imgur.com/R5YrV5s.png	
++https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8	iptv-org-por	60
+*MBC Brasil TV	https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png	
++https://play.mbcbrasil.tv.br/playlist.m3u8	iptv-org-br	70
+*MCM Pop	https://i.imgur.com/j31lBL7.png	
++http://176.65.153.78:8201/play/a070/index.m3u8	iptv-org-br	70
+*MCM Top (France) (1080p)	https://i.imgur.com/EVtWQLd.png	
++http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8	iptv-org-br	70
+*MKK Web TV (720p) [Not 24/7]	https://i.imgur.com/A8Yhtid.png	
++https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8	iptv-org-br	70
+*MNTV	https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png	
++https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8	iptv-org-por	60
+*MTV Are you the One?	https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png	
++https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8	iptv-org-br	95
+*MTV Biggest Pop BR (1080p)	https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png	
++https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8	iptv-org-br	95
+*MTV Catfish BR (720p)	https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png	
++https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8	iptv-org-br	95
+*MTV Classic BR (720p)	https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png	
++https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8	iptv-org-br	95
+*MTV Com o Ex	https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png	
++https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8	iptv-org-br	95
+*MTV Dating	https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png	
++https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8	iptv-org-br	95
+*MTV Drag	https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png	
++https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8	iptv-org-br	95
+*MTV Jovens e Maes (720p)	https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png	
++https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8	iptv-org-br	95
+*MTV Pluto TV BR	https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png	
++https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8	iptv-org-br	95
+*MTV Reality (720p)	https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png	
++https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8	iptv-org-br	95
+*MTV Rocks	https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png	
++https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8	iptv-org-br	95
+*MTV Shore	https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png	
++https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8	iptv-org-br	95
+*Muzangala TV (1080p)	https://i.imgur.com/fBeaJoS.png	
++https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8	iptv-org-por	60
+*MyTime Movie Network (Brazil) (720p)	https://i.imgur.com/aiGQtzI.png	
++https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8	iptv-org-br	70
+*Naruto Brazil	https://i.imgur.com/M8X3Kvc.png	
++https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8	iptv-org-br	95
+*TV Natal (1080p)	https://i.imgur.com/wqQmQml.png	
++http://185.228.163.146:8000/play/a01y/index.m3u8	iptv-org-br	70
+*NatureTime BR (720p)	https://i.imgur.com/72JmyjM.png	
++https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8	iptv-org-br	95
+*NCIS	https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png	
++https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8	iptv-org-br	95
+*Nickelodeon Classico (720p)	https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png	
++https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8	iptv-org-br	95
+*Nickelodeon Teen (720p)	https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png	
++https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8	iptv-org-br	95
+*Nickelodeon Toons (720p)	https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png	
++https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8	iptv-org-br	95
+*Nick Jr. Club (United States) BR (720p)	https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png	
++https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8	iptv-org-br	95
+*NickOnline HD (720p)	https://x1colegal.com/logo.png	
++https://x1co.com.br/hls/stream.m3u8	iptv-org-br	70
+*NickOnline Bob Esponja (720p) [Not 24/7]	https://x1colegal.com/nickonlinebobesponja.png	
++https://bob.x1co.com.br/hls/stream.m3u8	iptv-org-br	70
+*NPC Radio e TV (720p)	https://i.imgur.com/mw1lYWE.png	
++https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8	iptv-org-por	60
+*Numbers	https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png	
++https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8	iptv-org-br	95
+*O Encantador de Caes	https://i.imgur.com/sQn6vvh.png	
++https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8	iptv-org-br	95
+*Oggy e as Baratas Tontas	https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png	
++https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8	iptv-org-br	95
+*One Piece BR	https://i.imgur.com/XsvbAWR.png	
++https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8	iptv-org-br	95
+*ON FM (720p)	https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png	
++https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8	iptv-org-por	60
+*O Reino Infantil	https://i.imgur.com/qoVxc13.png	
++https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8	iptv-org-br	95
+*TV Padre Cicero (720p)	https://i.imgur.com/Y7b29VG.png	
++https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8	iptv-org-br	70
+*Pluto TV Aliens	https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png	
++https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8	iptv-org-br	95
+*Pluto TV Animais	https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png	
++https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8	iptv-org-br	95
+*Pluto TV Anime Acao	https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png	
++https://jmp2.uk/plu-604b79c558393100078faeef.m3u8	iptv-org-br	95
+*Pluto TV Anime BR	https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png	
++https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8	iptv-org-br	95
+*Pluto TV Bang Bang	https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png	
++https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8	iptv-org-br	95
+*Pluto TV Canal UOL (720p)	https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png	
++https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8	iptv-org-br	95
+*Pluto TV Cine Classicos	https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png	
++https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8	iptv-org-br	95
+*Pluto TV Cine Comedia (United States) BR	https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png	
++https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8	iptv-org-br	95
+*Pluto TV Cine Comedia Romantica	https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png	
++https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8	iptv-org-br	95
+*Pluto TV Cine Crime	https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png	
++https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8	iptv-org-br	95
+*Pluto TV Cine Drama	https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png	
++https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8	iptv-org-br	95
+*Pluto TV Cine Familia	https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png	
++https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8	iptv-org-br	95
+*Pluto TV Cine Inspiracao	https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png	
++https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8	iptv-org-br	95
+*Pluto TV Cine Romance	https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png	
++https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8	iptv-org-br	95
+*Pluto TV Cine Sucessos	https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG.png	
++https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8	iptv-org-br	95
+*Pluto TV Cozinha	https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png	
++https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8	iptv-org-br	95
+*Pluto TV Desenhos Classicos	https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png	
++https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8	iptv-org-br	95
+*Pluto TV Esportes	https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg	
++https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8	iptv-org-br	95
+*Pluto TV Ficcao Cientifica	https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png	
++https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8	iptv-org-br	95
+*Pluto TV Filmes Acao	https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png	
++https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8	iptv-org-br	95
+*Pluto TV Filmes Aventura	https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png	
++https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8	iptv-org-br	95
+*Pluto TV Filmes de Luta	https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png	
++https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8	iptv-org-br	95
+*Pluto TV Filmes Nacionais	https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png	
++https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8	iptv-org-br	95
+*Pluto TV Historia (United States)	https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png	
++https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8	iptv-org-br	95
+*Pluto TV Investigacao	https://i.imgur.com/JlQq0YJ.png	
++https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8	iptv-org-br	95
+*Pluto TV Junior	https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png	
++https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8	iptv-org-br	95
+*Pluto TV KFOOD	https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png	
++https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8	iptv-org-br	95
+*Pluto TV Kids	https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png	
++https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8	iptv-org-br	95
+*Pluto TV Kids Club	https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png	
++https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8	iptv-org-br	95
+*Pluto TV Misterios	https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png	
++https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8	iptv-org-br	95
+*Pluto TV Natureza	https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png	
++https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8	iptv-org-br	95
+*Pluto TV Negocio Fechado	https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png	
++https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8	iptv-org-br	95
+*Pluto TV Netmovies	https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png	
++https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8	iptv-org-br	95
+*Pluto TV Novelas BR	https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png	
++https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8	iptv-org-br	95
+*Pluto TV Paisagens por Stingray (720p)	https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png	
++https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8	iptv-org-br	95
+*Pluto TV Policial	https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png	
++https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8	iptv-org-br	95
+*Pluto TV Record News (720p)	https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png	
++https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8	iptv-org-br	95
+*Pluto TV Retro	https://i.imgur.com/wztO3GM.png	
++https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8	iptv-org-br	95
+*Pluto TV Series Acao	https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png	
++https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8	iptv-org-br	95
+*Pluto TV Series Comedia	https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png	
++https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8	iptv-org-br	95
+*Pluto TV Series Criminais	https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png	
++https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8	iptv-org-br	95
+*Pluto TV Series Drama	https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png	
++https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8	iptv-org-br	95
+*Pluto TV Series Novelescas	https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png	
++https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8	iptv-org-br	95
+*Pluto TV Series Sci-Fi	https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png	
++https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8	iptv-org-br	95
+*Pluto TV Shows por Stingray (720p)	https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png	
++https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8	iptv-org-br	95
+*Pluto TV Terror Trash	https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png	
++https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8	iptv-org-br	95
+*Pluto TV Turbo	https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png	
++https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8	iptv-org-br	95
+*Pluto TV Viagens	https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png	
++https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8	iptv-org-br	95
+*Pluto TV Vida Real	https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png	
++https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8	iptv-org-br	95
+*TV Profissao	https://i.imgur.com/c33suOT.png	
++https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8	iptv-org-br	70
+*Pronto-socorro: Historias De Emergencia	https://i.imgur.com/0PkyJ3U.png	
++https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8	iptv-org-br	95
+*Radio Sines (720p) [Geo-blocked]	https://i.imgur.com/Oe6F1nL.png	
++https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8	iptv-org-por	60
+*RCTV Brasil	https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png	
++https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8	iptv-org-br	70
+*Red Bull TV BR (1080p)	https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png	
++https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8	iptv-org-br	95
+*Rede RC (720p) [Not 24/7]	https://i.imgur.com/y9dqo3f.png	
++http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8	iptv-org-br	70
+*Reino Infantil (1080p)	https://i.imgur.com/oAygpDw.png	
++https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8	iptv-org-por	60
+*RFPtv (360p)	https://i.imgur.com/I60nQuR.png	
++https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8	iptv-org-por	60
+*RTP 1 (720p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png	
++https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8	iptv-org-por	60
+*RTP 2 (720p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png	
++https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8	iptv-org-por	60
+*RTP Acores (720p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png	
++https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8	iptv-org-por	60
++https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8	iptv-org-por	60
+*RTP Africa (504p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png	
++https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8	iptv-org-por	60
+*RTP Madeira SD (504p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png	
++https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8	iptv-org-por	60
+*RTP Memoria (504p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png	
++https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8	iptv-org-por	60
+*RTP Mundo (576p)	https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png	
++https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8	iptv-org-por	60
+*RTP Noticias (720p) [Not 24/7]	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png	
++https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8	iptv-org-por	60
++https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8	iptv-org-por	60
+*Santa Cecilia TV (1080p)	https://i.imgur.com/KxYsq1d.png	
++https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8	iptv-org-br	70
+*SBN TV Global (720p)	https://i.imgur.com/NJu6oYB.png	
++https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8	iptv-org-por	60
+*SBT Cuiaba (818p)	https://i.imgur.com/EZJWQ3i.png	
++https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8	iptv-org-br	70
+*SBT Kids (1080p) [Geo-blocked]	https://upload.wikimedia.org/wikipedia/pt/1/19/SBTKids2026.png	
++https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8	iptv-org-br	70
+*SBT Rondonopolis (720p)	https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png	
++https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8	iptv-org-br	70
+*TV Series (480p)	https://i.imgur.com/Ff5mj0o.png	
++https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8	iptv-org-br	70
+*Sertao TV (720p)	https://i.imgur.com/b5xOCsC.png	
++http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8	iptv-org-br	70
+*Show do Milhao (1080p) [Geo-blocked]	https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp	
++https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8	iptv-org-br	70
+*SIC Mulher	https://upload.wikimedia.org/wikipedia/en/c/c4/Sicmulher.png	
++http://zntx.dyndns.org:8085/hls/sicm.m3u8	iptv-org-por	60
+*SIC Noticias (1080p) [Geo-blocked]	https://i.imgur.com/Gi6Q26M.png	
++https://sicnot.live.impresa.pt/sicnot.m3u8	iptv-org-por	60
+*SIC Radical	https://i.imgur.com/6g0obyk.png	
++http://znty.dyndns.org:5010/hls/sicr.m3u8	iptv-org-por	60
+*Smithsonian Channel Pluto TV	https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png	
++https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8	iptv-org-br	95
+*South Park: Colecao Cartman	https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png	
++https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8	iptv-org-br	95
+*South Park: Colecao Kenny	https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png	
++https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8	iptv-org-br	95
+*South Park: Colecao Kyle	https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png	
++https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8	iptv-org-br	95
+*South Park: Colecao Stan	https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png	
++https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8	iptv-org-br	95
+*Sport TV+	https://i.imgur.com/R5FZEW6.png	
++http://znty.dyndns.org:5010/hls/sportv+.m3u8	iptv-org-por	60
+*Sport TV1	https://i.imgur.com/YWic36u.png	
++http://znty.dyndns.org:5010/hls/stv1.m3u8	iptv-org-por	60
+*Sport TV2	https://i.imgur.com/0jSR6yG.png	
++http://znty.dyndns.org:5010/hls/stv2.m3u8	iptv-org-por	60
+*Sport TV5	https://i.imgur.com/4w4vuad.png	
++http://znty.dyndns.org:5010/hls/stv5.m3u8	iptv-org-por	60
+*Sport TV6	https://i.imgur.com/qmlQkyI.png	
++http://zntx.dyndns.org:8085/hls/stv6.m3u8	iptv-org-por	60
+*Sport TV7	https://i.imgur.com/2HmCAm5.png	
++http://zntx.dyndns.org:8085/hls/stv7.m3u8	iptv-org-por	60
+*Star Channel (Portugal)	https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png	
++http://znty.dyndns.org:5010/hls/fox.m3u8	iptv-org-por	60
+*Star Comedy	https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Star_Comedy_2024.svg/960px-Star_Comedy_2024.svg.png	
++http://znty.dyndns.org:5010/hls/foxcomedy.m3u8	iptv-org-por	60
+*Star Crime (Portugal)	https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png	
++http://znty.dyndns.org:5010/hls/foxcrime.m3u8	iptv-org-por	60
+*Star Life (Portugal)	https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png	
++http://znty.dyndns.org:5010/hls/foxlife.m3u8	iptv-org-por	60
+*Star Movies	https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png	
++http://znty.dyndns.org:5010/hls/foxm.m3u8	iptv-org-por	60
+*Star Trek	https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png	
++https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8	iptv-org-br	95
+*Studio Universal Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png	
++http://187.102.210.46/universo/index.m3u8	iptv-org-br	70
+*Tastemade Brasil (720p)	https://i.imgur.com/FPy4zF4.png	
++https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8	iptv-org-br	95
+*TBS West (720p) [Geo-blocked]	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png	
++https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8	iptv-org-por	60
+*TELE 6 (1080p)	https://i.imgur.com/p7tt72X.png	
++https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8	iptv-org-br	70
+*Televisao Academica (576i)	https://i.imgur.com/YmxGoPW.png	
++https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8	iptv-org-por	60
+*The Pet Collective Brazil (720p)	https://i.imgur.com/yH7n2dF.png	
++https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8	iptv-org-br	95
+*TikTok Radio Brasil (1080p)	https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg	
++https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529	iptv-org-br	70
+*TLC Latin America Brazil (720p)	https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png	
++http://79.127.238.228:14433	iptv-org-br	70
+*TNT Latin America Brazil (720p) [Geo-blocked]	https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png	
++http://15.204.246.24:8080/TNTHD/index.m3u8	iptv-org-br	70
+*TNT (United States) West (720p) [Geo-blocked]	https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png	
++https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8	iptv-org-por	60
+*Tokusato	https://i.imgur.com/tWpjXtl.png	
++https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8	iptv-org-br	95
+*Tooncast Brazil (720p)	https://i.imgur.com/3yXRbQy.png	
++http://170.83.16.50/TOONCAST/index.m3u8	iptv-org-br	70
+*Trace Brazuca HD (1080p)	https://i.imgur.com/DFBocPu.png	
++https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8	iptv-org-br	70
++https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8	iptv-org-por	60
+*Trace Toca (1080p)	https://i.imgur.com/6SpWnBR.png	
++https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8	iptv-org-por	60
+*Trace Urban (1080p)	https://i.imgur.com/DLIbUMx.png	
++https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8	iptv-org-por	60
++https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8	iptv-org-por	60
+*Turma da Monica (720p)	https://i.imgur.com/nrvPPrW.png	
++https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8	iptv-org-br	95
+*TVE Bahia (1080p)	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png	
++http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8	iptv-org-br	70
+*TVI (720p)	https://i.imgur.com/H9AZgJq.png	
++https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8	iptv-org-por	60
+*TVI Ficcao (720p)	https://cdn.iol.pt/img/logostvi/branco/tvificcao.png	
++https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8	iptv-org-por	60
+*TVI Reality (720p) [Not 24/7]	https://i.imgur.com/C9rxqA5.png	
++https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8	iptv-org-por	60
+*TVM (Mozambique) (480p)	https://i.imgur.com/Vqv7R3Y.png	
++http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8	iptv-org-por	60
+*TVMatic Comedy (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/comedy.m3u8	iptv-org-br	70
+*TVMatic Crafts (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/crafts.m3u8	iptv-org-br	70
+*TVMatic Facebook (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/facebook.m3u8	iptv-org-br	70
+*TVMatic Fight (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/fight.m3u8	iptv-org-br	70
+*TVMatic Funny (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/funny.m3u8	iptv-org-br	70
+*TVMatic TikTok (720p)	https://i.imgur.com/l5PBcKN.png	
++http://cdn.tvmatic.net/tiktok.m3u8	iptv-org-br	70
+*TVM Internacional (1080p) [Not 24/7]	https://i.imgur.com/fRV6p50.png	
++https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8	iptv-org-por	60
+*UniTV Porto Alegre (480p)	https://i.imgur.com/GmA5uuk.png	
++http://unitvaovivo.ufrgs.br:8080/live.ogg	iptv-org-br	70
+*TV Vitoria (720p)	https://i.imgur.com/HlWzzfj.png	
++https://stmv1.srvif.com/tvvitoriamz/tvvitoriamz/playlist.m3u8	iptv-org-por	60
+*V+ TVI (720p)	https://i.imgur.com/HHHCHCT.png	
++https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8	iptv-org-por	60
+*VRT Channel (720p)	https://i.imgur.com/crszh3d.png	
++https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8	iptv-org-br	70
+*Way TV (1080p)	https://i.ibb.co/gdpvKpS/cropped-Asset-1.png	
++https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8	iptv-org-por	60
+*wedotv Amor (1080p)	https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png	
++https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8	iptv-org-por	60
+*TV Zimbo (1080p)	https://i.imgur.com/SFD8CBh.png	
++https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8	iptv-org-por	60
