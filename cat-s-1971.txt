@@ -1,0 +1,5 @@
+s	A Fabrica		A	1	1971
+s	Columbo	https://image.tmdb.org/t/p/w185/2JCD8vab3fircOU8cM2HJCxfv4I.jpg	C	4	1971
+s	Lupin III	https://image.tmdb.org/t/p/w185/2skqgT3iv8J5jnRyaghRxs7m6Td.jpg	L	2	1971
+s	Lupin the 3rd Part 6	https://image.tmdb.org/t/p/w185/2skqgT3iv8J5jnRyaghRxs7m6Td.jpg	L	2	1971
+s	Spectreman		S	5	1971

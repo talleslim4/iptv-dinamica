@@ -1,0 +1,884 @@
+s	1883	https://image.tmdb.org/t/p/w185/waLbm384SQDwLTCn6ttPqQS5kfV.jpg	%23	0	2021
+s	1971: O Ano em Que a Música Mudou o Mundo	https://image.tmdb.org/t/p/w185/9pjoXyPmhbLWeFVuCv4h9IfFEHj.jpg	%23	0	2021
+s	3Hz	https://image.tmdb.org/t/p/w185/b9R1paAYG8HpzPs6JS7hxmKgO8t.jpg	%23	0	2021
+s	50M	https://image.tmdb.org/t/p/w185/3m0aiNtGZo6URftj88zGIrsv0V2.jpg	%23	0	2021
+s	50M²	https://image.tmdb.org/t/p/w185/3m0aiNtGZo6URftj88zGIrsv0V2.jpg	%23	0	2021
+s	5x Comédia	https://image.tmdb.org/t/p/w185/wRql9XSg9EJRHJ88yVltCzBiB0q.jpg	%23	0	2021
+s	86 EIGHTY-SIX	https://image.tmdb.org/t/p/w185/aEG1ZtdyjDFDtlGqovvAHsAfsR6.jpg	%23	0	2021
+s	90 Dias na Cozinha	https://image.tmdb.org/t/p/w185/nS1c6i3nKRelFVZPkEPoLjGR6uj.jpg	%23	0	2021
+s	90 Dias Para Casar: Seguindo Jorge e Anfisa	https://image.tmdb.org/t/p/w185/olJe0xuXMLbabgmJhgHi2A5VFbv.jpg	%23	0	2021
+s	90 Dias: De Volta Pra Pista	https://image.tmdb.org/t/p/w185/cqJ8WdI7h2fQvChYovt6kTyJOar.jpg	%23	0	2021
+s	A Batalha dos Piores Cozinheiros: Em Pratos Limpos	https://image.tmdb.org/t/p/w185/r3G72Ypl30KFKHLirFXqWHSTItO.jpg	A	0	2021
+s	A Beleza Secreta dos Animais	https://image.tmdb.org/t/p/w185/2L7YNEVhuiWWl52Smpa6RPbG9d3.jpg	A	0	2021
+s	A Bruxa J da Porta ao Lado	https://image.tmdb.org/t/p/w185/gAUDm8HB78XnNMeX16t0dzy2egO.jpg	A	0	2021
+s	A Bárbara e o Troll	https://image.tmdb.org/t/p/w185/8xLx1r4Xvo7M1mSMdz14lR5P3Pe.jpg	A	0	2021
+s	A Bíblia	https://image.tmdb.org/t/p/w185/gJbc4XJOHclHJCKuOxPGh9p2yiA.jpg	A	0	2021
+s	A Caminho do Ceu	https://image.tmdb.org/t/p/w185/fhfXsPou90rCy1Nw4oyP28jyPVl.jpg	A	0	2021
+s	A Casa Harper	https://image.tmdb.org/t/p/w185/1rkg1Ds1oF9CKpBqmcLzB0G6nbh.jpg	A	0	2021
+s	A Casa Mágica da Gabby	https://image.tmdb.org/t/p/w185/6KV0mbZrn197zdQiH7rE65cHvNF.jpg	A	0	2021
+s	A Caçadora de Pedófilos	https://image.tmdb.org/t/p/w185/oxNFxLIJ505a26nKO9FKkoasfq8.jpg	A	0	2021
+s	A Corrida das Vacinas	https://image.tmdb.org/t/p/w185/vkyqmRHlWL9HlnVbeWh1JxkJVKP.jpg	A	0	2021
+s	A Costa do Mosquito	https://image.tmdb.org/t/p/w185/iU68GlKpRbSXBeLLeRRZsxJNlHU.jpg	A	0	2021
+s	A Cozinheira de Castamar	https://image.tmdb.org/t/p/w185/xLlgOfTcXfIMJBSMT2TD1bNGYCa.jpg	A	1	2021
+s	A Delicada Arte de Helen Dealtry	https://image.tmdb.org/t/p/w185/cNONcWv9Sl0NPwHdHL4q2Kmxe6z.jpg	A	1	2021
+s	A Desalmada	https://image.tmdb.org/t/p/w185/7dPclxuZH0imw9G8uBhPuDUC6ix.jpg	A	1	2021
+s	A Escola do Alem	https://image.tmdb.org/t/p/w185/mkUTR0Z59PdsDUGbjaPW48qdexB.jpg	A	1	2021
+s	A Garota de Oslo	https://image.tmdb.org/t/p/w185/waq8q1Kl6VtqZhmzmqRr6THmc0I.jpg	A	1	2021
+s	A Guardiã da Floresta	https://image.tmdb.org/t/p/w185/ne075glt4U6SLyivtr2au0B7FTn.jpg	A	2	2021
+s	A Guerra dos Samurais	https://image.tmdb.org/t/p/w185/h1kkluX8eQdJlx9VKxhU4oMkJRO.jpg	A	2	2021
+s	A Mais Pura Verdade	https://image.tmdb.org/t/p/w185/r54v12tgVRMpuRQwA8xrSOSLPVM.jpg	A	2	2021
+s	A Misteriosa Sociedade Benedict	https://image.tmdb.org/t/p/w185/xg5gLntvJpZ6EOyZPdTiVBWf7Xn.jpg	A	3	2021
+s	A Neta Escolhida	https://image.tmdb.org/t/p/w185/eyuyVUMu6koCruwBZtjo5lTCn7x.jpg	A	3	2021
+s	A Primeira Arte	https://image.tmdb.org/t/p/w185/uz4XCuKxN2o47NWoqy6Jn5JUoB7.jpg	A	3	2021
+s	A Princesa Guerreira	https://image.tmdb.org/t/p/w185/6xVr1Cz9trnwCbmBnFYCp89Men4.jpg	A	3	2021
+s	A Queda Argentina	https://image.tmdb.org/t/p/w185/kILCM0KarbX9F58kCYfsiADxmp5.jpg	A	3	2021
+s	A Retaliação	https://image.tmdb.org/t/p/w185/xulk2OLZhkz5e3qftnTWopuwxnq.jpg	A	4	2021
+s	A Roda do Tempo	https://image.tmdb.org/t/p/w185/dCEIpgPohZK7f3FsXLPhG0aprGr.jpg	A	4	2021
+s	A Saída	https://image.tmdb.org/t/p/w185/2gp2Snz7xWxeDIGOUaj5IMWBmnG.jpg	A	4	2021
+s	A Sorte de Loli	https://image.tmdb.org/t/p/w185/amVsbvkJ1NtfNzvKfYXxYBcGd02.jpg	A	4	2021
+s	A Sétima Arte	https://image.tmdb.org/t/p/w185/syIud9KHZGtNjxD0ALTAa8WCUMs.jpg	A	4	2021
+s	A Tia é Top	https://image.tmdb.org/t/p/w185/t7PD3cgqidXGVo0TQ3aQVk7QDLI.jpg	A	4	2021
+s	A Troca	https://image.tmdb.org/t/p/w185/vsj2CvQT9mNm3JYXY7RisXix0Ho.jpg	A	4	2021
+s	A Vida de Dug	https://image.tmdb.org/t/p/w185/h2RXddBTovp6nimkDIVkyKKzjZe.jpg	A	4	2021
+s	A Vida Depois do Tombo	https://image.tmdb.org/t/p/w185/ikueiTUUkKbvcI3bGXOk937XdQV.jpg	A	4	2021
+s	A Vida em Cores com David Attenborough	https://image.tmdb.org/t/p/w185/egZRYjJRFhcDzubtnZldtYBzz7i.jpg	A	4	2021
+s	A Vida Selvagem do Dr. Ole	https://image.tmdb.org/t/p/w185/l5g8WZAQVVmZ10zaqkkXCuCtnMU.jpg	A	4	2021
+s	A Vida Sexual das Universitárias	https://image.tmdb.org/t/p/w185/y4rU6oU2rz3aIXL4BneBBhGEZ3F.jpg	A	4	2021
+s	A Vingança das Juanas	https://image.tmdb.org/t/p/w185/otLKukz2xVG2yo6kbTWuuREAmQz.jpg	A	4	2021
+s	A Volta ao Mundo em 80 Dias	https://image.tmdb.org/t/p/w185/naZrH2DhxgN7zeswmPybktGZ8nb.jpg	A	4	2021
+s	A Árvore Familiar dos Croods	https://image.tmdb.org/t/p/w185/p4SvelxObLTU1zUlypshfXQfTqV.jpg	A	5	2021
+s	Abandono de Evento	https://image.tmdb.org/t/p/w185/6U915q81w2kE2AIGTqPDKGn78aD.jpg	A	5	2021
+s	Abbott Elementary	https://image.tmdb.org/t/p/w185/nBe1e3JJEZ6veGrVXNF0fRoLu56.jpg	A	5	2021
+s	Academia de Giuseppe	https://image.tmdb.org/t/p/w185/rKdSA5YHKfFgNmEX7fgaObzprLZ.jpg	A	5	2021
+s	Acapulco	https://image.tmdb.org/t/p/w185/qzC05psItR2Ubm3q9GsrzECwYxq.jpg	A	5	2021
+s	Acesso Total Corinthians	https://image.tmdb.org/t/p/w185/iACF2nyuQVtB3B6DzgBQNgzvMr4.jpg	A	5	2021
+s	Acesso Total- Botafogo	https://image.tmdb.org/t/p/w185/p9R120FjqxqSX65gLUTA6mLKuQK.jpg	A	5	2021
+s	Adotada #TBT	https://image.tmdb.org/t/p/w185/8C7Q3mxlFaQE6dniPbBNz977tXU.jpg	A	5	2021
+s	Agora Terminamos	https://image.tmdb.org/t/p/w185/bVxBSo3wA9GTZayIVACDWAvk8Lc.jpg	A	6	2021
+s	Alba	https://image.tmdb.org/t/p/w185/y3DKeKOhv7a2N7BzfxHPApTvzmr.jpg	A	6	2021
+s	Aliens entre Nós		A	6	2021
+s	All the Queen's Men	https://image.tmdb.org/t/p/w185/uo7unmhOjl60cOQQ1YA82QmXKxN.jpg	A	6	2021
+s	Allen contra Farrow	https://image.tmdb.org/t/p/w185/jXC3tk2apwPxDpFHQaQH5ATDhlP.jpg	A	6	2021
+s	Allen v. Farrow	https://image.tmdb.org/t/p/w185/jXC3tk2apwPxDpFHQaQH5ATDhlP.jpg	A	6	2021
+s	AlRawabi School for Girls	https://image.tmdb.org/t/p/w185/xukMnWHsuKGLpRDclvL3usnZa39.jpg	A	6	2021
+s	Além do Mal	https://image.tmdb.org/t/p/w185/oIus6GKFPOWIu4QKHAwy7oXyvDk.jpg	A	7	2021
+s	AMAIM Warrior at the Borderline	https://image.tmdb.org/t/p/w185/k4tntuoJAKFzev51yGTtoECqYAI.jpg	A	5	2021
+s	Amarração no Amor	https://image.tmdb.org/t/p/w185/8o03ksIQCwYIaci4SMX6XpvHAJx.jpg	A	7	2021
+s	Amazing Grace	https://image.tmdb.org/t/p/w185/oBvdu6mTvvVZaLZCvNzvHb9iW6W.jpg	A	7	2021
+s	Ambient Swim	https://image.tmdb.org/t/p/w185/ntjBbfFLDks8u9r6uQCmY0ykx4S.jpg	A	7	2021
+s	American Horror Stories	https://image.tmdb.org/t/p/w185/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg	A	7	2021
+s	Amigas para Sempre	https://image.tmdb.org/t/p/w185/iaY442y6PTJfPwNAgSliiPW8OXo.jpg	A	7	2021
+s	Amor Fati	https://image.tmdb.org/t/p/w185/6BOthJYC9zTIinITxljB0RtkG0q.jpg	A	7	2021
+s	Amor Inesquecivel	https://image.tmdb.org/t/p/w185/AfpVPdrdEKci7xOCAmH0uuBBt9w.jpg	A	7	2021
+s	Amor na Ilha	https://image.tmdb.org/t/p/w185/6JCAXWGyHhBesEdaO6emCejA0Ib.jpg	A	8	2021
+s	Amor na Ilha - Ada Masali	https://image.tmdb.org/t/p/w185/6JCAXWGyHhBesEdaO6emCejA0Ib.jpg	A	8	2021
+s	América Inexplorada	https://image.tmdb.org/t/p/w185/pVIzlTaHFblnwWniNAOiatrCbo1.jpg	A	8	2021
+s	Ana Bolena: A Rainha	https://image.tmdb.org/t/p/w185/gkoPzDTE2psYWcMcnDxNkapYP09.jpg	A	8	2021
+s	And Just Like That... Um Novo Capítulo de Sex and the City	https://image.tmdb.org/t/p/w185/9NAE9criUI8jkniXDIjczqjnzvb.jpg	A	8	2021
+s	Angela Black	https://image.tmdb.org/t/p/w185/dJy3tQLVZWo7sfDj90HKKLfgy16.jpg	A	8	2021
+s	Anjo Loiro com Sangue no Cabelo		A	9	2021
+s	Apesar de Tudo, Amor	https://image.tmdb.org/t/p/w185/voEk1bRV5WaFMGDaTZl3x6T5hkJ.jpg	A	9	2021
+s	Aquaman King of Atlantis	https://image.tmdb.org/t/p/w185/7IaKfcoz91R7t0gscRHuzyuWPVm.jpg	A	9	2021
+s	Aquaman: Rei de Atlântida	https://image.tmdb.org/t/p/w185/7IaKfcoz91R7t0gscRHuzyuWPVm.jpg	A	9	2021
+s	Arcane	https://image.tmdb.org/t/p/w185/m3Tzf6k537PnhOEwaSRNCSxedLS.jpg	A	9	2021
+s	Arranjo de Natal	https://image.tmdb.org/t/p/w185/2cLQFhFiT9pBJRyPuLHAcBtkq1t.jpg	A	10	2021
+s	As 24 Personalidades de Billy Milligan	https://image.tmdb.org/t/p/w185/w4BvMx1wNVYFLeXHuGm66OENZEh.jpg	A	10	2021
+s	As Aventuras de Bernie	https://image.tmdb.org/t/p/w185/fliKMhwubjSUCXagyJWu5PzcHMx.jpg	A	10	2021
+s	As Criancas Que Amamos	https://image.tmdb.org/t/p/w185/8xPFOwzliNWOu0xoCIZZaReHDgu.jpg	A	10	2021
+s	As Células de Yumi	https://image.tmdb.org/t/p/w185/9D8vdvwT1sTJzWCPfzc53R54awD.jpg	A	10	2021
+s	As Fabulosas Aventuras dos Freak Brothers	https://image.tmdb.org/t/p/w185/AcTeQviA2tXj40AHHGpbFobiJDA.jpg	A	10	2021
+s	As Filhas da Seita: Uma História de Abusos	https://image.tmdb.org/t/p/w185/tK4BzoV4nSa2kGYErFympltp26U.jpg	A	10	2021
+s	As Grandes Minorias	https://image.tmdb.org/t/p/w185/2iTobROW3oOYJyjAIFK2UnK76Ay.jpg	A	10	2021
+s	Assassinato do Primeiro-Ministro	https://image.tmdb.org/t/p/w185/yvt426c2LZZDe0q9iJIvnrrBuj8.jpg	A	11	2021
+s	Assassino Sem Passado	https://image.tmdb.org/t/p/w185/ojGrlEbCOMJy1EaCY1Ko8rFHK60.jpg	A	11	2021
+s	Assassímio da Marvel	https://image.tmdb.org/t/p/w185/Acm75Xeu4QQ3KxNBV46tblBcvxn.jpg	A	11	2021
+s	Aventura em Matilha	https://image.tmdb.org/t/p/w185/AvWkgDVag36ihiIOweW8kGhcaMd.jpg	A	12	2021
+s	AzurLane: Slow Ahead!	https://image.tmdb.org/t/p/w185/3PkcQPUztJIldbU19o86P5fTCgh.jpg	A	12	2021
+s	Ba Da Bean	https://image.tmdb.org/t/p/w185/hN6JR9AwDCEw7pD0ntv7JcA3Mj1.jpg	B	0	2021
+s	Baby Vampire Blues	https://image.tmdb.org/t/p/w185/c8NohRLXdYnAC7z6XOEumTMoVSn.jpg	B	0	2021
+s	BackFlip	https://image.tmdb.org/t/p/w185/x8OolzKIDb5coJgGjVCQabtpMY7.jpg	B	0	2021
+s	Bad Buddy The Series	https://image.tmdb.org/t/p/w185/99bYXt95vzRjGiydoMJ0qFcnbDy.jpg	B	0	2021
+s	Bake Off Brasil – Celebridades	https://image.tmdb.org/t/p/w185/uiytoqS7ooL3z7MZiczYRr225Pq.jpg	B	0	2021
+s	Baki Hanma	https://image.tmdb.org/t/p/w185/m6qcOPFIkqUOo87g6sP2371lolB.jpg	B	0	2021
+s	Bakuten!!	https://image.tmdb.org/t/p/w185/x8OolzKIDb5coJgGjVCQabtpMY7.jpg	B	0	2021
+s	Bangkok no Limite	https://image.tmdb.org/t/p/w185/21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg	B	0	2021
+s	Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	B	0	2021
+s	Bastidores da Memória - Rio de Janeiro	https://image.tmdb.org/t/p/w185/bi6iQqPx6XcvIzqkfHYmMGlLZCf.jpg	B	1	2021
+s	Batalha Bilionária: O Caso Google Earth	https://image.tmdb.org/t/p/w185/vI6LRqzv3hqehyuOEpl7glQUqJS.jpg	B	1	2021
+s	Batalha das Comidinhas	https://image.tmdb.org/t/p/w185/27DXPlKE4bcsalvgzPg8FvkNogE.jpg	B	1	2021
+s	Battle Game in 5 Seconds	https://image.tmdb.org/t/p/w185/vSAEYOen3HnXGLl1qTFifLrBOXt.jpg	B	1	2021
+s	Behind Cut	https://image.tmdb.org/t/p/w185/vMVpZuEOL3sbU3A7rjWO1LpTyg3.jpg	B	1	2021
+s	Behind the Music		B	1	2021
+s	Beleza Sombrias	https://image.tmdb.org/t/p/w185/sjkyrNwmsGBg2p57JZl6lTwt3iq.jpg	B	1	2021
+s	Bem Juntinhos	https://image.tmdb.org/t/p/w185/u1Y5bJ2PLgeTBgayRVOFVmbSKNY.jpg	B	1	2021
+s	Bem-vindos à Terra	https://image.tmdb.org/t/p/w185/6tJMH9Qjbefj5kLoIeNcyR6Z4Ep.jpg	B	1	2021
+s	Big Blue		B	2	2021
+s	Big Blue: O Grande Oceano	https://image.tmdb.org/t/p/w185/si7lEf4yMaVw3IwRUnjvyq4mdXd.jpg	B	2	2021
+s	Big Shot: Treinador de Elite	https://image.tmdb.org/t/p/w185/AoKpuxNBahqi9bHDgVUtAfUB5RS.jpg	B	2	2021
+s	Birdgirl	https://image.tmdb.org/t/p/w185/vL4O0WQG4P4O8MpbmIRrVUFNMGC.jpg	B	2	2021
+s	Blackout: Tarde Demais	https://image.tmdb.org/t/p/w185/A7VpDupmdlQgzAOPdgSHL4c5d1y.jpg	B	2	2021
+s	Blanca	https://image.tmdb.org/t/p/w185/ygLft4UvzyeMUZegHNwcCKo7TgG.jpg	B	2	2021
+s	Blindspotting	https://image.tmdb.org/t/p/w185/igf2O23e4Jbc9QzI6vIPnxLhvvQ.jpg	B	2	2021
+s	Blippi Wonders	https://image.tmdb.org/t/p/w185/7uQIxacaoTsXI3eAHnvwmwCSy3b.jpg	B	2	2021
+s	Blue Period	https://image.tmdb.org/t/p/w185/uUkcPV1tPxloYShhNiKxqyHuXmK.jpg	B	3	2021
+s	BMF	https://image.tmdb.org/t/p/w185/5gUlUufL3fom30qxKawwlWuD7kC.jpg	B	0	2021
+s	Bobby e Giada na Itália	https://image.tmdb.org/t/p/w185/3CHYZSpm7BKVg2u7eyuOGuOdPL1.jpg	B	3	2021
+s	Bokutachi no Remake	https://image.tmdb.org/t/p/w185/dUq8ZrPotvqy8kUWTuk1EKW765o.jpg	B	3	2021
+s	Bosques da Peni_nsula Iberica A Vida no Limite	https://image.tmdb.org/t/p/w185/n9cKckj8HOi91DQi7Up64jterrk.jpg	B	3	2021
+s	Bosques da Península Ibérica: A Vida no Limite	https://image.tmdb.org/t/p/w185/n9cKckj8HOi91DQi7Up64jterrk.jpg	B	3	2021
+s	Bottom-Tier Character Tomozaki	https://image.tmdb.org/t/p/w185/99lvxrZP8c7r57ShlM51TQTJ3cc.jpg	B	3	2021
+s	Brincando com Fogo: América Latina		B	3	2021
+s	Brincando com Fogo: Brasil	https://image.tmdb.org/t/p/w185/m1d4SsVhd8X8BEllPUbofqf9G1e.jpg	B	3	2021
+s	Brinquedos que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/jB3cBad7RXYVcptJ7tappXqh2sf.jpg	B	4	2021
+s	Buddy vs Duff: O Duelo - Especial de Natal	https://image.tmdb.org/t/p/w185/3oBCTLh4cB4oD3r5bu2sG1pCaJx.jpg	B	4	2021
+s	Build Divide: Code Black	https://image.tmdb.org/t/p/w185/pbBCMwz4fsah7zON2qEkUvmgaZ3.jpg	B	4	2021
+s	Bulgasal: Almas Imortais	https://image.tmdb.org/t/p/w185/A5ANNzHOkVHhTXHqJWmI64Fa4E3.jpg	B	4	2021
+s	Bump	https://image.tmdb.org/t/p/w185/hbgldqIwKWJehEWHkk48B8qkzJC.jpg	B	4	2021
+s	Bungo Stray Dogs WAN!	https://image.tmdb.org/t/p/w185/tXJ3Ztc6vkXbaosNIFlCg9HPcuX.jpg	B	4	2021
+s	Buscando a Frida	https://image.tmdb.org/t/p/w185/jpXAkjCgMOZ2HkrAkgLk9pNUWPs.jpg	B	4	2021
+s	Bárbaros	https://image.tmdb.org/t/p/w185/1VqjAWF5rW431wY4eEoV9oIyx0L.jpg	B	4	2021
+s	Búnker	https://image.tmdb.org/t/p/w185/9BBCnlWri0fthxEZdRpLaRWfLEl.jpg	B	4	2021
+s	Cabanas: Histórias Especiais	https://image.tmdb.org/t/p/w185/o7vDbH2xFowIHGAPgAwzLcmGBDj.jpg	C	0	2021
+s	Cachorro. Vai!	https://image.tmdb.org/t/p/w185/bopkMm64RqzERSlfQTI0mLNp90a.jpg	C	0	2021
+s	Califórnia em Chamas	https://image.tmdb.org/t/p/w185/rD5SYb7Yk8PHuHWBrQ1I5iAbCDb.jpg	C	0	2021
+s	Call Me Kat	https://image.tmdb.org/t/p/w185/eEwTV4Z397UgMlbJN3FQDdTOMpO.jpg	C	0	2021
+s	Calls	https://image.tmdb.org/t/p/w185/mvp8wW6wm6LulWRtjjeBQcVXMBt.jpg	C	0	2021
+s	Carangas Absurdas	https://image.tmdb.org/t/p/w185/kJwu7sXrLOlq3gm5aa3YSaRI9ZU.jpg	C	0	2021
+s	Cardfight Vanguard overDress	https://image.tmdb.org/t/p/w185/mjKtwfnz1X7ehbFgHqRoVoDT8DR.jpg	C	0	2021
+s	Casa Kalimann	https://image.tmdb.org/t/p/w185/ji4YNXOgtY9dWFEeXUDI5JikPUq.jpg	C	1	2021
+s	Casamento e Divórcio	https://image.tmdb.org/t/p/w185/y4cmq0P14YqaqperqiICJEIWXHo.jpg	C	1	2021
+s	Casamento sem Filtro	https://image.tmdb.org/t/p/w185/evQbhMe2QGgsAzcIjao0Uvm2Xsa.jpg	C	1	2021
+s	Casamento às Cegas: Brasil	https://image.tmdb.org/t/p/w185/718VDCzJKzfCSepnG7MeEoprZ5B.jpg	C	1	2021
+s	Casas Sobre Rodas	https://image.tmdb.org/t/p/w185/9Jn2aDeoWUudah1BYXCLNB4ZLOX.jpg	C	1	2021
+s	Caso Roswell: O Veredito Final	https://image.tmdb.org/t/p/w185/cqdVJmU6LRbiexaAkcDWh75kxfC.jpg	C	1	2021
+s	Catfish UK	https://image.tmdb.org/t/p/w185/c9T0Di5GrU5kXtjVB8VqaqiWMGY.jpg	C	1	2021
+s	Catástrofes da Engenharia	https://image.tmdb.org/t/p/w185/p7W0RalebwnHPXc5B0wQzowH69H.jpg	C	1	2021
+s	Caçadores de Tempestades	https://image.tmdb.org/t/p/w185/ArEg5qE7DdCIGhdcG5V39EIi53f.jpg	C	2	2021
+s	Cecilia	https://image.tmdb.org/t/p/w185/yc5Ikrd6HclkOk1AtpckKTW9ING.jpg	C	2	2021
+s	Cena do Crime: Mistério e Morte no Hotel Cecil	https://image.tmdb.org/t/p/w185/7YhEHOMS3DPxZI9LqOwhy4kE10o.jpg	C	2	2021
+s	Cenas de Amor	https://image.tmdb.org/t/p/w185/kuSlYXjygbI6jeR41Ratm3zdVOl.jpg	C	2	2021
+s	Cenas de um Casamento	https://image.tmdb.org/t/p/w185/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg	C	2	2021
+s	Central de Bicos	https://image.tmdb.org/t/p/w185/61v8yXSzdxPF6hq7WDwz3EChhKQ.jpg	C	2	2021
+s	Cesar Millan: Melhores Humanos, Melhores Cachorros	https://image.tmdb.org/t/p/w185/ytuxWxP1lSgG2YKiXlXn1ffYREy.jpg	C	2	2021
+s	Cestvs: The Roman Fighter	https://image.tmdb.org/t/p/w185/zOd8z1HCYP5EApiXyrC6nx2Kk68.jpg	C	2	2021
+s	Chad	https://image.tmdb.org/t/p/w185/8i3KBIgdnxpHgzE0eBr0CuKWTF5.jpg	C	2	2021
+s	Chamadas Criminosas	https://image.tmdb.org/t/p/w185/arZBkjG85nL2rrMqbuCszu4MEWs.jpg	C	2	2021
+s	Chefs Em Treinamento	https://image.tmdb.org/t/p/w185/rK6jkbpb80ZJ2YX9fxBiKy52I98.jpg	C	2	2021
+s	Chefs invasores o combate	https://image.tmdb.org/t/p/w185/5OBG8CsoZlw6LHElBBsBXSygmaN.jpg	C	2	2021
+s	Chip & Joanna: No Caminho do Sucesso	https://image.tmdb.org/t/p/w185/d7TrGEJ0EbHEZuvIx0o6BZvuNEy.jpg	C	2	2021
+s	Chopped: Nova Geração	https://image.tmdb.org/t/p/w185/c6LZONS4IdRjUJhcpi7zUVesNpu.jpg	C	3	2021
+s	Chucky	https://image.tmdb.org/t/p/w185/nuvR6WFpaMUVCblevRdvLqXEDiD.jpg	C	3	2021
+s	Churrasqueiros do Texas	https://image.tmdb.org/t/p/w185/aR34P8M3VRwDE9Hfv4reqAUUrau.jpg	C	3	2021
+s	Cidade de Fantasmas	https://image.tmdb.org/t/p/w185/rGSNlbq14XAn92SH22j3kao7CbS.jpg	C	3	2021
+s	Cidade dos Campeões	https://image.tmdb.org/t/p/w185/dqy9PwKHMI2k2otdHyndHLnvQ1i.jpg	C	3	2021
+s	Cidade Invisível	https://image.tmdb.org/t/p/w185/u9bQPxILScuQCZPV1clEYxqFTL8.jpg	C	3	2021
+s	Clarice	https://image.tmdb.org/t/p/w185/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg	C	3	2021
+s	Clickbait	https://image.tmdb.org/t/p/w185/q42t4S113jebD1khigJt8z3m1mD.jpg	C	3	2021
+s	Clube do Medo	https://image.tmdb.org/t/p/w185/eGTdPq0St6V5pWtQ0geRpuJDrXD.jpg	C	3	2021
+s	Cocaine Cowboys- The Kings of Miami	https://image.tmdb.org/t/p/w185/im79m2HKfzmuUlpfkXwTFomIisw.jpg	C	3	2021
+s	Colin em Preto e Branco	https://image.tmdb.org/t/p/w185/nXpp4an9Dn49hpjtHlD3JWLY8Ad.jpg	C	4	2021
+s	Colônia	https://image.tmdb.org/t/p/w185/9rSojHOHKD59jpXUyi7GnL1wYFC.jpg	C	4	2021
+s	Colônia Dignidade: Uma Seita Nazista no Chile	https://image.tmdb.org/t/p/w185/bNELomN08aduocxuxcQtQ6JAS8i.jpg	C	4	2021
+s	Com Amor	https://image.tmdb.org/t/p/w185/m8IVBg7zsxlJvhhK3ewDstfuVb7.jpg	C	4	2021
+s	com Papa Francisco	https://image.tmdb.org/t/p/w185/by6XRXG5Rp0fOnNMUoyWTkkP1kT.jpg	C	6	2021
+s	Combatants Will Be Dispatched!	https://image.tmdb.org/t/p/w185/67H5NuJtldqNfb6VsfZBwS7AwzA.jpg	C	4	2021
+s	Como Se Tornar um Tirano	https://image.tmdb.org/t/p/w185/tn7XGVltyp22fqIEAy8s0Momm6l.jpg	C	4	2021
+s	Como Sobreviver Entre Irmãos	https://image.tmdb.org/t/p/w185/19q2YkukG4keapdVqMIFp864PXm.jpg	C	4	2021
+s	Como Virar um Cowboy	https://image.tmdb.org/t/p/w185/iI8FdyODT9b6ydXfPLTYaPVko5i.jpg	C	4	2021
+s	Confrontando um Serial Killer	https://image.tmdb.org/t/p/w185/eIo395bDTDQ3jj7ZFvEGR5sFBIG.jpg	C	4	2021
+s	Confronto Entre Potências	https://image.tmdb.org/t/p/w185/k6Rvnsq95Wim7u7jiljODWQwhsz.jpg	C	4	2021
+s	Construções que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/iGWFDz01X9Cti2o0Bm5N7UwaXKM.jpg	C	5	2021
+s	Coração Ferido	https://image.tmdb.org/t/p/w185/ycnQMLfvJ7grq296fM1ckrjPECY.jpg	C	5	2021
+s	Corpo Humano: Nosso Mundo Interior	https://image.tmdb.org/t/p/w185/t4v9CDJYBwmScook6nZ856MUpgs.jpg	C	5	2021
+s	Corrida ao Redor da Terra	https://image.tmdb.org/t/p/w185/9kpM573VhNRf0rvyctkrC9kpZo9.jpg	C	5	2021
+s	Corridas Proibidas: Os Melhores da América	https://image.tmdb.org/t/p/w185/Sk1VXZ6z85RmP2VGjTspmlojnv.jpg	C	5	2021
+s	Corridas Proibidas: Tudo ou Nada	https://image.tmdb.org/t/p/w185/rscZZMXaduszlQ8nMghtCaIJNS6.jpg	C	5	2021
+s	Coyote	https://image.tmdb.org/t/p/w185/dzAwoFc87V2zku5FqYoijKfCOvh.jpg	C	5	2021
+s	Coyotes	https://image.tmdb.org/t/p/w185/vpwfI3LRoWIQuoY9BlzT8DPWrT4.jpg	C	5	2021
+s	Cozinhando com Paris Hilton	https://image.tmdb.org/t/p/w185/ywS9JyFFruoYiv0Rmju0VOmTDVm.jpg	C	5	2021
+s	Cozinhando o Impossível	https://image.tmdb.org/t/p/w185/dOkZ613mO5W1vJPNcCp0sxhZhss.jpg	C	5	2021
+s	Criaturas Misteriosas com Forrest Galante	https://image.tmdb.org/t/p/w185/2fzA5PZNw4bemKu5EdLpbStLGgy.jpg	C	6	2021
+s	Cruel Summer	https://image.tmdb.org/t/p/w185/x7CMVS7kjWJFdt1wdtj5rdvTwss.jpg	C	6	2021
+s	CSI: Vegas	https://image.tmdb.org/t/p/w185/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg	C	0	2021
+s	Círculo de Fogo: The Black	https://image.tmdb.org/t/p/w185/4q1GGq86k5xmd9WJ30R3i6px1Yv.jpg	C	6	2021
+s	D.P Dog Day	https://image.tmdb.org/t/p/w185/ufovksqVTNogMdU5LlCVbJSiMVa.jpg	D	0	2021
+s	Dali and the Cocky Prince	https://image.tmdb.org/t/p/w185/2BuwNyTiMjlStKweY1VRIBsusRJ.jpg	D	0	2021
+s	Dani Se	https://image.tmdb.org/t/p/w185/kVGyZfSgHgDyndd8FFQpeTSmgti.jpg	D	0	2021
+s	Dare To Love	https://image.tmdb.org/t/p/w185/yittELZuPu4u25HXcYPu4rMK0iq.jpg	D	0	2021
+s	Day of the Dead	https://image.tmdb.org/t/p/w185/iBeWa2Ds2uCjTOlMikiBqETsS2X.jpg	D	0	2021
+s	De Casa Nova: Cidade Renovada	https://image.tmdb.org/t/p/w185/aSVuorYUvzyfL0USvSI6Hb8uh31.jpg	D	0	2021
+s	De Casa Nova: Oficina do Ben	https://image.tmdb.org/t/p/w185/bXv2Rog06bk9oQB4AjbXlzkHnAX.jpg	D	0	2021
+s	De Férias com o Ex: América Latina	https://image.tmdb.org/t/p/w185/qTzH1MujlEGOso0EO9SEAyJWWn5.jpg	D	0	2021
+s	De Volta aos Rafters	https://image.tmdb.org/t/p/w185/qdxkV39u7bY5sI13PF811TuZVDI.jpg	D	0	2021
+s	De Volta pra Pista	https://image.tmdb.org/t/p/w185/cqJ8WdI7h2fQvChYovt6kTyJOar.jpg	D	1	2021
+s	De Volta à Terra	https://image.tmdb.org/t/p/w185/7T8wunfLrZZtdw0lwLCA1wLeF2l.jpg	D	1	2021
+s	Debris	https://image.tmdb.org/t/p/w185/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg	D	1	2021
+s	Deceit	https://image.tmdb.org/t/p/w185/peIkWRJNnufq5n8al7Ngzmk9ujZ.jpg	D	1	2021
+s	Deep Insanity THE LOST CHILD	https://image.tmdb.org/t/p/w185/eyp0ZUVJq3mpYrLhjYzADzQrWLn.jpg	D	1	2021
+s	Departamento de Conspirações	https://image.tmdb.org/t/p/w185/g3V4TNxoeeRw2G9oBydDwQK4dwT.jpg	D	1	2021
+s	Desaparecido Para Sempre	https://image.tmdb.org/t/p/w185/faBCgiN749OKfTcVdpN8dSGxZvW.jpg	D	1	2021
+s	Desgraça ao seu Dispor	https://image.tmdb.org/t/p/w185/pnO3KILdMILZFl0Zq6MxX6CyRjM.jpg	D	1	2021
+s	Designers, Só Que Não!	https://image.tmdb.org/t/p/w185/fQbGza59IKkMm7BrRL8zJUpGIcs.jpg	D	2	2021
+s	Desjuntados	https://image.tmdb.org/t/p/w185/omkz52Su5eyFOQnc8klBWRaJpT.jpg	D	2	2021
+s	Deslocados: A Série	https://image.tmdb.org/t/p/w185/7YvFCODtGVF2EqewgOYxoev9VP2.jpg	D	2	2021
+s	Destino Paranormal: Top 10	https://image.tmdb.org/t/p/w185/g9dOKbLRNcLBQoVkB5zz7G73Bqg.jpg	D	2	2021
+s	Destino: La Templanza	https://image.tmdb.org/t/p/w185/acVKcsxZpdVsgOAOABjYQ8kBoD2.jpg	D	2	2021
+s	Desvendando o Passado	https://image.tmdb.org/t/p/w185/s2mPASWQtd4N4ZCMqUFQ8R6UIsK.jpg	D	2	2021
+s	Detetive Americano com Joe Kenda	https://image.tmdb.org/t/p/w185/2R9H3bJzAy5iOUvPaF9aVb8AH1X.jpg	D	2	2021
+s	Dexter: New Blood	https://image.tmdb.org/t/p/w185/v95YfP2MvoGOC7FrBD1v5nlWBHv.jpg	D	2	2021
+s	Dexter: Sangue Novo	https://image.tmdb.org/t/p/w185/v95YfP2MvoGOC7FrBD1v5nlWBHv.jpg	D	2	2021
+s	Digimon Ghost Game	https://image.tmdb.org/t/p/w185/35CCplTVFoowx3DqtDdQXbDKOu0.jpg	D	2	2021
+s	Dinheiro Fácil: A Série	https://image.tmdb.org/t/p/w185/45ZfQtCxL2gpQhqUf3e4qCKudI3.jpg	D	2	2021
+s	Dino Ranch	https://image.tmdb.org/t/p/w185/wqCJE65UmNI4mWMvm43TxZXHZO6.jpg	D	2	2021
+s	Disney Entre Laços	https://image.tmdb.org/t/p/w185/9PWWD5lB3KC4qGyhPc8ROehQp1E.jpg	D	3	2021
+s	Dive Club	https://image.tmdb.org/t/p/w185/ddrMOcH8uhdpzoJ9yrhgEJrPeTP.jpg	D	3	2021
+s	Do Caos ao Sonho com a Família Holmes	https://image.tmdb.org/t/p/w185/6u5dWC6xzOEBX1E9hdJBBOGyRgO.jpg	D	3	2021
+s	Doc	https://image.tmdb.org/t/p/w185/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg	D	3	2021
+s	Domina	https://image.tmdb.org/t/p/w185/n0VBBiQmmYmskL4FVnOi9EsMxkD.jpg	D	3	2021
+s	DON'T TOY WITH ME, MISS NAGATORO	https://image.tmdb.org/t/p/w185/kbJoQBdl9PONnLfjGQFSwn6ZGbB.jpg	D	0	2021
+s	Doogie Kamealoha: Doutora Precoce	https://image.tmdb.org/t/p/w185/bjle6QeXZycG21D8XrcmnNc3ChE.jpg	D	3	2021
+s	Doom at Your Service		D	3	2021
+s	Dopesick	https://image.tmdb.org/t/p/w185/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg	D	3	2021
+s	DOTA: Dragon's Blood	https://image.tmdb.org/t/p/w185/8sa6A1DlRMWVAwWlScunrikYb5Z.jpg	D	0	2021
+s	Dough: O Ganha-Pão	https://image.tmdb.org/t/p/w185/6XbDbxL81so3t7BHFjMqGAgCe05.jpg	D	4	2021
+s	Doutor Castor	https://image.tmdb.org/t/p/w185/j11ZZgDJtr2TdAB0N2v2IByx54Z.jpg	D	4	2021
+s	Dr. Brain	https://image.tmdb.org/t/p/w185/nxfyXDghW2SbQbwRen6uh12OzXV.jpg	D	4	2021
+s	Dr. Death	https://image.tmdb.org/t/p/w185/pNnmxTSc2ixac4xk8T80wchec0r.jpg	D	4	2021
+s	Dr. Death The Undoctored Story	https://image.tmdb.org/t/p/w185/38OL5fgHrxJnAG1UbKrWXsjXeGh.jpg	D	4	2021
+s	Dra. Mercy: Além da Pele	https://image.tmdb.org/t/p/w185/3lL5Ph1qym5KlxMc9EOnhTx6esU.jpg	D	4	2021
+s	Drag Race Espanha	https://image.tmdb.org/t/p/w185/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg	D	4	2021
+s	Dragões: Equipe de Resgate ‑ Heróis do Céu	https://image.tmdb.org/t/p/w185/tB4lfRiOgDHROOaKheKWpA0x41J.jpg	D	4	2021
+s	Dragões: Os Nove Reinos	https://image.tmdb.org/t/p/w185/pMC9ZDNGpQ47LB1z0XOcmVSwNLh.jpg	D	4	2021
+s	Drug Store in Another World The Slow Life of a Cheat Pharmacist	https://image.tmdb.org/t/p/w185/1KFPLrrRg98zSUuXHovRU8RK6VR.jpg	D	4	2021
+s	Duas Mulheres Duas Vidas	https://image.tmdb.org/t/p/w185/thONDvCfFjWFWECRravmwYC7UbI.jpg	D	4	2021
+s	Dúvida Razoável: Uma História de Dois Sequestros	https://image.tmdb.org/t/p/w185/3hB2opv80uPA4jBFLVM54Mji1O8.jpg	D	4	2021
+s	Economia Doméstica	https://image.tmdb.org/t/p/w185/19q2YkukG4keapdVqMIFp864PXm.jpg	E	0	2021
+s	Ed Kemper: A Mente de um Monstro	https://image.tmdb.org/t/p/w185/kC4qb2PtRwfoDAeFvidJiZxhfXr.jpg	E	0	2021
+s	Eden	https://image.tmdb.org/t/p/w185/A9cIvxQtSVFEYgxaeaWiNJu2KyS.jpg	E	0	2021
+s	EDENS ZERO	https://image.tmdb.org/t/p/w185/2sJPpcEd83mILobIlDG1Jexu9bj.jpg	E	0	2021
+s	ELES	https://image.tmdb.org/t/p/w185/qo8fpes33rSCjaqbpo85lmFSqQj.jpg	E	0	2021
+s	Elfos	https://image.tmdb.org/t/p/w185/hvg5F0t4zEI6mluMpt647nBAEep.jpg	E	0	2021
+s	Elite Histórias Breves: Carla Samuel	https://image.tmdb.org/t/p/w185/fxxMTQT8V2nNnXKDCptoaJhJvow.jpg	E	0	2021
+s	Elite Histórias Breves: Omar Ander Alexis	https://image.tmdb.org/t/p/w185/5VJ1eOISlE3N59ZQjJ1EQ1FNjxI.jpg	E	0	2021
+s	Elite Histórias Breves: Phillipe Caye Felipe	https://image.tmdb.org/t/p/w185/e78XV5PL5pnN8ezgoUjPGnhXyGO.jpg	E	0	2021
+s	Elize Matsunaga: Era uma Vez um Crime	https://image.tmdb.org/t/p/w185/nTRqmcds3dn3Bbu5Sts07ouyF0k.jpg	E	0	2021
+s	Em Busca de Atlântida	https://image.tmdb.org/t/p/w185/s3cL7qzmUTzMeFfwoqWfKNLjFrO.jpg	E	0	2021
+s	Em Busca de um Chefe	https://image.tmdb.org/t/p/w185/hrQGn6MyMYLEderEGs6TVtwH6Mk.jpg	E	0	2021
+s	Entre a Razao e a Emocao	https://image.tmdb.org/t/p/w185/l6W9M8QOxa5e959yJUku8t8h97d.jpg	E	1	2021
+s	Entre Homens	https://image.tmdb.org/t/p/w185/wghGhvLTKKGp4sbNedieirdL8uk.jpg	E	1	2021
+s	Entre Laços	https://image.tmdb.org/t/p/w185/9PWWD5lB3KC4qGyhPc8ROehQp1E.jpg	E	1	2021
+s	Entrelinhas Pontilhadas	https://image.tmdb.org/t/p/w185/xrITrQkhYW7l3EsQY3drYAAL3NE.jpg	E	1	2021
+s	Eric Hollenbeck: O Mestre da Restauração	https://image.tmdb.org/t/p/w185/vRjbTrTG3ksZy919PmaymWMJ1TS.jpg	E	1	2021
+s	Erros Médicos: Vidas Alteradas	https://image.tmdb.org/t/p/w185/jj4KinVqaFySXPboIBWoFfWltYb.jpg	E	1	2021
+s	Escândalo Bem Britânico	https://image.tmdb.org/t/p/w185/eOMrZbghslefTQWxAvTTXSNNsR0.jpg	E	1	2021
+s	Esquadrão de Confeiteiros	https://image.tmdb.org/t/p/w185/eq39DhPDN7MENem1hq48MdltWdw.jpg	E	1	2021
+s	Esqueça-me se Puder	https://image.tmdb.org/t/p/w185/2c4YMQHL36BTuaax1BMuwwwWyKm.jpg	E	1	2021
+s	Estados Unidos do Al	https://image.tmdb.org/t/p/w185/tJhRmsV1KqxpYnCUz4XzGCxJ8Ty.jpg	E	1	2021
+s	Estação Onze	https://image.tmdb.org/t/p/w185/sF2oMeekXsNHo9HxQld2jWEwRCw.jpg	E	1	2021
+s	Estilo à Beira da Estrada	https://image.tmdb.org/t/p/w185/vexpYRBziqzQQ9HI8f5kKrI6u3C.jpg	E	1	2021
+s	Estrada para a Felicidade	https://image.tmdb.org/t/p/w185/iCcCguNnuvZ4wBE8mKW4yUpkitR.jpg	E	1	2021
+s	Eu Love Arlo	https://image.tmdb.org/t/p/w185/ecaxpn3pIxM0PtKr6ltSblO2Gel.jpg	E	2	2021
+s	Eu Preciso de Romance	https://image.tmdb.org/t/p/w185/oA7RbKKRxNX6sJpOvlzJnnbTzGc.jpg	E	2	2021
+s	Eu S2 Arlo	https://image.tmdb.org/t/p/w185/ecaxpn3pIxM0PtKr6ltSblO2Gel.jpg	E	2	2021
+s	Eu Sei o Que Vocês Fizeram no Verão Passado	https://image.tmdb.org/t/p/w185/vKuL46GnkOPdLoArUUBihC4YSjv.jpg	E	2	2021
+s	Eu Vi: América Latina	https://image.tmdb.org/t/p/w185/mizb8srpd6lgpJlP3oXFR41Lpmw.jpg	E	2	2021
+s	EUA: A Luta pela Liberdade	https://image.tmdb.org/t/p/w185/sGjTwbXSwKiyvkNURipvicW6scJ.jpg	E	0	2021
+s	Everyone Is Doing Great	https://image.tmdb.org/t/p/w185/ePOMnujKaCmA4xpQnRQfWDGgnjK.jpg	E	2	2021
+s	Ex-Arm	https://image.tmdb.org/t/p/w185/7Akq7rwVfLx6yrtKIvCA23MMOQv.jpg	E	2	2021
+s	ExArm	https://image.tmdb.org/t/p/w185/7Akq7rwVfLx6yrtKIvCA23MMOQv.jpg	E	2	2021
+s	Exhumed	https://image.tmdb.org/t/p/w185/69J5VZZ3I9SedQqUzHPcJWhY8qJ.jpg	E	2	2021
+s	Expedicao Cicloturismo A Vida em Movimento	https://image.tmdb.org/t/p/w185/qlnQcwSARNLjbqQuZMYLyJAcA92.jpg	E	2	2021
+s	Expedição Rio		E	2	2021
+s	Explicando... Dinheiro	https://image.tmdb.org/t/p/w185/dEQ9YB4GBWXuCoZNrn5nvJWko7u.jpg	E	2	2021
+s	Exposta	https://image.tmdb.org/t/p/w185/oxDv71EPzW0vL9MrdYsiG3VAg5P.jpg	E	2	2021
+s	Exterminadores do Além	https://image.tmdb.org/t/p/w185/8CPEbp4Yrk8XXGd6FmRFKDWSnLy.jpg	E	2	2021
+s	Exumação: A História Não Acabou	https://image.tmdb.org/t/p/w185/69J5VZZ3I9SedQqUzHPcJWhY8qJ.jpg	E	2	2021
+s	Fair Trade: Jogo Sujo	https://image.tmdb.org/t/p/w185/jGVNlvxJC4FScSj83ZPnrL35aqd.jpg	F	0	2021
+s	Fairfax	https://image.tmdb.org/t/p/w185/oOEFB2yTmaDOoYsybgxJw7lz8UW.jpg	F	0	2021
+s	Falcão e o Soldado Invernal	https://image.tmdb.org/t/p/w185/oF9njYCN6lBdrsi6wfulcxTggvn.jpg	F	0	2021
+s	Family Law	https://image.tmdb.org/t/p/w185/5JeRg8YGj4EjaQU6QwetJG22RIY.jpg	F	0	2021
+s	Família em Concerto	https://image.tmdb.org/t/p/w185/jGqIt1x9PyGqwlurl2fA9V7uDmw.jpg	F	0	2021
+s	Família Upshaw	https://image.tmdb.org/t/p/w185/4nx4OywRxhXIZqAUddIBBis2bL0.jpg	F	0	2021
+s	Fantasmas	https://image.tmdb.org/t/p/w185/plHXxDancifffCR249yhkfoqteZ.jpg	F	0	2021
+s	Farejando Novos Mundos	https://image.tmdb.org/t/p/w185/wyrX626w311nbLfmG2JXewUjmFi.jpg	F	0	2021
+s	Fate: A Saga Winx	https://image.tmdb.org/t/p/w185/dEZK7wb5VQsflOXHoEMYwv4aV1g.jpg	F	0	2021
+s	Fatma	https://image.tmdb.org/t/p/w185/sbfgYpPYfTC2j1EU0l3SsyPUaIt.jpg	F	0	2021
+s	Fazendo História	https://image.tmdb.org/t/p/w185/y7V32Kzs2OCismZtFHShraCbSlI.jpg	F	0	2021
+s	FBI: Internacional	https://image.tmdb.org/t/p/w185/1Ublm6D8zmqMroqrXkn3Fgd353q.jpg	F	0	2021
+s	FC Bayern – Por Trás da Lenda	https://image.tmdb.org/t/p/w185/mKHhKGgpMk9S96Mx1JdF4YjguJx.jpg	F	0	2021
+s	Febre do Ouro: O Inverno Está Aqui	https://image.tmdb.org/t/p/w185/vZ0wVLkrr9SnsNTyoSWCqk0r7Gh.jpg	F	0	2021
+s	Ferinha e a Fábrica de Tudo	https://image.tmdb.org/t/p/w185/mPoe7ZIuCHZ4Hw8owqddf77NLOd.jpg	F	1	2021
+s	Feyenoord: Por Dentro do Time	https://image.tmdb.org/t/p/w185/rzqK4Wsq1u7RctucfxZHrtSWJdT.jpg	F	1	2021
+s	Filhas de Eva	https://image.tmdb.org/t/p/w185/enaIAPc86XhgjvZTNxRFf6Tr6eL.jpg	F	1	2021
+s	Fique Comigo	https://image.tmdb.org/t/p/w185/kTlqckU8MYJacGDPkX17Qi2gGx5.jpg	F	1	2021
+s	First love Again	https://image.tmdb.org/t/p/w185/uC6Y86LieZu1XJS0gc9VY0SHEC2.jpg	F	1	2021
+s	Flatbush Misdemeanors	https://image.tmdb.org/t/p/w185/lxvxx9NjQbl3nPCIP1v6uu2xx6T.jpg	F	1	2021
+s	Floresta do Medo	https://image.tmdb.org/t/p/w185/8ekNJkHbnXlRQBc5qgcZ9SJrLDW.jpg	F	1	2021
+s	Força-Queer	https://image.tmdb.org/t/p/w185/knm4qJaDColjixmCRWxMvHeFyTa.jpg	F	2	2021
+s	Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!	https://image.tmdb.org/t/p/w185/cfcYACAPhL9fcPboZR1ctEqJrKQ.jpg	F	2	2021
+s	Fumetsu no Anata e	https://image.tmdb.org/t/p/w185/bohMYRVSIG68md0zQobyWbV4S8e.jpg	F	2	2021
+s	Fundação	https://image.tmdb.org/t/p/w185/6qRIQqWwnxVemvvDfFuK3kkIqpS.jpg	F	2	2021
+s	Fé na Vida	https://image.tmdb.org/t/p/w185/m7FBwRxiT1DSeROmW5mSDQAHuth.jpg	F	2	2021
+s	Férias Mortais O Assassinato Selvagem	https://image.tmdb.org/t/p/w185/fYlP51y2NTHPXdo8IWjcJ9SSVbb.jpg	F	2	2021
+s	Férias Mortais: O Assassino Selvagem	https://image.tmdb.org/t/p/w185/fYlP51y2NTHPXdo8IWjcJ9SSVbb.jpg	F	2	2021
+s	Galera FC	https://image.tmdb.org/t/p/w185/hKbyTz94MsfVtTtIGblfhXw6UTh.jpg	G	0	2021
+s	Ganbare Douki-chan	https://image.tmdb.org/t/p/w185/phjhDDopklmnlu1uhl4qF7MSpQ4.jpg	G	0	2021
+s	GANBARE DOUKICHAN	https://image.tmdb.org/t/p/w185/phjhDDopklmnlu1uhl4qF7MSpQ4.jpg	G	0	2021
+s	Gavião Arqueiro	https://image.tmdb.org/t/p/w185/yPRl1dvc0FHi8Syy1XhsoMumw9J.jpg	G	0	2021
+s	Genera+ion	https://image.tmdb.org/t/p/w185/k2T6PmKcTIZRvNAP5LV81MekoPf.jpg	G	0	2021
+s	Genjitsu Shugi Yuusha no Oukoku Saikenki	https://image.tmdb.org/t/p/w185/wwDOOqpgTJT9Sj4y57JgRfA3vio.jpg	G	0	2021
+s	Gente Ansiosa	https://image.tmdb.org/t/p/w185/fKW1LqLqLGmSyg71PFdJOoCZXiC.jpg	G	0	2021
+s	Geração 30 e Poucos	https://image.tmdb.org/t/p/w185/S9tTvVxHpzkKsH45jpitzFa6lz.jpg	G	0	2021
+s	Germinal: A Revolução	https://image.tmdb.org/t/p/w185/t2YQ34LyRYI2yTv8LQoLXR5sqAn.jpg	G	0	2021
+s	Ghost Force	https://image.tmdb.org/t/p/w185/3BnMSyrjHhY8oDopPkEtFLkC22N.jpg	G	0	2021
+s	Gigantes da Indústria: Uma Geração de Titãs	https://image.tmdb.org/t/p/w185/bbsBmOEkOz77Rm3a5inW7DjgdjN.jpg	G	0	2021
+s	Gil na Califórnia	https://image.tmdb.org/t/p/w185/mWUo21drlb6Jwb7Ika0KFsQYp1V.jpg	G	1	2021
+s	Ginny e Georgia	https://image.tmdb.org/t/p/w185/uKval7QmEozy7R05FEvE3H9Qice.jpg	G	1	2021
+s	Girlfriend Girlfriend	https://image.tmdb.org/t/p/w185/iaQQ7ClWmqOB6oF4dVYTTQR9T09.jpg	G	1	2021
+s	Girls5eva	https://image.tmdb.org/t/p/w185/1RplQ2ooky3kONomTNhsptZxqAV.jpg	G	1	2021
+s	Girlsquad	https://image.tmdb.org/t/p/w185/2uIiYBfxAXYPzy15E50h2GVJLyX.jpg	G	1	2021
+s	GloboNews- 25 Anos Em 25 Entrevistas	https://image.tmdb.org/t/p/w185/v0a8fXNXKKMUgwrDbazGjyDe3cI.jpg	G	1	2021
+s	Godzilla Ponto Singular	https://image.tmdb.org/t/p/w185/A753kdho0r8NHwTDPefMl0ZDkNr.jpg	G	1	2021
+s	Godzilla Singular Point	https://image.tmdb.org/t/p/w185/A753kdho0r8NHwTDPefMl0ZDkNr.jpg	G	1	2021
+s	Gokushufudou: Tatsu Imortal	https://image.tmdb.org/t/p/w185/iZEYPjYTSZOXsTKENEnf1EeR0q7.jpg	G	1	2021
+s	Goop: Muito Além do Prazer	https://image.tmdb.org/t/p/w185/rYDiYyEeP1zRIa2tBqIF1VVIkFy.jpg	G	1	2021
+s	Gossip Girl	https://image.tmdb.org/t/p/w185/4XmRg3iF1drIikTzRLUfn7cJDio.jpg	G	1	2021
+s	Grace	https://image.tmdb.org/t/p/w185/r9hE4eF8IGbcoyl419Nfllkv6Ag.jpg	G	1	2021
+s	Grandes Fugas com Morgan Freeman	https://image.tmdb.org/t/p/w185/vqMedYoiXu5vm8boVxkbwFVT4IH.jpg	G	1	2021
+s	Grandes Sonhos	https://image.tmdb.org/t/p/w185/dUlC1Pt3qGgVKGNCVSA2iDHmck7.jpg	G	1	2021
+s	Greta Thunberg: Um Ano para Mudar O Mundo	https://image.tmdb.org/t/p/w185/sFF3J8v3yYWDYG0Ivgvv9EXTNZB.jpg	G	2	2021
+s	Guerra de Vizinhos	https://image.tmdb.org/t/p/w185/wqTgb9iI9FyClmAeZJmZ8FCYgy8.jpg	G	2	2021
+s	Guerra Entre Vizinhos	https://image.tmdb.org/t/p/w185/ckUayMifXsH2XSEX0Ed2Dh2gfKK.jpg	G	2	2021
+s	Guia Astrológico para Corações Partidos	https://image.tmdb.org/t/p/w185/yWb139uR5q6N8UMTiSfUVPwnBwo.jpg	G	2	2021
+s	Gus: O Pequeno Cavaleiro	https://image.tmdb.org/t/p/w185/hSvl0Woni5Gv4vws6u6ASC6Ehpj.jpg	G	2	2021
+s	Gyakuten Sekai no Denchi Shoujo	https://image.tmdb.org/t/p/w185/vhAjlkMNe5bEafBNOYe6xO6un7t.jpg	G	2	2021
+s	Gêmeos	https://image.tmdb.org/t/p/w185/dUVvCAIM98FNmM1tNNKLzyy7bCx.jpg	G	2	2021
+s	Gênesis	https://image.tmdb.org/t/p/w185/7xc7FI44QTp94oQk6pBjB4NkMN0.jpg	G	2	2021
+s	Hacks	https://image.tmdb.org/t/p/w185/73vn8TdBZDp5o4AztOGhQRYeGIR.jpg	H	0	2021
+s	HALSTON	https://image.tmdb.org/t/p/w185/yybENazTic3K2x797c8Q6tUIx7r.jpg	H	0	2021
+s	Harlem	https://image.tmdb.org/t/p/w185/hQP2zAm5L52vs7fp3JzOI5LZ4uB.jpg	H	0	2021
+s	Harry Potter: O Campeonato das Casas de Hogwarts	https://image.tmdb.org/t/p/w185/93yokFX7LQQDN4IwhtZqByvtzGx.jpg	H	0	2021
+s	Headspace - Guia para Dormir Melhor	https://image.tmdb.org/t/p/w185/smMONDVSiUZswZoPPVEhbPdKlDG.jpg	H	0	2021
+s	Headspace Meditação Guiada	https://image.tmdb.org/t/p/w185/oIqiTEhqKtuM8XZXDnzQhSts0v1.jpg	H	0	2021
+s	Heels	https://image.tmdb.org/t/p/w185/69kPJaCFMXuZfbCrbDaYfMZbtJt.jpg	H	0	2021
+s	Henkyou de Slow Life suru Koto ni Shimashita	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	H	1	2021
+s	Hetalia World Stars	https://image.tmdb.org/t/p/w185/xeUvwN04nwOyDknOEp5Q9QtglGR.jpg	H	1	2021
+s	High: Confissões de uma Traficante	https://image.tmdb.org/t/p/w185/6kEosRL2L1S7fs0VcyuR3x6XT7h.jpg	H	1	2021
+s	Hip Hop Uncovered	https://image.tmdb.org/t/p/w185/nfzGM9G4cMhByE3LCLEYsAH9duO.jpg	H	1	2021
+s	Histórias para Vestir	https://image.tmdb.org/t/p/w185/mDwYQ4MJ92hWtk8lTurUnJHSAJs.jpg	H	1	2021
+s	Hit & Run	https://image.tmdb.org/t/p/w185/6qiKrLdGQRUp2vgmkpOR3fwmzA.jpg	H	1	2021
+s	Hit Parade	https://image.tmdb.org/t/p/w185/jZtAk6gTVjCIMj83bZhchmpD2As.jpg	H	1	2021
+s	Hometown Cha-Cha-Cha	https://image.tmdb.org/t/p/w185/kcs6U5cAD1WbvmWSyQheGpfysvl.jpg	H	2	2021
+s	Horimiya	https://image.tmdb.org/t/p/w185/2ZOfEetRHnqCBzvubdYU3ytwcq.jpg	H	2	2021
+s	HouseBroken	https://image.tmdb.org/t/p/w185/elcQIEZcU76esXbO2SNmq5OBEgW.jpg	H	2	2021
+s	How a Realist Hero Rebuilt the Kingdom	https://image.tmdb.org/t/p/w185/wwDOOqpgTJT9Sj4y57JgRfA3vio.jpg	H	2	2021
+s	I've Been Killing Slimes For 300 Years And Maxed Out My Level	https://image.tmdb.org/t/p/w185/olv9eCdn4m1p7PLZaMTn5zR1SEB.jpg	I	0	2021
+s	iCarly	https://image.tmdb.org/t/p/w185/kF2pgfrb4SvdTGKCuXvzEknCQ6F.jpg	I	2	2021
+s	Idolls!	https://image.tmdb.org/t/p/w185/g9vXLkUeZukspxhBfeJcZZzpuXw.jpg	I	0	2021
+s	Idoly Pride	https://image.tmdb.org/t/p/w185/kL7qWjUimxUiZkdmzKjcXepVd4r.jpg	I	0	2021
+s	Ilha Record	https://image.tmdb.org/t/p/w185/43pX5G2eL4H6EppxVcirMxdkcGN.jpg	I	0	2021
+s	Ilhados e Desesperados	https://image.tmdb.org/t/p/w185/zuSSoDj45PcqLFbnyo8MNLjTTbw.jpg	I	0	2021
+s	Império da Ostentação	https://image.tmdb.org/t/p/w185/8bDg2jT8zULi6Lg6GQ34ElaIIa8.jpg	I	0	2021
+s	Insight BP	https://image.tmdb.org/t/p/w185/vcRfKl8sYmFRbNPSIkFMr9XmlP3.jpg	I	1	2021
+s	Inspetora Koo Kyung Yi	https://image.tmdb.org/t/p/w185/cSyZt7nl6hmfDeoNm6M9zgSKHpi.jpg	I	1	2021
+s	Instituto Voltaire	https://image.tmdb.org/t/p/w185/8xPeH8JVMvGuKMiFKQxMpxWK7Pw.jpg	I	1	2021
+s	Insânia	https://image.tmdb.org/t/p/w185/5NYWx9VUwhAUbennLJ92ESNtUhv.jpg	I	1	2021
+s	Intervenção Canina	https://image.tmdb.org/t/p/w185/kM9Jb0HDRDQ6GaCGQIaogKf2O9g.jpg	I	1	2021
+s	Invasão	https://image.tmdb.org/t/p/w185/wDR8diLNJdlH5d4KzNnZXur9A6.jpg	I	1	2021
+s	INVENCÍVEL	https://image.tmdb.org/t/p/w185/29myVHhdGoS735ZJ9hblY0pQ3K9.jpg	I	0	2021
+s	Investigação Paralela	https://image.tmdb.org/t/p/w185/nxDboN14VxkkrV7cxGeNekysOn7.jpg	I	1	2021
+s	Irmãos Voltaggio: Batalha de Chefs	https://image.tmdb.org/t/p/w185/5iQWNds8mFL3iaqjTFaTVjsgyev.jpg	I	1	2021
+s	Irmãs de Cela: New Orleans	https://image.tmdb.org/t/p/w185/pA7urHEBVDSJR7Cn7bANRbhwly7.jpg	I	1	2021
+s	Isekai Kizoku ni Tensei suru	https://image.tmdb.org/t/p/w185/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	I	1	2021
+s	It's a Sin	https://image.tmdb.org/t/p/w185/tUaNS4b5TIiP1SwpHCYCbUoGpHG.jpg	I	2	2021
+s	I★Chu: Halfway Through the Idol	https://image.tmdb.org/t/p/w185/qiHi7A3ffLA4wzzlV0cpUJd7qba.jpg	I	2	2021
+s	Jack! – Um programa sobre gentileza	https://image.tmdb.org/t/p/w185/oD2wVMc9xKyIAztICi9iIy4TCIi.jpg	J	0	2021
+s	Jaguar	https://image.tmdb.org/t/p/w185/eYHdtR2UmKW61wk3NNUNehSRa4J.jpg	J	0	2021
+s	Jaku Chara Tomozaki kun	https://image.tmdb.org/t/p/w185/99lvxrZP8c7r57ShlM51TQTJ3cc.jpg	J	0	2021
+s	Jellystone!	https://image.tmdb.org/t/p/w185/7SwSAG48QvvMy8jlAgm3LGt3VGq.jpg	J	0	2021
+s	Jerusalém: Cidade de Fé e Guerra	https://image.tmdb.org/t/p/w185/ijSdvAcYahSAS6ErpZT3jEXQuWd.jpg	J	0	2021
+s	Jirisan	https://image.tmdb.org/t/p/w185/vFZ91xQrWqONOrfRDvMk3lr5nv5.jpg	J	0	2021
+s	Jiva!	https://image.tmdb.org/t/p/w185/vPPZCbycpfdD6XjmizTIFnkLBZF.jpg	J	0	2021
+s	Joe Pickett	https://image.tmdb.org/t/p/w185/pWBCwK0lp5RLCyG89JzrhEVny47.jpg	J	0	2021
+s	Jogo Comprado	https://image.tmdb.org/t/p/w185/lst1t3sln5F7p2MsYwFevVNDOJV.jpg	J	0	2021
+s	Jogos do Destino	https://image.tmdb.org/t/p/w185/jGXjjzFBe6M77zCRvErzTCpt5sQ.jpg	J	0	2021
+s	John Wayne Gacy: Palhaço Assassino	https://image.tmdb.org/t/p/w185/ya629sWgAos3whZRYRiAwsLWNiD.jpg	J	0	2021
+s	Johnny vs. Amber	https://image.tmdb.org/t/p/w185/j3iMp21pdMVkDM1eQeu8jF95Lx3.jpg	J	0	2021
+s	Jojo Nove e Meia	https://image.tmdb.org/t/p/w185/2qsuvgX7HcRbCi4nAS3RsmJW9gK.jpg	J	0	2021
+s	Jornada Astral	https://image.tmdb.org/t/p/w185/tWPMbomvFgu9k9rMnexmwugibVD.jpg	J	0	2021
+s	João de Deus: Cura e Crime	https://image.tmdb.org/t/p/w185/kQaj9ZMRLW7n6qLIpTiBk748MIU.jpg	J	1	2021
+s	Just a Little Game- Os Bastidores da LOUD	https://image.tmdb.org/t/p/w185/lMCSktxVOhvvTqInq6jGdngyK7.jpg	J	1	2021
+s	Just Beyond		J	1	2021
+s	Just Beyond / A Escola do Além	https://image.tmdb.org/t/p/w185/mkUTR0Z59PdsDUGbjaPW48qdexB.jpg	J	1	2021
+s	Kageki Shojo!!	https://image.tmdb.org/t/p/w185/jee2p5CXSIS9V5Vxx0Uwe9Qr1Hb.jpg	K	0	2021
+s	Kaginado	https://image.tmdb.org/t/p/w185/lQXXtlIQYlw4D73mgFQPkrW5FU9.jpg	K	0	2021
+s	Kamikaze: Em Queda Livre	https://image.tmdb.org/t/p/w185/lqxDudAaELeDNahvUfvNcaqk4UJ.jpg	K	0	2021
+s	Kamp Koral: Bob Esponja, Primeiros Anos!	https://image.tmdb.org/t/p/w185/x3NaV8nqruqxn27I91A9RmD906x.jpg	K	0	2021
+s	Katla	https://image.tmdb.org/t/p/w185/vRPDQP51i1Z2RuoIQaxVSj7Pd5R.jpg	K	0	2021
+s	Kemono Jihen	https://image.tmdb.org/t/p/w185/1ON3UrcmyECZAMug7htkszoNoMC.jpg	K	0	2021
+s	Ken e Barbie: O Casal Assassino	https://image.tmdb.org/t/p/w185/rGXIiHIJ1RmZ4FBCjddL4n9GHNK.jpg	K	0	2021
+s	Kenan	https://image.tmdb.org/t/p/w185/6aQRh17CO64vLMYpGw7nXO2l7MA.jpg	K	0	2021
+s	KEVIN CAN FK HIMSELF	https://image.tmdb.org/t/p/w185/wW8j4xiU27ZClUpkSP6si3x8BHA.jpg	K	0	2021
+s	Kid Cosmic	https://image.tmdb.org/t/p/w185/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg	K	0	2021
+s	Kin	https://image.tmdb.org/t/p/w185/2wTsgQQBruGQcjM0PjFr5l5MjEw.jpg	K	0	2021
+s	King of Boys- The Return of the King	https://image.tmdb.org/t/p/w185/pnqDRMEy1iTFUR7QXFV5CDg7KZw.jpg	K	1	2021
+s	Kitz	https://image.tmdb.org/t/p/w185/c7mFWh4uLhX99CP16YiVHmhBydI.jpg	K	1	2021
+s	Komi Can't Communicate	https://image.tmdb.org/t/p/w185/dPaI9Ho4k4ZhNgPyRIkfEyiA2K7.jpg	K	1	2021
+s	Komi San Wa Comyushou Desu	https://image.tmdb.org/t/p/w185/dPaI9Ho4k4ZhNgPyRIkfEyiA2K7.jpg	K	1	2021
+s	Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu yori mo Kusogee Dattara	https://image.tmdb.org/t/p/w185/cfcYACAPhL9fcPboZR1ctEqJrKQ.jpg	K	1	2021
+s	L'Opéra: Nos Bastidores do Balé	https://image.tmdb.org/t/p/w185/9m0cmQ3AHlSUA87xemruEXOJcio.jpg	L	0	2021
+s	La Brea: A Terra Perdida	https://image.tmdb.org/t/p/w185/t6rzMbwNnw6ObRBYds02vrkDuS9.jpg	L	0	2021
+s	Labirinto do Medo	https://image.tmdb.org/t/p/w185/7rK54N2syAPP7iVpDFuO3NMnqoQ.jpg	L	0	2021
+s	Landscapers	https://image.tmdb.org/t/p/w185/gdtEDSv1j6HXRHheQfUYCiJk7G5.jpg	L	0	2021
+s	Largados e Pelados Brasil	https://image.tmdb.org/t/p/w185/vburQYEJYCjPVj3VMFc1tbABlXp.jpg	L	0	2021
+s	Largados, Pelados e Apaixonados	https://image.tmdb.org/t/p/w185/n3k3IemMuxBmEbFYiXvNDRA3VUf.jpg	L	0	2021
+s	Largados,Pelados e Solitários	https://image.tmdb.org/t/p/w185/iSpnkLFAKwQLzjRayqV2CT3F5px.jpg	L	0	2021
+s	Last Chance U- Basketball	https://image.tmdb.org/t/p/w185/s31DU5sL0NFkRUAiXyQl18Icptr.jpg	L	0	2021
+s	Latin Flow	https://image.tmdb.org/t/p/w185/a6uaDne4gH8Kp0Svk8iCuf6p5gQ.jpg	L	0	2021
+s	Launchpad	https://image.tmdb.org/t/p/w185/yDISW8od84Ow8eVajWH5CtIWgzl.jpg	L	0	2021
+s	Law & Order: Crime Organizado	https://image.tmdb.org/t/p/w185/z8tLxw6vBGC3RKkuuokH30WcJ1e.jpg	L	0	2021
+s	Lendas da Marvel	https://image.tmdb.org/t/p/w185/5GKRz38rqy2B45fj3T4MR6sJxAm.jpg	L	1	2021
+s	Leoa	https://image.tmdb.org/t/p/w185/yzZeZAMsfgcBG2QtR21x0Luznbt.jpg	L	1	2021
+s	Leonardo Da Vinci	https://image.tmdb.org/t/p/w185/dDjLdoDSNsttWDVu8FZmQs4fESK.jpg	L	1	2021
+s	Lexa- Mostra Esse Poder	https://image.tmdb.org/t/p/w185/nN8XKI3vv5bmLxVd2JIYX8dGG2g.jpg	L	1	2021
+s	Light On Me	https://image.tmdb.org/t/p/w185/7MV2yrUSIYQ3rCn5kBaxh4aLfcy.jpg	L	1	2021
+s	Linha de Combate	https://image.tmdb.org/t/p/w185/oHwyI32ZzyPmmWOb54bW90nSgCm.jpg	L	1	2021
+s	Link Click	https://image.tmdb.org/t/p/w185/8uBae3fsFRhYNrNBxuWJCXlBFKE.jpg	L	1	2021
+s	Lockdown Americano & Desbancando Borat	https://image.tmdb.org/t/p/w185/flEQeImhhciXu77EKMnR7LEVswx.jpg	L	1	2021
+s	Loki	https://image.tmdb.org/t/p/w185/2TwPJfPiBI2lVrofggw3H0b4cDC.jpg	L	1	2021
+s	LOL: Se Rir, Já Era!	https://image.tmdb.org/t/p/w185/ubEJkfegbWR7iDmA33iDdseBI0C.jpg	L	0	2021
+s	Loucos Um Pelo Outro	https://image.tmdb.org/t/p/w185/85lplXihprxYm2gIxVH4Mh7Y1fD.jpg	L	2	2021
+s	Love Me	https://image.tmdb.org/t/p/w185/sHeLDWexDAjxRALv4Yi0oaT0UCB.jpg	L	2	2021
+s	LOVE: A História de Lisey	https://image.tmdb.org/t/p/w185/xpsJPsgK8x9hNIp0NLBJ90iDPGh.jpg	L	0	2021
+s	Lua de Mel Mortal	https://image.tmdb.org/t/p/w185/dfPJ7lJ1ezBWvRGengWLIPDc994.jpg	L	2	2021
+s	Ludmilla: Rainha da Favela	https://image.tmdb.org/t/p/w185/v8J2qh6bPQKFYu2AaCwr0bCBTLz.jpg	L	2	2021
+s	Luna Park	https://image.tmdb.org/t/p/w185/fGABVcpMTfnvjZQ2s50DvTrCqxQ.jpg	L	2	2021
+s	Lupin	https://image.tmdb.org/t/p/w185/sOUWRai0215iUSMackrZx3Y1j05.jpg	L	2	2021
+s	MacGruber	https://image.tmdb.org/t/p/w185/4k4weoS5xQsUiEfsEPWlfhtmZKW.jpg	M	0	2021
+s	Made for Love	https://image.tmdb.org/t/p/w185/4FsrPwd2umUjl2T5BExVPTlI85u.jpg	M	0	2021
+s	Magias & Miados	https://image.tmdb.org/t/p/w185/vhgh0RZgN3h54Xlpvuz6Atruq7W.jpg	M	0	2021
+s	Magnolia Table: Receitas com Joanna Gaines	https://image.tmdb.org/t/p/w185/dKrlJHHsFg683fYW8H1BDJkYfRj.jpg	M	0	2021
+s	Maid	https://image.tmdb.org/t/p/w185/4brWcSXdH31BZUTtRTHj2BYFe6M.jpg	M	0	2021
+s	Maior a Luta	https://image.tmdb.org/t/p/w185/iVnRSfB0mVQ7sg6YcMmjC40xtM7.jpg	M	0	2021
+s	MalaYerba	https://image.tmdb.org/t/p/w185/gwRKia3GIOgfIGhPDp0eC882sSV.jpg	M	0	2021
+s	Manhãs de Setembro	https://image.tmdb.org/t/p/w185/tJ1XKPR4C3jTQKVgO9zu5ENtTla.jpg	M	1	2021
+s	Maradona: Conquista de um Sonho	https://image.tmdb.org/t/p/w185/yRPignkKlzde0SDRkXwbPn80nFa.jpg	M	1	2021
+s	Marasli: O Protetor	https://image.tmdb.org/t/p/w185/r8kHGsmdmZhxdteddgQbLIGrrE9.jpg	M	1	2021
+s	Mare of Easttown	https://image.tmdb.org/t/p/w185/4oVWbd2NKglFG9UO46VhW4v6nFD.jpg	M	1	2021
+s	Mars Red	https://image.tmdb.org/t/p/w185/bcW9uMdddRl8CJGylBNv9jUlSZY.jpg	M	1	2021
+s	Marvel Studios - Avante	https://image.tmdb.org/t/p/w185/5vka0VyfgB7xNUAdQ3dOmwBeBdQ.jpg	M	1	2021
+s	Marvel's M.O.D.O.K.	https://image.tmdb.org/t/p/w185/2kXRzRjQZs9kAIm3K9MkQgsZR9C.jpg	M	1	2021
+s	Matchbox Adventures	https://image.tmdb.org/t/p/w185/iZ35vg5AkKWsG17xzOWkPYBv2Uw.jpg	M	2	2021
+s	Maya e os 3 Guerreiros	https://image.tmdb.org/t/p/w185/X8Ixp3jxpuEI1xYBakdhGMZmHj.jpg	M	2	2021
+s	McCartney 3,2,1	https://image.tmdb.org/t/p/w185/zgheM4XlGVYvwwpLydpykLzmk1X.jpg	M	2	2021
+s	Me Tira Daqui	https://image.tmdb.org/t/p/w185/p1QrNWkuDwqDg8UP8OeMhr3noSa.jpg	M	2	2021
+s	Medíocres	https://image.tmdb.org/t/p/w185/aEdw8bLOiiepPXlHJLSrHHxxOb0.jpg	M	2	2021
+s	Meikyuu Black Company	https://image.tmdb.org/t/p/w185/oI8GUl7CPzlEXwjtPJfjnudbsp4.jpg	M	2	2021
+s	Melancholia		M	2	2021
+s	Melhores Cachorros	https://image.tmdb.org/t/p/w185/ytuxWxP1lSgG2YKiXlXn1ffYREy.jpg	M	2	2021
+s	Memórias do 11 de Setembro	https://image.tmdb.org/t/p/w185/tjJgPR5dH0okETaGazaJhLsoaES.jpg	M	2	2021
+s	Men in Kilts- A Roadtrip with Sam and Graham	https://image.tmdb.org/t/p/w185/6XxC7cnwRxBQ0wgb2oUdHb0XO23.jpg	M	2	2021
+s	Mergulhando Em Seu Sorriso	https://image.tmdb.org/t/p/w185/eC1eIItfAFKtURgDTgGG27DCled.jpg	M	2	2021
+s	Mestres de Ferro	https://image.tmdb.org/t/p/w185/gZWZxoeTYWEweD2nzUHs75axdLO.jpg	M	3	2021
+s	Mestres do Universo: Salvando Eternia	https://image.tmdb.org/t/p/w185/aqyucpcb7cZWfmQE0H9MwLq5OLL.jpg	M	3	2021
+s	Meu Amigo Bussunda	https://image.tmdb.org/t/p/w185/2dTxtR9kUMfgTdTHc3nGphG24yQ.jpg	M	3	2021
+s	Meu Amor: Seis Histórias de Amor Verdadeiro	https://image.tmdb.org/t/p/w185/lzWNo5qRRvZ0SkmoFgnJ62EtMk.jpg	M	3	2021
+s	Meu colega de quarto é um Gumiho	https://image.tmdb.org/t/p/w185/z5hWZAnMnvVJS8K6NNrbUbl8W29.jpg	M	3	2021
+s	Meu Pai e Outros Vexames	https://image.tmdb.org/t/p/w185/yGz6d9wdK3zndUmrivt3E2JLmop.jpg	M	3	2021
+s	Meu Pai é Inventor	https://image.tmdb.org/t/p/w185/uY2FxCPdIujv7RZiWlO7IVWIgZs.jpg	M	3	2021
+s	Meu Querido Guardião	https://image.tmdb.org/t/p/w185/5KtlIlgTfMyfS0ugMsaAPbrAu2v.jpg	M	3	2021
+s	Mieruko-chan	https://image.tmdb.org/t/p/w185/oI3XhfpVoXRBdA7orxPsFkKcWKU.jpg	M	3	2021
+s	Mil Colmilhos	https://image.tmdb.org/t/p/w185/1UOGZ3kiqqimS7y9v3Otbk5tbUN.jpg	M	3	2021
+s	Minha Vida Nada Ortodoxa	https://image.tmdb.org/t/p/w185/iiOlS9qlHbNUqkz6KF3eRKGr2wL.jpg	M	4	2021
+s	Minta Comigo	https://image.tmdb.org/t/p/w185/e9PMTIbONdNXsCnjEGEsnCokiOp.jpg	M	4	2021
+s	Missa da Meia-Noite	https://image.tmdb.org/t/p/w185/rka8ibtD6HayiEJmb6rns47lyAL.jpg	M	4	2021
+s	Mistérios Bíblicos	https://image.tmdb.org/t/p/w185/jXfPZgXURWBNRj7EB07QYTVZvaj.jpg	M	4	2021
+s	Mistérios e Lendas da História	https://image.tmdb.org/t/p/w185/w7pFNTnSXY8ss9bKBruyIE1aUgd.jpg	M	4	2021
+s	Mistérios no Alasca	https://image.tmdb.org/t/p/w185/kTuMlTTo3xfirw4dnTtZXq9UpyR.jpg	M	4	2021
+s	Mito e Magnata: John Delorean	https://image.tmdb.org/t/p/w185/zlECyoV9XINpkunjOOoJDtOD8ew.jpg	M	4	2021
+s	Molly McGee e o Fantasma	https://image.tmdb.org/t/p/w185/jYJhHHHNgtsIhpOXF8ulWqaiGt.jpg	M	4	2021
+s	Money ID - A Identidade do Dinheiro	https://image.tmdb.org/t/p/w185/dgCqZzwdVIshW4x02vhDRkZCjIm.jpg	M	4	2021
+s	Monstros da Montanha: Em Volta da Fogueira	https://image.tmdb.org/t/p/w185/klFgqUVV4epjnP7K7xGOkLRZkSc.jpg	M	5	2021
+s	Monstros Invisíveis	https://image.tmdb.org/t/p/w185/pD98HqisRAUj3DT7hVnqNwWPLtC.jpg	M	4	2021
+s	Monstros no Trabalho	https://image.tmdb.org/t/p/w185/uDLxE0gaNqRmIWbFZkAvnsUNWkx.jpg	M	5	2021
+s	Moonshine	https://image.tmdb.org/t/p/w185/jDhM8gMmzOMxmg8FC0VEf2DMaNb.jpg	M	5	2021
+s	Moranguinho na Cidade Grande	https://image.tmdb.org/t/p/w185/uCQmtZtCeU2IKLLioMpNLPVjFf8.jpg	M	5	2021
+s	Mr. Corman	https://image.tmdb.org/t/p/w185/iF1Pcvb65NscURXjjEQEDxvYysM.jpg	M	5	2021
+s	Mundo CurioZoo	https://image.tmdb.org/t/p/w185/geBJZLAD3DK8AJcubakAEeB99b3.jpg	M	5	2021
+s	Murder Drones	https://image.tmdb.org/t/p/w185/z6fAKaN2F9jogQIdcHUHNVsiFNV.jpg	M	5	2021
+s	Mushoku Tensei: Jobless Reincarnation	https://image.tmdb.org/t/p/w185/tn2mxPYSSUPHgfcAe5SCga1DO0i.jpg	M	5	2021
+s	Muteking the Dancing Hero	https://image.tmdb.org/t/p/w185/6iKJnXWmCu1VjaYNRAPBRTqyIxN.jpg	M	6	2021
+s	Muv-Luv Alternative	https://image.tmdb.org/t/p/w185/wAdn6rxFeAYGV5FdtNTO2urzReL.jpg	M	6	2021
+s	My Beautiful Man	https://image.tmdb.org/t/p/w185/amMQCozpaWqt2RRoldYkMRliF9S.jpg	M	6	2021
+s	My Name	https://image.tmdb.org/t/p/w185/ncAKKmr1sfFhQvn6LeGTY2QBge.jpg	M	6	2021
+s	My Sweet Dear	https://image.tmdb.org/t/p/w185/gD5OtWUZqDEEsZ2Csty4VoiThHL.jpg	M	6	2021
+s	Mãe Só Tem Duas	https://image.tmdb.org/t/p/w185/v3S0wWlKharBKR0kHHof7uRXq9H.jpg	M	6	2021
+s	Na Cola dos Assassinos	https://image.tmdb.org/t/p/w185/o8zvNqHlWR3aPTRDjmKM2cib48c.jpg	N	0	2021
+s	Na Fazenda com Jeremy Clarkson	https://image.tmdb.org/t/p/w185/soOXeA6OZLB597PkjvXwmgQNMdM.jpg	N	0	2021
+s	Na Linha de Frente	https://image.tmdb.org/t/p/w185/3z1k6NG9YJfkhzPigPDSwAMkT05.jpg	N	0	2021
+s	Na Mira do Fogo	https://image.tmdb.org/t/p/w185/6fIA8mVfz6xtJzgpTHmArWwevyF.jpg	N	0	2021
+s	Nagatoro-san	https://image.tmdb.org/t/p/w185/kbJoQBdl9PONnLfjGQFSwn6ZGbB.jpg	N	0	2021
+s	Naked Attraction Os Mais Atrevidos	https://image.tmdb.org/t/p/w185/dXmXz4Nm6Qh2YcHGygoVR2oU0bn.jpg	N	0	2021
+s	National Geographic: As Várias Faces da Terra	https://image.tmdb.org/t/p/w185/dI84EWPQFXoYhjEmCHSkojpFasU.jpg	N	0	2021
+s	Navillera	https://image.tmdb.org/t/p/w185/8XNj2fN7TwSazpRfvE27VJA65SJ.jpg	N	0	2021
+s	NCIS Havaí: Investigações Criminais	https://image.tmdb.org/t/p/w185/umQMuK0eWy5lVVOg2COeOJ0rjDf.jpg	N	0	2021
+s	New Kids in the Wild	https://image.tmdb.org/t/p/w185/xxMItgjyvpSa514ips7Gj8McowQ.jpg	N	0	2021
+s	Night Stalker: Tortura e Terror	https://image.tmdb.org/t/p/w185/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg	N	1	2021
+s	Nos Tempos do Imperador	https://image.tmdb.org/t/p/w185/5YW1k4mFB17STW4jy9mLGwHe53m.jpg	N	1	2021
+s	Nosso Eterno Verão	https://image.tmdb.org/t/p/w185/8w44hUnFZIuK6plchcGzcW2mPU4.jpg	N	1	2021
+s	Nostradamus: Fim dos Dias	https://image.tmdb.org/t/p/w185/xGzc0ThqzCsmJMjFuHmm0v35V6v.jpg	N	1	2021
+s	Nove Desconhecidos	https://image.tmdb.org/t/p/w185/fJ8bwi8z044qpHHFoyMFnPts4QW.jpg	N	2	2021
+s	Não Foi Minha Culpa: México	https://image.tmdb.org/t/p/w185/pAduljm45lOktb80fItRx1wuRbu.jpg	N	2	2021
+s	Nós, Os Filhos da Estação Zoo	https://image.tmdb.org/t/p/w185/tXulRafHUB33uN90oMcPijXcKVF.jpg	N	2	2021
+s	O Arsenal dos Espiões	https://image.tmdb.org/t/p/w185/qE58fDadsNnGJzRrP3T1lefKrsK.jpg	O	0	2021
+s	O Assassino da Capa de Chuva: Caça ao Serial Killer Coreano	https://image.tmdb.org/t/p/w185/7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg	O	0	2021
+s	O Assassino do Rio Green Caca Ao Monstro	https://image.tmdb.org/t/p/w185/fJ7r8NHXqmEXMN9fZaQnFZQl6gz.jpg	O	0	2021
+s	O Caso Evandro	https://image.tmdb.org/t/p/w185/90xXYiJ8BxCVsJkt3r8b0KVFZaM.jpg	O	0	2021
+s	O Desaparecimento de Birgit Meier	https://image.tmdb.org/t/p/w185/jUjfNRuPbCTbHAYNeTmWc475P9D.jpg	O	1	2021
+s	O Desconhecido Mundo Animal	https://image.tmdb.org/t/p/w185/fyNEHzwGgs3EVBQW3xAGKdh2vZp.jpg	O	1	2021
+s	O Diagnóstico	https://image.tmdb.org/t/p/w185/3HWo4tKt0Y6k1pdkNNHZHnVPqxf.jpg	O	1	2021
+s	O Dono de Kingstown	https://image.tmdb.org/t/p/w185/aoZm9TTbxHfexecDoEiiYWvft3p.jpg	O	1	2021
+s	O Encontro com Dragao	https://image.tmdb.org/t/p/w185/imilFxJWV7JBdzT4JLnoi8mAF8c.jpg	O	1	2021
+s	O Estrangulador em Série	https://image.tmdb.org/t/p/w185/12QnWoshOcHnY50tZ52taTY6wxn.jpg	O	1	2021
+s	O Exótico Dr. Ole	https://image.tmdb.org/t/p/w185/l5g8WZAQVVmZ10zaqkkXCuCtnMU.jpg	O	1	2021
+s	O Falsificador Mórmon	https://image.tmdb.org/t/p/w185/pmoi9rbtAmcqQOLFN1LbsAHIjyO.jpg	O	1	2021
+s	O Grande Jogo	https://image.tmdb.org/t/p/w185/t8yeFtdh3FIlOYa5Yve6QWFHXtp.jpg	O	1	2021
+s	O Homem das Castanhas	https://image.tmdb.org/t/p/w185/bKo9d4eFhytfIWm3ptsJd5pHdK2.jpg	O	1	2021
+s	O Hospital	https://image.tmdb.org/t/p/w185/uEYRAaySa3peGkxMcSVOooWnDEM.jpg	O	1	2021
+s	O Inocente	https://image.tmdb.org/t/p/w185/1u6MAHNAgheFMxTt9YF9bz9KHQH.jpg	O	2	2021
+s	O Internato: Las Cumbres	https://image.tmdb.org/t/p/w185/4XTMBc5nxNG67JFe2yT1ViHES3u.jpg	O	2	2021
+s	O Juiz do Diabo	https://image.tmdb.org/t/p/w185/alnaDoWhQCEnQrdmK7RcC1b0dV.jpg	O	2	2021
+s	O Legado de Júpiter	https://image.tmdb.org/t/p/w185/1RFKW55GHQShX07TdXFHvGFjZKI.jpg	O	2	2021
+s	O Livro de Boba Fett	https://image.tmdb.org/t/p/w185/ptSA0gnrXuJSa5YRqn7Gj5SwFFR.jpg	O	2	2021
+s	O Maior Roubo de Arte de Todos os Tempos	https://image.tmdb.org/t/p/w185/ncDBeRjalCMwmPs9yBv4KfNZrEo.jpg	O	2	2021
+s	O Mar da Tranquilidade	https://image.tmdb.org/t/p/w185/tF4dl94nLabniP1TDeGa61OZTQI.jpg	O	2	2021
+s	O Mistério da Fazenda Blind Frog	https://image.tmdb.org/t/p/w185/xVfxcXJHnapHD1p0zQG18eUIZQz.jpg	O	2	2021
+s	O Mistério das Mortes de Burari	https://image.tmdb.org/t/p/w185/3swYt3m0WeWkzXImj1a18TafVMm.jpg	O	2	2021
+s	O Mistério de Chapelwaite	https://image.tmdb.org/t/p/w185/hiXS2dAV2JlmJxdZK3rtBCGbcbJ.jpg	O	2	2021
+s	O Mito de Sísifo	https://image.tmdb.org/t/p/w185/pnM9ENKOtqztN2mTSvjowyMWpEr.jpg	O	2	2021
+s	O Mundo de Karma	https://image.tmdb.org/t/p/w185/aj3pBdQrjmJ7tbOsXSfwTuHC9jR.jpg	O	2	2021
+s	O Mundo dos Animais	https://image.tmdb.org/t/p/w185/3t22emoD5FpDCHKVmdY4ISCbNag.jpg	O	2	2021
+s	O Mundo dos Centauros	https://image.tmdb.org/t/p/w185/2klp8BwNDbmV5pfBSWhNjr1MktC.jpg	O	2	2021
+s	O Outro Lado do Amor	https://image.tmdb.org/t/p/w185/rj0vp8ujUeoZA8q6N7eNCJv6HGG.jpg	O	3	2021
+s	O Paraíso e a Serpente	https://image.tmdb.org/t/p/w185/vbaen62LtRtEmrQjE7EkZ1pnQyI.jpg	O	3	2021
+s	O Plano é Esse	https://image.tmdb.org/t/p/w185/6vZ4O8dqUiQVAYJMY2W9H4w6cWH.jpg	O	3	2021
+s	O Programa: 90 Dias Longe das Drogas	https://image.tmdb.org/t/p/w185/cSQj21Ii1r8PCjBd92j5Uz85QsD.jpg	O	3	2021
+s	O Psiquiatra ao Lado	https://image.tmdb.org/t/p/w185/ieWve8oBT3PuT4e7ohtGp2mgmsN.jpg	O	3	2021
+s	O Rei de Porcelana	https://image.tmdb.org/t/p/w185/xiwbHmrFqC2UJejuHsKGYoYegbi.jpg	O	3	2021
+s	O Reino Perdido dos Piratas	https://image.tmdb.org/t/p/w185/kqU5UF01hIheEXVRzG1pCFchjLy.jpg	O	3	2021
+s	O Resort Zoobak	https://image.tmdb.org/t/p/w185/udCwlz71g5867NgwT8wfwJs43ok.jpg	O	3	2021
+s	O Restaurante da Bruxa	https://image.tmdb.org/t/p/w185/iidxi1KoJw4nwzBIeLrKnVbnmdM.jpg	O	3	2021
+s	O Segredo das Baleias	https://image.tmdb.org/t/p/w185/cX8AuzY7xhWnFAROk28FuwVicJr.jpg	O	4	2021
+s	O Show do Patrick Estrela	https://image.tmdb.org/t/p/w185/1g7pzfqsQdz2ZISXQsW4vITezcY.jpg	O	4	2021
+s	O Show do Sábado	https://image.tmdb.org/t/p/w185/vHB2sMGWVjknajaKYhRPutJyQDd.jpg	O	4	2021
+s	O Símbolo Perdido de Dan Brown	https://image.tmdb.org/t/p/w185/7OaVmn2qKK9dcfsOzk68XM7UhEL.jpg	O	4	2021
+s	O Taxista	https://image.tmdb.org/t/p/w185/qDLhCBbl7eUSesMSV9rYqHR8qwW.jpg	O	4	2021
+s	O Tempo ao Seu Lado	https://image.tmdb.org/t/p/w185/zmpm5Z1Fn6kPA7mV8sJ4zrT9Djv.jpg	O	4	2021
+s	O Tempo Que Te Dou	https://image.tmdb.org/t/p/w185/loAhiXxBZj3TwZlNwNho1AA5AWL.jpg	O	4	2021
+s	O Terráqueo	https://image.tmdb.org/t/p/w185/oVpTQgsjFPAomcw8jKaE4IwFteB.jpg	O	4	2021
+s	O Traficante	https://image.tmdb.org/t/p/w185/vyhYqKvE2Hv5PGE5bKFMuwuFCrd.jpg	O	4	2021
+s	O Último Grande Peixe	https://image.tmdb.org/t/p/w185/1PSaVHGWAsM24PAtkvDwPsRzXOp.jpg	O	4	2021
+s	O Último Verão	https://image.tmdb.org/t/p/w185/sPKU4NwcePbkNHEqtl1WdJdiouU.jpg	O	4	2021
+s	Obama: Em busca de uma União mais Perfeita	https://image.tmdb.org/t/p/w185/cx2oOEQHvNdrhTLdXrmoKzim2Xq.jpg	O	4	2021
+s	Obey Me!	https://image.tmdb.org/t/p/w185/5ep1f35JBQqM9XbcM0rsFhhuddL.jpg	O	4	2021
+s	Ocean Wreck Investigation	https://image.tmdb.org/t/p/w185/f31gBJ7huojGJxw0dctm3wrXAz8.jpg	O	5	2021
+s	Odd Taxi	https://image.tmdb.org/t/p/w185/9zLfAyCGLBYbSK7lEQpAY5BRBrc.jpg	O	5	2021
+s	Odo	https://image.tmdb.org/t/p/w185/o6Uom6mVkHJsghzMFuFA3W6Kc5l.jpg	O	5	2021
+s	Olá, Jack! – Um programa sobre gentileza	https://image.tmdb.org/t/p/w185/oD2wVMc9xKyIAztICi9iIy4TCIi.jpg	O	5	2021
+s	Olá? Sou Eu!	https://image.tmdb.org/t/p/w185/5dqEZ3PuUxJ8mtncgNYQ2R5EuPw.jpg	O	5	2021
+s	Onda de 100 Pés	https://image.tmdb.org/t/p/w185/6wCE5PEOsLsTQcmY7ZumEw1PubV.jpg	O	5	2021
+s	Onde Está Meu Coração	https://image.tmdb.org/t/p/w185/nmnRgU0HvfsTHcc9LfI1YlExCJc.jpg	O	5	2021
+s	One the Woman	https://image.tmdb.org/t/p/w185/eL0hVIFqlcIDyKFfNvp67eHNxTU.jpg	O	5	2021
+s	Onision: Abuso na Internet	https://image.tmdb.org/t/p/w185/fyQl6QdvoUnrULxQxIUK6Fq5w5H.jpg	O	5	2021
+s	Only Murders in the Building	https://image.tmdb.org/t/p/w185/8uYitjfCqJLdehIj0Q6RcMfyI8V.jpg	O	5	2021
+s	Operação Naufrágios	https://image.tmdb.org/t/p/w185/cDq3rEEnF03E4X7zyt1NUWrPBJl.jpg	O	5	2021
+s	Ordinary Joe	https://image.tmdb.org/t/p/w185/fAse8siiwhuT24h0oaindlriFj8.jpg	O	6	2021
+s	Ore dake Haireru Kakushi Dungeon	https://image.tmdb.org/t/p/w185/3VNinMIgdqOoldpd5MBmul74wN8.jpg	O	6	2021
+s	Orgulho Alem da Tela	https://image.tmdb.org/t/p/w185/gIF5IRmBUZDm2s5Z8vns0qdIUl5.jpg	O	6	2021
+s	Os Assassinatos de Starved Rock	https://image.tmdb.org/t/p/w185/9ozCkD6P1oEGD3LzrNkBV3dh4d1.jpg	O	6	2021
+s	Os Ausentes	https://image.tmdb.org/t/p/w185/5RB1EzP92ex0xeNSBfEAYKKQMyG.jpg	O	6	2021
+s	Os Contatinhos de Lauren	https://image.tmdb.org/t/p/w185/qseiaPdb5gtgig64uDwDiM3Rl5o.jpg	O	6	2021
+s	Os Coroas da Goldie		O	6	2021
+s	Os Enviados	https://image.tmdb.org/t/p/w185/rCuFMVR6Tovsl8VlTzrJn4Njqk6.jpg	O	6	2021
+s	Os Filhos de Sam: Loucura e Conspiração	https://image.tmdb.org/t/p/w185/qpu7dSBQtTZv3FrdnoBnkraimPU.jpg	O	6	2021
+s	Os Homens que Venderam a Copa do Mundo	https://image.tmdb.org/t/p/w185/iWvPpwaXNdXwTfq9PruTrl3eY9h.jpg	O	6	2021
+s	Os Irregulares de Baker Street	https://image.tmdb.org/t/p/w185/gP7bD2RpKdCAGmeu5W7fHgCeMrK.jpg	O	7	2021
+s	Os Manos do Além: Quando as Luzes se Apagam		O	7	2021
+s	Os Mestres da Fritura	https://image.tmdb.org/t/p/w185/la4KfrDkxkMtjN2uojL5ILCugtu.jpg	O	7	2021
+s	Os Mãos de Vaca	https://image.tmdb.org/t/p/w185/phQiQNQWtVvZGjxjstA2YFZbmyw.jpg	O	7	2021
+s	Os Segredos de Anna	https://image.tmdb.org/t/p/w185/aOtJnvizGnLl9H5q8JF3lE2E9Lj.jpg	O	7	2021
+s	Os Sustos Ocultos de Frankelda	https://image.tmdb.org/t/p/w185/kV09Ni2ua20Z5C3xcpLBL9rFVS.jpg	O	7	2021
+s	Our Kind of People	https://image.tmdb.org/t/p/w185/qhXFRWEn8u24eYwujk9PfLLB7uS.jpg	O	7	2021
+s	Ousama Ranking	https://image.tmdb.org/t/p/w185/gaK5RosxmhRAtE2sX757dyICLJM.jpg	O	8	2021
+s	Paint with Love	https://image.tmdb.org/t/p/w185/zGSI2DVxyTPp0gSUbpJEk7XIokJ.jpg	P	0	2021
+s	Panic	https://image.tmdb.org/t/p/w185/sPrDP1qbPXOyFe2NNNi5olUuxg7.jpg	P	0	2021
+s	Para - We Are King		P	0	2021
+s	Para Sempre	https://image.tmdb.org/t/p/w185/t46c8O4Ts86bHLqdxxFfvs0OpFz.jpg	P	0	2021
+s	Parot	https://image.tmdb.org/t/p/w185/jdbFmEno4uNTDGGyax1sNTjPQfj.jpg	P	0	2021
+s	Passaporte para Liberdade	https://image.tmdb.org/t/p/w185/gfo0JAzFeh6F8j4VjYJozcpkbxc.jpg	P	0	2021
+s	Pearl Harbor: Minuto a Minuto	https://image.tmdb.org/t/p/w185/4HoFB4MTXqUeHT2R26XMGtjG5if.jpg	P	0	2021
+s	Pequena Ellen	https://image.tmdb.org/t/p/w185/raBHCaTOe7bKdwP7rpSpu5rO0ka.jpg	P	1	2021
+s	Pernille	https://image.tmdb.org/t/p/w185/tjT2dg8dwpSYgTtZuXEZYrWeOX7.jpg	P	1	2021
+s	Pet Stars	https://image.tmdb.org/t/p/w185/8tKNS1XV0DlhT1FIOLqTYOtrF0p.jpg	P	1	2021
+s	Physical	https://image.tmdb.org/t/p/w185/rViN9CbQcR1QB04c2D34m1O6KvX.jpg	P	1	2021
+s	Pig Royalty	https://image.tmdb.org/t/p/w185/q7V0zwE5yedYVHuKPoMd1Uu4fTf.jpg	P	1	2021
+s	Pintando com John	https://image.tmdb.org/t/p/w185/vOUXIPOnd3CC7L5ubzCTKxWX0yA.jpg	P	2	2021
+s	Pinóquio e seus Amigos	https://image.tmdb.org/t/p/w185/CJeA3P8p5sqrDb9NmmKrQkq5sm.jpg	P	2	2021
+s	Pit Stop	https://image.tmdb.org/t/p/w185/boX6dfiael6rH1K6CAqMkrE6nHL.jpg	P	2	2021
+s	Platinum End	https://image.tmdb.org/t/p/w185/e2BG4cPMkgAI6maPutpZfQcl3X7.jpg	P	2	2021
+s	Poesia que Transforma	https://image.tmdb.org/t/p/w185/i4Yn7oMYYRRwUisDq8q0RJwNQZC.jpg	P	2	2021
+s	Polos Opostos	https://image.tmdb.org/t/p/w185/rmPBtMPNBnvKacIb56LgMSdkhGM.jpg	P	2	2021
+s	Ponto de Virada: 11/9 e a Guerra contra o Terror	https://image.tmdb.org/t/p/w185/7yZRXDEMQM9apn0u5awnNgV8cEj.jpg	P	2	2021
+s	Por Que Você É Assim?	https://image.tmdb.org/t/p/w185/bEeQkh4viZHrxnZzYR6y9xApYhO.jpg	P	2	2021
+s	Por Trás da Diversão	https://image.tmdb.org/t/p/w185/pp8rwhqrtyq4YemIGnzeWTDPL54.jpg	P	2	2021
+s	Por Trás de Seus Olhos	https://image.tmdb.org/t/p/w185/izM188jmhe3ULrwpjWCcYBa2zw8.jpg	P	2	2021
+s	Porni	https://image.tmdb.org/t/p/w185/tjT2dg8dwpSYgTtZuXEZYrWeOX7.jpg	P	2	2021
+s	Porque me visto elegantemente para o amor	https://image.tmdb.org/t/p/w185/zaE057o0yajVudHrTZaUlkL2v7Q.jpg	P	2	2021
+s	Posso Explicar	https://image.tmdb.org/t/p/w185/1GqmvUUS73mMRPuoAczcT6jqff4.jpg	P	3	2021
+s	Post Mortem: Ninguém Morre em Skarnes	https://image.tmdb.org/t/p/w185/n39bR1mhmRTcUsbbALzO5QlSsaD.jpg	P	3	2021
+s	Power Book III: Raising Kanan	https://image.tmdb.org/t/p/w185/7ByyA3tZNe5r5eLg9Oa6Z3n9o5D.jpg	P	3	2021
+s	Power Rangers: Força Animal	https://image.tmdb.org/t/p/w185/bIbl2G9baVu44sUqaa4pcIm9xQz.jpg	P	3	2021
+s	Predadores do Universo	https://image.tmdb.org/t/p/w185/rVRtJNQKLPrtNx5Ecns9HkQGDdf.jpg	P	3	2021
+s	Predestinado	https://image.tmdb.org/t/p/w185/pXPLaOh6SyNDlaE2mIfMcamcG0U.jpg	P	3	2021
+s	Pretty Hard Cases	https://image.tmdb.org/t/p/w185/logy60poXm2R5RKPE0YaArgcZv1.jpg	P	3	2021
+s	Pretty Smart	https://image.tmdb.org/t/p/w185/nR1UP7VoF9D7OZLcBWCWuPVqjjM.jpg	P	3	2021
+s	Primeiros Anos	https://image.tmdb.org/t/p/w185/x3NaV8nqruqxn27I91A9RmD906x.jpg	P	3	2021
+s	Prisão de Mentiras	https://image.tmdb.org/t/p/w185/dpGJBNPefSaPQmkS2PICLfwfkpf.jpg	P	3	2021
+s	Profecia do Inferno	https://image.tmdb.org/t/p/w185/wmb0qvVKIU4dFtPRopbx594Zzck.jpg	P	3	2021
+s	Professor T	https://image.tmdb.org/t/p/w185/jJ9SjrX7tEAwHigRq20TeANhH1Q.jpg	P	3	2021
+s	Project Scard: Praeter no Kizu	https://image.tmdb.org/t/p/w185/qyMM0PVhHNocADOGex4j2uyBQpL.jpg	P	3	2021
+s	Protetores do Pântano	https://image.tmdb.org/t/p/w185/1zKPLaqHrOGoI2ede8zKKXtwsCr.jpg	P	4	2021
+s	Puraore! Pride of Orange	https://image.tmdb.org/t/p/w185/jPgVFyhrZRPRbEZl6TpyTEptj0Z.jpg	P	4	2021
+s	Pé-Grande do Alasca: O Assassino	https://image.tmdb.org/t/p/w185/wNrDpCgMZpvrqZFEtOzYNvLeKzu.jpg	P	4	2021
+s	Q: No Olho da Tempestade	https://image.tmdb.org/t/p/w185/8Al8jHqAd7Cjh6EYBAbEe5FV5up.jpg	Q	0	2021
+s	Quanto Mais Vida, Melhor!	https://image.tmdb.org/t/p/w185/bMEkDQCNdzRxDvFuBROMaSDfBCg.jpg	Q	0	2021
+s	Queen of the Universe	https://image.tmdb.org/t/p/w185/qaXjnxkmYAKjkZSNJJIpfCQxnhp.jpg	Q	0	2021
+s	Quem Era Ela	https://image.tmdb.org/t/p/w185/iLCUF74vUwpOfHcWpoOuITK3boH.jpg	Q	0	2021
+s	Quem Está a Teu Lado	https://image.tmdb.org/t/p/w185/fSVVNUiM866nxLfxBPZRn2tycua.jpg	Q	0	2021
+s	Quem Matou Sara?	https://image.tmdb.org/t/p/w185/5BYyTmEqkYXIgdDPyEiAeAbhIsI.jpg	Q	0	2021
+s	Ragdoll	https://image.tmdb.org/t/p/w185/4SuKe17gSnxResXsbOwL77SpNT5.jpg	R	0	2021
+s	Ranking of Kings	https://image.tmdb.org/t/p/w185/gaK5RosxmhRAtE2sX757dyICLJM.jpg	R	0	2021
+s	Rattan	https://image.tmdb.org/t/p/w185/7iG3NZfZkyaxJSsJMerOkcZFgI8.jpg	R	0	2021
+s	Record of Ragnarok	https://image.tmdb.org/t/p/w185/m28Ey0LYoeqzx7mdJ25NVUqRueB.jpg	R	0	2021
+s	Red Election	https://image.tmdb.org/t/p/w185/mvmlsAfnk22XSJTDkwBoPtUobWt.jpg	R	0	2021
+s	Rede de Escuridão	https://image.tmdb.org/t/p/w185/szlrGF1bJabFO91RGrKNwL1bgWz.jpg	R	0	2021
+s	Redo of Healer	https://image.tmdb.org/t/p/w185/5OVWXeltSy2ZazkmfMMAPhhwWms.jpg	R	0	2021
+s	Refletidas	https://image.tmdb.org/t/p/w185/biUWMvbHnUFm2wrsZLEh69KZe8F.jpg	R	0	2021
+s	República Selvagem	https://image.tmdb.org/t/p/w185/6VgbfzIeBPYaq6hzCIZi0GEuESB.jpg	R	1	2021
+s	Reservation Dogs	https://image.tmdb.org/t/p/w185/t6hqwD5oQRGgNrZKN71BQYxteC1.jpg	R	1	2021
+s	Resident Alien	https://image.tmdb.org/t/p/w185/5van3ktOTqWr5lcixh5aR8NlqqW.jpg	R	1	2021
+s	Resident Evil: No Escuro Absoluto	https://image.tmdb.org/t/p/w185/xyQEqeCLAyHv43Nlh1nESbFqke4.jpg	R	1	2021
+s	Restaurando Casas de Fazenda	https://image.tmdb.org/t/p/w185/bvdPP4Oru7l468hdBFynlP5jNja.jpg	R	1	2021
+s	Retrospectiva 2021: Edição Globoplay	https://image.tmdb.org/t/p/w185/utfvHUoyudhB3QavKvcIvtsA2Y8.jpg	R	1	2021
+s	Reyka	https://image.tmdb.org/t/p/w185/t1aNw7x7YrXxyG1aPmXKGTuo0rJ.jpg	R	1	2021
+s	RFDS: Royal Flying Doctor Service	https://image.tmdb.org/t/p/w185/fFrIkxTASkznhAHtaGlEkkALfDO.jpg	R	0	2021
+s	Ridley Jones	https://image.tmdb.org/t/p/w185/6BzkRAldoqpolMuAmNa9XnbMw83.jpg	R	1	2021
+s	Ridley Jones: A Guardiã do Museu	https://image.tmdb.org/t/p/w185/6BzkRAldoqpolMuAmNa9XnbMw83.jpg	R	1	2021
+s	Rio Shore	https://image.tmdb.org/t/p/w185/6tjsY2ez4KiREhDJUGyWInjoYRz.jpg	R	1	2021
+s	Road Trip em Duas Rodas: Coreia	https://image.tmdb.org/t/p/w185/lTXIBpGH3ub2diJX3kbnzRroHdW.jpg	R	2	2021
+s	Rolling Kitchen Brasil	https://image.tmdb.org/t/p/w185/vL0xApc1QEcOOA1pQ6vOZrR0sj5.jpg	R	2	2021
+s	Roubos Inacreditáveis	https://image.tmdb.org/t/p/w185/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg	R	2	2021
+s	Round 6	https://image.tmdb.org/t/p/w185/6gcHdboppvplmBWxvROc96NJnmm.jpg	R	2	2021
+s	Rumble Garanndoll	https://image.tmdb.org/t/p/w185/vhAjlkMNe5bEafBNOYe6xO6un7t.jpg	R	2	2021
+s	Rumo ao Desconhecido: Especial De Volta para o Futuro	https://image.tmdb.org/t/p/w185/4RvOtsGW7XMpAWRyB1WPU8DP3bp.jpg	R	2	2021
+s	Rumo às Estrelas	https://image.tmdb.org/t/p/w185/d2i50h29kl72iLhMsCSqvhf5lbd.jpg	R	2	2021
+s	Run the World	https://image.tmdb.org/t/p/w185/bsMOr1rfG0Vk5sneiWQVegYHfSv.jpg	R	2	2021
+s	Russell Howard: Lubrificante	https://image.tmdb.org/t/p/w185/xu4AaDy0q8RUU2Yyr419dAAl5iD.jpg	R	3	2021
+s	RÉ & MI	https://image.tmdb.org/t/p/w185/jYCbHUMifYMVxXPV2MokgycPLsw.jpg	R	3	2021
+s	Saihate no Paladin	https://image.tmdb.org/t/p/w185/7Dh4SnIwj016uyK9mkABtX9tgN1.jpg	S	0	2021
+s	Saindo do Armário com Colton Underwood	https://image.tmdb.org/t/p/w185/gnbMMccZKioIVZPEnuhglnNKc6w.jpg	S	0	2021
+s	Sakugan	https://image.tmdb.org/t/p/w185/h4v0id7U9YL8se3kIviAqyMNiqe.jpg	S	0	2021
+s	Salve Meu Restaurante!	https://image.tmdb.org/t/p/w185/uwXD3SS9CVZbRpJjFUpiKzqGuOB.jpg	S	0	2021
+s	Scarlet Nexus	https://image.tmdb.org/t/p/w185/lMNT7ayoBldk3Jz42SK5I1G2gf7.jpg	S	1	2021
+s	Scenes from a Marriage	https://image.tmdb.org/t/p/w185/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg	S	1	2021
+s	Schmigadoon!	https://image.tmdb.org/t/p/w185/8DQT5D6LFwkhQqTXUfhDBEBUvtr.jpg	S	1	2021
+s	School of Chocolate	https://image.tmdb.org/t/p/w185/mJe4JUiH3qz40eXT6wQ1zd6dA3O.jpg	S	1	2021
+s	Scripting Your Destiny	https://image.tmdb.org/t/p/w185/Atz618CXrtD4Rx3NkSfJGZKRqoI.jpg	S	1	2021
+s	Segredos em Sulphur Springs	https://image.tmdb.org/t/p/w185/uJmS24TMc8Z0f8lbE5we4Vva2cN.jpg	S	1	2021
+s	Segunda Guerra em Cores: Caminho para a Vitória	https://image.tmdb.org/t/p/w185/gmsjMpOuiTgXyhqFSP6k9MmiOnY.jpg	S	1	2021
+s	Seijo no Maryoku wa Bannou Desu	https://image.tmdb.org/t/p/w185/ztvi5yCyuFBilG7SYE4zsG54O5w.jpg	S	1	2021
+s	Seirei Gensouki Spirit Chronicles	https://image.tmdb.org/t/p/w185/zq07L28laGQpTRhaEDkb2deoSbf.jpg	S	2	2021
+s	Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru	https://image.tmdb.org/t/p/w185/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	S	2	2021
+s	Selection Project	https://image.tmdb.org/t/p/w185/kZsNPggW59mKcy5tEkuMRd5TkGF.jpg	S	2	2021
+s	Selling Tampa	https://image.tmdb.org/t/p/w185/okYu24m3j0GqI8yxdaIhSRpKu51.jpg	S	2	2021
+s	Sentouin, Hakenshimasu!	https://image.tmdb.org/t/p/w185/67H5NuJtldqNfb6VsfZBwS7AwzA.jpg	S	2	2021
+s	Sex-Life	https://image.tmdb.org/t/p/w185/kfcJl5e8CRWDU7e4vX6uNABPRbS.jpg	S	2	2021
+s	Sexify	https://image.tmdb.org/t/p/w185/3mIrH23ar0lr8rj4SAW4kM6nJg6.jpg	S	2	2021
+s	SexLife	https://image.tmdb.org/t/p/w185/kfcJl5e8CRWDU7e4vX6uNABPRbS.jpg	S	2	2021
+s	Sexo a três	https://image.tmdb.org/t/p/w185/psDvOGabzaLFbeaCIFtcS0DfvhR.jpg	S	2	2021
+s	Shadows House	https://image.tmdb.org/t/p/w185/2XUERaN99so7f6COy5aeJfrNVWc.jpg	S	3	2021
+s	Shaman King	https://image.tmdb.org/t/p/w185/tAOwHV9gwx3leW26Xch5gi16aII.jpg	S	3	2021
+s	She Would Never Know	https://image.tmdb.org/t/p/w185/nAwhi1ljYDbcvY3UyvQfBiDLxRt.jpg	S	3	2021
+s	Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	S	3	2021
+s	Shinka no Mi Shiranai Uchi ni Kachigumi Jinsei	https://image.tmdb.org/t/p/w185/eSfh7eFwdgcdbHDKDv2jDAYS71A.jpg	S	3	2021
+s	Shiranai Uchi ni Level Max ni Nattemashita	https://image.tmdb.org/t/p/w185/olv9eCdn4m1p7PLZaMTn5zR1SEB.jpg	S	3	2021
+s	Sissi	https://image.tmdb.org/t/p/w185/zRSsE9dJFH5Ug6SELNddjOIhWaR.jpg	S	3	2021
+s	Six	https://image.tmdb.org/t/p/w185/6gcHdboppvplmBWxvROc96NJnmm.jpg	S	3	2021
+s	SK8 the Infinity	https://image.tmdb.org/t/p/w185/xXSG9DwLefmmvyHyxpS8M2LJ0TU.jpg	S	0	2021
+s	Sky Rojo	https://image.tmdb.org/t/p/w185/uTFX9V2dct1nKjG6zhNiThPm8Tp.jpg	S	3	2021
+s	Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita	https://image.tmdb.org/t/p/w185/olv9eCdn4m1p7PLZaMTn5zR1SEB.jpg	S	4	2021
+s	Smother	https://image.tmdb.org/t/p/w185/liE0KylYp5uzqONbDT07bVUUNUa.jpg	S	4	2021
+s	Snoopy e Sua Turma	https://image.tmdb.org/t/p/w185/ykWNLyjOIfEs8lxUZ8mXcMIl3ZR.jpg	S	4	2021
+s	Snowdrop	https://image.tmdb.org/t/p/w185/85BjTrjcDKvavLnbmMV9T6GJgRo.jpg	S	4	2021
+s	Sobrepostas	https://image.tmdb.org/t/p/w185/cpxXVwf1PRfc3DXGoWz1tPjU4fr.jpg	S	4	2021
+s	Sobrevivi por Sorte	https://image.tmdb.org/t/p/w185/b70RBjvzxfKZXmjAFxYdR2bJiNK.jpg	S	4	2021
+s	Sociedade do Cansaço	https://image.tmdb.org/t/p/w185/nOa8wQaHTkOigbJuU3j844uwahC.jpg	S	4	2021
+s	Solos	https://image.tmdb.org/t/p/w185/xNHv64BlAPpG3XmdV1kkpLLX8Kt.jpg	S	4	2021
+s	Solteiros, Ilhados e Desesperados	https://image.tmdb.org/t/p/w185/zuSSoDj45PcqLFbnyo8MNLjTTbw.jpg	S	4	2021
+s	Sombra e Ossos	https://image.tmdb.org/t/p/w185/7tm1T7frzADXN3YPY2XRRbvAicY.jpg	S	4	2021
+s	Sonny Boy	https://image.tmdb.org/t/p/w185/6sJ7FCtxzrNfgM70s2d7VS0Xjdm.jpg	S	4	2021
+s	Sophie: Assassinato em West Cork	https://image.tmdb.org/t/p/w185/ggM1EUJ4KbxMY5uyZ6X0zfznoHY.jpg	S	4	2021
+s	SOS Cachorrinhos	https://image.tmdb.org/t/p/w185/uHAOEknQTJX9GVwm3ly3A7TBEW8.jpg	S	0	2021
+s	Space Nova: Uma Família Espacial	https://image.tmdb.org/t/p/w185/uozdd6oxzxjdQi94n3lfudkzE37.jpg	S	5	2021
+s	Spidey e Seus Amigos Espetaculares	https://image.tmdb.org/t/p/w185/qsMDpQ8bkU66Ip3b695f2EXxYld.jpg	S	5	2021
+s	Star Trek: Prodigy	https://image.tmdb.org/t/p/w185/8V5K8NFNVs4OkuS5e5MOVruVWHX.jpg	S	5	2021
+s	Star Wars: The Bad Batch	https://image.tmdb.org/t/p/w185/mMDYVkdrhTqpLSnmzF4MQ5pmrU4.jpg	S	5	2021
+s	Star Wars: Visions	https://image.tmdb.org/t/p/w185/xJgB8t8GSq0GMLktTQr171bX2mg.jpg	S	5	2021
+s	Starstruck	https://image.tmdb.org/t/p/w185/edwRHGJyn3mcQuOxPJwWVENKqL0.jpg	S	5	2021
+s	Submundo do Crime	https://image.tmdb.org/t/p/w185/8zSAxoPCzaNvugjeROqiMKRTyks.jpg	S	6	2021
+s	Supa Strikas Rookie Season	https://image.tmdb.org/t/p/w185/pwTWXcWYThMrZWuDCIKxzS2YdEA.jpg	S	6	2021
+s	Super Crooks	https://image.tmdb.org/t/p/w185/AsEm6mPVcsLhrOhHXOSJGX9dKY1.jpg	S	6	2021
+s	Superman e Lois	https://image.tmdb.org/t/p/w185/qyCwyFztdccvu1Y62INkLFKp2Pp.jpg	S	6	2021
+s	Supernormal	https://image.tmdb.org/t/p/w185/uU2oftBNJjizWIiF4nctM1Az0PP.jpg	S	6	2021
+s	Suppose a Kid from the Last Dungeon Boonies moved to a starter town	https://image.tmdb.org/t/p/w185/fHePXGj1I2nomrGN6UuEZyuyy0R.jpg	S	6	2021
+s	SurrealEstate	https://image.tmdb.org/t/p/w185/yrwNLzth5FjydiXJK1I1tOKdAFs.jpg	S	6	2021
+s	Swagger	https://image.tmdb.org/t/p/w185/nASkt8izgpR4toMYgiAnxfjWcE2.jpg	S	6	2021
+s	Sweet Tooth	https://image.tmdb.org/t/p/w185/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg	S	6	2021
+s	Takt Op. Destiny	https://image.tmdb.org/t/p/w185/m1sJZonLyL0EG25qNc99Ml5DLlu.jpg	T	0	2021
+s	Tara Duncan	https://image.tmdb.org/t/p/w185/nNtTFFgM8Qrv3h4UyQRmUZ9hpYm.jpg	T	0	2021
+s	Tattoo Fail	https://image.tmdb.org/t/p/w185/sV7AIQdzBujypvXfK0k0SGivMlj.jpg	T	0	2021
+s	Te Devo Essa Brasil	https://image.tmdb.org/t/p/w185/yQphdk1Z083rpk12qRmf2BQXHJw.jpg	T	0	2021
+s	Teenage Euthanasia	https://image.tmdb.org/t/p/w185/f0g3CYX31s5LUAw882h6r4QbpeT.jpg	T	0	2021
+s	Tenchi Souzou Design-bu	https://image.tmdb.org/t/p/w185/ziburb1nn1XPkoHAjJRxGgx3IGg.jpg	T	0	2021
+s	Tenku Shinpan - Sem Saída	https://image.tmdb.org/t/p/w185/d8KoKSMV8i9NpPq8jw30Pgk3hNj.jpg	T	1	2021
+s	Terapia Alternativa	https://image.tmdb.org/t/p/w185/x2vaBGa7l7iHu9EqQEqlcesxTBc.jpg	T	1	2021
+s	Terra à Venda	https://image.tmdb.org/t/p/w185/fJpO5t4GklsVlQ68oenOHnUQRRI.jpg	T	1	2021
+s	Testemunha Alienígena	https://image.tmdb.org/t/p/w185/9mrKsmGACwyzIYpjTS3jvqxa0Bd.jpg	T	1	2021
+s	That Damn Michael Che	https://image.tmdb.org/t/p/w185/c9VQefDLjVyaZlBd4UWumOyyOua.jpg	T	1	2021
+s	The Beatles: Get Back	https://image.tmdb.org/t/p/w185/nxy9fg1rT853P7zP7ZQGqRimiCS.jpg	T	1	2021
+s	The Big Day	https://image.tmdb.org/t/p/w185/7kJmteYZDPl9bK6dyR6LqD3zVWC.jpg	T	1	2021
+s	The Big Leap	https://image.tmdb.org/t/p/w185/inTQQUcgWwPgQJKEDq2kXQDMswg.jpg	T	1	2021
+s	The Case Study of Vanitas	https://image.tmdb.org/t/p/w185/sja5f0YyKe7G6bVtSrpaXCvd9ia.jpg	T	1	2021
+s	The Chair	https://image.tmdb.org/t/p/w185/kz14K7vI2KNGyfTyBnYjBpA0pzQ.jpg	T	1	2021
+s	The Challenge: All Stars	https://image.tmdb.org/t/p/w185/nP2fwqxrnztKnLkEoFbtPzdrykt.jpg	T	1	2021
+s	The Choe Show	https://image.tmdb.org/t/p/w185/imn7l8Y8sXXZba2w1G4tB9AwoLh.jpg	T	1	2021
+s	The Cut Brasil	https://image.tmdb.org/t/p/w185/jxmqOLNQVwDbYwExvBIre1AMrOd.jpg	T	2	2021
+s	The D'Amelio Show	https://image.tmdb.org/t/p/w185/1TMOWefVY5854oxEI0I6yLLMwlR.jpg	T	2	2021
+s	The Defective	https://image.tmdb.org/t/p/w185/2pSdGI21DhBbq0ndGFde2kPs5WB.jpg	T	2	2021
+s	The Detective Is Already Dead	https://image.tmdb.org/t/p/w185/5NXO5acrIa2hkDxIqFyKcVW6vca.jpg	T	2	2021
+s	The Duke of Death and His Maid	https://image.tmdb.org/t/p/w185/l61yXOVHyGhhB8LIxwjawy5Zbxg.jpg	T	2	2021
+s	The Equalizer	https://image.tmdb.org/t/p/w185/yBtMYM5lZcKd4jW46RUXChbbXbP.jpg	T	2	2021
+s	The Equalizer A Protetora	https://image.tmdb.org/t/p/w185/yBtMYM5lZcKd4jW46RUXChbbXbP.jpg	T	2	2021
+s	The Faraway Paladin	https://image.tmdb.org/t/p/w185/7Dh4SnIwj016uyK9mkABtX9tgN1.jpg	T	2	2021
+s	The Fruit of Evolution: Before I Knew It, My Life Had It Made	https://image.tmdb.org/t/p/w185/eSfh7eFwdgcdbHDKDv2jDAYS71A.jpg	T	2	2021
+s	The Globe: Batalha de Chefs	https://image.tmdb.org/t/p/w185/tudTA7AOFvy8JsmkEVIu7KTtX2C.jpg	T	2	2021
+s	The Great North	https://image.tmdb.org/t/p/w185/7Ww56dPIuXn4NZGrJJPdoafLHGu.jpg	T	2	2021
+s	The Hardy Boys	https://image.tmdb.org/t/p/w185/e5vF3NMIXUglmlovawSo3m98O6O.jpg	T	2	2021
+s	The Hidden Dungeon Only I Can Enter	https://image.tmdb.org/t/p/w185/3VNinMIgdqOoldpd5MBmul74wN8.jpg	T	2	2021
+s	The High School Heroes		T	3	2021
+s	The Idaten Deities Know Only Peace	https://image.tmdb.org/t/p/w185/xwuVAM68rxkdUU8cncg8p2zo3PO.jpg	T	3	2021
+s	The Lady and the Dale	https://image.tmdb.org/t/p/w185/crMJcKrkrVLPhWU69AgxMB8LFtY.jpg	T	3	2021
+s	The Lost Kitchen: O Restaurante Escondido	https://image.tmdb.org/t/p/w185/kJnUkV9wI2rTHSPCvzzPok1q173.jpg	T	3	2021
+s	The Masked Singer Brasil	https://image.tmdb.org/t/p/w185/t7q06itdIPnY6ymEDbmV1urr3k7.jpg	T	3	2021
+s	The Mosquito Coast	https://image.tmdb.org/t/p/w185/iU68GlKpRbSXBeLLeRRZsxJNlHU.jpg	T	3	2021
+s	The Nevers	https://image.tmdb.org/t/p/w185/v6Xmj8Fy7ZruVTz3y2Po7O0TQh4.jpg	T	3	2021
+s	The Newsreader	https://image.tmdb.org/t/p/w185/aHl6HgHcFLfe68E7uiq8NRDCXOv.jpg	T	3	2021
+s	The Premise	https://image.tmdb.org/t/p/w185/rm9sAMQxY6KFA0tSnBPBFxW2GiI.jpg	T	3	2021
+s	The Red Sleeve		T	4	2021
+s	The Republic of Sarah	https://image.tmdb.org/t/p/w185/5zJFnw1Gwjx0tQOKJmkTBmZ3pPd.jpg	T	4	2021
+s	The Saint's Magic Power is Omnipotent	https://image.tmdb.org/t/p/w185/ztvi5yCyuFBilG7SYE4zsG54O5w.jpg	T	4	2021
+s	The Slime Diaries	https://image.tmdb.org/t/p/w185/tei5WNmvLkhMUkl4RiIibNLen01.jpg	T	4	2021
+s	The Tasty Florida	https://image.tmdb.org/t/p/w185/xJ1cxt3VtudDj1x8bV3udJeCcTz.jpg	T	4	2021
+s	The Underground Railroad: Os Caminhos para a Liberdade	https://image.tmdb.org/t/p/w185/x0i5uyhmVecgCLbIuas83D7sq2G.jpg	T	4	2021
+s	The Vampire Dies in No Time	https://image.tmdb.org/t/p/w185/4RHvDoMU3DSkxt13I3wLGql3DE8.jpg	T	4	2021
+s	The Watch	https://image.tmdb.org/t/p/w185/8ZNamnEnExlzyEcbpg0tBviNEDc.jpg	T	4	2021
+s	The White Lotus	https://image.tmdb.org/t/p/w185/sQ35C3pjM8xCBT87xI90DuzizZD.jpg	T	4	2021
+s	The World Ends With You The Animation	https://image.tmdb.org/t/p/w185/apHvxqMVuxIGDOL9lLOyA9q2a3z.jpg	T	4	2021
+s	The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat	https://image.tmdb.org/t/p/w185/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	T	4	2021
+s	The Yearbook	https://image.tmdb.org/t/p/w185/8OyksO3pSQ927GNU6N8jzZ0PPGc.jpg	T	5	2021
+s	This Is Pop	https://image.tmdb.org/t/p/w185/uVG8QtrKspTYGCJRKqFUa4Vyfgs.jpg	T	5	2021
+s	Tico e Teco: Vida no Parque	https://image.tmdb.org/t/p/w185/aXrdr6zutJyr0r2yDWOlhYqIk5t.jpg	T	5	2021
+s	Time	https://image.tmdb.org/t/p/w185/2EMpiF1GireQHs3f9JKCFoKElju.jpg	T	5	2021
+s	Tinted With You	https://image.tmdb.org/t/p/w185/rEDSM7pjt6qeizlr5ojBlDCwN18.jpg	T	5	2021
+s	Tipo Isso	https://image.tmdb.org/t/p/w185/j0sv5YAYAO34estYXEg4x0svWh8.jpg	T	5	2021
+s	To My Star	https://image.tmdb.org/t/p/w185/f42Y7h46ysNWex5xEuZjfvUbeHL.jpg	T	5	2021
+s	To Your Eternity	https://image.tmdb.org/t/p/w185/bohMYRVSIG68md0zQobyWbV4S8e.jpg	T	5	2021
+s	Todo va a estar bien	https://image.tmdb.org/t/p/w185/pfyJTDOXJ5uo8bCXH6OonphxhQ3.jpg	T	5	2021
+s	Tokyo Revengers	https://image.tmdb.org/t/p/w185/XbjlgUJknGCv7cNuinxdaFUFNt.jpg	T	5	2021
+s	Tom Tem Dez Anos	https://image.tmdb.org/t/p/w185/jBuyANVNAHcPb7LE3zE7kFbqyNE.jpg	T	5	2021
+s	Top Secret: OVNIS	https://image.tmdb.org/t/p/w185/eB5aBU9TVZ3Lk7G7Ppy6Ym0rtAd.jpg	T	5	2021
+s	Trabalhar Mais Tarde, Beber Agora	https://image.tmdb.org/t/p/w185/8xAhACoI550LTSzAPKlzdRUoPsh.jpg	T	6	2021
+s	Transamazônica: Uma Estrada para o Passado	https://image.tmdb.org/t/p/w185/8y836fBhoCXBtZ2uevdhMQDY1Iu.jpg	T	6	2021
+s	Transformers: War for Cybertron: O Reino	https://image.tmdb.org/t/p/w185/ujDiswEAFxMtVibjxozJn3UPiF5.jpg	T	6	2021
+s	Trese	https://image.tmdb.org/t/p/w185/zNYPSo9nhrLyy453s5SsC0MCTuz.jpg	T	6	2021
+s	Tribos da Europa	https://image.tmdb.org/t/p/w185/ewEgxHvSJnQxH4nwYUr8yajqHOQ.jpg	T	6	2021
+s	True Life Crime	https://image.tmdb.org/t/p/w185/hfbA5fIvt0G0FAR4Elw9lTVYt3T.jpg	T	6	2021
+s	True Life Crime - Reino Unido	https://image.tmdb.org/t/p/w185/hfbA5fIvt0G0FAR4Elw9lTVYt3T.jpg	T	6	2021
+s	TSUKIMICHI -Moonlit Fantasy-	https://image.tmdb.org/t/p/w185/exhONC020D4DGvt7XB4nq9AOMDU.jpg	T	0	2021
+s	Tubacão	https://image.tmdb.org/t/p/w185/tBdewdxqKKtuunYVAMq6j7a51Hq.jpg	T	6	2021
+s	Tudo ou Nada: Juventus	https://image.tmdb.org/t/p/w185/623WQnO0JDULYt64tg5Px1omoEW.jpg	T	6	2021
+s	Turner e Hooch	https://image.tmdb.org/t/p/w185/sEzfBHmrrMexd1umsQpCDbsQAhs.jpg	T	7	2021
+s	Tóquio 2020 no SporTV	https://image.tmdb.org/t/p/w185/nKk3GPM7OeUKcW3BexpHx6liAV8.jpg	T	7	2021
+s	Ultima Hora	https://image.tmdb.org/t/p/w185/3uJZ9IZhw3KQAX9EvjIOel1GxDA.jpg	U	0	2021
+s	Um Capitão	https://image.tmdb.org/t/p/w185/qxLUfj2LAyIn3hd4xI0EUZ8sGzA.jpg	U	0	2021
+s	Um Conto Sombrio dos Grimm	https://image.tmdb.org/t/p/w185/pcdUtPytnHGSMVSvwYu6WdD5G3v.jpg	U	0	2021
+s	Um de Nós Está Mentindo	https://image.tmdb.org/t/p/w185/230YUc1F1WNG0223iplyjR79Pm8.jpg	U	0	2021
+s	Um Lugar ao Sol	https://image.tmdb.org/t/p/w185/iiE0VMpvfggfBy0xXPPLAY9SDPu.jpg	U	0	2021
+s	Um Planeta Perfeito	https://image.tmdb.org/t/p/w185/2kptTpwMIwikKsIV1HAIIReiEq5.jpg	U	0	2021
+s	Um Yakuza Genial: Tatsu Imortal	https://image.tmdb.org/t/p/w185/ibXkjpfpseWoqr7c3LFICqKrWLu.jpg	U	0	2021
+s	Uma Fazenda de Flores	https://image.tmdb.org/t/p/w185/qduIKCuMWaPqoPq3NpmgIXdiJQB.jpg	U	1	2021
+s	Uma Mãe Perfeita	https://image.tmdb.org/t/p/w185/8EkCyPG6dSGikerZ1gLgYnJit0M.jpg	U	1	2021
+s	Uma semana para Amélia	https://image.tmdb.org/t/p/w185/epngyfD7KRkUb8RTDBSrWiFPuJ6.jpg	U	1	2021
+s	Unbroken: Nada A Perder	https://image.tmdb.org/t/p/w185/ejpSI9x8AnmNJwHcUiBd0XQJC8F.jpg	U	1	2021
+s	Vamos Rodar com Otis	https://image.tmdb.org/t/p/w185/qVU5yu9kgXeiKKdts0mfAaZQMn7.jpg	V	0	2021
+s	Vanitas no Carte	https://image.tmdb.org/t/p/w185/sja5f0YyKe7G6bVtSrpaXCvd9ia.jpg	V	0	2021
+s	Veleno: A Cidade das Crianças Perdidas	https://image.tmdb.org/t/p/w185/iaheQJWYae0om4UnG8pjjehLWy3.jpg	V	0	2021
+s	Vendemos e Trocamos	https://image.tmdb.org/t/p/w185/gw0lDuHkE96s3NbrpAmQJfq7zid.jpg	V	0	2021
+s	Verdades Secretas 2	https://image.tmdb.org/t/p/w185/kM32hmDGTxmqNeT1x8zJExJdDCM.jpg	V	0	2021
+s	Via Pública	https://image.tmdb.org/t/p/w185/8TiqXHlFeSKSJiM1w8fdlacL73M.jpg	V	0	2021
+s	Viciadas Em Casamento		V	0	2021
+s	Vida Após a Morte	https://image.tmdb.org/t/p/w185/xk87pgtyn7Kib8iV8yhmH0CnsWx.jpg	V	0	2021
+s	Vida dos Suricatos	https://image.tmdb.org/t/p/w185/2NT8iWVeKurHTk2opo2kUQOv6jJ.jpg	V	1	2021
+s	Vidas Ocultas	https://image.tmdb.org/t/p/w185/l4AxEMRyaGWDI6ZqMNiyulZRYqz.jpg	V	1	2021
+s	Vidas Ocultas - Kaderimin Oyunu	https://image.tmdb.org/t/p/w185/l4AxEMRyaGWDI6ZqMNiyulZRYqz.jpg	V	1	2021
+s	Vidrados no Natal	https://image.tmdb.org/t/p/w185/t1OEm8faI2WKjSqMwbhWS3fzlRP.jpg	V	1	2021
+s	Vincenzo	https://image.tmdb.org/t/p/w185/opMEH9JLmkYumUTJib321REvezr.jpg	V	1	2021
+s	Vingança Sabor Cereja	https://image.tmdb.org/t/p/w185/ueNCiEU0AvJPQzUr8oWiMRdeREQ.jpg	V	1	2021
+s	Vinte e Poucos Anos: Em Austin	https://image.tmdb.org/t/p/w185/4QdMD2jNeDEwe5438Kt9ltYnAI3.jpg	V	1	2021
+s	Violetta Momentos Favoritos	https://image.tmdb.org/t/p/w185/5ZRJoiBOVQ2jdmIYMCCEpGgztYy.jpg	V	1	2021
+s	Virando o Jogo dos Campeões	https://image.tmdb.org/t/p/w185/1QzydYjhxyxkFeI28qpBZbdfrga.jpg	V	1	2021
+s	Visual Prison	https://image.tmdb.org/t/p/w185/yqNlAgMyctxJ8zaCRSppidzazhT.jpg	V	1	2021
+s	Vivy- Fluorite Eye’s Song	https://image.tmdb.org/t/p/w185/mPFwA18HsqwvONVCi6ynjfy1TOZ.jpg	V	1	2021
+s	Voce Precisa Ir	https://image.tmdb.org/t/p/w185/rUnvm3ibq1fpLMpjwFeLrjs8x8f.jpg	V	1	2021
+s	Você Nunca Esteve Sozinha: O Doc de Juliette	https://image.tmdb.org/t/p/w185/mZ7QsKl0RyiwJCfQr3KkEWParhD.jpg	V	1	2021
+s	Você é Minha Primavera	https://image.tmdb.org/t/p/w185/tWYjugKwHy6aTiKDdDxtsHKltEj.jpg	V	1	2021
+s	Vocês Não Me Conhecem	https://image.tmdb.org/t/p/w185/iyKusMmRJ74eJabH76LAz2GJTtn.jpg	V	1	2021
+s	Vosso Reino	https://image.tmdb.org/t/p/w185/3W2TfU7K27NRJoW4pFcVHXXUUIT.jpg	V	1	2021
+s	Waffles + Mochi	https://image.tmdb.org/t/p/w185/oPpA8DMcMThacHlAo5az83WxwBr.jpg	W	0	2021
+s	Wakefield	https://image.tmdb.org/t/p/w185/5sEYtkSEnnesXXfqgAwY5WEqUGB.jpg	W	0	2021
+s	Walker	https://image.tmdb.org/t/p/w185/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg	W	0	2021
+s	WandaVision	https://image.tmdb.org/t/p/w185/8mAyDNSCZDiejPTm4lwgbztut7y.jpg	W	0	2021
+s	Welcome to Utmark	https://image.tmdb.org/t/p/w185/r8JZcUWgtHqaB84nui3K8BBzV30.jpg	W	0	2021
+s	What If...?	https://image.tmdb.org/t/p/w185/kJQWrrwtu0TAsIKq8Adgzeg4bFt.jpg	W	0	2021
+s	WIXOSS DIVA(A)LIVE	https://image.tmdb.org/t/p/w185/zGIDqyyLbTMNW5xqLyBo1EVADcM.jpg	W	0	2021
+s	WONDER EGG PRIORITY	https://image.tmdb.org/t/p/w185/qB9k5DeUea5IdKh8xyeWMcejS8R.jpg	W	0	2021
+s	Y: O Último Homem	https://image.tmdb.org/t/p/w185/kK9zt43pdehEybPoNXPe6hctkdq.jpg	Y	0	2021
+s	Yargı: Segredos de Família	https://image.tmdb.org/t/p/w185/2oMk0CFflhAodqPJD1Kua9RKpDD.jpg	Y	0	2021
+s	Yasuke	https://image.tmdb.org/t/p/w185/EyrE3HJsMArVSORCnP0ooiAd9T.jpg	Y	0	2021
+s	Yellowjackets	https://image.tmdb.org/t/p/w185/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg	Y	0	2021
+s	You Make Me Dance	https://image.tmdb.org/t/p/w185/sLNhGMsPERQ2wqt0t1soA6PcqdI.jpg	Y	0	2021
+s	Young Rock	https://image.tmdb.org/t/p/w185/y7ta5bQKCPR0c4mKfFoGxFOejp.jpg	Y	0	2021
+s	Young Royals	https://image.tmdb.org/t/p/w185/sGqOIF4YHW2sxyCZ8sLgqxPdTs1.jpg	Y	0	2021
+s	Zoe Bakes	https://image.tmdb.org/t/p/w185/c989xmo3hSSRLvCCweSp4wvdvY8.jpg	Z	0	2021
+s	ZOMBIES: O Mistério Monstruoso de Addison	https://image.tmdb.org/t/p/w185/i0zFojtq3dBGTNbDmIBw1jrywpc.jpg	Z	0	2021
+s	Zouk a Bruxinha	https://image.tmdb.org/t/p/w185/2UDpDZfcoAOULyjD1ucdexG1G7E.jpg	Z	0	2021
+s	À Beira do Caos	https://image.tmdb.org/t/p/w185/59288xuObda3dsxWQ6lWXCYlxhG.jpg	A	12	2021
+s	À Procura do Amor	https://image.tmdb.org/t/p/w185/fSjy0zdUuYdpxwFFzoc6GfzYRPP.jpg	A	12	2021
+s	Águas do Norte	https://image.tmdb.org/t/p/w185/lLxkJ3nn5UEGF3urCYndD1DmlIq.jpg	A	12	2021
+s	É o Amor: Família Camargo	https://image.tmdb.org/t/p/w185/ouT39abGsN27ocpWsz8y8ckERha.jpg	E	2	2021
+s	É Ouro! O Brilho do Brasil em Tóquio	https://image.tmdb.org/t/p/w185/aBdrE3derKhIXZKsCxy0fu0klRN.jpg	E	2	2021
+s	É Tudo Meu	https://image.tmdb.org/t/p/w185/6MxjFDMCSc4JENwvq0Wljl2w9WB.jpg	E	2	2021
+s	Élite Historias Breves- Samuel Omar	https://image.tmdb.org/t/p/w185/yCT0Ss92zzYw2LEk5WNGoA6BBoO.jpg	E	2	2021
+s	Élite Historias Breves: Patrick	https://image.tmdb.org/t/p/w185/xOZrFLliAmv3ddrbjCDU82jmGFk.jpg	E	2	2021
+s	Última Coisa que Diria a Você	https://image.tmdb.org/t/p/w185/7ojLI3cKOvf9S0zryOjUdZVCxFF.jpg	U	1	2021
+s	﻿Happy End: Por Trás da Webcam	https://image.tmdb.org/t/p/w185/lXPKh0zNxXvrKOyUZuUwl3wiGjX.jpg	H	2	2021

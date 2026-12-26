@@ -1,0 +1,3 @@
+s	A Família Urso	https://image.tmdb.org/t/p/w185/a7NdSWoU00ZpG4YrjD2S50QgeS4.jpg	A	1	1962
+s	Os Jetsons	https://image.tmdb.org/t/p/w185/o0QVwZr7fDPQKF36HWt44mPrweL.jpg	O	7	1962
+s	The Hour	https://image.tmdb.org/t/p/w185/6bnJU1YmobWBNokjLruUsZ6cykC.jpg	T	3	1962

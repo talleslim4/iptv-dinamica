@@ -1,0 +1,9 @@
+s	A Família Drácula	https://image.tmdb.org/t/p/w185/2XAHYEZZT2uSzVlz46E1SgjRO2v.jpg	A	1	1980
+s	Chega Mais	https://image.tmdb.org/t/p/w185/dN6lkmUjiZhtc3Hx1Gc1shwVBpD.jpg	C	2	1980
+s	Coracao Alado	https://image.tmdb.org/t/p/w185/rXkRO8wy1pSI4EBCic4UnhnhVhR.jpg	C	5	1980
+s	DOM	https://image.tmdb.org/t/p/w185/xGhqldvAL7xxWMSRjoGxNCernDn.jpg	D	0	1980
+s	Plumas & Paetês	https://image.tmdb.org/t/p/w185/1oEQi2HSLgezuocBBN99XfhsoYX.jpg	P	2	1980
+s	Plumas e Paetes	https://image.tmdb.org/t/p/w185/1oEQi2HSLgezuocBBN99XfhsoYX.jpg	P	2	1980
+s	Texas	https://image.tmdb.org/t/p/w185/nE2hcsuEaOYkLgbaQTDExJDObWH.jpg	T	1	1980
+s	Thundarr, O bárbaro	https://image.tmdb.org/t/p/w185/hqX5nj3zWdoAmogCbSao2XUGzzw.jpg	T	5	1980
+s	Água Viva	https://image.tmdb.org/t/p/w185/1BFl7pS1hyFfq0sYhZmiS8j9Qd9.jpg	A	12	1980

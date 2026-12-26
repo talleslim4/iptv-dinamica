@@ -1,0 +1,52 @@
+s	24 Horas	https://image.tmdb.org/t/p/w185/nmR2wQIilYPzX0xXVcHyJCT8RTI.jpg	%23	0	2001
+s	A Grande Família	https://image.tmdb.org/t/p/w185/draJzGrnfB8gEqCGJrPhNORu0nz.jpg	A	2	2001
+s	A Intrusa	https://image.tmdb.org/t/p/w185/v0kuqAcm2Sbh4yuoht4OztMHX8j.jpg	A	2	2001
+s	A Padroeira	https://image.tmdb.org/t/p/w185/zzgk3rBIswugkFWNgJGCA48M7MC.jpg	A	3	2001
+s	A Sete Palmos	https://image.tmdb.org/t/p/w185/tCINwrX1zmbOKjtjyRj0vRG8p45.jpg	A	4	2001
+s	Alias: Codinome Perigo	https://image.tmdb.org/t/p/w185/Dl3KIxWlSEvnXogNHxdXA4pbAk.jpg	A	6	2001
+s	Amigas e Rivais	https://image.tmdb.org/t/p/w185/b3k3VGuGMK1HCvNnWjkHxv7xKOX.jpg	A	7	2001
+s	Amor e Ódio	https://image.tmdb.org/t/p/w185/A0Wh3MhQOAKcvXCvp0zTq8ENtCX.jpg	A	8	2001
+s	As Filhas Da Mãe	https://image.tmdb.org/t/p/w185/oDKrvsAKG5znB9m61gOSnuEEiEr.jpg	A	10	2001
+s	As Terríveis Aventuras de Billy e Mandy	https://image.tmdb.org/t/p/w185/cGRMEzgnBQUlhgzE89BNpMIJCkJ.jpg	A	11	2001
+s	Baki the Grappler	https://image.tmdb.org/t/p/w185/yChp44odia7ZN4C6hsrq23yOocp.jpg	B	0	2001
+s	Beyblade	https://image.tmdb.org/t/p/w185/nIJC8EUydKMXf0Xy8qd4nCqrQGa.jpg	B	2	2001
+s	Digimon Tamers	https://image.tmdb.org/t/p/w185/pxv1aOcl5crXKaWN0dsUeqoSpfP.jpg	D	2	2001
+s	Estrela-Guia	https://image.tmdb.org/t/p/w185/mkPB3DBSyxVvh0sXzbVQ2utOoRv.jpg	E	1	2001
+s	Eu, a Patroa e as Crianças	https://image.tmdb.org/t/p/w185/huMehRjXBkFkO9BWPly1635y0J0.jpg	E	2	2001
+s	For Life	https://image.tmdb.org/t/p/w185/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg	F	1	2001
+s	Galaxy Angel	https://image.tmdb.org/t/p/w185/hgLfBUIUm9EWzGUz6HQVYqmQMdC.jpg	G	0	2001
+s	Grounded for Life	https://image.tmdb.org/t/p/w185/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg	G	2	2001
+s	Hellsing	https://image.tmdb.org/t/p/w185/xA3wsLJzj6XnvuryerPBPwoQodH.jpg	H	0	2001
+s	Hikaru no Go	https://image.tmdb.org/t/p/w185/AcwUhnZ3WrEIetehut1zCGosHTB.jpg	H	1	2001
+s	Insiders	https://image.tmdb.org/t/p/w185/m3JwJUfeXm5cpPUAnNsWidHErpa.jpg	I	1	2001
+s	Invasor Zim	https://image.tmdb.org/t/p/w185/lqyrWfly7NlG1YbxCEC9JKRUhQi.jpg	I	1	2001
+s	Irmãos de Guerra	https://image.tmdb.org/t/p/w185/zReOJYste13Qq3T3B5OyXPWjv1O.jpg	I	1	2001
+s	Jornada nas Estrelas: Enterprise	https://image.tmdb.org/t/p/w185/kevpjmNHEpefhQueXqi0vIlGF6Z.jpg	J	0	2001
+s	Lei & Ordem: Crimes Premeditados	https://image.tmdb.org/t/p/w185/hrp9o1qI9GLF1Jgfkre89fX02sZ.jpg	L	0	2001
+s	Liga da Justiça	https://image.tmdb.org/t/p/w185/3dqSuJ8zjdtYy3UfCBbTwue2lT0.jpg	L	1	2001
+s	Mahoromatic	https://image.tmdb.org/t/p/w185/ugDsXjsrnlG7UzoskPc1YDJuvvD.jpg	M	0	2001
+s	Manancial	https://image.tmdb.org/t/p/w185/dDuBPHAKK6hrDIQFFsEk6Xjcc9R.jpg	M	1	2001
+s	O Clone	https://image.tmdb.org/t/p/w185/4UiovpqPnttTdVrUzbjFIKlXjnc.jpg	O	0	2001
+s	O Hoteleiro	https://image.tmdb.org/t/p/w185/A3JVCSQXfiNUot7p30qRG3bYhhw.jpg	O	1	2001
+s	O Jim é Assim		O	2	2001
+s	O Segredo das Coisas	https://image.tmdb.org/t/p/w185/iYekbzhxzCd3M7n6CgtQJF5yqxq.jpg	O	4	2001
+s	Offside	https://image.tmdb.org/t/p/w185/euILPuoE5VRQfYsgcVEhwE0pbyE.jpg	O	5	2001
+s	Operación triunfo	https://image.tmdb.org/t/p/w185/8Qfq22zP5PeUKJfN5bFPFJtJz5i.jpg	O	5	2001
+s	Os Normais	https://image.tmdb.org/t/p/w185/1ULaMBSsEB3jArOe19jxgJvpW8N.jpg	O	7	2001
+s	Os Oblongs	https://image.tmdb.org/t/p/w185/t3lWrSxrPC2nqlkqUlFq5Xngx14.jpg	O	7	2001
+s	Os Padrinhos Mágicos	https://image.tmdb.org/t/p/w185/kyChA2gNT2TH76RuKAj0ysNA2Ag.jpg	O	7	2001
+s	Pedro,o Escamoso	https://image.tmdb.org/t/p/w185/v0DhAsHHiFpMmbe6zWG6F15gh4f.jpg	P	1	2001
+s	Planeta Azul	https://image.tmdb.org/t/p/w185/6bUjaMmBchvWYTR6TYSs02Wim1L.jpg	P	2	2001
+s	Porto dos Milagres	https://image.tmdb.org/t/p/w185/efYA8J0RTeBHJP1VcAKpZGUQ45k.jpg	P	3	2001
+s	Presença de Anita	https://image.tmdb.org/t/p/w185/torz22jBAiFWRfc5DZOtCoNUe7e.jpg	P	3	2001
+s	Projeto Zeta	https://image.tmdb.org/t/p/w185/sWHYFUB93tB4sm6ks38gfhyeTdN.jpg	P	3	2001
+s	Pícara Sonhadora	https://image.tmdb.org/t/p/w185/5KWcM9vNvqPD0aeA3aQqneJTnpE.jpg	P	4	2001
+s	Rave Master	https://image.tmdb.org/t/p/w185/v1uUVHAXWxPemrR3Y2d0CsBPKX3.jpg	R	0	2001
+s	s.CRY.ed	https://image.tmdb.org/t/p/w185/qjTNWCwl1fZuYjkJMHg4kYNUpPF.jpg	S	7	2001
+s	Samurai Jack	https://image.tmdb.org/t/p/w185/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg	S	0	2001
+s	Smallville: As Aventuras do Superboy	https://image.tmdb.org/t/p/w185/gjGwov0xDKWmoaYulwUb9tOzlOT.jpg	S	4	2001
+s	Super Campeões: Rumo ao Sonho	https://image.tmdb.org/t/p/w185/oLiMci0LZzjMv3YOf0yNgZxqk9B.jpg	S	6	2001
+s	Sítio do Picapau Amarelo	https://image.tmdb.org/t/p/w185/bEY82X0bFLUJxIOFWLumjCZJQAb.jpg	S	7	2001
+s	The Oblongs	https://image.tmdb.org/t/p/w185/t3lWrSxrPC2nqlkqUlFq5Xngx14.jpg	T	3	2001
+s	The Tick	https://image.tmdb.org/t/p/w185/oy2Wr3XtH0UybnnQPjJUjU5Jsyf.jpg	T	4	2001
+s	Um Anjo Caiu do Céu	https://image.tmdb.org/t/p/w185/4RKgANm2VSolKBzhf4yJ2jx91W7.jpg	U	0	2001

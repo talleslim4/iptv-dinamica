@@ -1,0 +1,3 @@
+s	Loopy de Loop	https://image.tmdb.org/t/p/w185/1YUst5bHQB5RYAPnns0QtiThLG4.jpg	L	1	1959
+s	o Pimentinha	https://image.tmdb.org/t/p/w185/1zpYhxqz9SUGMB3Q9HnyKTh31E4.jpg	O	8	1959
+s	Pepe Legal		P	1	1959

@@ -1,0 +1,76 @@
+s	A Diarista	https://image.tmdb.org/t/p/w185/lUZin4qTQ3AqvgvanM2WsULWZQT.jpg	A	1	2004
+s	A Escrava Isaura	https://image.tmdb.org/t/p/w185/vIJ8pvTSdq5Kj7sYQytsLvyd0JJ.jpg	A	1	2004
+s	A Mansão Foster para Amigos Imaginários	https://image.tmdb.org/t/p/w185/f4QOYAyNHcct9O3Q24vydqjRpJj.jpg	A	2	2004
+s	A Sacerdotisa de Outubro	https://image.tmdb.org/t/p/w185/xUveLutu5d9nbJr94XyyF0QjOzh.jpg	A	4	2004
+s	Advogada de Divórcio	https://image.tmdb.org/t/p/w185/ixOSosLzVHvKGPsJf5Vnod54pGw.jpg	A	5	2004
+s	Aishiteruze Baby	https://image.tmdb.org/t/p/w185/4Ph4ANSk0TDHp8JCGnocf8xdBiH.jpg	A	6	2004
+s	Battlestar Galactica	https://image.tmdb.org/t/p/w185/99PJSbcO2LeM10uOGWeFihNp77j.jpg	B	1	2004
+s	Bleach	https://image.tmdb.org/t/p/w185/dx28DE7EgLy0FatOvnaUg0k9j92.jpg	B	2	2004
+s	Burst Angel	https://image.tmdb.org/t/p/w185/7mvPoVJ81ZM6tNoszc4lFMN5cMe.jpg	B	4	2004
+s	Cabocla	https://image.tmdb.org/t/p/w185/h9EQxpMg4uJpqPzr31RhSw5DPZ9.jpg	C	0	2004
+s	Começar de Novo	https://image.tmdb.org/t/p/w185/vGYpl6xBc8U7VH0oOWFHKidDNPH.jpg	C	4	2004
+s	Como uma Onda	https://image.tmdb.org/t/p/w185/14TMRhy5yB7HNKE7TuPTyyreoVb.jpg	C	4	2004
+s	CSI: Nova York	https://image.tmdb.org/t/p/w185/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg	C	0	2004
+s	Da Cor Do Pecado	https://image.tmdb.org/t/p/w185/u93Sewx6YHaK81K03pWdUqXxabx.jpg	D	0	2004
+s	Danny Phantom	https://image.tmdb.org/t/p/w185/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg	D	0	2004
+s	Deadwood	https://image.tmdb.org/t/p/w185/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg	D	1	2004
+s	Desert Punk	https://image.tmdb.org/t/p/w185/lGeAQUfzA8QPu6wVve6zvwgQCD4.jpg	D	1	2004
+s	Desperate Housewives	https://image.tmdb.org/t/p/w185/q7pPKBq79FwgPRA8jaETWrURd5R.jpg	D	2	2004
+s	Donas de Casa Desesperadas	https://image.tmdb.org/t/p/w185/q7pPKBq79FwgPRA8jaETWrURd5R.jpg	D	3	2004
+s	Dr. House	https://image.tmdb.org/t/p/w185/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg	D	4	2004
+s	Drake & Josh	https://image.tmdb.org/t/p/w185/udCvGctktHvvf8w51XyTPfcmzDa.jpg	D	4	2004
+s	Drake e Josh	https://image.tmdb.org/t/p/w185/udCvGctktHvvf8w51XyTPfcmzDa.jpg	D	4	2004
+s	Elfen Lied	https://image.tmdb.org/t/p/w185/3UnmNPTDMOThd8Oi9L2pEXqfO0D.jpg	E	0	2004
+s	Entourage: Fama e Amizade	https://image.tmdb.org/t/p/w185/55XAKrUPTTQSFmM4XhZu2fD7sa4.jpg	E	1	2004
+s	Epitáfios	https://image.tmdb.org/t/p/w185/rlg3fLGmCMgeOrCE69mFRsMtRG3.jpg	E	1	2004
+s	Esquadrao Resgate	https://image.tmdb.org/t/p/w185/fSdPK6uAArXWVfPk2mOiq4pVXzS.jpg	E	1	2004
+s	Futakoi	https://image.tmdb.org/t/p/w185/nnU6IXTxDC4QKNbO2jFMYCA7mvn.jpg	F	2	2004
+s	Gankutsuou	https://image.tmdb.org/t/p/w185/iry6L8H9vWfyvZRdCZRw1C6qrxG.jpg	G	0	2004
+s	Gantz	https://image.tmdb.org/t/p/w185/IqIe6dfd7bBgzt45KQ7vmf6cEh.jpg	G	0	2004
+s	Genshiken	https://image.tmdb.org/t/p/w185/A08BbxuWLWzJ98NZTh1xY6jJ0tP.jpg	G	0	2004
+s	Ginyuu Mokushiroku Meine Liebe	https://image.tmdb.org/t/p/w185/u4ZQC6DLwpIVaT8z0NBJte12KLY.jpg	G	1	2004
+s	Girls Bravo	https://image.tmdb.org/t/p/w185/6dYxnroQH8ieAr71PQnziGOUWuz.jpg	G	1	2004
+s	Hi Hi Puffy AmiYumi	https://image.tmdb.org/t/p/w185/dVlsQzfxewEdHpu7SiVUpRAVNyU.jpg	H	1	2004
+s	Histórias de Terror	https://image.tmdb.org/t/p/w185/ub31ZO1rSmLaRxx1dV7UmIU5MxQ.jpg	H	1	2004
+s	Justiça Sem Limites	https://image.tmdb.org/t/p/w185/9x6V1bM3fZ0ovKRGFiBgZ7IMCnv.jpg	J	1	2004
+s	Kamen Rider Blade	https://image.tmdb.org/t/p/w185/ch3Lyr9i4V1XcZa9DjCKdUdsl5k.jpg	K	0	2004
+s	Koi Kaze	https://image.tmdb.org/t/p/w185/91EOvXwhKkNh72eynkn46BsATqx.jpg	K	1	2004
+s	Kono Minikuku Mo Utsukushii Sekai	https://image.tmdb.org/t/p/w185/sHUucBFpaoeF9ZZ1hduOzrv0P2K.jpg	K	1	2004
+s	KURAU Phantom Memory	https://image.tmdb.org/t/p/w185/f5v386giaPRNsuowWCTdwyVLTp.jpg	K	0	2004
+s	Kyou Kara Maou!	https://image.tmdb.org/t/p/w185/6juaSJrppiJXTObiNASln8MD5n3.jpg	K	1	2004
+s	LazyTown	https://image.tmdb.org/t/p/w185/wIs8xYf0An9xztJJQ11boMnYiw1.jpg	L	0	2004
+s	Liga da Justiça Sem Limites	https://image.tmdb.org/t/p/w185/f0UFURPN16gJGCUntLbUFNB0fQ.jpg	L	1	2004
+s	Lost	https://image.tmdb.org/t/p/w185/mnVwVCCIDeZqM2VNP2mISCxzcma.jpg	L	1	2004
+s	LOVE♥LOVE?	https://image.tmdb.org/t/p/w185/yK1KZAkc28JJQiNFQLpS12PNkEB.jpg	L	0	2004
+s	Mahou Shoujo Lyrical Nanoha	https://image.tmdb.org/t/p/w185/lelwvo4PpILm4zA9rKZIYT5KOuE.jpg	M	0	2004
+s	Major	https://image.tmdb.org/t/p/w185/nvVfxP9GiWMXct2ZJOXFF4l7dn.jpg	M	0	2004
+s	MARIA OLHA POR NOS	https://image.tmdb.org/t/p/w185/ySE0mr2h0rhn9ksybGo9UdhD5.jpg	M	0	2004
+s	Megas XLR	https://image.tmdb.org/t/p/w185/d4Mc687WE8wFAk5nlmJJh4qNuIO.jpg	M	2	2004
+s	Monster	https://image.tmdb.org/t/p/w185/7ZhHyA0IIQOyz1hzCXpTilXg4Q2.jpg	M	4	2004
+s	Ninin ga Shinobuden	https://image.tmdb.org/t/p/w185/9cYziUSyImP1C6oYuNF3yrFQSMM.jpg	N	1	2004
+s	O Batman	https://image.tmdb.org/t/p/w185/Qjwp9w0qRfW5HgIHNA7ul9wPDG.jpg	O	0	2004
+s	O Clube das Winx	https://image.tmdb.org/t/p/w185/msvadKlR1YxhoV49POIcaKfU060.jpg	O	0	2004
+s	Orange Days	https://image.tmdb.org/t/p/w185/3nlKtzVxFyTxEg1U0MyClsFAbOy.jpg	O	6	2004
+s	Os 4400	https://image.tmdb.org/t/p/w185/iGdBc94NFHTGH3ZlINMEeeaNOq3.jpg	O	6	2004
+s	Os Aspones	https://image.tmdb.org/t/p/w185/8uEEIUJIVlzdoYo0pGXJUsKpUT7.jpg	O	6	2004
+s	Os Backyardigans	https://image.tmdb.org/t/p/w185/dIB32UlWZ81M2HDtQVp72LGq8v8.jpg	O	6	2004
+s	Peppa Pig	https://image.tmdb.org/t/p/w185/iVaiv0S34JnRKHnYkEiObOI15k5.jpg	P	1	2004
+s	Rozen Maiden	https://image.tmdb.org/t/p/w185/jSflghBLgd1bxUXunTloOljbI47.jpg	R	2	2004
+s	Rubí	https://image.tmdb.org/t/p/w185/b5uaSAVnHONZjKX6u5z4dSELKH3.jpg	R	2	2004
+s	Samurai 7	https://image.tmdb.org/t/p/w185/LlW1lmRT2RKVLgm3s9huGgd5U3.jpg	S	0	2004
+s	Samurai Champloo	https://image.tmdb.org/t/p/w185/gLFshfLjPIlY0f6LeCZyv8PDl6V.jpg	S	0	2004
+s	School Rumble	https://image.tmdb.org/t/p/w185/qiKPFfRNoKfqz1MQCMxPs0fiXrH.jpg	S	1	2004
+s	Senhora do Destino	https://image.tmdb.org/t/p/w185/x74oguhQltDFw8rUZX5C0Li9N56.jpg	S	2	2004
+s	Sob Nova Direção	https://image.tmdb.org/t/p/w185/mVFS2lTxpPjbhGO1hWr8ZghcLLm.jpg	S	4	2004
+s	Soukyuu no Fafner: Dead Aggressor	https://image.tmdb.org/t/p/w185/cW7qOCBtodmYX1tuQw8JkR6i7Ve.jpg	S	0	2004
+s	Stargate Atlantis	https://image.tmdb.org/t/p/w185/l0JYr2iqwId6VOmCV8dHzlIM6Wd.jpg	S	5	2004
+s	Tenjou Tenge	https://image.tmdb.org/t/p/w185/m9u9tDGT1r2MkNd07XkoJ2w4Zwd.jpg	T	1	2004
+s	The Animatrix		T	1	2004
+s	The L Word	https://image.tmdb.org/t/p/w185/nuBhtv4P5nY9loJ6kXb1hsyc9EA.jpg	T	3	2004
+s	Unsolved	https://image.tmdb.org/t/p/w185/qWV5jwbQcPsQpLJnzB71gVIp9na.jpg	U	1	2004
+s	Veronica Mars	https://image.tmdb.org/t/p/w185/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg	V	0	2004
+s	Viewtiful Joe	https://image.tmdb.org/t/p/w185/A5qfZOO5VXao6IT3kLHi4835pp2.jpg	V	1	2004
+s	W: Wish	https://image.tmdb.org/t/p/w185/6kxhqRtuYfQop9Y14oAlMudKYCu.jpg	W	0	2004
+s	Yu-Gi-Oh! GX	https://image.tmdb.org/t/p/w185/dw9mYcs23tn3gxu2gbsYAfpX2Ye.jpg	Y	0	2004
+s	Yugo The Negotiator	https://image.tmdb.org/t/p/w185/4lA50diJWixUT5BNjSBZyAGZ9Yg.jpg	Y	0	2004
+s	トランスフォーマー スーパーリンク	https://image.tmdb.org/t/p/w185/u9B3WoH1l8gqlCaWQA1YXTggbiS.jpg	%23	1	2004

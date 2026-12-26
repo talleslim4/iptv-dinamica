@@ -1,0 +1,88 @@
+s	A Casa do Mickey Mouse	https://image.tmdb.org/t/p/w185/4vNQVFa4icNSphODjw1wFXTfDcJ.jpg	A	0	2006
+s	A Feia Mais Bela	https://image.tmdb.org/t/p/w185/2jI4b5eHHZ9dZ2kb0ULDKUiAhze.jpg	A	1	2006
+s	A Nova Escola do Imperador	https://image.tmdb.org/t/p/w185/dh3gPNMkNmOCESxoMZQXBcJLCdB.jpg	A	3	2006
+s	Air Gear	https://image.tmdb.org/t/p/w185/fbNkD6MxjSuAN9TFP6rsWwo5gkc.jpg	A	6	2006
+s	Amor Imenso	https://image.tmdb.org/t/p/w185/j3MoNIyR6B5iqf3kURmQ0AujF80.jpg	A	7	2006
+s	Andy e Seu Esquilo	https://image.tmdb.org/t/p/w185/8k1DtEnYFNzIraibfcL6uiDjJXN.jpg	A	8	2006
+s	As Aventuras de Tom e Jerry	https://image.tmdb.org/t/p/w185/9TCOHLsHSr56uScnZuIQofdkSnt.jpg	A	10	2006
+s	As Meninas Superpoderosas: Geração Z	https://image.tmdb.org/t/p/w185/y3yp2emLx8bmSM2fzQm3MEWqPjY.jpg	A	10	2006
+s	As Novas Aventuras de Christine	https://image.tmdb.org/t/p/w185/7pohJUuIjgIGhw8eDVaVczP1Owu.jpg	A	11	2006
+s	Bakumatsu Kikansetsu Irohanihoheto	https://image.tmdb.org/t/p/w185/us3sSvOQwu4BSJ5kpWbBOOnZJ91.jpg	B	0	2006
+s	Binbou Shimai Monogatari	https://image.tmdb.org/t/p/w185/vgzRbyaUkemyndhyouWRmrf8TeE.jpg	B	2	2006
+s	Binchou-tan	https://image.tmdb.org/t/p/w185/aomKEJOmlqfWlF6T0w2YftUFRW8.jpg	B	2	2006
+s	Black Blood Brothers	https://image.tmdb.org/t/p/w185/tAA1BKAqpRtnemHL8zF4cG7NtYn.jpg	B	2	2006
+s	Black Lagoon	https://image.tmdb.org/t/p/w185/PTmMkCIMZ8m0Dc1FtEkVRZ12r3.jpg	B	2	2006
+s	Blade: A Série	https://image.tmdb.org/t/p/w185/2XL1XAkk4ZGUmtbc8YDfWG7LX24.jpg	B	2	2006
+s	Bokura ga Ita	https://image.tmdb.org/t/p/w185/vBYOXOnlKAB2wlw3H2BPhrcZQcw.jpg	B	3	2006
+s	Brotherhood	https://image.tmdb.org/t/p/w185/1Qb3qTvq1Wo0HxzfwECTuj7Aa80.jpg	B	4	2006
+s	Busou Renkin	https://image.tmdb.org/t/p/w185/ojwA0Xa03lGlLH5k97B7o5Nf8vC.jpg	B	4	2006
+s	Chaotic	https://image.tmdb.org/t/p/w185/j4RYuHTJhG4WiAfrvbLmglX0Nxd.jpg	C	2	2006
+s	Chaves Em Desenho Animado	https://image.tmdb.org/t/p/w185/gIApIbyHEb3UcoxbHtbgqtXbHbq.jpg	C	2	2006
+s	Cobras & Lagartos	https://image.tmdb.org/t/p/w185/2u5e0zlurzsyDhfb7ybhaS0cgly.jpg	C	3	2006
+s	Code Geass	https://image.tmdb.org/t/p/w185/rRZaSvgFK3NGC480RpA1kuBnc5Z.jpg	C	4	2006
+s	Como é Possível?	https://image.tmdb.org/t/p/w185/io3uvUopH09yKUVkWoJPgV16kLU.jpg	C	4	2006
+s	Death Note	https://image.tmdb.org/t/p/w185/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg	D	1	2006
+s	Dexter	https://image.tmdb.org/t/p/w185/f1nV5NBIFwfQLw5g8FVrdt90FAy.jpg	D	2	2006
+s	Digimon Data Squad	https://image.tmdb.org/t/p/w185/mghmdyXQWJKETQEXx7er0PwVj5k.jpg	D	2	2006
+s	Digimon Savers	https://image.tmdb.org/t/p/w185/mghmdyXQWJKETQEXx7er0PwVj5k.jpg	D	2	2006
+s	Ergo Proxy	https://image.tmdb.org/t/p/w185/rObNchuE0AHF6KSsA5bVxpj2Lre.jpg	E	1	2006
+s	Eureka	https://image.tmdb.org/t/p/w185/f2l5hUk63hPqYTucnFy2HmElFV0.jpg	E	2	2006
+s	Fate/stay night	https://image.tmdb.org/t/p/w185/mLTo9o8q970F4fyvRUMVkTIYxBm.jpg	F	0	2006
+s	Férias Mortais	https://image.tmdb.org/t/p/w185/soSsEgMDLyDQpljlkwdjzMBorfp.jpg	F	2	2006
+s	George, O Curioso	https://image.tmdb.org/t/p/w185/qgkt9EiauOcYUynGSgProcXqPPQ.jpg	G	0	2006
+s	Gintama	https://image.tmdb.org/t/p/w185/cWD3BD0aQFypLGVOvd23hWdg5bP.jpg	G	1	2006
+s	H2O: Meninas Sereias	https://image.tmdb.org/t/p/w185/52KX7Y9yxYf2XojmbEMpMbbTA4L.jpg	H	0	2006
+s	Hanbun no Tsuki ga Noboru Sora	https://image.tmdb.org/t/p/w185/rcKmG33fgWNthkbAB4JrCyuMO0f.jpg	H	0	2006
+s	Hannah Montana	https://image.tmdb.org/t/p/w185/usJAQAA7s9lJGGOGehIZdzKPCke.jpg	H	0	2006
+s	Hellsing Ultimate	https://image.tmdb.org/t/p/w185/evZtiZzMX9VFoM1zzvRUmPoLPBg.jpg	H	0	2006
+s	Heroes	https://image.tmdb.org/t/p/w185/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg	H	1	2006
+s	Innocent Venus	https://image.tmdb.org/t/p/w185/dsSNsuC60xmqz3Wr4lqiVgYKfnv.jpg	I	1	2006
+s	Intelligence	https://image.tmdb.org/t/p/w185/6WYhnGhfEvNAy7bYaiwUbjGlIYz.jpg	I	1	2006
+s	Jericho	https://image.tmdb.org/t/p/w185/a57H9UsS388Av2LSLKO9inNmY7j.jpg	J	0	2006
+s	JK	https://image.tmdb.org/t/p/w185/s5qML9KnmwL3XyMacEKRRMiL5Mv.jpg	J	0	2006
+s	Jyu Oh Sei	https://image.tmdb.org/t/p/w185/KYbZeKkpWHPWl2oHC7NWHEOjNe.jpg	J	1	2006
+s	Kanon	https://image.tmdb.org/t/p/w185/AedHrlFciZxJSGSyOGiRSve3O5e.jpg	K	0	2006
+s	Kashimashi: Girl Meets Girl	https://image.tmdb.org/t/p/w185/xuDksNqmOcRAXBdFcMhcul0Ihn5.jpg	K	0	2006
+s	Kenichi: O Discípulo Mais Forte	https://image.tmdb.org/t/p/w185/vqkWg2LeDlVTGljjcE5d2jtU2k6.jpg	K	0	2006
+s	Kiba	https://image.tmdb.org/t/p/w185/roNaULLgqVA8SnLoOntOaPFvY8L.jpg	K	0	2006
+s	Kyle XY	https://image.tmdb.org/t/p/w185/4omwjf3HgGx4nZXcA0Avmd9bQny.jpg	K	1	2006
+s	Lemon Angel Project	https://image.tmdb.org/t/p/w185/rvGzAxXK6EjmyjQ9JW6XKhgNo7c.jpg	L	1	2006
+s	Mil e Uma Noites	https://image.tmdb.org/t/p/w185/oMLISBzw6QDo60h2C1NGUL00puS.jpg	M	3	2006
+s	Minha Nada Mole Vida	https://image.tmdb.org/t/p/w185/svLVUwpTOk5icqtsptaQGO5JkSI.jpg	M	4	2006
+s	Nana	https://image.tmdb.org/t/p/w185/5XyTQaZcWgn1iqSuxsh5FRzuJjB.jpg	N	0	2006
+s	O Profeta	https://image.tmdb.org/t/p/w185/93auY1VSO6nmOwRD2kAtFYZHp47.jpg	O	3	2006
+s	O Quarto Oculto	https://image.tmdb.org/t/p/w185/dKTX8wzAbgPkQULmt70hfrPGVjG.jpg	O	3	2006
+s	O Vigarista Negro	https://image.tmdb.org/t/p/w185/i1WQDLypp7ktPZ2u3YtNjQ3SDf4.jpg	O	4	2006
+s	Os Substitutos	https://image.tmdb.org/t/p/w185/f8cwjNKx6eFiD4fuRWte3hIwNOR.jpg	O	7	2006
+s	Ouran High School Host Club	https://image.tmdb.org/t/p/w185/rd6QqoO7mOqrfOWiSEa6XL9Jqlv.jpg	O	8	2006
+s	Psych: Agentes Especiais	https://image.tmdb.org/t/p/w185/znfJhPRJBNg04aDvNJX85vtjnOU.jpg	P	4	2006
+s	Páginas da Vida	https://image.tmdb.org/t/p/w185/8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg	P	4	2006
+s	Páginas da Vida - Páginas da Vida	https://image.tmdb.org/t/p/w185/8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg	P	4	2006
+s	Pé na Jaca	https://image.tmdb.org/t/p/w185/xduvbkWjCQu2atUDng4fcjuaneh.jpg	P	4	2006
+s	Rastro Perdido	https://image.tmdb.org/t/p/w185/8xAuh1KvxT9vHkJNwQIzyroMCqY.jpg	R	0	2006
+s	Reborn	https://image.tmdb.org/t/p/w185/6x7mx9f3ufHCC3pNgMoMnzVo3jw.jpg	R	0	2006
+s	Ryukendo	https://image.tmdb.org/t/p/w185/hR2GaPRRI47nqwZFDA6H47ofxw1.jpg	R	3	2006
+s	Saiunkoku Monogatari	https://image.tmdb.org/t/p/w185/fA3JUDscpdclK3dh8HjWlUaUFX5.jpg	S	0	2006
+s	Salsicha e Scooby Atrás das Pistas	https://image.tmdb.org/t/p/w185/8zlUvWnU0OR3d8ud5sR6aJfHOc1.jpg	S	0	2006
+s	Sinhá Moça	https://image.tmdb.org/t/p/w185/i7LvBDLQulmkB4Zpq9s1HO3hgII.jpg	S	3	2006
+s	Strawberry Panic	https://image.tmdb.org/t/p/w185/tpgJ26KgCMKY3ya8mOk5ulXzV2o.jpg	S	6	2006
+s	Sumomomo Momomo: Chijou Saikyou no Yome	https://image.tmdb.org/t/p/w185/w2881vAANTSuOUBOT0V3hzQTQIL.jpg	S	6	2006
+s	Sıla		S	7	2006
+s	The Familiar of Zero	https://image.tmdb.org/t/p/w185/lalmkYtSEjPPTWNYrY6a2MWXkvz.jpg	T	2	2006
+s	The Melancholy of Haruhi Suzumiya	https://image.tmdb.org/t/p/w185/2fRht0UsBj8mZZTYtC3zhVO8B0M.jpg	T	3	2006
+s	The One	https://image.tmdb.org/t/p/w185/7QpzCej3Lwrsnx5A8FePYsUCIzf.jpg	T	3	2006
+s	The Real Housewives of Orange County	https://image.tmdb.org/t/p/w185/ahyf6NXilQ8Ea8C9iX8wkWLlQfY.jpg	T	4	2006
+s	The Vineyard Man	https://image.tmdb.org/t/p/w185/cfVoiZA7PMkeGRX4H9gu3p3rBJN.jpg	T	4	2006
+s	Tokko	https://image.tmdb.org/t/p/w185/8Ws4iReO1k1NDXMhKhQtdaDFvKR.jpg	T	5	2006
+s	Tonagura	https://image.tmdb.org/t/p/w185/jQNpxTYxmhdxtS94MMPYcFZxooG.jpg	T	5	2006
+s	Tsunami: A Fúria da Natureza	https://image.tmdb.org/t/p/w185/bUi0XrazxmJFdmTe0lv4P1H1ntM.jpg	T	6	2006
+s	Ugly Betty	https://image.tmdb.org/t/p/w185/prGylxnFpIWMcvHh9sUC46hmiIC.jpg	U	0	2006
+s	Um Maluco na TV	https://image.tmdb.org/t/p/w185/3gJsH8eLDMIMVscLSdHebEmOZAZ.jpg	U	0	2006
+s	Um Menino Muito Maluquinho	https://image.tmdb.org/t/p/w185/5D3wngevXXHTcRpyAdVnuGEWxcK.jpg	U	0	2006
+s	Utawarerumono	https://image.tmdb.org/t/p/w185/a1PI8JYTiGqzkw1WBsno9Mp4sI1.jpg	U	1	2006
+s	Vidas Opostas	https://image.tmdb.org/t/p/w185/yF2RNLzjnwhUVWqRYD7OqgDoY3K.jpg	V	1	2006
+s	Welcome to the N-H-K	https://image.tmdb.org/t/p/w185/5iXnyp9zQb3tNTSOXn0rAJOlxu0.jpg	W	0	2006
+s	xxxHOLiC	https://image.tmdb.org/t/p/w185/k9HSk7qw3j7k6Yhuzhmr5SiglXR.jpg	X	0	2006
+s	Yin Yang Yo!	https://image.tmdb.org/t/p/w185/qb8gxfpjQ2smnnDIEiEsFmK1lqE.jpg	Y	0	2006
+s	Zero no Tsukaima	https://image.tmdb.org/t/p/w185/lalmkYtSEjPPTWNYrY6a2MWXkvz.jpg	Z	0	2006
+s	À Prova de Tudo	https://image.tmdb.org/t/p/w185/oeDMwTIQrDZ5YDpDcKUkppCTbPU.jpg	A	12	2006

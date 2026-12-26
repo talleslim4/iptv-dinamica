@@ -1,0 +1,525 @@
+s	P Valley	https://image.tmdb.org/t/p/w185/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg	P	0	2020
+s	P.O.L.I.C.I.A	https://image.tmdb.org/t/p/w185/pZdtvjj4EmllVMCzq4aAQf4fLMN.jpg	P	0	2017
+s	Pablo e Luisão	https://image.tmdb.org/t/p/w185/5dzl9zehL0zZ6gWQisU05eSQpOv.jpg	P	0	2025
+s	Pablo Escobar O Senhor do Trafico	https://image.tmdb.org/t/p/w185/mTEmvDBWGpsnPK34SzGwEDM5WRP.jpg	P	0	2012
+s	Pac-Man e as Aventuras Fantasmagóricas	https://image.tmdb.org/t/p/w185/ajVOL1OVMmZTotuJtFY9HyJE1DH.jpg	P	0	2013
+s	Pachinko	https://image.tmdb.org/t/p/w185/wUTXdmL6oNjhiStGveOaPeuFOYQ.jpg	P	0	2022
+s	Pacificador	https://image.tmdb.org/t/p/w185/fbW4ym5rgMRkNjNAzpZQX5vkxMf.jpg	P	0	2022
+s	Pacto Brutal: O Assassinato de Daniella Perez	https://image.tmdb.org/t/p/w185/7tE21vgcDLCxRd5LpuMC0tJPqYH.jpg	P	0	2022
+s	Pacto de Sangue	https://image.tmdb.org/t/p/w185/6MesUkt8asRGDzPzS0RNH524jdT.jpg	P	0	2018
+s	Pacto de Silêncio	https://image.tmdb.org/t/p/w185/iKlApshlU1F9vgEBQZIXdUVy5p.jpg	P	0	2023
+s	Padre Brown	https://image.tmdb.org/t/p/w185/wZaW5pDcOmYKJFI5hLBYXLYxpiy.jpg	P	0	2013
+s	Padre Cicero	https://image.tmdb.org/t/p/w185/vlkU2OFhbPPJy5WVOVjkbtckzFH.jpg	P	0	1984
+s	Padre no hay más que uno, la serie	https://image.tmdb.org/t/p/w185/g1T4RXeChi27cc2abUdz3ufzcGi.jpg	P	0	2026
+s	Pagan Peak	https://image.tmdb.org/t/p/w185/lJlrSR3D6SknyRBHkmI3E6YNWRq.jpg	P	0	2019
+s	Pai de Primeira Viagem	https://image.tmdb.org/t/p/w185/zHH2Wto0qffybMFblNHJ4bx0vO0.jpg	P	0	2012
+s	Pai Herói	https://image.tmdb.org/t/p/w185/i0t899pNu0z9NKe0AkreeRLsksx.jpg	P	0	1979
+s	Pai Solo	https://image.tmdb.org/t/p/w185/kSj4h1uVAKGn9yVjJTC1tQGcnoZ.jpg	P	0	2025
+s	Paint with Love	https://image.tmdb.org/t/p/w185/zGSI2DVxyTPp0gSUbpJEk7XIokJ.jpg	P	0	2021
+s	Pais em Campo	https://image.tmdb.org/t/p/w185/pmGteaQ3EjEHW8cdShQm3VHpPL2.jpg	P	0	2025
+s	Pais Por Acidente	https://image.tmdb.org/t/p/w185/jmT9qOLWDaf9CRQho33WgozscSQ.jpg	P	0	2022
+s	Paixao E Poder	https://image.tmdb.org/t/p/w185/sCX4c3tyq1LzRsqGtmohsuOi8P4.jpg	P	0	2016
+s	Paixão		P	0	
+s	Paixão Imprevista	https://image.tmdb.org/t/p/w185/9gmT8Dcghy3BF37xyIuTAwZD0qq.jpg	P	0	2018
+s	Paixão Secreta por Você	https://image.tmdb.org/t/p/w185/9bMl1oiBvANUgGifsZ2AkN8wo68.jpg	P	0	2022
+s	Paixão Sem Idade	https://image.tmdb.org/t/p/w185/86zlBZhuhuE2FlXn8lGxixCQ4aS.jpg	P	0	2026
+s	Paizões	https://image.tmdb.org/t/p/w185/g5upQNE4wR65cBxCcGypEYHUdBO.jpg	P	0	2002
+s	PaJaMa	https://image.tmdb.org/t/p/w185/tOV9h6RF3VbyowxZAHceSxxGbrh.jpg	P	0	2022
+s	Palace	https://image.tmdb.org/t/p/w185/wQzp6Ljhh2Ssh44RL6DXDmd6DU.jpg	P	0	1988
+s	Palm Royale	https://image.tmdb.org/t/p/w185/68kLR2HM0RywZIOTYjLKiUlqErh.jpg	P	0	2024
+s	Palmeiras 13 finais	https://image.tmdb.org/t/p/w185/k0JZyYwCrGWOE6kd0Wb9bGfuplY.jpg	P	0	2023
+s	Pam & Tommy	https://image.tmdb.org/t/p/w185/nR8yFI8e0ZzDOclpedRTIhajeYz.jpg	P	0	2022
+s	Pancho Villa: O Centauro do Norte	https://image.tmdb.org/t/p/w185/8UlgeCfPVZNbr83ZELOYaB5bawq.jpg	P	0	2023
+s	Pandemia	https://image.tmdb.org/t/p/w185/3UledxyPndc0Bdq4cc20RVh0lE2.jpg	P	0	2020
+s	Pandora Além do Paraíso	https://image.tmdb.org/t/p/w185/qs4fDvCmqMOl12OmObUSQkNUDYL.jpg	P	0	2023
+s	Pandora Hearts	https://image.tmdb.org/t/p/w185/sTcIkpSNRBVEqVIpcujCnB1r6xO.jpg	P	0	2009
+s	Pandora In The Crimson Shell	https://image.tmdb.org/t/p/w185/ytpIB5O3yYFJe1R6K3JCjq2Q074.jpg	P	0	2016
+s	Panelaco Ao Vivo	https://image.tmdb.org/t/p/w185/5Rqv4K9MHtaYMn4wxsYsxHHhjsn.jpg	P	0	2023
+s	Panhandle	https://image.tmdb.org/t/p/w185/mt8cGIRth22K0Uv22XZvUI0Xmkg.jpg	P	0	2022
+s	Panic	https://image.tmdb.org/t/p/w185/sPrDP1qbPXOyFe2NNNi5olUuxg7.jpg	P	0	2021
+s	Panico	https://image.tmdb.org/t/p/w185/p8u5IQWj7BZf6UGEKSW3nsycjWj.jpg	P	0	2015
+s	Pantanal	https://image.tmdb.org/t/p/w185/yxBYVTjGLKlPMe2rf3doNvQTkTi.jpg	P	0	1990
+s	Pantheon	https://image.tmdb.org/t/p/w185/28xQt18ryWRcx9tBkK0MBsNNRw5.jpg	P	0	2022
+s	Panty & Stocking With Garterbelt	https://image.tmdb.org/t/p/w185/RPiVM7JIoAsOZEX0rW8tKQFvCR.jpg	P	0	2010
+s	Panty e Stocking With Garterbelt	https://image.tmdb.org/t/p/w185/rWBrOACMztfzNsI7MBQU4OcMC0e.jpg	P	0	
+s	Paolo	https://image.tmdb.org/t/p/w185/5arYNSnKiCWxdwdrzjvP5vokPkV.jpg	P	0	2026
+s	Papa no Iukoto wo Kikinasai!	https://image.tmdb.org/t/p/w185/A7rO8bP6a24h2S2eGnfHk6QQSux.jpg	P	0	2012
+s	Papai	https://image.tmdb.org/t/p/w185/hDBZubrXgVEACqiSMTM7LTpAnEl.jpg	P	0	1976
+s	Papel de Rainha	https://image.tmdb.org/t/p/w185/wmLeuQSSBNTBoWSTJZteeFbzSaX.jpg	P	0	2022
+s	Papel e Tesoura	https://image.tmdb.org/t/p/w185/3ZB94QJKsGccZWdg4M8N1gG9BQS.jpg	P	0	2024
+s	Paper Girls	https://image.tmdb.org/t/p/w185/6eaySyOW29li0CgXHqy7pgb0IUT.jpg	P	0	2022
+s	Par de Reis	https://image.tmdb.org/t/p/w185/6ZGkD5kfaiBgiBzLmqJTnHUfQ26.jpg	P	0	2010
+s	Para - We Are King		P	0	2021
+s	Para Além de Você	https://image.tmdb.org/t/p/w185/oak2XYQcL3vHJhzZXbyt0ZiH4pE.jpg	P	0	2023
+s	Para Sempre	https://image.tmdb.org/t/p/w185/t46c8O4Ts86bHLqdxxFfvs0OpFz.jpg	P	0	2021
+s	Para Sempre no Meu Coração	https://image.tmdb.org/t/p/w185/alVrRNxDGOlULYdXgnOpPrVP7KL.jpg	P	0	2017
+s	Paradise	https://image.tmdb.org/t/p/w185/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg	P	0	2025
+s	Paradise Kiss	https://image.tmdb.org/t/p/w185/cnPYecp5Hw2IBCW0SZCe0bG1Wux.jpg	P	0	2005
+s	Paradise O Podcast Oficial	https://image.tmdb.org/t/p/w185/3btPk5vUs9waWKSPTYwGefmKMKg.jpg	P	0	2026
+s	Paradise PD	https://image.tmdb.org/t/p/w185/rTS8HxR1byeLDLGBOK0uHJxXFHk.jpg	P	0	2018
+s	Paradise Police	https://image.tmdb.org/t/p/w185/desSj4kx0y9p61vm9QBE3Wm8GxK.jpg	P	0	2018
+s	Paradox Live THE ANIMATION	https://image.tmdb.org/t/p/w185/tlPG08mmtFPb6K0PpymddXvuzzt.jpg	P	0	2023
+s	Parallel Me	https://image.tmdb.org/t/p/w185/m8KhWl1kKvxj5iWLEThGZBhbmgU.jpg	P	0	2025
+s	Parallel World Pharmacy	https://image.tmdb.org/t/p/w185/oKrrx9khD5uwCzvC5HKp1ESHlvZ.jpg	P	0	2022
+s	Paranoia Agent		P	0	
+s	Paranoid	https://image.tmdb.org/t/p/w185/6Z9oxugoepHqkXYVvElvb3VYcnm.jpg	P	0	2016
+s	Paranormal	https://image.tmdb.org/t/p/w185/kibwnpITiWLpuqbpsyYesLEWnzJ.jpg	P	0	2005
+s	Paranormal 911		P	0	
+s	Parasyte -the maxim-	https://image.tmdb.org/t/p/w185/dC1rIfKScgrHjmZYdTpUgWpZF4h.jpg	P	0	2014
+s	Parasyte: The Grey	https://image.tmdb.org/t/p/w185/uaYlFpBYbzi3trD32w2LHimiMzJ.jpg	P	0	2024
+s	Paraíso	https://image.tmdb.org/t/p/w185/mKaBj6NfBTprdLw1GvG73vPH1FW.jpg	P	0	2009
+s	Paraíso Tropical	https://image.tmdb.org/t/p/w185/1njDNkBHYLL7LS6KmvAsmxqnMxD.jpg	P	0	2007
+s	Parceira suspeita	https://image.tmdb.org/t/p/w185/gaGrnjwKT6flrEapiZUuuvWm0GQ.jpg	P	0	2017
+s	Parceiras no Crime	https://image.tmdb.org/t/p/w185/giGyRt8ImU8KWnI9Xwqy1vKra7e.jpg	P	0	2026
+s	Pardon the Intrusion Im Home	https://image.tmdb.org/t/p/w185/ipc7ChnTAVAQWJm01UJFq3sjiOL.jpg	P	0	2026
+s	Parede de Gelo	https://image.tmdb.org/t/p/w185/d03KBIFklbUjz3aHP77dqo9iagN.jpg	P	0	2026
+s	Parenthood - Minha Família	https://image.tmdb.org/t/p/w185/v9dbPtRxWYj6Ch9kPerhks0XoH7.jpg	P	0	2010
+s	Paripi Koumei	https://image.tmdb.org/t/p/w185/vKhZ5nCdIEEAlmNV1HlFuKbFwIv.jpg	P	0	2022
+s	Parish	https://image.tmdb.org/t/p/w185/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg	P	0	2024
+s	Parot	https://image.tmdb.org/t/p/w185/jdbFmEno4uNTDGGyax1sNTjPQfj.jpg	P	0	2021
+s	Parques Nacionais dos Estados Unidos	https://image.tmdb.org/t/p/w185/bnpR0WOR3AxtwfO00bR81LrkReP.jpg	P	0	2022
+s	Partiu XV		P	0	2025
+s	Partners for Justice	https://image.tmdb.org/t/p/w185/w3vY4iqn1Go7zsoRCKqRfGXTPDq.jpg	P	0	2018
+s	Pass the Monster Meat, Milady!	https://image.tmdb.org/t/p/w185/6E1hsfFlwWr14yxfgmt9Lt7Gjw9.jpg	P	0	2025
+s	Passado	https://image.tmdb.org/t/p/w185/dlFaRJ3LwVBrZ3KV4OK4QRScY7p.jpg	P	0	2024
+s	Passageiros: A Última Viagem	https://image.tmdb.org/t/p/w185/gqh1Zg9Kg9UhAXun7ruBgG2Cb2B.jpg	P	0	2020
+s	Passaporte para Liberdade	https://image.tmdb.org/t/p/w185/gfo0JAzFeh6F8j4VjYJozcpkbxc.jpg	P	0	2021
+s	Passarela de Sonhos	https://image.tmdb.org/t/p/w185/bHS4SHCIf3AZ1m50JILqjg0cMhE.jpg	P	0	2020
+s	Passeio na Primavera Azul	https://image.tmdb.org/t/p/w185/c4TTkNCkrClHGjKztNLRgEzrL2T.jpg	P	0	2014
+s	Passione	https://image.tmdb.org/t/p/w185/d3TjhYwBkrJwHlD9XWwCWbCkgf0.jpg	P	0	2010
+s	Patagônia Extraordinária	https://image.tmdb.org/t/p/w185/h8yIgB8I18DJzXqhTpnW8luxJTE.jpg	P	0	2022
+s	Patinando no Amor	https://image.tmdb.org/t/p/w185/hJIKzGBqsx35XDNOJah7IqERXlN.jpg	P	0	2026
+s	Patlabor: The Mobile Police	https://image.tmdb.org/t/p/w185/5ZToN5e6bvi3TNlwTK7DnsXgqaQ.jpg	P	0	1989
+s	Patria	https://image.tmdb.org/t/p/w185/7tprukjJUH3f3Z4V9JDk4rGGuNw.jpg	P	0	2020
+s	Patrick Melrose	https://image.tmdb.org/t/p/w185/t6ubZ1Bpu0elTzA8tT2mxkrfpxA.jpg	P	0	2018
+s	Patrulha Canina	https://image.tmdb.org/t/p/w185/pQ0bBHR9Q3wurjNMjnqal0gJaYo.jpg	P	0	2013
+s	Patrulha do Destino	https://image.tmdb.org/t/p/w185/g3mKucNdEIRlyWtFNTTTfQUK0t1.jpg	P	0	2019
+s	Patrulha do Rio Han	https://image.tmdb.org/t/p/w185/jMzeqFvhaqZMCwuVuDSMI6wwOcG.jpg	P	0	2023
+s	Patrulha Médica	https://image.tmdb.org/t/p/w185/6Zy5AtrKJOMnVWgDqHtnogOfI40.jpg	P	0	2020
+s	Patrulha Salvadora	https://image.tmdb.org/t/p/w185/klVJGXsIiHqLrMaPKWbcy2XPGMo.jpg	P	0	2014
+s	Patrulheiros em Ação	https://image.tmdb.org/t/p/w185/g9kvkPsBD5Uzb3vQ8ZPoT3vhm0d.jpg	P	0	2022
+s	Paul Hollywoods Big Continental Road Trip	https://image.tmdb.org/t/p/w185/zmpfN9emCBRqRQl0EG5F3egaXuR.jpg	P	0	2017
+s	Paulo Gustavo em 3 Atos		P	0	2026
+s	Paulo, o Apóstolo	https://image.tmdb.org/t/p/w185/yRFFSL5cid6hbi6rQQycZKgg2AN.jpg	P	0	2025
+s	Paw & Palaces	https://image.tmdb.org/t/p/w185/6mIWueYl03IsgvCr7A2j5Ywd8zZ.jpg	P	0	2025
+s	Payback	https://image.tmdb.org/t/p/w185/pyOjMsKgKv7yHD1exMfddRbjS1X.jpg	P	0	2023
+s	PCC: Poder Secreto	https://image.tmdb.org/t/p/w185/jatkeB0a9RvlGJhhaeeZCekEKd0.jpg	P	0	2022
+s	Peach Girl	https://image.tmdb.org/t/p/w185/wCruukiTYJXh3zz4Df7Zb1PaiHV.jpg	P	0	2005
+s	Peaky Blinders	https://image.tmdb.org/t/p/w185/i0uajcHH9yogXMfDHpOXexIukG9.jpg	P	0	2013
+s	Peaky Blinders: Sangue, Apostas e Navalhas	https://image.tmdb.org/t/p/w185/i0uajcHH9yogXMfDHpOXexIukG9.jpg	P	0	2013
+s	Pearl Harbor: Minuto a Minuto	https://image.tmdb.org/t/p/w185/4HoFB4MTXqUeHT2R26XMGtjG5if.jpg	P	0	2021
+s	Pearson	https://image.tmdb.org/t/p/w185/aI0KQTi3YgXZfI5gxfK6A8lP39U.jpg	P	0	2019
+s	Pecado Capital	https://image.tmdb.org/t/p/w185/gYoCc7c8yrqUCUpiPU9eGud1WiV.jpg	P	0	1975
+s	Pecado Mortal	https://image.tmdb.org/t/p/w185/e5ES2TsKD0MJLLzvJSTEzzvGUOY.jpg	P	0	2013
+s	Pecados e Rosas		P	1	2025
+s	Pecados Inconfessáveis	https://image.tmdb.org/t/p/w185/kYh2vN5YJloszGJxc9Q9O5zENuY.jpg	P	0	2025
+s	Pecados Mortais	https://image.tmdb.org/t/p/w185/26FUSKdpEYkK22rk4FqJzf9MK7t.jpg	P	1	2012
+s	Pedaço de Mim	https://image.tmdb.org/t/p/w185/Aq4KxyW69Vw0EK7lmNFI2jlb6Mm.jpg	P	1	2024
+s	Pedra Sobre Pedra	https://image.tmdb.org/t/p/w185/uJnh5xyZliZOIxEpKLIrnQUbI06.jpg	P	1	1992
+s	Pedra, Papel e Tesoura	https://image.tmdb.org/t/p/w185/3ZB94QJKsGccZWdg4M8N1gG9BQS.jpg	P	1	2024
+s	Pedro,o Escamoso	https://image.tmdb.org/t/p/w185/v0DhAsHHiFpMmbe6zWG6F15gh4f.jpg	P	1	2001
+s	Pega Pega	https://image.tmdb.org/t/p/w185/aKzfehQYO1ZDNnBZ5YpHZpQy15c.jpg	P	1	2017
+s	Pega-Pega Mortal	https://image.tmdb.org/t/p/w185/fTqUfov4zAB8XKScpl7kQtaauTj.jpg	P	1	2026
+s	Pegando Fogo!	https://image.tmdb.org/t/p/w185/pWhWu2edAAkpTN5iKeJnYuJit47.jpg	P	1	2026
+s	Pegos na Rede	https://image.tmdb.org/t/p/w185/ohBuPxHmzP07qV6RjyPK5HvqZmh.jpg	P	1	2022
+s	Peixe Vermelho, Peixe Azul	https://image.tmdb.org/t/p/w185/oU7faqy2fpb8uwZQnrDA2NJGBJJ.jpg	P	1	
+s	Peixonauta	https://image.tmdb.org/t/p/w185/cy1jxlpJGG74aQ9mM0QDcbK4EFa.jpg	P	1	2009
+s	Pela Metade	https://image.tmdb.org/t/p/w185/j6TXud3kXLyqZrPyVwtkIVs8mXd.jpg	P	1	2026
+s	Pelados e Apaixonados	https://image.tmdb.org/t/p/w185/kGuabLVuyo6P9OIGFQhOPyCQMHu.jpg	P	1	2014
+s	Pelados e Condenados	https://image.tmdb.org/t/p/w185/fv8o3WuzWelTDYS83L23HBHOlcD.jpg	P	1	2023
+s	Pelados e Solitários	https://image.tmdb.org/t/p/w185/iSpnkLFAKwQLzjRayqV2CT3F5px.jpg	P	1	2023
+s	Pelo Prisma do Amor	https://image.tmdb.org/t/p/w185/zd3vmHL4dPvhKcXcjDqmSMtmSWh.jpg	P	1	2026
+s	PEN15	https://image.tmdb.org/t/p/w185/9rbyzSTXnrPHJZ1YEOQDK8gnNm8.jpg	P	0	2019
+s	Penny Dreadful	https://image.tmdb.org/t/p/w185/hQSdrXBYTbLGHYDIseHkBOPXTgL.jpg	P	1	2014
+s	Penny Dreadful: Cidade dos Anjos	https://image.tmdb.org/t/p/w185/s4IOVyNUSUekl6APNypeuwKl79o.jpg	P	1	2020
+s	Pennyworth		P	1	
+s	Pennyworth: A Origem de Alfred	https://image.tmdb.org/t/p/w185/3QOgZTjb86dno1UtuULNj3HMTQl.jpg	P	1	2019
+s	Pennyworth: A Origem do Mordomo do Batman	https://image.tmdb.org/t/p/w185/m2ODj9sFPZ7ffqPE07rsDlcgylD.jpg	P	1	
+s	Pensamentos Impuros	https://image.tmdb.org/t/p/w185/yYNQOlpE4DdM6mD6AJXCruM1z03.jpg	P	1	2019
+s	Penso em Ti	https://image.tmdb.org/t/p/w185/5vIhRqO4qWlETGbVGuJtjm44JQO.jpg	P	1	2023
+s	Peoes do Amor	https://image.tmdb.org/t/p/w185/6dAGhnqpaqkrBsmzHmq8WP6oDrN.jpg	P	1	2024
+s	People Magazine: Além da Notícia	https://image.tmdb.org/t/p/w185/umzp1wlXZKWqtsmDeo4VUX5Rf6V.jpg	P	1	2016
+s	People Magazine: Crimes da Moda	https://image.tmdb.org/t/p/w185/7HmjF2EV9LGm530fP0WcQ1vtd3f.jpg	P	1	2018
+s	People Magazine: Por Dentro das Seitas	https://image.tmdb.org/t/p/w185/23j0rbqvXnXlBskXdFDNZmJr0kM.jpg	P	1	2018
+s	People Magazine: Sobrevivendo a um Serial Killer	https://image.tmdb.org/t/p/w185/9hWqBix8KeZevoEb37XBtk8A9jl.jpg	P	1	2024
+s	Pepe Legal		P	1	1959
+s	Peppa Pig	https://image.tmdb.org/t/p/w185/iVaiv0S34JnRKHnYkEiObOI15k5.jpg	P	1	2004
+s	Pepsi, Cadê Meu Avião	https://image.tmdb.org/t/p/w185/eobwQG9JEaLZ8HdiYpVKnw3ca3z.jpg	P	1	2022
+s	Pequena Ellen	https://image.tmdb.org/t/p/w185/raBHCaTOe7bKdwP7rpSpu5rO0ka.jpg	P	1	2021
+s	Pequena Ellena		P	1	
+s	Pequenas Empresas & Grandes Negocios	https://image.tmdb.org/t/p/w185/tsyBnpGRLTzRS6EbgTrkxVn8KmS.jpg	P	1	1988
+s	Pequenas Histórias com Bluey	https://image.tmdb.org/t/p/w185/xlTWu9fY7W4cjPOPHl1QChRTSc6.jpg	P	1	2024
+s	Pequenas Maravilhas	https://image.tmdb.org/t/p/w185/97NICgU4LxAdHcKcAE2blUeNeBH.jpg	P	1	2020
+s	Pequeno Gigante	https://image.tmdb.org/t/p/w185/9fj251cgdAkyMwDH0P31fwoVKTn.jpg	P	1	2020
+s	Pequeno Kev	https://image.tmdb.org/t/p/w185/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg	P	1	2025
+s	Pequeno Nicolás: A Surreal História de um Cara-de-pau		P	1	2024
+s	Pequeno Problema	https://image.tmdb.org/t/p/w185/4UEchqaMP8yp0sC6WAGlyrFlp3C.jpg	P	1	2022
+s	Pequeno Príncipe e Seus Amigos	https://image.tmdb.org/t/p/w185/gzEPtTooxBfaABRvHptJZuibisT.jpg	P	1	
+s	Pequenos Desastres	https://image.tmdb.org/t/p/w185/aQJZBIEWw91O9MbpUOBRcd5JvJl.jpg	P	1	2025
+s	Pequenos Gigantes da Natureza	https://image.tmdb.org/t/p/w185/8ImmshQCC4wZNsQzbmwQ0Ah4ox4.jpg	P	1	2019
+s	Pequenos Grandes Lutadores	https://image.tmdb.org/t/p/w185/bp0r9LrZeC4Rd0D4BBKnl1sIEYO.jpg	P	1	2024
+s	Pequenos Incêndios por Toda Parte	https://image.tmdb.org/t/p/w185/pYKJP2Pz4Mk4DATSw1MNNGv0cRG.jpg	P	1	2020
+s	Pequenos Profetas	https://image.tmdb.org/t/p/w185/rKrnWZQ1p6Oh6dVuX921TL4vgaf.jpg	P	1	2026
+s	Perception: Truques da Mente	https://image.tmdb.org/t/p/w185/5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg	P	1	2012
+s	Percy Jackson e os Olimpianos	https://image.tmdb.org/t/p/w185/4sLiVmCiRiX9abW4niJyNZx15bK.jpg	P	1	2023
+s	Perdendo o Juizo	https://image.tmdb.org/t/p/w185/ioyuupNi55EPjqutl0Kl6KaXZuV.jpg	P	1	2025
+s	Perdida	https://image.tmdb.org/t/p/w185/v4kNHEq0pMxMMfmpLOyp6h1C8m1.jpg	P	1	2020
+s	Perdida no Tempo	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	1	1993
+s	Perdido nas Estrelas	https://image.tmdb.org/t/p/w185/dFv6CtuZgOFBvclyMi6FEPtFm2U.jpg	P	1	1991
+s	Perdido no Amor		P	1	2022
+s	Perdido pela Fama	https://image.tmdb.org/t/p/w185/vEYlJxNqCfJ4DFiOBQgameE3U1e.jpg	P	1	2022
+s	Perdidos em Oz	https://image.tmdb.org/t/p/w185/pHh8mVYB9XRO4S6QfUwAiTmuBqc.jpg	P	1	2015
+s	Perdidos no Espaço	https://image.tmdb.org/t/p/w185/cQwuA5STmOG4TBwTZyukBFfyF5w.jpg	P	1	2018
+s	Perdiendo el juicio	https://image.tmdb.org/t/p/w185/ioyuupNi55EPjqutl0Kl6KaXZuV.jpg	P	1	2025
+s	Perfect Propose	https://image.tmdb.org/t/p/w185/nDUlxd9sQgbEZHa1nFTJdtCV4B.jpg	P	1	2024
+s	Perfil Falso	https://image.tmdb.org/t/p/w185/f8if1SpSQU9dCJmTOsiOyf0BwjW.jpg	P	1	2023
+s	Perfume	https://image.tmdb.org/t/p/w185/xs5s5wQV2aXw3C6WQuTEsTYoCHi.jpg	P	1	2019
+s	Pergunte aos StoryBots	https://image.tmdb.org/t/p/w185/6IY8bmJcUGmgcB9ERnx8hLw7Qz5.jpg	P	1	2016
+s	Pergunte às Estrelas	https://image.tmdb.org/t/p/w185/jO8eCh0rLGQj7c1TwHqcCAvJegD.jpg	P	1	2025
+s	Periféricos	https://image.tmdb.org/t/p/w185/8sDaiKVFPx1MSKn5Qsa4Z2J2cfJ.jpg	P	1	2022
+s	Perigosas Peruas	https://image.tmdb.org/t/p/w185/q0z76pf629jmTtqR662xoovhnUZ.jpg	P	1	1992
+s	Pernille	https://image.tmdb.org/t/p/w185/tjT2dg8dwpSYgTtZuXEZYrWeOX7.jpg	P	1	2021
+s	Perninha em Obras	https://image.tmdb.org/t/p/w185/78IAfz9TrYtqNwSUZzyDWsyGTC9.jpg	P	1	2022
+s	Perola Vermelha	https://image.tmdb.org/t/p/w185/4sLAVN5zeukfiKKn2XvnffVIuw6.jpg	P	1	2026
+s	Perry Mason	https://image.tmdb.org/t/p/w185/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg	P	1	2020
+s	Perseguindo as Chuvas	https://image.tmdb.org/t/p/w185/rHwjdPTM1RAHlyA1EKM4NbsvPXt.jpg	P	1	2024
+s	Perseguindo Ondas	https://image.tmdb.org/t/p/w185/k4cFGVQ7GKW2nSIxceKy2nyJkJz.jpg	P	1	2023
+s	Perseguição com John Walsh	https://image.tmdb.org/t/p/w185/iFnNzTMsth6EhbTqIZL4quiRmHh.jpg	P	1	
+s	Perseguições em Alta Velocidade	https://image.tmdb.org/t/p/w185/iUgSvnsNOjkjcGKfzO2iSKrwRQF.jpg	P	1	
+s	Person of Interest		P	1	
+s	PERSONA -trinity soul-	https://image.tmdb.org/t/p/w185/hREYXGPAijGwAAhw5pd5kOOGybW.jpg	P	0	2008
+s	Personagens Aprisionados	https://image.tmdb.org/t/p/w185/gK1gcvSrOyb7BpRG1wHbZQW1Y0L.jpg	P	1	2024
+s	Personas	https://image.tmdb.org/t/p/w185/1tw2EFfNwwolr4woy3INWCNsAW2.jpg	P	1	2026
+s	Perícia Lab	https://image.tmdb.org/t/p/w185/uTgsu2Ct1IgY1V28ttlKlHP9hhB.jpg	P	1	2022
+s	Pesadelo Americano	https://image.tmdb.org/t/p/w185/96Lq0RfjyXmmyIvegbm4zpncZMq.jpg	P	1	2019
+s	Pesadelo na Cozinha	https://image.tmdb.org/t/p/w185/g2lT2aqGce3KlWqlfnQYsmfZ1vq.jpg	P	1	2017
+s	Pesadelo na Cozinha Brasil		P	1	2017
+s	Pesadelo na Cozinha com Gordon Ramsey	https://image.tmdb.org/t/p/w185/cvbESziD9WO08moXU50D7srJP1B.jpg	P	1	2007
+s	Pesadelo no Andar de Cima O Caso de Ty e Bryn	https://image.tmdb.org/t/p/w185/ijUqXJ8SpOyZo3BvfXqooHyQb7S.jpg	P	1	2026
+s	Pesadelos da Cirurgia Plástica	https://image.tmdb.org/t/p/w185/oF0bnpoJnpCVrO6Gsj0raK7eADN.jpg	P	1	2020
+s	Pesadelos da Natureza	https://image.tmdb.org/t/p/w185/gXsUclx4vqMBFrkGzabiCzXN0MY.jpg	P	1	2025
+s	Pesadelos e Devaneios de Joko Anwar	https://image.tmdb.org/t/p/w185/b9yd8xkG2OvIWHjxNoE88PzOBrD.jpg	P	1	2024
+s	Pesca Implacável	https://image.tmdb.org/t/p/w185/2mkpG3lbEKqPxTHpREHO9LSUHgT.jpg	P	1	2018
+s	Pesca Mortal	https://image.tmdb.org/t/p/w185/c0VnIYgnQcNj9HnRZEC1IlvR8EZ.jpg	P	1	2005
+s	Pesca Mortal - Inferno no Mar	https://image.tmdb.org/t/p/w185/anRd9riWOpEKLRRiztyxIH6CnIb.jpg	P	1	2016
+s	Pesca Mortal: Aventura no Sangue	https://image.tmdb.org/t/p/w185/5d4GsHBTuUIOIp3rQ16CeoNuxVk.jpg	P	1	2020
+s	Pesca Mortal: O Retorno do Viking	https://image.tmdb.org/t/p/w185/wOQubb0tRD3ohoaYnCIRzRIGiUH.jpg	P	1	2022
+s	Pessoa de Interesse	https://image.tmdb.org/t/p/w185/s5fhbaU1Mk98awGZyALELoqa1Bi.jpg	P	1	2011
+s	Pestinha e Feroz	https://image.tmdb.org/t/p/w185/jjpu8DcfeG1KLKqphjpe6OLJCaf.jpg	P	1	1996
+s	Pet Channel	https://image.tmdb.org/t/p/w185/b6GyQ5rnLiNSDSPEFpmi2eix6XU.jpg	P	1	2016
+s	Pet Stars	https://image.tmdb.org/t/p/w185/8tKNS1XV0DlhT1FIOLqTYOtrF0p.jpg	P	1	2021
+s	Petals of Reincarnation	https://image.tmdb.org/t/p/w185/ur7wRcNIO7ELC4YjZcvKRvxGCZc.jpg	P	1	2026
+s	Pete, o Gato	https://image.tmdb.org/t/p/w185/dPfFsSshNZuVEhsjTihX0X28AKf.jpg	P	1	2017
+s	Peter Frederiksen: Anatomia de um Monstro	https://image.tmdb.org/t/p/w185/iSOxjxkh4d9pplaHbVofceMVAGo.jpg	P	1	2026
+s	Peter Grill and the Philosopher's Time	https://image.tmdb.org/t/p/w185/k6fagonjajYZ9fLjSmlQnafHtUJ.jpg	P	1	2020
+s	Peter Nygard Alem da Moda		P	1	
+s	Peter Punk	https://image.tmdb.org/t/p/w185/vZHviJLpjXRat8EAbDYbRjrTbuH.jpg	P	1	2011
+s	Petit	https://image.tmdb.org/t/p/w185/it4bJ5g1VozLPAiTGkNoPij5tPN.jpg	P	1	2022
+s	Petronix Defenders	https://image.tmdb.org/t/p/w185/ikSqUfN0Yldry8PXqqcqTmhsNiQ.jpg	P	1	2022
+s	Petshop of Horrors		P	1	
+s	Phantasy Star Online 2: Episode Oracle	https://image.tmdb.org/t/p/w185/4Hgg2whlaulJr3Mp98AXduYjnF7.jpg	P	1	2019
+s	Phantom in the Twilight	https://image.tmdb.org/t/p/w185/svQgyQM9mnEeQC8KtbNvU6Bhs76.jpg	P	1	2018
+s	Phantom: Requiem for the Phantom	https://image.tmdb.org/t/p/w185/qT1trIeahTePikqC9TMApcxjl1P.jpg	P	1	2009
+s	Phi Brain: Kami no Puzzle	https://image.tmdb.org/t/p/w185/AvSfAmjKMND6KdSDO4icS3hZSPe.jpg	P	1	2011
+s	Phineas e Ferb	https://image.tmdb.org/t/p/w185/cu2nJgERq8ZmRUlBFPsamdJb7rh.jpg	P	1	2007
+s	Phoenix Rising: Renascendo das Cinzas	https://image.tmdb.org/t/p/w185/ejphWemrY0mC6prQbDJuaoyjr7B.jpg	P	1	2022
+s	PHOENIX: EDEN17		P	0	2023
+s	Phone Sexxers S2		P	1	
+s	Photo Kano	https://image.tmdb.org/t/p/w185/tZ97EKLAUfI1lJTDVRshIwtJxtR.jpg	P	0	2013
+s	Photographer	https://image.tmdb.org/t/p/w185/26npQbkPygqpf19cFWXVKjl1dC9.jpg	P	1	2024
+s	Physical	https://image.tmdb.org/t/p/w185/rViN9CbQcR1QB04c2D34m1O6KvX.jpg	P	1	2021
+s	Piano	https://image.tmdb.org/t/p/w185/s1aZ1IaXoa4LgbC2sT8cLd6qKpW.jpg	P	1	2002
+s	Pica-Pau		P	1	2018
+s	Pico da Neblina	https://image.tmdb.org/t/p/w185/e2D8SdFploMw6ggENdWQ0eHmxB.jpg	P	1	2019
+s	Pico dos Marins: O Caso do Escoteiro Marco Aurélio	https://image.tmdb.org/t/p/w185/mPeVFqrsLdOtVCkxMYZhQqVzMyi.jpg	P	1	2026
+s	Pictoline: A Vida Secreta da sua Mente	https://image.tmdb.org/t/p/w185/uKycJyHbyyfd2oxI2gR6SMcVBUJ.jpg	P	1	2023
+s	Pierre (2026)	https://image.tmdb.org/t/p/w185/lj7oMz6fvrGPRuJ2pv5S4Io60kZ.jpg	P	1	2026
+s	Pig Royalty	https://image.tmdb.org/t/p/w185/q7V0zwE5yedYVHuKPoMd1Uu4fTf.jpg	P	1	2021
+s	Pijama Party	https://image.tmdb.org/t/p/w185/x3iugTIvNMYCKkaypjUzTe5FYYr.jpg	P	1	2014
+s	Pilotos de Dragão - Hisone to Masotan	https://image.tmdb.org/t/p/w185/92CdQhIYLSD5BRxA8y9aJzXeTAL.jpg	P	2	2018
+s	Pindorama	https://image.tmdb.org/t/p/w185/uXBIs7WL5N4IWelVro6cSgoV5kO.jpg	P	2	2024
+s	Ping Pong: The Animation	https://image.tmdb.org/t/p/w185/b2S7VqwBzSS9cz0S0FQxTPTKmct.jpg	P	2	2014
+s	Pingu	https://image.tmdb.org/t/p/w185/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg	P	2	1986
+s	Pinguim	https://image.tmdb.org/t/p/w185/pPUNmQZUh7h6w2423VvtzUeg1LD.jpg	P	2	2024
+s	Pinha e Pony	https://image.tmdb.org/t/p/w185/hH2zSIrjWOVsuNqllklSbLdlBUR.jpg	P	2	2022
+s	Pink Lie: O Jogo da Mentira	https://image.tmdb.org/t/p/w185/y01gStkjb4WeSpJlKdfU0tv0VOE.jpg	P	2	2022
+s	Pink: Um Amor de Verão	https://image.tmdb.org/t/p/w185/hSdAQDtdaM2i0xLiNqxS010c8DZ.jpg	P	2	2015
+s	Pinky e o Cérebro	https://image.tmdb.org/t/p/w185/ywO3QKU8IIOyWtVeA88rWlTyuT6.jpg	P	2	1995
+s	Pintando com John	https://image.tmdb.org/t/p/w185/vOUXIPOnd3CC7L5ubzCTKxWX0yA.jpg	P	2	2021
+s	Pinóquio	https://image.tmdb.org/t/p/w185/mVhHqI10ieXZs6QuLjXAEjj8TQ9.jpg	P	2	2014
+s	Pinóquio e seus Amigos	https://image.tmdb.org/t/p/w185/CJeA3P8p5sqrDb9NmmKrQkq5sm.jpg	P	2	2021
+s	Pioneiros do Velho Oeste	https://image.tmdb.org/t/p/w185/530nnFTf4ogdsbN8de991fBjtby.jpg	P	2	2018
+s	Pionek	https://image.tmdb.org/t/p/w185/iirTKNlAVdacYHo3fXBGIzhglQU.jpg	P	2	2026
+s	Pipoca da Ivete	https://image.tmdb.org/t/p/w185/hlHfn2bzopl0DgscmlXtzdvg7Gx.jpg	P	2	2022
+s	Pisando Fundo	https://image.tmdb.org/t/p/w185/Zb5VPmB0VWLb5kYYd5vwLone4P.jpg	P	2	2022
+s	Piscinas Incríveis	https://image.tmdb.org/t/p/w185/14lnqw3UeqYBK604Xx2eOiJeKVn.jpg	P	2	
+s	Pistol	https://image.tmdb.org/t/p/w185/qHswJ2FXpN9jJIqNlxgc5ZooFb4.jpg	P	2	2022
+s	Pit Babe	https://image.tmdb.org/t/p/w185/qYOc2wXriD98soT8KhEj9sRDjAl.jpg	P	2	2023
+s	Pit Stop	https://image.tmdb.org/t/p/w185/boX6dfiael6rH1K6CAqMkrE6nHL.jpg	P	2	2021
+s	Pit Stop do Coração	https://image.tmdb.org/t/p/w185/qYOc2wXriD98soT8KhEj9sRDjAl.jpg	P	2	2023
+s	Pitch		P	2	2016
+s	Pivoting: Rodando Na Vida	https://image.tmdb.org/t/p/w185/ynJo3c7XnuXWe8Qb2n0ePLDOUK3.jpg	P	2	2022
+s	PJ Masks: Heróis de Pijama	https://image.tmdb.org/t/p/w185/ce1dYgNIREapWRf8yNUhC08hh6g.jpg	P	0	2023
+s	Planet Survival		P	2	
+s	Planet With	https://image.tmdb.org/t/p/w185/cj7vHd6nNGPGeAcoiEe80TYa3mT.jpg	P	2	2018
+s	Planeta Azul	https://image.tmdb.org/t/p/w185/6bUjaMmBchvWYTR6TYSs02Wim1L.jpg	P	2	2001
+s	Planeta Bizarro	https://image.tmdb.org/t/p/w185/ygjOrscFEsckuzfoDPfQ98Skp3.jpg	P	2	2020
+s	Planeta dos Abutres	https://image.tmdb.org/t/p/w185/sGEJyxvW5F9MTjPbXvInVFI5KYS.jpg	P	2	2023
+s	Planeta Estranho	https://image.tmdb.org/t/p/w185/blfTNwA1QSX85FjxJyiRiYQrELR.jpg	P	2	2023
+s	Planeta Pré-Histórico	https://image.tmdb.org/t/p/w185/i2FxS4LjBlzLH2h1aFfZgwVqyBi.jpg	P	2	2022
+s	Planeta Sheen	https://image.tmdb.org/t/p/w185/bJp7QKEWIVMAxcJdDml6DxFjcNM.jpg	P	2	2010
+s	Planeta Terra II	https://image.tmdb.org/t/p/w185/aegfp6cN4rckpIy6oR9PfAaBSho.jpg	P	2	2016
+s	Planeta Tubarão	https://image.tmdb.org/t/p/w185/dFPBg3orqxUnt40aB2g3Dsnx04r.jpg	P	2	2022
+s	Planeta Vivo	https://image.tmdb.org/t/p/w185/1xUhIpdJOna0vGmUohTC9hnWaRj.jpg	P	2	2024
+s	Planetes	https://image.tmdb.org/t/p/w185/aNAKil77bilNxt7fJpt3yBp1TQs.jpg	P	2	2003
+s	Plano Alto		P	2	2014
+s	Planos em Familia	https://image.tmdb.org/t/p/w185/9Ttrh3VBbmRBRpPJshVOWYYU8tS.jpg	P	2	2024
+s	Plantão de Polícia	https://image.tmdb.org/t/p/w185/2fZlpDMhkmOaa0WGr8pl2zmIESA.jpg	P	2	1979
+s	Plantão Noturno	https://image.tmdb.org/t/p/w185/r0a11A5u1kF6d5m692zWc8MGLBV.jpg	P	2	2014
+s	Plantão Policial	https://image.tmdb.org/t/p/w185/zclGqPFfnHrR3Oi0hwetm1Syibr.jpg	P	2	2025
+s	Plantão Sem Fim	https://image.tmdb.org/t/p/w185/msZyx7DMS4ouQCyDoZGZ5W86241.jpg	P	2	2022
+s	Plastic Memories	https://image.tmdb.org/t/p/w185/x0uScsfjjIiZCPPojvZcWkn5hSi.jpg	P	2	2015
+s	Plastic Surgery Rewind	https://image.tmdb.org/t/p/w185/9JAyAgbTA6SIwtIDd3BOk9KMEVG.jpg	P	2	2025
+s	Platinum End	https://image.tmdb.org/t/p/w185/e2BG4cPMkgAI6maPutpZfQcl3X7.jpg	P	2	2021
+s	Platônico	https://image.tmdb.org/t/p/w185/hg8F2KbESVxiOVMHDu3RbNoDdwY.jpg	P	2	2025
+s	Play It Cool,Guys	https://image.tmdb.org/t/p/w185/2CnXuF3rxRCG1Et8vrPdAcPbvwd.jpg	P	2	2022
+s	Play Park	https://image.tmdb.org/t/p/w185/ge5wHhO5wumJ3oEECV8v6c7IwVU.jpg	P	2	2026
+s	Playback Juntas somos uma	https://image.tmdb.org/t/p/w185/fnII8qyWFCjyFiyFwufdUuqQbiF.jpg	P	2	2025
+s	Playboy: Fama e Morte	https://image.tmdb.org/t/p/w185/jSswZyq87KMhLYQFs4emjo2oSao.jpg	P	2	2023
+s	Players	https://image.tmdb.org/t/p/w185/pOzdh78YXRXkkIeNF1KbfHuWnGG.jpg	P	2	2002
+s	Please Excuse My Younger Brothers	https://image.tmdb.org/t/p/w185/sFSwNfxWxDGAjfbbzEJYz9BUIbC.jpg	P	2	2026
+s	Please Put Them On, Takamine-san	https://image.tmdb.org/t/p/w185/aFidY5oV5z5Fm8gPh37IYyBjbhG.jpg	P	2	2025
+s	Plein	https://image.tmdb.org/t/p/w185/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg	P	2	2026
+s	Plumas & Paetês	https://image.tmdb.org/t/p/w185/1oEQi2HSLgezuocBBN99XfhsoYX.jpg	P	2	1980
+s	Plumas e Paetes	https://image.tmdb.org/t/p/w185/1oEQi2HSLgezuocBBN99XfhsoYX.jpg	P	2	1980
+s	Plunderer	https://image.tmdb.org/t/p/w185/cp1iGqNNy5JRhWbpP3qoANgz1gV.jpg	P	2	2020
+s	Pluribus	https://image.tmdb.org/t/p/w185/p9J7CXVI5gjkyUo6trV7m85gssW.jpg	P	2	2025
+s	Plus sized Misadventures in Love	https://image.tmdb.org/t/p/w185/fz1gWlWA7C0fUdU3qdqx56lz9i2.jpg	P	2	2025
+s	PLUTO	https://image.tmdb.org/t/p/w185/tDFSYOVUmDVkEBjfxZs59r2qSo4.jpg	P	0	2023
+s	Pluto	https://image.tmdb.org/t/p/w185/tDFSYOVUmDVkEBjfxZs59r2qSo4.jpg	P	2	2024
+s	Pobre Diabo	https://image.tmdb.org/t/p/w185/sPfbOVX6Kgfj3fV3Frm41JHZoQV.jpg	P	2	2023
+s	Pocoyo	https://image.tmdb.org/t/p/w185/1fmaC3t96Napg7TR9SsfOX8q11X.jpg	P	2	2005
+s	Pocoyo & Halloween	https://image.tmdb.org/t/p/w185/ntKUB2CJHH9oFQxEMjkHJQbp7j4.jpg	P	2	2012
+s	Poder de Princesa	https://image.tmdb.org/t/p/w185/5Yx7CimnSp6am4GsjpSPpgZQmH3.jpg	P	2	2023
+s	Poder Feminino	https://image.tmdb.org/t/p/w185/cKloQpl6zE7kdFf8SUeYU2qPT9H.jpg	P	2	2017
+s	PoderM	https://image.tmdb.org/t/p/w185/8MLJKaCkObEaODCvmQaPVnBAGfe.jpg	P	2	2023
+s	Poderosas do Cerrado	https://image.tmdb.org/t/p/w185/oFnncVdKibIcyXPQxihwHQVglK6.jpg	P	2	2025
+s	Poderosas Magiespadas	https://image.tmdb.org/t/p/w185/1svpXh4klCAqWYu0KSLdXG1Jtzd.jpg	P	2	2016
+s	Poderosos Chefões: As Cinco Famílias da Máfia	https://image.tmdb.org/t/p/w185/gZiAQaAudavP8qXywBmeuvFxu9C.jpg	P	2	2024
+s	Poeira em Alto Mar	https://image.tmdb.org/t/p/w185/8aCqySKuGVIUlb7i1BJeliFl18L.jpg	P	2	2008
+s	Poesia que Transforma	https://image.tmdb.org/t/p/w185/i4Yn7oMYYRRwUisDq8q0RJwNQZC.jpg	P	2	2021
+s	Pokemon Horizontes A Serie	https://image.tmdb.org/t/p/w185/gvT5IBN2syZjlJdPppd6LfxIX2D.jpg	P	2	2023
+s	Poker Face	https://image.tmdb.org/t/p/w185/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg	P	2	2023
+s	Pokémon	https://image.tmdb.org/t/p/w185/ck1nfqYxMkiGvBVztIuM6b7fHoC.jpg	P	2	1997
+s	Pokémon Crônicas	https://image.tmdb.org/t/p/w185/rpXeBQGUA5FbvyO82tWv8OnBUix.jpg	P	2	2002
+s	Pokémon: As Neves de Hisui	https://image.tmdb.org/t/p/w185/dS1PgsmZ2Gsuh9p0hzC1zoJOXgU.jpg	P	2	2022
+s	Polar Bear Cafe	https://image.tmdb.org/t/p/w185/6hRhXxEDn4TDyFRLQUZ4cfCvtl7.jpg	P	2	2012
+s	Polaris: Conspiração Política	https://image.tmdb.org/t/p/w185/vFYE7vymTZVAqSvPiMXGrTZszhj.jpg	P	2	2025
+s	Poldark: Herói de Guerra	https://image.tmdb.org/t/p/w185/kTdgkqSM5E6FDl94KVmC0iAoyKy.jpg	P	2	2015
+s	Pole Position		P	2	1984
+s	Poliana Moça	https://image.tmdb.org/t/p/w185/sSRFeVwpyUffmqvreVbbNILHYbY.jpg	P	2	2022
+s	Policial ou Bandido: O Enigma de Eirik Jensen	https://image.tmdb.org/t/p/w185/vGdTK56LZtCXvrhBEZSWVWVBtTo.jpg	P	2	2022
+s	Polo		P	2	2024
+s	Polos Opostos	https://image.tmdb.org/t/p/w185/rmPBtMPNBnvKacIb56LgMSdkhGM.jpg	P	2	2021
+s	Polvo	https://image.tmdb.org/t/p/w185/9KvT68S2ZGinOUhln4zFFHcrLZL.jpg	P	2	2025
+s	Pompeia: Além do Tempo com Tom Hiddleston	https://image.tmdb.org/t/p/w185/iKiD6DqHLKF4Kfr3mJyJCD103kk.jpg	P	2	2026
+s	Pon no Michi	https://image.tmdb.org/t/p/w185/54pd82UGQaTEQH7keVKIw8GFkJr.jpg	P	2	2024
+s	PONIES	https://image.tmdb.org/t/p/w185/5b4fmLexJl31U04LWyUWPUsvthN.jpg	P	0	2026
+s	Ponto Cego	https://image.tmdb.org/t/p/w185/pYyKZZlb3nd5ASbiuIxva718bp2.jpg	P	2	2015
+s	Ponto de Virada 119 e a Guerra contra o Terror	https://image.tmdb.org/t/p/w185/7yZRXDEMQM9apn0u5awnNgV8cEj.jpg	P	2	
+s	Ponto de Virada: 11/9 e a Guerra contra o Terror	https://image.tmdb.org/t/p/w185/7yZRXDEMQM9apn0u5awnNgV8cEj.jpg	P	2	2021
+s	Ponto de Virada: A Bomba e a Guerra Fria	https://image.tmdb.org/t/p/w185/qw8KGBB68zzQZW0MnClNsSVqOvm.jpg	P	2	2024
+s	Ponto de Virada: A Guerra do Vietnã	https://image.tmdb.org/t/p/w185/pwyhia2REWLVv3UmY9Cc5N7Gtfx.jpg	P	2	2025
+s	Ponto Final	https://image.tmdb.org/t/p/w185/ic0UyW7Ym5OdV92I8LUq566VzpD.jpg	P	2	2024
+s	Pop Culture Jeopardy!	https://image.tmdb.org/t/p/w185/hALwu0iI9mKo3hLlVbfiGa6EAPF.jpg	P	2	2024
+s	Pop Star Academy: KATSEYE	https://image.tmdb.org/t/p/w185/eWPe0nRouV0JHgld0aMXgNbuOV8.jpg	P	2	2024
+s	Popeye e Filho	https://image.tmdb.org/t/p/w185/nZ6Oz2L72ESeZjoEES3zpgCeKSm.jpg	P	2	1987
+s	Popular Serizawa Acts Weird Around Me	https://image.tmdb.org/t/p/w185/536fDgEVGzV1NpXd2gVqY0SL0ko.jpg	P	2	2026
+s	Poputepipikku	https://image.tmdb.org/t/p/w185/dnMTln0TeUqJOESSuFy8IPogbi2.jpg	P	2	2018
+s	Por Amor	https://image.tmdb.org/t/p/w185/5PgrVl41V6aH3vhbEO4oYtuK6Xq.jpg	P	2	1997
+s	Por Dentro da Disney	https://image.tmdb.org/t/p/w185/YSCnoHqo3u3Rm4YrHWLMKkHLB2.jpg	P	2	2020
+s	Por Dentro da Pixar	https://image.tmdb.org/t/p/w185/jWSWOEi3ejvC8JviVaiAn7XdZ9j.jpg	P	2	2020
+s	Por Dentro das Prisões Mais Severas do Mundo	https://image.tmdb.org/t/p/w185/h3jQG8luE2CMD38hEEt5w3gMI8c.jpg	P	2	2016
+s	Por Ela Sou Eva		P	2	2012
+s	Por Que as Mulheres Matam	https://image.tmdb.org/t/p/w185/48wU1WhF1220h2InFL35BIH5IRZ.jpg	P	2	2019
+s	Por que Diacho Comprei Essa Casa?	https://image.tmdb.org/t/p/w185/cxMwBvQY078cx0XPdheIOqSdmmm.jpg	P	2	2022
+s	Por Que Matei Minha Familia?	https://image.tmdb.org/t/p/w185/5KJXIxAWuI5iXGDfUICCcRDGSsf.jpg	P	2	2020
+s	Por que Odiamos?	https://image.tmdb.org/t/p/w185/bMetvWMSXhmJ5usWyyG2HBsSGxV.jpg	P	2	2019
+s	Por Que Você É Assim?	https://image.tmdb.org/t/p/w185/bEeQkh4viZHrxnZzYR6y9xApYhO.jpg	P	2	2021
+s	Por que Waldemar? Eis a Questão do Futebol Brasileiro	https://image.tmdb.org/t/p/w185/5cmv669K3YeQTESHE5HJfcQJnGS.jpg	P	2	2023
+s	Por Tras das Cameras	https://image.tmdb.org/t/p/w185/yU7pzIEj9VORBvVLW4ZB7V8jgAh.jpg	P	2	2026
+s	Por Trás da Diversão	https://image.tmdb.org/t/p/w185/pp8rwhqrtyq4YemIGnzeWTDPL54.jpg	P	2	2021
+s	Por Trás da Névoa	https://image.tmdb.org/t/p/w185/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg	P	2	2023
+s	Por Trás de Seus Olhos	https://image.tmdb.org/t/p/w185/izM188jmhe3ULrwpjWCcYBa2zw8.jpg	P	2	2021
+s	Por Um Respiro	https://image.tmdb.org/t/p/w185/7QLnGblyNlwFpEadyQVG1kyROvX.jpg	P	2	2020
+s	Por Uma Vida Melhor: A Jornada	https://image.tmdb.org/t/p/w185/pERgU9nXbfHt70EokBVaT8pWKC1.jpg	P	2	2024
+s	Por Você	https://image.tmdb.org/t/p/w185/liH52le00eCH3eBc8zqcqslz97w.jpg	P	2	2026
+s	Porchat	https://image.tmdb.org/t/p/w185/evcE3ngPrbW4BDEIgMoK52SAEKN.jpg	P	2	
+s	Porni	https://image.tmdb.org/t/p/w185/tjT2dg8dwpSYgTtZuXEZYrWeOX7.jpg	P	2	2021
+s	PornoXploração	https://image.tmdb.org/t/p/w185/8A6tfIbV9LmtenZ2n5fOFbiu2Hy.jpg	P	2	2023
+s	Porque me visto elegantemente para o amor	https://image.tmdb.org/t/p/w185/zaE057o0yajVudHrTZaUlkL2v7Q.jpg	P	2	2021
+s	Porta dos Fundos no Mercado Play	https://image.tmdb.org/t/p/w185/1ygTEhOo49RAENfq9NTZ7RQ0MTq.jpg	P	2	2023
+s	Porto dos Milagres	https://image.tmdb.org/t/p/w185/efYA8J0RTeBHJP1VcAKpZGUQ45k.jpg	P	3	2001
+s	Porto Papel	https://image.tmdb.org/t/p/w185/uo7E9FPUj7Iib6ToQxSFmniUfQh.jpg	P	3	2015
+s	Portobello	https://image.tmdb.org/t/p/w185/mS6rJQXFDHk5ZHz6oisEuudpmAo.jpg	P	3	2026
+s	Portugal Show	https://image.tmdb.org/t/p/w185/txytmqyqOuld9LFDzgKu8eMw0d3.jpg	P	3	2023
+s	Pose	https://image.tmdb.org/t/p/w185/5f23i30nFJz0nrd3DGheOCqXa2P.jpg	P	3	2018
+s	Positively Yours	https://image.tmdb.org/t/p/w185/17fFC7njMKPOTjztarKt0X09eN3.jpg	P	3	2026
+s	Positivo, é Seu	https://image.tmdb.org/t/p/w185/6lnM7PecwSEyYjrWr2nQzmmZaDU.jpg	P	3	2026
+s	Possession	https://image.tmdb.org/t/p/w185/qVvUs2KFhT3h36dvcVRtzaicl7n.jpg	P	3	2026
+s	Possessions	https://image.tmdb.org/t/p/w185/fJP3yPvPqhXpGNLalnA7TpVsdoP.jpg	P	3	2020
+s	Possibly the Greatest Alchemist of All Time	https://image.tmdb.org/t/p/w185/qfdzcGkQ0j1YEYBO7XZctlFz6FY.jpg	P	3	2025
+s	Posso Ajudar?	https://image.tmdb.org/t/p/w185/qOMiUV7qWwp2gFqDvARaKt4ZY8u.jpg	P	3	2022
+s	Posso Explicar	https://image.tmdb.org/t/p/w185/1GqmvUUS73mMRPuoAczcT6jqff4.jpg	P	3	2021
+s	Posso te Contar um Segredo		P	3	2024
+s	Post Mortem		P	3	
+s	Post Mortem: Ninguém Morre em Skarnes	https://image.tmdb.org/t/p/w185/n39bR1mhmRTcUsbbALzO5QlSsaD.jpg	P	3	2021
+s	Pouca Fé		P	3	2023
+s	Pousando no Amor	https://image.tmdb.org/t/p/w185/sLBtmtaqrngZegQwbnL2fSzzTBJ.jpg	P	3	2019
+s	Power	https://image.tmdb.org/t/p/w185/ctftzvyj8b0odco7EoS9VfJhf7K.jpg	P	3	2014
+s	Power Book II: Ghost	https://image.tmdb.org/t/p/w185/8rbxvwGpPd9MWjdhAoSBj016cns.jpg	P	3	2020
+s	Power Book III: Raising Kanan	https://image.tmdb.org/t/p/w185/7ByyA3tZNe5r5eLg9Oa6Z3n9o5D.jpg	P	3	2021
+s	Power Book IV: Force	https://image.tmdb.org/t/p/w185/yzL4Tqbw2JA9MCsHJWFC4xV1IYU.jpg	P	3	2022
+s	Power of Hope ~Precure Full Bloom~	https://image.tmdb.org/t/p/w185/dAZJTYb8oNd2oUkY941rOZWbHlp.jpg	P	3	2023
+s	Power Players	https://image.tmdb.org/t/p/w185/nM24X1sYoi1uXKFAhgiSJWhpCzi.jpg	P	3	2019
+s	Power Rangers	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Beast Morphers	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Dino Fury	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Forca do Tempo	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Furia Cosmica	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Mighty Morphin	https://image.tmdb.org/t/p/w185/7LxMs5plbKbgOpy9IyFMaHTwr0m.jpg	P	3	2023
+s	Power Rangers: Força Animal	https://image.tmdb.org/t/p/w185/bIbl2G9baVu44sUqaa4pcIm9xQz.jpg	P	3	2021
+s	Power Rangers: Ninja Storm	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers: Super Patrulha Delta	https://image.tmdb.org/t/p/w185/870eA45xdZS5hrXTey4cmFJDEiT.jpg	P	3	
+s	Pra Sempre Paquitas	https://image.tmdb.org/t/p/w185/3weyUfCriu7Bm9JDLuEHUHO6dBL.jpg	P	3	2024
+s	Prazer Máximo Garantido	https://image.tmdb.org/t/p/w185/b5mDbXQoTs6SPjbBjoWfvWOpGhc.jpg	P	3	2026
+s	Preacher	https://image.tmdb.org/t/p/w185/ey1WQajA25E5sFGHSApcqSWUSEc.jpg	P	3	2016
+s	Preamar	https://image.tmdb.org/t/p/w185/fgdR2XpU2lCA6PuAiHXy2njoDVT.jpg	P	3	2012
+s	Precise Shot	https://image.tmdb.org/t/p/w185/9zcGcxMyihTJ5xTTxpw48E82VHd.jpg	P	3	2020
+s	Predadores	https://image.tmdb.org/t/p/w185/gX4M77uChRYo6jXoXg2GSrtG4Ox.jpg	P	3	2015
+s	Predadores Africanos	https://image.tmdb.org/t/p/w185/oQJMSbglIDY3shesLDZl0HXRSyu.jpg	P	3	2011
+s	Predadores do Mundo Animal	https://image.tmdb.org/t/p/w185/sO4zfgOpn8gzfIBjgijT7unCivz.jpg	P	3	2022
+s	Predadores do Universo	https://image.tmdb.org/t/p/w185/rVRtJNQKLPrtNx5Ecns9HkQGDdf.jpg	P	3	2021
+s	Predestinado	https://image.tmdb.org/t/p/w185/pXPLaOh6SyNDlaE2mIfMcamcG0U.jpg	P	3	2021
+s	Prefiro a Morte	https://image.tmdb.org/t/p/w185/hVS28DHtdssBr7FO4AKOEW2Aqpc.jpg	P	3	2026
+s	Presente	https://image.tmdb.org/t/p/w185/o2mQ0VlFJMNmQIExrj8EnrhVtxX.jpg	P	3	2026
+s	Presente de Amor	https://image.tmdb.org/t/p/w185/342zVwkJfzuE8O9hySnbkuY7yoK.jpg	P	3	2025
+s	Presença de Anita	https://image.tmdb.org/t/p/w185/torz22jBAiFWRfc5DZOtCoNUe7e.jpg	P	3	2001
+s	Presidente Curtis	https://image.tmdb.org/t/p/w185/bslvJffCHQSJxUKuEEzjkYPNrTn.jpg	P	3	2026
+s	Presidente por Acidente	https://image.tmdb.org/t/p/w185/pupWdXX8j1KVsXhqfmrp1C6Vo54.jpg	P	3	2023
+s	Pretendente Surpresa	https://image.tmdb.org/t/p/w185/cCwOdavFOCPIyzsv1C2PsEFR7vN.jpg	P	3	2022
+s	Pretty Boy Detective Club		P	3	
+s	Pretty Hard Cases	https://image.tmdb.org/t/p/w185/logy60poXm2R5RKPE0YaArgcZv1.jpg	P	3	2021
+s	Pretty Little Liars	https://image.tmdb.org/t/p/w185/lntOFDrvVPBAULcrE8NoUlExa11.jpg	P	3	2010
+s	Pretty Little Liars The Perfectionists	https://image.tmdb.org/t/p/w185/xIpqBtVpu9bUq05dT3VTRYPjBP7.jpg	P	3	2019
+s	Pretty Little Liars: As Perfeccionistas	https://image.tmdb.org/t/p/w185/xIpqBtVpu9bUq05dT3VTRYPjBP7.jpg	P	3	2019
+s	Pretty Little Liars: Um Novo Pecado	https://image.tmdb.org/t/p/w185/azM9UjebtKPSUvfGmGby3IcmXgc.jpg	P	3	2022
+s	Pretty Smart	https://image.tmdb.org/t/p/w185/nR1UP7VoF9D7OZLcBWCWuPVqjjM.jpg	P	3	2021
+s	Pretzel e os filhotes	https://image.tmdb.org/t/p/w185/wb2NUw1V8tpFZdczfcqtihcCunC.jpg	P	3	2022
+s	Pride and Prejudice	https://image.tmdb.org/t/p/w185/8xV9i5KwzbDXZsPQvAD07C6RB2S.jpg	P	3	1995
+s	Primal	https://image.tmdb.org/t/p/w185/mf12pRakr3eYdJtv6klQtoznnbU.jpg	P	3	2019
+s	Primavera Antecipada	https://image.tmdb.org/t/p/w185/nhQS3j9GDWJj7u8BR7WaR4bTspo.jpg	P	3	2026
+s	Primavera Azul	https://image.tmdb.org/t/p/w185/c4TTkNCkrClHGjKztNLRgEzrL2T.jpg	P	3	2026
+s	Primeira Morte	https://image.tmdb.org/t/p/w185/mqRDDqlX8jR6vHQl8h7wy0ej34L.jpg	P	3	2022
+s	Primeira Vez Amor	https://image.tmdb.org/t/p/w185/8L31SajpGAdWeOdr23jlY5ELngQ.jpg	P	3	2019
+s	Primeiro as Damas: Mulheres no Hip-Hop	https://image.tmdb.org/t/p/w185/6MbwBHTwcffG7rjvMG4cvkt850z.jpg	P	3	2023
+s	Primeiro Homem	https://image.tmdb.org/t/p/w185/gWDDN4CurXWepCfrO6YvxBFESec.jpg	P	3	2025
+s	Primeiros Amores	https://image.tmdb.org/t/p/w185/hayuTCuPtSzxvAh8DWhlRVWeXbO.jpg	P	3	2023
+s	Primeiros Anos	https://image.tmdb.org/t/p/w185/x3NaV8nqruqxn27I91A9RmD906x.jpg	P	3	2021
+s	Prince of Stride: Alternative	https://image.tmdb.org/t/p/w185/3Wg8rzlX187rFsdkhuI5CqtGvzE.jpg	P	3	2016
+s	Princesa e Estrategista	https://image.tmdb.org/t/p/w185/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg	P	3	2026
+s	Princesas da Prisao	https://image.tmdb.org/t/p/w185/1D0XakEcmi3yTFCKAoRyul9Gsck.jpg	P	3	2017
+s	Princesinha Sofia	https://image.tmdb.org/t/p/w185/zGrjjxGQBdKV5uYQDx8llrC2sHL.jpg	P	3	2013
+s	Princess Connect! Re Dive	https://image.tmdb.org/t/p/w185/plTwjdbtx42e6CjMtC81tHTZRWl.jpg	P	3	2020
+s	Princess Lover!	https://image.tmdb.org/t/p/w185/r3KxdTblkMqQ2GDPlAbT4884maG.jpg	P	3	2009
+s	Princess Principal	https://image.tmdb.org/t/p/w185/2dltGXHFepYw7vCMDFVWVt3crup.jpg	P	3	2017
+s	Princess Tutu	https://image.tmdb.org/t/p/w185/j3M7bcYD9qq1SmmymRDzKxYLro1.jpg	P	3	2002
+s	PriPara	https://image.tmdb.org/t/p/w185/kLIVCmuCw1nMpULikGOmQml1lPQ.jpg	P	3	2014
+s	Prisioneira do Profeta	https://image.tmdb.org/t/p/w185/rpmItTMVspQEauce5RM444wx2RI.jpg	P	3	2023
+s	Prisioneiro da Madrugada	https://image.tmdb.org/t/p/w185/jU7a8gRJbt4FwaglqHDoie4cT8g.jpg	P	3	2022
+s	Prisma	https://image.tmdb.org/t/p/w185/dsHR29EQnCZcMRTc8bzDkwY9mRh.jpg	P	3	2026
+s	Prison Break	https://image.tmdb.org/t/p/w185/rK3Vwe0Wm0VXxf4IJCdlHeEREYx.jpg	P	3	2005
+s	Prison Break: Em Busca da Verdade	https://image.tmdb.org/t/p/w185/rK3Vwe0Wm0VXxf4IJCdlHeEREYx.jpg	P	3	2005
+s	Prison Playbook	https://image.tmdb.org/t/p/w185/kFJGbprS495kguzVJGthBbnGmbX.jpg	P	3	2017
+s	Prison School	https://image.tmdb.org/t/p/w185/txzMzjJAY6DUrexMoRKaEaAPvDc.jpg	P	3	2015
+s	Prisoner	https://image.tmdb.org/t/p/w185/zDjl6FOCuCy8gyug54VDlLgxa1l.jpg	P	3	2026
+s	Prisão de Mentiras	https://image.tmdb.org/t/p/w185/dpGJBNPefSaPQmkS2PICLfwfkpf.jpg	P	3	2021
+s	Prisão de Mulheres	https://image.tmdb.org/t/p/w185/qtbPRUkOJP91A4FGP3DBbij0FVW.jpg	P	3	2018
+s	Private Banker	https://image.tmdb.org/t/p/w185/oUpnklPVkczOq86JodmW2goUrp7.jpg	P	3	2025
+s	Private Eyes	https://image.tmdb.org/t/p/w185/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg	P	3	2016
+s	Private Eyes West Coast	https://image.tmdb.org/t/p/w185/6eulJ8STxOjTkIpBMAcJBOPuKOw.jpg	P	3	2026
+s	Private Practice	https://image.tmdb.org/t/p/w185/6cjr5eZX4Rxd0p1UsDURACcXt2W.jpg	P	3	2007
+s	Private Tutor to the Duke's Daughter	https://image.tmdb.org/t/p/w185/pTPJVKVGf8fywJQl3yxdeumz9f7.jpg	P	0	2025
+s	Privilégios	https://image.tmdb.org/t/p/w185/xydeqMeBxPzlJL0t8gPbwmVJjin.jpg	P	3	2026
+s	Pro Bono	https://image.tmdb.org/t/p/w185/sNGKN7Nvdi85gj75pnSvqzMF3MC.jpg	P	3	2025
+s	Problem Children are Coming from Another World,aren't they?	https://image.tmdb.org/t/p/w185/alYOk4VgMOlelCbyhfkUws35l5D.jpg	P	3	2013
+s	Procura-se: O Maior Fugitivo das Américas	https://image.tmdb.org/t/p/w185/1weVa9KRqdPEdV3LywYswFAqX5y.jpg	P	3	2022
+s	Procurado - A Fuga de Carlos Ghosn		P	3	2023
+s	Procurados - EUA: O Atentado à Maratona de Boston	https://image.tmdb.org/t/p/w185/dkLQcc0Q20UDo0Hco0OOuvmqlOE.jpg	P	3	2023
+s	Procurados - EUA: O.J. Simpson	https://image.tmdb.org/t/p/w185/fLboA57w0NtHbFwik0UrEOR2RQc.jpg	P	3	2025
+s	Procurados - EUA: Osama Bin Laden	https://image.tmdb.org/t/p/w185/q5gtdbMqMIPUv0NLaTAmEK0m7F3.jpg	P	3	2025
+s	Procurados EUA OJ Simpson	https://image.tmdb.org/t/p/w185/fLboA57w0NtHbFwik0UrEOR2RQc.jpg	P	3	2025
+s	Produção de Sonhos	https://image.tmdb.org/t/p/w185/1VTzfd9FMyCkGaUwafCXZIYQC5o.jpg	P	3	2024
+s	Profecia do Inferno	https://image.tmdb.org/t/p/w185/wmb0qvVKIU4dFtPRopbx594Zzck.jpg	P	3	2021
+s	Professor de Pesadelos		P	3	2016
+s	Professor T	https://image.tmdb.org/t/p/w185/jJ9SjrX7tEAwHigRq20TeANhH1Q.jpg	P	3	2021
+s	Professora Sem Querer	https://image.tmdb.org/t/p/w185/xDva26tsnJiSArvyGBszy6Ze6k2.jpg	P	3	2025
+s	Profundezas	https://image.tmdb.org/t/p/w185/zhaLAbSzPQchEzDGUoJoQFQaxPI.jpg	P	3	2026
+s	Programa de Talentos	https://image.tmdb.org/t/p/w185/e2ZR0PouG4B4xUsM31Cwz2xVK70.jpg	P	3	2011
+s	Prohibida Obsesión	https://image.tmdb.org/t/p/w185/wCZtNtSDUj9oH92nXRX3Km2LC6P.jpg	P	3	2026
+s	Project Mc	https://image.tmdb.org/t/p/w185/cMgLEPMboObXTq10Urt2E2NRYi6.jpg	P	3	2015
+s	Project Scard: Praeter no Kizu	https://image.tmdb.org/t/p/w185/qyMM0PVhHNocADOGex4j2uyBQpL.jpg	P	3	2021
+s	Projeto Clonagem	https://image.tmdb.org/t/p/w185/y207Qq9zmx3cCIDdKpAt44WRrOE.jpg	P	3	2023
+s	Projeto Final	https://image.tmdb.org/t/p/w185/11rCh2E4SmdT06Qr9HsBrIftoHQ.jpg	P	3	2026
+s	Projeto K-Pop	https://image.tmdb.org/t/p/w185/d0v20aeuU28CCAlnvRnBEv9BRbb.jpg	P	3	2024
+s	Projeto Livro Azul	https://image.tmdb.org/t/p/w185/uzd8uVQhqXlfTBslLwPJP7frzXh.jpg	P	3	2019
+s	Projeto Lázaro	https://image.tmdb.org/t/p/w185/lTl3yyCafHCIAHSa6IfarBsT1qA.jpg	P	3	2022
+s	Projeto OVNI	https://image.tmdb.org/t/p/w185/4RYN5jFx6irVt4zBECyZnZv0oCS.jpg	P	3	2025
+s	Projeto Prometheus	https://image.tmdb.org/t/p/w185/qqa2TJWnDazUJHSI68L2CKIi4to.jpg	P	3	2024
+s	Projeto Zeta	https://image.tmdb.org/t/p/w185/sWHYFUB93tB4sm6ks38gfhyeTdN.jpg	P	3	2001
+s	Promise of Wizard	https://image.tmdb.org/t/p/w185/qmRgfyEwafV0qpPDh1PfUDigG5T.jpg	P	3	2025
+s	Promised Land	https://image.tmdb.org/t/p/w185/b3EMQiNs97Qpru81tYAwP8Tt8S6.jpg	P	3	1996
+s	Pronto-Socorro	https://image.tmdb.org/t/p/w185/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg	P	3	2026
+s	Protecao Infinita	https://image.tmdb.org/t/p/w185/rQY1t4lpEJzgFLPzjTrnnkhbNXJ.jpg	P	4	2025
+s	Protegido	https://image.tmdb.org/t/p/w185/agi9wY3ZjypBF6hdC0DcAqFhUby.jpg	P	4	2025
+s	Proteja o Chefe	https://image.tmdb.org/t/p/w185/u1lUFn17F8WV8Sh2FiVzCymS3Un.jpg	P	4	2011
+s	Proteja os Irmaos Aguia	https://image.tmdb.org/t/p/w185/8oSba1zIlg0C67WezXWVnGNfkBe.jpg	P	4	2025
+s	Proteja Sua Sorte	https://image.tmdb.org/t/p/w185/feELLqJPzNxJUtab80S91S4m7kR.jpg	P	4	2025
+s	Protetores do Pântano	https://image.tmdb.org/t/p/w185/1zKPLaqHrOGoI2ede8zKKXtwsCr.jpg	P	4	2021
+s	Protocol: Rain	https://image.tmdb.org/t/p/w185/5DFnJmZWCTjuMO65g92iqIKuIxF.jpg	P	4	2023
+s	Prova de Amor	https://image.tmdb.org/t/p/w185/wl1KBGFsEJcrnZdmk86GaLVBh6j.jpg	P	4	2005
+s	Provas Suspeitas	https://image.tmdb.org/t/p/w185/wCsmw3zXm6omNhGRCEGoRhCd4iu.jpg	P	4	2019
+s	Proximo	https://image.tmdb.org/t/p/w185/rvsrqGMRuUv4AA6fS8Il9gXb6wI.jpg	P	4	2024
+s	Pseudo Harem	https://image.tmdb.org/t/p/w185/r8fPjLeqQHgittVipaJ093gSTlR.jpg	P	4	2024
+s	Psi	https://image.tmdb.org/t/p/w185/6jFWJnxwgZ6A6fGEPZtvYC4Ip0z.jpg	P	4	2014
+s	Pssica	https://image.tmdb.org/t/p/w185/AspGWTFcEFgnDTTRA70at5zyKYj.jpg	P	4	2025
+s	Psych: Agentes Especiais	https://image.tmdb.org/t/p/w185/znfJhPRJBNg04aDvNJX85vtjnOU.jpg	P	4	2006
+s	Psychic Princess	https://image.tmdb.org/t/p/w185/pGdJgEyOWPwuza2UC2yMCK3jjwm.jpg	P	4	2018
+s	Psycho-Pass	https://image.tmdb.org/t/p/w185/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg	P	4	2012
+s	PSYREN	https://image.tmdb.org/t/p/w185/EQNjH4oeCm9pD58fi2s4WZyjgA.jpg	P	0	2026
+s	Pucca	https://image.tmdb.org/t/p/w185/y7e3jApW1DxyQMrNMCqsJOb5yod.jpg	P	4	2018
+s	Pucca [6782]	https://image.tmdb.org/t/p/w185/xQjSUOEQTrCqDoBiEYIrNlajCD.jpg	P	4	
+s	Puella Magi Madoka Magica	https://image.tmdb.org/t/p/w185/qYPUVIhKYirbmVrdEJBZ3ZYpTeE.jpg	P	4	2011
+s	Puffin Rock	https://image.tmdb.org/t/p/w185/8ZYTNkpubnG8epqlJLjaWbbO30R.jpg	P	4	2015
+s	Pulso	https://image.tmdb.org/t/p/w185/taScdlgSDJ2jyITFJ0W4hjA0anc.jpg	P	4	2025
+s	Punho da Estrela do Norte	https://image.tmdb.org/t/p/w185/9eWhWYIcr1gFHAOz4m5xMAew8gZ.jpg	P	4	1984
+s	Puniru is a Kawaii Slime	https://image.tmdb.org/t/p/w185/cDETqaoawgnt6ShUDqfVhyNVVLW.jpg	P	0	2024
+s	Punky, a Levada da Breca	https://image.tmdb.org/t/p/w185/2ZVmXNThTccZ4rKUfe1C1QZDwTe.jpg	P	4	1984
+s	Pupa	https://image.tmdb.org/t/p/w185/6p0dnZkr0QIz76rmoqAR8oHkPWs.jpg	P	4	2014
+s	Puppy Dog Pals	https://image.tmdb.org/t/p/w185/hnEaKgVhhYObfbEiVnvTRXP3lBF.jpg	P	4	2017
+s	Puraore! Pride of Orange	https://image.tmdb.org/t/p/w185/jPgVFyhrZRPRbEZl6TpyTEptj0Z.jpg	P	4	2021
+s	Pure	https://image.tmdb.org/t/p/w185/iMHokrKVOI7KDCQhXe6NyPkuPw8.jpg	P	4	2017
+s	Pure Genius	https://image.tmdb.org/t/p/w185/iMHokrKVOI7KDCQhXe6NyPkuPw8.jpg	P	4	2016
+s	Páginas da Vida	https://image.tmdb.org/t/p/w185/8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg	P	4	2006
+s	Páginas da Vida - Páginas da Vida	https://image.tmdb.org/t/p/w185/8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg	P	4	2006
+s	Pátria Educadora	https://image.tmdb.org/t/p/w185/v4JTl6g4IzRoH3qOeW6JHGTQEPu.jpg	P	4	2020
+s	Pátria Minha	https://image.tmdb.org/t/p/w185/m3EJtyMPsByG5AfFNDCwIuGvjqP.jpg	P	4	1994
+s	Pânico: A Série de TV		P	4	
+s	Pânico: Uma Verdadeira História de Terror Adolescente	https://image.tmdb.org/t/p/w185/pIC0ekeWk1KKVN7j5eEGC8AIV8n.jpg	P	4	2026
+s	Pão-Pão, Beijo-Beijo	https://image.tmdb.org/t/p/w185/sdIs4MSYBE6t1K6CmmRpCDKDHZi.jpg	P	4	1983
+s	Pé na Cova	https://image.tmdb.org/t/p/w185/6RxC6dBYFPyP2GUQPCT5YTT5h8j.jpg	P	4	2013
+s	Pé na Jaca	https://image.tmdb.org/t/p/w185/xduvbkWjCQu2atUDng4fcjuaneh.jpg	P	4	2006
+s	Pé-Grande do Alasca: O Assassino	https://image.tmdb.org/t/p/w185/wNrDpCgMZpvrqZFEtOzYNvLeKzu.jpg	P	4	2021
+s	Pérola Negra	https://image.tmdb.org/t/p/w185/5zt7MOztWaoF9WphRGHJ8WBxKw2.jpg	P	4	1998
+s	Pícara Sonhadora	https://image.tmdb.org/t/p/w185/5KWcM9vNvqPD0aeA3aQqneJTnpE.jpg	P	4	2001
+s	Pílula de Farinha: O Escândalo que Gerou Vidas	https://image.tmdb.org/t/p/w185/qLHnVpKR2yNwvapQb1AJVererYG.jpg	P	4	2025

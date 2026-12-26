@@ -1,0 +1,568 @@
+s	100 días para enamorarse	https://image.tmdb.org/t/p/w185/285DDt8JXwVlSpvMq6mRIT1PHT3.jpg	%23	0	2019
+s	24 Horas pra Redecorar	https://image.tmdb.org/t/p/w185/bFpIewPTcJIL8ki73BaghYDHKLk.jpg	%23	0	2019
+s	4 Contra o Apocalipse	https://image.tmdb.org/t/p/w185/hKEYfa0oWRKIY5o4CqBtPFRYlav.jpg	%23	0	2019
+s	4x4 Sob Medida	https://image.tmdb.org/t/p/w185/xPHpe1F1UZO6PgpFti8mZITusuX.jpg	%23	0	2019
+s	7 Seeds	https://image.tmdb.org/t/p/w185/d84XDdYib5nEKvHm2HAh2itIgBY.jpg	%23	0	2019
+s	7Seeds	https://image.tmdb.org/t/p/w185/d84XDdYib5nEKvHm2HAh2itIgBY.jpg	%23	0	2019
+s	8 Dias	https://image.tmdb.org/t/p/w185/bhkGEdIgot5RtJSNOEFjyYBzCOk.jpg	%23	0	2019
+s	90 Dias para Casar: Do Outro Lado	https://image.tmdb.org/t/p/w185/aQbWIZIa4F5BlpQscG6BLyYEzD3.jpg	%23	0	2019
+s	90 Dias Para Ficar Milionário	https://image.tmdb.org/t/p/w185/5A3XUbCr7hcCylesLVklErVpR8m.jpg	%23	0	2019
+s	A Baía	https://image.tmdb.org/t/p/w185/5kGMbgmTbQxqTiCJGI3cph1FxbF.jpg	A	0	2019
+s	A Certain Scientific Accelerator	https://image.tmdb.org/t/p/w185/u8xODJQpp3tIetND63gfWnN8Jab.jpg	A	0	2019
+s	A Divisão	https://image.tmdb.org/t/p/w185/An3TOHOWXIhAUnZ5O7pDzpnZTMz.jpg	A	1	2019
+s	A Dona Do Pedaço	https://image.tmdb.org/t/p/w185/4I7zrtDSbjuaxeIz9dNCsKgsZA.jpg	A	1	2019
+s	A Filha do Embaixador	https://image.tmdb.org/t/p/w185/skisRnBZ1kPGb2uvUhRA2uko8C1.jpg	A	1	2019
+s	A Glória Eterna (2019)	https://image.tmdb.org/t/p/w185/vRx1pZ7aRysRhJsm8luN6SwCfdv.jpg	A	1	2019
+s	A Grande Corrida: Volta ao Mundo	https://image.tmdb.org/t/p/w185/zK4WoFaXM1mBnlnIedQCSyQo2jH.jpg	A	1	2019
+s	A História do Imagineering	https://image.tmdb.org/t/p/w185/1GafzR5BLaC4FqaCmLNOmnBipU1.jpg	A	2	2019
+s	A Little Thing Called First Love		A	2	2019
+s	A Maldição de Akakor	https://image.tmdb.org/t/p/w185/nHyaRowQLZoTIv5VSqWvBBLdweX.jpg	A	2	2019
+s	A Ordem	https://image.tmdb.org/t/p/w185/r5oMbT0mXnM3SxR63fgJu36Hoqc.jpg	A	3	2019
+s	A Princesa Espanhola	https://image.tmdb.org/t/p/w185/z0pLtRxXiS1tDmUjkVRPSj3gD1A.jpg	A	3	2019
+s	A Promessa Yemin	https://image.tmdb.org/t/p/w185/cb2p2iCuFyoUDt5mTT41AYPhzuz.jpg	A	3	2019
+s	A Vida Privada Dela	https://image.tmdb.org/t/p/w185/zJ69bAy2PoYw2N3SIAdINK3TOsa.jpg	A	4	2019
+s	A Vida Secreta da Minha Secretária	https://image.tmdb.org/t/p/w185/oeA2tlpOQuR0mqqyQcnDTp66vfL.jpg	A	4	2019
+s	A Viúva	https://image.tmdb.org/t/p/w185/yaFYTmRrccCh9Oz5pOXSueGHZ0S.jpg	A	4	2019
+s	A Vítima	https://image.tmdb.org/t/p/w185/yj3OtD7uO2iONtuuwslbKoWxEK6.jpg	A	4	2019
+s	a Vó e a Boi	https://image.tmdb.org/t/p/w185/dGakIOv52Z9uHDFAYTMKtrh84QP.jpg	A	12	2019
+s	A Última Onda	https://image.tmdb.org/t/p/w185/4OO7jdAp8n95nIRd8S4JU700mHV.jpg	A	5	2019
+s	Actors: Songs Connection	https://image.tmdb.org/t/p/w185/sJE6mPzWx39OqyhTQ2xoedaoXwC.jpg	A	5	2019
+s	Aero Por Tras da Aviacao	https://image.tmdb.org/t/p/w185/k1367uxDxvWpErjrw7zqrZLOTGZ.jpg	A	5	2019
+s	After Life	https://image.tmdb.org/t/p/w185/zW1jkQWv1yio1myuhlASVk70rIn.jpg	A	5	2019
+s	After Life: Vocês Vão Ter de Me Engolir	https://image.tmdb.org/t/p/w185/zW1jkQWv1yio1myuhlASVk70rIn.jpg	A	5	2019
+s	Agente Binky ao Resgate	https://image.tmdb.org/t/p/w185/tQ9eBLniNV0xZhJ9IUlHAfAfWzC.jpg	A	6	2019
+s	Agora Morra O Caso de Michelle Carter	https://image.tmdb.org/t/p/w185/927dCi1Imc3CPLna9gzvJyExV7n.jpg	A	6	2019
+s	Ainda um Mistério	https://image.tmdb.org/t/p/w185/bW94bga7pENkHxWXvZIxXeWvZh0.jpg	A	6	2019
+s	Alto Mar	https://image.tmdb.org/t/p/w185/fGzFEUwLS7Cercr5xx17fsZcEgv.jpg	A	7	2019
+s	Além da Imaginação	https://image.tmdb.org/t/p/w185/ljVVipI0LnUuRaGTVZNGQFIPhRe.jpg	A	7	2019
+s	Amarras do Amor	https://image.tmdb.org/t/p/w185/qD4HqFuIp8LMpe3dHF3olKPfgWV.jpg	A	7	2019
+s	Amizade Dolorida	https://image.tmdb.org/t/p/w185/k6FGQxGJ8KrzAKNZ4FMVGAKLBW4.jpg	A	7	2019
+s	Amor de Mãe	https://image.tmdb.org/t/p/w185/k6J6s7vc7iW4kH8U6JJR8QZ9csh.jpg	A	8	2019
+s	Amor e Honra	https://image.tmdb.org/t/p/w185/jVl5QlioeaZirB7WCbnWrEri7S5.jpg	A	8	2019
+s	Amor e Honra - Leke	https://image.tmdb.org/t/p/w185/jVl5QlioeaZirB7WCbnWrEri7S5.jpg	A	8	2019
+s	Amor Moderno	https://image.tmdb.org/t/p/w185/iSKCyMDI5RGC5efKrrkhZycw4GV.jpg	A	7	2019
+s	Amor no Espectro	https://image.tmdb.org/t/p/w185/zMsuBnjsKDMUrAZ0Ey6Ux3bVtn7.jpg	A	8	2019
+s	Amor sem Igual	https://image.tmdb.org/t/p/w185/vxhPG3mCcQ2n5z7aPslQrwpbQUW.jpg	A	8	2019
+s	Amor, Mortal Amor	https://image.tmdb.org/t/p/w185/enlsgN6KwmGoYQRkOk0tJp1qa4k.jpg	A	8	2019
+s	Amphibia	https://image.tmdb.org/t/p/w185/9q3LdxVttf1mXmGhnLUDB5FKECl.jpg	A	8	2019
+s	Anjo do Amor	https://image.tmdb.org/t/p/w185/pS0YFZ4MC3PL91FtXNPnl6jqLQf.jpg	A	9	2019
+s	Ao-chan Can't Study!	https://image.tmdb.org/t/p/w185/LL4poghLxbJq2uwKwqZWAB52zD.jpg	A	9	2019
+s	Apache: A vida de Carlos Tevez	https://image.tmdb.org/t/p/w185/jN50JvMxnVmctBeKxZenQ2qHyL6.jpg	A	9	2019
+s	Aparente Maldade	https://image.tmdb.org/t/p/w185/bLPBk2NlrxUm7CEfnxvsuoiFpHH.jpg	A	9	2019
+s	Apocalipse V	https://image.tmdb.org/t/p/w185/za38XlC45rZIqslrU4GqhAp4YTj.jpg	A	9	2019
+s	Apollo: Reconstruindo a Jornada Espacial	https://image.tmdb.org/t/p/w185/xh6UPa6lVTmTA6d3mDyP4cw7qh.jpg	A	9	2019
+s	Araburu Kisetsu no Otome-domo yo.	https://image.tmdb.org/t/p/w185/vPomH4eNXlbcBaiLodfQewgWpCX.jpg	A	9	2019
+s	Areia Movediça	https://image.tmdb.org/t/p/w185/qEQe5rV6XNRytj24aTa8Z34qaWz.jpg	A	9	2019
+s	Arifureta Shokugyou de Sekai Saikyou	https://image.tmdb.org/t/p/w185/3vwcB2MtQA1VZMCljCRSrDzNzdj.jpg	A	10	2019
+s	Arifureta: From Commonplace to World's Strongest	https://image.tmdb.org/t/p/w185/3vwcB2MtQA1VZMCljCRSrDzNzdj.jpg	A	10	2019
+s	Arlequina	https://image.tmdb.org/t/p/w185/bl4hQISOR5QNu4cITDuN1E4zLAJ.jpg	A	10	2019
+s	Armadilha do Amor	https://image.tmdb.org/t/p/w185/6Hy0yX025kULum4bYG0zsyT5ile.jpg	A	10	2019
+s	Arsenal Military Academy	https://image.tmdb.org/t/p/w185/kG8VDrtuAHXDhix8P9BpWLInX2E.jpg	A	10	2019
+s	Aruanas	https://image.tmdb.org/t/p/w185/wfgJF5KSqhvfflNHUhBUUrk3L33.jpg	A	10	2019
+s	As Aventuras de Paddington	https://image.tmdb.org/t/p/w185/qyKSsQukttHwNsAFGfkgsnzyJv6.jpg	A	10	2019
+s	As Fabulosas Aventuras de Moka	https://image.tmdb.org/t/p/w185/a415VpWm41a5JlD92kq6xZp442K.jpg	A	10	2019
+s	As Lendas: Mestres dos Mitos	https://image.tmdb.org/t/p/w185/uBfuEKQPHYyDjc4p12xcPShtU0.jpg	A	10	2019
+s	As Maiores Máquinas do Mundo	https://image.tmdb.org/t/p/w185/cx7y339L5Cix2j7aEmTXkAQI22v.jpg	A	10	2019
+s	Ascendance of a Bookworm	https://image.tmdb.org/t/p/w185/cBgA4PdYNr0EqXB1naRe1ndrC33.jpg	A	11	2019
+s	Astra Lost in Space	https://image.tmdb.org/t/p/w185/iQtvwkseinHBxQHxIIOViZw9t9T.jpg	A	11	2019
+s	Até o Fim - Flamengo Campeão da Libertadores	https://image.tmdb.org/t/p/w185/9JWbKp5WxTWZvIvBaz6tS5PNOVH.jpg	A	11	2019
+s	AZUR LANE	https://image.tmdb.org/t/p/w185/gXwJAE9DnuP3wiuZPaZpnNaiE5h.jpg	A	5	2019
+s	Babylon	https://image.tmdb.org/t/p/w185/l3p04dCYjqzbV2USn1tweuVOolN.jpg	B	0	2019
+s	Bandidos na TV	https://image.tmdb.org/t/p/w185/b5cnl6p3xTpHlDWVXhi9isf4yMd.jpg	B	0	2019
+s	Bangkok Buddies	https://image.tmdb.org/t/p/w185/9A5WxvuxXvW8ouwbXzubJIfls5s.jpg	B	0	2019
+s	Baptiste	https://image.tmdb.org/t/p/w185/xgu7gih8wYtd4As95uDhVajjkM4.jpg	B	0	2019
+s	Barbearia do Pão	https://image.tmdb.org/t/p/w185/wVieeabAjMxgvQ3y06JIxfXocfH.jpg	B	0	2019
+s	Barbie Dreamhouse Adventures: Go Team Roberts	https://image.tmdb.org/t/p/w185/jeYIRekZ6jTBUiEoefj4qEsttvI.jpg	B	0	2019
+s	Batalha de Açúcar: Natal	https://image.tmdb.org/t/p/w185/tGPwA5tVv04itJUV0ltYHpjgFY4.jpg	B	1	2019
+s	Batalha do Churrasco	https://image.tmdb.org/t/p/w185/Z5H0AFYkea80S5QFo6HQ3q5hPs.jpg	B	1	2019
+s	Batalha Makers Brasil	https://image.tmdb.org/t/p/w185/udajQI6Gv0Bswhps47fzeoIpX0d.jpg	B	1	2019
+s	Batwoman	https://image.tmdb.org/t/p/w185/1TMhq40rdP7BOgOdSTDq6rhcSPq.jpg	B	1	2019
+s	BEASTARS - O Lobo Bom	https://image.tmdb.org/t/p/w185/jJHykaBex66D01wlfPx0tcyEQ8E.jpg	B	0	2019
+s	Beforeigners: Os Visitantes	https://image.tmdb.org/t/p/w185/bQsPJa6Y1JNPmeJS6HTSU9MvPwY.jpg	B	1	2019
+s	Belas Maldições	https://image.tmdb.org/t/p/w185/43nc7lgrrQIbZQl2NbtWwziQfUd.jpg	B	1	2019
+s	Bem-vindo à Família Plath	https://image.tmdb.org/t/p/w185/jKNKJn94n1pQq5aGEweXTXpsIhj.jpg	B	1	2019
+s	Betty em Nova York	https://image.tmdb.org/t/p/w185/jkML2CvCbK1WPPGqx8ch2X6VtHQ.jpg	B	2	2019
+s	BIA	https://image.tmdb.org/t/p/w185/1Sh0lfkssqiBnGCNiE3A8Psfd75.jpg	B	0	2019
+s	Black Monday	https://image.tmdb.org/t/p/w185/yidvzRidnDDpLxAXpO7aLNXRsS8.jpg	B	2	2019
+s	Black Summer	https://image.tmdb.org/t/p/w185/d27fZpY8jSZDOs1k0JCL0RY0b94.jpg	B	2	2019
+s	Bluff City Law	https://image.tmdb.org/t/p/w185/c4kMxeRENGn7YQVvllqNxIXtaK3.jpg	B	3	2019
+s	Bom Sucesso	https://image.tmdb.org/t/p/w185/cA5lfhZzgNI8GGrz20b6FWFOUWO.jpg	B	3	2019
+s	Boneca Russa	https://image.tmdb.org/t/p/w185/bDyNgbrryN6HTZejvTXXz16aEvA.jpg	B	3	2019
+s	Boogiepop and Others	https://image.tmdb.org/t/p/w185/sNDK1G3wD0NTFkd3VwQVvpDg0GL.jpg	B	3	2019
+s	Brigada Costa del Sol	https://image.tmdb.org/t/p/w185/z4dbQVKJjElrHY4PSSc7jaNrZvY.jpg	B	3	2019
+s	Bubu e as Corujinhas	https://image.tmdb.org/t/p/w185/u9oTay9Ynpq9BcmBMoE84dtw2eV.jpg	B	4	2019
+s	Buddy vs. Duff: O Duelo	https://image.tmdb.org/t/p/w185/1NXz5Tm3C3F8AoSQMOElJvvPMZJ.jpg	B	4	2019
+s	Café, Almoço e Jantar		C	0	2019
+s	Cannon Busters	https://image.tmdb.org/t/p/w185/21pFKgmMJOucGGIzKWBpkjT7FN1.jpg	C	0	2019
+s	Carmen Sandiego	https://image.tmdb.org/t/p/w185/lGSOOzYtg3fqdzjlXKwPa0vH9mp.jpg	C	1	2019
+s	Carnival Row	https://image.tmdb.org/t/p/w185/jyhxT10e2z9IDsKoIQDKhyxSQJt.jpg	C	1	2019
+s	Carole e Tuesday	https://image.tmdb.org/t/p/w185/mTXHS0EhTMY0gdsmzYDb9HLg2Wp.jpg	C	1	2019
+s	Cartel Crew	https://image.tmdb.org/t/p/w185/jgO3JIlOZ8fR3qiDN32ryuvZnzV.jpg	C	1	2019
+s	Catarina A Grande	https://image.tmdb.org/t/p/w185/urNIL8B91rzdwwgvJafGEMBiTSF.jpg	C	1	2019
+s	Catherine the Great	https://image.tmdb.org/t/p/w185/urNIL8B91rzdwwgvJafGEMBiTSF.jpg	C	1	2019
+s	Caçadores de Pítons	https://image.tmdb.org/t/p/w185/3un5BFvV8W5k48PK8e6ssT2r2Oj.jpg	C	2	2019
+s	Chai Chai	https://image.tmdb.org/t/p/w185/gxTzGUtmhrHj2mjh0lbmQBBXvT0.jpg	C	2	2019
+s	Chamas do Destino	https://image.tmdb.org/t/p/w185/cmCeCWidJbgCgqSo4B5Bpmjg0ga.jpg	C	2	2019
+s	Chantel e Pedro em Família	https://image.tmdb.org/t/p/w185/mQdX0Ia6fdu5suWX71NU67bHR4D.jpg	C	2	2019
+s	Chernobyl	https://image.tmdb.org/t/p/w185/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg	C	2	2019
+s	Chopped: Doce Desafio	https://image.tmdb.org/t/p/w185/8fO0HOJGPReUjgRkE7fy1RN2UBW.jpg	C	3	2019
+s	Chuteira Preta	https://image.tmdb.org/t/p/w185/wo30ISxCwLUF97aWaMrI6ZaH27w.jpg	C	3	2019
+s	Cidade Cruel	https://image.tmdb.org/t/p/w185/ys7l6zoWCiCqPSCSjlV1Sxs77jS.jpg	C	3	2019
+s	Cidade dos Mortos	https://image.tmdb.org/t/p/w185/AbKwJKeitPkOb7iAE1P1dEkVCP1.jpg	C	3	2019
+s	Cidade Em Uma Colina	https://image.tmdb.org/t/p/w185/rxa00ipClA8SUQxTdZQOyt2NlB8.jpg	C	3	2019
+s	Cinco Quartos	https://image.tmdb.org/t/p/w185/9uLCTVRrPEpjVNoBUR8Ayi1synU.jpg	C	3	2019
+s	Cine Holliúdy	https://image.tmdb.org/t/p/w185/zgw7ODqQPKasG2vhhKrcGpUyAXa.jpg	C	3	2019
+s	Cine Holliúdy: A Série	https://image.tmdb.org/t/p/w185/zgw7ODqQPKasG2vhhKrcGpUyAXa.jpg	C	3	2019
+s	Cirurgia Plástica: Vai Encarar?	https://image.tmdb.org/t/p/w185/xf6bKsc9BJDO2quF6IUEQ0KCWun.jpg	C	3	2019
+s	City On a Hill	https://image.tmdb.org/t/p/w185/rxa00ipClA8SUQxTdZQOyt2NlB8.jpg	C	3	2019
+s	Classe Mortal	https://image.tmdb.org/t/p/w185/u2GSiPazSXpyNQz0yymOUCUm944.jpg	C	3	2019
+s	Club 57	https://image.tmdb.org/t/p/w185/juvqXhMrhjRLQxJDy5cXW4ySdzN.jpg	C	3	2019
+s	Coisa Mais Linda	https://image.tmdb.org/t/p/w185/sRAsr1Z4QS4OzHnm9GtbflPlpZ.jpg	C	4	2019
+s	Como Se Tornar Uma Divindade na Flórida	https://image.tmdb.org/t/p/w185/eBCTE59DftkKloAlQRn5MaQDxdK.jpg	C	4	2019
+s	Como vender drogas online	https://image.tmdb.org/t/p/w185/5TyQQQngkhZaYljdArGmtBwbc0C.jpg	C	4	2019
+s	Como vender drogas online (rápido)	https://image.tmdb.org/t/p/w185/5TyQQQngkhZaYljdArGmtBwbc0C.jpg	C	4	2019
+s	Consciencia	https://image.tmdb.org/t/p/w185/kqeKO3FlhJ1YqwoPEjot4nXeh1O.jpg	C	4	2019
+s	Consciência³	https://image.tmdb.org/t/p/w185/kqeKO3FlhJ1YqwoPEjot4nXeh1O.jpg	C	4	2019
+s	Cop Craft	https://image.tmdb.org/t/p/w185/7g3vyoMBPhLih3h6KP0Ps4KBQUo.jpg	C	5	2019
+s	Coroner	https://image.tmdb.org/t/p/w185/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg	C	5	2019
+s	Corre, Compra e Cozinha	https://image.tmdb.org/t/p/w185/xKbD8wU269ijXFMSKDUyZYinU3H.jpg	C	5	2019
+s	Costume Quest	https://image.tmdb.org/t/p/w185/b4JjNAlEy4wNW40nbEng7LaRXbM.jpg	C	5	2019
+s	Crash Landing On You	https://image.tmdb.org/t/p/w185/sLBtmtaqrngZegQwbnL2fSzzTBJ.jpg	C	5	2019
+s	Creepshow	https://image.tmdb.org/t/p/w185/fassm77VqtSDHv9x17eJ3DkGVml.jpg	C	5	2019
+s	Crepúsculo de Um Crime	https://image.tmdb.org/t/p/w185/sbk5nOGoENOXbQkHnfkg4r1e6fV.jpg	C	5	2019
+s	Criando Dion	https://image.tmdb.org/t/p/w185/tCn2frHycvjdz8HiEBvbTvKj2Cf.jpg	C	6	2019
+s	Criminal - Alemanha	https://image.tmdb.org/t/p/w185/x2wmWc43NNd0wzb9KA8N3svIEFF.jpg	C	6	2019
+s	Criminal - Espanha	https://image.tmdb.org/t/p/w185/89denc4U2Uq47DkOMqXL8fS0OEO.jpg	C	6	2019
+s	Criminal - França	https://image.tmdb.org/t/p/w185/yZSJQtLqd5pfPwkF3XdUiHZke6L.jpg	C	6	2019
+s	Criminal- UK	https://image.tmdb.org/t/p/w185/4WOdzg0BHuGLyB7lSj1rHFYEU2G.jpg	C	6	2019
+s	Crisálida	https://image.tmdb.org/t/p/w185/koydFyEaJBTa4gzK7VmF3MWbN0Q.jpg	C	6	2019
+s	Crônicas de Arthdal	https://image.tmdb.org/t/p/w185/96hs3Yz7bjeiRchsCVoogZ9WQ9M.jpg	C	6	2019
+s	Dani Who	https://image.tmdb.org/t/p/w185/Ro8UFt3a8nm7hJ3fq9hjQgHSMh.jpg	D	0	2019
+s	Daybreak	https://image.tmdb.org/t/p/w185/AbnOGmAe7harXNwRAz7XywpHr8F.jpg	D	0	2019
+s	DC Super Hero Girls	https://image.tmdb.org/t/p/w185/6F2Sg6IFKdBHNkXd1zIUbenKbnB.jpg	D	0	2019
+s	Deadly Class	https://image.tmdb.org/t/p/w185/u2GSiPazSXpyNQz0yymOUCUm944.jpg	D	1	2019
+s	Death & Robots	https://image.tmdb.org/t/p/w185/vL5BQvXH96cJzmNK5n7QliQxy90.jpg	D	1	2019
+s	Deep Water	https://image.tmdb.org/t/p/w185/6WmHTpRCY0yKRgtxVvmT4B3g1eE.jpg	D	1	2019
+s	Deixa Rolar	https://image.tmdb.org/t/p/w185/34AVAssg5mj2ytBCeBwiucPuv46.jpg	D	1	2019
+s	Deixando Neverland	https://image.tmdb.org/t/p/w185/y2CXPUrNFY9m35HoXd5SA0LcJNL.jpg	D	1	2019
+s	Delícias da Miss Brown	https://image.tmdb.org/t/p/w185/bWH6ia5laX0zHWSAe1ioGI0paVN.jpg	D	1	2019
+s	Demon Lord, Retry!	https://image.tmdb.org/t/p/w185/fJyzb38WxPvBelzk57RyokFc6OH.jpg	D	1	2019
+s	Demon Slayer: Kimetsu no Yaiba	https://image.tmdb.org/t/p/w185/7Uj6vqmznWQ3w3hpQ1eIY9mMyMw.jpg	D	1	2019
+s	Departure: A Investigação	https://image.tmdb.org/t/p/w185/tbzWZIpLTI9QL91VvwljKuXhLUc.jpg	D	1	2019
+s	Der Pass	https://image.tmdb.org/t/p/w185/lJlrSR3D6SknyRBHkmI3E6YNWRq.jpg	D	1	2019
+s	Derretendo Pouco a Pouco	https://image.tmdb.org/t/p/w185/bnooLKK5a5yLrCFP8MCLkeR7upm.jpg	D	1	2019
+s	Descobrindo a Europa	https://image.tmdb.org/t/p/w185/z1ptOmOBkkIBBpQRMZKRAza3Tvl.jpg	D	1	2019
+s	Descobrindo o Egito	https://image.tmdb.org/t/p/w185/iGFiFnCcAmvYsstn21MQFCEFsdo.jpg	D	1	2019
+s	Desplugados	https://image.tmdb.org/t/p/w185/driDYYjbugOhu1fdLtBr1MeiBZ8.jpg	D	2	2019
+s	Desserviço ao Consumidor	https://image.tmdb.org/t/p/w185/42njPFgW3cQcMrOpLYeA4IM2xlC.jpg	D	2	2019
+s	Desvendando Segredos da Bíblia com Albert Lin		D	2	2019
+s	Dickinson	https://image.tmdb.org/t/p/w185/dDdcAfHBZ6Aalv53iR6o35CSLWA.jpg	D	2	2019
+s	Digimon Adventure: 20 Shuunen Memorial Story	https://image.tmdb.org/t/p/w185/gsKlxSkuiLGCL9tq6SE7q1IAaxM.jpg	D	0	2019
+s	Dignidade	https://image.tmdb.org/t/p/w185/frfglATu6M9yr3XRwzKr4tON9Rt.jpg	D	2	2019
+s	Dilema	https://image.tmdb.org/t/p/w185/rlH5cg2BbBXEBCdDwxzPRN6A0Wa.jpg	D	2	2019
+s	Dinheiro Sujo	https://image.tmdb.org/t/p/w185/sYCOQbb7bXra6BMgV8HQfNO1YNu.jpg	D	2	2019
+s	Dino Girl Gauko	https://image.tmdb.org/t/p/w185/yIqPGfSgNckM4JnARvNCoCM6ClV.jpg	D	2	2019
+s	Disque Amiga para Matar	https://image.tmdb.org/t/p/w185/skSSGAaqPDgftcqjY5gY9lEZ5Kk.jpg	D	3	2019
+s	Diversão Animal	https://image.tmdb.org/t/p/w185/9k3qSNH1eVu93lquMRg2GmerGpb.jpg	D	3	2019
+s	Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?	https://image.tmdb.org/t/p/w185/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg	D	3	2019
+s	Do You Love Your Mom and Her TwoHit MultiTarget Attacks	https://image.tmdb.org/t/p/w185/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg	D	3	2019
+s	Doctor John	https://image.tmdb.org/t/p/w185/wMKgkgWt4jzZfPlCSsi0ESbyRiE.jpg	D	3	2019
+s	Doctor Prisoner	https://image.tmdb.org/t/p/w185/67FLhynveUGytuBetOQANZRmNKQ.jpg	D	3	2019
+s	Dollar	https://image.tmdb.org/t/p/w185/d8nuQGs0RxoWUHYvQJl91xYm4Az.jpg	D	3	2019
+s	Domestic Girlfriend	https://image.tmdb.org/t/p/w185/AezyTUrSLsOvGcBlX9Qwp756Z1B.jpg	D	3	2019
+s	Dororo	https://image.tmdb.org/t/p/w185/6TX5aQHlJKdRZqV9nFPty3dOdfe.jpg	D	4	2019
+s	Doze Anos Para Sempre	https://image.tmdb.org/t/p/w185/xJocMECVkXeBw0gRyjE5FEeiAmT.jpg	D	4	2019
+s	Doze Jurados	https://image.tmdb.org/t/p/w185/qiECo6dpLrDl6A6ZW1JyiNI7ao6.jpg	D	4	2019
+s	Dr. Stone	https://image.tmdb.org/t/p/w185/xEbnuDJXA0MYVV1zjizGWgOhSPE.jpg	D	4	2019
+s	Dra. Emma: Uma Questão de Pele	https://image.tmdb.org/t/p/w185/uaQwhhkgAnlblUBH02X96cI5RhJ.jpg	D	4	2019
+s	Dragões: Equipe de Resgate		D	4	2019
+s	Dublin Murders		D	4	2019
+s	Ed Stafford Contra Todos	https://image.tmdb.org/t/p/w185/1THS7SxqTo7FLQW1AhsWX7zYBWP.jpg	E	0	2019
+s	El final del paraíso	https://image.tmdb.org/t/p/w185/1B2upXyWC74tRmg6UEtuvIm08rQ.jpg	E	0	2019
+s	Endro~!	https://image.tmdb.org/t/p/w185/jY0tEG5m9U2IAhvmlxVm1QnAT87.jpg	E	0	2019
+s	Ensemble Stars!	https://image.tmdb.org/t/p/w185/vYhvuXLEYERKXbNcEV9HeZjEqv6.jpg	E	1	2019
+s	Era uma Segunda Vez		E	1	2019
+s	Eu Conheci Jesus	https://image.tmdb.org/t/p/w185/uQ18PWoDfUUDwnr3XQ2EyMpkna.jpg	E	2	2019
+s	Eu Te Amo, Agora Morra: O Caso de Michelle Carter	https://image.tmdb.org/t/p/w185/927dCi1Imc3CPLna9gzvJyExV7n.jpg	E	2	2019
+s	Eu, a Vó e a Boi	https://image.tmdb.org/t/p/w185/dGakIOv52Z9uHDFAYTMKtrh84QP.jpg	E	2	2019
+s	Euphoria	https://image.tmdb.org/t/p/w185/41nGDzjXAFFdGAKSBrdXK268WdE.jpg	E	2	2019
+s	Evil: Contatos Sobrenaturais	https://image.tmdb.org/t/p/w185/2gyQRudrRU276fvkXMq4JNq3hzB.jpg	E	2	2019
+s	Expurgo	https://image.tmdb.org/t/p/w185/81Prlt9DaZ05uvOGNbPkJZVdufh.jpg	E	2	2019
+s	Extraordinária Você	https://image.tmdb.org/t/p/w185/am4riPft6XC2MIuuZ2NYqWejgY6.jpg	E	2	2019
+s	F1: Dirigir para Viver	https://image.tmdb.org/t/p/w185/f4vIMd4sKSzD0tvaAyxnbE9Jm6S.jpg	F	0	2019
+s	Fairy Gone	https://image.tmdb.org/t/p/w185/fBL4U2Shyu4nfPQ30ieGfjyazlm.jpg	F	0	2019
+s	Fast Layne	https://image.tmdb.org/t/p/w185/vNPgNu3xMMLbzXdg8N9SgKwwykF.jpg	F	0	2019
+s	Fate/Grand Order Absolute Demonic Front: Babylonia	https://image.tmdb.org/t/p/w185/mxtX9hi6zCe5PQubdbtECeHPR7A.jpg	F	0	2019
+s	Febre do Ouro: Minas Reativadas	https://image.tmdb.org/t/p/w185/jxMInocd5lL1VILqHtQuBzlXXRW.jpg	F	0	2019
+s	Feliz Natal e Tal	https://image.tmdb.org/t/p/w185/dhPNAzsq8gIRjMi86gPHN8PIoaf.jpg	F	0	2019
+s	Ferias em Familia	https://image.tmdb.org/t/p/w185/7WKS0viK0MPJZiaFqgLrI1aaYJi.jpg	F	1	2019
+s	Fight League Gear Gadget Generators	https://image.tmdb.org/t/p/w185/6VKi7ZUKawEQLT5gcN52iA6MTnt.jpg	F	1	2019
+s	Filho Pródigo	https://image.tmdb.org/t/p/w185/rnXefHDdU73iK1YZiDlTZEPTl9C.jpg	F	1	2019
+s	Filmes Que Marcam Época	https://image.tmdb.org/t/p/w185/l7p40cVratmPTdWrx4UFjZbANKF.jpg	F	1	2019
+s	Fire Force	https://image.tmdb.org/t/p/w185/xDOSdE5NbXR0m82zfSVD8K3fRhg.jpg	F	1	2019
+s	Flack	https://image.tmdb.org/t/p/w185/i2bW3nZE8iThEgqNYjaxAz3qZoo.jpg	F	1	2019
+s	Flagrantes de Família	https://image.tmdb.org/t/p/w185/h4OKxkPcHw7M5mFWkkELwDGNHpd.jpg	F	1	2019
+s	Foodie Love	https://image.tmdb.org/t/p/w185/eJkekj427HeYuUYPU90wRhbWB01.jpg	F	1	2019
+s	For All Mankind	https://image.tmdb.org/t/p/w185/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg	F	1	2019
+s	Fruits Basket	https://image.tmdb.org/t/p/w185/wVe8vcSqpJjLib5TWer6kgkGjjM.jpg	F	2	2019
+s	Gatunas	https://image.tmdb.org/t/p/w185/wsg3F2Tm2qp168hLu49A3u9EG5V.jpg	G	0	2019
+s	Gentleman Jack	https://image.tmdb.org/t/p/w185/hLQl8LKLXdA4gF4ArR8TXzXGRYV.jpg	G	0	2019
+s	Geordie Show		G	0	2019
+s	Gigablaster	https://image.tmdb.org/t/p/w185/8a0tDCRYz3vx1Fi3SRc5R6YXtDw.jpg	G	0	2019
+s	Gigantes dos Alimentos	https://image.tmdb.org/t/p/w185/ffQcPNShbPzASXWW2oBFy1bToD9.jpg	G	0	2019
+s	Gigantossauro	https://image.tmdb.org/t/p/w185/l3LxmCdyZCg7PlPaeID9CpHYKji.jpg	G	1	2019
+s	GiriHaji	https://image.tmdb.org/t/p/w185/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg	G	1	2019
+s	Girly Air Force	https://image.tmdb.org/t/p/w185/hyvkoYUgfMu4PMvd4HaswbeHp6k.jpg	G	1	2019
+s	Given	https://image.tmdb.org/t/p/w185/pdDCcAq8RNSZNk81PXYoHNUPHjn.jpg	G	1	2019
+s	Glow Up: Quem Vai Brilhar Mais?	https://image.tmdb.org/t/p/w185/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg	G	1	2019
+s	Go! Viva do seu Jeito	https://image.tmdb.org/t/p/w185/OoyMtlnGaUYzWwWRFgi4FxUemy.jpg	G	1	2019
+s	Godfather of Harlem	https://image.tmdb.org/t/p/w185/avhyzJycLNi3nXov2lREhDkP3ik.jpg	G	1	2019
+s	Good Trouble	https://image.tmdb.org/t/p/w185/tmB1PghtrIBbdrFAmRncuO1wQLQ.jpg	G	1	2019
+s	GRANBELM	https://image.tmdb.org/t/p/w185/9aZFcTEQQ4FTC4lTwY6ZoSqRXoc.jpg	G	0	2019
+s	Guerras do Brasil	https://image.tmdb.org/t/p/w185/eZXiyrbMtMywpXaWEFon9FRKwoj.jpg	G	2	2019
+s	Guerras do Brasil.doc	https://image.tmdb.org/t/p/w185/eZXiyrbMtMywpXaWEFon9FRKwoj.jpg	G	2	2019
+s	Hache	https://image.tmdb.org/t/p/w185/yScOKZTBlug31LF89M3Dccymw5b.jpg	H	0	2019
+s	Hachigatsu no Cinderella Nine	https://image.tmdb.org/t/p/w185/4CacJXWfsOxMGJaUmVRoJXIlHzm.jpg	H	0	2019
+s	Hanna	https://image.tmdb.org/t/p/w185/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg	H	0	2019
+s	Hebe	https://image.tmdb.org/t/p/w185/bm2lhjTwx924r7VW8V7qvEkZA2t.jpg	H	0	2019
+s	Hensuki - Are you willing to fall in love with a pervert, as long as she’s a cutie?	https://image.tmdb.org/t/p/w185/lcnEtxd33flVARg2fNopUZVq2Pb.jpg	H	1	2019
+s	Hercai		H	1	2019
+s	Hercai: Amor e Vingança	https://image.tmdb.org/t/p/w185/tnpdBIvIVDfSneOTjyNUROJYFn.jpg	H	1	2019
+s	Herdeiros da Noite	https://image.tmdb.org/t/p/w185/2Qxlfs4KnVrpnoqtsAptaNoVxk7.jpg	H	1	2019
+s	Hernan	https://image.tmdb.org/t/p/w185/adJ2jnpz77ai4coQqNzzBQ0OiXN.jpg	H	1	2019
+s	High School Musical: A Série: O Musical	https://image.tmdb.org/t/p/w185/66rTi7wHI8IZ9lWClY876hTegNi.jpg	H	1	2019
+s	High School Musical: A Série: O Musical: Cante Com A Gente	https://image.tmdb.org/t/p/w185/wuwnK7CaE1lbuSX81L8SEjMPnqc.jpg	H	1	2019
+s	His Dark Materials	https://image.tmdb.org/t/p/w185/9bIjRHmD65nh9P7xEsP5Ypcgaz9.jpg	H	1	2019
+s	His Dark Materials - Fronteiras do Universo	https://image.tmdb.org/t/p/w185/wu2cNJbxdzMpRle6vWyk3TE5meq.jpg	H	1	2019
+s	Historia Secreta do Pop Brasileiro	https://image.tmdb.org/t/p/w185/h5zl4U5YrTe7qvYW8vHcoiZSBAW.jpg	H	1	2019
+s	HIStory3-圈套		H	0	2019
+s	História de um Crime: Colmenares	https://image.tmdb.org/t/p/w185/4Dq9Jd3AREUUOWKUrw5o8QbQowj.jpg	H	1	2019
+s	Homem de Família	https://image.tmdb.org/t/p/w185/tXTnqv2o0S7WDOhLmaLRDHBQEqm.jpg	H	1	2019
+s	Homens?	https://image.tmdb.org/t/p/w185/7byBsyW1jnPSb9cXqRGlDXTUZyz.jpg	H	2	2019
+s	Hotel del Luna	https://image.tmdb.org/t/p/w185/uuQvLgr3xWuW5bb4LeR1jwa0G82.jpg	H	2	2019
+s	How Heavy Are the Dumbbells You Lift?	https://image.tmdb.org/t/p/w185/4FJvJY9Uk8w3NDlNqZOpwQgGnhM.jpg	H	2	2019
+s	Hudson & Rex	https://image.tmdb.org/t/p/w185/l5N985pVvDC41QwEprORSoGz3Q5.jpg	H	2	2019
+s	Hyperdrive	https://image.tmdb.org/t/p/w185/jvhVHPKdsyj1j2m3diD5mazl2bG.jpg	H	2	2019
+s	I Am the Night	https://image.tmdb.org/t/p/w185/sPRGQlCcyNIIoH1HSVEkhJKME75.jpg	I	0	2019
+s	Identidade Roubada	https://image.tmdb.org/t/p/w185/3iFKuVpStPgZ6ImRriVeJ712scC.jpg	I	0	2019
+s	Il processo	https://image.tmdb.org/t/p/w185/aTvGZgQG0Kv5tEXgcqHbifxm0da.jpg	I	0	2019
+s	Ilha da Tentação	https://image.tmdb.org/t/p/w185/acolOR1yvXOOQXedBWdQgPusPyW.jpg	I	0	2019
+s	Ilha do Amor	https://image.tmdb.org/t/p/w185/y1pIlAYxIhK1Z4fVe8kwNJjtWNI.jpg	I	0	2019
+s	In the Dark	https://image.tmdb.org/t/p/w185/xVIs6auRJ1BzzVTgW6bl4FhvsmQ.jpg	I	0	2019
+s	In Your Heart	https://image.tmdb.org/t/p/w185/7ieYH4T8MXEi8XsGUGT8Bldvvqw.jpg	I	0	2019
+s	Inacreditável	https://image.tmdb.org/t/p/w185/ylea3gd9gSvPYaiLqYst17p8NiO.jpg	I	0	2019
+s	Inimigo Interno		I	1	2019
+s	Instinto	https://image.tmdb.org/t/p/w185/a2dB5yR6CfMNsOoR18EULqdCIqQ.jpg	I	1	2019
+s	Inverno Mortal	https://image.tmdb.org/t/p/w185/bOaLo6A8zOPZlVo2ommDluRVDyW.jpg	I	1	2019
+s	Investigação Extraterrestre	https://image.tmdb.org/t/p/w185/n6imMof4R5Pkfj5x8fe4aJiwNZo.jpg	I	1	2019
+s	Irmandade	https://image.tmdb.org/t/p/w185/xwkJxpja51EJBNQ7qZRJfAMrS9c.jpg	I	1	2019
+s	Irmãos Freitas	https://image.tmdb.org/t/p/w185/dQbKTlChX8a5XEJlXqrhJarsZuV.jpg	I	1	2019
+s	Irmãos à Obra: Lar Sempre Lar	https://image.tmdb.org/t/p/w185/jH2SIzJY0m0PnnfYgTqRLeMNyDb.jpg	I	1	2019
+s	Isekai Cheat Magician	https://image.tmdb.org/t/p/w185/7mhQDoelta3Gavm3FgMYVCkw1C1.jpg	I	1	2019
+s	Isto É futebol	https://image.tmdb.org/t/p/w185/1ZMdAee5nXzUA7pyoYgJajG8Uus.jpg	I	2	2019
+s	It's Bruno!	https://image.tmdb.org/t/p/w185/5T7QerajngWRWlNUrDg9hiruf9w.jpg	I	2	2019
+s	Jeffrey Dahmer: Assassino Canibal	https://image.tmdb.org/t/p/w185/uUWhk5qrOJDvV0GZ9lfh2fUjCC4.jpg	J	0	2019
+s	Jezabel	https://image.tmdb.org/t/p/w185/m5Dh1RXQaDKZd2J0wYjZ3mhQZNo.jpg	J	0	2019
+s	Jogo de Espiões	https://image.tmdb.org/t/p/w185/ixtSDFsmNOwlDY1tjU14MR27A5N.jpg	J	0	2019
+s	Joshi Kausei	https://image.tmdb.org/t/p/w185/hXoquJVPVojqBi78eecr2jLWXaM.jpg	J	0	2019
+s	Joshikousei no Mudazukai	https://image.tmdb.org/t/p/w185/2pF3iTCxJIIpHGObQJfq4szfOpM.jpg	J	0	2019
+s	Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen		K	0	2019
+s	Kaguya-sama: Love Is War	https://image.tmdb.org/t/p/w185/tvemh1UGxnDKWPFYj40Zs6IWN7y.jpg	K	0	2019
+s	Kamen Rider Zero-One	https://image.tmdb.org/t/p/w185/uXm9Ku1n3dQH0pCcRTWB2JrREfi.jpg	K	0	2019
+s	Kemono Michi: Rise Up	https://image.tmdb.org/t/p/w185/jnnlB215gY6hWctTFDydGKyhZBu.jpg	K	0	2019
+s	Kengan Ashura	https://image.tmdb.org/t/p/w185/q1Nm4it71GroM8cQ41nIJmH8M1D.jpg	K	0	2019
+s	KING OF PRISM -Shiny Seven Stars-	https://image.tmdb.org/t/p/w185/m35LYM2UuJqpF5DFXdudi0hKMxd.jpg	K	0	2019
+s	Kochouki: Wakaki Nobunaga	https://image.tmdb.org/t/p/w185/aR7cYeWsxpA333unkCeM6xIOJOR.jpg	K	0	2019
+s	Kuruluş Osman		K	1	2019
+s	Kyouryuu Shoujo Gauko	https://image.tmdb.org/t/p/w185/cH7utN2b5YbqPTcz9p24YVUf1Za.jpg	K	1	2019
+s	L.A.s Finest	https://image.tmdb.org/t/p/w185/3pHuGAtXMvksADRfd7AIdi4Kkin.jpg	L	0	2019
+s	Lar, Sombrio Lar	https://image.tmdb.org/t/p/w185/tzk0FR8WIRaO4eVBnlMFXwJRNqz.jpg	L	0	2019
+s	LEGO Jurassic World: A Lenda da Ilha Nublar	https://image.tmdb.org/t/p/w185/feIYK7WpQFNIVImzGgELxbZAMmZ.jpg	L	0	2019
+s	LEGO Masters	https://image.tmdb.org/t/p/w185/cuRaXy34MGIxKa8VzG5QQcQUXp6.jpg	L	0	2019
+s	Levius	https://image.tmdb.org/t/p/w185/xLYt9rDYs4LmAiqe8hPvPVno0xa.jpg	L	1	2019
+s	Liga do Fogão	https://image.tmdb.org/t/p/w185/jZ26NKAFwPQLsBn6Y61gfeGYBup.jpg	L	1	2019
+s	Lindo Amor, Vida Maravilhosa	https://image.tmdb.org/t/p/w185/qIeQq7LTyr6iG27XrpDKfqARk9T.jpg	L	1	2019
+s	Longe de Você	https://image.tmdb.org/t/p/w185/cDWMvkimPF42RvjJ5yLR467bt2v.jpg	L	1	2019
+s	Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note	https://image.tmdb.org/t/p/w185/ucG23No69U0lCrWlo5QpYGzFMp0.jpg	L	1	2019
+s	Los Espookys	https://image.tmdb.org/t/p/w185/ta0weEMHFnnLArj0RCicSZBQuRk.jpg	L	1	2019
+s	Love, Death & Robots	https://image.tmdb.org/t/p/w185/vL5BQvXH96cJzmNK5n7QliQxy90.jpg	L	2	2019
+s	Lugar de Mulher	https://image.tmdb.org/t/p/w185/9VUh1tbBubznBdjV5OomzupyCgL.jpg	L	2	2019
+s	M - À Caça de um Assassino	https://image.tmdb.org/t/p/w185/pIhwIWsEwGZ574vrVKWQ7HYakZ4.jpg	M	0	2019
+s	Machikado Mazoku	https://image.tmdb.org/t/p/w185/6nC5AXYZi9qXqBMfHsBKLpIGxVN.jpg	M	0	2019
+s	Magical Sempai	https://image.tmdb.org/t/p/w185/eT1qeQc4A47dj2SxogtIXGvVhG.jpg	M	0	2019
+s	Malhação Toda Forma de Amar	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	0	2019
+s	Mao Mao: Heróis de Coração Puro	https://image.tmdb.org/t/p/w185/qFAW26lTf3RaK3leR5jM5DGKy2q.jpg	M	1	2019
+s	Marianne	https://image.tmdb.org/t/p/w185/vORXihb6o0UvzHZfikBSD7H13Qk.jpg	M	1	2019
+s	Marília Mendonça- Todos os Cantos	https://image.tmdb.org/t/p/w185/ibcjkE8McNuQEzOEW5Pc6uSOmtr.jpg	M	1	2019
+s	Matchday	https://image.tmdb.org/t/p/w185/1GcReVmzKbNFfeydGPc2mDM8Gws.jpg	M	2	2019
+s	Mauá: O Primeiro Gigante	https://image.tmdb.org/t/p/w185/iK3pYKEWzgIcp9FP9k86LjJBvBe.jpg	M	2	2019
+s	Mayonaka no Occult Koumuin	https://image.tmdb.org/t/p/w185/bRKevtu6gIyKdWxibTDzXJ5L5yK.jpg	M	2	2019
+s	Merlí. Sapere Aude	https://image.tmdb.org/t/p/w185/kMHA8Ya0dLjif2gnhdWEZ0TprIP.jpg	M	2	2019
+s	Mestre do Sabor	https://image.tmdb.org/t/p/w185/9yJNBVJZRiwvLRbkeRalPwdKJOa.jpg	M	3	2019
+s	Meu Lar, Meu Destino	https://image.tmdb.org/t/p/w185/3uuQKHnvi0jUZUCwIwe3tEPIp8n.jpg	M	3	2019
+s	Meu País: A Nova Era	https://image.tmdb.org/t/p/w185/n4NJmEOuQfugsU0qgdDUf0M1hme.jpg	M	3	2019
+s	Mistérios da Antiguidade com Albert Lin	https://image.tmdb.org/t/p/w185/p1xaWnXtDsuXKoPPHdwOqGD78Iy.jpg	M	4	2019
+s	Momma Named Me Sheriff	https://image.tmdb.org/t/p/w185/xJUZVkvkYlIo6iXT49pZBB37Qwl.jpg	M	4	2019
+s	Monarca	https://image.tmdb.org/t/p/w185/5LD4eBd0Fjp3686U8sD3Prgdu4o.jpg	M	4	2019
+s	Monstro do Pântano	https://image.tmdb.org/t/p/w185/sWv8T2WlSrmssqQ4egi9oE4g237.jpg	M	4	2019
+s	Morphle	https://image.tmdb.org/t/p/w185/eAzjjcVNDynJz1ir7zVVnLwHyx.jpg	M	5	2019
+s	Mortel	https://image.tmdb.org/t/p/w185/ueg6GgQfYVBJxtY8tgDpNM83tqr.jpg	M	5	2019
+s	Mr. Iglesias	https://image.tmdb.org/t/p/w185/nRLuPKk3hKD5fiZGi5WGNdssox8.jpg	M	5	2019
+s	Muito Velho Para Morrer Jovem	https://image.tmdb.org/t/p/w185/6pvWn7uPMRAOZWjKh7EDBITqVo1.jpg	M	5	2019
+s	Mulheres da Noite	https://image.tmdb.org/t/p/w185/gjGpsF07uaBuoYSAFFwHw08kIqB.jpg	M	5	2019
+s	Mundo em Chamas	https://image.tmdb.org/t/p/w185/yhzBXDsiZjQv0EaIAy2Z6csEjyU.jpg	M	5	2019
+s	Muppet Babies: Dia de Brincadeiras	https://image.tmdb.org/t/p/w185/1SgZWQZrvCuvUOst67cxHG8yBFC.jpg	M	5	2019
+s	MYSTERIA Friends	https://image.tmdb.org/t/p/w185/icxJuNnJWItzS5uVAcCJzJHH5C1.jpg	M	0	2019
+s	Mythomaniac	https://image.tmdb.org/t/p/w185/qLTYhndA8cFTRcEyNRSrY1GexmE.jpg	M	6	2019
+s	Mães A madas	https://image.tmdb.org/t/p/w185/x1cJebc4IIYJuaJwtIeXUhZSZTS.jpg	M	6	2019
+s	Mães A(r)madas	https://image.tmdb.org/t/p/w185/x1cJebc4IIYJuaJwtIeXUhZSZTS.jpg	M	6	2019
+s	Na Corda Bamba	https://image.tmdb.org/t/p/w185/jB6fEpUHm5W16u3b31lDxZ4Ta5Q.jpg	N	0	2019
+s	Na Rota do Taco		N	0	2019
+s	Nada de Bandeja	https://image.tmdb.org/t/p/w185/kKzGcTc1URsjhqbiuh7BMNyxTuV.jpg	N	0	2019
+s	Namorado de Natal	https://image.tmdb.org/t/p/w185/zY1IdRI75vpTxGZWz88r4Py9pX.jpg	N	0	2019
+s	Namoro,Amizade... Ou Adeus?	https://image.tmdb.org/t/p/w185/8Bylu6ne7GRLzdfKEDwWJNfZugP.jpg	N	0	2019
+s	Nancy Drew	https://image.tmdb.org/t/p/w185/cBXeSqUE4reXkGvs3lUls8M9J72.jpg	N	0	2019
+s	Narcoworld: Histórias do Tráfico	https://image.tmdb.org/t/p/w185/dHTdBhtG8fuj2X3Zj7r3RTkKDRQ.jpg	N	0	2019
+s	New Mexico	https://image.tmdb.org/t/p/w185/gU19YwCQXCoeQ3PcIPTOHwY5l7k.jpg	N	0	2019
+s	Nina e os Guardiões	https://image.tmdb.org/t/p/w185/51CtR5ATrrObPvci46S2GBTzadS.jpg	N	1	2019
+s	Ninguém Tá Olhando	https://image.tmdb.org/t/p/w185/156RBfnvdtz9Nszr1DAx6kfB3o3.jpg	N	1	2019
+s	Nivis: Amigos de Outro Mundo	https://image.tmdb.org/t/p/w185/xONbaB0oGDj4JMXGk9baK3JXYmm.jpg	N	1	2019
+s	No Escuro	https://image.tmdb.org/t/p/w185/xVIs6auRJ1BzzVTgW6bl4FhvsmQ.jpg	N	1	2019
+s	No Secrets		N	1	2019
+s	Nobunaga Teacher's Young Bride	https://image.tmdb.org/t/p/w185/byIhpjSgkstYINYRd1D7cPkYS08.jpg	N	1	2019
+s	Nobunaga Teachers Young Bride	https://image.tmdb.org/t/p/w185/byIhpjSgkstYINYRd1D7cPkYS08.jpg	N	0	2019
+s	NOS4A2	https://image.tmdb.org/t/p/w185/gnosVTTRTCqooJuipwU6C0bgOGf.jpg	N	0	2019
+s	Nosso Planeta	https://image.tmdb.org/t/p/w185/eqfdX4xNY7NANbn11APM7dZvJdD.jpg	N	1	2019
+s	Now Apocalypse	https://image.tmdb.org/t/p/w185/iBM19O3kAVER4FvVYRCdroucew6.jpg	N	2	2019
+s	Não Provoque	https://image.tmdb.org/t/p/w185/eLmQL6gWgWnhgdv0CxHaVQcnYOX.jpg	N	2	2019
+s	Nós Somos a Onda	https://image.tmdb.org/t/p/w185/oEiDzAiGAmShP4SadW9S5mJTBPB.jpg	N	2	2019
+s	O Abismo Mágico	https://image.tmdb.org/t/p/w185/bcDA8EChVVBINpDxYv6RveMTlFP.jpg	O	0	2019
+s	O Anuário de Darwin	https://image.tmdb.org/t/p/w185/bSYA8n23BUjFHR3EWvOVnYEQYu7.jpg	O	0	2019
+s	O Aquário	https://image.tmdb.org/t/p/w185/yIuqYO2XlerX2pEKJAvIOhyrMTC.jpg	O	0	2019
+s	O Assassino Confesso	https://image.tmdb.org/t/p/w185/tB0Sbhc5YQT15PLH2sMlMeo83Xh.jpg	O	0	2019
+s	O Assassino de Valhalla	https://image.tmdb.org/t/p/w185/u3rEA1PXb2fOUBSxu39Z8dP4ULm.jpg	O	0	2019
+s	O Ato	https://image.tmdb.org/t/p/w185/21rG1l5JbsrZclbmwSEQ0n4RnuP.jpg	O	0	2019
+s	O Circulo	https://image.tmdb.org/t/p/w185/wBICp3TXly5OdsnUbyRp7eDXx7k.jpg	O	0	2019
+s	O Clube das Divorciadas	https://image.tmdb.org/t/p/w185/7ppKW2N7ZCr8k1P4iHldXUUmF7H.jpg	O	0	2019
+s	O Colapso	https://image.tmdb.org/t/p/w185/2DKwGBkRxIy04rkcG8lLV1N7OdB.jpg	O	0	2019
+s	O Corredor da Morte	https://image.tmdb.org/t/p/w185/zsF3iHQbG22nMYdsvHnKyoTtEd9.jpg	O	0	2019
+s	O Cristal Encantado: A Era da Resistência	https://image.tmdb.org/t/p/w185/rOK1JUppdeWuPc2cPk1wgjT1qwh.jpg	O	0	2019
+s	O Código Bill Gates	https://image.tmdb.org/t/p/w185/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg	O	1	2019
+s	O Diretor Nu	https://image.tmdb.org/t/p/w185/2tQlszc8XmkixscXvuhh2QwFbK4.jpg	O	1	2019
+s	O Dono do Lar	https://image.tmdb.org/t/p/w185/m0uXovou7WO6XVxYvgyYT5ELKqb.jpg	O	1	2019
+s	O Doutrinador: A Série	https://image.tmdb.org/t/p/w185/aSStl0ExGQQArZLPxKF2N3hYlpM.jpg	O	1	2019
+s	O Escolhido	https://image.tmdb.org/t/p/w185/kbAheGTyuU0vCWOjzeFkd24bPuJ.jpg	O	1	2019
+s	O Espião	https://image.tmdb.org/t/p/w185/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg	O	1	2019
+s	O Extraordinário Território da Escandinávia	https://image.tmdb.org/t/p/w185/h9E88J0VqV0BM0u9uD7glWfQLvX.jpg	O	1	2019
+s	O Fantasma Do Metrô	https://image.tmdb.org/t/p/w185/vVJQ84CLE76WDqW5So5krzdyjyp.jpg	O	1	2019
+s	O Fantasma Escritor	https://image.tmdb.org/t/p/w185/3cFaGKiXlVTqkwnBzP0Wx0NrZYg.jpg	O	1	2019
+s	O Fantástico Mundo do Cão-da-Pradaria	https://image.tmdb.org/t/p/w185/3y7fiiZpRNayhTLW9Yw1tVH20mJ.jpg	O	1	2019
+s	O Inferno São as Pessoas	https://image.tmdb.org/t/p/w185/3GlgSJqWAT8E3N3vdv35AoQsZp4.jpg	O	2	2019
+s	O Jogo das Chaves	https://image.tmdb.org/t/p/w185/78n5sw1f6qimGDY08n90GE18RyV.jpg	O	2	2019
+s	O Monstro ao Lado	https://image.tmdb.org/t/p/w185/sLv7OzCqqCoMG2l464BNXhwni3q.jpg	O	2	2019
+s	O Mundo Segundo Jeff Goldblum	https://image.tmdb.org/t/p/w185/8i5T0cV1xv6qHpKPhvzjRjKGyTA.jpg	O	2	2019
+s	O Nome da Rosa	https://image.tmdb.org/t/p/w185/bWqo16NIS3nwTcCWOPNaeSQ0FGI.jpg	O	3	2019
+s	O Otomano	https://image.tmdb.org/t/p/w185/rQUhcrcvWoPHjxRc6hzlD2enmRK.jpg	O	3	2019
+s	O Otomano - Kurulus Osman	https://image.tmdb.org/t/p/w185/rQUhcrcvWoPHjxRc6hzlD2enmRK.jpg	O	3	2019
+s	O Que Fazemos nas Sombras	https://image.tmdb.org/t/p/w185/cWsC3SWssTIBVxA2nZenacBgYh2.jpg	O	3	2019
+s	O Reino do Lobo-Branco	https://image.tmdb.org/t/p/w185/195lUgtW73NZTWKoSOXgXhjoXXz.jpg	O	3	2019
+s	O Segredo da Nick	https://image.tmdb.org/t/p/w185/eBXPszS99LKPni5SKDykuWJJrYF.jpg	O	4	2019
+s	O Segredo do Templo	https://image.tmdb.org/t/p/w185/aNwWtq0yR0FIQ3G17xydS30SKS9.jpg	O	4	2019
+s	O Segredo do Templo - Atiye	https://image.tmdb.org/t/p/w185/aNwWtq0yR0FIQ3G17xydS30SKS9.jpg	O	4	2019
+s	O Substituto	https://image.tmdb.org/t/p/w185/wYK1sQ8hO1M1G1UJNjXkJI1ENIY.jpg	O	4	2019
+s	O Tigre Verón	https://image.tmdb.org/t/p/w185/spioPQxtbJoJwubkKJj3ytqnw0f.jpg	O	4	2019
+s	O Último Dragão	https://image.tmdb.org/t/p/w185/5gJLpSjh4vgkF0YosBxbAAuIjKc.jpg	O	4	2019
+s	Oi Ninja	https://image.tmdb.org/t/p/w185/cHJT7OPB71EnMry8FM92iyNwpHE.jpg	O	5	2019
+s	Olhos que Condenam	https://image.tmdb.org/t/p/w185/nkJtmjDsRdIzRKNctsMX33W55uJ.jpg	O	5	2019
+s	Operação Ecstasy	https://image.tmdb.org/t/p/w185/xdeBcuCSjnuyvbR7eJLjmqk1WNW.jpg	O	5	2019
+s	ORESUKI: Are you the only one who loves me?	https://image.tmdb.org/t/p/w185/1Rt4Lyobg82l10F3OUqNux5PtEl.jpg	O	4	2019
+s	Os Casagrandes	https://image.tmdb.org/t/p/w185/25hN3OoVBkUd0nTkXnJCJnieRhe.jpg	O	6	2019
+s	Os Cavaleiros do Zodíaco: Saint Seiya	https://image.tmdb.org/t/p/w185/j39p6zfHETY2O8nakbOHcwcMxay.jpg	O	6	2019
+s	Os Imortais do Brasil	https://image.tmdb.org/t/p/w185/AgdmdVj1jQXoBpcEaAB0iLNITqJ.jpg	O	7	2019
+s	Os Indomáveis	https://image.tmdb.org/t/p/w185/4z0E3h9ed9HpmcxlaJerfvapm9I.jpg	O	7	2019
+s	Os Mistérios da Civilização Maia	https://image.tmdb.org/t/p/w185/sfQS9bI0GBzQ9z4DtDvWj1SktR0.jpg	O	7	2019
+s	Os Refens do Professor Hiiragi	https://image.tmdb.org/t/p/w185/ggmfQz1r0uVxLCqEN6TcjOVWMg9.jpg	O	7	2019
+s	Os Roni	https://image.tmdb.org/t/p/w185/9O8DFjqGvfQtreIE3HlVKTHVQ7q.jpg	O	7	2019
+s	Os Segredos de Manscheid	https://image.tmdb.org/t/p/w185/kb3wgQK3E0j0BDLq0g8uj7OaY2y.jpg	O	7	2019
+s	Os Supercães e Seus Extraordinários Trabalhos	https://image.tmdb.org/t/p/w185/jAz3aEHmg0eF7ORd09GfptOQguY.jpg	O	7	2019
+s	Osmosis	https://image.tmdb.org/t/p/w185/6Icp1ZemXeyzvqNe7xP3f8HVhzw.jpg	O	7	2019
+s	Ossans Love In the Sky	https://image.tmdb.org/t/p/w185/5KQyQyJR28CyXS1nrGSy6MJwixu.jpg	O	7	2019
+s	Outra Vez Você		O	8	2019
+s	Outra Vida	https://image.tmdb.org/t/p/w185/r4kUGt0H6A3IMbhvWfC1EA2HqR8.jpg	O	8	2019
+s	Pagan Peak	https://image.tmdb.org/t/p/w185/lJlrSR3D6SknyRBHkmI3E6YNWRq.jpg	P	0	2019
+s	Patrulha do Destino	https://image.tmdb.org/t/p/w185/g3mKucNdEIRlyWtFNTTTfQUK0t1.jpg	P	0	2019
+s	Pearson	https://image.tmdb.org/t/p/w185/aI0KQTi3YgXZfI5gxfK6A8lP39U.jpg	P	0	2019
+s	PEN15	https://image.tmdb.org/t/p/w185/9rbyzSTXnrPHJZ1YEOQDK8gnNm8.jpg	P	0	2019
+s	Pennyworth: A Origem de Alfred	https://image.tmdb.org/t/p/w185/3QOgZTjb86dno1UtuULNj3HMTQl.jpg	P	1	2019
+s	Pensamentos Impuros	https://image.tmdb.org/t/p/w185/yYNQOlpE4DdM6mD6AJXCruM1z03.jpg	P	1	2019
+s	Pequenos Gigantes da Natureza	https://image.tmdb.org/t/p/w185/8ImmshQCC4wZNsQzbmwQ0Ah4ox4.jpg	P	1	2019
+s	Perfume	https://image.tmdb.org/t/p/w185/xs5s5wQV2aXw3C6WQuTEsTYoCHi.jpg	P	1	2019
+s	Pesadelo Americano	https://image.tmdb.org/t/p/w185/96Lq0RfjyXmmyIvegbm4zpncZMq.jpg	P	1	2019
+s	Phantasy Star Online 2: Episode Oracle	https://image.tmdb.org/t/p/w185/4Hgg2whlaulJr3Mp98AXduYjnF7.jpg	P	1	2019
+s	Pico da Neblina	https://image.tmdb.org/t/p/w185/e2D8SdFploMw6ggENdWQ0eHmxB.jpg	P	1	2019
+s	Por Que as Mulheres Matam	https://image.tmdb.org/t/p/w185/48wU1WhF1220h2InFL35BIH5IRZ.jpg	P	2	2019
+s	Por que Odiamos?	https://image.tmdb.org/t/p/w185/bMetvWMSXhmJ5usWyyG2HBsSGxV.jpg	P	2	2019
+s	Pousando no Amor	https://image.tmdb.org/t/p/w185/sLBtmtaqrngZegQwbnL2fSzzTBJ.jpg	P	3	2019
+s	Power Players	https://image.tmdb.org/t/p/w185/nM24X1sYoi1uXKFAhgiSJWhpCzi.jpg	P	3	2019
+s	Pretty Little Liars The Perfectionists	https://image.tmdb.org/t/p/w185/xIpqBtVpu9bUq05dT3VTRYPjBP7.jpg	P	3	2019
+s	Pretty Little Liars: As Perfeccionistas	https://image.tmdb.org/t/p/w185/xIpqBtVpu9bUq05dT3VTRYPjBP7.jpg	P	3	2019
+s	Primal	https://image.tmdb.org/t/p/w185/mf12pRakr3eYdJtv6klQtoznnbU.jpg	P	3	2019
+s	Primeira Vez Amor	https://image.tmdb.org/t/p/w185/8L31SajpGAdWeOdr23jlY5ELngQ.jpg	P	3	2019
+s	Projeto Livro Azul	https://image.tmdb.org/t/p/w185/uzd8uVQhqXlfTBslLwPJP7frzXh.jpg	P	3	2019
+s	Provas Suspeitas	https://image.tmdb.org/t/p/w185/wCsmw3zXm6omNhGRCEGoRhCd4iu.jpg	P	4	2019
+s	Quase Nunca	https://image.tmdb.org/t/p/w185/fNOpek6sC7ZOP1zptXRoBhadTWB.jpg	Q	0	2019
+s	Quatro Casamentos e um Funeral	https://image.tmdb.org/t/p/w185/5Cdlqd1fLioJ71iAqRRXOGuaD7x.jpg	Q	0	2019
+s	Que História é Essa, Porchat?	https://image.tmdb.org/t/p/w185/evcE3ngPrbW4BDEIgMoK52SAEKN.jpg	Q	0	2019
+s	Quem Matou Malcolm X	https://image.tmdb.org/t/p/w185/dhyQqI101mm0uaaA694p1G3Dkh6.jpg	Q	0	2019
+s	Quem é Você, Alaska	https://image.tmdb.org/t/p/w185/qssHQ7mcymCKqlWDFN32qPSnowf.jpg	Q	0	2019
+s	Radiante	https://image.tmdb.org/t/p/w185/wKhwxc5SCEL4qK34SeCqPO08UhE.jpg	R	0	2019
+s	Reabilitação Canina	https://image.tmdb.org/t/p/w185/i4VOMfHtg0giCnErEsNFbYLMMib.jpg	R	0	2019
+s	Registro de Criaturas Fantasticas	https://image.tmdb.org/t/p/w185/45RY2fqNX8Yoejf8ant2HSQTjAI.jpg	R	1	2019
+s	Resgate em Malibu - A Série	https://image.tmdb.org/t/p/w185/gwRzHNKDQ98csaZ0OZOfKBk2MWi.jpg	R	1	2019
+s	Restaurando Casas com Dave e Jenny	https://image.tmdb.org/t/p/w185/sVmrOv5hMwFHCQG3SjeJKqqA1gC.jpg	R	1	2019
+s	Retaliação	https://image.tmdb.org/t/p/w185/9bGsWyHVVqo0hAfk8VlAGOHLPin.jpg	R	1	2019
+s	Retidos na Fronteira	https://image.tmdb.org/t/p/w185/mXhGyxIK7YR5aNn6YbaAVheo62W.jpg	R	1	2019
+s	Reunião de Família	https://image.tmdb.org/t/p/w185/4FSp6X34Qnol84MtcTia1ibAQrI.jpg	R	1	2019
+s	Revisions	https://image.tmdb.org/t/p/w185/h3UAL7EqEXDTfvCFQfbAyujw2Vd.jpg	R	1	2019
+s	Ritmo + Flow	https://image.tmdb.org/t/p/w185/2AiFfyaCIykAbMjM7i2dBlyhWCW.jpg	R	2	2019
+s	RobiHachi	https://image.tmdb.org/t/p/w185/1uyonI8Ws5qWCRj7D4CYVnRpRvx.jpg	R	2	2019
+s	Rocketeer	https://image.tmdb.org/t/p/w185/jkrGFCn9Yb0Lbb4kGROohoJ2gxM.jpg	R	2	2019
+s	Romance Is a Bonus Book	https://image.tmdb.org/t/p/w185/xJh8TVXCNjGA3ZPLJA969JJNoSB.jpg	R	2	2019
+s	Roswell, New Mexico	https://image.tmdb.org/t/p/w185/gU19YwCQXCoeQ3PcIPTOHwY5l7k.jpg	R	2	2019
+s	Rua Dálmatas 101	https://image.tmdb.org/t/p/w185/hEevWtGNwCzjFzPAzAjelDaoiMG.jpg	R	2	2019
+s	Sabores Extremos com Gordon Ramsay	https://image.tmdb.org/t/p/w185/3sizm6BZnKa7cMUtGSzdURjmi6n.jpg	S	0	2019
+s	Saiki Kusuo no Psi-nan: Reativado	https://image.tmdb.org/t/p/w185/r4hhIRzLSTU3GFImxPn3q6gSEhz.jpg	S	0	2019
+s	Sanditon	https://image.tmdb.org/t/p/w185/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg	S	0	2019
+s	Sangue e Tesouro	https://image.tmdb.org/t/p/w185/xbWqfPKBhqOZQEGq7HdDkX0Bjib.jpg	S	0	2019
+s	Santos Dumont	https://image.tmdb.org/t/p/w185/4yVtl6XcxT2kaFel8YP8o0l0yf2.jpg	S	1	2019
+s	Sarazanmai	https://image.tmdb.org/t/p/w185/5Y0nnKD21bKwvABtZaB1TeXqplA.jpg	S	1	2019
+s	Schooled	https://image.tmdb.org/t/p/w185/v3lhBc4mxdctDpA6GWxl4QTk0Oh.jpg	S	1	2019
+s	Scooby-Doo e Convidados	https://image.tmdb.org/t/p/w185/zegzuP8lJP2AIHqGgDbLraZLzhQ.jpg	S	1	2019
+s	SD Gundam World: Sangoku Souketsuden	https://image.tmdb.org/t/p/w185/45tANzlxrGivKoIt5Fg9WD62oXQ.jpg	S	0	2019
+s	Search WWW	https://image.tmdb.org/t/p/w185/s34j381n5B4oARTQ5pctFORZVfS.jpg	S	1	2019
+s	See	https://image.tmdb.org/t/p/w185/lKDIhc9FQibDiBQ57n3ELfZCyZg.jpg	S	1	2019
+s	Segredos das Bases Nazistas	https://image.tmdb.org/t/p/w185/deH8X7PW9t59h69gG9Q6sgDZbVM.jpg	S	1	2019
+s	Segunda Chamada	https://image.tmdb.org/t/p/w185/gBQ1dIOZVy7ipPUEhIdIIAcZnCZ.jpg	S	1	2019
+s	Seis Manos	https://image.tmdb.org/t/p/w185/gLIC5AigbrUYP2vHoBhmm687nnF.jpg	S	2	2019
+s	Seis Punhos	https://image.tmdb.org/t/p/w185/gLIC5AigbrUYP2vHoBhmm687nnF.jpg	S	2	2019
+s	Seleção Artificial	https://image.tmdb.org/t/p/w185/eDSJbPwRWP961WzWmUuthcKV3B1.jpg	S	2	2019
+s	Sem Filtro: Flamengo	https://image.tmdb.org/t/p/w185/10FVVr12KfaSPQuxqsRMihstHA9.jpg	S	2	2019
+s	Sempre Bruxa	https://image.tmdb.org/t/p/w185/qpYMWxBnF42GMJlpzYt01ic31K9.jpg	S	2	2019
+s	Senryuu Shoujo	https://image.tmdb.org/t/p/w185/tRlaEAYR3ZDONO5fv4cH63QeEez.jpg	S	2	2019
+s	Servant	https://image.tmdb.org/t/p/w185/aMLUWhLtpSo45ibaWvE7ws3iyy7.jpg	S	2	2019
+s	Servico Secreto	https://image.tmdb.org/t/p/w185/sni79ByVXagGuL7pzy9mzUAadyv.jpg	S	2	2019
+s	Sete Mundos, Um Planeta	https://image.tmdb.org/t/p/w185/kRwH6SokMUp8O2HlthPPCCALr1b.jpg	S	2	2019
+s	Sex Education	https://image.tmdb.org/t/p/w185/2SUS5YMoBmJ8IYZzipTHCzIixRc.jpg	S	2	2019
+s	Shadow	https://image.tmdb.org/t/p/w185/pah40fuJA2tZBcY1rhvpSlj0Ys1.jpg	S	3	2019
+s	Sherwood	https://image.tmdb.org/t/p/w185/7Jjt7NT8a0oDopR12mCjSk6IEcG.jpg	S	3	2019
+s	Shippados	https://image.tmdb.org/t/p/w185/wjAicavb1aHQf6ZGIHVGkR47RkQ.jpg	S	3	2019
+s	Shoumetsu Toshi	https://image.tmdb.org/t/p/w185/snEeC8F69PelHxk5vzCh1wjj9o9.jpg	S	3	2019
+s	Sintonia	https://image.tmdb.org/t/p/w185/sTTxrKX9DzB5K6wdsfCs5bQ0r6r.jpg	S	3	2019
+s	Sitiados: México	https://image.tmdb.org/t/p/w185/xLGd2ks9rIbMz8UrTygGAbbjCn6.jpg	S	3	2019
+s	Sombras do Passado - Kimse Bilmez	https://image.tmdb.org/t/p/w185/16VpiP8RmsCWHeZOIowQW5R2cQP.jpg	S	4	2019
+s	South Side	https://image.tmdb.org/t/p/w185/xUQ5ApXjd1sHAyZfsuZAN7wokzq.jpg	S	5	2019
+s	Special	https://image.tmdb.org/t/p/w185/rc6jiKt7R4rwpeUdEXhhUK0WYA8.jpg	S	5	2019
+s	Special Labor Inspector Mr Jo	https://image.tmdb.org/t/p/w185/b3aCATlYmmyrbyKgQ6ZYDh28Fiy.jpg	S	5	2019
+s	Stand My Heroes: Piece of Truth	https://image.tmdb.org/t/p/w185/v6t3OIRMdWJ1w26Cwkv2uJIRODE.jpg	S	5	2019
+s	Steven Universo: Futuro	https://image.tmdb.org/t/p/w185/6YinrAjT58ifNJF267DGUS9HDrP.jpg	S	5	2019
+s	Street Food- Ásia	https://image.tmdb.org/t/p/w185/xRzOOxRYOwJ0EN1P2tvQuQoWzob.jpg	S	6	2019
+s	Stumptown: Investigadora Sem Limite	https://image.tmdb.org/t/p/w185/7DXrkbnTdrxyfYcSFi9H2my7HSY.jpg	S	6	2019
+s	Sua Parte do Trato	https://image.tmdb.org/t/p/w185/5g1HH3uu3GLeT8UrO1IN8ATaZe1.jpg	S	6	2019
+s	Sunset - Milha de Ouro	https://image.tmdb.org/t/p/w185/u7oG5RKpXQC0c10jUvLfKYggKOY.jpg	S	6	2019
+s	T.O.T.S. – Serviço de Entrega de Filhotes	https://image.tmdb.org/t/p/w185/42P7ZRMTLTSvA2EuJoepr5QKDb6.jpg	T	0	2019
+s	Taxitramas	https://image.tmdb.org/t/p/w185/5ljOa4ErWnGCk0IbZqD2qGoWghY.jpg	T	0	2019
+s	Teoria do Amor	https://image.tmdb.org/t/p/w185/7YNeG2dK4qNsqYAQ8yhkVN2JHej.jpg	T	1	2019
+s	Terapia de Casal	https://image.tmdb.org/t/p/w185/dYvDKJrKylSdnrqcWsvHXgCmYgn.jpg	T	1	2019
+s	Terra Brava		T	1	2019
+s	TharnType The Series	https://image.tmdb.org/t/p/w185/aE8XUqAzurIbKAq3V6hr2WkSYA9.jpg	T	1	2019
+s	The Act	https://image.tmdb.org/t/p/w185/21rG1l5JbsrZclbmwSEQ0n4RnuP.jpg	T	1	2019
+s	The Boys	https://image.tmdb.org/t/p/w185/in1R2dDc421JxsoRWaIIAqVI2KE.jpg	T	1	2019
+s	The Capture	https://image.tmdb.org/t/p/w185/6keUrgntgKt299a39UJCDYldb8b.jpg	T	1	2019
+s	The Chosen: Os Escolhidos	https://image.tmdb.org/t/p/w185/9lL4etMuaZnqlSzkf0zEm3gbvlR.jpg	T	1	2019
+s	The Feed	https://image.tmdb.org/t/p/w185/qLC4AyssOIIF4oacH3WC78hBZv7.jpg	T	2	2019
+s	The Fix	https://image.tmdb.org/t/p/w185/6NfIhX3XjH7IBvUnctnhxoWnwRF.jpg	T	2	2019
+s	The Helpful Fox Senko-san	https://image.tmdb.org/t/p/w185/4pdyOLqy1fBktuxKstmRSiiCPgD.jpg	T	2	2019
+s	The Hot Zone	https://image.tmdb.org/t/p/w185/6CSPieuzXvp4gcSSPZzuUwBXjaP.jpg	T	3	2019
+s	The I-Land	https://image.tmdb.org/t/p/w185/Muev370hN3vdjGsC1ip1HcWqbT.jpg	T	3	2019
+s	The InBESTigators	https://image.tmdb.org/t/p/w185/7QBEGiRDzRsVu2VQrc8FsIFqMBa.jpg	T	3	2019
+s	The L Word: Geração Q	https://image.tmdb.org/t/p/w185/riq4xVG3FflKAB7JlIQPs9bkFw5.jpg	T	3	2019
+s	The Mandalorian	https://image.tmdb.org/t/p/w185/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg	T	3	2019
+s	The Morning Show	https://image.tmdb.org/t/p/w185/y9x2R87yt2U616736NJrP0d56dt.jpg	T	3	2019
+s	The Ones Within	https://image.tmdb.org/t/p/w185/60lZed2gMoQe37v6Nywd1kGyyyj.jpg	T	3	2019
+s	The Other Two	https://image.tmdb.org/t/p/w185/ApxMECghkUmVVNugyrIu1skZbKH.jpg	T	3	2019
+s	The Passage	https://image.tmdb.org/t/p/w185/np1jcUOCjTGpoIzKwCnV35zxu5B.jpg	T	3	2019
+s	The Politician	https://image.tmdb.org/t/p/w185/jLgJmgsNMP2DbQp2BNWdXrhNCB1.jpg	T	3	2019
+s	The Promised Neverland	https://image.tmdb.org/t/p/w185/8RWcKSmCbwsN8porFyTOB5e2cDG.jpg	T	3	2019
+s	The Quintessential Quintuplets	https://image.tmdb.org/t/p/w185/2N3eopYKpWkUD2pChD4jWV6UyGD.jpg	T	4	2019
+s	The Red Line: Vidas Cruzadas	https://image.tmdb.org/t/p/w185/nCWJL4ky03pg5tLclM34gWKHqST.jpg	T	4	2019
+s	The Righteous Gemstones	https://image.tmdb.org/t/p/w185/bKb54fgtMrS54VMMl8KdDIFlG3g.jpg	T	4	2019
+s	The Rising of the Shield Hero	https://image.tmdb.org/t/p/w185/yX0d6aTjHrE5Sjp6gZ1dkPWCmIF.jpg	T	4	2019
+s	The Society	https://image.tmdb.org/t/p/w185/aZfFcLTJkQ96a1tlmBtIWHROGOQ.jpg	T	4	2019
+s	The Spanish Princess	https://image.tmdb.org/t/p/w185/z0pLtRxXiS1tDmUjkVRPSj3gD1A.jpg	T	4	2019
+s	The Titan Games	https://image.tmdb.org/t/p/w185/cEs94sKekYmUjHKN2c9Untznq9J.jpg	T	4	2019
+s	The Umbrella Academy	https://image.tmdb.org/t/p/w185/qhcwrnnCnN8NE1N6XXKHFmveJR9.jpg	T	4	2019
+s	The Witcher	https://image.tmdb.org/t/p/w185/uJ1kQWTY1nElMcrrbHtDitbV85K.jpg	T	4	2019
+s	This Is Football	https://image.tmdb.org/t/p/w185/1ZMdAee5nXzUA7pyoYgJajG8Uus.jpg	T	5	2019
+s	Too Old to Die Young	https://image.tmdb.org/t/p/w185/6pvWn7uPMRAOZWjKh7EDBITqVo1.jpg	T	5	2019
+s	Top Boy		T	5	2019
+s	Top Chef Brasil	https://image.tmdb.org/t/p/w185/hQIaICWRNBfzOLru0cGZJMiI1Yk.jpg	T	5	2019
+s	Topíssima	https://image.tmdb.org/t/p/w185/ea0tmZB4JvRqsqpcDK7kXdGpevR.jpg	T	5	2019
+s	Toque de Recolher	https://image.tmdb.org/t/p/w185/gsTL1ePDetSpRkRDXTWUzFa5oRy.jpg	T	5	2019
+s	Toque Seu Coração	https://image.tmdb.org/t/p/w185/50WP6KjX2D0WGVsTpw9z7mcvlsY.jpg	T	5	2019
+s	Toy Boy	https://image.tmdb.org/t/p/w185/k8Cbm0U9IVvdRsT34EdrDRn3PTh.jpg	T	6	2019
+s	Trailer Park Boys The Animated Series	https://image.tmdb.org/t/p/w185/emro60z8wYdPwuUOiCawbbqfAs0.jpg	T	6	2019
+s	Trailer Park Boys: A Série Animada	https://image.tmdb.org/t/p/w185/emro60z8wYdPwuUOiCawbbqfAs0.jpg	T	6	2019
+s	Treadstone	https://image.tmdb.org/t/p/w185/tzoxJjPSgsPCepWgpl4LWjCKise.jpg	T	6	2019
+s	Trem Infinito	https://image.tmdb.org/t/p/w185/c34efijtxRgu2poTMjq2CRHl7N6.jpg	T	6	2019
+s	Troca de Esposas	https://image.tmdb.org/t/p/w185/qJBKkMQ0eeomRMSXuH1akU0KvIk.jpg	T	6	2019
+s	Truth Be Told	https://image.tmdb.org/t/p/w185/3T2TJ61ems7ArVGwb6kiVuKcdUk.jpg	T	6	2019
+s	Try Knights	https://image.tmdb.org/t/p/w185/3BXInuQgpaKbWI7KSfNNXpzPtNC.jpg	T	0	2019
+s	Tuca & Bertie	https://image.tmdb.org/t/p/w185/vZIJVEZn9RnimJjKL370dy1bEBu.jpg	T	6	2019
+s	Tuca, o Mestre Cuca	https://image.tmdb.org/t/p/w185/y5ZMTLQy6z7fxGTpPqpzd0FCgQN.jpg	T	6	2019
+s	Tudo na Panela	https://image.tmdb.org/t/p/w185/gBP1eunrY3jYj3C4vV1BVTGN8k8.jpg	T	6	2019
+s	Turma da Monica Jovem	https://image.tmdb.org/t/p/w185/vI4ElBHJvwX7PmtvHbczMLaFg2t.jpg	T	7	2019
+s	Tyler Perry's The Oval	https://image.tmdb.org/t/p/w185/b5PTXErp18fzi8e2MQv2HlEiE23.jpg	T	7	2019
+s	Ueno san wa Bukiyou	https://image.tmdb.org/t/p/w185/rHJkVHA5wMEkgTotZCK2T6bukg5.jpg	U	0	2019
+s	Ultraman	https://image.tmdb.org/t/p/w185/3X5njpZ8obsEZcoxtgW3KckQrex.jpg	U	0	2019
+s	Um Dia em Família com a Disney	https://image.tmdb.org/t/p/w185/kkhsRY6yeJtykfAGlOpWn3hoy0e.jpg	U	0	2019
+s	Um Milagre	https://image.tmdb.org/t/p/w185/7ABaZxWcO0tG9nxuwBJroNP4IFO.jpg	U	0	2019
+s	Um Monstro Como Nunca se Viu	https://image.tmdb.org/t/p/w185/8XFM09qoEy0Szm8HsN9uiXyr7WR.jpg	U	0	2019
+s	Uma Noite de Primavera	https://image.tmdb.org/t/p/w185/mMY8nbaN0RrKIpuPeSKZF5JIFir.jpg	U	1	2019
+s	Undone	https://image.tmdb.org/t/p/w185/s1TZYhSTk6Bv7qqGc0233P3KQrA.jpg	U	1	2019
+s	Upright	https://image.tmdb.org/t/p/w185/x8wY8wtQsjuajH1kyx5EISwF5JI.jpg	U	1	2019
+s	Ursinhos Carinhosos: Libere a Magia	https://image.tmdb.org/t/p/w185/kRW940X9egNY5RLzSYTfd3OOPSt.jpg	U	1	2019
+s	V Wars	https://image.tmdb.org/t/p/w185/za38XlC45rZIqslrU4GqhAp4YTj.jpg	V	0	2019
+s	Val x Love	https://image.tmdb.org/t/p/w185/zKmojoCREjuXqUy3rejHdcIaZdS.jpg	V	0	2019
+s	Vale dos Reis: Tesouros do Egito	https://image.tmdb.org/t/p/w185/yepAD6s0yknRhji7Ea78aXVydHm.jpg	V	0	2019
+s	Valley of the Boom	https://image.tmdb.org/t/p/w185/ivKrYuFI4r9yOBqvuYJpPX3Bws2.jpg	V	0	2019
+s	Velozes e Furiosos: Espiões do Asfalto	https://image.tmdb.org/t/p/w185/liC9NvzJzHW1LZi41KTKURDq2Pr.jpg	V	0	2019
+s	Verão 90	https://image.tmdb.org/t/p/w185/zdmdrn3EqDGcjZVTPa2tHs1If0c.jpg	V	0	2019
+s	Vestigios do Brasil	https://image.tmdb.org/t/p/w185/gNF9gHiXtvbGqS81NW2iBf8BLFB.jpg	V	0	2019
+s	Victor	https://image.tmdb.org/t/p/w185/lEwjk6uO7nb9FoquLe7ww8hHnVg.jpg	V	0	2019
+s	Vida Perfeita	https://image.tmdb.org/t/p/w185/xJN06ndBaXxWC1vBi3e4peml7DG.jpg	V	0	2019
+s	Vidrados	https://image.tmdb.org/t/p/w185/2sUgxNyLGLRRwsIeeCQTFJ9WNSS.jpg	V	1	2019
+s	VINLAND SAGA	https://image.tmdb.org/t/p/w185/ySPYLN1sHmgRdqdfLOE092JlNTp.jpg	V	0	2019
+s	Virgin River	https://image.tmdb.org/t/p/w185/o3p55Ipc3lk42n8EHJzRm1kUCjw.jpg	V	1	2019
+s	Vitimas Digitais	https://image.tmdb.org/t/p/w185/gYv932T3fBCeOZnLZZWrJVRyoBT.jpg	V	1	2019
+s	Vuslat - O Jogo da Vida	https://image.tmdb.org/t/p/w185/2zb2Oq6x7XFeUPI54MqIV8NwE4G.jpg	V	1	2019
+s	Vídeos Paranormais	https://image.tmdb.org/t/p/w185/8UpK1HAsbYERphPlIHDWg9oYjG5.jpg	V	1	2019
+s	Warrior	https://image.tmdb.org/t/p/w185/hR9qPFMI6BoR63XK6BBX5Ueghan.jpg	W	0	2019
+s	Watchmen	https://image.tmdb.org/t/p/w185/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg	W	0	2019
+s	Wayne	https://image.tmdb.org/t/p/w185/z8E1ZKTDhz477wjkT9ttIRmiVOc.jpg	W	0	2019
+s	Welcome to Demon School! Iruma-kun	https://image.tmdb.org/t/p/w185/5o1PjfSTASqjUH6giJXiskDbXpj.jpg	W	0	2019
+s	When The Camellia Blooms	https://image.tmdb.org/t/p/w185/xPxkIZEQTUG3keSC2mEuzoLJLlt.jpg	W	0	2019
+s	Why the hell are you here,Teacher!?	https://image.tmdb.org/t/p/w185/VAAgViuQwGr15mO1Ca2vsXTBHJ.jpg	W	0	2019
+s	Wise Man&#039;s Grandchild	https://image.tmdb.org/t/p/w185/q2C2vqq98TY84lhBgmzXKwrd0C2.jpg	W	0	2019
+s	Wisting	https://image.tmdb.org/t/p/w185/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg	W	0	2019
+s	Woman of 9.9 Billion	https://image.tmdb.org/t/p/w185/lEdl3RHYk2h4nONG0jcLtD6qdRx.jpg	W	0	2019
+s	Wu Assassins	https://image.tmdb.org/t/p/w185/2EKuL9l9wvUk1dFJHRPuFbXKlAY.jpg	W	0	2019
+s	Wu-Tang: An American Saga	https://image.tmdb.org/t/p/w185/vcx1b4qNeQLA5z4Oex7PsI3S6qp.jpg	W	0	2019
+s	Yarali Kuslar		Y	0	2019
+s	Yatogame-chan Kansatsu Nikki	https://image.tmdb.org/t/p/w185/46wAXa5YKpYrwK2NyxprCOqVC66.jpg	Y	0	2019
+s	Years and Years	https://image.tmdb.org/t/p/w185/u1FBsyMH9Tx7K5yzMnJsYRvNEKQ.jpg	Y	0	2019
+s	YU-NO: A Girl Who Chants Love at the Bound of This World	https://image.tmdb.org/t/p/w185/gIpIimuvz9FXtvb5rTORz9BWQXY.jpg	Y	0	2019
+s	Z/X: Code Reunion	https://image.tmdb.org/t/p/w185/2imEsUJyIkT41obdZ2mSIP2iErR.jpg	Z	0	2019
+s	À Procura do Assassino: Aqueles Que Matam	https://image.tmdb.org/t/p/w185/tPcSWrgkvlsoyRNYdq8qI252yvE.jpg	A	12	2019
+s	É o Bruno!	https://image.tmdb.org/t/p/w185/5T7QerajngWRWlNUrDg9hiruf9w.jpg	E	2	2019
+s	Órfãos da Terra	https://image.tmdb.org/t/p/w185/bqaYLCvamLZXv4TxwfssxHXJPSd.jpg	O	8	2019
+s	Óvnis: Investigação Secreta	https://image.tmdb.org/t/p/w185/nvg32rnkTLvc6sU2CPv9FlhoCaj.jpg	O	8	2019

@@ -1,0 +1,231 @@
+s	Uchi no Maid ga Uzasugiru!	https://image.tmdb.org/t/p/w185/5kVZBHCcJyoO1jw8EpKqCfH38kt.jpg	U	0	2018
+s	Uchi no Shishou wa Shippo ga Nai	https://image.tmdb.org/t/p/w185/kzlKTb6CQigHisF7Uk3lVy8Ea1k.jpg	U	0	2022
+s	Uchitama! Have you seen my Tama?		U	0	
+s	Udon no Kuni no Kiniro Kemari	https://image.tmdb.org/t/p/w185/AiinC3Nz2hOFdvXezWauYEqlgWp.jpg	U	0	2016
+s	Ueno san wa Bukiyou	https://image.tmdb.org/t/p/w185/rHJkVHA5wMEkgTotZCK2T6bukg5.jpg	U	0	2019
+s	UFO	https://image.tmdb.org/t/p/w185/yJMF2BlJ3M7rXRQQpv91WInBtXO.jpg	U	0	1970
+s	UFO Princess Valkyrie	https://image.tmdb.org/t/p/w185/yl3aRONkLlct2SMgGheyEPiKV8q.jpg	U	0	2002
+s	Uga-Uga	https://image.tmdb.org/t/p/w185/hQPTjWKZnvyz6FpMSCIzlJa8DGT.jpg	U	0	2000
+s	Ugly Betty	https://image.tmdb.org/t/p/w185/prGylxnFpIWMcvHh9sUC46hmiIC.jpg	U	0	2006
+s	Ultima Hora	https://image.tmdb.org/t/p/w185/3uJZ9IZhw3KQAX9EvjIOel1GxDA.jpg	U	0	2021
+s	Ultimate Beastmaster		U	0	
+s	Ultimate Beastmaster Brasil	https://image.tmdb.org/t/p/w185/neVlmvcKYHHr0YRdG7chlrFiubd.jpg	U	0	2017
+s	Ultimate Girls S2		U	0	
+s	Ultimate Homem-Aranha	https://image.tmdb.org/t/p/w185/aoZxQsP5qbWYM5ziXDK5bNpuhyi.jpg	U	0	2012
+s	Ultimo Quadro - Ultima Foto - Son Kare		U	0	
+s	Ultra Violeta e o Escorpião Negro	https://image.tmdb.org/t/p/w185/7KcnJjaNfxBlT3kYXppZjdhXIAx.jpg	U	0	2022
+s	Ultraman	https://image.tmdb.org/t/p/w185/3X5njpZ8obsEZcoxtgW3KckQrex.jpg	U	0	2019
+s	Ultraman Omega	https://image.tmdb.org/t/p/w185/aIwc1CLT66eI1HEZtL32MYePmh4.jpg	U	0	2025
+s	Ultraman Teo	https://image.tmdb.org/t/p/w185/hopGvshpcVNJLok4PEiwmigbkav.jpg	U	0	2026
+s	Ultramarine Magmell		U	0	
+s	Ulysses: Jeanne d'Arc and the Alchemist Knight	https://image.tmdb.org/t/p/w185/3T6yudAzMEVzHbJc16oe8yvZrR.jpg	U	0	2018
+s	Um Advogado por um Dólar	https://image.tmdb.org/t/p/w185/cj7TSOxv3BiAoS86vzkArgKVZMD.jpg	U	0	2022
+s	Um Amor de Bruxa		U	0	2018
+s	Um Amor de Cinema	https://image.tmdb.org/t/p/w185/r89dQ1SAKRuBZMmp2YL4Yekfwxn.jpg	U	0	2025
+s	Um Amor de Despedida	https://image.tmdb.org/t/p/w185/vjptGHe4Ji44e0Mgf5077kn3Oz5.jpg	U	0	2025
+s	Um Amor de Familia	https://image.tmdb.org/t/p/w185/nZ9Bu4tnQvw099fTL7oEMfqfnGL.jpg	U	0	1987
+s	Um Amor Diferente do Seu	https://image.tmdb.org/t/p/w185/vvywxGVcFihxOWxXoAxECOQ20pi.jpg	U	0	2026
+s	Um Amor Impossível! Ou não...	https://image.tmdb.org/t/p/w185/oTZzpIktlKx6fmmsIaUu4usUah1.jpg	U	0	2025
+s	Um Amor no Paraíso	https://image.tmdb.org/t/p/w185/gb9ENBecTFUJ38UecDlHQC3gQtY.jpg	U	0	2025
+s	Um Amor Que Ilumina	https://image.tmdb.org/t/p/w185/6ayQpRaaJdGimfyWzspmzbCXbC9.jpg	U	0	2026
+s	Um Amor Tao Bom	https://image.tmdb.org/t/p/w185/dIrOzcfXg0zNrUrkJ4DkjGWjG4a.jpg	U	0	2025
+s	Um Anjo Caiu do Céu	https://image.tmdb.org/t/p/w185/4RKgANm2VSolKBzhf4yJ2jx91W7.jpg	U	0	2001
+s	Um Anjo dos Infernos	https://image.tmdb.org/t/p/w185/wDisTsrsZwGAnFZcQtXUsaRNFYU.jpg	U	0	2016
+s	Um Artista Polêmico	https://image.tmdb.org/t/p/w185/bWIFVKZQqQ5iWHOnGWXpJr3Otif.jpg	U	0	2026
+s	Um Assassino Entre Amigos	https://image.tmdb.org/t/p/w185/zisZ9jmBJ18HZaeE0a02pkabF8Z.jpg	U	0	2025
+s	Um Assunto Privado	https://image.tmdb.org/t/p/w185/mkG3TJP3wEoQyenU43kFZJEJ0iO.jpg	U	0	2022
+s	Um Beijo do Gordo	https://image.tmdb.org/t/p/w185/4vxYM9QKYZbaiO7EvxwIXLrOOTW.jpg	U	0	2024
+s	Um Belo Dia para morrer	https://image.tmdb.org/t/p/w185/8E6jdv04aorcUeUldebCm4gyZ3U.jpg	U	0	2018
+s	Um Bom Dia para Ser um Cachorro	https://image.tmdb.org/t/p/w185/v3NqMcK3tkUXHSpWs0UYVdUruXD.jpg	U	0	2023
+s	Um Bom Divórcio		U	0	2024
+s	Um Bom Garoto	https://image.tmdb.org/t/p/w185/wtp8g9VuTHi3w7aNrarYGyphLcU.jpg	U	0	2025
+s	Um Caminho Para o Destino	https://image.tmdb.org/t/p/w185/A6wKtePwOFSwnPP2QX3q6m6ajDw.jpg	U	0	2016
+s	Um Capitão	https://image.tmdb.org/t/p/w185/qxLUfj2LAyIn3hd4xI0EUZ8sGzA.jpg	U	0	2021
+s	um Cara Comum	https://image.tmdb.org/t/p/w185/vzMmJTszGQnfHyzn7kMlCZWxyfr.jpg	U	1	2023
+s	Um Casamento Feliz	https://image.tmdb.org/t/p/w185/fCSkJyIHKFKvaficXD78yjFMFON.jpg	U	0	2025
+s	Um Cavalheiro em Moscou	https://image.tmdb.org/t/p/w185/lLawQ0Ag3X6tka9ByMc3ZaPctRH.jpg	U	0	2024
+s	Um Choque de Amor	https://image.tmdb.org/t/p/w185/ncqFauZ8eT5jq6E7jNxsopMwd8m.jpg	U	0	2026
+s	Um Chute no Meu Diabo!	https://image.tmdb.org/t/p/w185/6Mi1lpUnTVGczNFlIFDOfRCiXrV.jpg	U	0	2018
+s	Um Contador no Mundo do Crime	https://image.tmdb.org/t/p/w185/jkWMRTlTDkRPRkr89b2uasG4qTU.jpg	U	0	2024
+s	Um Conto de Duas Cidades	https://image.tmdb.org/t/p/w185/oL2b0zBWPJGXS0x56EJMZq76AKl.jpg	U	0	2026
+s	Um conto de fadas	https://image.tmdb.org/t/p/w185/nI53lWUKD94vPojxPSyHWubONrY.jpg	U	0	2022
+s	Um Conto de Fadas Perfeito	https://image.tmdb.org/t/p/w185/AuqvwOLmvkPfe9lAQmUJVXf34SM.jpg	U	0	2023
+s	Um Conto de Uma Noite - Bir Gece Masali	https://image.tmdb.org/t/p/w185/xPieajOLJQKllSDEUr6ZPrYAq7M.jpg	U	0	2024
+s	Um Conto Sombrio dos Grimm	https://image.tmdb.org/t/p/w185/pcdUtPytnHGSMVSvwYu6WdD5G3v.jpg	U	0	2021
+s	Um Corpo que Gera	https://image.tmdb.org/t/p/w185/gyyb1RwHlgu8IffDN87MR1rKBfY.jpg	U	0	2023
+s	Um Crush de Primeira	https://image.tmdb.org/t/p/w185/hw6zcLLKNDluxxaMLSOoARUMsWz.jpg	U	0	2015
+s	Um Cãozinho Genial	https://image.tmdb.org/t/p/w185/7jZbyYA6KNTGOq2uQYHnllmP0JB.jpg	U	0	2023
+s	Um Date com o Diabo	https://image.tmdb.org/t/p/w185/uEFAS9hLWGomJRwbLcZ7q7JuzxV.jpg	U	0	2026
+s	Um de Nós - İçimizden Biri		U	0	
+s	Um de Nós Está Mentindo	https://image.tmdb.org/t/p/w185/230YUc1F1WNG0223iplyjR79Pm8.jpg	U	0	2021
+s	Um Dia	https://image.tmdb.org/t/p/w185/smBWt8rHCCavV88C5gQVjh0NUFa.jpg	U	0	2024
+s	Um Dia de Cada Vez	https://image.tmdb.org/t/p/w185/yiQcmPm6pTYyAAp3Q9Ge2xMkf8b.jpg	U	0	2017
+s	Um Dia de Chef	https://image.tmdb.org/t/p/w185/o5bkpVYJh1K3VFoNuOl2IbLB8i0.jpg	U	0	2017
+s	Um Dia em Família com a Disney	https://image.tmdb.org/t/p/w185/kkhsRY6yeJtykfAGlOpWn3hoy0e.jpg	U	0	2019
+s	Um Dia Qualquer	https://image.tmdb.org/t/p/w185/4hhqLdxBlKERoBPYlekrUCFvOmE.jpg	U	0	2020
+s	Um Distrito do Além	https://image.tmdb.org/t/p/w185/n9uzL7II9ID9w9MpQlm3oTLMjes.jpg	U	0	2024
+s	Um dos Garotos	https://image.tmdb.org/t/p/w185/xvbGuNTmeNo06CFx6lsmUFfjnzs.jpg	U	0	2023
+s	Um Drink no Inferno	https://image.tmdb.org/t/p/w185/xKhPpTYyXxteMlTCoHfiB6mjlB7.jpg	U	0	2014
+s	Um Espião Entre Amigos	https://image.tmdb.org/t/p/w185/6fDYcURe7ev1Qj4nUIQYvtiAw76.jpg	U	0	2022
+s	Um Espião Infiltrado	https://image.tmdb.org/t/p/w185/exFenxQqLFgH0sGrlFN44qvOKq7.jpg	U	0	2024
+s	Um Grude de Amor	https://image.tmdb.org/t/p/w185/qITVjM7ETkIH0l8WoIApSrzDjgu.jpg	U	0	2026
+s	Um Gênio Chamado Jô	https://image.tmdb.org/t/p/w185/26dQy7H0YSn26JRSwUwALFe4Rs8.jpg	U	0	2025
+s	Um Homem da Flórida	https://image.tmdb.org/t/p/w185/6cf1bTalmc4d2c7nEZmdQFfMPvn.jpg	U	0	2023
+s	Um Homem por Inteiro	https://image.tmdb.org/t/p/w185/mrcPspBpQB4xo6w351ZDoZv8y8Y.jpg	U	0	2024
+s	Um Homem Sem Filtros	https://image.tmdb.org/t/p/w185/3m179bXlVEtvKsIn0VEZk5y9n0o.jpg	U	0	2024
+s	Um Inferno Para Voce	https://image.tmdb.org/t/p/w185/mgAHOrad6fZwodKSmKE3vYroTRa.jpg	U	0	2025
+s	Um Lar na Natureza	https://image.tmdb.org/t/p/w185/ulhDiOx1NQOgp9voatqflKKKgmY.jpg	U	0	2023
+s	Um Litro de Lagrimas - Bir Litre Gözyaşı		U	0	
+s	Um Lobo como Eu	https://image.tmdb.org/t/p/w185/koyCbtP83XzQQm9Ztf3X99Uwvkm.jpg	U	0	2022
+s	Um Lugar ao Sol	https://image.tmdb.org/t/p/w185/iiE0VMpvfggfBy0xXPPLAY9SDPu.jpg	U	0	2021
+s	Um Maluco na TV	https://image.tmdb.org/t/p/w185/3gJsH8eLDMIMVscLSdHebEmOZAZ.jpg	U	0	2006
+s	Um Maluco no Pedaço	https://image.tmdb.org/t/p/w185/onTkkSKPO0O8VOyB9iscBiia2c9.jpg	U	0	1990
+s	Um Menino Muito Maluquinho	https://image.tmdb.org/t/p/w185/5D3wngevXXHTcRpyAdVnuGEWxcK.jpg	U	0	2006
+s	Um Milagre	https://image.tmdb.org/t/p/w185/7ABaZxWcO0tG9nxuwBJroNP4IFO.jpg	U	0	2019
+s	Um Milhao de Vezes Amor	https://image.tmdb.org/t/p/w185/mUYwQkDj7wdxXvAGss4ujTOQSWG.jpg	U	0	2023
+s	Um Milhão de Coisas	https://image.tmdb.org/t/p/w185/tAXZvYajTRWEYcvc40w0SIwmyqi.jpg	U	0	2018
+s	Um Monstro Como Nunca se Viu	https://image.tmdb.org/t/p/w185/8XFM09qoEy0Szm8HsN9uiXyr7WR.jpg	U	0	2019
+s	Um Mundo Diferente	https://image.tmdb.org/t/p/w185/vLdEJeqBT5snIrCcxn24uhAOzho.jpg	U	0	2026
+s	Um Natal Filipino	https://image.tmdb.org/t/p/w185/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg	U	0	2026
+s	Um novo começo		U	0	2025
+s	Um Novo Corpo, Uma Nova Vida	https://image.tmdb.org/t/p/w185/7jZioIW9WgJ5r2rsyS398UYUCtk.jpg	U	0	2022
+s	Um Ombro Para Chorar	https://image.tmdb.org/t/p/w185/3okGDW2TwVdWzv2EVIon5JN5Ta4.jpg	U	0	2023
+s	Um Passo de Cada Vez	https://image.tmdb.org/t/p/w185/vc2hNW5TlRfbSkCGsGLX3sI6Op.jpg	U	0	2022
+s	Um Pedaco da Sua Mente	https://image.tmdb.org/t/p/w185/edKXF09Hb3sTdZb0cjJmSVlmOBZ.jpg	U	0	2020
+s	Um Pesadelo Americano	https://image.tmdb.org/t/p/w185/mjQjE6Zyz219uNQxKEMAJa85uBF.jpg	U	0	2024
+s	Um Pesadelo de Casamento	https://image.tmdb.org/t/p/w185/8Ztnf95X7X1jyK6dA3W5uiuDJKM.jpg	U	0	2022
+s	Um Planeta Perfeito	https://image.tmdb.org/t/p/w185/2kptTpwMIwikKsIV1HAIIReiEq5.jpg	U	0	2021
+s	Um Pouco de Luz do Sol		U	0	
+s	Um Pouco Grande Demais	https://image.tmdb.org/t/p/w185/zxNXwnC70N9R6Z45fyZrNrukl4T.jpg	U	0	2018
+s	Um Rapaz Adequado	https://image.tmdb.org/t/p/w185/41uoxs7ZbKCf9K2s2wRWb8meWny.jpg	U	0	2020
+s	Um Refúgio Para o Amor	https://image.tmdb.org/t/p/w185/8shkkdDN81zPryC04ClheBMfr3w.jpg	U	0	2012
+s	Um Romance Sem Igual	https://image.tmdb.org/t/p/w185/6AsTEQ8w1En6mImS87YTLoQS7uD.jpg	U	0	2026
+s	Um Sonho até Você	https://image.tmdb.org/t/p/w185/wtdOlHpGDoMtAopJ6xmaKYwhxEp.jpg	U	0	2026
+s	Um Tanto Familiar	https://image.tmdb.org/t/p/w185/cJ198pjkfCzUdbNleYsJSBXDdbd.jpg	U	0	2025
+s	Um Toque de Vida		U	0	2007
+s	Um Trabalho do Inferno	https://image.tmdb.org/t/p/w185/lhQY8ilmv0XrB58pSgJr66XBVz9.jpg	U	0	2026
+s	Um Trem para o Apocalipse	https://image.tmdb.org/t/p/w185/4nz7eHVJfZZpk8ZsEC4pnjqZcFy.jpg	U	0	2023
+s	Um Trem para o Qatar	https://image.tmdb.org/t/p/w185/mXdCmc3e9cSdNv7JlXXDsHs2syQ.jpg	U	0	2022
+s	Um Trilhão de Dólares	https://image.tmdb.org/t/p/w185/8ueC2o6tD66MIbzWHmPJ5tmbYzN.jpg	U	0	2023
+s	Um Vento Louco - Bir Deli Ruzgar		U	0	
+s	Um Yakuza Genial: Tatsu Imortal	https://image.tmdb.org/t/p/w185/ibXkjpfpseWoqr7c3LFICqKrWLu.jpg	U	0	2021
+s	Uma Advogada Extraordinária	https://image.tmdb.org/t/p/w185/3KOjBpFIbdRa39ZETAnD1qA9acD.jpg	U	0	2022
+s	Uma Armadilha Chamada Desejo	https://image.tmdb.org/t/p/w185/obkdoB9TGBQpNlJKMXOZHwe9Irn.jpg	U	0	2026
+s	Uma Casa na Pradaria	https://image.tmdb.org/t/p/w185/5U8WPMqnTx0xGQWwTVLTJGz8wqC.jpg	U	0	2026
+s	Uma Conspiração Sueca	https://image.tmdb.org/t/p/w185/5t2sugRKJncxQLd9G5o601MGvR8.jpg	U	0	2020
+s	Uma Dose Diária de Sol	https://image.tmdb.org/t/p/w185/7pbI4zAYefe8bSTJSTU6Y7ZZLnx.jpg	U	0	2023
+s	Uma Equipe Muito Especial	https://image.tmdb.org/t/p/w185/8wW6QD6iShZ0NJ8ngw9Y3v1p1kk.jpg	U	0	2022
+s	Uma Escolha do Coração	https://image.tmdb.org/t/p/w185/exMrQtoi43z10jS7HYckFHx23iS.jpg	U	0	2011
+s	Uma Esposa em Miniatura	https://image.tmdb.org/t/p/w185/jF3iJsfIwc4PWm9xesDMDERGIJ0.jpg	U	0	2026
+s	Uma Estrela Mais Radiante Que o Sol	https://image.tmdb.org/t/p/w185/hbzaM9SUYll3z408Q47OYj0ZHg8.jpg	U	1	2025
+s	Uma Família da Pesada	https://image.tmdb.org/t/p/w185/j28XGzAhvJNGWEHbYrzvREw7kKd.jpg	U	1	1999
+s	Uma Família Exemplar	https://image.tmdb.org/t/p/w185/gBS6hg7nbsFxB7GpEAwYjkOuZqG.jpg	U	1	2022
+s	Uma Família Inusitada	https://image.tmdb.org/t/p/w185/bFA68Vj0P0cqsWEWlyzMdSFYyIs.jpg	U	1	2024
+s	Uma Família Perfeita	https://image.tmdb.org/t/p/w185/A8re5I0nzEfsDX82ka5Rljgd5do.jpg	U	1	2025
+s	Uma Família Quase Perfeita	https://image.tmdb.org/t/p/w185/bcyiNYMCVsEjlN876v5OusXrD77.jpg	U	1	2023
+s	Uma Fazenda de Flores	https://image.tmdb.org/t/p/w185/qduIKCuMWaPqoPq3NpmgIXdiJQB.jpg	U	1	2021
+s	Uma Fortuna Qualquer	https://image.tmdb.org/t/p/w185/eEAJyAO5sBfVeL84G8NUqXocK8H.jpg	U	1	2026
+s	Uma Historia de Amor - Bir Ask Hikayesi	https://image.tmdb.org/t/p/w185/5sFowWTm764RVEo5DtyXkHQCkYn.jpg	U	1	2013
+s	Uma Imensidão de Erros: O Caso de Jeffrey MacDonald	https://image.tmdb.org/t/p/w185/435hshm3TS0VZhV8NkiYrXkIpqC.jpg	U	1	2020
+s	Uma Loja Para Assassinos	https://image.tmdb.org/t/p/w185/hx84Fg4I35nkxtH69e9aOmUVtdR.jpg	U	1	2024
+s	Uma Maldição de Família	https://image.tmdb.org/t/p/w185/pe8lxXyRqNjG9zOiEf8jLcF3PD7.jpg	U	1	2023
+s	Uma Mente Excepcional	https://image.tmdb.org/t/p/w185/ziLlEnGLackecy13Al5Gn8LHJUI.jpg	U	1	2024
+s	Uma Morte em Vermelho	https://image.tmdb.org/t/p/w185/xKfMOhklUhBhciznvi3BZMaHYR6.jpg	U	1	2020
+s	Uma Mulher de Substância		U	1	
+s	Uma Mãe Perfeita	https://image.tmdb.org/t/p/w185/8EkCyPG6dSGikerZ1gLgYnJit0M.jpg	U	1	2021
+s	Uma Noite de Crime	https://image.tmdb.org/t/p/w185/6cvhDZ5kk2fjDApl9aNaf0AiZlV.jpg	U	1	2018
+s	Uma Noite de Primavera	https://image.tmdb.org/t/p/w185/mMY8nbaN0RrKIpuPeSKZF5JIFir.jpg	U	1	2019
+s	Uma Noite em Idaho Os Assassinatos na Faculdade	https://image.tmdb.org/t/p/w185/74KGPlhyBM7AUfYQJ9VWB2sifpu.jpg	U	1	2025
+s	Uma Nova Mulher	https://image.tmdb.org/t/p/w185/1lJJqlaCkQJIiGKb3HyjMVEBs3D.jpg	U	1	2022
+s	Uma Nova Mulher - Zeytin Agaci	https://image.tmdb.org/t/p/w185/1lJJqlaCkQJIiGKb3HyjMVEBs3D.jpg	U	1	2022
+s	Uma Nova Vida	https://image.tmdb.org/t/p/w185/5QIrMMX50Zanfbd9a5LgTWBtmcd.jpg	U	1	2020
+s	Uma Nova Vida - Yeni Hayat	https://image.tmdb.org/t/p/w185/5QIrMMX50Zanfbd9a5LgTWBtmcd.jpg	U	1	2020
+s	Uma Odisséia Coreana	https://image.tmdb.org/t/p/w185/yAzZhU4vVgdhVclaYGINaombflB.jpg	U	1	2017
+s	Uma Pitada de Magia	https://image.tmdb.org/t/p/w185/z1Y1R1ooMiJ2mmZCtOgOQYU6tqr.jpg	U	1	2016
+s	Uma Pitada de Magia: Cidade Misteriosa	https://image.tmdb.org/t/p/w185/oR88pTU4sShVcYpX8RfVrm12JUp.jpg	U	1	2020
+s	Uma Questão de Química	https://image.tmdb.org/t/p/w185/9lN9uhgH2YTIubfQTd2f0rtqnmp.jpg	U	1	2023
+s	Uma Rosa com Amor	https://image.tmdb.org/t/p/w185/sRvImtH82fYy7eFwf7tF8A85uQ0.jpg	U	1	1972
+s	Uma Salva de Palmas		U	1	2024
+s	Uma Salva de Palmas - Kuvvetli Bir Alkis	https://image.tmdb.org/t/p/w185/uiuwpRufR2WRCppdsUBTC14uJ7z.jpg	U	1	2024
+s	Uma semana para Amélia	https://image.tmdb.org/t/p/w185/epngyfD7KRkUb8RTDBSrWiFPuJ6.jpg	U	1	2021
+s	Uma Seul Desconhecida	https://image.tmdb.org/t/p/w185/eK9hQBvEnje0uIY6BNSQYunfJ8p.jpg	U	1	2025
+s	Uma Só Voz Cantando	https://image.tmdb.org/t/p/w185/y9SpmJMp8MUUOOkUNUCKyeaVELs.jpg	U	1	2022
+s	Uma Turma Genial	https://image.tmdb.org/t/p/w185/hHa7u2ySBgRtUGpxAkd1Maf6ws6.jpg	U	1	1986
+s	Uma Verdadeira Vida de Inseto	https://image.tmdb.org/t/p/w185/dXV6rfd17rHWiHt2N1SsEmKUYr0.jpg	U	1	2024
+s	Uma Vida Nova	https://image.tmdb.org/t/p/w185/4J84tDaDDFN6V4qkfu4h5A6V3IE.jpg	U	1	2020
+s	Uma Vizinha de Outro Mundo	https://image.tmdb.org/t/p/w185/wjiohBLmRmLVZOM0RYPtmNUdMVs.jpg	U	1	2023
+s	Umamusume: Cinderella Gray	https://image.tmdb.org/t/p/w185/dMTyte6v3DkM8gPxZfdNGoyla3r.jpg	U	1	2025
+s	Umamusume: Pretty Derby	https://image.tmdb.org/t/p/w185/vMbcwRU8xeI63udEz6yk90X4rjb.jpg	U	1	2018
+s	Umineko: When They Cry		U	1	
+s	Umthetho	https://image.tmdb.org/t/p/w185/xCiH7GBwpkdJMxPESMYo5ika7gW.jpg	U	1	2026
+s	Un buen divorcio	https://image.tmdb.org/t/p/w185/yj8lZdBaTA6QpbUPjMkvPmnRnxX.jpg	U	1	2024
+s	Un Extraño Enemigo	https://image.tmdb.org/t/p/w185/rKZ5y9nxYEMc2BDn9CfB3G7c2Q0.jpg	U	1	2018
+s	Un-Go	https://image.tmdb.org/t/p/w185/uzsz4NmGe0Q77bLjk7FKa9eV5Gm.jpg	U	1	2011
+s	Unbreakable Kimmy Schmidt	https://image.tmdb.org/t/p/w185/eMFHl0HyLg7k04OVeE4xPvT6XhY.jpg	U	1	2015
+s	Unbroken: Nada A Perder	https://image.tmdb.org/t/p/w185/ejpSI9x8AnmNJwHcUiBd0XQJC8F.jpg	U	1	2021
+s	Uncle's Obsession with Cute Things	https://image.tmdb.org/t/p/w185/l5RosRt3Fe85WJZl65WFWzo4Q9X.jpg	U	1	2026
+s	Uncoupled	https://image.tmdb.org/t/p/w185/ckwIGJghs2AuUcjyhByRlXNMBYZ.jpg	U	1	2022
+s	Undead Girl Murder Farce	https://image.tmdb.org/t/p/w185/eJpGrfcZydnXinxUXrXI9jlfiEo.jpg	U	1	2023
+s	Undead Murder Farce	https://image.tmdb.org/t/p/w185/eJpGrfcZydnXinxUXrXI9jlfiEo.jpg	U	1	2023
+s	Undead Unluck	https://image.tmdb.org/t/p/w185/62LKH8aho4EeZmcpYks9DvxyHxB.jpg	U	1	2023
+s	Undefeated Bahamut Chronicle	https://image.tmdb.org/t/p/w185/rlQeZmuZILejvHxFzfV8jI1vRJ0.jpg	U	1	2016
+s	UNDER NINJA	https://image.tmdb.org/t/p/w185/sGfndf3p37aSZ7RbV3t6n21xEjM.jpg	U	0	2023
+s	Under Salt Marsh	https://image.tmdb.org/t/p/w185/dZQUJiG2scf8APdnMnMilB8A9GS.jpg	U	1	2026
+s	Under The Dome	https://image.tmdb.org/t/p/w185/iz6JZkXMNs12ZeveNLvuXx4nOhH.jpg	U	1	2013
+s	Under The Gate		U	1	
+s	Underdogs: Coadjuvantes Selvagens	https://image.tmdb.org/t/p/w185/lGmrBnTwJmqkOxSYCMmipv8AN1c.jpg	U	1	2025
+s	Underground - Uma História de Resistência	https://image.tmdb.org/t/p/w185/hBgYiAHqZBY0ypGKMd8NzYbEwnq.jpg	U	1	2016
+s	Undone	https://image.tmdb.org/t/p/w185/s1TZYhSTk6Bv7qqGc0233P3KQrA.jpg	U	1	2019
+s	Unfamiliar	https://image.tmdb.org/t/p/w185/fX0Kvvo6hj9feqS3JyFpVmscz2Y.jpg	U	1	2026
+s	Unforgettable	https://image.tmdb.org/t/p/w185/fLGfuflICEZj3qD8m9TNI5g7xJZ.jpg	U	1	2011
+s	Unicorn: Warriors Eternal	https://image.tmdb.org/t/p/w185/w0uHVrvCQYAWA4gj4j1GOCFM54a.jpg	U	1	2023
+s	Unicórnio Implacável	https://image.tmdb.org/t/p/w185/rNd7LcQjsTLACZy33TAucmsyzes.jpg	U	1	2025
+s	Unidade Básica	https://image.tmdb.org/t/p/w185/j3EYiesDx9cMXhpACKjLsUjtBIZ.jpg	U	1	2016
+s	Unidade de Elite GIGN	https://image.tmdb.org/t/p/w185/gOMeaNpXAu4hE7iowA9LD5eSHX0.jpg	U	1	2026
+s	Unidos pelo Destino - Purgatorio - Limbo - Arafta - Bound by Fate		U	1	
+s	Unidos: Manchester City Tricampeão	https://image.tmdb.org/t/p/w185/7GPA4Da72XkyEwX3fWHZEazS2uV.jpg	U	1	2024
+s	Unigata	https://image.tmdb.org/t/p/w185/tPpWpCmd7gx3ksYWQR7qRW86lvO.jpg	U	1	2017
+s	UniteUp!	https://image.tmdb.org/t/p/w185/7jWi4SppOmtQMfxmviNlEUAY3Tz.jpg	U	1	2023
+s	Unitopia	https://image.tmdb.org/t/p/w185/9J1of3PcaaYrCkl8vimOJoEB8sM.jpg	U	1	2024
+s	Universal Basic Guys	https://image.tmdb.org/t/p/w185/i2TomZ3p2UoHnTRslxDebRu0blL.jpg	U	1	2024
+s	Universo Ashley Garcia	https://image.tmdb.org/t/p/w185/3jc1qyJooZbvXHFhjV4AiXx0qTR.jpg	U	1	2020
+s	Universos Paralelos	https://image.tmdb.org/t/p/w185/kWllPMxt5pbtW4Rx0XbgbhcYGmP.jpg	U	1	2022
+s	União de Sangue	https://image.tmdb.org/t/p/w185/5aNWF2WremPHFNH2K9awUFg8pW6.jpg	U	1	2022
+s	Unknown	https://image.tmdb.org/t/p/w185/oWnQbuEFNmMP8fDZa85HlemoZXY.jpg	U	1	2015
+s	Unlucky Bae	https://image.tmdb.org/t/p/w185/ArKT2uQDU2eIZfnVUbbXmvajCuz.jpg	U	1	2026
+s	Unmasked	https://image.tmdb.org/t/p/w185/fF2QHe3cSZpU5sRSik4TZsrRxNW.jpg	U	1	2007
+s	Unnamed Memory	https://image.tmdb.org/t/p/w185/2h67cW61TtPdl6R41TkbTJv4Xiz.jpg	U	1	2024
+s	UnREAL	https://image.tmdb.org/t/p/w185/oXl6e8Mb24wBzQ1Ow5G7mK4EplI.jpg	U	1	2015
+s	UnREAL: Nos Bastidores de um Reality		U	1	
+s	Unsolved	https://image.tmdb.org/t/p/w185/qWV5jwbQcPsQpLJnzB71gVIp9na.jpg	U	1	2004
+s	Untold: A Namorada que não Existiu		U	1	2022
+s	Untold: Entre o Campo e o Crime	https://image.tmdb.org/t/p/w185/44gAtsq2gVOMJOVFcPXRcsyzKRq.jpg	U	1	2023
+s	Upload	https://image.tmdb.org/t/p/w185/6TPGDrU9MyWbn2TpggJphVAVXiq.jpg	U	1	2020
+s	Upload: Realidade Virtual		U	1	2020
+s	Upright	https://image.tmdb.org/t/p/w185/x8wY8wtQsjuajH1kyx5EISwF5JI.jpg	U	1	2019
+s	UQ Holder!		U	0	
+s	Uramichi Oniisan		U	1	
+s	Urara Meirochou	https://image.tmdb.org/t/p/w185/9DHVHbnPF7hrjKdCVK6QJ58UVrB.jpg	U	1	2017
+s	Urasekai Picnic		U	1	
+s	Urgente	https://image.tmdb.org/t/p/w185/9Hpeu6FfEsWuy2rED3JuAMdNKhk.jpg	U	1	1972
+s	Ursinhos Carinhosos e Seus Primos	https://image.tmdb.org/t/p/w185/42rLDq7mHH7DyWWWklSTQy7y2ze.jpg	U	1	2015
+s	Ursinhos Carinhosos: Libere a Magia	https://image.tmdb.org/t/p/w185/kRW940X9egNY5RLzSYTfd3OOPSt.jpg	U	1	2019
+s	Ursinhos em Curso	https://image.tmdb.org/t/p/w185/d9saSm4VAyfsxn34d8gqh1asQuo.jpg	U	1	2022
+s	Ursos Sem Curso	https://image.tmdb.org/t/p/w185/zdKZvdezMm2UOysyea63cQqKEHl.jpg	U	1	2015
+s	Us	https://image.tmdb.org/t/p/w185/vfcB7DC4EOlfZVwjWTkDltOFq9B.jpg	U	1	
+s	Usagi Drop	https://image.tmdb.org/t/p/w185/acg0lag2hvGUcvUFdgDwVn4k8BB.jpg	U	1	2011
+s	Usakame	https://image.tmdb.org/t/p/w185/4gfEzW3X4MJrU54HhHy087F3VQ1.jpg	U	1	2016
+s	Use Sua Voz	https://image.tmdb.org/t/p/w185/nHW3lU7ROdcdwJeu2LoSsOFQoWj.jpg	U	1	2023
+s	Ushinawareta Mirai Wo Motomete	https://image.tmdb.org/t/p/w185/55zUMkvDKR54AhmvlxtdMQYYSHw.jpg	U	1	2014
+s	Ushio e Tora	https://image.tmdb.org/t/p/w185/sVtdLtTfTswO5NkUxqlu1MGfcER.jpg	U	1	2015
+s	Uta No Prince-Sama	https://image.tmdb.org/t/p/w185/5hU5KQXXQyH97uZvnYfNrgBS8zX.jpg	U	1	2011
+s	Utawarerumono	https://image.tmdb.org/t/p/w185/a1PI8JYTiGqzkw1WBsno9Mp4sI1.jpg	U	1	2006
+s	Utopia	https://image.tmdb.org/t/p/w185/oMY53BtS9vOTAhKgWr2gNYyLBOw.jpg	U	1	2020
+s	Uzak Sehir		U	1	
+s	Uzaki-chan wa Asobitai!	https://image.tmdb.org/t/p/w185/uUU2BTMXaX5g09lDP6pAbsN8EG5.jpg	U	1	2020
+s	Uzaki-chan Wants to Hang Out!	https://image.tmdb.org/t/p/w185/uUU2BTMXaX5g09lDP6pAbsN8EG5.jpg	U	1	2020
+s	Uzumaki	https://image.tmdb.org/t/p/w185/wtQIgqEQEIQnNqLVGTShUf7qLap.jpg	U	1	2024
+s	Última Coisa que Diria a Você	https://image.tmdb.org/t/p/w185/7ojLI3cKOvf9S0zryOjUdZVCxFF.jpg	U	1	2021
+s	Últimas Férias	https://image.tmdb.org/t/p/w185/d2zyEKRAQFIt5SreoQMNnKt4H5J.jpg	U	1	2023
+s	Último Ato	https://image.tmdb.org/t/p/w185/aTWqVvPd0kWZcHELD3TowIr8Aqh.jpg	U	1	2024
+s	Übel Blatt	https://image.tmdb.org/t/p/w185/iCpMpsN80gY78pnUSJU0yxC2yWG.jpg	U	1	2025

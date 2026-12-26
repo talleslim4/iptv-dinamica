@@ -1,0 +1,93 @@
+s	Q: No Olho da Tempestade	https://image.tmdb.org/t/p/w185/8Al8jHqAd7Cjh6EYBAbEe5FV5up.jpg	Q	0	2021
+s	Quadra de Ouro	https://image.tmdb.org/t/p/w185/yWd42Nq8NGp4DysbSYm6n57PLFt.jpg	Q	0	2025
+s	Quality Assurance in Another World	https://image.tmdb.org/t/p/w185/6icESywBEnsCzybD8I4va9AvW2c.jpg	Q	0	2024
+s	Quando as Cigarras Choram	https://image.tmdb.org/t/p/w185/oEHxQwmXvcfOYycgUanPB11uiB3.jpg	Q	0	
+s	Quando As Luzes Se Apagam	https://image.tmdb.org/t/p/w185/dpt80v6CAQxTGl6YwgQT0NvzkaY.jpg	Q	0	2023
+s	Quando Chama o Coração	https://image.tmdb.org/t/p/w185/uX8MenFl573lHXdT9Th4fddRFyv.jpg	Q	0	2014
+s	Quando Eu Encontrar a Lua	https://image.tmdb.org/t/p/w185/3RrrTbz5zYmv8nZEj4PDXX47axi.jpg	Q	0	2026
+s	Quando Me Apaixono	https://image.tmdb.org/t/p/w185/fhYIvnjMDLhsJdXm67tXTLIfFGv.jpg	Q	0	2010
+s	Quando Ninguem Ve	https://image.tmdb.org/t/p/w185/lCCtzB3MvzyiOw3bWNC5PslI3le.jpg	Q	0	2024
+s	Quando Ninguém Nos Vê	https://image.tmdb.org/t/p/w185/isYBriTFinDJb8t6xKiOuUBtW1l.jpg	Q	0	2025
+s	Quando o Telefone Toca	https://image.tmdb.org/t/p/w185/jF0jc4GiLoA2UxTurcCh1ED3akU.jpg	Q	0	2024
+s	Quando os Tubarões Atacam 360°	https://image.tmdb.org/t/p/w185/gE4VEqRpr7s13MMCBvCrs79MSGN.jpg	Q	0	2023
+s	Quando Se Tem Mais Uma Chance	https://image.tmdb.org/t/p/w185/pCzSCP6BqWIlnqnksdQaNMSqLGI.jpg	Q	0	2025
+s	Quando Toca o Sino	https://image.tmdb.org/t/p/w185/uokkBeC1VP8GWWV9M82O6rRh0W.jpg	Q	0	2007
+s	Quando Voo em Sua Direção	https://image.tmdb.org/t/p/w185/dBHqekraEMWwXkYRMCf7WunPVaM.jpg	Q	0	2023
+s	Quantico	https://image.tmdb.org/t/p/w185/3ofY2mALEiE0QDyRlVOV3sDNMYC.jpg	Q	0	2015
+s	Quanto Mais Vida, Melhor!	https://image.tmdb.org/t/p/w185/bMEkDQCNdzRxDvFuBROMaSDfBCg.jpg	Q	0	2021
+s	Quanto Vale Esse Doce	https://image.tmdb.org/t/p/w185/bg891alXM9SgWczeSBTacHB08a6.jpg	Q	0	2023
+s	Quantum Leap: Contratempos	https://image.tmdb.org/t/p/w185/4uEy8VdTqtfnLGvgCkooow7btLf.jpg	Q	0	2022
+s	Quarentões em Crise	https://image.tmdb.org/t/p/w185/kGP7zvfzWLZ9vTj7Cmz0AOBm61U.jpg	Q	0	2025
+s	Quarterback	https://image.tmdb.org/t/p/w185/bKdElEIyuwrbdochxCXwlaUBFaR.jpg	Q	0	2023
+s	Quarteto Fantástico	https://image.tmdb.org/t/p/w185/2zGWZevdwf5xLpp80Gf6fZifxOG.jpg	Q	0	1994
+s	Quarto 2806: A Acusação	https://image.tmdb.org/t/p/w185/37RH9DRUXQfCdF9qnlbKoIyVLhk.jpg	Q	0	2020
+s	Quase Feliz	https://image.tmdb.org/t/p/w185/lpUHI2qiebYAxtVSqhaeiKJbk0R.jpg	Q	0	2020
+s	Quase Nunca	https://image.tmdb.org/t/p/w185/fNOpek6sC7ZOP1zptXRoBhadTWB.jpg	Q	0	2019
+s	Quatro Casamentos e um Funeral	https://image.tmdb.org/t/p/w185/5Cdlqd1fLioJ71iAqRRXOGuaD7x.jpg	Q	0	2019
+s	Quatro Mãos, Duas Sonatas	https://image.tmdb.org/t/p/w185/fxjh3IQjn5Duc5diImX1ayQ88AB.jpg	Q	0	2026
+s	Quatro por Quatro	https://image.tmdb.org/t/p/w185/eF6rrVrGAfHSLgzAbiPqv7IzGPe.jpg	Q	0	1994
+s	Que a Justiça Seja Feita	https://image.tmdb.org/t/p/w185/u8QCgeLMOnM9LLmwTZxMUIQLM8U.jpg	Q	0	2022
+s	Que Bicho te Mordeu?	https://image.tmdb.org/t/p/w185/tCE5GsUumfWZD3MtxfHyCyyjoGo.jpg	Q	0	2022
+s	Que Chegue a Você: Kimi ni Todoke	https://image.tmdb.org/t/p/w185/swGezgkBg5kQDoc2i3i5PhLqQyM.jpg	Q	0	2009
+s	Que Cilada!	https://image.tmdb.org/t/p/w185/dwL7AnlTgIHlVdFsIAyfNAG3KeH.jpg	Q	0	2022
+s	Que Falta Você Me Faz	https://image.tmdb.org/t/p/w185/dPAKujqmx2QMWpvro1EGezSJ8SC.jpg	Q	0	2025
+s	Que História é Essa, Porchat?	https://image.tmdb.org/t/p/w185/evcE3ngPrbW4BDEIgMoK52SAEKN.jpg	Q	0	2019
+s	Que Legal, Scooby-Doo!	https://image.tmdb.org/t/p/w185/f3BcfmJdmPWJ6PrdKIe9GosjAQ1.jpg	Q	0	2015
+s	Que Mundo e Esse	https://image.tmdb.org/t/p/w185/ufOmPWHvHSNaKCTviUXUm0rmQVr.jpg	Q	0	2015
+s	Que Mundo Maravilhoso	https://image.tmdb.org/t/p/w185/1WAyMuuDxFRypdGOWZJQvxVKGNK.jpg	Q	0	2025
+s	Que Rei Sou Eu?	https://image.tmdb.org/t/p/w185/uk3wzUAEr21qh8KiQpSeTd9x4tV.jpg	Q	0	1989
+s	Que Seja Doce	https://image.tmdb.org/t/p/w185/8xgjkLUbYTXjeK3H7B1s5jQizGW.jpg	Q	0	2015
+s	Quebra de Juramento	https://image.tmdb.org/t/p/w185/pYM0Nrc3l0LLksjSCrqah9Ysjor.jpg	Q	0	2026
+s	Quebra-cabeça Criminal	https://image.tmdb.org/t/p/w185/u2jeldnkzYrltpuCb2u5br9INeZ.jpg	Q	0	2016
+s	Quebra-Cabeça Mortal	https://image.tmdb.org/t/p/w185/qRlAfJ2wyxEp6MQkX47fhet5Ls9.jpg	Q	0	2026
+s	Queen Loretta	https://image.tmdb.org/t/p/w185/z3vW0qTMK48BJNzDBi7aQhJxqg3.jpg	Q	0	2022
+s	Queen of the Universe	https://image.tmdb.org/t/p/w185/qaXjnxkmYAKjkZSNJJIpfCQxnhp.jpg	Q	0	2021
+s	Queen Sono	https://image.tmdb.org/t/p/w185/zCq56uFGe16RrrEl9D9lKjzdAnE.jpg	Q	0	2020
+s	Queen Stars Brasil	https://image.tmdb.org/t/p/w185/gRAQSTCJYE92yWSVmr9oHfRPNOT.jpg	Q	0	2022
+s	Queen's Blade	https://image.tmdb.org/t/p/w185/kj3ja1O7pOLbvSUXEhecppt9Hfj.jpg	Q	0	2009
+s	Queenie		Q	0	2024
+s	Queenmaker	https://image.tmdb.org/t/p/w185/e69s2ERWwb05ber0WIek1Nhwdsz.jpg	Q	0	2023
+s	Queens	https://image.tmdb.org/t/p/w185/vfayWy5TIQqjqkpIYzQTD1U2huG.jpg	Q	0	1998
+s	Queer As Folk	https://image.tmdb.org/t/p/w185/mmhL30PonbrrpEOQH5OdyUguyMg.jpg	Q	0	2000
+s	Queer Eye	https://image.tmdb.org/t/p/w185/zyuQwYNTkiPpyqiA9XAZuToZRhN.jpg	Q	0	2018
+s	Queer Eye: Brasil	https://image.tmdb.org/t/p/w185/8kOyOvnXvKLgFAqbajIZplAEAQ0.jpg	Q	0	2022
+s	Quem Ama Cuida	https://image.tmdb.org/t/p/w185/p97unAJ9n9gpNrICCwEKuZdrb1t.jpg	Q	0	2026
+s	Quem Casa Quer Casa		Q	0	
+s	Quem Contratou o Assassino	https://image.tmdb.org/t/p/w185/p4P4zWqvvmY54AbwY2AkKTs2ZCw.jpg	Q	0	2025
+s	Quem Era Ela	https://image.tmdb.org/t/p/w185/iLCUF74vUwpOfHcWpoOuITK3boH.jpg	Q	0	2021
+s	Quem Está a Teu Lado	https://image.tmdb.org/t/p/w185/fSVVNUiM866nxLfxBPZRn2tycua.jpg	Q	0	2021
+s	Quem Financiou Hitler?	https://image.tmdb.org/t/p/w185/cjR1LiBfTrqXEV3HLukMufXUka3.jpg	Q	0	2020
+s	Quem Matou Malcolm X	https://image.tmdb.org/t/p/w185/dhyQqI101mm0uaaA694p1G3Dkh6.jpg	Q	0	2019
+s	Quem Matou Sara?	https://image.tmdb.org/t/p/w185/5BYyTmEqkYXIgdDPyEiAeAbhIsI.jpg	Q	0	2021
+s	Quem Somos Nós Edição de Colecionador		Q	0	
+s	Quem Somos Nós? Edição de Colecionado		Q	0	
+s	Quem Vai Comprar Minha Casa?	https://image.tmdb.org/t/p/w185/dR1km3vzmCdhM1kvZ1VCYCJEdJQ.jpg	Q	0	2022
+s	Quem Viu o Pavão Dançando na Floresta?	https://image.tmdb.org/t/p/w185/bR7ZFdRgsAzeDXGbAFGwiLaJVoV.jpg	Q	0	2025
+s	Quem Vê Casa...	https://image.tmdb.org/t/p/w185/lRlV0B8SwckG5Nc1aJLiHWSQ1qD.jpg	Q	0	2024
+s	Quem é a Loba?	https://image.tmdb.org/t/p/w185/yH7KsOP4qSFJG8CoBKQUsBloKni.jpg	Q	0	2017
+s	Quem é Erin Carter	https://image.tmdb.org/t/p/w185/bIn5p34OoMdLgsThlQZgpev1hSR.jpg	Q	0	2023
+s	Quem é o assassino	https://image.tmdb.org/t/p/w185/5TzG5vmLiAZSmbSD31ttR97UiP8.jpg	Q	0	2024
+s	Quem é Você, Alaska	https://image.tmdb.org/t/p/w185/qssHQ7mcymCKqlWDFN32qPSnowf.jpg	Q	0	2019
+s	Quer Brincar de Gracie Darling?	https://image.tmdb.org/t/p/w185/7UWdkbSUd1d1GB28IyIKDbftzhM.jpg	Q	0	2025
+s	Queremos o Divórcio!	https://image.tmdb.org/t/p/w185/9lIipAcOe8MuQFzO0XwEjp32Jet.jpg	Q	0	2023
+s	Querida Sa chan	https://image.tmdb.org/t/p/w185/cE2OlB7qqxAalgRJWmkmewwsRcW.jpg	Q	0	2024
+s	Querido Edward	https://image.tmdb.org/t/p/w185/a9p979tmBMUwcn6nm0bqxgZoPA6.jpg	Q	0	2023
+s	Querido Hongrang	https://image.tmdb.org/t/p/w185/mSy9bxbbimGmNwTbJGDN11dJjA6.jpg	Q	0	2025
+s	Querido Inimigo	https://image.tmdb.org/t/p/w185/qMr1e62V5TIfDZEpyztz9WqBMZl.jpg	Q	0	2025
+s	Querido Irmão…		Q	0	
+s	Querido X Que Nao Me Ama	https://image.tmdb.org/t/p/w185/nS67gxktRPR9Eqb1ngisTIQdS6w.jpg	Q	0	2022
+s	Queridos Amigos	https://image.tmdb.org/t/p/w185/jl4Gr4m9mI4W0bF0JrZqMq4gVZ5.jpg	Q	0	2016
+s	Queridos X	https://image.tmdb.org/t/p/w185/9eTQfA8lC4027DrG0PBvEBVRKuM.jpg	Q	0	2025
+s	Quero ser uma estrela		Q	0	
+s	Quero Ser Uma Grande Estrela		Q	0	2026
+s	Quero Ter Um Milhao de Amigos	https://image.tmdb.org/t/p/w185/otR4YDdb7IWGQBSREIICMwJ7ocG.jpg	Q	0	2015
+s	Questão de Tempo	https://image.tmdb.org/t/p/w185/bBYrEXGU00VjuLKa0vyrZlNwLmO.jpg	Q	0	2018
+s	Quilos Mortais	https://image.tmdb.org/t/p/w185/tIShZ7XbGNevZHZcMM5HxFWjDQm.jpg	Q	0	2012
+s	Quilos Mortais Brasil	https://image.tmdb.org/t/p/w185/5Q3cS2f7fwZrE8WNfYyK0DbdYaj.jpg	Q	0	2024
+s	Quilos Mortais México	https://image.tmdb.org/t/p/w185/gM5GwpwudfNv7cNKUGMXzxj9nqi.jpg	Q	0	2024
+s	Quilos Mortais: Adolescentes	https://image.tmdb.org/t/p/w185/RsUfPTdgSIhLQ2Y0uoccxAEG8l.jpg	Q	0	2024
+s	Quilos Mortais: Como Eles Estão Agora?	https://image.tmdb.org/t/p/w185/fJy1qowS5IOpy8zVmkj8T5XPyaC.jpg	Q	0	2015
+s	Quilos Mortais: Itália	https://image.tmdb.org/t/p/w185/11oNGnLEy5blDNXJjFmKsmNI8o9.jpg	Q	0	2018
+s	QUINTUPLICOU	https://image.tmdb.org/t/p/w185/qqiII0lXIhqdVuU9YLGPTpJxqwG.jpg	Q	0	2022
+s	Quiz	https://image.tmdb.org/t/p/w185/zfxmgk2qJjtNItGgPEeQxnOoT4o.jpg	Q	0	2000
+s	Quiz: Quem Quer Ser um Milionário?		Q	0	

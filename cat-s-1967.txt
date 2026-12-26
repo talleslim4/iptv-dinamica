@@ -1,0 +1,3 @@
+s	Os Herculóides	https://image.tmdb.org/t/p/w185/3iFfmsPNDD2QTdk3odqwDVtGqM2.jpg	O	6	1967
+s	Os Quatro Fantásticos	https://image.tmdb.org/t/p/w185/7xyp553ENk5Jbw2iADHaeRdTLEB.jpg	O	7	1967
+s	Washington	https://image.tmdb.org/t/p/w185/3EHbi6w6wvYIiCUxg7Hu51g29Ph.jpg	W	0	1967

@@ -1,0 +1,177 @@
+s	(fdp)	https://image.tmdb.org/t/p/w185/gI3ujWH91dbYFxORxFYH4PXZueY.jpg	%23	0	2012
+s	A Bela e a Fera	https://image.tmdb.org/t/p/w185/ingpnfyqLUs72V6YR4bQJ6vc33V.jpg	A	0	2012
+s	A Coroa Vazia	https://image.tmdb.org/t/p/w185/cdPud3E8fWToFnQguwOjjdSpbVT.jpg	A	0	2012
+s	A CQ: Confusões Ao Quadrado	https://image.tmdb.org/t/p/w185/e3R3sTrIMOp6hOGlRUprEfXhP8X.jpg	A	0	2012
+s	A História Não Contada dos EUA	https://image.tmdb.org/t/p/w185/fBln8eob2wYQ98GftMBaU69OGgX.jpg	A	2	2012
+s	A Lenda de Korra	https://image.tmdb.org/t/p/w185/yDRskxx7kXoB9ImdXi05Db5EG3L.jpg	A	2	2012
+s	A Lua Abraça o Sol	https://image.tmdb.org/t/p/w185/7YLCQnA1npvUNRXK86e7gHagog1.jpg	A	2	2012
+s	A Que Não Podia Amar	https://image.tmdb.org/t/p/w185/ntBPqakTnOYJExnusveOtsfwHRR.jpg	A	3	2012
+s	Abismo de Paixão	https://image.tmdb.org/t/p/w185/2XtweSmDJ7NP3mlYL1H0Cdok6eu.jpg	A	5	2012
+s	Aeroporto Miami	https://image.tmdb.org/t/p/w185/6MoEnPPNyARMHE6gWdrbLD20whJ.jpg	A	5	2012
+s	Agenda Proibida	https://image.tmdb.org/t/p/w185/lxGR3XCh89CkQy0BUTsY6Ufy4sI.jpg	A	6	2012
+s	Aikatsu!	https://image.tmdb.org/t/p/w185/tRALkRAPfXlDsJ8XPx9Shz4mvsC.jpg	A	6	2012
+s	AKB0048	https://image.tmdb.org/t/p/w185/lRTmEAerrjdBEqGzRA8y1lp8BoF.jpg	A	5	2012
+s	Alcatraz	https://image.tmdb.org/t/p/w185/yES1yqjp6Jl2CEVKHdfwKrIsnqd.jpg	A	6	2012
+s	Amor Eterno Amor	https://image.tmdb.org/t/p/w185/qQMvPaT1RW8LAyIVkGW4yuuV0Pw.jpg	A	7	2012
+s	Amores Verdadeiros	https://image.tmdb.org/t/p/w185/klZCn9W8lzS1AuNZunIEm7spg5Z.jpg	A	8	2012
+s	América Indomável	https://image.tmdb.org/t/p/w185/aFKm99d2AFWQ4qGRAtE3UzByA2U.jpg	A	8	2012
+s	Ano Natsu de Matteru	https://image.tmdb.org/t/p/w185/4FPljZMzFHbPkEZ8kmcVrPFepas.jpg	A	9	2012
+s	Another	https://image.tmdb.org/t/p/w185/6qGNb8onKau8LUAPdKSoRHpNc3s.jpg	A	9	2012
+s	Arcana Famiglia	https://image.tmdb.org/t/p/w185/iJQv5pcYzZYfguY8YyV5rlvMBoE.jpg	A	9	2012
+s	Area no Kishi	https://image.tmdb.org/t/p/w185/bQoek73t41wO9JBU7AJW4WUl0JV.jpg	A	9	2012
+s	Arqueiro	https://image.tmdb.org/t/p/w185/oaLXsduGoDOOftWziIOvyZzrR4T.jpg	A	10	2012
+s	Arrow	https://image.tmdb.org/t/p/w185/oaLXsduGoDOOftWziIOvyZzrR4T.jpg	A	10	2012
+s	As Brasileiras	https://image.tmdb.org/t/p/w185/pP5dllyLs3e3xqgruHZtKeI8Pps.jpg	A	10	2012
+s	As Tartarugas Ninjas	https://image.tmdb.org/t/p/w185/jAoSfL20SHdaO0ptjg9sL3qxoFe.jpg	A	11	2012
+s	Avatar A Lenda De Korra	https://image.tmdb.org/t/p/w185/yDRskxx7kXoB9ImdXi05Db5EG3L.jpg	A	11	2012
+s	Avenida Brasil	https://image.tmdb.org/t/p/w185/p8uzK1Lngu9q9dpnn4SwPKIT1H7.jpg	A	12	2012
+s	Bairros em Guerra	https://image.tmdb.org/t/p/w185/gz7HoLzH6oGmB0FGJeoSD2R3SIr.jpg	B	0	2012
+s	Balacobaco	https://image.tmdb.org/t/p/w185/d1LMDMf5fdtiYvjNCJXnOs6kH6g.jpg	B	0	2012
+s	Barbie: Life in the Dreamhouse	https://image.tmdb.org/t/p/w185/c7HIZXKDaDekFAIcWU7bxP8cTv6.jpg	B	0	2012
+s	Ben 10: Omniverse	https://image.tmdb.org/t/p/w185/Re9I5tauOspaJxYCIqRqavKT4F.jpg	B	1	2012
+s	Binbougami Ga!	https://image.tmdb.org/t/p/w185/3gmBRiWz8Elnb1VoRHehhYtd0sj.jpg	B	2	2012
+s	Black Dynamite	https://image.tmdb.org/t/p/w185/o1E5J4QQ3ATBpns69LR5FQy1QJI.jpg	B	2	2012
+s	Bob Zoom	https://image.tmdb.org/t/p/w185/yr83vGcXQmSfzEEOVj44nOrS3oP.jpg	B	3	2012
+s	Brave 10	https://image.tmdb.org/t/p/w185/r2YEvFQfCOMlFteOiGMC3yTfDI5.jpg	B	3	2012
+s	Bravos Guerreiros	https://image.tmdb.org/t/p/w185/9h9nnMbBhXTRvbKKKr6enlk27Xn.jpg	B	3	2012
+s	Brickleberry	https://image.tmdb.org/t/p/w185/nLeOBqvDWuZfyMq7DGRT13YDRNK.jpg	B	3	2012
+s	Btooom!	https://image.tmdb.org/t/p/w185/bABnkUVzG9iUMIWJwt7RUt09XJ7.jpg	B	4	2012
+s	Busou Shinki	https://image.tmdb.org/t/p/w185/6bMwmmBBsRdpo8iNgBp7RdZD1zP.jpg	B	4	2012
+s	Campione! Matsurowanu Kamigami to Kamigoroshi no Maou	https://image.tmdb.org/t/p/w185/jCuU95wiqJLsdLEb2elZZmluAZE.jpg	C	0	2012
+s	Carrossel	https://image.tmdb.org/t/p/w185/A1LKJad8NhssAcj4aFSWbLQfnCL.jpg	C	1	2012
+s	Casas Estranhas	https://image.tmdb.org/t/p/w185/5QyNhbWZtMlld6ACQ7P3QQMkobO.jpg	C	1	2012
+s	Chame a Parteira	https://image.tmdb.org/t/p/w185/dFJZtbcPFGkHXvFVS0Co60tJCo2.jpg	C	2	2012
+s	Cheias de Charme	https://image.tmdb.org/t/p/w185/3S4I5gWnrk6cV783mQto3orO12C.jpg	C	2	2012
+s	Chicago Fire: Heróis Contra o Fogo	https://image.tmdb.org/t/p/w185/iD8lx0VgmpCZMhycI0Xw72wCuRS.jpg	C	2	2012
+s	Code:Breaker	https://image.tmdb.org/t/p/w185/iwUWYgItga8EdVkqgS5R1q0V5md.jpg	C	4	2012
+s	Construindo no Alasca	https://image.tmdb.org/t/p/w185/oA3BmVLj3M36ofro8pw3COifiG8.jpg	C	5	2012
+s	Continuum	https://image.tmdb.org/t/p/w185/ckeF0gNdw9mvjiNEebNbeoKZcwt.jpg	C	5	2012
+s	Corações Feridos	https://image.tmdb.org/t/p/w185/aA4egjBegVYq2nlK3nKSF5xD7pf.jpg	C	5	2012
+s	Crimes Graves	https://image.tmdb.org/t/p/w185/3ez2bo2myh0Hiybo5gZOl01bYdl.jpg	C	6	2012
+s	Crônicas de Metal Hurlant	https://image.tmdb.org/t/p/w185/m5GXXqXemWtinkIllv23Uia1VTM.jpg	C	6	2012
+s	D.P.A. - Detetives do Prédio Azul	https://image.tmdb.org/t/p/w185/rrfp63IFXcQLXdR0xlFRwmt2F3h.jpg	D	0	2012
+s	Daily Lives of High School Boys	https://image.tmdb.org/t/p/w185/gLF5bdnf0oINep5FUcobqviv8U5.jpg	D	0	2012
+s	Daniel Tigre	https://image.tmdb.org/t/p/w185/4xYEbqOm7AUF3Y6D8cY0jM2yXE9.jpg	D	0	2012
+s	Desafio em Dose Dupla Brasil	https://image.tmdb.org/t/p/w185/pH5vBtwTQGhMu5xysukzpfNNO7S.jpg	D	1	2012
+s	Desafio em Dose Dupla Brasil: Leo e Leite		D	1	2012
+s	Doutora Brinquedos	https://image.tmdb.org/t/p/w185/kq4pPi2wucTcOMYU61WauSJUzzU.jpg	D	4	2012
+s	Dragões: A Série	https://image.tmdb.org/t/p/w185/4VNCNifeC0KJ0EoPQZTUJW1rYMI.jpg	D	4	2012
+s	Elementary	https://image.tmdb.org/t/p/w185/ac3zAaACyzaRI9td1BMLYGPfP5G.jpg	E	0	2012
+s	Elementaríssimo	https://image.tmdb.org/t/p/w185/ac3zAaACyzaRI9td1BMLYGPfP5G.jpg	E	0	2012
+s	Fora de Controle	https://image.tmdb.org/t/p/w185/54c7VczaCFKC3L39ZicaPrwEm78.jpg	F	1	2012
+s	From The New World	https://image.tmdb.org/t/p/w185/24oILAH1MeU2MjUqTaUyYZeG3GT.jpg	F	2	2012
+s	Gabriela	https://image.tmdb.org/t/p/w185/dOw8Gl2ZcBqiLasDucca5YJ4sBj.jpg	G	0	2012
+s	Gigantes da Indústria	https://image.tmdb.org/t/p/w185/kmxok1OGUFLd2psEMzZ7mU0MjQi.jpg	G	0	2012
+s	Girls	https://image.tmdb.org/t/p/w185/ikyT3hnELofnYRsPIqVGgUhDbOT.jpg	G	1	2012
+s	Girls und Panzer	https://image.tmdb.org/t/p/w185/kHJybK46xVtQ8EZYwAyAzVSEvWe.jpg	G	1	2012
+s	Gravity Falls: Um Verão de Mistérios	https://image.tmdb.org/t/p/w185/21WVSbe9BB3GYnlxr4UF9H4DmO6.jpg	G	1	2012
+s	Guerra dos Sexos	https://image.tmdb.org/t/p/w185/pI0jOUeXnRWX8eh3IJrimIgmKTN.jpg	G	2	2012
+s	Hagure Yuusha no Aesthetica	https://image.tmdb.org/t/p/w185/9liqeO3WE6g0tqyXJbsyEGbnkgv.jpg	H	0	2012
+s	Haiyore Nyaruko san	https://image.tmdb.org/t/p/w185/r7oHbNaACrhNOu50Byezc8PjvQL.jpg	H	0	2012
+s	Hatfields & McCoys	https://image.tmdb.org/t/p/w185/jeu57tLFpYTuRttIusgdcAUf2Iq.jpg	H	0	2012
+s	High School DxD	https://image.tmdb.org/t/p/w185/yMYvz4vbKMIXb2IMYYi1GSlNaGx.jpg	H	1	2012
+s	Hiiro no Kakera	https://image.tmdb.org/t/p/w185/AhLEXR7DFmkS7PmEvdoDfMBTfUe.jpg	H	1	2012
+s	Homens da Montanha	https://image.tmdb.org/t/p/w185/wm67AbtPJbUzhGslwLtsYv0zfna.jpg	H	2	2012
+s	Homens do Gelo	https://image.tmdb.org/t/p/w185/3mVjUYVffTwEBd9CiE3ozkWcvQn.jpg	H	2	2012
+s	Homens Trabalhando	https://image.tmdb.org/t/p/w185/8sChjafpC2DiFS9NrfFPRr0322n.jpg	H	2	2012
+s	Hotel Sem Estrelas	https://image.tmdb.org/t/p/w185/z2a3CEGHuIF4QTEQ9FYijD7uGPM.jpg	H	2	2012
+s	House of Lies	https://image.tmdb.org/t/p/w185/xrrNWeMC9p2J0fEUCYYsyA67EdB.jpg	H	2	2012
+s	Humanidade: A História de Todos Nós	https://image.tmdb.org/t/p/w185/TCPOBcBfPsPiX9waIE8bRmYstu.jpg	H	2	2012
+s	Hyouka	https://image.tmdb.org/t/p/w185/jLqFI9DNx5omo3SCUlvtHyhfhYa.jpg	H	2	2012
+s	Ink Master	https://image.tmdb.org/t/p/w185/y2qHivDbnmndHGw3iNhw1LPZIpM.jpg	I	1	2012
+s	Inu x Boku SS	https://image.tmdb.org/t/p/w185/qKAvOUHGOKQ0sVoNMWEaDTrzukJ.jpg	I	1	2012
+s	Ixion Saga: Dimension Transfer	https://image.tmdb.org/t/p/w185/r21Tlfsj08BcwSaL22mxmngBAiz.jpg	I	2	2012
+s	Jinrui wa Suitai Shimashita	https://image.tmdb.org/t/p/w185/g52KI6mJOmPKek3Lqtqfc42ARSG.jpg	J	0	2012
+s	JoJo's Bizarre Adventure	https://image.tmdb.org/t/p/w185/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg	J	0	2012
+s	JoJos Bizarre Adventure	https://image.tmdb.org/t/p/w185/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg	J	0	2012
+s	Jormungand	https://image.tmdb.org/t/p/w185/9Bt024ZhonThMZxLiKyvNQmSCAn.jpg	J	0	2012
+s	Kamisama Hajimemashita	https://image.tmdb.org/t/p/w185/8nfyyLqcAbEocNvPXj26uIflThp.jpg	K	0	2012
+s	Key & Peele		K	0	2012
+s	Kill Me Baby	https://image.tmdb.org/t/p/w185/6BBeEiUlGXQRSWBS5CZWf4lp7k0.jpg	K	0	2012
+s	Kokoro Connect	https://image.tmdb.org/t/p/w185/lF0EYy8HbWPptN39VNhZV0NuveA.jpg	K	1	2012
+s	Kuroko's Basketball	https://image.tmdb.org/t/p/w185/fAzQrphU6I8jLwvVyU63XrIFIpt.jpg	K	1	2012
+s	Lab Rats	https://image.tmdb.org/t/p/w185/1JDoDLfbE3KR1Knc1HeHD6zV5EV.jpg	L	0	2012
+s	Lado a Lado	https://image.tmdb.org/t/p/w185/essMpxNLj8WvTxzUkN58ZShCsV6.jpg	L	0	2012
+s	Lets Play	https://image.tmdb.org/t/p/w185/zFWVnhvbnE1BhK2QR5fIHiXrOoU.jpg	L	1	2012
+s	Line of Duty	https://image.tmdb.org/t/p/w185/a809ArUlzoWI3VMOV77ZxgppSKl.jpg	L	1	2012
+s	Linha do Dever	https://image.tmdb.org/t/p/w185/a809ArUlzoWI3VMOV77ZxgppSKl.jpg	L	1	2012
+s	Little Busters!	https://image.tmdb.org/t/p/w185/cjMfB3K4ODfz160KmWMuiNZbqKf.jpg	L	1	2012
+s	Longmire: O Xerife	https://image.tmdb.org/t/p/w185/ba2nuLDLejuAcFnqJYfmztUqym4.jpg	L	1	2012
+s	Love,Chunibyo & Other Delusions!	https://image.tmdb.org/t/p/w185/3K20upYT0fyGUEVbOPQgxN5FSFU.jpg	L	2	2012
+s	Lupin the Third: The Woman Called Fujiko Mine	https://image.tmdb.org/t/p/w185/vtv1dInLmwkw4kwnNjl8imGcbLq.jpg	L	2	2012
+s	Lychee Light Club	https://image.tmdb.org/t/p/w185/vt7yE6KE9zfu0NvCUU9bFi4OuR5.jpg	L	2	2012
+s	Lynch	https://image.tmdb.org/t/p/w185/8oUIAJZMZ014NoqERAKnmuGEs6P.jpg	L	2	2012
+s	Magi	https://image.tmdb.org/t/p/w185/d9ffOVyrLzTCwldKBQFTAHimoUL.jpg	M	0	2012
+s	Malhação Intensa Como A Vida	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	0	2012
+s	Malhação Intensa Como Vida		M	0	2012
+s	Mantendo a Esperança	https://image.tmdb.org/t/p/w185/jzowbz0RyejhhFMnSiUufWet7bm.jpg	M	1	2012
+s	Medaka Box	https://image.tmdb.org/t/p/w185/iepClkozfrWJgRTOWiYnkOcwIhI.jpg	M	2	2012
+s	Mestres da Mecânica		M	3	2012
+s	Minha Estranha Obsessão	https://image.tmdb.org/t/p/w185/xD2mXdwPekAi4Qm2pm9TPC5262m.jpg	M	4	2012
+s	Miss XV: BFF	https://image.tmdb.org/t/p/w185/6RHi5u5bDY4j5hUIaJXN6TbNjac.jpg	M	4	2012
+s	Mistérios da natureza	https://image.tmdb.org/t/p/w185/vMglvB7IansN1sl4TSfs4T4FyOS.jpg	M	4	2012
+s	Muquiranas	https://image.tmdb.org/t/p/w185/aatvLFTNz7os3RzuyVVzrjAlZKe.jpg	M	5	2012
+s	Muv Luv Alternative Total Eclipse	https://image.tmdb.org/t/p/w185/cNeaqzxwkHoo5fVlC709rv6dgDo.jpg	M	6	2012
+s	My Little Monster	https://image.tmdb.org/t/p/w185/k3zDcJwqNMoTTEDdTdiKdsllGbM.jpg	M	6	2012
+s	Mysterious Girlfriend X	https://image.tmdb.org/t/p/w185/A5BpeBb3C77NOx5mqGJ2jAFfuJc.jpg	M	6	2012
+s	Nashville: No Ritmo da Fama	https://image.tmdb.org/t/p/w185/oZ2K2cPeWURnQjCxrvSEnaEcIST.jpg	N	0	2012
+s	Natsuiro Kiseki	https://image.tmdb.org/t/p/w185/aeqQIiKgdFNzggddnPgS1xF22ir.jpg	N	0	2012
+s	Natsuyuki Rendezvous	https://image.tmdb.org/t/p/w185/byqOkS9BJ86BmlYYQDXCARmzFEg.jpg	N	0	2012
+s	Ninjago: Mestres do Spinjitzu	https://image.tmdb.org/t/p/w185/rkkUST4EziDyW3KOdwmVRnWJpS9.jpg	N	1	2012
+s	Nutri Ventures - Em Busca dos 7 Reinos	https://image.tmdb.org/t/p/w185/14NQj4xCLiWMRZkUHYWCyy55v7S.jpg	N	2	2012
+s	O Homem Inocente	https://image.tmdb.org/t/p/w185/nbQGtaGw0QXGdzt9rxMffh9dEqF.jpg	O	1	2012
+s	O Jardim da Clarilu	https://image.tmdb.org/t/p/w185/6jRoM0u3dwRGI6qW2hQYACMe35p.jpg	O	2	2012
+s	Onii-chan Dakedo Ai sae Areba Kankei nai yo ne	https://image.tmdb.org/t/p/w185/hEiFKtANQLCMd3VgcVxGWwkJi0x.jpg	O	5	2012
+s	Operação Policial	https://image.tmdb.org/t/p/w185/mTIGVEn29vLcXMGP5sKi3WVoluJ.jpg	O	5	2012
+s	Os Cavaleiros do Zodiaco Omega	https://image.tmdb.org/t/p/w185/nMmq4AG9Vve3jA9wGHFhm9ezMHI.jpg	O	6	2012
+s	Os Choroes	https://image.tmdb.org/t/p/w185/o91QM6raK7Tng4NBmLP5mkz8RMx.jpg	O	6	2012
+s	Pablo Escobar O Senhor do Trafico	https://image.tmdb.org/t/p/w185/mTEmvDBWGpsnPK34SzGwEDM5WRP.jpg	P	0	2012
+s	Pai de Primeira Viagem	https://image.tmdb.org/t/p/w185/zHH2Wto0qffybMFblNHJ4bx0vO0.jpg	P	0	2012
+s	Papa no Iukoto wo Kikinasai!	https://image.tmdb.org/t/p/w185/A7rO8bP6a24h2S2eGnfHk6QQSux.jpg	P	0	2012
+s	Pecados Mortais	https://image.tmdb.org/t/p/w185/26FUSKdpEYkK22rk4FqJzf9MK7t.jpg	P	1	2012
+s	Perception: Truques da Mente	https://image.tmdb.org/t/p/w185/5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg	P	1	2012
+s	Pocoyo & Halloween	https://image.tmdb.org/t/p/w185/ntKUB2CJHH9oFQxEMjkHJQbp7j4.jpg	P	2	2012
+s	Polar Bear Cafe	https://image.tmdb.org/t/p/w185/6hRhXxEDn4TDyFRLQUZ4cfCvtl7.jpg	P	2	2012
+s	Por Ela Sou Eva		P	2	2012
+s	Preamar	https://image.tmdb.org/t/p/w185/fgdR2XpU2lCA6PuAiHXy2njoDVT.jpg	P	3	2012
+s	Psycho-Pass	https://image.tmdb.org/t/p/w185/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg	P	4	2012
+s	Quilos Mortais	https://image.tmdb.org/t/p/w185/tIShZ7XbGNevZHZcMM5HxFWjDQm.jpg	Q	0	2012
+s	Randy Cunningham: Ninja Total	https://image.tmdb.org/t/p/w185/qks8hiKhMppIM7mcvvMiPc1fcUH.jpg	R	0	2012
+s	Recorder To Randoseru	https://image.tmdb.org/t/p/w185/3cqIaFHdFO7bpbvda2P3NGAOEO9.jpg	R	0	2012
+s	Rei Davi	https://image.tmdb.org/t/p/w185/5sWqEJSGfLq6ssXFexDAB5PdopR.jpg	R	1	2012
+s	Revolução	https://image.tmdb.org/t/p/w185/pNyg4V6kuDstSSxk6Q9GgaBn4B8.jpg	R	1	2012
+s	Rita	https://image.tmdb.org/t/p/w185/1DVjL6rDc1B73rwYMWSgZMgYSGe.jpg	R	2	2012
+s	Robotics;Notes	https://image.tmdb.org/t/p/w185/qqnEPUsT6qqq3jT8QCD9Z9SkETe.jpg	R	2	2012
+s	RuPaul's Drag Race: All Stars	https://image.tmdb.org/t/p/w185/9UlMrxgchiajwNzJXosGOTmtx3h.jpg	R	2	2012
+s	RuPauls Drag Race All Stars	https://image.tmdb.org/t/p/w185/9UlMrxgchiajwNzJXosGOTmtx3h.jpg	R	2	2012
+s	Salve Jorge	https://image.tmdb.org/t/p/w185/uyG1iWsAGX7K7o0iTVKGEVT2RPR.jpg	S	0	2012
+s	Sankarea	https://image.tmdb.org/t/p/w185/tksIwtOg3Rb6k5A0QjGP9ZdjMts.jpg	S	0	2012
+s	Saving Hope		S	1	2012
+s	Say \"I love you.\"	https://image.tmdb.org/t/p/w185/ctTbPg3J42fwnwKbHgqnqhxvcAf.jpg	S	0	2012
+s	Scandal Os Bastidores do Poder	https://image.tmdb.org/t/p/w185/rBV41EhFwidmRVHfbuHOWqS5Md.jpg	S	1	2012
+s	Segredos da NASA	https://image.tmdb.org/t/p/w185/6w5zVDc6YyiSQZPtJXnboZ2lKfq.jpg	S	1	2012
+s	Senki Zesshou Symphogear	https://image.tmdb.org/t/p/w185/ky9Bjtk1rYyjSSVeDFF2pweoIiC.jpg	S	2	2012
+s	Sessão de Terapia	https://image.tmdb.org/t/p/w185/sniGdTu1rwY6168hubDIDpaY8SL.jpg	S	2	2012
+s	Slugterrâneo	https://image.tmdb.org/t/p/w185/hbAHSGKr0aJStev8w5ebWWZboh1.jpg	S	4	2012
+s	Smile Precure	https://image.tmdb.org/t/p/w185/eGDyBl7jLyiQYSB5hwjrrkdeZkh.jpg	S	4	2012
+s	Space Brothers	https://image.tmdb.org/t/p/w185/jwXnQjEqB96EI83kiWAKv7QIgXR.jpg	S	5	2012
+s	Stan,o Cão Blogueiro	https://image.tmdb.org/t/p/w185/d7KEgxbWE2FKxoIn49WlZvWaUuF.jpg	S	5	2012
+s	STEEL BALL RUN JoJos Bizarre Adventure	https://image.tmdb.org/t/p/w185/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg	S	0	2012
+s	Sword Art Online	https://image.tmdb.org/t/p/w185/htNohqrYEwuz4fCa9ATVF90s58S.jpg	S	7	2012
+s	Tari Tari	https://image.tmdb.org/t/p/w185/mr3wYtG6bO68Q1w32eHSQ5VBhPa.jpg	T	0	2012
+s	Tasogare Otome x Amnesia	https://image.tmdb.org/t/p/w185/m66wItRFS3aMp06d4L3VtXlgwC1.jpg	T	0	2012
+s	Teekyuu	https://image.tmdb.org/t/p/w185/vqv9MS8LfboiUDoc00D0Qw0awCB.jpg	T	0	2012
+s	The Finder	https://image.tmdb.org/t/p/w185/1ssqed8krPnhVJCxGtw6Z3KrINw.jpg	T	2	2012
+s	The Mindy Project	https://image.tmdb.org/t/p/w185/A3txgCPox6hJlOZ0TDTOxch7rVa.jpg	T	3	2012
+s	The Newsroom		T	3	2012
+s	The Voice Brasil	https://image.tmdb.org/t/p/w185/idDSw9iGgUfks5ofxkIhabMlabx.jpg	T	4	2012
+s	Touch Visoes do Futuro	https://image.tmdb.org/t/p/w185/4qreaxQD4azrRuZWdevyjVAKt8V.jpg	T	6	2012
+s	Tratamento de Choque	https://image.tmdb.org/t/p/w185/yrgrySCCFjhB3p9zqnunAmjDxC9.jpg	T	6	2012
+s	TRON: A Resistência	https://image.tmdb.org/t/p/w185/vQdkHF7JHOfar84rAtYQLCbuZeV.jpg	T	0	2012
+s	Tudo por Ouro	https://image.tmdb.org/t/p/w185/nmFBymCkZxGm7IJkGBv3sn3ebuF.jpg	T	7	2012
+s	Ultimate Homem-Aranha	https://image.tmdb.org/t/p/w185/aoZxQsP5qbWYM5ziXDK5bNpuhyi.jpg	U	0	2012
+s	Um Refúgio Para o Amor	https://image.tmdb.org/t/p/w185/8shkkdDN81zPryC04ClheBMfr3w.jpg	U	0	2012
+s	Veep	https://image.tmdb.org/t/p/w185/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg	V	0	2012
+s	Violetta	https://image.tmdb.org/t/p/w185/uQfGGCb7Ulus60GMOdLJGBeSFd6.jpg	V	1	2012
+s	Zetman	https://image.tmdb.org/t/p/w185/4okKvxSog0DPYb61AbXBdojLJfv.jpg	Z	0	2012
+s	Zou	https://image.tmdb.org/t/p/w185/hRin26hIr6ZgDSjHUXTBWSKBeRP.jpg	Z	0	2012

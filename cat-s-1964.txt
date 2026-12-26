@@ -1,0 +1,7 @@
+s	A Familia Addams	https://image.tmdb.org/t/p/w185/n22Oepg1t1aP5jgT6ZdCzITB28Z.jpg	A	1	1964
+s	A Feiticeira	https://image.tmdb.org/t/p/w185/xxlVX0cvecHGq866XTizdn2YgYT.jpg	A	1	1964
+s	Jonny Quest	https://image.tmdb.org/t/p/w185/r2KUXlkfGdUz8wKir0gznnXymsh.jpg	J	0	1964
+s	Jonny Quest: Monolith Man		J	0	1964
+s	Maguila, o Gorila	https://image.tmdb.org/t/p/w185/30HVgOr3dSE7zIgiBuY0AMiwjhL.jpg	M	0	1964
+s	o Gorila	https://image.tmdb.org/t/p/w185/30HVgOr3dSE7zIgiBuY0AMiwjhL.jpg	O	8	1964
+s	Viagem ao Fundo do Mar	https://image.tmdb.org/t/p/w185/33Aq5MVd5a3j2Q1U0fV9oVQqeSe.jpg	V	0	1964

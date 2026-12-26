@@ -1,0 +1,82 @@
+s	Y: O Último Homem	https://image.tmdb.org/t/p/w185/kK9zt43pdehEybPoNXPe6hctkdq.jpg	Y	0	2021
+s	Yabani	https://image.tmdb.org/t/p/w185/osQGk3B8WvaeIs0ln8Vq8eQmkt2.jpg	Y	0	2023
+s	Yabani: Coração Selvagem	https://image.tmdb.org/t/p/w185/osQGk3B8WvaeIs0ln8Vq8eQmkt2.jpg	Y	0	2023
+s	Yabba-Dabba Dinossauros	https://image.tmdb.org/t/p/w185/5q0o3WiOrLur7eKLcwpF982iR2y.jpg	Y	0	2020
+s	Yagate Kimi Ni Naru	https://image.tmdb.org/t/p/w185/piw1RTr9hy7WoimiXJHbLHVoRrm.jpg	Y	0	2018
+s	Yago	https://image.tmdb.org/t/p/w185/fCkqI49iexou6yNBnQeSPmnDxCT.jpg	Y	0	2016
+s	YAIBA: Samurai Legend	https://image.tmdb.org/t/p/w185/1jltcsz17CkfyhpcsSlmVC6pQGh.jpg	Y	0	2025
+s	Yakitori: Soldados do Desastre	https://image.tmdb.org/t/p/w185/mijdTx5N6o0mHoR527dYPxUMOUL.jpg	Y	0	2023
+s	Yakuza Fiancé: Raise wa Tanin ga Ii	https://image.tmdb.org/t/p/w185/6jiDJntkOI9HouEIY2vT7K2reUW.jpg	Y	0	2024
+s	Yamada-kun and the Seven Witches		Y	0	
+s	Yami no Matsuei	https://image.tmdb.org/t/p/w185/8h4FmHkfkBK2zpmiC4TUSouJAFZ.jpg	Y	0	2000
+s	Yami To Boushi To Hon No Tabibito	https://image.tmdb.org/t/p/w185/1wuiLWbzoXjP6UBMM44EAQgPlRJ.jpg	Y	0	2003
+s	Yamishibai: Japanese Ghost Stories	https://image.tmdb.org/t/p/w185/buWbX4aFn2IxF928beUUJEAdsO5.jpg	Y	0	2013
+s	Yao Jing Zhong Zhi Shou Ce	https://image.tmdb.org/t/p/w185/h7vc5gVnlxWDcupQw3zd9qAYx9k.jpg	Y	0	2020
+s	Yarali Kuslar		Y	0	2019
+s	Yargı: Segredos de Família	https://image.tmdb.org/t/p/w185/2oMk0CFflhAodqPJD1Kua9RKpDD.jpg	Y	0	2021
+s	Yarichin☆Bitch-bu		Y	0	
+s	Yasak Elma		Y	0	
+s	Yashahime Princess Half Demon	https://image.tmdb.org/t/p/w185/e8YcgLVnTcI7wtqgvLY1z1oYaJ8.jpg	Y	0	2020
+s	Yasuke	https://image.tmdb.org/t/p/w185/EyrE3HJsMArVSORCnP0ooiAd9T.jpg	Y	0	2021
+s	YATAGARASU: The Raven Does Not Choose Its Master	https://image.tmdb.org/t/p/w185/zBu8G5vARl1i9omZ4AEXpXh9N14.jpg	Y	0	2024
+s	Yatogame-chan Kansatsu Nikki	https://image.tmdb.org/t/p/w185/46wAXa5YKpYrwK2NyxprCOqVC66.jpg	Y	0	2019
+s	Years and Years	https://image.tmdb.org/t/p/w185/u1FBsyMH9Tx7K5yzMnJsYRvNEKQ.jpg	Y	0	2019
+s	Yellowjackets	https://image.tmdb.org/t/p/w185/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg	Y	0	2021
+s	Yellowstone	https://image.tmdb.org/t/p/w185/rrOYi7Zj2OmBojo1VuuZM129gic.jpg	Y	0	2018
+s	Yellowstone One Fifty	https://image.tmdb.org/t/p/w185/7POgNg96ss5BRVgbxCk8QxqrX36.jpg	Y	0	2022
+s	Yellowstone Selvagem	https://image.tmdb.org/t/p/w185/j9T11Yk0dSOizZwf3mkJWGP1ZNd.jpg	Y	0	2015
+s	Yin Yang Yo!	https://image.tmdb.org/t/p/w185/qb8gxfpjQ2smnnDIEiEsFmK1lqE.jpg	Y	0	2006
+s	Yo Gabba Gabbalândia!	https://image.tmdb.org/t/p/w185/njIwNNmYWJRIzIyyZThQunPx4e2.jpg	Y	0	2024
+s	Yo Kai Watch	https://image.tmdb.org/t/p/w185/tEVN1zjnAoi4N9Q57dfTn41JO7W.jpg	Y	0	2014
+s	YOHANE THE PARHELION -SUNSHINE in the MIRROR	https://image.tmdb.org/t/p/w185/veG1PzAYKR5aGbXfmF5ioT3wIk3.jpg	Y	0	2023
+s	Yojouhan Shinwa Taikei	https://image.tmdb.org/t/p/w185/3Ngmk2kNh6JTdqPwMdiZvDSdlGH.jpg	Y	0	2010
+s	Yolanthe	https://image.tmdb.org/t/p/w185/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg	Y	0	2025
+s	YOLO	https://image.tmdb.org/t/p/w185/skQ2X9dkXLqnb2PaBssEX9Znxy5.jpg	Y	0	2020
+s	Yona of the Dawn	https://image.tmdb.org/t/p/w185/uF11jqAUCXJzG5aLihc8My4IIgc.jpg	Y	0	2014
+s	Yonder	https://image.tmdb.org/t/p/w185/t5stGiC0Sx1Nue8DUg48GgwjExv.jpg	Y	0	2022
+s	Yong Pal	https://image.tmdb.org/t/p/w185/a90EUA92M5UW1L16uOfqKYhCWQV.jpg	Y	0	2015
+s	Yoroi Shinden Samurai Troopers	https://image.tmdb.org/t/p/w185/gTJXC84z3pq9VxVGjbStvMP0I2g.jpg	Y	0	2026
+s	Yoru no Kurage wa Oyogenai	https://image.tmdb.org/t/p/w185/kxwxoj6z0HHzrKSZzNrjWtUvbnn.jpg	Y	0	2024
+s	You and I Are Polar Opposites	https://image.tmdb.org/t/p/w185/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg	Y	0	2026
+s	You Are Mine	https://image.tmdb.org/t/p/w185/sTfmK7KPnFXkHO23gXWxJe6juGq.jpg	Y	0	2008
+s	You are Ms. Servant	https://image.tmdb.org/t/p/w185/ncwR6gL58cf1Z6xNcnA8iTS4PyG.jpg	Y	0	2024
+s	You Are Wanted	https://image.tmdb.org/t/p/w185/mDzcNbbXxoyfP9Ne80M9YjovKN0.jpg	Y	0	2017
+s	You Can't Be in a Rom-Com with Your Childhood Friends!		Y	0	
+s	You Cant Be in a Rom Com with Your Childhood Friends	https://image.tmdb.org/t/p/w185/rMoMsLOTbEKCWFEzgbxryoXUgRe.jpg	Y	0	2026
+s	You Make Me Dance	https://image.tmdb.org/t/p/w185/sLNhGMsPERQ2wqt0t1soA6PcqdI.jpg	Y	0	2021
+s	You Maniac	https://image.tmdb.org/t/p/w185/tydatk0tsuzPUuMRFQeY07qtU6O.jpg	Y	0	2026
+s	You Me Her	https://image.tmdb.org/t/p/w185/7uBdouJ41s7D7vF2mR39ucUME8L.jpg	Y	0	2016
+s	You're the Worst	https://image.tmdb.org/t/p/w185/whXfP89yXz4AwQ9dzWCTGcl9YvV.jpg	Y	0	2014
+s	Youkai Apartment no Yuuga na Nichijou		Y	0	
+s	Young Famous e African	https://image.tmdb.org/t/p/w185/dsLkALGGLqW9Aysnf7dEt3gg8bd.jpg	Y	0	
+s	Young Farts Trailer Parts	https://image.tmdb.org/t/p/w185/nd9XjTwKJ1JuPqf7ZsGsbUZptiN.jpg	Y	0	2026
+s	Young Ladies Don't Play Fighting Games	https://image.tmdb.org/t/p/w185/zGNd9CG8RKovJXD2vDAPoE8bOzm.jpg	Y	0	2026
+s	Young Love	https://image.tmdb.org/t/p/w185/gC3oBr8es4hFr6zwvXIMMBFi5c2.jpg	Y	0	2023
+s	Young Rock	https://image.tmdb.org/t/p/w185/y7ta5bQKCPR0c4mKfFoGxFOejp.jpg	Y	0	2021
+s	Young Royals	https://image.tmdb.org/t/p/w185/sGqOIF4YHW2sxyCZ8sLgqxPdTs1.jpg	Y	0	2021
+s	Younger	https://image.tmdb.org/t/p/w185/bWhY4haFJUGIO6vWlgwFAOOwuOM.jpg	Y	0	
+s	Younger: 40 é o Novo 20	https://image.tmdb.org/t/p/w185/bWhY4haFJUGIO6vWlgwFAOOwuOM.jpg	Y	0	2015
+s	Your Dear Daddy	https://image.tmdb.org/t/p/w185/uSWKO3D4xBM5tnP0Vino86qr2po.jpg	Y	0	2026
+s	YOUR FORMA	https://image.tmdb.org/t/p/w185/uq3FFKHW6lUQxdiTetjgSIL0vMs.jpg	Y	0	2025
+s	Your Honor	https://image.tmdb.org/t/p/w185/b3aTZMhvGxq5NQeJC249UcNQn43.jpg	Y	0	2020
+s	Your lie in April	https://image.tmdb.org/t/p/w185/xswPti7YWJfvqFf52P5VAN1QMuJ.jpg	Y	0	2014
+s	Youth	https://image.tmdb.org/t/p/w185/zKaTNcWmP2dxYnxmOAVhBvSqNy9.jpg	Y	0	2026
+s	Youth Water Polo	https://image.tmdb.org/t/p/w185/wUXStXplgczaKcZfAgQ55dGKAoP.jpg	Y	0	2024
+s	Yowamushi Pedal	https://image.tmdb.org/t/p/w185/iV1EtFWsdS8a1fSiF5ashiCISPg.jpg	Y	0	2013
+s	Yowayowa Sensei	https://image.tmdb.org/t/p/w185/tHjbyrqvbBkF6XwZgdSn3o74WzK.jpg	Y	0	2026
+s	Yu Yu Hakusho	https://image.tmdb.org/t/p/w185/jrvYfWCcLqhekCbZuPF8o5k4Ryh.jpg	Y	0	2023
+s	Yu-Gi-Oh!	https://image.tmdb.org/t/p/w185/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg	Y	0	2000
+s	Yu-Gi-Oh! Go Rush!!	https://image.tmdb.org/t/p/w185/kNIcSCbWTP3dYPclZw4iiMf2064.jpg	Y	0	2022
+s	Yu-Gi-Oh! GX	https://image.tmdb.org/t/p/w185/dw9mYcs23tn3gxu2gbsYAfpX2Ye.jpg	Y	0	2004
+s	Yu-Gi-Oh! Sevens	https://image.tmdb.org/t/p/w185/cu92tvByRG9TPIXRrP5SjPNLDnh.jpg	Y	0	2020
+s	YU-NO: A Girl Who Chants Love at the Bound of This World	https://image.tmdb.org/t/p/w185/gIpIimuvz9FXtvb5rTORz9BWQXY.jpg	Y	0	2019
+s	Yugo The Negotiator	https://image.tmdb.org/t/p/w185/4lA50diJWixUT5BNjSBZyAGZ9Yg.jpg	Y	0	2004
+s	Yume Oukoku to Nemureru 100 Nin no Ouji-sama		Y	0	
+s	Yumeiro Pâtissière	https://image.tmdb.org/t/p/w185/wYO3e3MK2OcENzq1Yq55x49iQ1v.jpg	Y	0	2009
+s	Yumekui Merry	https://image.tmdb.org/t/p/w185/uqZ0VbMY0bdWxJgwva8ELhPaXZk.jpg	Y	0	2011
+s	Yumemiru Danshi wa Genjitsushugisha	https://image.tmdb.org/t/p/w185/yKcMmI4dMb6Z6z2p8OkjWhnLGv0.jpg	Y	0	2023
+s	Yuri!!! on ICE	https://image.tmdb.org/t/p/w185/t5yMv3UoRjvdhVqN7gC1KOT5Nbw.jpg	Y	0	2016
+s	Yurikuma Arashi	https://image.tmdb.org/t/p/w185/dxDVHkDSzW7TLsrbSvX7e5gjU9y.jpg	Y	0	2015
+s	YuruYuri	https://image.tmdb.org/t/p/w185/IA0nSV6uvzlQxFHK2ynALqE22s.jpg	Y	0	2011
+s	Yuuna and the Haunted Hot Springs	https://image.tmdb.org/t/p/w185/6laZ2HQ88bQXffVl0nSzm4gFcBH.jpg	Y	0	2018
+s	Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita	https://image.tmdb.org/t/p/w185/fbiCVgRqIwgpnV9eInB0hJpOh6f.jpg	Y	0	2013

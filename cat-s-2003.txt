@@ -1,0 +1,62 @@
+s	A Casa Das Sete Mulheres	https://image.tmdb.org/t/p/w185/jhMEYknTrAKgjsxQQpSNafKU31V.jpg	A	0	2003
+s	A Clínica do Dr. Coto	https://image.tmdb.org/t/p/w185/jkRYpl8bVx9cKYgGvEnsqgjMYcE.jpg	A	0	2003
+s	A Terra dos Meninos Pelados	https://image.tmdb.org/t/p/w185/mvHm0JglegDyRewi3b4wkEFWfiz.jpg	A	4	2003
+s	Agora é Que São Elas	https://image.tmdb.org/t/p/w185/qDIewnQCQyn9qfxyJ3oXkFBe9SJ.jpg	A	6	2003
+s	Alegrifes e Rabujos	https://image.tmdb.org/t/p/w185/n4ASUpdccOUmSo5noHze2FwSe9f.jpg	A	6	2003
+s	Amor Real	https://image.tmdb.org/t/p/w185/mOJvN5aEZ13a2E029O2StAYuOHZ.jpg	A	7	2003
+s	Anjos na América	https://image.tmdb.org/t/p/w185/rrV0kCmzcP8oB00gemSZDns90rb.jpg	A	9	2003
+s	Arquivo Morto	https://image.tmdb.org/t/p/w185/7WPgmTXqotx7fhULhKqzPp6DX1k.jpg	A	10	2003
+s	Arrested Development	https://image.tmdb.org/t/p/w185/2N238rhCY1V29DkjmyMocBjAQzw.jpg	A	10	2003
+s	As Tartarugas Mutantes Ninja	https://image.tmdb.org/t/p/w185/7Ig5DEBKDyiGZchsH5lMUrAsTLp.jpg	A	11	2003
+s	As Visões da Raven	https://image.tmdb.org/t/p/w185/gvmxbx3k5KfIJhL0JYdm7rNC8FH.jpg	A	11	2003
+s	Ashita No Nadja	https://image.tmdb.org/t/p/w185/teeVmgBKlB97nN6ZVHGfemRcY3I.jpg	A	11	2003
+s	Big Brother Brasil A Eliminacao	https://image.tmdb.org/t/p/w185/hLpMcLL96VG8S8BSrKVbLVUkczI.jpg	B	2	2003
+s	Carga Pesada	https://image.tmdb.org/t/p/w185/9jz89yRGaizbKJZN9CV7697U4B8.jpg	C	0	2003
+s	Carnivàle	https://image.tmdb.org/t/p/w185/5pKvfZ3qLuKJd8PQfKcPxN9jTO9.jpg	C	1	2003
+s	Case	https://image.tmdb.org/t/p/w185/7WPgmTXqotx7fhULhKqzPp6DX1k.jpg	C	1	2003
+s	Celebridade	https://image.tmdb.org/t/p/w185/w1ROW7YvjoPVkQJ6P1yp6rLNOTS.jpg	C	2	2003
+s	Chocolate com Pimenta	https://image.tmdb.org/t/p/w185/vPh5Fo4ptnHrI8Ku0QplHrSoeDe.jpg	C	3	2003
+s	Chrno Crusade	https://image.tmdb.org/t/p/w185/oqmCYHEqiEhArl0hFx7xoWlyCCc.jpg	C	3	2003
+s	Dead like me: a morte lhe cai bem	https://image.tmdb.org/t/p/w185/92pJimSg6exk0Dt5u5XB1O5DZtz.jpg	D	1	2003
+s	Dois Homens e Meio	https://image.tmdb.org/t/p/w185/b53xHGj5Ys6O81D5v10mZQEPNSR.jpg	D	3	2003
+s	Duck Dodgers	https://image.tmdb.org/t/p/w185/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg	D	4	2003
+s	Duelo Xiaolin		D	4	2003
+s	Estética	https://image.tmdb.org/t/p/w185/xdbW8xCAxzEhNmhF1XsfG7FDfvI.jpg	E	1	2003
+s	Fera Sagrada	https://image.tmdb.org/t/p/w185/60PTkqKGorxLkE4mYv71y1XzKzG.jpg	F	1	2003
+s	Fullmetal Alchemist	https://image.tmdb.org/t/p/w185/hdTArWU0WEuaqXULBE4GzbhyqhI.jpg	F	2	2003
+s	Green Green	https://image.tmdb.org/t/p/w185/kooX3WmmitM1EtrBMj7uz9dUr1Y.jpg	G	2	2003
+s	Gungrave	https://image.tmdb.org/t/p/w185/eQGKeSr72LSpnkW1ShI0zkCka8A.jpg	G	2	2003
+s	Homem-Aranha: A Nova Série Animada	https://image.tmdb.org/t/p/w185/3usWTIHbatfLcjhhu41e2gBtuX2.jpg	H	2	2003
+s	Jewel in the Palace	https://image.tmdb.org/t/p/w185/wTiBK9Fj0qIXgkgYiPHZ0HoXfnh.jpg	J	0	2003
+s	Joan de Arcadia	https://image.tmdb.org/t/p/w185/AdSIHbGVuHGrdZs5BXajiCwep75.jpg	J	0	2003
+s	Joan of Arcadia	https://image.tmdb.org/t/p/w185/AdSIHbGVuHGrdZs5BXajiCwep75.jpg	J	0	2003
+s	Kino's Journey	https://image.tmdb.org/t/p/w185/urwmH3xBtACPPvv4RNJZnQo7WWv.jpg	K	1	2003
+s	Kubanacan	https://image.tmdb.org/t/p/w185/z1lzG8OkgHOTyrcFrNSp9gBkcUA.jpg	K	1	2003
+s	Lances da Vida	https://image.tmdb.org/t/p/w185/bbbZbsurFfpHV6xNI81WI97Ib2t.jpg	L	0	2003
+s	Last Exile	https://image.tmdb.org/t/p/w185/eJpGLLUoc2cYI6mxobHcmBCKHwk.jpg	L	0	2003
+s	Lenda Lunar Tsukihime	https://image.tmdb.org/t/p/w185/vhWzvV2Htkg0vHDG7hxBzdtR47o.jpg	L	1	2003
+s	Lilo e Stitch: A Série	https://image.tmdb.org/t/p/w185/plwazYXel3bm2h2cSNr2Jhijw4J.jpg	L	1	2003
+s	Maburaho	https://image.tmdb.org/t/p/w185/o12UrtLK2HJfcmrnbh4z9qSBcDC.jpg	M	0	2003
+s	Milo	https://image.tmdb.org/t/p/w185/pTdkmbhiIxUVR4Kb0ZurKT9aTJj.jpg	M	3	2003
+s	Mouse	https://image.tmdb.org/t/p/w185/gkpmWxp8svFFBiJ1Wenwe6ZBk24.jpg	M	5	2003
+s	Mulheres Apaixonadas	https://image.tmdb.org/t/p/w185/f7xttU79eOEm8YOu4DCONvbPtNX.jpg	M	5	2003
+s	Narue No Sekai	https://image.tmdb.org/t/p/w185/1zkd9OX27slmkltxZ6eOlIQLe3F.jpg	N	0	2003
+s	NCIS: Investigação Naval	https://image.tmdb.org/t/p/w185/abjNx4jqvaJn5UvsuLaBVRVndyJ.jpg	N	0	2003
+s	Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion	https://image.tmdb.org/t/p/w185/fsVDu9LyQKHnonq6hNtGI7U8WZM.jpg	N	0	2003
+s	Nip Tuck	https://image.tmdb.org/t/p/w185/xdbW8xCAxzEhNmhF1XsfG7FDfvI.jpg	N	1	2003
+s	O.C.: Um Estranho no Paraíso	https://image.tmdb.org/t/p/w185/elkSBWzyZZzHeKqNQnQ6ymZDIzq.jpg	O	4	2003
+s	Onegai Twins	https://image.tmdb.org/t/p/w185/dSbVSQMEIbdzqGm6PV4P9wrcgK4.jpg	O	5	2003
+s	Planetes	https://image.tmdb.org/t/p/w185/aNAKil77bilNxt7fJpt3yBp1TQs.jpg	P	2	2003
+s	Real Time with Bill Maher	https://image.tmdb.org/t/p/w185/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg	R	0	2003
+s	Scrapped Princess	https://image.tmdb.org/t/p/w185/iGhK7nsUsiHcGv1tvIBPjzDLabC.jpg	S	1	2003
+s	Segredos da Bruxinha Sabrina	https://image.tmdb.org/t/p/w185/x82BNRrjMHIxHZak8RiitDTwCc2.jpg	S	1	2003
+s	Shinkon Gattai Godannar	https://image.tmdb.org/t/p/w185/hxLSJ7IWB4tyQUxMED73LQm4DPk.jpg	S	3	2003
+s	Sonic X	https://image.tmdb.org/t/p/w185/dZWX141b1PVOyKyyDYaisC2uRZM.jpg	S	4	2003
+s	Takahashi Rumiko Gekijou	https://image.tmdb.org/t/p/w185/w9iWKySakelL4Ugat27Cvtzc1Ce.jpg	T	0	2003
+s	Terra dos Meninos Pelados	https://image.tmdb.org/t/p/w185/mvHm0JglegDyRewi3b4wkEFWfiz.jpg	T	1	2003
+s	Texhnolyze	https://image.tmdb.org/t/p/w185/kNHeuQIczfl3CIJOiF8yFu1Hz9I.jpg	T	1	2003
+s	The O C - Um Estranho No Paraiso	https://image.tmdb.org/t/p/w185/elkSBWzyZZzHeKqNQnQ6ymZDIzq.jpg	T	3	2003
+s	Transformers: Armada	https://image.tmdb.org/t/p/w185/eUEQT6mFi8OpLaVdA3as6l6VYxf.jpg	T	6	2003
+s	Wolf's Rain	https://image.tmdb.org/t/p/w185/hrD4XmUU71lLMN6MBoBaARJ63dm.jpg	W	0	2003
+s	Yami To Boushi To Hon No Tabibito	https://image.tmdb.org/t/p/w185/1wuiLWbzoXjP6UBMM44EAQgPlRJ.jpg	Y	0	2003
+s	Zatch Bell!	https://image.tmdb.org/t/p/w185/jenzNd6ILceH2q8CTZekIzrhalb.jpg	Z	0	2003

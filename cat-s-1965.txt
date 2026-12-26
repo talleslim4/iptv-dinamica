@@ -1,0 +1,4 @@
+s	A Formiga Atômica	https://image.tmdb.org/t/p/w185/grzuwiDgYJYg7bUqsTsIYQnWtIV.jpg	A	1	1965
+s	Agente 86	https://image.tmdb.org/t/p/w185/czVnqeZZVBoniOO3iYB3nSvuSWO.jpg	A	6	1965
+s	Esquilo Sem Grilo	https://image.tmdb.org/t/p/w185/d7reQgA0XB2mDzhuj0Gnajtmltn.jpg	E	1	1965
+s	Guerra Sombra e Agua Fresca	https://image.tmdb.org/t/p/w185/aI80FbexrIZ4E9HYkd9BkoMrZML.jpg	G	2	1965

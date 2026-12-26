@@ -1,0 +1,13 @@
+s	Amor com Amor se Paga	https://image.tmdb.org/t/p/w185/gsJf1DufI9y19iQTsr1VwEgMtvY.jpg	A	8	1984
+s	Freud	https://image.tmdb.org/t/p/w185/74YUDyj091GVcKsq3N4EoRSDIP9.jpg	F	2	1984
+s	Livre Para Voar	https://image.tmdb.org/t/p/w185/xm6zBDWJuHPDoFpguImipqmLAWa.jpg	L	1	1984
+s	Miami Vice	https://image.tmdb.org/t/p/w185/b5kLqC6eDiA17nq3jr1Vi340Kns.jpg	M	3	1984
+s	Padre Cicero	https://image.tmdb.org/t/p/w185/vlkU2OFhbPPJy5WVOVjkbtckzFH.jpg	P	0	1984
+s	Pole Position		P	2	1984
+s	Punho da Estrela do Norte	https://image.tmdb.org/t/p/w185/9eWhWYIcr1gFHAOz4m5xMAew8gZ.jpg	P	4	1984
+s	Punky, a Levada da Breca	https://image.tmdb.org/t/p/w185/2ZVmXNThTccZ4rKUfe1C1QZDwTe.jpg	P	4	1984
+s	Retrato Falado	https://image.tmdb.org/t/p/w185/g8WfEecQXm0sjJZKlvg5r7sBmiL.jpg	R	1	1984
+s	Turbo Man		T	7	1984
+s	V: Os Extraterrestres no Planeta Terra	https://image.tmdb.org/t/p/w185/k1d8jTsE5hpg1mea3K4eBfVyyP4.jpg	V	0	1984
+s	Vereda Tropical	https://image.tmdb.org/t/p/w185/ztyooYP5RsznEY8gPSsdYFOmquk.jpg	V	0	1984
+s	Águia de Fogo		A	12	1984

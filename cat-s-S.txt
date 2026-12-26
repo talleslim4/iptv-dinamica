@@ -1,0 +1,861 @@
+s	S&X	https://image.tmdb.org/t/p/w185/t2GUMa1wHtJvr7uEll38Y4KySDY.jpg	S	0	2026
+s	s.CRY.ed	https://image.tmdb.org/t/p/w185/qjTNWCwl1fZuYjkJMHg4kYNUpPF.jpg	S	7	2001
+s	S.M.A.S.H.! Acampamento de Super-Heróis	https://image.tmdb.org/t/p/w185/jR2I7EsBfBIYI0Yb3SIjmFAV1Za.jpg	S	0	2022
+s	S.W.A.T.		S	0	
+s	S.W.A.T. Exiles	https://image.tmdb.org/t/p/w185/pPiEujhVa2MBSowmvnNWqEzxH0x.jpg	S	0	2026
+s	S.W.A.T.: Força de Intervenção	https://image.tmdb.org/t/p/w185/byFarhK0Wxmf9mSOOR9ZQ31sShJ.jpg	S	0	2017
+s	Sabadou com Virginia	https://image.tmdb.org/t/p/w185/p0BoG6JfPaIHWMRH3E5RW7IW6NQ.jpg	S	0	2024
+s	Saber Marionette J	https://image.tmdb.org/t/p/w185/n3LApkobOxCK7z1jjfTAWiHiTpz.jpg	S	0	1996
+s	Sabiiro no Armor Reimei	https://image.tmdb.org/t/p/w185/sLS4zQgGoFdWqss9TrEfaYMGmkF.jpg	S	0	2022
+s	Sabikui Bisco	https://image.tmdb.org/t/p/w185/hT9DTlUZxyq96Kuo0b9yEGYZrj9.jpg	S	0	2022
+s	Sabor Caseiro com Antoni Porowski	https://image.tmdb.org/t/p/w185/koqiIz3e783rmNdDjli8jDnwitn.jpg	S	0	2025
+s	Sabores da Fazenda com Molly	https://image.tmdb.org/t/p/w185/6z4xAt1ApAg0ZflX3h3lAySJ1jk.jpg	S	0	2018
+s	Sabores Extremos com Gordon Ramsay	https://image.tmdb.org/t/p/w185/3sizm6BZnKa7cMUtGSzdURjmi6n.jpg	S	0	2019
+s	Sabores Extremos com Gordon Ramsay: Aventuras Extremas	https://image.tmdb.org/t/p/w185/a6GVT4Y0trqWaI4L4cOMqv8cbnU.jpg	S	0	2022
+s	Sabrina, a Aprendiz de Feiticeira	https://image.tmdb.org/t/p/w185/vVZbJeahxbLWRkEV32miB5xYfQi.jpg	S	0	1996
+s	Sacred Seven	https://image.tmdb.org/t/p/w185/kTYUHmTcH5UdmBhOr9Ry85C9GUw.jpg	S	0	2011
+s	Sacrifício de Sangue	https://image.tmdb.org/t/p/w185/oon01DL0xEMBerpC92YFqwZdacy.jpg	S	0	2026
+s	SAF3: Força de Resgate	https://image.tmdb.org/t/p/w185/vzAXy5vA8G1tMAfEwhH2lZyjIs6.jpg	S	0	2013
+s	Safe	https://image.tmdb.org/t/p/w185/lrA2SSoWp3zzb0MBdjWKCVN0qEF.jpg	S	0	2018
+s	Safe Harbour	https://image.tmdb.org/t/p/w185/ae8y7TD07tdnA1l5Uu3fFYbDT76.jpg	S	0	2018
+s	Safir	https://image.tmdb.org/t/p/w185/ngAgkMrVQyBhiuhIK3zg1tmravS.jpg	S	0	2023
+s	Saga of Tanya the Evil	https://image.tmdb.org/t/p/w185/y0NcqaEx6Md4MPcDWHAr8e5CQfF.jpg	S	0	2017
+s	Sagrada Família	https://image.tmdb.org/t/p/w185/ix8jtlM3cdUSrUtHLi2COKigh3O.jpg	S	0	2022
+s	Sagrada Reset		S	0	
+s	Sai de Baixo	https://image.tmdb.org/t/p/w185/s5ZehoCj2uuHGHn9Xz1lZ3KfkmZ.jpg	S	0	1996
+s	Saideira	https://image.tmdb.org/t/p/w185/o06xTUCbtQitsn68bzNBQuF0bqc.jpg	S	0	2017
+s	Saihate no Paladin	https://image.tmdb.org/t/p/w185/7Dh4SnIwj016uyK9mkABtX9tgN1.jpg	S	0	2021
+s	Saiki Kusuo no Psi nan	https://image.tmdb.org/t/p/w185/hqOIldYJTq8eI1APi4tx4rZuiHe.jpg	S	0	2016
+s	Saiki Kusuo no Psi-nan: Reativado	https://image.tmdb.org/t/p/w185/r4hhIRzLSTU3GFImxPn3q6gSEhz.jpg	S	0	2019
+s	Saikyou Onmyouji no Isekai Tenseiki	https://image.tmdb.org/t/p/w185/czPKN4hxAK1l3derOKEA0bKh8ac.jpg	S	0	2023
+s	Saikyoushu no Nekomimi Shoujo to Deau	https://image.tmdb.org/t/p/w185/zR4to7glpmL6nTBW0ZkrrKGtk5K.jpg	S	0	2022
+s	Sailor Moon	https://image.tmdb.org/t/p/w185/zc6RQu0ptwam2Ng1OJJrR62kGxU.jpg	S	0	1992
+s	Sailor Moon Crystal	https://image.tmdb.org/t/p/w185/1jeC3TXZ1YoIeGyS5QeMO4Dn4fl.jpg	S	0	2014
+s	Saindo do Armário com Colton Underwood	https://image.tmdb.org/t/p/w185/gnbMMccZKioIVZPEnuhglnNKc6w.jpg	S	0	2021
+s	Saint X	https://image.tmdb.org/t/p/w185/wViKoQ7njLujruFWBMY5NUzj7EV.jpg	S	0	2023
+s	Saints & Strangers	https://image.tmdb.org/t/p/w185/mhsaftBLNIQ5mcMgVhFtqc0ANYV.jpg	S	0	2015
+s	Saint☆Oniisan		S	0	
+s	Saiunkoku Monogatari	https://image.tmdb.org/t/p/w185/fA3JUDscpdclK3dh8HjWlUaUFX5.jpg	S	0	2006
+s	Saiyuki		S	0	
+s	SAKAMOTO DAYS	https://image.tmdb.org/t/p/w185/qTNIxDIzKjLLuS17fxdXjcKAlW7.jpg	S	0	2025
+s	Sakugan	https://image.tmdb.org/t/p/w185/h4v0id7U9YL8se3kIviAqyMNiqe.jpg	S	0	2021
+s	Sakuna: Of Rice and Ruin	https://image.tmdb.org/t/p/w185/ghEpUIu7PSQTnkNmU0B4jY2KkiT.jpg	S	0	2024
+s	Sakura Quest	https://image.tmdb.org/t/p/w185/eowqcuLgHyJHIY8v9Es6tEiOHHl.jpg	S	0	2017
+s	Sakura Trick	https://image.tmdb.org/t/p/w185/2Sm1bZSJ8UX1m8mWy8iaSOmexY0.jpg	S	0	2014
+s	Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru	https://image.tmdb.org/t/p/w185/jo2mo1ZFGHf4kyQ0shUftser1Lt.jpg	S	0	2015
+s	Sala de Aula dos Heróis	https://image.tmdb.org/t/p/w185/pYLG2vRGQnklJpFBgjazQaCTDB4.jpg	S	0	2023
+s	Sala de Emergência: Casos Bizarros	https://image.tmdb.org/t/p/w185/hR2VKNjbpyga13uFitNCkByOYHa.jpg	S	0	2022
+s	Salaryman’s Club	https://image.tmdb.org/t/p/w185/xyKyGIsr0WYJGIwJUbnOJZv6s9h.jpg	S	0	2022
+s	Salem	https://image.tmdb.org/t/p/w185/nzdjFd9Q9I7wPdae33IqL6rwIC9.jpg	S	0	2014
+s	Salish e Jordan Matter	https://image.tmdb.org/t/p/w185/7OAira31G4FLCG64cIdUe9R7UIj.jpg	S	0	2026
+s	Sally: Fisiculturismo e Assassinato	https://image.tmdb.org/t/p/w185/rkuzIXNpwW5qAe82ZQEmUdYdxQc.jpg	S	0	2022
+s	Salsicha e Scooby Atrás das Pistas	https://image.tmdb.org/t/p/w185/8zlUvWnU0OR3d8ud5sR6aJfHOc1.jpg	S	0	2006
+s	Salvador	https://image.tmdb.org/t/p/w185/8pLnnRB2qG1vZHXpjm2gVFNyUX.jpg	S	0	2026
+s	Salvando Reformas com Jasmine Roth	https://image.tmdb.org/t/p/w185/xwOAHPu22rmnID9b7z2TcqjTxYJ.jpg	S	0	2020
+s	Salvation	https://image.tmdb.org/t/p/w185/hXCd9FUT7ZjoB390cGioVhEiXOB.jpg	S	0	2017
+s	Salve Jorge	https://image.tmdb.org/t/p/w185/uyG1iWsAGX7K7o0iTVKGEVT2RPR.jpg	S	0	2012
+s	Salve Meu Restaurante!	https://image.tmdb.org/t/p/w185/uwXD3SS9CVZbRpJjFUpiKzqGuOB.jpg	S	0	2021
+s	Salve-se Quem Puder	https://image.tmdb.org/t/p/w185/qyhHrk9dq116KJ6jaa3tucIl3H0.jpg	S	0	2020
+s	Salário Mínimo	https://image.tmdb.org/t/p/w185/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg	S	0	2026
+s	Sam e Cat	https://image.tmdb.org/t/p/w185/eBYDJlWtVM7JVDhN8pRDuITNDKC.jpg	S	0	2013
+s	Sam e Colby: Investigadores Paranormais	https://image.tmdb.org/t/p/w185/htpwxP4F3Zi3eHRHugWCz1KkKIO.jpg	S	0	2026
+s	Sam: Um Saxão		S	0	
+s	Samantha	https://image.tmdb.org/t/p/w185/4gShH5Fj3N5LdbhRpRVr6h8yJJm.jpg	S	0	
+s	Sammy's Children's Day		S	0	
+s	Sampa	https://image.tmdb.org/t/p/w185/jio1yLtSfA6CMWmhHI16zkFCN1x.jpg	S	0	1988
+s	Samurai 7	https://image.tmdb.org/t/p/w185/LlW1lmRT2RKVLgm3s9huGgd5U3.jpg	S	0	2004
+s	Samurai Champloo	https://image.tmdb.org/t/p/w185/gLFshfLjPIlY0f6LeCZyv8PDl6V.jpg	S	0	2004
+s	Samurai de Olhos Azuis	https://image.tmdb.org/t/p/w185/kgRZ9g4fnDRToxrUsWqEyCW4wbV.jpg	S	0	2023
+s	Samurai Girl Ran		S	0	
+s	Samurai Girls	https://image.tmdb.org/t/p/w185/3FeLHQChvAMElHPGsYKDWslTaK6.jpg	S	0	2010
+s	Samurai Jack	https://image.tmdb.org/t/p/w185/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg	S	0	2001
+s	Samurai Warriors	https://image.tmdb.org/t/p/w185/sUXl2rAImCQdxxVyET3vAI7CrUR.jpg	S	0	1988
+s	Samurai X	https://image.tmdb.org/t/p/w185/vagV7MDOzLVS1bvbHRtWiSpHmru.jpg	S	0	1996
+s	SAND LAND A SERIE	https://image.tmdb.org/t/p/w185/ttjlPYnxLQ48pEFGVFFmz4ukcM8.jpg	S	0	2024
+s	SANDA	https://image.tmdb.org/t/p/w185/5Nfdb0I8Az6rwSOtS4K0HnsHEd4.jpg	S	0	2025
+s	Sanditon	https://image.tmdb.org/t/p/w185/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg	S	0	2019
+s	Sandman	https://image.tmdb.org/t/p/w185/5k1PlMiep3mg1BwIc7P4RZlu3WI.jpg	S	0	2022
+s	Sandman / The Sandman	https://image.tmdb.org/t/p/w185/5k1PlMiep3mg1BwIc7P4RZlu3WI.jpg	S	0	2022
+s	Sandokan	https://image.tmdb.org/t/p/w185/knEfDIVlJpoYAFQYlbOr78uDIqq.jpg	S	0	2025
+s	Sandy & Junior	https://image.tmdb.org/t/p/w185/aJryWpNBVbMD848Q62NkJCq3Gjq.jpg	S	0	1999
+s	Sandy & Junior- A História	https://image.tmdb.org/t/p/w185/rp0ZjQDKUHNyXF2imPs71pDt9WR.jpg	S	0	2020
+s	Sandy e Junior	https://image.tmdb.org/t/p/w185/aJryWpNBVbMD848Q62NkJCq3Gjq.jpg	S	0	1999
+s	Sangue & Realeza	https://image.tmdb.org/t/p/w185/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg	S	0	2022
+s	Sangue Azul	https://image.tmdb.org/t/p/w185/ovcXCEON7zvzAfJZKOywW132JwB.jpg	S	0	2010
+s	Sangue Bom	https://image.tmdb.org/t/p/w185/v2hfZIieEpl9W0br2FuOhBOzqlE.jpg	S	0	2013
+s	Sangue e Tesouro	https://image.tmdb.org/t/p/w185/xbWqfPKBhqOZQEGq7HdDkX0Bjib.jpg	S	0	2019
+s	Sangue e Água	https://image.tmdb.org/t/p/w185/wYy8XSYQQAjgTT98qkR3WkeVsen.jpg	S	0	2020
+s	Sangue Novo	https://image.tmdb.org/t/p/w185/1VZ3kUF8AET7L3AXcEiuRHTS1m.jpg	S	0	2016
+s	Sankarea	https://image.tmdb.org/t/p/w185/tksIwtOg3Rb6k5A0QjGP9ZdjMts.jpg	S	0	2012
+s	Sanrio Boys	https://image.tmdb.org/t/p/w185/wml6rxWR7OJvJsNUS0WbDmwqrxF.jpg	S	1	2018
+s	Sansão e Dalila	https://image.tmdb.org/t/p/w185/3bdxncan9iyCtQkgy1NwILR6h9A.jpg	S	1	2011
+s	Santa Cecilia & Padre Lawrence		S	1	
+s	Santa Clarita Diet	https://image.tmdb.org/t/p/w185/5rBjNm2sRubaXKBnU904NInFi7P.jpg	S	1	2017
+s	Santa Evita	https://image.tmdb.org/t/p/w185/jc9rB1qmw2aCsekYrCpsq31opko.jpg	S	1	2022
+s	Santiago dos Mares	https://image.tmdb.org/t/p/w185/ktvIQi6HRLLbCO5GbLUYyaT0w44.jpg	S	1	2020
+s	Santita	https://image.tmdb.org/t/p/w185/l7lm7YgiF2LyU3vb9izy7dxSk9h.jpg	S	1	2026
+s	Santo	https://image.tmdb.org/t/p/w185/iVMyt9nXneQwqTAKNjQ500OslSn.jpg	S	1	2022
+s	Santo Forte	https://image.tmdb.org/t/p/w185/u3wAko9S1mhE7GZ7fFUWtm2uJQ6.jpg	S	1	2015
+s	Santo Maldito	https://image.tmdb.org/t/p/w185/9L33vsmgzfPxxRdK2zMVAx6kO6C.jpg	S	1	2023
+s	Santo Negócio	https://image.tmdb.org/t/p/w185/sv6XxYblK99shoVkPI3uMa3bA4.jpg	S	1	2026
+s	Santos Dumont	https://image.tmdb.org/t/p/w185/4yVtl6XcxT2kaFel8YP8o0l0yf2.jpg	S	1	2019
+s	Santuário do Sumô	https://image.tmdb.org/t/p/w185/6QcXIO7aimASgrfzFouA976B9Xz.jpg	S	1	2023
+s	Sara: A Mulher nas Sombras	https://image.tmdb.org/t/p/w185/dmEXwLTDQXQ1QRc6VqvNEFUotZf.jpg	S	1	2025
+s	Saramandaia	https://image.tmdb.org/t/p/w185/9QzQF0os6mQKVPxlFvMHTsScUuN.jpg	S	1	2013
+s	Sarazanmai	https://image.tmdb.org/t/p/w185/5Y0nnKD21bKwvABtZaB1TeXqplA.jpg	S	1	2019
+s	Sasaki and Miyano	https://image.tmdb.org/t/p/w185/uM98eGOKSKxWmWJ9XrqATzKP82m.jpg	S	1	2022
+s	Sasaki and Peeps	https://image.tmdb.org/t/p/w185/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg	S	1	2024
+s	Sasameki Koto	https://image.tmdb.org/t/p/w185/ilxH4QQFrxtTiU1XMF6moQftVW0.jpg	S	1	2009
+s	Sasayaku You ni Koi wo Utau	https://image.tmdb.org/t/p/w185/xWStcaXFVsu7iyJovp6spxZplWG.jpg	S	1	2024
+s	Sassaricando	https://image.tmdb.org/t/p/w185/apf7jsX5IzktDG3T9TDUnpEFr8y.jpg	S	1	1987
+s	Saturdays: Pista de Patinação	https://image.tmdb.org/t/p/w185/vKSDABWXgmRcy6gJf6Bs4PMDfbX.jpg	S	1	2023
+s	Saudade de Voce	https://image.tmdb.org/t/p/w185/ohhiUAm75STvI9IFs7qXAeD4RHh.jpg	S	1	2023
+s	Saving 80,000 Gold in Another World for My Retirement	https://image.tmdb.org/t/p/w185/eW7WipQUnl4zFEqGyoZxDvhgMYK.jpg	S	1	2023
+s	Saving Hope		S	1	2012
+s	Say \"I love you.\"	https://image.tmdb.org/t/p/w185/ctTbPg3J42fwnwKbHgqnqhxvcAf.jpg	S	0	2012
+s	Saúdem Todos o Rei Julien	https://image.tmdb.org/t/p/w185/tsE6Dbx7aejDDmAy4DX55YxE8pT.jpg	S	1	2014
+s	Scandal	https://image.tmdb.org/t/p/w185/rBV41EhFwidmRVHfbuHOWqS5Md.jpg	S	1	
+s	Scandal Love	https://image.tmdb.org/t/p/w185/hwBQuhP9ntGR7nUL5DOE1vgpwpe.jpg	S	1	2026
+s	Scandal Os Bastidores do Poder	https://image.tmdb.org/t/p/w185/rBV41EhFwidmRVHfbuHOWqS5Md.jpg	S	1	2012
+s	Scarlet Nexus	https://image.tmdb.org/t/p/w185/lMNT7ayoBldk3Jz42SK5I1G2gf7.jpg	S	1	2021
+s	Scarpetta: Médica Legista	https://image.tmdb.org/t/p/w185/c5voZtjGOFNwACwQQNoN1GTN9vC.jpg	S	1	2026
+s	Scenes from a Marriage	https://image.tmdb.org/t/p/w185/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg	S	1	2021
+s	Schitt's Creek	https://image.tmdb.org/t/p/w185/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg	S	1	2015
+s	Schmigadoon!	https://image.tmdb.org/t/p/w185/8DQT5D6LFwkhQqTXUfhDBEBUvtr.jpg	S	1	2021
+s	School Babysitters		S	1	
+s	School Days	https://image.tmdb.org/t/p/w185/cBQEXNsxQrecTazuzwBIglWzKd6.jpg	S	1	2007
+s	School of Chocolate	https://image.tmdb.org/t/p/w185/mJe4JUiH3qz40eXT6wQ1zd6dA3O.jpg	S	1	2021
+s	School Rumble	https://image.tmdb.org/t/p/w185/qiKPFfRNoKfqz1MQCMxPs0fiXrH.jpg	S	1	2004
+s	School-Live!		S	1	
+s	Schooled	https://image.tmdb.org/t/p/w185/v3lhBc4mxdctDpA6GWxl4QTk0Oh.jpg	S	1	2019
+s	Schwarzes Marken	https://image.tmdb.org/t/p/w185/76eOzNrqWWmOMte87S5rTt9XrxN.jpg	S	1	2016
+s	Science Fell in Love, So I Tried to Prove it	https://image.tmdb.org/t/p/w185/pokU2f5EgD5E6EJoK9jhfbkQNXe.jpg	S	1	2020
+s	Scissor Seven	https://image.tmdb.org/t/p/w185/jz9ii5sft8l6zP3lzu51xNWmgiO.jpg	S	1	2018
+s	Scooby-Doo e Convidados	https://image.tmdb.org/t/p/w185/zegzuP8lJP2AIHqGgDbLraZLzhQ.jpg	S	1	2019
+s	Scooby-Doo e Scooby-Loo	https://image.tmdb.org/t/p/w185/4Qbn97SvuPScCynn64zOED3uzH3.jpg	S	1	1979
+s	Scooby-Doo! Mistério S/A	https://image.tmdb.org/t/p/w185/75ZldxGKFQDRHFn2G6FngCvlVzu.jpg	S	1	2010
+s	Scooby-Doo! Mistério SA	https://image.tmdb.org/t/p/w185/75ZldxGKFQDRHFn2G6FngCvlVzu.jpg	S	1	2010
+s	Scooby-Doo, Cadê Você	https://image.tmdb.org/t/p/w185/5rBWTxbbdzHj5sIYCeM3TavnG6n.jpg	S	1	1969
+s	Scooped Up by an S-Rank Adventurer!	https://image.tmdb.org/t/p/w185/nE1roPkXMjTpGNSuN1mjWsm9DNN.jpg	S	1	2025
+s	Scorpion: Serviço de Inteligência	https://image.tmdb.org/t/p/w185/5acwKdNstC1118aglQYY3dEeW1v.jpg	S	1	2014
+s	Scott Pilgrim: A Série	https://image.tmdb.org/t/p/w185/rsYIfv87omjFZlVoKqzXZrEyk2k.jpg	S	1	2023
+s	Scrapped Princess	https://image.tmdb.org/t/p/w185/iGhK7nsUsiHcGv1tvIBPjzDLabC.jpg	S	1	2003
+s	Scream	https://image.tmdb.org/t/p/w185/cTRUcUnAydqboYfis0IhhY1edDt.jpg	S	1	2015
+s	Scream Queens	https://image.tmdb.org/t/p/w185/yeayXZYSU8xdmC8i5g5jTdxeggp.jpg	S	1	2015
+s	Scripting Your Destiny	https://image.tmdb.org/t/p/w185/Atz618CXrtD4Rx3NkSfJGZKRqoI.jpg	S	1	2021
+s	Scrubs	https://image.tmdb.org/t/p/w185/76dabsXy5SpOXDm7a5m8zdprD8Q.jpg	S	1	2026
+s	Scum of the Brave	https://image.tmdb.org/t/p/w185/zUdByBz1zWn4Prgw5nkVmgfFzfI.jpg	S	1	2026
+s	SD Gundam World: Sangoku Souketsuden	https://image.tmdb.org/t/p/w185/45tANzlxrGivKoIt5Fg9WD62oXQ.jpg	S	0	2019
+s	Se a Vida Te Der Tangerinas...	https://image.tmdb.org/t/p/w185/k42rlc5drUiSl9s8lqeM9dLjHQw.jpg	S	1	2025
+s	Se as Flores Falassem	https://image.tmdb.org/t/p/w185/hdeSBNSgGWr7TlLUFIFeWg6qbq7.jpg	S	1	2025
+s	Se Avexe Nao	https://image.tmdb.org/t/p/w185/doNibHR46dHUlFoDwBGnWcWssTE.jpg	S	1	2024
+s	Se Der um Biscoito a um Rato	https://image.tmdb.org/t/p/w185/4LFBMgWbWd6ZEhSOoNr7qn0FGm3.jpg	S	1	2015
+s	Se Desejos Matassem...	https://image.tmdb.org/t/p/w185/l7Yqgal5v7qa7DTfPpsLTYlehXc.jpg	S	1	2026
+s	Se eu fosse Luísa Sonza	https://image.tmdb.org/t/p/w185/uQPWq2D9GrsjMONgtdQKtlKAVqb.jpg	S	1	2023
+s	Se Eu Não Tivesse Te Conhecido	https://image.tmdb.org/t/p/w185/nTtdxa1KkNVqecsAxiijr3AGX8t.jpg	S	1	2018
+s	Se Eu Soubesse	https://image.tmdb.org/t/p/w185/q78lIkCoHhYRfNCFguFJhjWbSrk.jpg	S	1	2022
+s	Se o Destino Quiser	https://image.tmdb.org/t/p/w185/pPujsQJWdj4WO86k5ZQFMPMB7ax.jpg	S	1	2023
+s	se Puder	https://image.tmdb.org/t/p/w185/jljveFwTYsMYfzxcLCds1MGIpeN.jpg	S	7	2009
+s	Se Sobreviver, Case	https://image.tmdb.org/t/p/w185/1j4uvfBoXsrAaUI5IiGzHBwL92R.jpg	S	1	2020
+s	Se Vira com Pouco - A Batalha	https://image.tmdb.org/t/p/w185/1bEIPRxUztuEvhaGEwK32pkIza5.jpg	S	1	
+s	Se É Terça-Feira... É Assassinato	https://image.tmdb.org/t/p/w185/4bpdayTfETfHUnaceR0aGYhwUzK.jpg	S	1	2026
+s	SEAL Team	https://image.tmdb.org/t/p/w185/5VHLhwr9eBZEi8yVM5fRo7XMFGF.jpg	S	0	2017
+s	SEAL Team: Soldados de Elite	https://image.tmdb.org/t/p/w185/5VHLhwr9eBZEi8yVM5fRo7XMFGF.jpg	S	0	2017
+s	Sean Combs: O Acerto de Contas	https://image.tmdb.org/t/p/w185/nUsVwVbyZblclvNvsfuCljI4QxD.jpg	S	1	2025
+s	Search Party	https://image.tmdb.org/t/p/w185/8ldHjc3Hx29NKK0bfgaYZkIwQWN.jpg	S	1	2016
+s	Search WWW	https://image.tmdb.org/t/p/w185/s34j381n5B4oARTQ5pctFORZVfS.jpg	S	1	2019
+s	SEC: Sábados de Futebol Americano Universitário	https://image.tmdb.org/t/p/w185/sFeiC0824EbDrhrr7pCc2UiSmdn.jpg	S	0	2025
+s	Second Chance	https://image.tmdb.org/t/p/w185/vXQXjPQ0qq5caOSvTElc9UMp6Rf.jpg	S	1	2016
+s	Second Chance Romance	https://image.tmdb.org/t/p/w185/eQhBiO0ELLjOsUPW47ZEwEs62KU.jpg	S	1	2025
+s	Seconds	https://image.tmdb.org/t/p/w185/mexUP20U3sPzu8jfGeRIHzI3TUC.jpg	S	1	2018
+s	Secret Celebrity RuPaul's Drag Race		S	1	2020
+s	Secret Service	https://image.tmdb.org/t/p/w185/f7tksyddK3VvismfoWCwpXPqz0x.jpg	S	1	2026
+s	Secrets of the Silent Witch	https://image.tmdb.org/t/p/w185/bPSb5zhnEAz9X5qupp33rqTn9EE.jpg	S	1	2025
+s	Section Zero	https://image.tmdb.org/t/p/w185/oGXfKyYzh7IZO6bS5LIifQ0Sa0P.jpg	S	1	2016
+s	Sed de Venganza	https://image.tmdb.org/t/p/w185/7ucKT5fdCNATNHnAPkP0mjV2Shw.jpg	S	1	2024
+s	Seduced- Inside the NXIVM Cult	https://image.tmdb.org/t/p/w185/2algVl1riUbFcFBxxy1Ops6FNM7.jpg	S	1	2020
+s	Sedução Mortal	https://image.tmdb.org/t/p/w185/jLYxv5RUFLgGkYPkwd06D8XqUBR.jpg	S	1	2023
+s	See	https://image.tmdb.org/t/p/w185/lKDIhc9FQibDiBQ57n3ELfZCyZg.jpg	S	1	2019
+s	See You Tomorrow at the Food Court	https://image.tmdb.org/t/p/w185/rNyKMLB71VigA26JUoUmLZf5ium.jpg	S	1	2025
+s	See Your Love	https://image.tmdb.org/t/p/w185/nIBXuRZla7IcitXzlzN11GVWseU.jpg	S	1	2024
+s	Seeking Persephone		S	1	
+s	Segredos Aconteceram na Ilha da Lichia	https://image.tmdb.org/t/p/w185/58LPaOggdpSXoMkRfK8TM5jtozA.jpg	S	1	2025
+s	Segredos Aéreos da Segunda Guerra Mundial	https://image.tmdb.org/t/p/w185/2SWIZXtCi4rMyNdmLJ5heZY8GV8.jpg	S	1	2022
+s	Segredos da Bruxinha Sabrina	https://image.tmdb.org/t/p/w185/x82BNRrjMHIxHZak8RiitDTwCc2.jpg	S	1	2003
+s	Segredos da NASA	https://image.tmdb.org/t/p/w185/6w5zVDc6YyiSQZPtJXnboZ2lKfq.jpg	S	1	2012
+s	Segredos da Playboy	https://image.tmdb.org/t/p/w185/3swdg6EhlySCtCI9fTYUCSPgcIC.jpg	S	1	2022
+s	Segredos das Abelhas	https://image.tmdb.org/t/p/w185/8FrT2v3GMXkPouQl0FpbxLcLknb.jpg	S	1	2026
+s	Segredos das Bases Nazistas	https://image.tmdb.org/t/p/w185/deH8X7PW9t59h69gG9Q6sgDZbVM.jpg	S	1	2019
+s	Segredos das Múmias	https://image.tmdb.org/t/p/w185/pvX8uBNyIpdB2CCpv5QJWoBGGsb.jpg	S	1	2020
+s	Segredos de Família	https://image.tmdb.org/t/p/w185/nP2rqnnkCZz5U55I5xD1QqAeFSH.jpg	S	1	2024
+s	Segredos de Guerra	https://image.tmdb.org/t/p/w185/g4FFzub0ud62CMhmw7Hert4KAiP.jpg	S	1	2020
+s	Segredos do Arsenal de Espionagem	https://image.tmdb.org/t/p/w185/cwaMHkbIb82f2bQDZeNl2IxCfdw.jpg	S	1	2024
+s	Segredos do Fundo do Mar	https://image.tmdb.org/t/p/w185/eYlZXbcYH2Cq91oTWVnvm9b2TQw.jpg	S	1	2018
+s	Segredos do Miss América	https://image.tmdb.org/t/p/w185/7PM9KGMcefll2Gnqq5IerXr6GON.jpg	S	1	2023
+s	Segredos dos Elefantes	https://image.tmdb.org/t/p/w185/bccQ49tLytLMTNidM0rYXU7y0HV.jpg	S	1	2023
+s	Segredos dos Pinguins	https://image.tmdb.org/t/p/w185/fmDksdCY81WOVSmPKBREVwYGosh.jpg	S	1	2025
+s	Segredos dos Polvos	https://image.tmdb.org/t/p/w185/9IS81R4PWJDmcIiE4zcBmpBwhtK.jpg	S	1	2024
+s	Segredos e Crimes de Fred e Rose West	https://image.tmdb.org/t/p/w185/2GZvX8ulgMTuhxbKSbmiMUtGfT1.jpg	S	1	2025
+s	Segredos e Crimes de Jimmy Savile	https://image.tmdb.org/t/p/w185/u4LTjJPLqxo7Wb8Tno1GywTMOWX.jpg	S	1	2022
+s	Segredos em Sulphur Springs	https://image.tmdb.org/t/p/w185/uJmS24TMc8Z0f8lbE5we4Vva2cN.jpg	S	1	2021
+s	Segredos que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/zMf2M0S7wPp3wFVBysr1eNBHvUX.jpg	S	1	2022
+s	Segredos Sordidos Dean Corll e John Wayne Gacy	https://image.tmdb.org/t/p/w185/xTkvq2OTiwJ0eqznqj6WReJ7Xtg.jpg	S	1	
+s	Seguidores	https://image.tmdb.org/t/p/w185/lOh3ejcmXjM43iXpc0MhVj3M9ih.jpg	S	1	2020
+s	Segunda Chamada	https://image.tmdb.org/t/p/w185/gBQ1dIOZVy7ipPUEhIdIIAcZnCZ.jpg	S	1	2019
+s	Segunda Chance no Amor	https://image.tmdb.org/t/p/w185/b9x7UqVmR0voDOxvQKBHSgnf3nM.jpg	S	1	2025
+s	Segunda Chance: Academia de Ginástica	https://image.tmdb.org/t/p/w185/xbCDBBd4GgXPuO4yj9UK8ZdIvU0.jpg	S	1	2022
+s	Segunda Dama	https://image.tmdb.org/t/p/w185/70CdkSXYk81mWt8NBJAWowEMQNi.jpg	S	1	2014
+s	Segunda Guerra em Cores: Caminho para a Vitória	https://image.tmdb.org/t/p/w185/gmsjMpOuiTgXyhqFSP6k9MmiOnY.jpg	S	1	2021
+s	Segunda Guerra Mundial - Com Tom Hanks	https://image.tmdb.org/t/p/w185/yOTuMOr3iACTrbm0w1OrCRSewEg.jpg	S	1	2026
+s	Segundas Intenções	https://image.tmdb.org/t/p/w185/xDNaiJMtbVUIDLDYKpIvMXVMEFG.jpg	S	1	2024
+s	Segundo Sol	https://image.tmdb.org/t/p/w185/eDiqQFhJxnuAyPjdHRpOyt59XOI.jpg	S	1	2018
+s	Segurança em Jogo	https://image.tmdb.org/t/p/w185/hYxUVWBBA6onRNAftcwuUk0d7Vi.jpg	S	1	2018
+s	Segurança Nacional	https://image.tmdb.org/t/p/w185/ft4j3Zwy4zhyMVGijFFW7eTYUa5.jpg	S	1	2026
+s	Seguro para Divorciados	https://image.tmdb.org/t/p/w185/2xXA6B4EcTIUZ0GzX2ApaFjWyP2.jpg	S	1	2025
+s	Seijo no Maryoku wa Bannou Desu	https://image.tmdb.org/t/p/w185/ztvi5yCyuFBilG7SYE4zsG54O5w.jpg	S	1	2021
+s	Seiken Gakuin no Makentsukai	https://image.tmdb.org/t/p/w185/tXl07fRNFKBY4FUWB3WEWIbMWAv.jpg	S	2	2023
+s	Seikimatsu Occult Gakuin	https://image.tmdb.org/t/p/w185/ArVhRpCxv2BXd4QrfJ04zdjgZGS.jpg	S	2	2010
+s	Seikon no Qwaser	https://image.tmdb.org/t/p/w185/hjQJ2TKLilPqNE9r3cyZiJTl8cd.jpg	S	2	2010
+s	Seinfeld	https://image.tmdb.org/t/p/w185/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg	S	2	1989
+s	Seirei Gensouki Spirit Chronicles	https://image.tmdb.org/t/p/w185/zq07L28laGQpTRhaEDkb2deoSbf.jpg	S	2	2021
+s	Seiren	https://image.tmdb.org/t/p/w185/8OIypScBcXYXjFYnhOyCEmVg0nW.jpg	S	2	2017
+s	Seis irmaos Esquizofrenicos	https://image.tmdb.org/t/p/w185/kMTPltwLpDyKgf56xeiu99PEf9R.jpg	S	2	2024
+s	Seis Manos	https://image.tmdb.org/t/p/w185/gLIC5AigbrUYP2vHoBhmm687nnF.jpg	S	2	2019
+s	Seis Nações: Acesso Total	https://image.tmdb.org/t/p/w185/8wAm7KbPIIbyZcmIPBbO3xEQijA.jpg	S	2	2024
+s	Seis Não É Demais	https://image.tmdb.org/t/p/w185/c9gkdpc1zUIlmc520nsyN0BnQXo.jpg	S	2	2024
+s	Seis Punhos	https://image.tmdb.org/t/p/w185/gLIC5AigbrUYP2vHoBhmm687nnF.jpg	S	2	2019
+s	Seis Zeros	https://image.tmdb.org/t/p/w185/56X2nhHmGLmpSxZEhEkQ3Rqsa0A.jpg	S	2	2023
+s	Seja Meu Anjo	https://image.tmdb.org/t/p/w185/4bBPAvwOtOH1lVghH6gTEChN2Lo.jpg	S	2	2026
+s	Seja Meu Superastro	https://image.tmdb.org/t/p/w185/fJ6wGiHyi9FuatTXkwu0m0AOzzY.jpg	S	2	2023
+s	Seja Nosso Chef	https://image.tmdb.org/t/p/w185/zzCcRtdGkXzz3MO4maHNqPMRsa8.jpg	S	2	2020
+s	Seja Seu Cavaleiro	https://image.tmdb.org/t/p/w185/gxjI00OcRVqvNCPgE9MYVE1QvuQ.jpg	S	2	2024
+s	Sekai de Ichiban Tsuyoku Naritai!	https://image.tmdb.org/t/p/w185/uuHkeNgB5ZswoXNVmG9YTvUE6h2.jpg	S	2	2013
+s	Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru	https://image.tmdb.org/t/p/w185/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	S	2	2021
+s	Sekaiichi Hatsukoi	https://image.tmdb.org/t/p/w185/kv8Ds7MWYi3R057TNFsqeBWV2oF.jpg	S	2	2011
+s	Sekirei	https://image.tmdb.org/t/p/w185/72gRgK8t7FSqY3El41nguj272vR.jpg	S	2	2008
+s	Selection Project	https://image.tmdb.org/t/p/w185/kZsNPggW59mKcy5tEkuMRd5TkGF.jpg	S	2	2021
+s	Selena + Chef	https://image.tmdb.org/t/p/w185/97TlFTlUOMcqOeY8XXHw5N1LcLL.jpg	S	2	2020
+s	Selena + Restaurante	https://image.tmdb.org/t/p/w185/kHorWbe2Sule1KOpGCkdAEHeie9.jpg	S	2	2024
+s	Selena e Yolanda: Os Segredos Entre Elas	https://image.tmdb.org/t/p/w185/cKwxneT7476ky0nOz9Yx7dd1k9t.jpg	S	2	2024
+s	Selena: A Série	https://image.tmdb.org/t/p/w185/j4e3yAAc2sCtK9liKmHNsXVsgoF.jpg	S	2	2020
+s	Selenkay	https://image.tmdb.org/t/p/w185/2oCXH9pDFfU7bpyxyusCjYIgeGO.jpg	S	2	2024
+s	Seleção Argentina: A Série - Rumo a Catar	https://image.tmdb.org/t/p/w185/dLeqKotFP8dTHk5fadCHlcc5iiV.jpg	S	2	2022
+s	Seleção Artificial	https://image.tmdb.org/t/p/w185/eDSJbPwRWP961WzWmUuthcKV3B1.jpg	S	2	2019
+s	Seleção Final	https://image.tmdb.org/t/p/w185/h1xLT4bgkHbCGJttInps9kDyXgq.jpg	S	2	
+s	Selling Tampa	https://image.tmdb.org/t/p/w185/okYu24m3j0GqI8yxdaIhSRpKu51.jpg	S	2	2021
+s	Selva de Pedra	https://image.tmdb.org/t/p/w185/l460AnERQr7NBgOM4sOHtYNypOf.jpg	S	2	1986
+s	Sem Asas Para Voar	https://image.tmdb.org/t/p/w185/ntFAJT2pJBjImZquGfr7wyri2bT.jpg	S	2	2011
+s	Sem Bloqueio	https://image.tmdb.org/t/p/w185/ni3rfydHXiBvGzbAoMtoNRhOjL8.jpg	S	2	2022
+s	Sem Corte e Sem Censura	https://image.tmdb.org/t/p/w185/mgiFtIqjKG3Ac8NmtzxnVjdA4mj.jpg	S	2	2008
+s	Sem Escapatória	https://image.tmdb.org/t/p/w185/exqtLs2J0ocdbbqR23KB0yYIqBm.jpg	S	2	2023
+s	Sem Filtro	https://image.tmdb.org/t/p/w185/i9gpo9Y66SXSllFnoSpoeoalFL9.jpg	S	2	2023
+s	Sem Filtro: Flamengo	https://image.tmdb.org/t/p/w185/10FVVr12KfaSPQuxqsRMihstHA9.jpg	S	2	2019
+s	Sem Limites	https://image.tmdb.org/t/p/w185/p7a2DPQUGh5x18Rt9immmVmdZFV.jpg	S	2	2015
+s	Sem Limites com Chris Hemsworth	https://image.tmdb.org/t/p/w185/atuFkl8IQC0iKkXTYD3aUh2kxrr.jpg	S	2	2022
+s	Sem Limites com Chris Hemsworth: Vivendo Melhor	https://image.tmdb.org/t/p/w185/cJiznMZKnFZmJFgJET6DrrOMOr8.jpg	S	2	2025
+s	Sem Maturidade para Isso	https://image.tmdb.org/t/p/w185/tnN5SvJxHYkUccLfVbuVdahDYd1.jpg	S	2	2020
+s	Sem Medo da Verdade	https://image.tmdb.org/t/p/w185/sG7ZTkHHN4kilnySdZf9eVvw5mn.jpg	S	2	2018
+s	Sem Piedade	https://image.tmdb.org/t/p/w185/fFhFbLwsiox0pyRwDgerwoEa4OK.jpg	S	2	2025
+s	Sem Rastros	https://image.tmdb.org/t/p/w185/peYmFIMwAcMX9fJ8PjWyWg2XenD.jpg	S	2	
+s	Sem Salvação	https://image.tmdb.org/t/p/w185/7cHKInyQQAGBc1y9EpONbixq7ld.jpg	S	2	2026
+s	Sem Sangue	https://image.tmdb.org/t/p/w185/8uaGPYAWVhDqdn5SNRCypsrt1nG.jpg	S	2	2024
+s	Sem Saída	https://image.tmdb.org/t/p/w185/xF10VtiBge8v4q2NaY8mq1hvZ75.jpg	S	2	2016
+s	Sem Sentido	https://image.tmdb.org/t/p/w185/dESn9nqGOWa66XiZqJhTmhcDxyW.jpg	S	2	2011
+s	Semantic Error	https://image.tmdb.org/t/p/w185/334epDKJwNyNfuC5KeZh5epsBz5.jpg	S	2	2022
+s	Sementes do Desejo Escarlate	https://image.tmdb.org/t/p/w185/z1aKUiC8L4dWEXoJPAVNxNaMkmX.jpg	S	2	2026
+s	Sempre Bruxa	https://image.tmdb.org/t/p/w185/qpYMWxBnF42GMJlpzYt01ic31K9.jpg	S	2	2019
+s	Sempre Fui Eu	https://image.tmdb.org/t/p/w185/uEPXqucoItVx1r9w9apZ7mYV8Fl.jpg	S	2	2022
+s	Sempre Rir: A História do Palhaço Mais Famoso do Mundo	https://image.tmdb.org/t/p/w185/A7bguY0P9cv7HSfrEv0XGWSFNPf.jpg	S	2	2025
+s	Senden Daha Guzel		S	2	2022
+s	Sengoku Basara	https://image.tmdb.org/t/p/w185/eNGtAMk6WCb84RRm9bRBtuf0H5E.jpg	S	2	2009
+s	Sengoku Night Blood	https://image.tmdb.org/t/p/w185/A9C5XrvuNxWI8qh48ytOCGGsXAO.jpg	S	2	2017
+s	Sengoku Otome: Momoiro Paradox	https://image.tmdb.org/t/p/w185/r1UHBE12avVhvvb7xdateIUqqao.jpg	S	2	2011
+s	Sengoku Youko	https://image.tmdb.org/t/p/w185/lrDZp18LeTj6iJFcc01SAMB50xv.jpg	S	2	2024
+s	Senhor Dos Céus	https://image.tmdb.org/t/p/w185/skyhugDlUhD7xO2RAmmfa8yl2W7.jpg	S	2	2013
+s	Senhora do Destino	https://image.tmdb.org/t/p/w185/x74oguhQltDFw8rUZX5C0Li9N56.jpg	S	2	2004
+s	Senhora Secretária	https://image.tmdb.org/t/p/w185/6Nl1ablo4DNTLb4ZH7Mycz81AEt.jpg	S	2	2014
+s	Senhorita Pólvora	https://image.tmdb.org/t/p/w185/avZW4Qf8BJK0YOu7NTmoVHyQ8h.jpg	S	2	2015
+s	Senjou no Valkyria	https://image.tmdb.org/t/p/w185/cVrpts7wFMdAOELgEg6SGXNj27g.jpg	S	2	2009
+s	Senjuushi	https://image.tmdb.org/t/p/w185/4u4OKSns6FGVAGwgIYF6vmVfpaq.jpg	S	2	2018
+s	Senki Zesshou Symphogear	https://image.tmdb.org/t/p/w185/ky9Bjtk1rYyjSSVeDFF2pweoIiC.jpg	S	2	2012
+s	Senna	https://image.tmdb.org/t/p/w185/3WMHCcYR2pVWyc85h3kLev20nbk.jpg	S	2	2024
+s	Senna por Ayrton	https://image.tmdb.org/t/p/w185/jWB7ocxSX55Q6IYFsQPTEqcA5tW.jpg	S	2	2024
+s	Senpai is an Otokonoko	https://image.tmdb.org/t/p/w185/au90540MP5FlnZGZZM6Gszjwcnl.jpg	S	2	2024
+s	Senran Kagura	https://image.tmdb.org/t/p/w185/s7YVn2EMkQNt23nD7WEZO0fjegN.jpg	S	2	2013
+s	Senryuu Shoujo	https://image.tmdb.org/t/p/w185/tRlaEAYR3ZDONO5fv4cH63QeEez.jpg	S	2	2019
+s	Sense 8	https://image.tmdb.org/t/p/w185/kmyvlQ9QKzgdZY31rXaUlgCnzrB.jpg	S	2	2015
+s	Sense8	https://image.tmdb.org/t/p/w185/kmyvlQ9QKzgdZY31rXaUlgCnzrB.jpg	S	2	2015
+s	Sentenced to Be a Hero	https://image.tmdb.org/t/p/w185/juGNOhRx7MXg3i2NuZ9lR6arVQw.jpg	S	2	2026
+s	Sentença	https://image.tmdb.org/t/p/w185/uGozGq4skp2bYfNeJWscx8bHIw2.jpg	S	2	2022
+s	Sentouin, Hakenshimasu!	https://image.tmdb.org/t/p/w185/67H5NuJtldqNfb6VsfZBwS7AwzA.jpg	S	2	2021
+s	Senzo- Murder of a Soccer Star	https://image.tmdb.org/t/p/w185/83bxSX91DSm9Hb77sx39wU9lEAk.jpg	S	2	2022
+s	Senzo: O Assassinato de um Craque	https://image.tmdb.org/t/p/w185/83bxSX91DSm9Hb77sx39wU9lEAk.jpg	S	2	2022
+s	Separacao	https://image.tmdb.org/t/p/w185/lou479cfoLhVvTGshSD7JvEpq3t.jpg	S	2	2010
+s	Sequestro	https://image.tmdb.org/t/p/w185/troZphy0jUtlrmvaQ1ace1KGUEr.jpg	S	2	2023
+s	Sequestro no Ar	https://image.tmdb.org/t/p/w185/troZphy0jUtlrmvaQ1ace1KGUEr.jpg	S	2	2023
+s	Seraph of the End	https://image.tmdb.org/t/p/w185/jP569pDgvwX3MeZPXUnmteYA2oZ.jpg	S	2	2015
+s	Sereias	https://image.tmdb.org/t/p/w185/tMRiXdAuhYEjViaUmTItQHZ0eyB.jpg	S	2	2025
+s	Serendipidade	https://image.tmdb.org/t/p/w185/ixr0KxcgljVNLtK3wbEEWn1DGf6.jpg	S	2	2025
+s	Sereno: O Panda Zen	https://image.tmdb.org/t/p/w185/k76d4mjTfF9uzCcdt9oraFOdgOx.jpg	S	2	2020
+s	Seria Cômico Se Não Fosse Trágico	https://image.tmdb.org/t/p/w185/e8xfccgCi02R3GjRMQoVVbyxuE.jpg	S	2	2022
+s	Serial Experiments Lain	https://image.tmdb.org/t/p/w185/ej3tcxv2YYVWy6WoOeWZTcrkiI8.jpg	S	2	1998
+s	Series TV Quack Pack O Pato Donald e Seus Sobrinhos		S	2	
+s	SERVAMP	https://image.tmdb.org/t/p/w185/ws1dZfIaptH3A6zeWC7ANIXDcLl.jpg	S	0	2016
+s	Servant	https://image.tmdb.org/t/p/w185/aMLUWhLtpSo45ibaWvE7ws3iyy7.jpg	S	2	2019
+s	Servant x Service	https://image.tmdb.org/t/p/w185/fhGmNBTOUUOuonSlpoI1SA485TR.jpg	S	2	2013
+s	Servico Secreto	https://image.tmdb.org/t/p/w185/sni79ByVXagGuL7pzy9mzUAadyv.jpg	S	2	2019
+s	Servo do Povo		S	2	2015
+s	Será Isso Amor?	https://image.tmdb.org/t/p/w185/cccW8YiPphlbcbOzj84imtDSPZN.jpg	S	2	2020
+s	Sessão de Terapia	https://image.tmdb.org/t/p/w185/sniGdTu1rwY6168hubDIDpaY8SL.jpg	S	2	2012
+s	Sete Mundos, Um Planeta	https://image.tmdb.org/t/p/w185/kRwH6SokMUp8O2HlthPPCCALr1b.jpg	S	2	2019
+s	Sete Pecados	https://image.tmdb.org/t/p/w185/gKa1lU1OPq7v4n65cmDf64Byvv4.jpg	S	2	2007
+s	Sete Segundos	https://image.tmdb.org/t/p/w185/mexUP20U3sPzu8jfGeRIHzI3TUC.jpg	S	2	2018
+s	Sete Vidas	https://image.tmdb.org/t/p/w185/bKPrqFS8H0vhbojRKdyzbvHDiIm.jpg	S	2	2015
+s	Seto no Hanayome	https://image.tmdb.org/t/p/w185/vnsw0EjrTTDAH269Ge86LdlHfFU.jpg	S	2	2007
+s	Seton Academy: Join the Pack!	https://image.tmdb.org/t/p/w185/pxCeen40VDkUdDe1dUmGl9vNqYJ.jpg	S	2	2020
+s	Seu Amigão da Vizinhança: Homem-Aranha	https://image.tmdb.org/t/p/w185/jn4jKQHhQrtBf85oEsPXxaudDoF.jpg	S	2	2025
+s	Seu Homem	https://image.tmdb.org/t/p/w185/fEhEJowHEcWgqWknxwbdsiHyGty.jpg	S	2	2025
+s	Seus Amigos e Vizinhos	https://image.tmdb.org/t/p/w185/o5Vm3l82wzNSsvyr3lqNAUFJMQb.jpg	S	2	2025
+s	Sevdam Karadeniz		S	2	2026
+s	Sevdigim Sensin		S	2	
+s	Seven Mortal Sins	https://image.tmdb.org/t/p/w185/aY7Q2MX5O60njeYV4DB0WrYj9ym.jpg	S	2	2017
+s	Seveso: Veneno no Ar	https://image.tmdb.org/t/p/w185/t6CYs25xbCJrBjzaSUhB6bnltDJ.jpg	S	2	2026
+s	Sex and the City	https://image.tmdb.org/t/p/w185/yxpWGbB5UMrlQGGiAR5zEflkMx9.jpg	S	2	1998
+s	Sex Appeal	https://image.tmdb.org/t/p/w185/hKrHOPuXZjAzdqt5zTPBFgHluJ7.jpg	S	2	1993
+s	Sex Education	https://image.tmdb.org/t/p/w185/2SUS5YMoBmJ8IYZzipTHCzIixRc.jpg	S	2	2019
+s	Sex-Life	https://image.tmdb.org/t/p/w185/kfcJl5e8CRWDU7e4vX6uNABPRbS.jpg	S	2	2021
+s	Sex: Atração Secreta	https://image.tmdb.org/t/p/w185/af2WkK4PqG09paffASqPeaIw5wH.jpg	S	2	2020
+s	Sexify	https://image.tmdb.org/t/p/w185/3mIrH23ar0lr8rj4SAW4kM6nJg6.jpg	S	2	2021
+s	SexLife	https://image.tmdb.org/t/p/w185/kfcJl5e8CRWDU7e4vX6uNABPRbS.jpg	S	2	2021
+s	Sexo a três	https://image.tmdb.org/t/p/w185/psDvOGabzaLFbeaCIFtcS0DfvhR.jpg	S	2	2021
+s	Sexo e a Cidade	https://image.tmdb.org/t/p/w185/yxpWGbB5UMrlQGGiAR5zEflkMx9.jpg	S	2	1998
+s	Sexo, Sangue & Realeza	https://image.tmdb.org/t/p/w185/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg	S	2	2022
+s	Sexta Feira 13 Assassinatos Reais	https://image.tmdb.org/t/p/w185/nBmf4PjyfPsnfvRxiLfgIXDL8E0.jpg	S	2	2025
+s	Sexy Beast	https://image.tmdb.org/t/p/w185/2JmAIoadGdOYtYmxaIR0repbbgm.jpg	S	2	2024
+s	Señora Acero		S	2	2014
+s	Señorita 89	https://image.tmdb.org/t/p/w185/3Pe8NiIqGyavJdu0ujQr9PW2NBU.jpg	S	2	2022
+s	Shachou, Battle no Jikan Desu!	https://image.tmdb.org/t/p/w185/bIAKziQytefCClDFWhLTpkdXaS3.jpg	S	3	2020
+s	Shades of Blue: Segredos Policiais	https://image.tmdb.org/t/p/w185/4a57keIrugPBw46QtosIfwMjJp7.jpg	S	3	2016
+s	Shadow	https://image.tmdb.org/t/p/w185/pah40fuJA2tZBcY1rhvpSlj0Ys1.jpg	S	3	2019
+s	Shadow Love	https://image.tmdb.org/t/p/w185/u2aA8PZoVt95AMmWAAfZY1PQ5y4.jpg	S	3	2025
+s	Shadowhunters: Instrumentos Mortais	https://image.tmdb.org/t/p/w185/1OIeVKb5ZdjPfZNtCoUYkH1bTQK.jpg	S	3	2016
+s	Shadows House	https://image.tmdb.org/t/p/w185/2XUERaN99so7f6COy5aeJfrNVWc.jpg	S	3	2021
+s	Shadowverse	https://image.tmdb.org/t/p/w185/jxHLdfpZfkc7wPEhY6nZz5tr0eu.jpg	S	3	2020
+s	Shadowverse Flame	https://image.tmdb.org/t/p/w185/jxHLdfpZfkc7wPEhY6nZz5tr0eu.jpg	S	3	2020
+s	Shakespeare: Ascensão de um Gênio	https://image.tmdb.org/t/p/w185/4QlcjHdqr96ssDRXzwqzXpfqEKl.jpg	S	3	2023
+s	Shaking the Bar	https://image.tmdb.org/t/p/w185/nF11piY4ViIC1rY1GCkvnDvq8bh.jpg	S	3	2023
+s	Shakugan No Shana	https://image.tmdb.org/t/p/w185/1V98igFU3su5VEXvcCNMd2JuLAD.jpg	S	3	2005
+s	Shaman King	https://image.tmdb.org/t/p/w185/tAOwHV9gwx3leW26Xch5gi16aII.jpg	S	3	2021
+s	Shaman King Flowers	https://image.tmdb.org/t/p/w185/rMViGZqSsj58BEWdGkYWvgKF9Mm.jpg	S	3	2024
+s	Shamanic Princess	https://image.tmdb.org/t/p/w185/8H5Ybs4E9epvPGPPSGj8hN2KL1C.jpg	S	3	1996
+s	Shameless	https://image.tmdb.org/t/p/w185/ifo31fMWLmyOVpdak9K0kY4jldQ.jpg	S	3	2011
+s	Shameless [1906]	https://image.tmdb.org/t/p/w185/ifo31fMWLmyOVpdak9K0kY4jldQ.jpg	S	3	
+s	Shangri-La Frontier	https://image.tmdb.org/t/p/w185/xPxirRd6oTzGGCREKNm1UvW3Y9k.jpg	S	3	2023
+s	Shantaram	https://image.tmdb.org/t/p/w185/rEJFyuokxC3KFLTT648GyoNlOze.jpg	S	3	2022
+s	Shardlake	https://image.tmdb.org/t/p/w185/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg	S	3	2024
+s	Shark Academy - Canções para crianças	https://image.tmdb.org/t/p/w185/jlPzYRHszhf1Tczfg0ALMIu5CEj.jpg	S	3	2020
+s	Shark Tank Brasil	https://image.tmdb.org/t/p/w185/5R8u8MaIOzfu1nIdluUlNJ2F53K.jpg	S	3	2016
+s	Shark Tank Brasil: Negociando com Tubarões	https://image.tmdb.org/t/p/w185/5R8u8MaIOzfu1nIdluUlNJ2F53K.jpg	S	3	2016
+s	Shasha e Milo	https://image.tmdb.org/t/p/w185/jKnk6dCT0nf4XCfKRZ0EgiKr4ck.jpg	S	3	2023
+s	Shaun, o Carneiro	https://image.tmdb.org/t/p/w185/sFWtf3oArii0hIe9nNb2w161qgy.jpg	S	3	2007
+s	She Professed Herself Pupil of the Wise Man	https://image.tmdb.org/t/p/w185/dohtWG7uG3gn2APTu8nfyObX3Yo.jpg	S	3	2022
+s	She the People	https://image.tmdb.org/t/p/w185/xI5URJDLJMfTsdn5PHoJUjeeHOz.jpg	S	3	2025
+s	She Would Never Know	https://image.tmdb.org/t/p/w185/nAwhi1ljYDbcvY3UyvQfBiDLxRt.jpg	S	3	2021
+s	She-Ra e as Princesas do Poder	https://image.tmdb.org/t/p/w185/y6YLtlnV5FGh3Mhs5SUc80IQSV5.jpg	S	3	2018
+s	She-Ra: A Princesa do Poder		S	3	1985
+s	Shenmue the Animation	https://image.tmdb.org/t/p/w185/dW3vZlL7wjnfLstohrfwVgdTL47.jpg	S	3	2022
+s	Sheriff Country	https://image.tmdb.org/t/p/w185/2hynjeXYujtQARockQyYVmfur4.jpg	S	3	2025
+s	Sheriff Labrador	https://image.tmdb.org/t/p/w185/cBwolr4zmRplgAKv6lytmxPtQxE.jpg	S	3	2022
+s	Sherlock	https://image.tmdb.org/t/p/w185/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg	S	3	2010
+s	Sherwood	https://image.tmdb.org/t/p/w185/7Jjt7NT8a0oDopR12mCjSk6IEcG.jpg	S	3	2019
+s	SHIBOYUGI: Jogos Mortais para Colocar Comida na Mesa	https://image.tmdb.org/t/p/w185/4EswDHj9GVcSNmKwWcxvQDynTVJ.jpg	S	0	2026
+s	Shigurui	https://image.tmdb.org/t/p/w185/mKldGIqfbsYftjLiGrqxxVqFlky.jpg	S	3	2007
+s	Shiki	https://image.tmdb.org/t/p/w185/ri36Hs263WfvnpclFmvHugYCv7y.jpg	S	3	2010
+s	Shikimori's Not Just a Cutie	https://image.tmdb.org/t/p/w185/haxobwMfwQLaz1tgh0Ngp58kmRW.jpg	S	3	2022
+s	Shikkakumon no Saikyou Kenja	https://image.tmdb.org/t/p/w185/u6Uabzw8y7hHOygvR2JWnzHUzLX.jpg	S	3	2022
+s	SHIMONETA A Boring World Where the Concept of Dirty Jokes Doesnt Exist	https://image.tmdb.org/t/p/w185/y5ruAwzGx5oyFSpzmCbmIt5Zz8l.jpg	S	0	2015
+s	SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist	https://image.tmdb.org/t/p/w185/y5ruAwzGx5oyFSpzmCbmIt5Zz8l.jpg	S	0	2015
+s	Shin Ikki Tousen	https://image.tmdb.org/t/p/w185/bWfQg245Fx9GEl54N7xzu4dh2ZR.jpg	S	3	2022
+s	Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	S	3	2021
+s	Shin Sakura Taisen the Animation	https://image.tmdb.org/t/p/w185/gFMkIKUKWqQlbTgC7CqN6r8IZzM.jpg	S	3	2020
+s	Shine or Go Crazy	https://image.tmdb.org/t/p/w185/slFIsJC1zDnBmbOL6txUxnERO4k.jpg	S	3	2015
+s	Shine Post	https://image.tmdb.org/t/p/w185/qz0CWswDNsSsBkHjkcT6a98zo2e.jpg	S	3	2022
+s	Shining Tears X Wind	https://image.tmdb.org/t/p/w185/3lfzNR5LSqSEurftpGvARDoIEun.jpg	S	3	2007
+s	Shining Vale	https://image.tmdb.org/t/p/w185/hp2W5D5rahuFsZbm4gkgUhpHLLr.jpg	S	3	2022
+s	Shinji: Double Shuffle	https://image.tmdb.org/t/p/w185/s6dcNpxaTC7cf4KjIEiOP4V87yB.jpg	S	3	2026
+s	Shinka no Mi Shiranai Uchi ni Kachigumi Jinsei	https://image.tmdb.org/t/p/w185/eSfh7eFwdgcdbHDKDv2jDAYS71A.jpg	S	3	2021
+s	Shinkon Gattai Godannar	https://image.tmdb.org/t/p/w185/hxLSJ7IWB4tyQUxMED73LQm4DPk.jpg	S	3	2003
+s	Shinmai Renkinjutsushi no Tenpo Keiei	https://image.tmdb.org/t/p/w185/2Q7oi2wytpAVhphuFsU4o9nniFz.jpg	S	3	2022
+s	Shinobi no Ittoki	https://image.tmdb.org/t/p/w185/xuqsm5RM9cJYloufbqxvPR4P3NX.jpg	S	3	2022
+s	Shinrei Tantei Yakumo	https://image.tmdb.org/t/p/w185/3Ho10HGN8DwkakwyhhTXmEQzXI3.jpg	S	3	2010
+s	Shinseikiden Maazu	https://image.tmdb.org/t/p/w185/hNLGHUl85GjT1yThL6AOGraxWPC.jpg	S	3	2002
+s	Shippados	https://image.tmdb.org/t/p/w185/wjAicavb1aHQf6ZGIHVGkR47RkQ.jpg	S	3	2019
+s	Shiranai Uchi ni Level Max ni Nattemashita	https://image.tmdb.org/t/p/w185/olv9eCdn4m1p7PLZaMTn5zR1SEB.jpg	S	3	2021
+s	SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life	https://image.tmdb.org/t/p/w185/9XzYuXioQJr7Ry2KuHErLl8w6ff.jpg	S	0	2025
+s	Shokei Shoujo no Virgin Road	https://image.tmdb.org/t/p/w185/pXtIXRrMIH5Ns30S2KOv7KCaPh8.jpg	S	3	2022
+s	Shomin Sample		S	3	
+s	SHOSHIMIN: How to Become Ordinary	https://image.tmdb.org/t/p/w185/9ri01JvmNHUlqZo77K3CZn5rUhw.jpg	S	0	2024
+s	Shoujo Kakumei Utena	https://image.tmdb.org/t/p/w185/pOjDuclpsWGV13Nj7XtZukuZj6f.jpg	S	3	1997
+s	Shoujo-tachi wa Kouya wo Mezasu	https://image.tmdb.org/t/p/w185/2iPYjLvpIh8mxmDpDCaQxqr9TgD.jpg	S	3	2016
+s	Shoukoku no Altair	https://image.tmdb.org/t/p/w185/3qQJ6u6XLNhaLD1nvAicBwTFb3y.jpg	S	3	2017
+s	Shoumetsu Toshi	https://image.tmdb.org/t/p/w185/snEeC8F69PelHxk5vzCh1wjj9o9.jpg	S	3	2019
+s	Shounen Maid	https://image.tmdb.org/t/p/w185/cievImlHJWkED35lYzOh35UGIsV.jpg	S	3	2016
+s	Show By Rock	https://image.tmdb.org/t/p/w185/hIVCiIxKDnZMaXX0G0bH1i17KHK.jpg	S	3	2015
+s	Show da Virada	https://image.tmdb.org/t/p/w185/fDQMQLHPrD4sHTmVYeFarXkJgSD.jpg	S	3	1998
+s	Show do Elmo	https://image.tmdb.org/t/p/w185/bqJxiiZuO1lKz3k26YL49S7pBBl.jpg	S	3	2020
+s	Show Do Milhao	https://image.tmdb.org/t/p/w185/dZtWN6HpH5pf5U89wibVw7WEmTG.jpg	S	3	1999
+s	Shting Stars	https://image.tmdb.org/t/p/w185/nTHcRqkhWvek7T3aEsd7HOKoMP0.jpg	S	3	2022
+s	Shuffle!	https://image.tmdb.org/t/p/w185/5Bp4RzCoBzZ3C7cKau1CdgrRMv.jpg	S	3	2005
+s	Shugo Chara!	https://image.tmdb.org/t/p/w185/cP1oeOZCDv1KlQcaV7IpDAUpoFc.jpg	S	3	2007
+s	Shurato	https://image.tmdb.org/t/p/w185/7CrlgdCfOrZQRO1KdNBvnZWAzxq.jpg	S	3	1989
+s	SHY	https://image.tmdb.org/t/p/w185/uEkeOsy9d6jTPxHIhLXuc19qACF.jpg	S	0	2023
+s	SI VIS The Sound of Heroes	https://image.tmdb.org/t/p/w185/ynLAqK4XznwhLIWBu6wVjXxOboM.jpg	S	0	2025
+s	Siberia	https://image.tmdb.org/t/p/w185/xC89MsXewbmecgZLa1ZCKWskBK2.jpg	S	3	2013
+s	Side Hustle: Uma Tarefa Complicada	https://image.tmdb.org/t/p/w185/sTDn4xp6KcnjDLCpOarymUoSlAz.jpg	S	3	2020
+s	Side Quest	https://image.tmdb.org/t/p/w185/IPCrLpAZVkPk9VzWqYtQCpOGaf.jpg	S	3	2025
+s	Sierra Madre: Passagem Proibida	https://image.tmdb.org/t/p/w185/lq7VCIXe14Xcu9LHtjmvd21wV7s.jpg	S	3	2024
+s	Sigmund e os Monstros Marinhos	https://image.tmdb.org/t/p/w185/8YuOIz5kMA1HUDv2BVUZQtT20wc.jpg	S	3	2016
+s	Signal	https://image.tmdb.org/t/p/w185/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg	S	3	2016
+s	Sigo te Amando	https://image.tmdb.org/t/p/w185/zSSFK65u6wN2nNWsAe6BsToxp3C.jpg	S	3	1996
+s	Silent Truth	https://image.tmdb.org/t/p/w185/n09ZTBD2luy9DYQHeCz7CkgvMDF.jpg	S	3	2026
+s	Silicon Valley	https://image.tmdb.org/t/p/w185/4ptpmWBVD9HY9hMh8Cbs6SMiy7p.jpg	S	3	2014
+s	Silly Sundays	https://image.tmdb.org/t/p/w185/ajl5DlWQNcz72R6PMfcaZgApb54.jpg	S	3	2023
+s	Silo	https://image.tmdb.org/t/p/w185/tVR4q9FazxJuCEpaYxiCijUlvM3.jpg	S	3	2023
+s	Silver Spoon	https://image.tmdb.org/t/p/w185/vK7o0CUopJpxVXQOI7oSDeED33M.jpg	S	3	2013
+s	SilverHawks	https://image.tmdb.org/t/p/w185/mOEWtpkuqNMfY9c2UcWEIDQzo0o.jpg	S	3	1986
+s	Silvio Santos Vale Mais Que Dinheiro	https://image.tmdb.org/t/p/w185/udqoeo5XeGaA4QecF2hVR18F0X.jpg	S	3	2024
+s	Silvio Santos: Vale Mais do que Dinheiro!	https://image.tmdb.org/t/p/w185/udqoeo5XeGaA4QecF2hVR18F0X.jpg	S	3	2024
+s	Silêncio	https://image.tmdb.org/t/p/w185/zG3Y2DlZJbZJUnmQAFpMRYemxiB.jpg	S	3	2023
+s	Silêncio Mortal	https://image.tmdb.org/t/p/w185/eybz0hQqBSsSXYfIzmX8xoM3xkN.jpg	S	3	2016
+s	Silêncio na Floresta	https://image.tmdb.org/t/p/w185/9frAI9Ivj2WUEkRWhrM6IKV8h6I.jpg	S	3	2020
+s	Simba: O Rei Leão	https://image.tmdb.org/t/p/w185/zRuw1LWU3uFTnn0W62ha3ZhI1Ah.jpg	S	3	1995
+s	Simon	https://image.tmdb.org/t/p/w185/wcoDTpylduKBQMkwCUwybXUyILc.jpg	S	3	2016
+s	Simon Cowell O Proximo Sucesso	https://image.tmdb.org/t/p/w185/fHDbFaPAj0H1UuXUb7MVueHqrpb.jpg	S	3	2025
+s	Simplemente Maria	https://image.tmdb.org/t/p/w185/dUfLvb5d23hARuH6PwkcvbrhZyf.jpg	S	3	1989
+s	Simplesmente Alicia	https://image.tmdb.org/t/p/w185/14GrudBmczec9oZ6G3JOTuSl2iQ.jpg	S	3	2025
+s	Sin City Tow	https://image.tmdb.org/t/p/w185/xp9oZE9SMKsVeWoa26SGqsF5lIN.jpg	S	3	2024
+s	Sin Nanatsu no Taizai	https://image.tmdb.org/t/p/w185/aY7Q2MX5O60njeYV4DB0WrYj9ym.jpg	S	3	2017
+s	Sindrome do Amor	https://image.tmdb.org/t/p/w185/kmb4iUlt8hjHW7fkqL42oUumTqD.jpg	S	3	2023
+s	Sinfonia Insana		S	3	2014
+s	SING \"YESTERDAY\" FOR ME	https://image.tmdb.org/t/p/w185/gWxdO5f74SJPrCsud4LfGqB6LV8.jpg	S	0	2020
+s	Single Drunk Female	https://image.tmdb.org/t/p/w185/bwCw22Bvazi73HHzKhRtByfn6Xy.jpg	S	3	2022
+s	Single Parents	https://image.tmdb.org/t/p/w185/qL2MIOtTNLEKXGFZ0oKBqwbujIi.jpg	S	3	2018
+s	Sinhá Moça	https://image.tmdb.org/t/p/w185/i7LvBDLQulmkB4Zpq9s1HO3hgII.jpg	S	3	2006
+s	Sinto Muito, Mãe	https://image.tmdb.org/t/p/w185/2xQcpHbTGFOmNncq8PH6EvhDsRI.jpg	S	3	2024
+s	Sintonia	https://image.tmdb.org/t/p/w185/sTTxrKX9DzB5K6wdsfCs5bQ0r6r.jpg	S	3	2019
+s	Siren	https://image.tmdb.org/t/p/w185/tIesNvDR3T49BotIxLBqaSIdOu8.jpg	S	3	
+s	Siren: A Lenda das Sereias	https://image.tmdb.org/t/p/w185/tIesNvDR3T49BotIxLBqaSIdOu8.jpg	S	3	2018
+s	Sirius the Jaeger	https://image.tmdb.org/t/p/w185/z4Eriu63E6U4JPWLCUpn3QbavaQ.jpg	S	3	2018
+s	Sissi	https://image.tmdb.org/t/p/w185/zRSsE9dJFH5Ug6SELNddjOIhWaR.jpg	S	3	2021
+s	Sitiados: México	https://image.tmdb.org/t/p/w185/xLGd2ks9rIbMz8UrTygGAbbjCn6.jpg	S	3	2019
+s	Six	https://image.tmdb.org/t/p/w185/6gcHdboppvplmBWxvROc96NJnmm.jpg	S	3	2021
+s	Siyah Beyaz Aşk		S	3	2017
+s	SK8 the Infinity	https://image.tmdb.org/t/p/w185/xXSG9DwLefmmvyHyxpS8M2LJ0TU.jpg	S	0	2021
+s	Skeleton Knight in Another World	https://image.tmdb.org/t/p/w185/kztE76NfhDw1LFVyOHVp2a48czQ.jpg	S	3	2022
+s	Sket Dance	https://image.tmdb.org/t/p/w185/wYMBMX3s6X3aCTifAIrLRxR5A3f.jpg	S	3	2011
+s	Skins - Juventude à flor da pele	https://image.tmdb.org/t/p/w185/3lINq40kw9T52ipjwN8Rht4rnrj.jpg	S	3	2007
+s	Skip and Loafer	https://image.tmdb.org/t/p/w185/uTifA4f87D7JQeTFob2xB2QroD1.jpg	S	3	2023
+s	Skip Beat	https://image.tmdb.org/t/p/w185/d9crmGhDGGJuXj1GKyqhPiFrUQr.jpg	S	3	2008
+s	Skull-face Bookseller Honda-san	https://image.tmdb.org/t/p/w185/9aKzJUkC7r9UTlDpNjUnQh9CjPf.jpg	S	3	2018
+s	Sky in Your Heart	https://image.tmdb.org/t/p/w185/vyhxZQFcr1x2lvU0ufhSxlltvQG.jpg	S	3	2022
+s	Sky Rojo	https://image.tmdb.org/t/p/w185/uTFX9V2dct1nKjG6zhNiThPm8Tp.jpg	S	3	2021
+s	SkyMed	https://image.tmdb.org/t/p/w185/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg	S	3	2022
+s	Slam Dunk	https://image.tmdb.org/t/p/w185/jabve6ukmlej2TQu2Q7DOm01DUk.jpg	S	3	1993
+s	Slasher	https://image.tmdb.org/t/p/w185/A4j6zNyypLbsn0vJfrajlgNazc5.jpg	S	3	2016
+s	Slayers	https://image.tmdb.org/t/p/w185/n0KzC3IWdrvf1SRxYoILBiN9PnL.jpg	S	3	1995
+s	Sleepers: O Crime Nunca Dorme	https://image.tmdb.org/t/p/w185/qF4QxNUJYWKnnqpOoBFS62WCnSl.jpg	S	4	2022
+s	Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita	https://image.tmdb.org/t/p/w185/olv9eCdn4m1p7PLZaMTn5zR1SEB.jpg	S	4	2021
+s	Slip	https://image.tmdb.org/t/p/w185/cVTI4ZkfO54PJMMEC94sGeuGGRI.jpg	S	4	2023
+s	Slow Horses	https://image.tmdb.org/t/p/w185/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg	S	4	2022
+s	Slow Loop	https://image.tmdb.org/t/p/w185/3eGmJkkiCTnFh0Qpqme7nTRndMq.jpg	S	4	2022
+s	Slugterrâneo	https://image.tmdb.org/t/p/w185/hbAHSGKr0aJStev8w5ebWWZboh1.jpg	S	4	2012
+s	Small Axe	https://image.tmdb.org/t/p/w185/qAafv0Ao1y8C2dLux9BBg6nVuc1.jpg	S	4	2020
+s	Smallville: As Aventuras do Superboy	https://image.tmdb.org/t/p/w185/gjGwov0xDKWmoaYulwUb9tOzlOT.jpg	S	4	2001
+s	Smartless: Na Estrada	https://image.tmdb.org/t/p/w185/7HCVDu6r9QpvAy15zIAWF1fh3Ct.jpg	S	4	2023
+s	Smile After Tears	https://image.tmdb.org/t/p/w185/qHSdF0z6eqhyIzV2IDWE9A4FoHx.jpg	S	4	2026
+s	Smile of the Arsnotoria the Animation	https://image.tmdb.org/t/p/w185/ztRF3KZG9s2P64FMNM94Mh6dvZa.jpg	S	4	2022
+s	Smile Precure	https://image.tmdb.org/t/p/w185/eGDyBl7jLyiQYSB5hwjrrkdeZkh.jpg	S	4	2012
+s	Smiley	https://image.tmdb.org/t/p/w185/b9EDtDLIVHKpErMpNSREw1KcDOj.jpg	S	4	2022
+s	Smiling Friends	https://image.tmdb.org/t/p/w185/3rEKbOA94NcQuD63QmlMEUVfA3v.jpg	S	4	2020
+s	Smoking Behind the Supermarket with You	https://image.tmdb.org/t/p/w185/aRTMLZWEtBUy4fG01aqVicRD2wx.jpg	S	4	2026
+s	Smother	https://image.tmdb.org/t/p/w185/liE0KylYp5uzqONbDT07bVUUNUa.jpg	S	4	2021
+s	Snack Basue	https://image.tmdb.org/t/p/w185/ofcGZLM6vH8ISBB6T8OPkjlDmjy.jpg	S	4	2024
+s	Sneakerheads	https://image.tmdb.org/t/p/w185/nyNFE30mDGiVBxebUS38nPmmc0j.jpg	S	4	2020
+s	Sneaky Pete	https://image.tmdb.org/t/p/w185/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg	S	4	2015
+s	SNL50: Além da Noite de Sábado	https://image.tmdb.org/t/p/w185/iXlBEeqiO8kc6xE4mDQ0WdmFMK8.jpg	S	0	2025
+s	Snoopy e Sua Turma	https://image.tmdb.org/t/p/w185/ykWNLyjOIfEs8lxUZ8mXcMIl3ZR.jpg	S	4	2021
+s	Snoopy Vai Acampar	https://image.tmdb.org/t/p/w185/f5ZUsxpZZrH1UPGxt1zOkSY07jE.jpg	S	4	2024
+s	Snow White with the Red Hair	https://image.tmdb.org/t/p/w185/YCjLfg2uSjMTSANFM80e3E92eO.jpg	S	4	2015
+s	SNOWBALL EARTH	https://image.tmdb.org/t/p/w185/pJ74xJ9ydynAewijm2vhgpwumSf.jpg	S	0	2026
+s	Snowdrop	https://image.tmdb.org/t/p/w185/85BjTrjcDKvavLnbmMV9T6GJgRo.jpg	S	4	2021
+s	Snowfall	https://image.tmdb.org/t/p/w185/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg	S	4	2017
+s	So Ra No Wo To	https://image.tmdb.org/t/p/w185/nloUpXc2REDruYFaFCXevQ58kGy.jpg	S	4	2010
+s	Soaring Sky! Pretty Cure	https://image.tmdb.org/t/p/w185/sxWkQdFDBtGBArRNmDkVXke0vFs.jpg	S	4	2023
+s	Sob a Escuridão do Sol	https://image.tmdb.org/t/p/w185/i7t1wseSd0VacpOo5E1EpEROw6.jpg	S	4	2025
+s	Sob Nova Direção	https://image.tmdb.org/t/p/w185/mVFS2lTxpPjbhGO1hWr8ZghcLLm.jpg	S	4	2004
+s	Sob o Cair da Neve	https://image.tmdb.org/t/p/w185/34V643cxdRfMlkIiRB5MoiWlimS.jpg	S	4	2024
+s	Sob O Mar	https://image.tmdb.org/t/p/w185/q4lEHHOjfiJXPCfU8dHGBumubaZ.jpg	S	4	2015
+s	Sob Pressao Plantao COVID		S	4	
+s	Sob Pressão	https://image.tmdb.org/t/p/w185/lGWf1lqeHOhuKZX9bQPeAKttxnb.jpg	S	4	2017
+s	Sobe na Minha Moto	https://image.tmdb.org/t/p/w185/y9weqTw95vxCqv6aAPN4KCJVGL2.jpg	S	4	2020
+s	Sobre Essa Pele	https://image.tmdb.org/t/p/w185/r99BBVappNpdylfna3ZFFKFN4j1.jpg	S	4	2024
+s	Sobre Juventude	https://image.tmdb.org/t/p/w185/1YgkvV86ro08lpzobjrmjBE79YA.jpg	S	4	2022
+s	Sobre Nós Dois	https://image.tmdb.org/t/p/w185/gAkCKaDxEO8Kbf03TsgnUML9sfE.jpg	S	4	2023
+s	Sobre Viver	https://image.tmdb.org/t/p/w185/6TOcbePt7D4QQsDU2eW3saCgpfn.jpg	S	4	2020
+s	Sobrepostas	https://image.tmdb.org/t/p/w185/cpxXVwf1PRfc3DXGoWz1tPjU4fr.jpg	S	4	2021
+s	Sobrevivendo a Amazônia	https://image.tmdb.org/t/p/w185/ztwIOAjhJd5beuzDgdIjRw8EQug.jpg	S	4	2018
+s	Sobrevivendo a Jeffrey Epstein	https://image.tmdb.org/t/p/w185/3BZS3xqniTSkAMjmvIAWsnaVZp.jpg	S	4	2020
+s	Sobrevivendo ao Paraíso	https://image.tmdb.org/t/p/w185/4IB4uF0RI2o32qNPLRi6R0LsUAV.jpg	S	4	2023
+s	Sobrevivendo em Grande Estilo	https://image.tmdb.org/t/p/w185/oaXIWZoakWuNp73XEznsbJNvIvz.jpg	S	4	2023
+s	Sobrevivendo à Queda dos Black Hawks	https://image.tmdb.org/t/p/w185/keDBieYscTMIPJg0jhJA5spyt8a.jpg	S	4	2025
+s	Sobrevivendo às Tentações	https://image.tmdb.org/t/p/w185/9I8Wulb2B4Oq9It4TPIU8ffqHPY.jpg	S	4	
+s	Sobrevivente Primitivo com Hazen Audel	https://image.tmdb.org/t/p/w185/iiw244PvDnjFLma16xdcj4jOUO0.jpg	S	4	2016
+s	Sobrevivente Primitivo: Os Andes	https://image.tmdb.org/t/p/w185/vwMj2jomDPlVoO8S0f4MlA3Jdmp.jpg	S	4	2022
+s	Sobreviventes	https://image.tmdb.org/t/p/w185/ck7D2aiTUpYZjFjvnKcFFBG25kp.jpg	S	4	2025
+s	Sobreviventes do Gelo	https://image.tmdb.org/t/p/w185/glhC4mXwaVWU1ts3FMcec2fcV5b.jpg	S	4	2014
+s	Sobreviventes: Na Selva	https://image.tmdb.org/t/p/w185/ywEHJlMk9adOFZCznzIuNgXEoPo.jpg	S	4	2026
+s	Sobreviver ao Paraíso: Além das Testemunhas de Jeová		S	4	
+s	Sobrevivi por Sorte	https://image.tmdb.org/t/p/w185/b70RBjvzxfKZXmjAFxYdR2bJiNK.jpg	S	4	2021
+s	Sobrevivência Extrema	https://image.tmdb.org/t/p/w185/q3dAyY242YUa281rsP9ePxxh6tp.jpg	S	4	2024
+s	Sobrevoando	https://image.tmdb.org/t/p/w185/sZpAVpAB2FgqQBZCN2dFRMguagZ.jpg	S	4	2020
+s	Sociedade da Virtude: A Série	https://image.tmdb.org/t/p/w185/sFUK0nVuUQ7JptFAfamnWl3nplz.jpg	S	4	2026
+s	Sociedade do Cansaço	https://image.tmdb.org/t/p/w185/nOa8wQaHTkOigbJuU3j844uwahC.jpg	S	4	2021
+s	Soco no Estômago	https://image.tmdb.org/t/p/w185/diQWxcDkqWtO2oedilrV1xxQXep.jpg	S	4	2022
+s	Socorro	https://image.tmdb.org/t/p/w185/rpB5uM8s95jlWfCVZuhExuSvxCW.jpg	S	4	2026
+s	Socorro Imediato	https://image.tmdb.org/t/p/w185/ArZ5OxfFVEry9B99zqVBAuM75t9.jpg	S	4	2018
+s	Softenni	https://image.tmdb.org/t/p/w185/woM0egxLAx6BMQ3E9U9CB3GMbS4.jpg	S	4	2011
+s	Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.	https://image.tmdb.org/t/p/w185/vOIdsYCy3Kd6KeyKRM3IyXOzH3c.jpg	S	4	2024
+s	Sol da Minha Vida	https://image.tmdb.org/t/p/w185/qO78ZATIJEyQhI2ouQ1Lge2qxh.jpg	S	4	2022
+s	Sol de Verao	https://image.tmdb.org/t/p/w185/6SWeBPkN2m7lrgCCYgBpFdgeIqr.jpg	S	4	1982
+s	Sol do Mestre	https://image.tmdb.org/t/p/w185/gBcgBRPOVU2aq9lhGUjI1ghVETS.jpg	S	4	2013
+s	Sol Nascente	https://image.tmdb.org/t/p/w185/lBfrVRr6IQN72D079EdcH8I41dK.jpg	S	4	2016
+s	Solar Opposites	https://image.tmdb.org/t/p/w185/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg	S	4	2020
+s	Solo Camping for Two	https://image.tmdb.org/t/p/w185/xoAjE5qXg7h7cdNyQaJIqCkeN2o.jpg	S	4	2025
+s	Solo Leveling	https://image.tmdb.org/t/p/w185/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg	S	4	2024
+s	Solos	https://image.tmdb.org/t/p/w185/xNHv64BlAPpG3XmdV1kkpLLX8Kt.jpg	S	4	2021
+s	Solte o Ar Bem Devagar	https://image.tmdb.org/t/p/w185/azAcv9K4oD7w7K8DGOIXpAMnshT.jpg	S	4	2022
+s	Solteiros Nunca Mais	https://image.tmdb.org/t/p/w185/klhjMtkHmV4CerCKPIdUrPSvUoK.jpg	S	4	2025
+s	Solteiros, Ilhados e Desesperados	https://image.tmdb.org/t/p/w185/zuSSoDj45PcqLFbnyo8MNLjTTbw.jpg	S	4	2021
+s	Soltos	https://image.tmdb.org/t/p/w185/np53iSd0N83z3tmegLytUPStcV8.jpg	S	4	2020
+s	Soltos em Floripa		S	4	
+s	Som na Faixa	https://image.tmdb.org/t/p/w185/rPyJQCFlt0pmLJUA6BNbLSkCyU5.jpg	S	4	2022
+s	Somali and the Forest Spirit	https://image.tmdb.org/t/p/w185/Wkby0Wjbu3pzTxDnDhjQ3WWJxP.jpg	S	4	2020
+s	Sombra e Ossos	https://image.tmdb.org/t/p/w185/7tm1T7frzADXN3YPY2XRRbvAicY.jpg	S	4	2021
+s	Sombras da Guerra	https://image.tmdb.org/t/p/w185/vKWqlJ61exCULoGanpKLtevURwN.jpg	S	4	2020
+s	Sombras do Passado	https://image.tmdb.org/t/p/w185/cZRYOJb8LisYXBdo4trQC2EcDc7.jpg	S	4	1983
+s	Sombras do Passado - Kimse Bilmez	https://image.tmdb.org/t/p/w185/16VpiP8RmsCWHeZOIowQW5R2cQP.jpg	S	4	2019
+s	Somebody	https://image.tmdb.org/t/p/w185/pwVgkGnrKD7hW1Bd5F0BJebMTpi.jpg	S	4	2022
+s	Somebody Feed Phil	https://image.tmdb.org/t/p/w185/baB2pARwDixrwnwKKmGY415hqPL.jpg	S	4	2018
+s	Somente por Amor	https://image.tmdb.org/t/p/w185/t5P4tXxvPt2K8sVUBU0Flzg3IDV.jpg	S	4	2023
+s	Somente VIP	https://image.tmdb.org/t/p/w185/1pnKy26YHBFdLqyeCi60sJucycR.jpg	S	4	2023
+s	Something In The Rain	https://image.tmdb.org/t/p/w185/pFq2LMMCiZFZSUUAuzJq3EplxTe.jpg	S	4	2018
+s	Somewhere Between	https://image.tmdb.org/t/p/w185/seXbYwMR9fNqEYwaPPvPReZGiJQ.jpg	S	4	2017
+s	Somos de Ouro		S	4	2024
+s	Somos os Que Tiveram Sorte	https://image.tmdb.org/t/p/w185/xHLugldomnxJTXPNnOhn9gNbFRh.jpg	S	4	2024
+s	Son of a Donkey	https://image.tmdb.org/t/p/w185/79IS51gwR4WCRMYlRj6ojX9ZDaG.jpg	S	4	2025
+s	Son of Zorn	https://image.tmdb.org/t/p/w185/7GYGe2QGdReVGGWhjnjaV6xFgTA.jpg	S	4	2016
+s	Sonata de Inverno	https://image.tmdb.org/t/p/w185/azS7WUisS4Ay4cPqF8rlJiIo0Sx.jpg	S	4	2002
+s	Song of the Bandits	https://image.tmdb.org/t/p/w185/34cROryCOaIBpVPeVJPb9hcpsq3.jpg	S	4	2023
+s	Sonhadores	https://image.tmdb.org/t/p/w185/lpkQMcDol7yTdAXuH4Zc8xj3o5n.jpg	S	4	2016
+s	Sonhando Com Um Maldito Conto De Fadas	https://image.tmdb.org/t/p/w185/AprHbXK4BWlTFe7Z8mFLbZLllsG.jpg	S	4	2024
+s	Sonhe Alto	https://image.tmdb.org/t/p/w185/aSLgxV1K95eG5cFms6tUceha4fF.jpg	S	4	2011
+s	Sonho Dos Anos Dourados	https://image.tmdb.org/t/p/w185/lZ4YTJnPRFMB6ji3S9FVMAvW4Ve.jpg	S	4	2026
+s	Sonho Meu	https://image.tmdb.org/t/p/w185/rHtCgszGmxgHBzf1e7eLF1Lfcph.jpg	S	4	1993
+s	Sonhos de Concreto	https://image.tmdb.org/t/p/w185/fZXEe0UBwcnLypYDEMJk6lqKyT3.jpg	S	4	2026
+s	Sonhos de Liberdade	https://image.tmdb.org/t/p/w185/3LFA0eALDUdv1hdrGNE3ZWEN5f7.jpg	S	4	2024
+s	Sonic Boom	https://image.tmdb.org/t/p/w185/d8m6CBrCjcLsIH8iGV3sKdLkoAg.jpg	S	4	2014
+s	Sonic Prime	https://image.tmdb.org/t/p/w185/mlDVnjgx89bmGvtXnKYDbowpadV.jpg	S	4	2022
+s	Sonic X	https://image.tmdb.org/t/p/w185/dZWX141b1PVOyKyyDYaisC2uRZM.jpg	S	4	2003
+s	Sonny Boy	https://image.tmdb.org/t/p/w185/6sJ7FCtxzrNfgM70s2d7VS0Xjdm.jpg	S	4	2021
+s	Sono Bisque Doll wa Koi wo Suru	https://image.tmdb.org/t/p/w185/yDry50KhVrNJyS0Cjzv6auNJ0cx.jpg	S	4	2022
+s	Sons do Planeta	https://image.tmdb.org/t/p/w185/mOqsfFEiCL9qq4DchWyVYJVqKxI.jpg	S	4	2024
+s	Sons Of Anarchy	https://image.tmdb.org/t/p/w185/sa9VPlQneBi5xDz69kp7EJReUC1.jpg	S	4	2008
+s	Sophie: Assassinato em West Cork	https://image.tmdb.org/t/p/w185/ggM1EUJ4KbxMY5uyZ6X0zfznoHY.jpg	S	4	2021
+s	Sora no Method	https://image.tmdb.org/t/p/w185/xNTk7d7oRvBQvy6v5NCcryPLS8r.jpg	S	4	2014
+s	Soredemo Machi Wa Mawatteiru	https://image.tmdb.org/t/p/w185/3AEG2IcSO4BoG7zXUxoSU6wzgdN.jpg	S	4	2010
+s	Sorriso Real	https://image.tmdb.org/t/p/w185/bvUvdwfeDBlyb9sg85FulzGZs0P.jpg	S	4	2023
+s	Sorry Not Sorry	https://image.tmdb.org/t/p/w185/78EFVHMF7mvF8t2iwkrAdvaJ6gC.jpg	S	4	2026
+s	Sortilégio	https://image.tmdb.org/t/p/w185/e4IRdU0jsXwowMkCwHS0cXUCqQ7.jpg	S	4	2009
+s	SOS Cachorrinhos	https://image.tmdb.org/t/p/w185/uHAOEknQTJX9GVwm3ly3A7TBEW8.jpg	S	0	2021
+s	SOS Cobra	https://image.tmdb.org/t/p/w185/gNQqKgzRLa1VTiBYd4RKrIaRsnK.jpg	S	0	2014
+s	SOS Restaurante	https://image.tmdb.org/t/p/w185/mimgrRrfOnssk5XMdfF1h8pqVec.jpg	S	0	2011
+s	Sou Corinthians	https://image.tmdb.org/t/p/w185/31IpXgBm166YCC9sVuoCXFiaWmA.jpg	S	4	2023
+s	Sou de Virgem	https://image.tmdb.org/t/p/w185/kILtUid4zAr2Pzp0RuYIneBgNfB.jpg	S	4	2023
+s	Sou Luna	https://image.tmdb.org/t/p/w185/uvrxnOZDQwkZMqedYQT28qcf3QU.jpg	S	4	2016
+s	Sou Luna: De Volta à Pista	https://image.tmdb.org/t/p/w185/zgBu2yOtE2Swc4ZyR4djiau0Dpg.jpg	S	4	2026
+s	Sou um Assassino: Em Liberdade	https://image.tmdb.org/t/p/w185/4bdGCNpdAbU20oLpVVRCkCusoJm.jpg	S	4	2020
+s	Soukyuu no Fafner: Dead Aggressor	https://image.tmdb.org/t/p/w185/cW7qOCBtodmYX1tuQw8JkR6i7Ve.jpg	S	0	2004
+s	Soul Eater	https://image.tmdb.org/t/p/w185/hI5AhxFTSFabTG7Fvhczyb5ZIh8.jpg	S	4	2008
+s	Soul Eater Not!	https://image.tmdb.org/t/p/w185/ztbotMzXCEqt344bq4Q9dGwD6t0.jpg	S	4	2014
+s	Soulmates	https://image.tmdb.org/t/p/w185/g2mvINQCGACb9sswdKXh1KwpwzB.jpg	S	4	2020
+s	Sound! Euphonium	https://image.tmdb.org/t/p/w185/rrK4v2AOEiSFwRfALWiaZkl0DnK.jpg	S	4	2015
+s	Soundtrack #1	https://image.tmdb.org/t/p/w185/1RLYaDPslXpSHELYc1ZMa6T18Rg.jpg	S	5	2022
+s	Soundtrack #2	https://image.tmdb.org/t/p/w185/zCqHyHDzrPQuXOkuMzjk2D1ueME.jpg	S	5	2023
+s	Soushin Shoujo Matoi	https://image.tmdb.org/t/p/w185/yv3C2wDAKwptTlSdArdW5vQ4Pjh.jpg	S	5	2016
+s	South Park	https://image.tmdb.org/t/p/w185/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg	S	5	1997
+s	South Side	https://image.tmdb.org/t/p/w185/xUQ5ApXjd1sHAyZfsuZAN7wokzq.jpg	S	5	2019
+s	Southland: Cidade do Crime	https://image.tmdb.org/t/p/w185/flj41WynQKea6DVHgRbbPSWOB1t.jpg	S	5	2009
+s	Sovrevivendo Em Grande Estilo	https://image.tmdb.org/t/p/w185/ni0zbhMTDgoQ5RFRVH6N0oGiqyl.jpg	S	5	
+s	Soy Georgina	https://image.tmdb.org/t/p/w185/txe9Y9YcmXZVb29czUXBC1aXlq.jpg	S	5	2022
+s	Sozinhos: Habilidades de Sobrevivência	https://image.tmdb.org/t/p/w185/dzdav5ULRrxe8wcRlzdV1Yc4Z62.jpg	S	5	2022
+s	Space Battleship Tiramisu		S	5	
+s	Space Brothers	https://image.tmdb.org/t/p/w185/jwXnQjEqB96EI83kiWAKv7QIgXR.jpg	S	5	2012
+s	Space Dandy	https://image.tmdb.org/t/p/w185/fiF6xVytcy0RHvIzMWUXNIGOIKu.jpg	S	5	2014
+s	Space Force	https://image.tmdb.org/t/p/w185/zgu3p4NvisS8CI68cUfBKbvAvu8.jpg	S	5	2020
+s	Space Ghost	https://image.tmdb.org/t/p/w185/hD2ciSqTHxnvF0MQbJdMBmi6XM4.jpg	S	5	1966
+s	Space Ghost de Costa a Costa	https://image.tmdb.org/t/p/w185/wktLiFfffKugp9A4pHxBE8KLSkw.jpg	S	5	1994
+s	Space Nova: Uma Família Espacial	https://image.tmdb.org/t/p/w185/uozdd6oxzxjdQi94n3lfudkzE37.jpg	S	5	2021
+s	Spare Me Your Mercy	https://image.tmdb.org/t/p/w185/dd8tNysZkLb14XuH6gCGebGb12o.jpg	S	5	2024
+s	SparkShorts	https://image.tmdb.org/t/p/w185/6oVfLHD5YGof4uCC7jxq784jZTl.jpg	S	5	2018
+s	Sparta		S	5	2018
+s	Spartacus	https://image.tmdb.org/t/p/w185/c2GKN4VHCj1dnjFMANRpGkCVBae.jpg	S	5	2010
+s	Spartacus: House of Ashur	https://image.tmdb.org/t/p/w185/yJQGiHcHWofZEL5mDvSgbVMUMUK.jpg	S	5	2025
+s	Spartan X	https://image.tmdb.org/t/p/w185/9hfa8F8ZsDewNs1sOAmbY5sLgwS.jpg	S	5	2016
+s	Spawn - O Soldado do Inferno	https://image.tmdb.org/t/p/w185/q1tEwxKoFBhhA9zjjFqgKOZ0A2.jpg	S	5	1997
+s	Special	https://image.tmdb.org/t/p/w185/rc6jiKt7R4rwpeUdEXhhUK0WYA8.jpg	S	5	2019
+s	Special 7: Special Crime Investigation Unit		S	5	
+s	Special A	https://image.tmdb.org/t/p/w185/lmZQoL3LvJrUwCpbXvRxepZUNgI.jpg	S	5	2008
+s	SPECIAL EDITED VERSION『ONE PIECE』魚人島編	https://image.tmdb.org/t/p/w185/5pdBg9PvI4NX78i1ZvRKdciPIJC.jpg	S	0	2024
+s	Special Labor Inspector Mr Jo	https://image.tmdb.org/t/p/w185/b3aCATlYmmyrbyKgQ6ZYDh28Fiy.jpg	S	5	2019
+s	Spectreman		S	5	1971
+s	Spectros		S	5	
+s	Speed and Love		S	5	
+s	Speed Grapher	https://image.tmdb.org/t/p/w185/uhqwYzfShA4A87yKEhhADPYO4vG.jpg	S	5	2005
+s	Speed Racer: Nova Geração	https://image.tmdb.org/t/p/w185/bAX4tC8bRlldz9mLFLuaNgg4hfq.jpg	S	5	2008
+s	Speed Racer: The Next Generation	https://image.tmdb.org/t/p/w185/bAX4tC8bRlldz9mLFLuaNgg4hfq.jpg	S	5	2008
+s	Spice and Wolf	https://image.tmdb.org/t/p/w185/4bz8gNfZu3MaJ8ClavmMlvtXB67.jpg	S	5	2008
+s	Spice and Wolf: MERCHANT MEETS THE WISE WOLF	https://image.tmdb.org/t/p/w185/vgfhyqA6n8WWiDhHXdVRBMHAqQw.jpg	S	5	2024
+s	Spider-Noir	https://image.tmdb.org/t/p/w185/rfrzXSaiuvRMLo8PRQds0TfFrZC.jpg	S	5	2026
+s	Spider-Noir (Versão Preto e Branco)	https://image.tmdb.org/t/p/w185/yGnh5Ohi9zjXC2Wf4yDo95MCtgS.jpg	S	5	
+s	Spidey e Seus Amigos Espetaculares	https://image.tmdb.org/t/p/w185/qsMDpQ8bkU66Ip3b695f2EXxYld.jpg	S	5	2021
+s	Spin Out		S	5	
+s	Spinners – Vivendo no Limite	https://image.tmdb.org/t/p/w185/5XPrBrKyOuqQh3sMOZivn4339MX.jpg	S	5	2023
+s	Spinning Out	https://image.tmdb.org/t/p/w185/bAEGuEK0z4KTlrsx5UYpIvmPIPc.jpg	S	5	2020
+s	Spiral Suiri No Kizuna	https://image.tmdb.org/t/p/w185/3Bpo40FzWMFCFcmx66AEPGR42kF.jpg	S	5	2002
+s	Spirit - Cavalgando Livre	https://image.tmdb.org/t/p/w185/jRJYUWTH1qyTL0us4dix6wasN0A.jpg	S	5	2017
+s	Spiritpact	https://image.tmdb.org/t/p/w185/657mCsZKc58PbX4VCv4BL9giFo2.jpg	S	5	2016
+s	Splinter Cell: Deathwatch	https://image.tmdb.org/t/p/w185/38XJlQAYMcPjgqVhBO8VjkufSEx.jpg	S	5	2025
+s	Spooksville	https://image.tmdb.org/t/p/w185/eaNU0csokA8M2M4TvJYx46kiNs4.jpg	S	5	2013
+s	SPRIGGAN	https://image.tmdb.org/t/p/w185/bY7OyHeL3AIhCedifoANMEm5QYz.jpg	S	0	2022
+s	SPRINT	https://image.tmdb.org/t/p/w185/4Rpzm4w6G7XnJO5aXcWWS8FxX6J.jpg	S	0	2024
+s	Spy City	https://image.tmdb.org/t/p/w185/vJ8yzWLX5gww7rp8Ivlrf0wP2N5.jpg	S	5	2020
+s	Spy in the Wild	https://image.tmdb.org/t/p/w185/rG6oDKwnffl5OLe7aa1PgcCsF0j.jpg	S	5	2017
+s	SPY x FAMILY	https://image.tmdb.org/t/p/w185/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg	S	0	2022
+s	SPY×FAMILY	https://image.tmdb.org/t/p/w185/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg	S	0	2022
+s	Squatters: Get the F*** Out of My House	https://image.tmdb.org/t/p/w185/yIhz2K69CdyyP5gxskI2L7AQW89.jpg	S	5	2026
+s	Squid Girl	https://image.tmdb.org/t/p/w185/dZrxnMoeEn0VgNC0Cr8fMCA2cEe.jpg	S	5	2010
+s	Sr. & Sra. Smith	https://image.tmdb.org/t/p/w185/83Oqz9KJaK0l58OW3S0Y4Rqi9BE.jpg	S	5	2024
+s	Sr. Crocodilo	https://image.tmdb.org/t/p/w185/hPxVu6qLp4GZORoWKz7tPSl8C5t.jpg	S	5	2025
+s	Sr. e Sra. Smith	https://image.tmdb.org/t/p/w185/brecJ9G1rcXsk5BT94sdLReMyrr.jpg	S	5	
+s	Sr. Errado	https://image.tmdb.org/t/p/w185/uu7L7eNIoymPmRJdODf9fN6dW8.jpg	S	5	2020
+s	Sr. Meia-Noite: Cuidado com os Monstros	https://image.tmdb.org/t/p/w185/88Qguo88OKruv5REalqQAyf0jLS.jpg	S	5	2022
+s	Sr. Mercedes	https://image.tmdb.org/t/p/w185/zZm3LidCf6Edv6yX3WMKo6KwICg.jpg	S	5	2017
+s	Sr. Rainha	https://image.tmdb.org/t/p/w185/zbOirTHricdr0Z2lN6likIHzXVL.jpg	S	5	2020
+s	Sr. Ávila	https://image.tmdb.org/t/p/w185/tGfM0NIHSikAt4F9coNco8y0O4P.jpg	S	5	2013
+s	Sra. Playmen	https://image.tmdb.org/t/p/w185/l4X7czLGqPAjiqtvZoV6vkUszJx.jpg	S	5	2025
+s	Sra. Wilson	https://image.tmdb.org/t/p/w185/vD8SzDX7mUbMM3wxqw5okaiwFOh.jpg	S	5	2018
+s	SS GB	https://image.tmdb.org/t/p/w185/sqybrp68wbUD6tyUz5IJhii00DL.jpg	S	0	2017
+s	SS-GB: Remontando a Segunda Guerra		S	0	
+s	SSSS.Dynazenon		S	0	
+s	St. Denis Medical	https://image.tmdb.org/t/p/w185/iwnF4lZKBdHoCICtdIcXQdbuc2f.jpg	S	5	2024
+s	Stags	https://image.tmdb.org/t/p/w185/hWuPx5XHF8vnNWIW9hdq3CuRPAb.jpg	S	5	2024
+s	Stalkeando Samantha: 13 Anos de Terror	https://image.tmdb.org/t/p/w185/4PgN3L7lYtPn7oSb6AjBrrjhpXa.jpg	S	5	2025
+s	Stalker: Obsessão	https://image.tmdb.org/t/p/w185/pHw8OgL3U7Ys8D8hlbOnlgH7ExM.jpg	S	5	2014
+s	Stan Against Evil	https://image.tmdb.org/t/p/w185/4l6BIYxGdAhffh2KT16C6yAJzRn.jpg	S	5	2016
+s	Stan,o Cão Blogueiro	https://image.tmdb.org/t/p/w185/d7KEgxbWE2FKxoIn49WlZvWaUuF.jpg	S	5	2012
+s	Stand My Heroes: Piece of Truth	https://image.tmdb.org/t/p/w185/v6t3OIRMdWJ1w26Cwkv2uJIRODE.jpg	S	5	2019
+s	Star	https://image.tmdb.org/t/p/w185/poQgqeiKzA50etdQoJxELMA6M4s.jpg	S	5	2016
+s	Star and Sky Star in My Mind	https://image.tmdb.org/t/p/w185/lwaJs4negUtRGogfxfS7coLSuTP.jpg	S	5	2022
+s	Star Detective Precure	https://image.tmdb.org/t/p/w185/zuPQ9R5x17EM6xEA37TLRkL2BGD.jpg	S	5	2026
+s	Star Driver: Kagayaki No Takuto	https://image.tmdb.org/t/p/w185/xqdgSLJwEdvO7T16zVfmqezYGDY.jpg	S	5	2010
+s	Star Search	https://image.tmdb.org/t/p/w185/rchRdbpf4Of7A4rGl4UD4tv1J1O.jpg	S	5	2026
+s	Star Trek: Academia da Frota Estelar	https://image.tmdb.org/t/p/w185/yZIJDHp5BXIwoWOdJ9nXYXDN92G.jpg	S	5	2026
+s	Star Trek: Discovery	https://image.tmdb.org/t/p/w185/tMM1Kwz6h1ebYSQL5V1hqC1QGCA.jpg	S	5	2017
+s	Star Trek: Prodigy	https://image.tmdb.org/t/p/w185/8V5K8NFNVs4OkuS5e5MOVruVWHX.jpg	S	5	2021
+s	Star Trek: Strange New Worlds	https://image.tmdb.org/t/p/w185/bxuUbcM9GqvmQY1EDm5sMtLdcTv.jpg	S	5	2022
+s	Star vs. As Forças do Mal	https://image.tmdb.org/t/p/w185/mNJyeOwLHOw0vDPbtcWeA1q4Wmt.jpg	S	5	2015
+s	Star Wars A Guerra dos Clones	https://image.tmdb.org/t/p/w185/nCZYnCkoDSfm00FOJ5qYnzkB82p.jpg	S	5	
+s	Star Wars- Andor	https://image.tmdb.org/t/p/w185/yX8c3bXKzAquEKQ75eQslnodskK.jpg	S	5	2022
+s	Star Wars: A Resistência	https://image.tmdb.org/t/p/w185/niZVXIW40V6lzWgy4mPfFq9ooKz.jpg	S	5	2018
+s	Star Wars: Aventuras dos Jovens Jedi	https://image.tmdb.org/t/p/w185/nNTvClgnd3FfQ45IVQkk4HLHuBN.jpg	S	5	2023
+s	Star Wars: Droids	https://image.tmdb.org/t/p/w185/AuGZbGeOQt30zsoTUSPlS8kMe1v.jpg	S	5	1985
+s	Star Wars: Ewoks	https://image.tmdb.org/t/p/w185/gu7FdhTki8lBiGceQlsL7H6o3ky.jpg	S	5	1985
+s	Star Wars: Histórias do Império	https://image.tmdb.org/t/p/w185/vEe6PWm8xUuz8Xa0YitShR6p7LP.jpg	S	5	2024
+s	Star Wars: Histórias do Submundo	https://image.tmdb.org/t/p/w185/phktSbh2mnaBw8qUgzTO8yK3jih.jpg	S	5	2025
+s	Star Wars: Histórias dos Jedi	https://image.tmdb.org/t/p/w185/feAh0yPlfegj6w5ts7lGxdZFk1v.jpg	S	5	2022
+s	Star Wars: Lendas do Império		S	5	2024
+s	Star Wars: Maul - Lorde das Sombras	https://image.tmdb.org/t/p/w185/4WWy87Ne5CCaFXXhyxDuuglVzvY.jpg	S	5	2026
+s	Star Wars: Rebels	https://image.tmdb.org/t/p/w185/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg	S	5	2014
+s	Star Wars: Skeleton Crew	https://image.tmdb.org/t/p/w185/4Dr8mPDBhuSsrGBSx5n8cL1gSki.jpg	S	5	2024
+s	Star Wars: The Bad Batch	https://image.tmdb.org/t/p/w185/mMDYVkdrhTqpLSnmzF4MQ5pmrU4.jpg	S	5	2021
+s	Star Wars: The Clone Wars	https://image.tmdb.org/t/p/w185/pvDFqSHSdyWiPu0ihJJkDXxnBM9.jpg	S	5	2008
+s	Star Wars: Visions	https://image.tmdb.org/t/p/w185/xJgB8t8GSq0GMLktTQr171bX2mg.jpg	S	5	2021
+s	Star Wars: Visions Apresenta — A Nona Jedi	https://image.tmdb.org/t/p/w185/1O3ExMFvf2gUPD6WIyfD3dou9eB.jpg	S	5	2026
+s	Stardust Telepath	https://image.tmdb.org/t/p/w185/qaTjwDjHypYpVIwiRMGUKWELKWE.jpg	S	5	2023
+s	Stargate Atlantis	https://image.tmdb.org/t/p/w185/l0JYr2iqwId6VOmCV8dHzlIM6Wd.jpg	S	5	2004
+s	Stargate Infinity	https://image.tmdb.org/t/p/w185/fvcZJmspoiAeWNYeVmjfExea1FY.jpg	S	5	2002
+s	Stargate SG-1	https://image.tmdb.org/t/p/w185/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg	S	5	1997
+s	Stargirl	https://image.tmdb.org/t/p/w185/JJxVsQPPiuLcArALotMHsCubeo.jpg	S	5	2020
+s	Starmyu	https://image.tmdb.org/t/p/w185/cPeb8sTfqltEHZlOCPc6orwuIsq.jpg	S	5	2015
+s	Stars Align		S	5	
+s	Starstruck	https://image.tmdb.org/t/p/w185/edwRHGJyn3mcQuOxPJwWVENKqL0.jpg	S	5	2021
+s	StartUp	https://image.tmdb.org/t/p/w185/mXiB1e0x3iaRaaPPVhC1c7rgwPr.jpg	S	5	2016
+s	Station 19		S	5	
+s	Stay With Me	https://image.tmdb.org/t/p/w185/9hzSnfoOkJelePdyCC3QuKrsuxd.jpg	S	5	2024
+s	Steel Angel Kurumi	https://image.tmdb.org/t/p/w185/xYgR7oIUlWwQEeZ9rLYkzRLu151.jpg	S	5	1999
+s	STEEL BALL RUN JoJos Bizarre Adventure	https://image.tmdb.org/t/p/w185/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg	S	0	2012
+s	Steins;Gate	https://image.tmdb.org/t/p/w185/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg	S	5	2011
+s	Steins;Gate 0		S	5	2018
+s	Stella Models	https://image.tmdb.org/t/p/w185/f8lTfilkExsq294HCLu5juVCjTl.jpg	S	5	2020
+s	Step Up: High Water		S	5	
+s	Sterling Point	https://image.tmdb.org/t/p/w185/ooAOFyAkSMno8YyN88T18WU7jMN.jpg	S	5	2026
+s	Steve	https://image.tmdb.org/t/p/w185/uwfSpSF5h0De9kvrQYflEWasin4.jpg	S	5	2017
+s	Steven Universo	https://image.tmdb.org/t/p/w185/p6weCsVhZid47PQfMcnLtwIUayZ.jpg	S	5	2013
+s	Steven Universo: Futuro	https://image.tmdb.org/t/p/w185/6YinrAjT58ifNJF267DGUS9HDrP.jpg	S	5	2019
+s	Stick	https://image.tmdb.org/t/p/w185/y8EWrf5Ry1WmYksWT7MOPWexvr5.jpg	S	5	2025
+s	STM: Seja Você Mesma	https://image.tmdb.org/t/p/w185/5hDVKBf2cvfwwfhgp2JYUq8UUo8.jpg	S	0	2023
+s	Stop!! Hibari-kun!	https://image.tmdb.org/t/p/w185/aJhu2cbpyH6ltmWrmCATSr5DzP6.jpg	S	5	1983
+s	Stories da Mansão	https://image.tmdb.org/t/p/w185/36Qr4X2BsCSk14JfWt1vNG8RrA2.jpg	S	5	2024
+s	StoryBots: Hora da Resposta	https://image.tmdb.org/t/p/w185/1uScqNlIxOjNOwUrzNxhKo74Fdc.jpg	S	5	2022
+s	Strange Angel	https://image.tmdb.org/t/p/w185/hny4ThL6XLznSXoQ3eMDzh4cYOz.jpg	S	5	2018
+s	Stranger	https://image.tmdb.org/t/p/w185/twfKp60THrcOIep9sjHODOOfO8d.jpg	S	5	
+s	Stranger Things	https://image.tmdb.org/t/p/w185/twfKp60THrcOIep9sjHODOOfO8d.jpg	S	6	2016
+s	Stranger Things: Histórias de 85	https://image.tmdb.org/t/p/w185/zUdykEDaQrjGKnVnAAcua3kNiAG.jpg	S	6	2026
+s	Strawberry Panic	https://image.tmdb.org/t/p/w185/tpgJ26KgCMKY3ya8mOk5ulXzV2o.jpg	S	6	2006
+s	Street Fighter II: Victory,	https://image.tmdb.org/t/p/w185/mhK51roYnFMxpYmFpmEBHYwCHNt.jpg	S	6	1995
+s	Street Food- Ásia	https://image.tmdb.org/t/p/w185/xRzOOxRYOwJ0EN1P2tvQuQoWzob.jpg	S	6	2019
+s	Street Food: América Latina	https://image.tmdb.org/t/p/w185/hFx3HUYFe7gCDEPGCyI1YpQYPqi.jpg	S	6	2020
+s	Strike	https://image.tmdb.org/t/p/w185/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg	S	6	
+s	Strike Back	https://image.tmdb.org/t/p/w185/c0ItaC2Grf4WVJ06G87BjNn9pRs.jpg	S	6	2010
+s	Strike the Blood	https://image.tmdb.org/t/p/w185/xEYHiTendd99os39wTL3NLJAS2q.jpg	S	6	2013
+s	Strike Witches	https://image.tmdb.org/t/p/w185/zYSQM0y4equEz2C4so4ToJAopOn.jpg	S	6	2008
+s	Strip Law	https://image.tmdb.org/t/p/w185/hs9kjF67nO5vc3kBgm3IF2MLnRe.jpg	S	6	2026
+s	Strobe Edge	https://image.tmdb.org/t/p/w185/ffyDwJgci4AIVdESJPWjCtRV5hp.jpg	S	6	2025
+s	Strong Girl Nam soon	https://image.tmdb.org/t/p/w185/ktB3epuAUGjVE6te7udTUAHBuv2.jpg	S	6	2023
+s	Strong Will	https://image.tmdb.org/t/p/w185/vtfJcD8j1u5dRZjGKP5YAG0xabg.jpg	S	6	2026
+s	Stuart Não Consegue Salvar o Universo	https://image.tmdb.org/t/p/w185/7kqLBWdtCSm3rs8zj38epC6jkjH.jpg	S	6	2026
+s	Studio Apartment, Good Lighting, Angel Included	https://image.tmdb.org/t/p/w185/zFxZLWVketbVHJPaINY2v3wTsCN.jpg	S	6	2024
+s	Study Group	https://image.tmdb.org/t/p/w185/rLrEtysTwvVZESavwufnoGIaq8j.jpg	S	6	2025
+s	StuGo: Acampamento de Verão	https://image.tmdb.org/t/p/w185/ohNqOS2S7w9UvvoUuFdqQAvqzOT.jpg	S	6	2025
+s	Stumptown: Investigadora Sem Limite	https://image.tmdb.org/t/p/w185/7DXrkbnTdrxyfYcSFi9H2my7HSY.jpg	S	6	2019
+s	SU da Vida Selvagem	https://image.tmdb.org/t/p/w185/ec52yhgIXGDAQMQVHEofk5D8dnn.jpg	S	0	2023
+s	Su Ji and U Ri	https://image.tmdb.org/t/p/w185/rSaNeXzL7NBqCyEMy9kD5W4X5w7.jpg	S	6	2024
+s	Sua Esposa e a Canoa	https://image.tmdb.org/t/p/w185/lPdxhtaSc8V7Gg67LvCeIOqqQL.jpg	S	6	2022
+s	Sua Mãe Te Conhece	https://image.tmdb.org/t/p/w185/ohJueiAc8cpxwYAY3njS5NCiMu5.jpg	S	6	2026
+s	Sua Parte do Trato	https://image.tmdb.org/t/p/w185/5g1HH3uu3GLeT8UrO1IN8ATaZe1.jpg	S	6	2019
+s	Suave Veneno	https://image.tmdb.org/t/p/w185/6DsyZ6Oyid66vBDYatx7gn4veK6.jpg	S	6	1999
+s	Submarinos Perdidos da Segunda Guerra	https://image.tmdb.org/t/p/w185/eFprpgVXPn5rlHhrB2XvFoRt8Mf.jpg	S	6	2024
+s	Submersa: O Desaparecimento de Kim Wall	https://image.tmdb.org/t/p/w185/x5pnoa1hmTRdYJkG4Pn41ofg5gP.jpg	S	6	2022
+s	Submersos	https://image.tmdb.org/t/p/w185/9fkm1Ak7e6ytvx60XKEt3pfQdtr.jpg	S	6	2020
+s	Submundo das Gangues	https://image.tmdb.org/t/p/w185/pdKRq6V3zKdl0AEsk8Cx7nMypnX.jpg	S	6	2024
+s	Submundo do Crime	https://image.tmdb.org/t/p/w185/8zSAxoPCzaNvugjeROqiMKRTyks.jpg	S	6	2021
+s	Subteran	https://image.tmdb.org/t/p/w185/n3WlHyzj9zOQdKkO2qGiRxTJqNV.jpg	S	6	2025
+s	Suburra Eterna	https://image.tmdb.org/t/p/w185/atKm8I80G85Afx1Kfz9kmB8UGfn.jpg	S	6	2023
+s	Suburra: Sangue em Roma	https://image.tmdb.org/t/p/w185/7i7eh0AkXI1FhdYybbkf4uE6wAb.jpg	S	6	2017
+s	Succession	https://image.tmdb.org/t/p/w185/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg	S	6	2018
+s	Sue Perkins: Tudo Dentro da Lei	https://image.tmdb.org/t/p/w185/14uhQZJzUTvw79wX5DIgRKqNiMA.jpg	S	6	2022
+s	Sugar	https://image.tmdb.org/t/p/w185/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg	S	6	2024
+s	Sugar Apple Fairy Tale	https://image.tmdb.org/t/p/w185/rcUFHv5S7eY0nArCYfZlmGXih4J.jpg	S	6	2023
+s	Sugar Rush	https://image.tmdb.org/t/p/w185/e6acuhLK1eGaJy46uqJJE8q6MhP.jpg	S	6	2018
+s	Sugar Rush- The Baking Point	https://image.tmdb.org/t/p/w185/cSr8pYlPh4jOxAtXegXwpXI6jP.jpg	S	6	
+s	Sugar Sugar Rune	https://image.tmdb.org/t/p/w185/xdlCDOZtHWJ1fH4YwuwIktoFOeQ.jpg	S	6	2005
+s	Suite Magnolia	https://image.tmdb.org/t/p/w185/1JNk9qr9uelA1TmZO8ez5lbYBib.jpg	S	6	2024
+s	Suits	https://image.tmdb.org/t/p/w185/ubEYUaE1EOBnSgb1OteAeGJP1E5.jpg	S	6	2011
+s	Suits LA	https://image.tmdb.org/t/p/w185/rwKeVKdyDgudmtiiymUBAUuT6UZ.jpg	S	6	2025
+s	Sullivans Crossing Um Lugar para Recomecar	https://image.tmdb.org/t/p/w185/oMHXc848yjkQJiNu1RhqARWJx3x.jpg	S	6	2023
+s	Summer Memories	https://image.tmdb.org/t/p/w185/2fgI2kioW38AF2IlOkQkhd0OGKP.jpg	S	6	2022
+s	Summertime	https://image.tmdb.org/t/p/w185/5b1cq90S2ZuwQvXUS5bBynspojq.jpg	S	6	2026
+s	Sumomomo Momomo: Chijou Saikyou no Yome	https://image.tmdb.org/t/p/w185/w2881vAANTSuOUBOT0V3hzQTQIL.jpg	S	6	2006
+s	Sunderland Até Morrer	https://image.tmdb.org/t/p/w185/5MMoeMKZiXSJ6uYPijbxzfpu0ve.jpg	S	6	2018
+s	Sunny	https://image.tmdb.org/t/p/w185/7x3rqEpps3msoQhBUJyiaXotGBL.jpg	S	6	2024
+s	Sunny entre Estrelas	https://image.tmdb.org/t/p/w185/9lPFSFTLQjPDLes5dKdtzWG270O.jpg	S	6	2009
+s	Sunset - Milha de Ouro	https://image.tmdb.org/t/p/w185/u7oG5RKpXQC0c10jUvLfKYggKOY.jpg	S	6	2019
+s	Sunshine Girls	https://image.tmdb.org/t/p/w185/pgaPV8v5HKoLU9oGyLOIUu9YUkM.jpg	S	6	2026
+s	Supa Strikas	https://image.tmdb.org/t/p/w185/nx2OyMPYJZlgvK29mjovqy4WYnJ.jpg	S	6	2009
+s	Supa Strikas Rookie Season	https://image.tmdb.org/t/p/w185/pwTWXcWYThMrZWuDCIKxzS2YdEA.jpg	S	6	2021
+s	Supacell	https://image.tmdb.org/t/p/w185/vHtNgRLWdMk7wIV2WbqkOzU7HHI.jpg	S	6	2024
+s	Super Amigos	https://image.tmdb.org/t/p/w185/8XLq57nkeLB5YuX9r5pZw7sQ3IM.jpg	S	6	1973
+s	Super Campeoes Road To	https://image.tmdb.org/t/p/w185/oLiMci0LZzjMv3YOf0yNgZxqk9B.jpg	S	6	2002
+s	Super Campeões	https://image.tmdb.org/t/p/w185/lmlLOWx7lDZTSJ9iMVZmyRb3Y1h.jpg	S	6	1983
+s	Super Campeões: Rumo ao Sonho	https://image.tmdb.org/t/p/w185/oLiMci0LZzjMv3YOf0yNgZxqk9B.jpg	S	6	2001
+s	Super Choque	https://image.tmdb.org/t/p/w185/CAzxjYTUQoq2jeUnn0z6BugdIP.jpg	S	6	2000
+s	Super Crooks	https://image.tmdb.org/t/p/w185/AsEm6mPVcsLhrOhHXOSJGX9dKY1.jpg	S	6	2021
+s	Super Cubo	https://image.tmdb.org/t/p/w185/s1h6Iqzuce2yTbOL5gxAWQe9T6p.jpg	S	6	2025
+s	Super Dragon Ball Heroes	https://image.tmdb.org/t/p/w185/79C1S70I2nR4o0WpVETIezT3jyG.jpg	S	6	2018
+s	Super Drags	https://image.tmdb.org/t/p/w185/vEdyXwYNoCG2ToCgAm5WJEDzHSG.jpg	S	6	2018
+s	Super Equipe de Resgate Solbrain		S	6	1991
+s	Super Família	https://image.tmdb.org/t/p/w185/qXEvmLEanCRPLPGK3o2km61X4As.jpg	S	6	2018
+s	Super Fofos Aventura na Cidade	https://image.tmdb.org/t/p/w185/4kPSWumoZUKF1pcQvDpXGTR85zn.jpg	S	6	2024
+s	Super Gatinhos: Miauvilhosamente Recarregados	https://image.tmdb.org/t/p/w185/vEO98R6nFu9Wnd5H33V1Et2UxnL.jpg	S	6	2024
+s	Super Junior: The Last Man Standing	https://image.tmdb.org/t/p/w185/AeGqn53zRgZbjf7Kr4OxGw4sLRj.jpg	S	6	2023
+s	Super Livro	https://image.tmdb.org/t/p/w185/3ENRsuvf3E8ckecdq00clCDw8Cu.jpg	S	6	2011
+s	Super Loja		S	6	
+s	Super Lovers	https://image.tmdb.org/t/p/w185/cQ8LfYIN0pTUZ3JkjdGkQ9crSGq.jpg	S	6	2016
+s	Super Mega Cakes	https://image.tmdb.org/t/p/w185/9z4xl2OxiijNNC5Jp9kEO3uoElR.jpg	S	6	2025
+s	Super Mouse	https://image.tmdb.org/t/p/w185/F4pRvifXeoGveohfHsff6AqLBl.jpg	S	6	1979
+s	Super Natural	https://image.tmdb.org/t/p/w185/gdkA762VAb5r4I9cN7mQoqhgBcj.jpg	S	6	2022
+s	Super Onze	https://image.tmdb.org/t/p/w185/mIhzUQ99A45DRMBt8l3bgL6oMFf.jpg	S	6	2008
+s	Super Onze: Ares no Tenbin	https://image.tmdb.org/t/p/w185/xd2OyjcVDbNJAFBbBh63LniGDQB.jpg	S	6	2018
+s	Super Patrulhas	https://image.tmdb.org/t/p/w185/8XDiIX0gedBVIkg58icUd2C6xk9.jpg	S	6	2017
+s	Super Pumped: A Guerra Pela Uber	https://image.tmdb.org/t/p/w185/rGZ7Hv2VvPHKM0Pav6cHyX4jaLN.jpg	S	6	2022
+s	Super Street Garage	https://image.tmdb.org/t/p/w185/1ZLjPe9jTyTvd5xophLDVchXfpe.jpg	S	6	2023
+s	Super Subbu	https://image.tmdb.org/t/p/w185/oNjTdpWZFccXGekoWwIqNZZEoXK.jpg	S	6	2026
+s	Super Wings	https://image.tmdb.org/t/p/w185/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg	S	6	2014
+s	Super-Heroínas da Equipe 4	https://image.tmdb.org/t/p/w185/dFVLutawn0Xo2gUx2LSGPPGuzlE.jpg	S	6	2023
+s	Superbook	https://image.tmdb.org/t/p/w185/3ENRsuvf3E8ckecdq00clCDw8Cu.jpg	S	6	2011
+s	Supercães	https://image.tmdb.org/t/p/w185/3NDvmYN9992V0x870tnaFA6JhC4.jpg	S	6	2022
+s	Superdetetives		S	6	
+s	Superfície	https://image.tmdb.org/t/p/w185/488JlU67XzHdbqETj8m0Le7l65V.jpg	S	6	2022
+s	Supergatinhos	https://image.tmdb.org/t/p/w185/yWq7fDrrC21N4lS37FVXNRgKW3K.jpg	S	6	2023
+s	Supergirl	https://image.tmdb.org/t/p/w185/90mSQajf4STPROA6H7Hh8OvyWdK.jpg	S	6	2015
+s	Superliga: A Guerra pelo Futebol		S	6	
+s	Supermachos	https://image.tmdb.org/t/p/w185/sjcItUhqXdZKEgyNn9rsuHniQre.jpg	S	6	2025
+s	Superman e Lois	https://image.tmdb.org/t/p/w185/qyCwyFztdccvu1Y62INkLFKp2Pp.jpg	S	6	2021
+s	Superman: A Série Animada	https://image.tmdb.org/t/p/w185/1smIQtxTZBmnSAKyiFsc2eVI2A3.jpg	S	6	1996
+s	Supermansion	https://image.tmdb.org/t/p/w185/Mv6oIo8bkWATYpZUzzvxT63Qyl.jpg	S	6	2015
+s	Supermax	https://image.tmdb.org/t/p/w185/jZKIo54f8A8IjHVRIQz87IjGBiG.jpg	S	6	2017
+s	Supermães	https://image.tmdb.org/t/p/w185/vv9iXeR2G0p73exEU94nzXVrvHs.jpg	S	6	2017
+s	Supernatural	https://image.tmdb.org/t/p/w185/ygS9SupLrUdERIiSfAYu7EC6dmw.jpg	S	6	2005
+s	Supernatural / Sobrenatural	https://image.tmdb.org/t/p/w185/eK4gEBWNGJoxCD67KFKzaKfSzWU.jpg	S	6	2005
+s	Supernatural Academy	https://image.tmdb.org/t/p/w185/9ZCngZIuBPaocJyiQHlyFecUpru.jpg	S	6	2022
+s	Supernormal	https://image.tmdb.org/t/p/w185/uU2oftBNJjizWIiF4nctM1Az0PP.jpg	S	6	2021
+s	Supernova	https://image.tmdb.org/t/p/w185/hSWvOFtnc6HjSn2Pp75tbobAC8N.jpg	S	6	2015
+s	Supersex	https://image.tmdb.org/t/p/w185/aZrdCklOUe4nQ1sbH3j2WjMXGIe.jpg	S	6	2024
+s	Superstar	https://image.tmdb.org/t/p/w185/4KoXFWudJb389qH0EoAdRq8xtvs.jpg	S	6	2025
+s	Superstore: Uma Loja de Inconveniências	https://image.tmdb.org/t/p/w185/fMycr8Q4BZEkDq2fVVxatWR9Yid.jpg	S	6	2015
+s	Supervalentes	https://image.tmdb.org/t/p/w185/gGV1K2Cayv9p8Qgk5re8HRQR1n9.jpg	S	6	2022
+s	Superzoo	https://image.tmdb.org/t/p/w185/jav7SbhrCOlvCnocdtx1dQrpY1V.jpg	S	6	2018
+s	Suplicium	https://image.tmdb.org/t/p/w185/gVcJpSiK74uXMQmV7IVEggDpCjV.jpg	S	6	2023
+s	Suppose a Kid from the Last Dungeon Boonies moved to a starter town	https://image.tmdb.org/t/p/w185/fHePXGj1I2nomrGN6UuEZyuyy0R.jpg	S	6	2021
+s	Surface		S	6	2005
+s	SurrealEstate	https://image.tmdb.org/t/p/w185/yrwNLzth5FjydiXJK1I1tOKdAFs.jpg	S	6	2021
+s	Survivor's Remorse	https://image.tmdb.org/t/p/w185/1kJwkzdsGKlmRrK8HIOCgGtw6oU.jpg	S	6	2014
+s	Suspicion	https://image.tmdb.org/t/p/w185/g3InNLJAdrkhYAqTTj8b4yClfj6.jpg	S	6	2022
+s	Sutura	https://image.tmdb.org/t/p/w185/ndgzTFsSsq2bUWYLwmh9F7qkrwP.jpg	S	6	2024
+s	Sutura A Vida por um Fio	https://image.tmdb.org/t/p/w185/ndgzTFsSsq2bUWYLwmh9F7qkrwP.jpg	S	6	2024
+s	Suzhal: Vórtice	https://image.tmdb.org/t/p/w185/mp7tkPiD16NP1EzqxlWLkcolMEW.jpg	S	6	2022
+s	Suzuka	https://image.tmdb.org/t/p/w185/e2gyulTDHTbA9QYFM1ixfcmMAXv.jpg	S	6	2005
+s	Suzumiya Haruhi-chan no Yuuutsu	https://image.tmdb.org/t/p/w185/zIJVT0k8vSLl8sRSiLEb2v0vghc.jpg	S	6	2009
+s	Swagger	https://image.tmdb.org/t/p/w185/nASkt8izgpR4toMYgiAnxfjWcE2.jpg	S	6	2021
+s	Swat Kats: O Esquadrão Radical	https://image.tmdb.org/t/p/w185/5g4Vp9Sk7YuRrh08NyI7isilktT.jpg	S	6	1993
+s	Sweet Home	https://image.tmdb.org/t/p/w185/tB3N2GfA5krC53vQCChLZaCRT6n.jpg	S	6	2020
+s	Sweet Tooth	https://image.tmdb.org/t/p/w185/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg	S	6	2021
+s	Sweetness & Lightning		S	7	
+s	Sweetpea	https://image.tmdb.org/t/p/w185/feoDYCy0AUD031gLqBmA9gC4pw1.jpg	S	7	2024
+s	Swimming with Sharks	https://image.tmdb.org/t/p/w185/kiBuVgOdEYAx2kApt5FJ4SXiczz.jpg	S	7	2022
+s	Sword Art Online	https://image.tmdb.org/t/p/w185/htNohqrYEwuz4fCa9ATVF90s58S.jpg	S	7	2012
+s	Sword Oratoria: Is it Wrong to Try to Pick Up Girls in a Dungeon? On the Side	https://image.tmdb.org/t/p/w185/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg	S	7	2017
+s	SWORDGAI: The Animation	https://image.tmdb.org/t/p/w185/gSWy4281JWgXcnI4HqBjDf7Umho.jpg	S	0	2018
+s	Synanon - Reabilitação e Culto	https://image.tmdb.org/t/p/w185/42teOHKwmye2LViU5sIZKbO76je.jpg	S	7	2024
+s	SYNDUALITY Noir	https://image.tmdb.org/t/p/w185/15SOjOAReD4cuhtxZVJJnnHKyhm.jpg	S	0	2023
+s	Série Saúde	https://image.tmdb.org/t/p/w185/nmYSkmsfmJvNpfGkiEoOZz3o0NY.jpg	S	7	2015
+s	Sítio do Pica-Pau Amarelo	https://image.tmdb.org/t/p/w185/mgTYfLpqFtr19Z3zeNnEKqKnoop.jpg	S	7	1977
+s	Sítio do Picapau Amarelo	https://image.tmdb.org/t/p/w185/bEY82X0bFLUJxIOFWLumjCZJQAb.jpg	S	7	2001
+s	Só A Terra Permanece	https://image.tmdb.org/t/p/w185/4aHbdm212YNgViwVsrpBF4RCTuw.jpg	S	7	2024
+s	Só Eu e Ela	https://image.tmdb.org/t/p/w185/lbXNu9SRojr9AZisfALecG6D9G8.jpg	S	7	2023
+s	Só para Membros: Palm Beach	https://image.tmdb.org/t/p/w185/uyEYy5lXoS8u94Rh3IgFMD50KAw.jpg	S	7	2025
+s	Só Se For Por Amor	https://image.tmdb.org/t/p/w185/2MxYaviOwMZOOCP38vJx2C0y33V.jpg	S	7	2022
+s	só você se conectou a mim	https://image.tmdb.org/t/p/w185/5nEMD082wcpd1FJphnQD0OjL6bs.jpg	S	7	2026
+s	SÓ VOCÊ: Uma Coleção de Curtas de Animação	https://image.tmdb.org/t/p/w185/dAY2AdTiy6b1Hp4xgsAUTUWhJ4u.jpg	S	7	
+s	Sócrates Brasileiro	https://image.tmdb.org/t/p/w185/rqjFz3lwLl4yGH2yOhmCKMZLDxQ.jpg	S	7	2026
+s	Sıla		S	7	2006

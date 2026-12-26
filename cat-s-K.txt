@@ -1,0 +1,216 @@
+s	K-Everything: A CNN Original Series	https://image.tmdb.org/t/p/w185/acKxwOQvtJWqkt7P1f7ipdd05LF.jpg	K	0	2026
+s	K-ON!	https://image.tmdb.org/t/p/w185/bdOc8sVK5B0mE16BLyiI9hNEdic.jpg	K	0	2009
+s	Kabe Koji	https://image.tmdb.org/t/p/w185/1ZeZ8fxHaBEBTJJDHpXoXcxSflW.jpg	K	0	2022
+s	Kacis Fuga Terrorista	https://image.tmdb.org/t/p/w185/h9nnbzYbq13sWqBoX0ZRfDNCpBR.jpg	K	0	2022
+s	Kader Bagları		K	0	
+s	Kageki Shojo!!	https://image.tmdb.org/t/p/w185/jee2p5CXSIS9V5Vxx0Uwe9Qr1Hb.jpg	K	0	2021
+s	Kagewani	https://image.tmdb.org/t/p/w185/hMtij8Vmy6vYRZqOAOsPmjDgtKc.jpg	K	0	2015
+s	Kaginado	https://image.tmdb.org/t/p/w185/lQXXtlIQYlw4D73mgFQPkrW5FU9.jpg	K	0	2021
+s	Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen		K	0	2019
+s	Kaguya-sama: Love Is War	https://image.tmdb.org/t/p/w185/tvemh1UGxnDKWPFYj40Zs6IWN7y.jpg	K	0	2019
+s	Kaiba	https://image.tmdb.org/t/p/w185/9hg1d3umUTyRakzCWRAO6LVyoc6.jpg	K	0	2008
+s	Kaibutsu Oujo	https://image.tmdb.org/t/p/w185/ArCdlSghK94kf5qgkwX9Le843Q0.jpg	K	0	2007
+s	Kaiji	https://image.tmdb.org/t/p/w185/5xrFchDg4yKEux9YPcw4l9vT3Gf.jpg	K	0	2007
+s	KAIJU GIRL CARAMELISE	https://image.tmdb.org/t/p/w185/tG2yE7HILQdH32RzYajSgXYSrRV.jpg	K	0	2026
+s	Kaiju No. 8	https://image.tmdb.org/t/p/w185/A6JOsCdFFTxtbDnKAfE0iY6jOiE.jpg	K	0	2024
+s	Kaina of the Great Snow Sea	https://image.tmdb.org/t/p/w185/1CH7p70slpERvSKl06CIqU767Rq.jpg	K	0	2023
+s	Kakegurui	https://image.tmdb.org/t/p/w185/h1MUwcwNjK3nkXFzeFowUqfy0Qw.jpg	K	0	2017
+s	Kakegurui Twin	https://image.tmdb.org/t/p/w185/br3Xpg2jIpg5Gb0tG5TXjg4uGbj.jpg	K	0	2022
+s	Kakegurui: Bet	https://image.tmdb.org/t/p/w185/1nKWzNyU0Pt18bQOTyJ9IOUVxK6.jpg	K	0	2025
+s	Kakkou no Iinazuke	https://image.tmdb.org/t/p/w185/rK5ZZ9BdA3xcaNmnJIvf4FBA8xT.jpg	K	0	2022
+s	Kakumeiki Valvrave	https://image.tmdb.org/t/p/w185/hCY1A93ORGhIhlYt5bwK4GwEJAx.jpg	K	0	2013
+s	Kakuriyo -Bed & Breakfast for Spirits	https://image.tmdb.org/t/p/w185/82VaDgYOSA1Sk36vn5SQha9IgRJ.jpg	K	0	2018
+s	Kakushigoto	https://image.tmdb.org/t/p/w185/e4tZPNriIM0RjcGLDojB0GhSKvV.jpg	K	0	2020
+s	Kakushite Makina san	https://image.tmdb.org/t/p/w185/3fmeu7yHmHHPixSdiFxaKslDW6j.jpg	K	0	2025
+s	Kakyuusei	https://image.tmdb.org/t/p/w185/jtxRgstwgMJyVacSwDE01nvrTkr.jpg	K	0	1999
+s	Kalahari Land of Secret Alliances	https://image.tmdb.org/t/p/w185/cbqsDKwz0Q28XhTha55EQ7WlZFW.jpg	K	0	2022
+s	Kally's Mashup	https://image.tmdb.org/t/p/w185/axclJ10eoxxpVyZZC7FPq8jA6Gf.jpg	K	0	2017
+s	Kallys Mashup	https://image.tmdb.org/t/p/w185/axclJ10eoxxpVyZZC7FPq8jA6Gf.jpg	K	0	2017
+s	Kamen Rider Black RX	https://image.tmdb.org/t/p/w185/e0CPMjVqEwHGfxdWnf8gXsHWYPf.jpg	K	0	1988
+s	Kamen Rider Blade	https://image.tmdb.org/t/p/w185/ch3Lyr9i4V1XcZa9DjCKdUdsl5k.jpg	K	0	2004
+s	Kamen Rider Build	https://image.tmdb.org/t/p/w185/jVvjCioSl1V8YX0dPEMvXfHPpgT.jpg	K	0	2017
+s	Kamen Rider MY-TH	https://image.tmdb.org/t/p/w185/uS4ywJ8CThOb0JS4AGTmRs8EldS.jpg	K	0	2026
+s	Kamen Rider Zero-One	https://image.tmdb.org/t/p/w185/uXm9Ku1n3dQH0pCcRTWB2JrREfi.jpg	K	0	2019
+s	Kamen Rider ZEZTZ	https://image.tmdb.org/t/p/w185/vqZ2Tum9B9xu1jl29LeCykHsVLL.jpg	K	0	2025
+s	Kami Kuzu Idol	https://image.tmdb.org/t/p/w185/IdfV3itweGwvm8se5ct65qKhie.jpg	K	0	2022
+s	KamiErabi GOD.app	https://image.tmdb.org/t/p/w185/nj14OOLCAy2npiXwUhNJzmPEIbh.jpg	K	0	2023
+s	Kamikaze: Em Queda Livre	https://image.tmdb.org/t/p/w185/lqxDudAaELeDNahvUfvNcaqk4UJ.jpg	K	0	2021
+s	Kamisama Hajimemashita	https://image.tmdb.org/t/p/w185/8nfyyLqcAbEocNvPXj26uIflThp.jpg	K	0	2012
+s	Kamisama no Memochou	https://image.tmdb.org/t/p/w185/ouehlRBws13tYW1gNqDLPYnfUxT.jpg	K	0	2011
+s	KAMITSUBAKI CITY UNDER CONSTRUCTION	https://image.tmdb.org/t/p/w185/17TgENGeO5YMahY5bdayov7PbW.jpg	K	0	2025
+s	Kamp Koral: Bob Esponja, Primeiros Anos!	https://image.tmdb.org/t/p/w185/x3NaV8nqruqxn27I91A9RmD906x.jpg	K	0	2021
+s	Kampfer	https://image.tmdb.org/t/p/w185/elpfztHKiyjKbSD94RLJeSv3Uzk.jpg	K	0	2009
+s	Kanojo ga Flag o Oraretara	https://image.tmdb.org/t/p/w185/f7C3z9TJn51OwNHlrRhXpgd2Y2a.jpg	K	0	2014
+s	Kanojo, Okarishimasu	https://image.tmdb.org/t/p/w185/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg	K	0	2020
+s	Kanokon	https://image.tmdb.org/t/p/w185/i14OPG6CSlNldJbW5P920qsjQ2d.jpg	K	0	2008
+s	Kanon	https://image.tmdb.org/t/p/w185/AedHrlFciZxJSGSyOGiRSve3O5e.jpg	K	0	2006
+s	Kantai Collection: KanColle	https://image.tmdb.org/t/p/w185/1I8eJyXIA1y2Vew6O7RIAGsPnzU.jpg	K	0	2015
+s	KAOS	https://image.tmdb.org/t/p/w185/dDBTUSl3tRsOeKC1jZugBSFHy9I.jpg	K	0	2024
+s	Kapil Sharma para Viagem	https://image.tmdb.org/t/p/w185/tmw2k4F8VBdRyhDfyhstwtOXYwQ.jpg	K	0	2024
+s	Karekano	https://image.tmdb.org/t/p/w185/8LBE9nzUDVv4dD7ljFFPoT7123Z.jpg	K	0	1998
+s	Karin	https://image.tmdb.org/t/p/w185/hZmo87aANSS0QFzKdlMQke6tosu.jpg	K	0	2005
+s	Karneval	https://image.tmdb.org/t/p/w185/ae2EWiX9FnkAnAFRz7txRRJ9SQm.jpg	K	0	2013
+s	Kashimashi: Girl Meets Girl	https://image.tmdb.org/t/p/w185/xuDksNqmOcRAXBdFcMhcul0Ihn5.jpg	K	0	2006
+s	Katana Maidens ~ Toji No Miko	https://image.tmdb.org/t/p/w185/bTp1Ge0zaF6cvrsBbIapMuSGVvz.jpg	K	0	2018
+s	Katanagatari	https://image.tmdb.org/t/p/w185/4AJZPi8RUIoWq3Wjmha35ElhFFh.jpg	K	0	2010
+s	Katekyo Hitman REBORN!		K	0	
+s	Katla	https://image.tmdb.org/t/p/w185/vRPDQP51i1Z2RuoIQaxVSj7Pd5R.jpg	K	0	2021
+s	Katrina: Depois da Tempestade	https://image.tmdb.org/t/p/w185/k2hgwCK3YvJtpM7YOMgfaPUo9LI.jpg	K	0	2025
+s	Katsugeki TOUKEN RANBU	https://image.tmdb.org/t/p/w185/vGzM9LxSxXWnSdT4UWRIQ0czrws.jpg	K	0	2017
+s	Katy Keene	https://image.tmdb.org/t/p/w185/bUTZY7EHg9mWrORKFY4piD0PehY.jpg	K	0	2020
+s	Kaulitz and Kaulitz	https://image.tmdb.org/t/p/w185/kkEuki84F9VBK5uTChcCnXwmD5y.jpg	K	0	2024
+s	KAWAGOE BOYS SING -Now or Never-	https://image.tmdb.org/t/p/w185/o2l1z54hgEq5MuuwziH9sOeG6rx.jpg	K	0	2023
+s	Kawaii dake ja Nai Shikimori-san	https://image.tmdb.org/t/p/w185/haxobwMfwQLaz1tgh0Ngp58kmRW.jpg	K	0	2022
+s	Kaya chan Isnt Scary	https://image.tmdb.org/t/p/w185/jfWdGJ2HcaCMVRdOUBPd6ayYgz2.jpg	K	0	2026
+s	Kaze No Stigma	https://image.tmdb.org/t/p/w185/846dVxRSvw4EJFG2SplqXXudH5C.jpg	K	0	2007
+s	Kaçış: Fuga Terrorista	https://image.tmdb.org/t/p/w185/h9nnbzYbq13sWqBoX0ZRfDNCpBR.jpg	K	0	2022
+s	Kdabra	https://image.tmdb.org/t/p/w185/jEM8OXzUFZSXRywfpF4A0tVRzS1.jpg	K	0	2009
+s	Keep Your Hands Off Eizouken!	https://image.tmdb.org/t/p/w185/6sZdzYquPK3DNdyKqTia9uappIM.jpg	K	0	2020
+s	Keijo!!!!!!!!	https://image.tmdb.org/t/p/w185/t9zN06BwacKvyRe2Hi4zoTxd2FY.jpg	K	0	2016
+s	Keith e Evan Reformando com o Coracao	https://image.tmdb.org/t/p/w185/9a6XqtoQRlOwmZKpQm1qpMkncWT.jpg	K	0	2024
+s	Kelp: o Unicórnio-do-Mar	https://image.tmdb.org/t/p/w185/lt5MNc8i1h7h9plSaEmHyxGGFxp.jpg	K	0	2023
+s	Kemono Jihen	https://image.tmdb.org/t/p/w185/1ON3UrcmyECZAMug7htkszoNoMC.jpg	K	0	2021
+s	Kemono Michi: Rise Up	https://image.tmdb.org/t/p/w185/jnnlB215gY6hWctTFDydGKyhZBu.jpg	K	0	2019
+s	Kemurikusa (TV)		K	0	
+s	Ken e Barbie: O Casal Assassino	https://image.tmdb.org/t/p/w185/rGXIiHIJ1RmZ4FBCjddL4n9GHNK.jpg	K	0	2021
+s	Kenan	https://image.tmdb.org/t/p/w185/6aQRh17CO64vLMYpGw7nXO2l7MA.jpg	K	0	2021
+s	Kenan e Kel	https://image.tmdb.org/t/p/w185/ftRkgMhF1CofVSLMeonh9Hjz7a4.jpg	K	0	1996
+s	Kengan Ashura	https://image.tmdb.org/t/p/w185/q1Nm4it71GroM8cQ41nIJmH8M1D.jpg	K	0	2019
+s	Kenichi: O Discípulo Mais Forte	https://image.tmdb.org/t/p/w185/vqkWg2LeDlVTGljjcE5d2jtU2k6.jpg	K	0	2006
+s	Kenka Banchou Otome: Girl Beats Boys	https://image.tmdb.org/t/p/w185/4AbTs4z6n4KbyKKAyKICv4Dyb6e.jpg	K	0	2017
+s	Kentaro Hiyama: O Homem que Engravidou	https://image.tmdb.org/t/p/w185/iXvP4c8QZBibWt2bdbn616jvvAS.jpg	K	0	2022
+s	Kevin	https://image.tmdb.org/t/p/w185/ryvkioE754XooFO16s9SZyHZulu.jpg	K	0	2026
+s	KEVIN CAN FK HIMSELF	https://image.tmdb.org/t/p/w185/wW8j4xiU27ZClUpkSP6si3x8BHA.jpg	K	0	2021
+s	Kevin Pode Esperar	https://image.tmdb.org/t/p/w185/5QHXxExJzIQqZ0Iga7Bcw5iyaaV.jpg	K	0	2016
+s	Kevin Spacey: A História Não Contada	https://image.tmdb.org/t/p/w185/2emo8BnYYx8IBIO3aOxksJgnZMJ.jpg	K	0	2024
+s	Key & Peele		K	0	2012
+s	Khemjira	https://image.tmdb.org/t/p/w185/7P0fzNaATifUU3IQ5r7ixpfRYGs.jpg	K	0	2025
+s	Kiba	https://image.tmdb.org/t/p/w185/roNaULLgqVA8SnLoOntOaPFvY8L.jpg	K	0	2006
+s	Kick Buttowski: Um Projeto de Dublê	https://image.tmdb.org/t/p/w185/fo7ZDSeOVnc9aJW9KrhlaCyGaXD.jpg	K	0	2010
+s	Kick Kick Kick Kick	https://image.tmdb.org/t/p/w185/cz7TM7UWJnyfo9Bj2sIs6rlY5OU.jpg	K	0	2025
+s	Kid Cosmic	https://image.tmdb.org/t/p/w185/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg	K	0	2021
+s	Kid vs. Kat	https://image.tmdb.org/t/p/w185/1f3DyCY4Xe6ZxN2blj0gNdWhS71.jpg	K	0	2008
+s	Kiddie Kai: O Universo das Artes Marciais	https://image.tmdb.org/t/p/w185/bDsGQPlgnhnQ6PPk1T4gWXJShVU.jpg	K	0	2022
+s	Kidding	https://image.tmdb.org/t/p/w185/oYqvxrvN5PVd4Kvp46LnXVl42nW.jpg	K	0	2018
+s	Kidou Senshi Gundam AGE	https://image.tmdb.org/t/p/w185/ApcwLXh9JOf3B5gl4i2Gna9ssc1.jpg	K	0	2011
+s	Kidou Senshi Zeta Gundam		K	0	
+s	Kids on the Slope		K	0	
+s	Kiff	https://image.tmdb.org/t/p/w185/h7xhJ1uWu7FurJ3W5iKzrfiPF3K.jpg	K	0	2023
+s	KiiYii	https://image.tmdb.org/t/p/w185/A2sxe8XjxRUZqAg1BQKvw1m9Odr.jpg	K	0	2017
+s	KILL BLUE	https://image.tmdb.org/t/p/w185/1hzamo8nOZmurGQQ7P2uqpsGHek.jpg	K	0	2026
+s	Kill Jackie: Acerto de Contas	https://image.tmdb.org/t/p/w185/rI0MS1zXApU9nlrIIMOnBUDxAvk.jpg	K	0	2026
+s	Kill la Kill	https://image.tmdb.org/t/p/w185/y2OuQF4oiynNvsTlnyb40jqGMdJ.jpg	K	0	2013
+s	Kill Me Baby	https://image.tmdb.org/t/p/w185/6BBeEiUlGXQRSWBS5CZWf4lp7k0.jpg	K	0	2012
+s	Killing Bites	https://image.tmdb.org/t/p/w185/s3F5f0OxHBWR0hvnPn2JKWOZfFU.jpg	K	0	2018
+s	Killing Eve	https://image.tmdb.org/t/p/w185/xl2kKX5pTppfHHJyxN0HWU76ssP.jpg	K	0	2018
+s	Killing Eve - Dupla Obsessão	https://image.tmdb.org/t/p/w185/mPx9pxwXpUTz5TFAi267rQdbGuR.jpg	K	0	2018
+s	Killjoys	https://image.tmdb.org/t/p/w185/xnQ7WVAxlk9UAVWDLDeYGTKRaOf.jpg	K	0	2015
+s	Kim Possible	https://image.tmdb.org/t/p/w185/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg	K	0	2002
+s	Kimberley: O Oeste Selvagem da Austrália	https://image.tmdb.org/t/p/w185/fjbfdh93sBFfUN5KlNwI9zYWWny.jpg	K	0	2025
+s	Kimi Ga Aruji De Shitsuji Ga Ore De	https://image.tmdb.org/t/p/w185/grGacfAwNtsqPfrhNwcx34q7ftx.jpg	K	0	2008
+s	Kimi to Boku. S2		K	0	
+s	Kimi wa Houkago Insomnia	https://image.tmdb.org/t/p/w185/ylD0D1AZlLt3rc0xEbWDIaNupUY.jpg	K	0	2023
+s	KimiKiss Pure Rouge	https://image.tmdb.org/t/p/w185/naUpOu9yGGczI7p5uxgAdITA4LC.jpg	K	0	2007
+s	Kin	https://image.tmdb.org/t/p/w185/2wTsgQQBruGQcjM0PjFr5l5MjEw.jpg	K	0	2021
+s	Kindaichi: O Jovem Detetive	https://image.tmdb.org/t/p/w185/lvJNHiKAEPUmv3qzPPtDUpPc8UD.jpg	K	0	2022
+s	Kindred: Segredos e Raízes	https://image.tmdb.org/t/p/w185/yMxeqvMSc3JITR82BAsPf6Mzk7d.jpg	K	1	2022
+s	King of Boys- The Return of the King	https://image.tmdb.org/t/p/w185/pnqDRMEy1iTFUR7QXFV5CDg7KZw.jpg	K	1	2021
+s	KING OF PRISM -Shiny Seven Stars-	https://image.tmdb.org/t/p/w185/m35LYM2UuJqpF5DFXdudi0hKMxd.jpg	K	0	2019
+s	King's Raid: Ishi wo Tsugumono-tachi	https://image.tmdb.org/t/p/w185/5z2YQG9X4esFFKcKgcbzpImKphn.jpg	K	1	2020
+s	Kingdom	https://image.tmdb.org/t/p/w185/c0kLtHi4K08asQkj48CWLxS3YY.jpg	K	1	2007
+s	Kiniro Mosaic		K	1	
+s	KinnPorsche	https://image.tmdb.org/t/p/w185/mZTfgB9Wi1dtHa5gQAYvbPH15YO.jpg	K	1	2022
+s	Kino's Journey	https://image.tmdb.org/t/p/w185/urwmH3xBtACPPvv4RNJZnQo7WWv.jpg	K	1	2003
+s	Kinokoinu Mushroom Pup	https://image.tmdb.org/t/p/w185/xZkiSANGlpIGHjdpRhVPtqVAjiF.jpg	K	1	2024
+s	Kino’s Journey -the Beautiful World- the Animated Series		K	1	
+s	Kipo e os Animonstros	https://image.tmdb.org/t/p/w185/hRJeycKL6a194urVeg4FpjfDKFB.jpg	K	1	2020
+s	Kirakira Precure A La Mode	https://image.tmdb.org/t/p/w185/eWfUP7xkusKasH2YDUVdiL1N2ZF.jpg	K	0	2017
+s	Kirby Buckets	https://image.tmdb.org/t/p/w185/egCG2NXeR44SuHHtqhXzKfzZl8C.jpg	K	1	2014
+s	Kisarazu Cat's Eye	https://image.tmdb.org/t/p/w185/z9uSERpcJag3CsGMBsdBHHVUizQ.jpg	K	1	2002
+s	Kiseijuu Sei no Kakuritsu	https://image.tmdb.org/t/p/w185/dC1rIfKScgrHjmZYdTpUgWpZF4h.jpg	K	1	2014
+s	Kiseki Dear To Me	https://image.tmdb.org/t/p/w185/4j3TXDps28ZVsWOOQ7Ykb3jRLnz.jpg	K	1	2023
+s	Kiss Dum: Engage Planet	https://image.tmdb.org/t/p/w185/c7KAeDmqfPU28JW6fLDU9glfNMA.jpg	K	1	2007
+s	Kiss Him,Not Me	https://image.tmdb.org/t/p/w185/3GPjnbeDjwKYIs2DYZIpSWWllOg.jpg	K	1	2016
+s	Kiss Me First	https://image.tmdb.org/t/p/w185/jn3c91wLnPOFVoSUzh5G97Exgxp.jpg	K	1	2018
+s	Kiss or Kill	https://image.tmdb.org/t/p/w185/kKEzUe4QNyosVf03fmcE9OZ5Xxi.jpg	K	1	2026
+s	Kiss x Sis	https://image.tmdb.org/t/p/w185/zWLnjUV9Jgo4bJtYa5gwPlYwHKe.jpg	K	1	2010
+s	Kissable Lips	https://image.tmdb.org/t/p/w185/yCELJBOE64JFTHcDc7nh70dVkZH.jpg	K	1	2022
+s	Kit de Sobrevivência	https://image.tmdb.org/t/p/w185/lM4eaiJvPgzqmSsYSFmPGV00MTx.jpg	K	1	2020
+s	Kitsune no Koe	https://image.tmdb.org/t/p/w185/lAh1Go46Z3Mu86rpipm62KXkRnJ.jpg	K	1	2018
+s	Kitti Katz	https://image.tmdb.org/t/p/w185/xQE0OunJ4oOGJZ3pQRzZ43i9S9W.jpg	K	1	2023
+s	Kitz	https://image.tmdb.org/t/p/w185/c7mFWh4uLhX99CP16YiVHmhBydI.jpg	K	1	2021
+s	Kiznaiver	https://image.tmdb.org/t/p/w185/2CWwdv8rO06DUx0VKfhrGpYAAfd.jpg	K	1	2016
+s	Kizuna	https://image.tmdb.org/t/p/w185/yHCBl3fRqo95n8SNVZrHtpY4xZf.jpg	K	1	1994
+s	KLASS 95: O Poder da Beleza	https://image.tmdb.org/t/p/w185/tqQINHEY5wrPfc8lEILij9mRIDu.jpg	K	0	2024
+s	Kleo	https://image.tmdb.org/t/p/w185/2ahFUJPV6eBah5YqB0eNx5XTHei.jpg	K	1	2022
+s	KND: A Turma do Bairro	https://image.tmdb.org/t/p/w185/5mCYlxhiWzyxjwZsf7uMsg5QiOI.jpg	K	0	2002
+s	Knightfall	https://image.tmdb.org/t/p/w185/7IgCqCZ0rZwvMg88rIS0bknUYWR.jpg	K	1	2017
+s	Knightfall: A Guerra do Santo Graal	https://image.tmdb.org/t/p/w185/7IgCqCZ0rZwvMg88rIS0bknUYWR.jpg	K	1	2017
+s	Knights of Sidonia	https://image.tmdb.org/t/p/w185/kzdYpEzyvDbxSLSaCxJhZQgksfJ.jpg	K	1	2014
+s	Knuckles	https://image.tmdb.org/t/p/w185/qpcy8hs1ksd5QT85fAC4Le4v6zk.jpg	K	1	2024
+s	Koala Man	https://image.tmdb.org/t/p/w185/4Cuorul21MQ7zRsOHF52OXiNo8o.jpg	K	1	2023
+s	Kobato.	https://image.tmdb.org/t/p/w185/bzE0eksp2MpZh6UWjBBoSxW1Cth.jpg	K	1	2009
+s	Kochouki: Wakaki Nobunaga	https://image.tmdb.org/t/p/w185/aR7cYeWsxpA333unkCeM6xIOJOR.jpg	K	0	2019
+s	Kodomo No Jikan	https://image.tmdb.org/t/p/w185/w6BeXOpOkP3lF0uHw99nUiWbAzb.jpg	K	1	2007
+s	Koi Kaze	https://image.tmdb.org/t/p/w185/91EOvXwhKkNh72eynkn46BsATqx.jpg	K	1	2004
+s	Koi To Uso	https://image.tmdb.org/t/p/w185/9ZqCOzYxoJngFKAx2Wu4UjUQ2YX.jpg	K	1	2017
+s	Koi wa Sekai Seifuku no Ato de	https://image.tmdb.org/t/p/w185/8QKM7fWxRSoDfljnUUdgTXDxMHM.jpg	K	1	2022
+s	Koibito Miman	https://image.tmdb.org/t/p/w185/olYv5je5yXFfluwqWzQ714xfZlv.jpg	K	1	2025
+s	Koisuru Boukun		K	1	
+s	KOKKOKU	https://image.tmdb.org/t/p/w185/jeJApvJOlhgDTqUwuxKhpEXJqMO.jpg	K	0	2018
+s	Kokoro Connect	https://image.tmdb.org/t/p/w185/lF0EYy8HbWPptN39VNhZV0NuveA.jpg	K	1	2012
+s	Kolchak e Os Demônios da Noite		K	1	1974
+s	Komi Can't Communicate	https://image.tmdb.org/t/p/w185/dPaI9Ho4k4ZhNgPyRIkfEyiA2K7.jpg	K	1	2021
+s	Komi San Wa Comyushou Desu	https://image.tmdb.org/t/p/w185/dPaI9Ho4k4ZhNgPyRIkfEyiA2K7.jpg	K	1	2021
+s	Komori-san Wa Kotowarenai!	https://image.tmdb.org/t/p/w185/llSqbh15N0kIFdijYOVD7ueukGg.jpg	K	1	2015
+s	Kono Minikuku Mo Utsukushii Sekai	https://image.tmdb.org/t/p/w185/sHUucBFpaoeF9ZZ1hduOzrv0P2K.jpg	K	1	2004
+s	KONOSUBA -An Explosion on This Wonderful World!	https://image.tmdb.org/t/p/w185/xcPT8KuiYAKvhCRaYa9SOtiEWSO.jpg	K	0	2023
+s	Konosuba As Bencaos de Deus Neste Mundo Maravilhoso	https://image.tmdb.org/t/p/w185/kvXF7ugmNHo2HyNLy7lhQQVbBBa.jpg	K	1	2016
+s	Konosuba Uma Explosao Neste Mundo Maravilhoso	https://image.tmdb.org/t/p/w185/xcPT8KuiYAKvhCRaYa9SOtiEWSO.jpg	K	1	2023
+s	Kore wa Zombie Desu ka?	https://image.tmdb.org/t/p/w185/tFQup9lIERddWWINoQ0CmXaojvX.jpg	K	1	2011
+s	Koro Sensei Quest!	https://image.tmdb.org/t/p/w185/pu1Z8jXcf49lr84JqWS3XpvRdGf.jpg	K	0	2016
+s	Kotaro Vai Morar Sozinho	https://image.tmdb.org/t/p/w185/bR144FenQIvt5ugXxoNp6npnVts.jpg	K	1	2022
+s	Kotoura-san	https://image.tmdb.org/t/p/w185/6XLzSwOQHawOXcpxLbgefzdYFQw.jpg	K	1	2013
+s	Koukaku no Regios	https://image.tmdb.org/t/p/w185/plEeQh43tGHlIeeMvoIXbdtgFrv.jpg	K	1	2009
+s	Koutetsushin Jeeg	https://image.tmdb.org/t/p/w185/yL09A3PeMWeNArNYpDd8iD7Y8a8.jpg	K	1	2007
+s	KOWLOON GENERIC ROMANCE	https://image.tmdb.org/t/p/w185/gWKv5pWZRAitLdpZmiA9AEvplpQ.jpg	K	0	2025
+s	Krypto Salva o Dia!	https://image.tmdb.org/t/p/w185/g0mWNUELRT1Oa2Phqt0YrqJeXX1.jpg	K	1	2025
+s	Krypto, o Supercão	https://image.tmdb.org/t/p/w185/9ZWfO5YVEpDC8F4cZp1T6Dh62qL.jpg	K	1	2005
+s	Krypton	https://image.tmdb.org/t/p/w185/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg	K	1	2018
+s	Kubanacan	https://image.tmdb.org/t/p/w185/z1lzG8OkgHOTyrcFrNSp9gBkcUA.jpg	K	1	2003
+s	Kubo Won't Let Me Be Invisible	https://image.tmdb.org/t/p/w185/dFYkffnwLjZ5FGT0N2BtCCLMjlu.jpg	K	1	2023
+s	Kujima Why Sing When You Can Warble	https://image.tmdb.org/t/p/w185/agXbnHcwfL0kfh46mjaZbBxKlXQ.jpg	K	1	2026
+s	Kujira no Kora - Filhos das Baleias	https://image.tmdb.org/t/p/w185/vtwB0ZQn8vzldzKn212wsi1FsYJ.jpg	K	1	2017
+s	Kulipari: O Exército de Sapos	https://image.tmdb.org/t/p/w185/eXomTrvASCKPpMZ8UgRBAnanJmj.jpg	K	1	2016
+s	Kuma Kuma Kuma Bear	https://image.tmdb.org/t/p/w185/2CN43d4PfuG4Kh30GuQNJKThKTF.jpg	K	1	2020
+s	Kuma Miko	https://image.tmdb.org/t/p/w185/sjKTQlmHDqs26Fv9txfKxPAwLvv.jpg	K	1	2016
+s	Kun por Agüero	https://image.tmdb.org/t/p/w185/9JqnWKOKaZndjHF31gRWd0Ko82j.jpg	K	1	2025
+s	Kung Fu	https://image.tmdb.org/t/p/w185/qDbaafRfWkOuQAhOOeI4kcFJl3a.jpg	K	1	1972
+s	Kung Fu Panda: Lendas do Dragão Guerreiro	https://image.tmdb.org/t/p/w185/7CkxiPPIQSf0OmOPvEeBAmRz5dd.jpg	K	1	2011
+s	Kung Fu Panda: O Cavaleiro Dragão	https://image.tmdb.org/t/p/w185/13J3kqXccDfDC2NDdLWNZVQXanU.jpg	K	1	2022
+s	Kung Fu Wa!	https://image.tmdb.org/t/p/w185/zLj2seUqKW2iElMswwVMSUL6NCa.jpg	K	1	
+s	Kung Fu: A Lenda Continua	https://image.tmdb.org/t/p/w185/x6LUqN2g0M3umke5N6SKRzBtzrT.jpg	K	1	1993
+s	Kunoichi Tsubaki no Mune no Uchi	https://image.tmdb.org/t/p/w185/acXJefroePixW2HYQ4W28c3HWqP.jpg	K	1	2022
+s	Kunon the Sorcerer Can See	https://image.tmdb.org/t/p/w185/v05adzjtBOhTqu1Ri4FxOmu6Uix.jpg	K	1	2026
+s	KURAU Phantom Memory	https://image.tmdb.org/t/p/w185/f5v386giaPRNsuowWCTdwyVLTp.jpg	K	0	2004
+s	Kure-nai	https://image.tmdb.org/t/p/w185/4X3sEj37dgz85qGWAHnWzvFH7gD.jpg	K	1	2008
+s	Kurokami the Animation	https://image.tmdb.org/t/p/w185/2NhH5sGG86zhDFrFAKnFCr49Ho4.jpg	K	1	2009
+s	Kuroko's Basketball	https://image.tmdb.org/t/p/w185/fAzQrphU6I8jLwvVyU63XrIFIpt.jpg	K	1	2012
+s	Kuromukuro	https://image.tmdb.org/t/p/w185/q3Mvd8IgjfvyuEUtalEkY91wzUb.jpg	K	1	2016
+s	Kurukshetra: A Grande Guerra de Mahabharata	https://image.tmdb.org/t/p/w185/si5ptBizwPNPjiltqRfwNMMhLIp.jpg	K	1	2025
+s	Kurulus Orhan	https://image.tmdb.org/t/p/w185/1kEgzEvhJmw5eSxuGwn0o1cgHlK.jpg	K	1	2025
+s	Kuruluş Osman		K	1	2019
+s	Kururi Whos in Love with me	https://image.tmdb.org/t/p/w185/mfDSaAfdekGxzmdO8LlznpFKrM8.jpg	K	1	2024
+s	Kusunoki's Garden of Gods		K	1	
+s	Kusunokis Garden of Gods	https://image.tmdb.org/t/p/w185/cvuNkbVcGwvZyRmeIqmePO9nxwV.jpg	K	0	2026
+s	Kyle XY	https://image.tmdb.org/t/p/w185/4omwjf3HgGx4nZXcA0Avmd9bQny.jpg	K	1	2006
+s	Kylie	https://image.tmdb.org/t/p/w185/89qQzMmXD5r0UOOxH6ob8U6T8ei.jpg	K	1	2026
+s	Kyoshiro to Towa no Sora	https://image.tmdb.org/t/p/w185/iDq52wxtyxNkB2jcfgohmiZNRA8.jpg	K	1	2007
+s	Kyou Kara Maou!	https://image.tmdb.org/t/p/w185/6juaSJrppiJXTObiNASln8MD5n3.jpg	K	1	2004
+s	Kyoukai no Rinne	https://image.tmdb.org/t/p/w185/aWTAIftIb2pEnOPyXRDgpscJOKK.jpg	K	1	2015
+s	Kyoukai Senjou no Horizon	https://image.tmdb.org/t/p/w185/7C5KKq2hyE05fOoqlQqlOnBBfAD.jpg	K	1	2011
+s	Kyouryuu Shoujo Gauko	https://image.tmdb.org/t/p/w185/cH7utN2b5YbqPTcz9p24YVUf1Za.jpg	K	1	2019
+s	Kyousou Giga	https://image.tmdb.org/t/p/w185/MMbtUEs6MEpP9PcWKvY4xf2oJj.jpg	K	1	2013
+s	Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu yori mo Kusogee Dattara	https://image.tmdb.org/t/p/w185/cfcYACAPhL9fcPboZR1ctEqJrKQ.jpg	K	1	2021
+s	Kübra	https://image.tmdb.org/t/p/w185/amlpVWYgv1KXiFfZKvY2t0fqvMf.jpg	K	1	2024
+s	パパとKISS IN THE DARK		K	1	

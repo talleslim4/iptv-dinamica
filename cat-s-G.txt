@@ -1,0 +1,325 @@
+s	Ga-Rei Zero	https://image.tmdb.org/t/p/w185/lxiGvDhWpzlsDBy4mkf1TUSAoED.jpg	G	0	2008
+s	Gabriel Monteiro – Herói Fake	https://image.tmdb.org/t/p/w185/2VGS793EwS4Fv7IqmRYHREP7lVS.jpg	G	0	2022
+s	Gabriela	https://image.tmdb.org/t/p/w185/dOw8Gl2ZcBqiLasDucca5YJ4sBj.jpg	G	0	2012
+s	Gachiakuta	https://image.tmdb.org/t/p/w185/RxuL7KuFoOzHC0htjtLGxJEGGx.jpg	G	0	2025
+s	Gaddar: Sem Piedade	https://image.tmdb.org/t/p/w185/tjIceWOX4MGWDtzgTSErefBfMzv.jpg	G	0	2024
+s	Gaikotsu Shotenin Honda san	https://image.tmdb.org/t/p/w185/9aKzJUkC7r9UTlDpNjUnQh9CjPf.jpg	G	0	2018
+s	Gakuen Basara: Samurai High School	https://image.tmdb.org/t/p/w185/f1Hj388B00W3h9BtwRdN4H5GSzg.jpg	G	0	2018
+s	Gakuen Handsome	https://image.tmdb.org/t/p/w185/jm5DfcGYqZBcipamOzbfT0GIO3a.jpg	G	0	2016
+s	Gakuen Utopia Manabi Straight!	https://image.tmdb.org/t/p/w185/kfbfOuMTiNPepY6WkSyOsR8rx76.jpg	G	0	2007
+s	Galaxy Angel	https://image.tmdb.org/t/p/w185/hgLfBUIUm9EWzGUz6HQVYqmQMdC.jpg	G	0	2001
+s	Galera do Barulho	https://image.tmdb.org/t/p/w185/yUQPc70okhwmjbBFX2ZgYwvry3e.jpg	G	0	1989
+s	Galera do Barulho [93825]	https://image.tmdb.org/t/p/w185/9YC576fs6XQR2pfPDJn4kcmG8T5.jpg	G	0	
+s	Galera FC	https://image.tmdb.org/t/p/w185/hKbyTz94MsfVtTtIGblfhXw6UTh.jpg	G	0	2021
+s	Galilei Donna	https://image.tmdb.org/t/p/w185/vmVcTrjEuNibddQiHUsrOKWtRnD.jpg	G	0	2013
+s	Galileo	https://image.tmdb.org/t/p/w185/diwwxmW87Mv47UkA2YQ0MliRlON.jpg	G	0	1998
+s	Galinha Pintadinha Mini		G	0	2017
+s	Galvao Olha o Que Ele Fez	https://image.tmdb.org/t/p/w185/vKiYPS4ovZYsJJ3z5VUSlBle8rl.jpg	G	0	2023
+s	Galáxia Criativa	https://image.tmdb.org/t/p/w185/a2WrJqM6cF64qnEBH9ZHNge5G5f.jpg	G	0	2013
+s	Gamba no Bouken S2		G	0	
+s	Game dos 100	https://image.tmdb.org/t/p/w185/xr5fISwXpSNWijSgjvH0YLHqFEK.jpg	G	0	2025
+s	Game dos Clones	https://image.tmdb.org/t/p/w185/oWCKA2ty4Z7uMUWacair7kPlC7P.jpg	G	0	2020
+s	Game of Thrones	https://image.tmdb.org/t/p/w185/aqomTRKjNZkmNEeOZnEmWrFTmKU.jpg	G	0	2011
+s	Game Shakers	https://image.tmdb.org/t/p/w185/7TMp3RMf9DCZaaR9XeAQ1N6tby4.jpg	G	0	2015
+s	Gamebros		G	0	2018
+s	Gamera: O Renascimento	https://image.tmdb.org/t/p/w185/b9P5nzohEuclhqOkiS2kgG67n3n.jpg	G	0	2023
+s	Gamers!	https://image.tmdb.org/t/p/w185/2VjS9XA68JUPBUFsX9NTuXBqR9e.jpg	G	0	2017
+s	GameStop Contra Wall Street	https://image.tmdb.org/t/p/w185/oUE70eErgBjyWYCsKh8paKfxTPw.jpg	G	0	2022
+s	Ganbare Douki-chan	https://image.tmdb.org/t/p/w185/phjhDDopklmnlu1uhl4qF7MSpQ4.jpg	G	0	2021
+s	GANBARE DOUKICHAN	https://image.tmdb.org/t/p/w185/phjhDDopklmnlu1uhl4qF7MSpQ4.jpg	G	0	2021
+s	Gangnam Beauty	https://image.tmdb.org/t/p/w185/hmAwB0N87LxL0M0QWJJLtNRGlOW.jpg	G	0	2018
+s	Gangs Of London	https://image.tmdb.org/t/p/w185/6dTwjHpged17xJFC2ESf338fX5l.jpg	G	0	
+s	Gangsta.	https://image.tmdb.org/t/p/w185/ue7g8bHgJ0aBC86ZjSkYdOzpL3i.jpg	G	0	2015
+s	Gangues da Galícia	https://image.tmdb.org/t/p/w185/e8Mgd9606nzk5VBygOEempNdJow.jpg	G	0	2024
+s	Gangues de Londres	https://image.tmdb.org/t/p/w185/4ShIC9bbvIMwHCUh6lZRIAxWU6g.jpg	G	0	2020
+s	Gangues de Oslo	https://image.tmdb.org/t/p/w185/nZiaivDiwdfpMM3MfoyjFwzJr9v.jpg	G	0	2023
+s	Ganhar ou Perder	https://image.tmdb.org/t/p/w185/ypnGZhXp80tycyWAMzH9GPGbKdd.jpg	G	0	2025
+s	Ganhei Um Amor de Natal	https://image.tmdb.org/t/p/w185/4WLuwU08k2B2I5Gm2nF7LY0z0RT.jpg	G	0	2026
+s	Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real	https://image.tmdb.org/t/p/w185/4gqWNj9ntdXhWkZvC5Ypbx9SVH6.jpg	G	0	2023
+s	Gankutsuou	https://image.tmdb.org/t/p/w185/iry6L8H9vWfyvZRdCZRw1C6qrxG.jpg	G	0	2004
+s	Gantz	https://image.tmdb.org/t/p/w185/IqIe6dfd7bBgzt45KQ7vmf6cEh.jpg	G	0	2004
+s	Garavito: O Monstro Serial	https://image.tmdb.org/t/p/w185/s22KxIcJFQnDLSI1nBY2RyIWU07.jpg	G	0	2023
+s	García!	https://image.tmdb.org/t/p/w185/q2egY2xKaDuTOMuESJ8qCgfTnr.jpg	G	0	2022
+s	GaReiZero	https://image.tmdb.org/t/p/w185/lxiGvDhWpzlsDBy4mkf1TUSAoED.jpg	G	0	2008
+s	Garfield	https://image.tmdb.org/t/p/w185/5bu2JTptdQDvw4mT3vzHTfV41D2.jpg	G	0	2026
+s	Garfield e Seus Amigos	https://image.tmdb.org/t/p/w185/77BdW2capfbFCzXz4t1Tx0jAm8x.jpg	G	0	1988
+s	Gargantia on the Verdurous Planet	https://image.tmdb.org/t/p/w185/v6FXbRivgHW6WAZfSChaYScy6lv.jpg	G	0	2013
+s	GARO: HONOO NO KOKUIN	https://image.tmdb.org/t/p/w185/cl9x83myIZtDSqHPu4WMekKt7E0.jpg	G	0	2014
+s	Garota Conhece o Mundo	https://image.tmdb.org/t/p/w185/w3D7VWyLuKxyg32w9WlAEFW6XkJ.jpg	G	0	2014
+s	Garota da Lua e o Dinossauro Demônio	https://image.tmdb.org/t/p/w185/1jCLBqPHoUlPTEiq0cG0oKnqo6a.jpg	G	0	2023
+s	Garota de Fora	https://image.tmdb.org/t/p/w185/nhuhxiVTm1EvhLkjAy2ywdDE1PA.jpg	G	0	2018
+s	Garota de Fora: Recomeço	https://image.tmdb.org/t/p/w185/8qDVPYqADxkCbyrcf9EwP52bABl.jpg	G	0	2026
+s	Garota do Momento	https://image.tmdb.org/t/p/w185/jFSkjQSZ5Td52igalpoTQRuHtk.jpg	G	0	2024
+s	Garota Invencível	https://image.tmdb.org/t/p/w185/t9lcNmzb5XMksUfUq3rtxYVbQnv.jpg	G	0	2024
+s	Garota Mágica .Com	https://image.tmdb.org/t/p/w185/yDnGd8AWY5XF812OJYmCzqWqryt.jpg	G	0	2018
+s	Garota Sequestrada	https://image.tmdb.org/t/p/w185/fmEpzViU0inpXdaP7GJKMU8cnOw.jpg	G	0	2026
+s	Garotas	https://image.tmdb.org/t/p/w185/sH7yOr2zmQ7ywZkoCTKIQKJ8PIi.jpg	G	0	
+s	Garotas em Chamas	https://image.tmdb.org/t/p/w185/mGy7iatWZUhFYXCATPoYxRWU5Z2.jpg	G	0	2023
+s	Garotas Malvadas	https://image.tmdb.org/t/p/w185/hlHrXnEQiwf1N65oVMmKrC6ra0L.jpg	G	0	2023
+s	Garotas Marionetes J	https://image.tmdb.org/t/p/w185/n3LApkobOxCK7z1jjfTAWiHiTpz.jpg	G	0	1996
+s	Garoto Devora Universo	https://image.tmdb.org/t/p/w185/oyaDJ4Sqod6iB60nL2qv5ZzBPgv.jpg	G	0	2024
+s	Garotos Detetives Mortos	https://image.tmdb.org/t/p/w185/xBD9ROD7d8K2PxEnbiMz77Z3zC4.jpg	G	0	2024
+s	Gary e Seus Demônios	https://image.tmdb.org/t/p/w185/9N3OKsn5fNvyEiRb9aGHsHkYEal.jpg	G	0	
+s	Gasaraki	https://image.tmdb.org/t/p/w185/6xN2mibxO4yMqHkOmjN6uSVXX4k.jpg	G	0	1998
+s	Gaslit	https://image.tmdb.org/t/p/w185/o8LBdstmN18UapAojYSzIxSIAxs.jpg	G	0	2022
+s	Gata Selvagem	https://image.tmdb.org/t/p/w185/jxEDUPlaJJ20UzI0woepdfjdUBR.jpg	G	0	2002
+s	Gatchaman Crowds	https://image.tmdb.org/t/p/w185/A8hSZJEX0ex2kQeVKVXExMu2JY4.jpg	G	0	2013
+s	GATE S2		G	0	
+s	Gatilho	https://image.tmdb.org/t/p/w185/tTKjMnwnOSXaiAbuvXLvCvY6Xp0.jpg	G	0	2025
+s	Gato Falsificado	https://image.tmdb.org/t/p/w185/2ATTAtQqbhejlrOw0Qhi8sWnTK8.jpg	G	0	2016
+s	Gatos de Rua, de Ricky Gervais	https://image.tmdb.org/t/p/w185/ugFj2ulrmGJuGqj30yWMjY38SVL.jpg	G	0	2026
+s	Gatos Selvagens da Índia	https://image.tmdb.org/t/p/w185/smOUFWSyaqNgaXNBFQDnpIhuNa5.jpg	G	0	2020
+s	Gatunas	https://image.tmdb.org/t/p/w185/wsg3F2Tm2qp168hLu49A3u9EG5V.jpg	G	0	2019
+s	Gavião Arqueiro	https://image.tmdb.org/t/p/w185/yPRl1dvc0FHi8Syy1XhsoMumw9J.jpg	G	0	2021
+s	Gecko's Garage	https://image.tmdb.org/t/p/w185/3ZWmga60Pe1TkgBCKmnas98zOCU.jpg	G	0	2015
+s	Geddy Lee Asks: Are Bass Players Human Too		G	0	2023
+s	Geek Girl	https://image.tmdb.org/t/p/w185/g9v0yiDRpx6KQ3EGKDSAdFoNN0y.jpg	G	0	2024
+s	Gen V	https://image.tmdb.org/t/p/w185/6yk9MUwSB9LUviSdrgMebLrObrf.jpg	G	0	2023
+s	Genei wo Kakeru Taiyou	https://image.tmdb.org/t/p/w185/mWXHgibOZJh50uK70eNTeRSA1Jx.jpg	G	0	2013
+s	Genera+ion	https://image.tmdb.org/t/p/w185/k2T6PmKcTIZRvNAP5LV81MekoPf.jpg	G	0	2021
+s	Generation Kill	https://image.tmdb.org/t/p/w185/wiihoYOODwh82xVzPoiaztlg6c9.jpg	G	0	2008
+s	Generator Gawl S3		G	0	
+s	Genius	https://image.tmdb.org/t/p/w185/waCykVbku2Amh0revf535SOnlmm.jpg	G	0	2017
+s	Genjitsu Shugi Yuusha no Oukoku Saikenki	https://image.tmdb.org/t/p/w185/wwDOOqpgTJT9Sj4y57JgRfA3vio.jpg	G	0	2021
+s	Genocyber	https://image.tmdb.org/t/p/w185/dZuuzA7ez2GLnFD4RCb9hZjV8Bt.jpg	G	0	1994
+s	Genshiken	https://image.tmdb.org/t/p/w185/A08BbxuWLWzJ98NZTh1xY6jJ0tP.jpg	G	0	2004
+s	Gensou Sangokushi: Tengen Reishinki	https://image.tmdb.org/t/p/w185/eCHFmXtjGpsJw1XHPhBvbDGLB6K.jpg	G	0	2022
+s	Gente Ansiosa	https://image.tmdb.org/t/p/w185/fKW1LqLqLGmSyg71PFdJOoCZXiC.jpg	G	0	2021
+s	Gentefied	https://image.tmdb.org/t/p/w185/eFuObt9gK46r0MsjWqqmKuAWlwt.jpg	G	0	2020
+s	Gentleman Jack	https://image.tmdb.org/t/p/w185/hLQl8LKLXdA4gF4ArR8TXzXGRYV.jpg	G	0	2019
+s	Geordie Show		G	0	2019
+s	George & Tammy	https://image.tmdb.org/t/p/w185/byer2whf1IaMlXYrmzTbaJMCitu.jpg	G	0	2022
+s	George Harrison: Living in the Material World	https://image.tmdb.org/t/p/w185/tA16kVP6zyiPeUK0ZmkPieujVqI.jpg	G	0	2011
+s	George, O Curioso	https://image.tmdb.org/t/p/w185/qgkt9EiauOcYUynGSgProcXqPPQ.jpg	G	0	2006
+s	Georgie e Mandy Seu Primeiro Casamento	https://image.tmdb.org/t/p/w185/6aVxxwLUUxVqsWOFJv2NV9E21vh.jpg	G	0	2024
+s	Geração 30 e Poucos	https://image.tmdb.org/t/p/w185/S9tTvVxHpzkKsH45jpitzFa6lz.jpg	G	0	2021
+s	Geração Brasil	https://image.tmdb.org/t/p/w185/1liYOtSKq0IcuyjslehM08YeRJG.jpg	G	0	2014
+s	Geração Z no Perrengue	https://image.tmdb.org/t/p/w185/q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg	G	0	2022
+s	Germinal: A Revolução	https://image.tmdb.org/t/p/w185/t2YQ34LyRYI2yTv8LQoLXR5sqAn.jpg	G	0	2021
+s	Get Backers	https://image.tmdb.org/t/p/w185/rU0plBxW0FkB5zYmuUvZcqH7HY2.jpg	G	0	2002
+s	GET JIRO	https://image.tmdb.org/t/p/w185/li3TH09EF6JyHPVoTvub4nPOfwU.jpg	G	0	2026
+s	Get Millie Black	https://image.tmdb.org/t/p/w185/ytXuD2ZP9Q82OzalMaGYoKUUPCG.jpg	G	0	2024
+s	Get Shorty: A Máfia do Cinema	https://image.tmdb.org/t/p/w185/qt5xtaG40TqmhvJnB26Ii6JbGvg.jpg	G	0	2017
+s	GHOST CONCERT Missing Songs	https://image.tmdb.org/t/p/w185/yMt59KZr0OewyRs31Vd3zWuneeW.jpg	G	0	2026
+s	Ghost Doctor	https://image.tmdb.org/t/p/w185/gjoSTHCir9xQh4vMbuSlHLki7I9.jpg	G	0	2022
+s	Ghost Force	https://image.tmdb.org/t/p/w185/3BnMSyrjHhY8oDopPkEtFLkC22N.jpg	G	0	2021
+s	Ghost Hound	https://image.tmdb.org/t/p/w185/afpSaASwM3OzRYxFFcKY8KggolK.jpg	G	0	2007
+s	Ghost in the Shell- SAC_	https://image.tmdb.org/t/p/w185/8vfXWaTHkD9DHup0VD8gtHeE2wn.jpg	G	0	2045
+s	Ghost in the Shell: Stand Alone Complex	https://image.tmdb.org/t/p/w185/cN5xiie7ZvN5JbXdsl1YA09Sh8i.jpg	G	0	2002
+s	Ghost Whisperer	https://image.tmdb.org/t/p/w185/9ZtGupUFaHhws7mOcwhNTtRpRHC.jpg	G	0	2005
+s	Gigablaster	https://image.tmdb.org/t/p/w185/8a0tDCRYz3vx1Fi3SRc5R6YXtDw.jpg	G	0	2019
+s	Gigantes da Indústria	https://image.tmdb.org/t/p/w185/kmxok1OGUFLd2psEMzZ7mU0MjQi.jpg	G	0	2012
+s	Gigantes da Indústria: Uma Geração de Titãs	https://image.tmdb.org/t/p/w185/bbsBmOEkOz77Rm3a5inW7DjgdjN.jpg	G	0	2021
+s	Gigantes dos Alimentos	https://image.tmdb.org/t/p/w185/ffQcPNShbPzASXWW2oBFy1bToD9.jpg	G	0	2019
+s	Gigantes dos Motores	https://image.tmdb.org/t/p/w185/w7lD8iUYnJA4A7Rl1WJq6YNpG5W.jpg	G	1	2017
+s	Gigantossauro	https://image.tmdb.org/t/p/w185/l3LxmCdyZCg7PlPaeID9CpHYKji.jpg	G	1	2019
+s	Gigolos	https://image.tmdb.org/t/p/w185/ipCI4xoficgRV0Owj1noL3Gw30H.jpg	G	1	2011
+s	Gigolô Americano	https://image.tmdb.org/t/p/w185/6r9GIhaf20cG8ndJp9jdtxsBTuX.jpg	G	1	2022
+s	Gil na Califórnia	https://image.tmdb.org/t/p/w185/mWUo21drlb6Jwb7Ika0KFsQYp1V.jpg	G	1	2021
+s	Gilmore Girls: Tal Mãe, Tal Filha	https://image.tmdb.org/t/p/w185/gx4dp2REOUERRCimfWfEueSZfrP.jpg	G	1	2000
+s	Gilmore Girls: Um Ano para Recordar	https://image.tmdb.org/t/p/w185/oe3PtCxBY2S2uYaSIWb1mEXNgap.jpg	G	1	2016
+s	Ginga Nagareboshi	https://image.tmdb.org/t/p/w185/zzXoPEkf7pjNmdM2aytCzP8IfbE.jpg	G	0	1986
+s	Ginger	https://image.tmdb.org/t/p/w185/l8BkBllw4hKOpbHxWRQSOC0lF4o.jpg	G	1	2000
+s	Ginny e Georgia	https://image.tmdb.org/t/p/w185/uKval7QmEozy7R05FEvE3H9Qice.jpg	G	1	2021
+s	Gintama	https://image.tmdb.org/t/p/w185/cWD3BD0aQFypLGVOvd23hWdg5bP.jpg	G	1	2006
+s	Gintama: Mr. Ginpachi's Zany Class		G	1	
+s	Ginyuu Mokushiroku Meine Liebe	https://image.tmdb.org/t/p/w185/u4ZQC6DLwpIVaT8z0NBJte12KLY.jpg	G	1	2004
+s	GiriHaji	https://image.tmdb.org/t/p/w185/mOeqBvuGOcq0eN1ssGCcRtWA7XW.jpg	G	1	2019
+s	Girl Friend Beta	https://image.tmdb.org/t/p/w185/a8Jv4IKznREnKOB9gkoBb1zT2Ux.jpg	G	1	2014
+s	Girl Rules	https://image.tmdb.org/t/p/w185/unQdk4o5Smhd9uZRVa8ychZUerO.jpg	G	1	2026
+s	Girlboss	https://image.tmdb.org/t/p/w185/w60XVdh93UU9k7yyXFItnZkVA5y.jpg	G	1	2017
+s	Girlfriend Girlfriend	https://image.tmdb.org/t/p/w185/iaQQ7ClWmqOB6oF4dVYTTQR9T09.jpg	G	1	2021
+s	Girlish Number	https://image.tmdb.org/t/p/w185/kvMu8QZvDoSITJbKc0rEJbr3R2.jpg	G	1	2016
+s	Girls	https://image.tmdb.org/t/p/w185/ikyT3hnELofnYRsPIqVGgUhDbOT.jpg	G	1	2012
+s	GIRLS BAND CRY	https://image.tmdb.org/t/p/w185/fXjfsOYMkA96TOytxrvLVc706p3.jpg	G	0	2024
+s	Girls Bravo	https://image.tmdb.org/t/p/w185/6dYxnroQH8ieAr71PQnziGOUWuz.jpg	G	1	2004
+s	Girls Dorm	https://image.tmdb.org/t/p/w185/lZP1o5Vu4yTKqYNp2pvpmYbr0Kd.jpg	G	1	2016
+s	Girls Incarcerated	https://image.tmdb.org/t/p/w185/l693WXpW8Zc8RaAovfvBAwNEFSH.jpg	G	1	2018
+s	Girls und Panzer	https://image.tmdb.org/t/p/w185/kHJybK46xVtQ8EZYwAyAzVSEvWe.jpg	G	1	2012
+s	Girls5eva	https://image.tmdb.org/t/p/w185/1RplQ2ooky3kONomTNhsptZxqAV.jpg	G	1	2021
+s	Girlsquad	https://image.tmdb.org/t/p/w185/2uIiYBfxAXYPzy15E50h2GVJLyX.jpg	G	1	2021
+s	Girly Air Force	https://image.tmdb.org/t/p/w185/hyvkoYUgfMu4PMvd4HaswbeHp6k.jpg	G	1	2019
+s	Given	https://image.tmdb.org/t/p/w185/pdDCcAq8RNSZNk81PXYoHNUPHjn.jpg	G	1	2019
+s	GJ-bu	https://image.tmdb.org/t/p/w185/6Dkimrwnb6v0ZwsxycLcYiJDmoo.jpg	G	0	2013
+s	Gladiadores da Natureza	https://image.tmdb.org/t/p/w185/d9Wo51aTdlnzuiaOBvULhRVxuV9.jpg	G	1	2024
+s	Glamorous	https://image.tmdb.org/t/p/w185/3ERKin2VLIbhZp0vuepdmen8uCG.jpg	G	1	2023
+s	Glass no Kamen		G	1	
+s	Glasslip	https://image.tmdb.org/t/p/w185/khs5KImROZr64uhTvSrSeShH6Ya.jpg	G	1	2014
+s	Glee: Em Busca da Fama	https://image.tmdb.org/t/p/w185/825vEXKUmlR7dy3L0rgvX9XA2ho.jpg	G	1	2009
+s	Glee: O Preço da Fama	https://image.tmdb.org/t/p/w185/m1tb0fmCxStxGtPskQg4R2eAtki.jpg	G	1	2023
+s	Gleipnir	https://image.tmdb.org/t/p/w185/1hPI4AAM4hOMNV2ucOvsVg7LJsV.jpg	G	1	2020
+s	Glitch	https://image.tmdb.org/t/p/w185/zws9U9tTg2OY8U4RLiZWIik3XCD.jpg	G	1	2015
+s	Glitter e Ganância: A História de Lisa Frank	https://image.tmdb.org/t/p/w185/8Q3AhLD8taXfabqp5ikJtIShOWP.jpg	G	1	2024
+s	Global Citizen Festival		G	1	
+s	GloboNews- 25 Anos Em 25 Entrevistas	https://image.tmdb.org/t/p/w185/v0a8fXNXKKMUgwrDbazGjyDe3cI.jpg	G	1	2021
+s	Gloria	https://image.tmdb.org/t/p/w185/3EAtpRKslBSiw9sDt32CmLFjprA.jpg	G	1	2025
+s	GLOW	https://image.tmdb.org/t/p/w185/aqQlgRgUwVTfbdxe33vfDEMiCa2.jpg	G	0	2017
+s	Glow Up: Quem Vai Brilhar Mais?	https://image.tmdb.org/t/p/w185/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg	G	1	2019
+s	GNOSIA	https://image.tmdb.org/t/p/w185/2D4j3VlE2ZzNroic5imNLBQXGi.jpg	G	0	2025
+s	Go Buster!	https://image.tmdb.org/t/p/w185/j3XNVyNHaRwP5FRTFIWGYwrM2dM.jpg	G	1	2018
+s	Go Diego Go	https://image.tmdb.org/t/p/w185/p7Y6IPzPRkZ4oHU0D8DOIIis70a.jpg	G	1	2005
+s	Go For It, Nakamura-kun!!	https://image.tmdb.org/t/p/w185/rCI8bgsqoq2ho04ZE0gUr36l8Pg.jpg	G	1	2026
+s	Go!	https://image.tmdb.org/t/p/w185/7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg	G	1	2025
+s	Go! Go! Cory Carson	https://image.tmdb.org/t/p/w185/atgbow7Z65jSc57N5S1OA0xtpnV.jpg	G	1	2020
+s	Go! Go! Loser Ranger!	https://image.tmdb.org/t/p/w185/4Rob4WUlT9RqybEPRTAeR0fijc0.jpg	G	1	2024
+s	Go! Viva do seu Jeito	https://image.tmdb.org/t/p/w185/OoyMtlnGaUYzWwWRFgi4FxUemy.jpg	G	1	2019
+s	Goblin	https://image.tmdb.org/t/p/w185/uGj0VhydzfMiYXGdx0ps4pKpcN2.jpg	G	1	2016
+s	Goblin Slayer	https://image.tmdb.org/t/p/w185/nUiT0whRDuUJKkk74L1pn8xUE2z.jpg	G	1	2018
+s	God Eater	https://image.tmdb.org/t/p/w185/sBtOc2W3FDDQlWEMD2QvGc6hUDU.jpg	G	1	2015
+s	Godfather of Harlem	https://image.tmdb.org/t/p/w185/avhyzJycLNi3nXov2lREhDkP3ik.jpg	G	1	2019
+s	Godless	https://image.tmdb.org/t/p/w185/ePOD0ofGWFDTbZR84QhM7kpYMPX.jpg	G	1	2017
+s	Gods' Game We Play	https://image.tmdb.org/t/p/w185/eYI68Qz9z9k2tF83I0omuvsSMDw.jpg	G	1	2024
+s	Godzilla Ponto Singular	https://image.tmdb.org/t/p/w185/A753kdho0r8NHwTDPefMl0ZDkNr.jpg	G	1	2021
+s	Godzilla Singular Point	https://image.tmdb.org/t/p/w185/A753kdho0r8NHwTDPefMl0ZDkNr.jpg	G	1	2021
+s	Goedam	https://image.tmdb.org/t/p/w185/8uki437wGs5bOCnFOBf3x6xnnqe.jpg	G	1	2020
+s	Gokushufudou: Tatsu Imortal	https://image.tmdb.org/t/p/w185/iZEYPjYTSZOXsTKENEnf1EeR0q7.jpg	G	1	2021
+s	Gol Contra	https://image.tmdb.org/t/p/w185/9vqkM576PihvYMeNlqoNwaBOV0n.jpg	G	1	2022
+s	Golden Axe	https://image.tmdb.org/t/p/w185/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg	G	1	2026
+s	Golden Boy	https://image.tmdb.org/t/p/w185/aYj35mK32fEF1Ky7pe3Y2z7S2q4.jpg	G	1	1995
+s	Golden Kamuy	https://image.tmdb.org/t/p/w185/rVRpYvsyPgUUsuK0kQbya67ROPZ.jpg	G	1	2018
+s	Golden Kamuy: A Caça aos Prisioneiros em Hokkaido	https://image.tmdb.org/t/p/w185/hz70ygIutAKDiFjNTOHhqNRfYPK.jpg	G	1	2024
+s	Golden Time	https://image.tmdb.org/t/p/w185/c0nvzvf2QuAfP7rMcwVfHdf68lA.jpg	G	1	2013
+s	Goldie	https://image.tmdb.org/t/p/w185/2KIkoBuWaNiE4X73MSPQcmHtR9r.jpg	G	1	2025
+s	Golias	https://image.tmdb.org/t/p/w185/yiTTeFYdfQqkBLJLbuyZqnXC2kE.jpg	G	1	2016
+s	Goliath	https://image.tmdb.org/t/p/w185/yiTTeFYdfQqkBLJLbuyZqnXC2kE.jpg	G	1	2016
+s	Golpe Romântico: Quem é Jason Porter?	https://image.tmdb.org/t/p/w185/sbQnuOMvAsfR5kKUN9Ov5DAYaSc.jpg	G	1	2025
+s	Gone	https://image.tmdb.org/t/p/w185/qnxKB5HlkAZZcyIiITIV7dAUX7u.jpg	G	1	2026
+s	Good Bye, Dragon Life	https://image.tmdb.org/t/p/w185/n15iwXmYASiAEWUvkfoVKEIoqWq.jpg	G	1	2024
+s	Good Casting	https://image.tmdb.org/t/p/w185/5XGwqTh6IW6JdKteCpmCrJm7LIF.jpg	G	1	2020
+s	Good Cop, Bad Cop	https://image.tmdb.org/t/p/w185/hTKVwlXuZLgWrfcqRd8IIqF7BEo.jpg	G	1	2023
+s	Good Girls	https://image.tmdb.org/t/p/w185/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg	G	1	2018
+s	Good Sam		G	1	
+s	Good Times	https://image.tmdb.org/t/p/w185/nwQ6QXKjpR74Sxlbs9iat4eOVxb.jpg	G	1	1974
+s	Good Trouble	https://image.tmdb.org/t/p/w185/tmB1PghtrIBbdrFAmRncuO1wQLQ.jpg	G	1	2019
+s	Goodbye, Lara	https://image.tmdb.org/t/p/w185/pmKGSvCKL3qh9iyLYVlnYP0eguT.jpg	G	1	2026
+s	Goop: Muito Além do Prazer	https://image.tmdb.org/t/p/w185/rYDiYyEeP1zRIa2tBqIF1VVIkFy.jpg	G	1	2021
+s	Goosebumps	https://image.tmdb.org/t/p/w185/rg1ryfupSUkecDcSKpdTN4ktnul.jpg	G	1	2023
+s	Goosebumps: Histórias de Arrepiar	https://image.tmdb.org/t/p/w185/km7uuxaU4mzp49Hpt5hxnLx7p6F.jpg	G	1	1995
+s	Goosebumps: O Desaparecimento	https://image.tmdb.org/t/p/w185/w5gAM9AjwLNljWh4DibprhfSG9U.jpg	G	1	2025
+s	Gordom Ramsay: Serviço Secreto		G	1	2025
+s	Gordon	https://image.tmdb.org/t/p/w185/wzY5EjF8X1plKUWHwIRW6eNCqFU.jpg	G	1	2026
+s	Gordon Ramsay Servico Secreto	https://image.tmdb.org/t/p/w185/gtrCNNf7BAbi9gG5SKqQW8BEpnc.jpg	G	1	2025
+s	Gordon Ramsay: Do Inferno ao Paraíso em 24h	https://image.tmdb.org/t/p/w185/uUJlLoFjPQy2Z9TmJquntAOYEZu.jpg	G	1	2018
+s	Gosick	https://image.tmdb.org/t/p/w185/lLjXP5zb8KmEWHfydQr0S8Hna08.jpg	G	1	2011
+s	Gossip Girl	https://image.tmdb.org/t/p/w185/4XmRg3iF1drIikTzRLUfn7cJDio.jpg	G	1	2021
+s	Gostinho de Amor	https://image.tmdb.org/t/p/w185/dWOEPCBqsQo3u1AhGIreOgf4vTx.jpg	G	1	2025
+s	Gotas Divinas	https://image.tmdb.org/t/p/w185/pfI9oTrM7qKB3LwyxhrLBhzwsKN.jpg	G	1	2023
+s	Gotham	https://image.tmdb.org/t/p/w185/oHytYCHLw1ZKcaBtsyZUMSgbh8q.jpg	G	1	2014
+s	Gotham Knights: A Série	https://image.tmdb.org/t/p/w185/kShT1yzQlqRZtlW6S9ByXfqeF5R.jpg	G	1	2023
+s	Gotinha de Amor		G	1	1998
+s	Gozleri Karadeniz		G	1	2025
+s	Grace	https://image.tmdb.org/t/p/w185/r9hE4eF8IGbcoyl419Nfllkv6Ag.jpg	G	1	2021
+s	Grace and Frankie	https://image.tmdb.org/t/p/w185/3aD3PaSeF8eHJFLliLlWYw4EcPt.jpg	G	1	2015
+s	Grachi	https://image.tmdb.org/t/p/w185/bNrwjZ1ANGP2NGHHzEVISPigkx3.jpg	G	1	
+s	Grachi: Uma Vida de Pura Magia	https://image.tmdb.org/t/p/w185/bNrwjZ1ANGP2NGHHzEVISPigkx3.jpg	G	1	2011
+s	Grag Hearts Drag	https://image.tmdb.org/t/p/w185/qXnnpV2B3gRpb8despGhbNB6Thk.jpg	G	1	2023
+s	GRANBELM	https://image.tmdb.org/t/p/w185/9aZFcTEQQ4FTC4lTwY6ZoSqRXoc.jpg	G	0	2019
+s	Granblue Fantasy The Animation	https://image.tmdb.org/t/p/w185/4tzBQjlgegtPp9GxFNU7jQHjhdu.jpg	G	1	2017
+s	Grand Army	https://image.tmdb.org/t/p/w185/muCLCLA9RiYsVhk7pjzcbShsUYq.jpg	G	1	2020
+s	Grand Blue Dreaming	https://image.tmdb.org/t/p/w185/u9dghzuBEtMxlIyoXbPBZ6HfX6z.jpg	G	1	2018
+s	Grand Hotel	https://image.tmdb.org/t/p/w185/4XECDtOnZ4BgWCnudTjq4i5B8wj.jpg	G	1	2024
+s	Grande Dragão	https://image.tmdb.org/t/p/w185/1AVIfTUMTDPlLLuuMxH29PrbYQv.jpg	G	1	2022
+s	Grandes Animais	https://image.tmdb.org/t/p/w185/3fbcRK0M6O4ytJtAUkwcCXVkOjC.jpg	G	1	2023
+s	Grandes Chefs: Torneio dos Campeões	https://image.tmdb.org/t/p/w185/nIXTIiR2iXfou4LA0PITjgw1qUa.jpg	G	1	2020
+s	Grandes Expectativas	https://image.tmdb.org/t/p/w185/1ZEq9xBHLfUUF8QJAbMDzfY5CtC.jpg	G	1	2023
+s	Grandes Fugas com Morgan Freeman	https://image.tmdb.org/t/p/w185/vqMedYoiXu5vm8boVxkbwFVT4IH.jpg	G	1	2021
+s	Grandes Investigações: Detetives da Índia	https://image.tmdb.org/t/p/w185/xAcvRZwIZ8Lw3LUxgAVS3zjgPwO.jpg	G	1	
+s	Grandes Jogadas com Shaquille O Neal	https://image.tmdb.org/t/p/w185/9IiWveIRCxNZ1nlw7rhkruS57md.jpg	G	1	2025
+s	Grandes Migrações	https://image.tmdb.org/t/p/w185/oIfxC1YR1MAvUzrk8gL7eyyXwwD.jpg	G	1	2010
+s	Grandes Máquinas da História com Dolph Lundgren	https://image.tmdb.org/t/p/w185/y1fQtG9I8ZKTs9wgHKyT7VK5z5W.jpg	G	1	2026
+s	Grandes Relíquias da História com Mike Wolfe	https://image.tmdb.org/t/p/w185/bpaD5gQlRFHp3QD2IRoHQwkIN4A.jpg	G	1	2026
+s	Grandes Roubos da História com Pierce Brosnan	https://image.tmdb.org/t/p/w185/eEDGR201pGsELr2esOotupKII9l.jpg	G	1	2023
+s	Grandes Sonhos	https://image.tmdb.org/t/p/w185/dUlC1Pt3qGgVKGNCVSA2iDHmck7.jpg	G	1	2021
+s	Grandpa and Grandma Turn Young Again	https://image.tmdb.org/t/p/w185/8U1WYWvHUV796xbULylzvCuKffK.jpg	G	1	2024
+s	Grant	https://image.tmdb.org/t/p/w185/m03ZVjhCnkS6KakipWjQ9xGtS65.jpg	G	1	1977
+s	Gravity Falls: Um Verão de Mistérios	https://image.tmdb.org/t/p/w185/21WVSbe9BB3GYnlxr4UF9H4DmO6.jpg	G	1	2012
+s	Gray	https://image.tmdb.org/t/p/w185/sCud9dr6nxsY1Oza5SCCb83qNwY.jpg	G	1	2023
+s	Grease- Rise of the Pink Ladies	https://image.tmdb.org/t/p/w185/dGu8u5F9Cjn9Ij2aMYtGmKHp5m1.jpg	G	1	2023
+s	Great News	https://image.tmdb.org/t/p/w185/b9d4RWzLpItWe57Cd3H6l01A1Ph.jpg	G	1	2017
+s	Great Pretender	https://image.tmdb.org/t/p/w185/F8GyqlAlKLEZ42ERAP2ymWc8MN.jpg	G	1	2020
+s	Great Teacher Onizuka	https://image.tmdb.org/t/p/w185/5GHvM6IqxjpNLGMLmmROYP39yWG.jpg	G	2	1999
+s	Greatness Code		G	2	2020
+s	Green Green	https://image.tmdb.org/t/p/w185/kooX3WmmitM1EtrBMj7uz9dUr1Y.jpg	G	2	2003
+s	Greenhouse Academy	https://image.tmdb.org/t/p/w185/pwKPvq66nevyaj4OvBFFVK23fo8.jpg	G	2	2017
+s	Greenleaf	https://image.tmdb.org/t/p/w185/dnKwzDle0E7tHnddW9gbFf44GzH.jpg	G	2	2016
+s	GREG NEWS com Gregório Duvivier		G	0	2017
+s	Gremlins: Segredos dos Mogwai	https://image.tmdb.org/t/p/w185/ujH1FGeSQnSzIdGfeETZxOinnph.jpg	G	2	2023
+s	Grendizer U	https://image.tmdb.org/t/p/w185/9RiEaIAUp8RMMfXzFLR9KzOtfE8.jpg	G	2	2024
+s	Greta Thunberg: Um Ano para Mudar O Mundo	https://image.tmdb.org/t/p/w185/sFF3J8v3yYWDYG0Ivgvv9EXTNZB.jpg	G	2	2021
+s	Gretel e o Hamster	https://image.tmdb.org/t/p/w185/aNjZKfpArmal6dEyWVgmYag6WzE.jpg	G	2	2022
+s	Grey's Anatomy	https://image.tmdb.org/t/p/w185/vrChGRs0DsoCoaeHif8PlZY637Q.jpg	G	2	2005
+s	Greys Anatomy	https://image.tmdb.org/t/p/w185/vrChGRs0DsoCoaeHif8PlZY637Q.jpg	G	2	2005
+s	Grid	https://image.tmdb.org/t/p/w185/neRaf6bYzUFxw9UV2NyR94EHAg4.jpg	G	2	2022
+s	Grimgar, Ashes and Illusions		G	2	
+s	Grimm	https://image.tmdb.org/t/p/w185/5hC8CertBqHbXNPcfm1LZ18VcjD.jpg	G	2	
+s	Grimm: Contos de Terror	https://image.tmdb.org/t/p/w185/5hC8CertBqHbXNPcfm1LZ18VcjD.jpg	G	2	2011
+s	Grisaia Phantom Trigger	https://image.tmdb.org/t/p/w185/tToSkSaiLBDT5DfAvxBcFUWV6Dj.jpg	G	2	2025
+s	Griselda	https://image.tmdb.org/t/p/w185/nhEtK1lJKb3kqBtDBDXynGr3hJL.jpg	G	2	2024
+s	Grizzy e os Lemmings	https://image.tmdb.org/t/p/w185/qA3NM3luPVFqSpjxtK8de8Foe7M.jpg	G	2	2016
+s	Grotesquerie	https://image.tmdb.org/t/p/w185/fE63ssMXoysFp04XacKT88EOjm2.jpg	G	2	2024
+s	Grounded for Life	https://image.tmdb.org/t/p/w185/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg	G	2	2001
+s	Grow Up Show	https://image.tmdb.org/t/p/w185/6UTl7dGkApReBWc3r9mmeZQGNE8.jpg	G	2	2026
+s	Grown-ish	https://image.tmdb.org/t/p/w185/nq09OaG43ZESp8uwdkFEBC7iFbk.jpg	G	2	2018
+s	Grupo de Estudos	https://image.tmdb.org/t/p/w185/rLrEtysTwvVZESavwufnoGIaq8j.jpg	G	2	2025
+s	Grávida	https://image.tmdb.org/t/p/w185/pNNHlx6ySP9Xyfx7RetkI4hV5x1.jpg	G	2	2009
+s	GTO	https://image.tmdb.org/t/p/w185/jdB7KYkZg56rOjPw1wpIlukU8a.jpg	G	0	2026
+s	Guarda Compartilhada		G	2	2025
+s	Guardiões da Floresta	https://image.tmdb.org/t/p/w185/5m8tEttieDmSQVzDXDmJVctmRdr.jpg	G	2	2022
+s	Guardiões da Justiça	https://image.tmdb.org/t/p/w185/u5o2FLLAGUUAHYuRbNU1t66LT3Y.jpg	G	2	2022
+s	Guardiões da Mansão do Terror	https://image.tmdb.org/t/p/w185/nvg41UyDJ64XcY0jhJuo03UXCKX.jpg	G	2	2022
+s	Guardiões do Futuro Timeranger	https://image.tmdb.org/t/p/w185/iWor5oLRzYzOvaE5bbrE6mFZ4fe.jpg	G	2	2000
+s	Gudetama As Aventuras de um Ovinho Preguiçoso	https://image.tmdb.org/t/p/w185/3wYnwOM89t4PxXqdqSAatIg5gcZ.jpg	G	2	
+s	Guerra	https://image.tmdb.org/t/p/w185/47jQlcNUoFhHy3XDviyjmVU7y1A.jpg	G	2	2026
+s	Guerra Culinária	https://image.tmdb.org/t/p/w185/sFyYG8sS9c1P3lqRDxzIU1VsWc5.jpg	G	2	2024
+s	Guerra das Rosas		G	2	2014
+s	Guerra de Gangues: Motoqueiros Bandidos		G	2	
+s	Guerra de Vizinhos	https://image.tmdb.org/t/p/w185/wqTgb9iI9FyClmAeZJmZ8FCYgy8.jpg	G	2	2021
+s	Guerra do Imaginário: A Jornada de Chesterton, Lewis e Tolkien	https://image.tmdb.org/t/p/w185/bPsyyI6Ia5aJhs5p8KMDYpIiupz.jpg	G	2	2022
+s	Guerra dos Sexos	https://image.tmdb.org/t/p/w185/pI0jOUeXnRWX8eh3IJrimIgmKTN.jpg	G	2	2012
+s	Guerra dos Tronos: Uma História Real	https://image.tmdb.org/t/p/w185/vYfbAUhpiQ56YyRB4zjAb5N2cAw.jpg	G	2	2017
+s	Guerra e Paz	https://image.tmdb.org/t/p/w185/vwnhS1lAnVXRmDmhMqecmtRLh6L.jpg	G	2	2016
+s	Guerra Entre Vizinhos	https://image.tmdb.org/t/p/w185/ckUayMifXsH2XSEX0Ed2Dh2gfKK.jpg	G	2	2021
+s	Guerra Fantasma	https://image.tmdb.org/t/p/w185/hdOWk4uAKXXPBdyLd54ejmbzpVP.jpg	G	2	2017
+s	Guerra Korea-Khitan War	https://image.tmdb.org/t/p/w185/oPoDBoAn8aFCSskE6ExhVAxxeSq.jpg	G	2	2023
+s	Guerra Sombra e Agua Fresca	https://image.tmdb.org/t/p/w185/aI80FbexrIZ4E9HYkd9BkoMrZML.jpg	G	2	1965
+s	Guerra à Máfia: Filadélfia Contra o Crime	https://image.tmdb.org/t/p/w185/sF2bwINIneJ2koigBqQ35STFXyu.jpg	G	2	2025
+s	Guerra às Drogas	https://image.tmdb.org/t/p/w185/bSLIKnyPJ2O4gAkj0coCVU3sd70.jpg	G	2	2020
+s	Guerras do Brasil	https://image.tmdb.org/t/p/w185/eZXiyrbMtMywpXaWEFon9FRKwoj.jpg	G	2	2019
+s	Guerras do Brasil.doc	https://image.tmdb.org/t/p/w185/eZXiyrbMtMywpXaWEFon9FRKwoj.jpg	G	2	2019
+s	Guerras Mundiais		G	2	
+s	Guerras Russas	https://image.tmdb.org/t/p/w185/emW0PGaNx4FfVPPNnj6rwlv8iMM.jpg	G	2	2023
+s	Guerreiras	https://image.tmdb.org/t/p/w185/1lUKNslcQBKScmbbSWLElOCDJkJ.jpg	G	2	2022
+s	Guerreiras Mágicas de Rayearth	https://image.tmdb.org/t/p/w185/2e4QsknoaIyfXSgsLwLhfRCjoC5.jpg	G	2	1994
+s	Guerreiros do Sol	https://image.tmdb.org/t/p/w185/51PSm1PXoRAhvfNc6VPHsIXmr2D.jpg	G	2	2025
+s	Guerrero	https://image.tmdb.org/t/p/w185/ewjLqzw6OtiGkTBOmmq0jGexBSa.jpg	G	2	2022
+s	Guga Guns		G	2	
+s	Guga por Kuerten	https://image.tmdb.org/t/p/w185/nY9ZxXbQUV5W0uDpSkJ4YlRfnpA.jpg	G	2	2024
+s	Gugu Toninho e Augusto	https://image.tmdb.org/t/p/w185/brBvtFvUoFrcQsOnjkL0SnVyhg9.jpg	G	2	2024
+s	Gugure! Kokkuri-san	https://image.tmdb.org/t/p/w185/4rH8BMJ9mrOtGRxz106gBZULVIW.jpg	G	2	2014
+s	Guia Astrológico para Corações Partidos	https://image.tmdb.org/t/p/w185/yWb139uR5q6N8UMTiSfUVPwnBwo.jpg	G	2	2021
+s	Guia de um Gamer Para Quase Tudo	https://image.tmdb.org/t/p/w185/aDnrpZaakY5LxdoLlnQLWokJuCr.jpg	G	2	2015
+s	Guillermo Pérez Roldán Confidencial	https://image.tmdb.org/t/p/w185/1mpHcD8FTzrl8a1lQ2Q1F98DjwK.jpg	G	2	2022
+s	Guilt	https://image.tmdb.org/t/p/w185/gRm3WojWDTXhmviAfWx8b6y8YVv.jpg	G	2	2016
+s	Guilty Crown	https://image.tmdb.org/t/p/w185/x7O5mncnegqfEAp74mQfIhFbkMF.jpg	G	2	2011
+s	Guller ve Gunahlar		G	2	
+s	Gundam Build Fighters	https://image.tmdb.org/t/p/w185/cGNPb9BdwWnA0ICNyDRFo55hnPU.jpg	G	2	2013
+s	Gungrave	https://image.tmdb.org/t/p/w185/eQGKeSr72LSpnkW1ShI0zkCka8A.jpg	G	2	2003
+s	Gunpowder	https://image.tmdb.org/t/p/w185/3eHeKVmm08g8LDoXobBioyti7id.jpg	G	2	2017
+s	Gunther: O Cachorro Milionário	https://image.tmdb.org/t/p/w185/1RJCzwnXQzPdlvs3ZjlNVrjLPL5.jpg	G	2	2023
+s	Guraburu!	https://image.tmdb.org/t/p/w185/fN9PzJzQycLiFxApLEjQcF1rhmH.jpg	G	2	2020
+s	Gurren Lagann	https://image.tmdb.org/t/p/w185/geFiRX5g4nHNaw0uvA9wHZfPWIS.jpg	G	2	2007
+s	Gus: O Pequeno Cavaleiro	https://image.tmdb.org/t/p/w185/hSvl0Woni5Gv4vws6u6ASC6Ehpj.jpg	G	2	2021
+s	Gutiérrez Contra o Crime	https://image.tmdb.org/t/p/w185/piKGYQc6slW2OHtzr6hWdKpfqMT.jpg	G	2	2026
+s	Guy's Chance of a Lifetime	https://image.tmdb.org/t/p/w185/cd2GmErSGRr4mJC6yEAy4wDW5IE.jpg	G	2	2022
+s	Gyakuten Sekai no Denchi Shoujo	https://image.tmdb.org/t/p/w185/vhAjlkMNe5bEafBNOYe6xO6un7t.jpg	G	2	2021
+s	Gyeongseong Creature	https://image.tmdb.org/t/p/w185/tbHf9E7VkI0uFOfwEtcPWNoMjN8.jpg	G	2	2023
+s	Gypsy	https://image.tmdb.org/t/p/w185/9dtm1ExRh6ihPGYIaAxEygOnl6G.jpg	G	2	2017
+s	Gárgulas	https://image.tmdb.org/t/p/w185/fAo6NlmRzH2QDneAWoVCmiyyQWu.jpg	G	2	1994
+s	Gêmeas Trans: Uma Nova Vida	https://image.tmdb.org/t/p/w185/e7fy8dtswdVCXeWY1LiU58LEBcc.jpg	G	2	2023
+s	Gêmeas: Mórbida Semelhança	https://image.tmdb.org/t/p/w185/5nEZAAUC3ZOpVVEj224SWhJtIfm.jpg	G	2	2023
+s	Gêmeos	https://image.tmdb.org/t/p/w185/dUVvCAIM98FNmM1tNNKLzyy7bCx.jpg	G	2	2021
+s	Gênesis	https://image.tmdb.org/t/p/w185/7xc7FI44QTp94oQk6pBjB4NkMN0.jpg	G	2	2021
+s	Gênio Diabólico		G	2	2018
+s	Gênio dos Desejos	https://image.tmdb.org/t/p/w185/6y4eskvoYQ33s5QQ7GP9c96GtCt.jpg	G	2	2025
+s	Gülcemal	https://image.tmdb.org/t/p/w185/lo4FW4fiXfdjfR64Ucd841EIulR.jpg	G	2	2023
+s	イナズマイレブンGO	https://image.tmdb.org/t/p/w185/zYera5avh59WpU1KNBz22mGqWsU.jpg	G	2	2011

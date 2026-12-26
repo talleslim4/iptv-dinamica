@@ -1,0 +1,42 @@
+s	A Muralha	https://image.tmdb.org/t/p/w185/pfDe3OyZQp6YAcHlBr1BiWJXvFp.jpg	A	3	2000
+s	Abraça-me Muito Forte	https://image.tmdb.org/t/p/w185/wRUQHf3m5wTC7Xgsu4dI7T98CcK.jpg	A	5	2000
+s	Andrômeda	https://image.tmdb.org/t/p/w185/uAOyxeDiNwYU8GuOebU0FExh49C.jpg	A	8	2000
+s	Aqua Teen: Esquadrão Força Total	https://image.tmdb.org/t/p/w185/fcFVxz9IZ6PhM3tlB6877oUwTlD.jpg	A	9	2000
+s	Aquarela do Brasil	https://image.tmdb.org/t/p/w185/g4C0vahirRnOJmCpWBMiN0HkWnk.jpg	A	9	2000
+s	Argento Soma	https://image.tmdb.org/t/p/w185/3M20kfcrnRPuBWU89ZmRuIOK8GF.jpg	A	10	2000
+s	As Aventuras de Jackie Chan	https://image.tmdb.org/t/p/w185/6pgXH2URaChoJ1VXz9KFIa9Gmvt.jpg	A	10	2000
+s	Bela Vida	https://image.tmdb.org/t/p/w185/AgpvFGgpvHbdXIWcZ63amnwfVN4.jpg	B	1	2000
+s	Boogiepop wa Warawanai	https://image.tmdb.org/t/p/w185/rkJsGLs0LGMtvzy7SJgLhtGwLoM.jpg	B	3	2000
+s	CSI: Investigação Criminal	https://image.tmdb.org/t/p/w185/1OOXYxrLLupCiUP78fDVGwaq0As.jpg	C	0	2000
+s	Dora, a Aventureira	https://image.tmdb.org/t/p/w185/tP2Wv3y1cBQRLiTqhMvc28d54Tb.jpg	D	3	2000
+s	FLCL	https://image.tmdb.org/t/p/w185/anr0fmIho046C7Wcz9oHkG52eca.jpg	F	0	2000
+s	Gilmore Girls: Tal Mãe, Tal Filha	https://image.tmdb.org/t/p/w185/gx4dp2REOUERRCimfWfEueSZfrP.jpg	G	1	2000
+s	Ginger	https://image.tmdb.org/t/p/w185/l8BkBllw4hKOpbHxWRQSOC0lF4o.jpg	G	1	2000
+s	Guardiões do Futuro Timeranger	https://image.tmdb.org/t/p/w185/iWor5oLRzYzOvaE5bbrE6mFZ4fe.jpg	G	2	2000
+s	Hajime no Ippo	https://image.tmdb.org/t/p/w185/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg	H	0	2000
+s	Hajime no Ippo: The Fighting!	https://image.tmdb.org/t/p/w185/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg	H	0	2000
+s	Hamtaro	https://image.tmdb.org/t/p/w185/heeMIthcPavUaNJJl0YPARva2ua.jpg	H	0	2000
+s	Happy Tree Friends	https://image.tmdb.org/t/p/w185/2rYqJg1OzaDlc5kiBK4IdgrELMf.jpg	H	0	2000
+s	Histórias de Fantasmas	https://image.tmdb.org/t/p/w185/wd9Hbaqv7B605kYIAOriQr3YagE.jpg	H	0	2000
+s	Histórias Misteriosas	https://image.tmdb.org/t/p/w185/hyt3CECCEmCyyY42ZmEzasMXyfL.jpg	H	1	2000
+s	InuYasha	https://image.tmdb.org/t/p/w185/zQhjMsdk27gQOgHxPx3wuYVaq8L.jpg	I	1	2000
+s	Investigacao Criminal	https://image.tmdb.org/t/p/w185/1OOXYxrLLupCiUP78fDVGwaq0As.jpg	I	1	2000
+s	Laços de Família	https://image.tmdb.org/t/p/w185/tx2oX3AZ5UMXLsOH7TtLjRVeO7f.jpg	L	0	2000
+s	Malcolm	https://image.tmdb.org/t/p/w185/rdxW4Lszm6qYB3qd2cexB8U8laW.jpg	M	0	2000
+s	Megami Kouhosei	https://image.tmdb.org/t/p/w185/ajwx3PD3dEr3lsrCT2TOT56UF6E.jpg	M	2	2000
+s	Miami Guns	https://image.tmdb.org/t/p/w185/a1wuAJ5kJPoqIUdF3eFunYGbOY2.jpg	M	3	2000
+s	No Limite	https://image.tmdb.org/t/p/w185/q2lspE4EAU77GQh0Zni1GmW60jc.jpg	N	1	2000
+s	O Cravo e a Rosa	https://image.tmdb.org/t/p/w185/kMNNvkzoLIk8NjIegwq7mNI721O.jpg	O	0	2000
+s	O Cãozinho Esperto	https://image.tmdb.org/t/p/w185/5VRAO00Ej4fPNU24ODib9pC9UzB.jpg	O	1	2000
+s	Os Sete Monstrinhos	https://image.tmdb.org/t/p/w185/2g1OExRxc434Kee2nl7Hu36yxKM.jpg	O	7	2000
+s	Queer As Folk	https://image.tmdb.org/t/p/w185/mmhL30PonbrrpEOQH5OdyUguyMg.jpg	Q	0	2000
+s	Quiz	https://image.tmdb.org/t/p/w185/zfxmgk2qJjtNItGgPEeQxnOoT4o.jpg	Q	0	2000
+s	Super Choque	https://image.tmdb.org/t/p/w185/CAzxjYTUQoq2jeUnn0z6BugdIP.jpg	S	6	2000
+s	Tal Filha	https://image.tmdb.org/t/p/w185/gx4dp2REOUERRCimfWfEueSZfrP.jpg	T	0	2000
+s	Tal Mãe, Tal Filha	https://image.tmdb.org/t/p/w185/gx4dp2REOUERRCimfWfEueSZfrP.jpg	T	0	2000
+s	Transformers: A Nova Geração	https://image.tmdb.org/t/p/w185/9CbttjjRDowkmRIljb2kR9gHSSp.jpg	T	6	2000
+s	Uga-Uga	https://image.tmdb.org/t/p/w185/hQPTjWKZnvyz6FpMSCIzlJa8DGT.jpg	U	0	2000
+s	Vandread	https://image.tmdb.org/t/p/w185/kzweSSRADVBgi7A2NbR18OnEaRK.jpg	V	0	2000
+s	X-Men: Evolution	https://image.tmdb.org/t/p/w185/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg	X	0	2000
+s	Yami no Matsuei	https://image.tmdb.org/t/p/w185/8h4FmHkfkBK2zpmiC4TUSouJAFZ.jpg	Y	0	2000
+s	Yu-Gi-Oh!	https://image.tmdb.org/t/p/w185/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg	Y	0	2000

@@ -1,0 +1,19 @@
+s	A Hora do Pesadelo: O Terror de Freddy Krueger	https://image.tmdb.org/t/p/w185/tISTXELQn3ZFC8mgBwEH77xKXkZ.jpg	A	2	1988
+s	American Gladiators	https://image.tmdb.org/t/p/w185/xFWYHXAXrVl1AD9WLOcl7ip3r3Y.jpg	A	7	1988
+s	Anos Incríveis	https://image.tmdb.org/t/p/w185/zkmv6Kkl8kdWM5HELSafO84MrPV.jpg	A	9	1988
+s	As Novas Aventuras do Ursinho Puff	https://image.tmdb.org/t/p/w185/ejDIwLAiFo34ICl0KRhZhmV6KgZ.jpg	A	11	1988
+s	Bebê a Bordo	https://image.tmdb.org/t/p/w185/3fR3JKMrM4sSbpK92PnvpSqmO0w.jpg	B	1	1988
+s	Esquadrão Super Feras Liveman	https://image.tmdb.org/t/p/w185/gSPZ0cxv1X8jwJdMNmyxNU1CRWY.jpg	E	1	1988
+s	Fera Radical	https://image.tmdb.org/t/p/w185/z2vkMn8SgKzQIRGtimWk1MRgJHC.jpg	F	1	1988
+s	Garfield e Seus Amigos	https://image.tmdb.org/t/p/w185/77BdW2capfbFCzXz4t1Tx0jAm8x.jpg	G	0	1988
+s	Jiraiya: O Incrível Ninja	https://image.tmdb.org/t/p/w185/nsIrMt5bNLGTJb4RO4DSmMOPkmk.jpg	J	0	1988
+s	Kamen Rider Black RX	https://image.tmdb.org/t/p/w185/e0CPMjVqEwHGfxdWnf8gXsHWYPf.jpg	K	0	1988
+s	O Pequeno Scooby-Doo	https://image.tmdb.org/t/p/w185/6v4sLyxZPswXtNiphurMJjssgUu.jpg	O	3	1988
+s	O Primo Basilio	https://image.tmdb.org/t/p/w185/zkrP20EIoHtF2f7GcE2SmrOZuRG.jpg	O	3	1988
+s	Palace	https://image.tmdb.org/t/p/w185/wQzp6Ljhh2Ssh44RL6DXDmd6DU.jpg	P	0	1988
+s	Pequenas Empresas & Grandes Negocios	https://image.tmdb.org/t/p/w185/tsyBnpGRLTzRS6EbgTrkxVn8KmS.jpg	P	1	1988
+s	RoboCop: The Animated Series	https://image.tmdb.org/t/p/w185/rIdaPIehrNdQvNNrVQs0da1kaEQ.jpg	R	2	1988
+s	Sampa	https://image.tmdb.org/t/p/w185/jio1yLtSfA6CMWmhHI16zkFCN1x.jpg	S	0	1988
+s	Samurai Warriors	https://image.tmdb.org/t/p/w185/sUXl2rAImCQdxxVyET3vAI7CrUR.jpg	S	0	1988
+s	Tarcísio & Glória	https://image.tmdb.org/t/p/w185/3wQ4GKf3BGwp8LVApJmQehDFcK6.jpg	T	0	1988
+s	Transformers: Super-God Masterforce	https://image.tmdb.org/t/p/w185/9FZN0h7GIxZbaKRZ2b6tMqIsacp.jpg	T	6	1988

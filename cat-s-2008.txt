@@ -1,0 +1,90 @@
+s	9mm: São Paulo	https://image.tmdb.org/t/p/w185/mfLN1TUHSHKcRq2pEAVYITgYFfy.jpg	%23	1	2008
+s	A Certain Magical Index	https://image.tmdb.org/t/p/w185/3dvNJsc1qfTuOxTQyl0gzIybWGQ.jpg	A	0	2008
+s	A Favorita	https://image.tmdb.org/t/p/w185/sp6VyduIK2FnRQOALEAHF9D0jAb.jpg	A	1	2008
+s	A Ladeira Tingida de Rubro	https://image.tmdb.org/t/p/w185/cjZzC0ppmxKf0jIO4MA1M4an1d0.jpg	A	2	2008
+s	A Nova Super Máquina	https://image.tmdb.org/t/p/w185/oV8C2rFIiQCU0dEE4NbB80czIgk.jpg	A	3	2008
+s	A Paixão	https://image.tmdb.org/t/p/w185/guLMiDaIirghovNwVSCB7P8Sm6w.jpg	A	3	2008
+s	Acerto de Contas	https://image.tmdb.org/t/p/w185/t5KJXooBqJLKUClpvYuSKNrcYGy.jpg	A	5	2008
+s	Amanhã É Para Sempre		A	7	2008
+s	Amor Proibido	https://image.tmdb.org/t/p/w185/m7ivguRrKDr4ae9caMnfccDmM3J.jpg	A	7	2008
+s	Animacars	https://image.tmdb.org/t/p/w185/9Q0R2IWkAmBFRbbAQt5XKBALkht.jpg	A	9	2008
+s	Antologia do Medo	https://image.tmdb.org/t/p/w185/vlcynm3pJf5tRsyXre9oEnVAEVb.jpg	A	9	2008
+s	As Aventuras de Merlin	https://image.tmdb.org/t/p/w185/8eR5Jg7CxsuCOEBU5wW0opObxpi.jpg	A	10	2008
+s	As Tontas Não Vão ao Céu	https://image.tmdb.org/t/p/w185/neSAdKwGOyeOiWvcdQ3gpQchfEi.jpg	A	11	2008
+s	As Trapalhadas de Flapjack	https://image.tmdb.org/t/p/w185/iXM1bnRBwxOm49PHQRd9q9eMNAc.jpg	A	11	2008
+s	Barrados no Baile: Nova Geração	https://image.tmdb.org/t/p/w185/wGnQy3PaadehKQ996FTB7KxZrMP.jpg	B	1	2008
+s	Batman: Os Bravos e Destemidos	https://image.tmdb.org/t/p/w185/gTit8fYeQ0kp9FKFnsh9HQapbhT.jpg	B	1	2008
+s	Beleza Pura	https://image.tmdb.org/t/p/w185/jLbQtAZVtUpztZFutF4AaKoz0b7.jpg	B	1	2008
+s	Ben 10: Força Alienígena	https://image.tmdb.org/t/p/w185/h49Jc6onlySVTI2Tb9HFxr0exfV.jpg	B	1	2008
+s	Black Butler	https://image.tmdb.org/t/p/w185/tfjvfipG4FoKOeG3rpDuGWIvx4k.jpg	B	2	2008
+s	Blade of the Immortal	https://image.tmdb.org/t/p/w185/nDl7kKonPMQwhs7apbUdWvrh71u.jpg	B	2	2008
+s	Bounen No Xamdou	https://image.tmdb.org/t/p/w185/48dAreQbSLIn89Vkzx0HPiWn9Ys.jpg	B	3	2008
+s	Breaking Bad	https://image.tmdb.org/t/p/w185/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg	B	3	2008
+s	Bruce Lee: A Lenda	https://image.tmdb.org/t/p/w185/8iJfbo6gHzGAeSkuVKuqvJmz6DX.jpg	B	4	2008
+s	Capadocia	https://image.tmdb.org/t/p/w185/rZUQWgXbDCVdhb38ZOpIWzD5jTb.jpg	C	0	2008
+s	Casshern Sins	https://image.tmdb.org/t/p/w185/nbJNItndfJF05MbB7DG5qSznMlC.jpg	C	1	2008
+s	Celebrity	https://image.tmdb.org/t/p/w185/5wnYgf4qu8gXmPP9KherAbt2iTD.jpg	C	2	2008
+s	Chamas da Vida	https://image.tmdb.org/t/p/w185/4Cl5oc3HrD1ydkxr61NKCP2Piza.jpg	C	2	2008
+s	Chaos;Head	https://image.tmdb.org/t/p/w185/lewQtkay1zX2VeedVLAbOoSzzBp.jpg	C	2	2008
+s	Corpos Extraordinários	https://image.tmdb.org/t/p/w185/kHfGsekW6AP3QPuDKZF64ERi84r.jpg	C	5	2008
+s	Cuidado com o Anjo	https://image.tmdb.org/t/p/w185/sO1RyZAHbLw9FOPcN6qFFWkCuOF.jpg	C	6	2008
+s	Destino Paranormal		D	2	2008
+s	Donzelas Intankaveis	https://image.tmdb.org/t/p/w185/t6KS7H9HPsHwviZ7JB6yUg03Gcp.jpg	D	3	2008
+s	Filhos da Anarquia	https://image.tmdb.org/t/p/w185/sa9VPlQneBi5xDz69kp7EJReUC1.jpg	F	1	2008
+s	Flashpoint	https://image.tmdb.org/t/p/w185/3Bp3vJrPxnrN8iRDaclsVUPwgWa.jpg	F	1	2008
+s	Fronteiras	https://image.tmdb.org/t/p/w185/xDemPkYXt1BHXSEV8NSX8hV0eJ6.jpg	F	2	2008
+s	Física o química	https://image.tmdb.org/t/p/w185/5KLAEArPsbnbdNQ1hKjNDbzHbNU.jpg	F	2	2008
+s	Ga-Rei Zero	https://image.tmdb.org/t/p/w185/lxiGvDhWpzlsDBy4mkf1TUSAoED.jpg	G	0	2008
+s	GaReiZero	https://image.tmdb.org/t/p/w185/lxiGvDhWpzlsDBy4mkf1TUSAoED.jpg	G	0	2008
+s	Generation Kill	https://image.tmdb.org/t/p/w185/wiihoYOODwh82xVzPoiaztlg6c9.jpg	G	0	2008
+s	Hokuto no Ken - Legends of the Dark King -	https://image.tmdb.org/t/p/w185/p4Jimz8z4d1RJwaHFfA8TtFWOMB.jpg	H	1	2008
+s	Isa TKM	https://image.tmdb.org/t/p/w185/uxvXt3KzbFUaNdviWzw16Wvf6kH.jpg	I	1	2008
+s	Itazura na Kiss	https://image.tmdb.org/t/p/w185/mWXjQ2qLL0oITvs5lJyMy62Fdla.jpg	I	2	2008
+s	Junjo Romantica	https://image.tmdb.org/t/p/w185/uk64dnQxQaqlWHJiP9M2oQdoedN.jpg	J	1	2008
+s	Kaiba	https://image.tmdb.org/t/p/w185/9hg1d3umUTyRakzCWRAO6LVyoc6.jpg	K	0	2008
+s	Kanokon	https://image.tmdb.org/t/p/w185/i14OPG6CSlNldJbW5P920qsjQ2d.jpg	K	0	2008
+s	Kid vs. Kat	https://image.tmdb.org/t/p/w185/1f3DyCY4Xe6ZxN2blj0gNdWhS71.jpg	K	0	2008
+s	Kimi Ga Aruji De Shitsuji Ga Ore De	https://image.tmdb.org/t/p/w185/grGacfAwNtsqPfrhNwcx34q7ftx.jpg	K	0	2008
+s	Kure-nai	https://image.tmdb.org/t/p/w185/4X3sEj37dgz85qGWAHnWzvFH7gD.jpg	K	1	2008
+s	Michiko & Hatchin	https://image.tmdb.org/t/p/w185/xvLPv3Wu75OOfK1bLj678jOc6z1.jpg	M	3	2008
+s	Mistérios do Detetive Murdoch	https://image.tmdb.org/t/p/w185/oExRJdvVYR9Bswhy69pA7ClYkfz.jpg	M	4	2008
+s	Mnemosyne	https://image.tmdb.org/t/p/w185/5b8PKLQRSZTPa2nEGVx2LqGCvti.jpg	M	0	2008
+s	Music Box	https://image.tmdb.org/t/p/w185/49p1mYv73Gn3WE6ch1gMR7SzWVG.jpg	M	6	2008
+s	Nabari no Ou	https://image.tmdb.org/t/p/w185/dIla0QHbG6SZy0l7lCQzQHkxnmX.jpg	N	0	2008
+s	Nijuu Mensou No Musume	https://image.tmdb.org/t/p/w185/bXj4uYkQAFoXu6smVP1uOwdB2FG.jpg	N	1	2008
+s	Nogizaka Haruka No Himitsu	https://image.tmdb.org/t/p/w185/5BXqZlYfpPn8qwalKyDzJlkPlwA.jpg	N	1	2008
+s	O Enigma de Andrômeda	https://image.tmdb.org/t/p/w185/mGy2GrykXuSRvBmYjNo1pvuT82P.jpg	O	1	2008
+s	O Espetacular Homem-Aranha	https://image.tmdb.org/t/p/w185/mtelBDEhr0GliQ2MRPBUmgxiXJY.jpg	O	1	2008
+s	O Exterminador do Futuro: As Crônicas de Sarah Connor	https://image.tmdb.org/t/p/w185/l45y6RjbDQ7fkypJMBmhwGrSiJu.jpg	O	1	2008
+s	O Livro de Amigos de Natsume	https://image.tmdb.org/t/p/w185/1OWjpE75eQNsA4DUXiq6PBfSU4C.jpg	O	2	2008
+s	O Mentalista	https://image.tmdb.org/t/p/w185/bJ0SNoD0DchXo5nH3N81ABIe3H.jpg	O	2	2008
+s	Os Mutantes: Caminhos do Coração	https://image.tmdb.org/t/p/w185/74Y6IWQpjbDnCvNwbQvCJfkJY2b.jpg	O	7	2008
+s	Os Pinguins de Madagascar	https://image.tmdb.org/t/p/w185/A48Shigo8YLltGphCfOBbvgCOti.jpg	O	7	2008
+s	PERSONA -trinity soul-	https://image.tmdb.org/t/p/w185/hREYXGPAijGwAAhw5pd5kOOGybW.jpg	P	0	2008
+s	Poeira em Alto Mar	https://image.tmdb.org/t/p/w185/8aCqySKuGVIUlb7i1BJeliFl18L.jpg	P	2	2008
+s	Razão e Sensibilidade	https://image.tmdb.org/t/p/w185/orYPEKHsB734AFFINcCbjT57Ifa.jpg	R	0	2008
+s	Roma: Ascensão e Queda de um Império	https://image.tmdb.org/t/p/w185/o0u5DhBzlPNQ1cgtX4oAZKApov3.jpg	R	2	2008
+s	Rosario + Vampire	https://image.tmdb.org/t/p/w185/yVoA47fQASCW18vToWeNPFAVAch.jpg	R	2	2008
+s	Sekirei	https://image.tmdb.org/t/p/w185/72gRgK8t7FSqY3El41nguj272vR.jpg	S	2	2008
+s	Sem Corte e Sem Censura	https://image.tmdb.org/t/p/w185/mgiFtIqjKG3Ac8NmtzxnVjdA4mj.jpg	S	2	2008
+s	Skip Beat	https://image.tmdb.org/t/p/w185/d9crmGhDGGJuXj1GKyqhPiFrUQr.jpg	S	3	2008
+s	Sons Of Anarchy	https://image.tmdb.org/t/p/w185/sa9VPlQneBi5xDz69kp7EJReUC1.jpg	S	4	2008
+s	Soul Eater	https://image.tmdb.org/t/p/w185/hI5AhxFTSFabTG7Fvhczyb5ZIh8.jpg	S	4	2008
+s	Special A	https://image.tmdb.org/t/p/w185/lmZQoL3LvJrUwCpbXvRxepZUNgI.jpg	S	5	2008
+s	Speed Racer: Nova Geração	https://image.tmdb.org/t/p/w185/bAX4tC8bRlldz9mLFLuaNgg4hfq.jpg	S	5	2008
+s	Speed Racer: The Next Generation	https://image.tmdb.org/t/p/w185/bAX4tC8bRlldz9mLFLuaNgg4hfq.jpg	S	5	2008
+s	Spice and Wolf	https://image.tmdb.org/t/p/w185/4bz8gNfZu3MaJ8ClavmMlvtXB67.jpg	S	5	2008
+s	Star Wars: The Clone Wars	https://image.tmdb.org/t/p/w185/pvDFqSHSdyWiPu0ihJJkDXxnBM9.jpg	S	5	2008
+s	Strike Witches	https://image.tmdb.org/t/p/w185/zYSQM0y4equEz2C4so4ToJAopOn.jpg	S	6	2008
+s	Super Onze	https://image.tmdb.org/t/p/w185/mIhzUQ99A45DRMBt8l3bgL6oMFf.jpg	S	6	2008
+s	Testemunha Ocular	https://image.tmdb.org/t/p/w185/zhuVpkAaUUEJpb7mgXZrdx4j9f.jpg	T	1	2008
+s	Toradora!	https://image.tmdb.org/t/p/w185/gOG9zHfbhqvcKtzxjEtmpuw8WuU.jpg	T	5	2008
+s	True Blood	https://image.tmdb.org/t/p/w185/6jP8JKeHWldyfS5Qm6TXjK829mq.jpg	T	6	2008
+s	True Tears	https://image.tmdb.org/t/p/w185/p7RtANx3INRmjEgnUIg5UjKUCwP.jpg	T	6	2008
+s	Três Irmãs	https://image.tmdb.org/t/p/w185/7MgLXCY9SduQCY2St5HNXc1ptTS.jpg	T	6	2008
+s	Tytania	https://image.tmdb.org/t/p/w185/eHSyo4l4ujiDd73UatZjztOBTyH.jpg	T	7	2008
+s	Vampire Knight	https://image.tmdb.org/t/p/w185/cD7fAY2SKCQYbFPQ2tU02MctDO5.jpg	V	0	2008
+s	Wakfu	https://image.tmdb.org/t/p/w185/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg	W	0	2008
+s	You Are Mine	https://image.tmdb.org/t/p/w185/sTfmK7KPnFXkHO23gXWxJe6juGq.jpg	Y	0	2008
+s	Zack e Cody: Gêmeos a Bordo	https://image.tmdb.org/t/p/w185/bsdcjnN9K7maiZXandOSult9pBq.jpg	Z	0	2008
+s	隠の王	https://image.tmdb.org/t/p/w185/dIla0QHbG6SZy0l7lCQzQHkxnmX.jpg	%23	1	2008

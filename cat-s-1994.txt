@@ -1,0 +1,38 @@
+s	a Aranha	https://image.tmdb.org/t/p/w185/djtaj7BaymIoAwbNPGfnORUqwO9.jpg	A	12	1994
+s	A Comédia da Vida Privada	https://image.tmdb.org/t/p/w185/61E8r9AnGDyHwIPgSv6Z32oA7zN.jpg	A	0	1994
+s	A Dança da Morte	https://image.tmdb.org/t/p/w185/kHV7sGzzpFMb2SypKpLUwNC10sN.jpg	A	1	1994
+s	A Viagem	https://image.tmdb.org/t/p/w185/zKsvKZ3AO8ruChkwSVRbphaX7Tr.jpg	A	4	1994
+s	Aaahh!!! Monstros	https://image.tmdb.org/t/p/w185/fnh1Mi108eNKayutKLSqesFgaRv.jpg	A	5	1994
+s	Aladdin: A Série Animada	https://image.tmdb.org/t/p/w185/nlaiczW81kY46GBdfIcTrBIqr8I.jpg	A	6	1994
+s	As Pupilas do Senhor Reitor	https://image.tmdb.org/t/p/w185/119yAEtH150tWQ5pbVwubhMK3cO.jpg	A	11	1994
+s	Babylon 5	https://image.tmdb.org/t/p/w185/td8O6KJQpN9ZRiuyFUILziXFMrk.jpg	B	0	1994
+s	Beethoven	https://image.tmdb.org/t/p/w185/m9mp31hI22lCCEA7INKIjmGNnby.jpg	B	1	1994
+s	Café com Aroma de Mulher	https://image.tmdb.org/t/p/w185/ztyJqTdS7RApGgl6ZXmFdGZX3g0.jpg	C	0	1994
+s	Castelo Ra Tim Bum	https://image.tmdb.org/t/p/w185/p9Yo9plrovUUl8sa3UFt3Q9bxpE.jpg	C	1	1994
+s	DNA²	https://image.tmdb.org/t/p/w185/6JFx2Tzio2BId8ZUBdFlQpZUY2w.jpg	D	0	1994
+s	Em que lugar da Terra está Carmen Sandiego	https://image.tmdb.org/t/p/w185/fhTM59RBy1W6d5lGWHVpJ2BHsSy.jpg	E	0	1994
+s	ER: Plantão Médico	https://image.tmdb.org/t/p/w185/iTiZNSLY3Yghecg8ejqjbQ3LNoX.jpg	E	0	1994
+s	Friends	https://image.tmdb.org/t/p/w185/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg	F	2	1994
+s	Genocyber	https://image.tmdb.org/t/p/w185/dZuuzA7ez2GLnFD4RCb9hZjV8Bt.jpg	G	0	1994
+s	Guerreiras Mágicas de Rayearth	https://image.tmdb.org/t/p/w185/2e4QsknoaIyfXSgsLwLhfRCjoC5.jpg	G	2	1994
+s	Gárgulas	https://image.tmdb.org/t/p/w185/fAo6NlmRzH2QDneAWoVCmiyyQWu.jpg	G	2	1994
+s	Homem de Ferro	https://image.tmdb.org/t/p/w185/cp33S4CI1NNEiaLwb9p4WcZKFo1.jpg	H	1	1994
+s	Homem-Aranha: A Série Animada	https://image.tmdb.org/t/p/w185/djtaj7BaymIoAwbNPGfnORUqwO9.jpg	H	2	1994
+s	Irmã ao Quadrado	https://image.tmdb.org/t/p/w185/aOmWCZDwHMOSZ7yKIulORUQgqm5.jpg	I	1	1994
+s	Kizuna	https://image.tmdb.org/t/p/w185/yHCBl3fRqo95n8SNVZrHtpY4xZf.jpg	K	1	1994
+s	MariMar	https://image.tmdb.org/t/p/w185/eoHl6ISwfzVyW68sv7hUfR9MQh.jpg	M	1	1994
+s	Marmalade Boy	https://image.tmdb.org/t/p/w185/87zd7UF3akCWU2cpb7QF33SRerx.jpg	M	1	1994
+s	Megaman	https://image.tmdb.org/t/p/w185/3osBPmtvdm5oxnW7oSzYxug4QF.jpg	M	2	1994
+s	Memorial de Maria Moura	https://image.tmdb.org/t/p/w185/cj6uHkx2AnB68qraRq0ONX6HKvm.jpg	M	2	1994
+s	NeXt	https://image.tmdb.org/t/p/w185/u9bJd2cx2I3xfJqHKVVSAOCmdyL.jpg	N	0	1994
+s	O Quinteto	https://image.tmdb.org/t/p/w185/9ILyAj7k7nbT5QlZPvDLdUhrCBx.jpg	O	3	1994
+s	O Toque de Um Anjo	https://image.tmdb.org/t/p/w185/8NjgNODnD735XgUK7oX8kMkHOKD.jpg	O	4	1994
+s	O Ônibus Mágico	https://image.tmdb.org/t/p/w185/smOap32C998muaRvW7DBcQ0BVEQ.jpg	O	4	1994
+s	Os Cavaleiros do Zodíaco - Saga do Santuário	https://image.tmdb.org/t/p/w185/3nEe4PCafQpKYaSdkKTyAaTw16H.jpg	O	6	1994
+s	Pátria Minha	https://image.tmdb.org/t/p/w185/m3EJtyMPsByG5AfFNDCwIuGvjqP.jpg	P	4	1994
+s	Quarteto Fantástico	https://image.tmdb.org/t/p/w185/2zGWZevdwf5xLpp80Gf6fZifxOG.jpg	Q	0	1994
+s	Quatro por Quatro	https://image.tmdb.org/t/p/w185/eF6rrVrGAfHSLgzAbiPqv7IzGPe.jpg	Q	0	1994
+s	ReBoot	https://image.tmdb.org/t/p/w185/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg	R	0	1994
+s	Space Ghost de Costa a Costa	https://image.tmdb.org/t/p/w185/wktLiFfffKugp9A4pHxBE8KLSkw.jpg	S	5	1994
+s	Tropicaliente	https://image.tmdb.org/t/p/w185/hJtAsTXyDiPE9Ao6Kw28Z3glYDa.jpg	T	6	1994
+s	Éramos Seis	https://image.tmdb.org/t/p/w185/fdyfsf9peNrmxb1JtTvEasfSEW6.jpg	E	2	1994

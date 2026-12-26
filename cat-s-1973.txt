@@ -1,0 +1,5 @@
+s	A Turma do Zé Colméia	https://image.tmdb.org/t/p/w185/cu8VfF3zsq53CA3TvnKHSBu7Qlc.jpg	A	4	1973
+s	Chapolin Colorado	https://image.tmdb.org/t/p/w185/nuOrzFX2UrfCFWDKE6sBdugoKeP.jpg	C	2	1973
+s	Chaves	https://image.tmdb.org/t/p/w185/mgMgigPW43fWMqkhsOX55FmJssk.jpg	C	2	1973
+s	Jeannie	https://image.tmdb.org/t/p/w185/mcWuaGFgzDzD7VANZio63oyrrzb.jpg	J	0	1973
+s	Super Amigos	https://image.tmdb.org/t/p/w185/8XLq57nkeLB5YuX9r5pZw7sQ3IM.jpg	S	6	1973

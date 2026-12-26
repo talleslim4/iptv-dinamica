@@ -1,0 +1,9 @@
+s	Agente Gelão		A	6	1966
+s	As Novas Aventuras do Superman	https://image.tmdb.org/t/p/w185/btvQB1z7UxivCJxUfViFNKMxbNk.jpg	A	11	1966
+s	Batman e Robin	https://image.tmdb.org/t/p/w185/6vbxUh6LWHGhfuPI7GrimQaXNsQ.jpg	B	1	1966
+s	Dino Boy		D	2	1966
+s	Frankenstein Jr.		F	2	1966
+s	Frankenstein Jr. e Os Impossíveis	https://image.tmdb.org/t/p/w185/sHSaFAro34jghOa7ldMAuMdPWMe.jpg	F	2	1966
+s	Jornada nas Estrelas	https://image.tmdb.org/t/p/w185/uph0yY3gmPV5ubwTTZvfH5B4up5.jpg	J	0	1966
+s	O Túnel Do Tempo	https://image.tmdb.org/t/p/w185/n2Upt7cSORkRXY1iqJQ1L0513Ds.jpg	O	4	1966
+s	Space Ghost	https://image.tmdb.org/t/p/w185/hD2ciSqTHxnvF0MQbJdMBmi6XM4.jpg	S	5	1966

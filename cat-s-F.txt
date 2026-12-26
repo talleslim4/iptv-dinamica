@@ -1,0 +1,331 @@
+s	F is for Family	https://image.tmdb.org/t/p/w185/3gkdyR58Hm0gMkItqvyNz7zSTWH.jpg	F	0	2015
+s	F1 Academy	https://image.tmdb.org/t/p/w185/mxV9DnfxuX9LsQjVrh9ZF0RBueQ.jpg	F	0	2025
+s	F1: Dirigir para Viver	https://image.tmdb.org/t/p/w185/f4vIMd4sKSzD0tvaAyxnbE9Jm6S.jpg	F	0	2019
+s	Fabrizio Corona: A Notícia Sou Eu	https://image.tmdb.org/t/p/w185/2CN5nRXONI8INaLqveNgrf8vvxn.jpg	F	0	2026
+s	Face Oculta	https://image.tmdb.org/t/p/w185/8eR0lFrKtlWycT3esfcpvseosN4.jpg	F	0	2023
+s	Failure Frame I Became the Strongest and Annihilated Everything with LowLevel Spells	https://image.tmdb.org/t/p/w185/9kGH4vpzZMSONC8db29Tj7HySr1.jpg	F	0	2024
+s	Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells	https://image.tmdb.org/t/p/w185/9kGH4vpzZMSONC8db29Tj7HySr1.jpg	F	0	2024
+s	Fair Trade: Jogo Sujo	https://image.tmdb.org/t/p/w185/jGVNlvxJC4FScSj83ZPnrL35aqd.jpg	F	0	2021
+s	Fairfax	https://image.tmdb.org/t/p/w185/oOEFB2yTmaDOoYsybgxJw7lz8UW.jpg	F	0	2021
+s	Fairy Gone	https://image.tmdb.org/t/p/w185/fBL4U2Shyu4nfPQ30ieGfjyazlm.jpg	F	0	2019
+s	Fairy Tail	https://image.tmdb.org/t/p/w185/iuRJ2QRRNMIu2VdEIuLIaJvt1PZ.jpg	F	0	2009
+s	FAIRY TAIL 100 YEARS QUEST	https://image.tmdb.org/t/p/w185/u54lCGnP6nhfsG6wuKBwUZtv3sZ.jpg	F	0	2024
+s	Fairyland: A Era das Tentações	https://image.tmdb.org/t/p/w185/cKjUVnDcCRoOGrija4GDuKPuzML.jpg	F	0	2023
+s	Fakes	https://image.tmdb.org/t/p/w185/lwA3QiiXJUvKBvJNk7cYcQTRvU3.jpg	F	0	2023
+s	Faking It	https://image.tmdb.org/t/p/w185/vb9J7q977HB3AmvLETpmWIyIyTP.jpg	F	0	2014
+s	Fala Dercy		F	0	2025
+s	Falando a Real	https://image.tmdb.org/t/p/w185/oaYi4n3pgBLeQ6FH3SU8G3XcSqq.jpg	F	0	2023
+s	Falas Femininas Apresenta Louca	https://image.tmdb.org/t/p/w185/ys6GD10iMpjhg7nLTSeV9OkJD71.jpg	F	0	2024
+s	Falcão e o Soldado Invernal	https://image.tmdb.org/t/p/w185/oF9njYCN6lBdrsi6wfulcxTggvn.jpg	F	0	2021
+s	Fall in Love Again	https://image.tmdb.org/t/p/w185/dY81NgfLopMWr2g9hCobDnODWD3.jpg	F	0	2026
+s	Fallen: Luz e Sombra	https://image.tmdb.org/t/p/w185/knBBKw0h8h8dYWSDfYO3NqJAjtg.jpg	F	0	2024
+s	Falling	https://image.tmdb.org/t/p/w185/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg	F	0	
+s	Falling Skies	https://image.tmdb.org/t/p/w185/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg	F	0	2011
+s	Fallout	https://image.tmdb.org/t/p/w185/tQRX6GbYooU7kUaarKf5YXDTONy.jpg	F	0	2024
+s	Falsa Identidade		F	0	2018
+s	False Flag	https://image.tmdb.org/t/p/w185/vUk7g97tVULbtSm4QgPCpqtn6vl.jpg	F	0	2015
+s	Family Law	https://image.tmdb.org/t/p/w185/5JeRg8YGj4EjaQU6QwetJG22RIY.jpg	F	0	2021
+s	Famous in Love	https://image.tmdb.org/t/p/w185/ae4z2yBQr5htmHyfh89XdHlyQn2.jpg	F	0	2017
+s	Família Analógica	https://image.tmdb.org/t/p/w185/tIAavNjXDz4Zj9Hiv6mQrqLv4YZ.jpg	F	0	2023
+s	Família da Meia-Noite	https://image.tmdb.org/t/p/w185/jRodvFaXMns0GxcSxjqJcgwd58R.jpg	F	0	2024
+s	Família de Ferro	https://image.tmdb.org/t/p/w185/m868OmP1qXF6BGGockyTm3aIwhQ.jpg	F	0	2024
+s	Família Dinossauros	https://image.tmdb.org/t/p/w185/tmho9KQniTBvsPfJMn60CJQ3akM.jpg	F	0	1991
+s	Família em Concerto	https://image.tmdb.org/t/p/w185/jGqIt1x9PyGqwlurl2fA9V7uDmw.jpg	F	0	2021
+s	Família em Obras	https://image.tmdb.org/t/p/w185/1I5dmwZOQaBqvStm6HdIB1nLbA0.jpg	F	0	1991
+s	Família em Primeiro Lugar	https://image.tmdb.org/t/p/w185/xTlukBYe38t5ynRFxh4fwe3KQ4h.jpg	F	0	2023
+s	Família Gil	https://image.tmdb.org/t/p/w185/wHvrIikxLHxgKN67JHOLRGeDEY7.jpg	F	0	2022
+s	Família Larva	https://image.tmdb.org/t/p/w185/5WYKClgu17xq0IcHkvYYfa25TTW.jpg	F	0	2023
+s	Família Moderna	https://image.tmdb.org/t/p/w185/gGOZeGx3ggP5O9qvswRPN7PRVWn.jpg	F	0	2009
+s	Família Palu: À Mercê da Escuridão		F	0	
+s	Família Paraíso	https://image.tmdb.org/t/p/w185/wjFCVMaPwPdoV6k7tyQSlgq3Nsi.jpg	F	0	2022
+s	Família Perfeita	https://image.tmdb.org/t/p/w185/nCODaSrYdJOtWNtTi9uQJKh8mUD.jpg	F	0	2024
+s	Família por Escolha	https://image.tmdb.org/t/p/w185/wVyhURoPK3PJdYIQSLdfEhhIfSE.jpg	F	0	2024
+s	Família Soprano	https://image.tmdb.org/t/p/w185/xmn4PfUivHztFdJBMtijhLU4KTD.jpg	F	0	1999
+s	Família Upshaw	https://image.tmdb.org/t/p/w185/4nx4OywRxhXIZqAUddIBBis2bL0.jpg	F	0	2021
+s	Família é Tudo	https://image.tmdb.org/t/p/w185/tDbJuSfVhf3ZnxiJrXlXEALyAz5.jpg	F	0	2024
+s	Fancy Land	https://image.tmdb.org/t/p/w185/v6MKeMo00bcC8sP6NlXG9eOTNGA.jpg	F	0	2025
+s	Fanfare of Adolescence	https://image.tmdb.org/t/p/w185/lwemAReugVfFG1N61CdVOZacQf6.jpg	F	0	2022
+s	Fantasmas	https://image.tmdb.org/t/p/w185/plHXxDancifffCR249yhkfoqteZ.jpg	F	0	2021
+s	Fantasmas de Beirute	https://image.tmdb.org/t/p/w185/w40j5uqjJIUvRSP5zJ7Q5qRdNRs.jpg	F	0	2023
+s	Fantasy Bishoujo Juniku Ojisan to	https://image.tmdb.org/t/p/w185/8g9hBo48dLEKq88Mst0axux1pIS.jpg	F	0	2022
+s	Fantasy Homes by the Sea		F	0	
+s	Fanático	https://image.tmdb.org/t/p/w185/tJqcMYTs5BqYAK2zdE2W1Akl5X4.jpg	F	0	2022
+s	Farejando Novos Mundos	https://image.tmdb.org/t/p/w185/wyrX626w311nbLfmG2JXewUjmFi.jpg	F	0	2021
+s	Fargo	https://image.tmdb.org/t/p/w185/zu3rkBP4uxmfyOHstfr6KbEGUdz.jpg	F	0	2014
+s	FARMAGIA	https://image.tmdb.org/t/p/w185/9b3WxClXnOud4JwHeWttX0sHOJV.jpg	F	0	2025
+s	Farming Life in Another World	https://image.tmdb.org/t/p/w185/mE4pE6NOV3AbvTUE3MkFMlfs12n.jpg	F	0	2023
+s	Farzar	https://image.tmdb.org/t/p/w185/h89bKlWrHcFSBGXsNNi1ArnUPHf.jpg	F	0	2022
+s	Fascinada por Garotas Mágicas	https://image.tmdb.org/t/p/w185/da3LO5SK2O4CZ9QTzgFdweqgmFo.jpg	F	0	2024
+s	Fascinação	https://image.tmdb.org/t/p/w185/zvGD24cVQefA6otHhU0319ZWAe9.jpg	F	0	1998
+s	Fast Friends		F	0	2024
+s	Fast Layne	https://image.tmdb.org/t/p/w185/vNPgNu3xMMLbzXdg8N9SgKwwykF.jpg	F	0	2019
+s	Fastest Car	https://image.tmdb.org/t/p/w185/6nDW5jb7G1TN4S7zviZDvhbyx0f.jpg	F	0	2018
+s	Fastest Cars in the Dirty South		F	0	
+s	Fastest Finger First		F	0	
+s	Fastlane: Vivendo no Limite		F	0	2002
+s	Fatal Crossing As Garotas da Balsa	https://image.tmdb.org/t/p/w185/v30EuUEzpoSTnZ7WASgLgL4jfFt.jpg	F	0	2023
+s	Fatal Games	https://image.tmdb.org/t/p/w185/1uX4DbKC2IXefjrWLTxvP5RSWUl.jpg	F	0	2025
+s	Fatal Injections	https://image.tmdb.org/t/p/w185/sOqftXmEkHeoyU60qOrUGQzGlun.jpg	F	0	2022
+s	Fate/Apocrypha	https://image.tmdb.org/t/p/w185/pCZbePoLGSPj6mKvqQqOCEGFpVc.jpg	F	0	2017
+s	Fate/EXTRA Last Encore	https://image.tmdb.org/t/p/w185/5qveZHKo8RatUbZDzgGG9QEj558.jpg	F	0	2018
+s	Fate/Grand Order Absolute Demonic Front: Babylonia	https://image.tmdb.org/t/p/w185/mxtX9hi6zCe5PQubdbtECeHPR7A.jpg	F	0	2019
+s	Fate/kaleid liner Prisma☆Illya	https://image.tmdb.org/t/p/w185/soKOltXvbGY5HRpWqTj0LceIJuW.jpg	F	0	2013
+s	Fate/stay night	https://image.tmdb.org/t/p/w185/mLTo9o8q970F4fyvRUMVkTIYxBm.jpg	F	0	2006
+s	Fate/stay night [Unlimited Blade Works]	https://image.tmdb.org/t/p/w185/jyqi5BkDoKKIA2WAoz3HBtRHld3.jpg	F	0	2014
+s	Fate/strange Fake	https://image.tmdb.org/t/p/w185/lBsBJIGYV7c1Yizva8LpZhghY4j.jpg	F	0	2024
+s	Fate/Zero	https://image.tmdb.org/t/p/w185/bSO4RBoqZZ18Wao5MBaSB7tDxta.jpg	F	0	2011
+s	Fate: A Saga Winx	https://image.tmdb.org/t/p/w185/dEZK7wb5VQsflOXHoEMYwv4aV1g.jpg	F	0	2021
+s	Fated to Love You	https://image.tmdb.org/t/p/w185/gdpC1hl6fyMGNvr1bJrTDhVX0OD.jpg	F	0	2023
+s	Fatekaleid liner Prisma Illya	https://image.tmdb.org/t/p/w185/soKOltXvbGY5HRpWqTj0LceIJuW.jpg	F	0	2013
+s	Fatih Terim: Lenda do Futebol	https://image.tmdb.org/t/p/w185/71eWIpW9haXvwaW4gwfzdBHQW3W.jpg	F	0	2022
+s	Fatma	https://image.tmdb.org/t/p/w185/sbfgYpPYfTC2j1EU0l3SsyPUaIt.jpg	F	0	2021
+s	Fatmagül: A Força do Amor	https://image.tmdb.org/t/p/w185/mXRxtzgu8Q3y8rSiSEf9qMQIpvM.jpg	F	0	2010
+s	Fauda	https://image.tmdb.org/t/p/w185/lin4raUi5VEISfo8v0NC8csoVs1.jpg	F	0	2015
+s	Favela Gay- Periferias LGBTQI+	https://image.tmdb.org/t/p/w185/kkpPWnEB0z8KgvFH4FSIJu2c3JB.jpg	F	0	2020
+s	Faz-me Rir	https://image.tmdb.org/t/p/w185/mHYaSvnyon3TKK3726EyCHXRZw7.jpg	F	0	2022
+s	Fazendas e Sonhos	https://image.tmdb.org/t/p/w185/nixNlJOHN9jkPcPyql1I8c2AElb.jpg	F	0	2023
+s	Fazendas Historicas	https://image.tmdb.org/t/p/w185/xkJQMsS0igeMSDTIcnyGEQc8WXA.jpg	F	0	2020
+s	Fazendo História	https://image.tmdb.org/t/p/w185/y7V32Kzs2OCismZtFHShraCbSlI.jpg	F	0	2021
+s	Faça Chuva ou Faça Sol		F	0	
+s	FBI	https://image.tmdb.org/t/p/w185/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg	F	0	2018
+s	FBI - Most Wanted		F	0	
+s	FBI- International	https://image.tmdb.org/t/p/w185/nDaO3bEcQ3gFg3AIyOZLFuXqhWn.jpg	F	0	
+s	FBI: Casos Reais	https://image.tmdb.org/t/p/w185/79MqEAlYc47yAkO2MBWQKBZaB6q.jpg	F	0	2023
+s	FBI: Internacional	https://image.tmdb.org/t/p/w185/1Ublm6D8zmqMroqrXkn3Fgd353q.jpg	F	0	2021
+s	FBI: Os Mais Procurados	https://image.tmdb.org/t/p/w185/vRoyQUWQIba6CVu2rhTGAHKgZRZ.jpg	F	0	2020
+s	FC Bayern – Por Trás da Lenda	https://image.tmdb.org/t/p/w185/mKHhKGgpMk9S96Mx1JdF4YjguJx.jpg	F	0	2021
+s	Fear the Walking Dead	https://image.tmdb.org/t/p/w185/lKIhibYjzmpr8KQTYNEcwtUne5S.jpg	F	0	2015
+s	Fearless – 8 Segundos para a Glória	https://image.tmdb.org/t/p/w185/vR25hfuw5eWfulfzctYVbYW832h.jpg	F	0	2016
+s	Febre de Primavera	https://image.tmdb.org/t/p/w185/zJaMDWPhxInDKNgoLpCPtRKsaAv.jpg	F	0	2026
+s	Febre do Ouro	https://image.tmdb.org/t/p/w185/c1OqEWauZnYhzpWYSN5DTV0L9Uj.jpg	F	0	2010
+s	Febre do Ouro America do Sul	https://image.tmdb.org/t/p/w185/qwQTAuGn1cIxtI0W5kL2DUF5lSF.jpg	F	0	2013
+s	Febre do Ouro: Austrália	https://image.tmdb.org/t/p/w185/6TgeFGN3indtsPmYBQusFfyJhN8.jpg	F	0	2016
+s	Febre do Ouro: Caçadores de Riquezas	https://image.tmdb.org/t/p/w185/8JXkjzipfFnBouprDeiVq26Cxwn.jpg	F	0	2024
+s	Febre do Ouro: Corredeiras do Alasca	https://image.tmdb.org/t/p/w185/rhefcz0wAKywJY5wAvtP41aN1hU.jpg	F	0	2018
+s	Febre do Ouro: Família Hoffman	https://image.tmdb.org/t/p/w185/fzd9osrWmzhewBSsnwLbJu0lFQ2.jpg	F	0	2022
+s	Febre do Ouro: Freddy Dodge ao Resgate	https://image.tmdb.org/t/p/w185/iNmofVeQdyRCjT0fDDk8KREfYt7.jpg	F	0	
+s	Febre do Ouro: Minas Reativadas	https://image.tmdb.org/t/p/w185/jxMInocd5lL1VILqHtQuBzlXXRW.jpg	F	0	2019
+s	Febre do Ouro: O Desafio de Parker	https://image.tmdb.org/t/p/w185/neMyB9fKq4oUkB8hOets7HKatbN.jpg	F	0	2017
+s	Febre do Ouro: O Inverno Está Aqui	https://image.tmdb.org/t/p/w185/vZ0wVLkrr9SnsNTyoSWCqk0r7Gh.jpg	F	0	2021
+s	Feed the Beast	https://image.tmdb.org/t/p/w185/4Mhojt4czfAlUkrkcdtIrS3Nmzc.jpg	F	0	2016
+s	Feel Good	https://image.tmdb.org/t/p/w185/ri3dx91b3QeRGB35gnEiHGhXxdP.jpg	F	0	2020
+s	Feito com Amor	https://image.tmdb.org/t/p/w185/xb3dcLhSZv8LCsub5wwMpFqiFmq.jpg	F	0	2026
+s	Felicidade	https://image.tmdb.org/t/p/w185/go3l8u9cyZXotJWqorI8jWW2Jn7.jpg	F	0	1991
+s	Felicidade [88070]	https://image.tmdb.org/t/p/w185/go3l8u9cyZXotJWqorI8jWW2Jn7.jpg	F	0	
+s	Felicity	https://image.tmdb.org/t/p/w185/i6gZ7fVpLBK3l5FkxCzMtEtT7Bz.jpg	F	0	1998
+s	Feliz Natal e Tal	https://image.tmdb.org/t/p/w185/dhPNAzsq8gIRjMi86gPHN8PIoaf.jpg	F	0	2019
+s	Feliz!	https://image.tmdb.org/t/p/w185/t17TmixmWhJeIC4ytLfis6frLYf.jpg	F	0	2017
+s	Felizes para Sempre	https://image.tmdb.org/t/p/w185/a1voyp7MCxG9x1BMJJgkJsa8Fj2.jpg	F	0	2015
+s	Felizes para Sempre: Contos para Todas as Crianças	https://image.tmdb.org/t/p/w185/rg0qZQPB5gFD9DrSeWTZpwq9i9O.jpg	F	1	1995
+s	Fera Ferida	https://image.tmdb.org/t/p/w185/h12BFCn33NccMbFNdMgVlpCEEOL.jpg	F	1	1993
+s	Fera Radical	https://image.tmdb.org/t/p/w185/z2vkMn8SgKzQIRGtimWk1MRgJHC.jpg	F	1	1988
+s	Fera Sagrada	https://image.tmdb.org/t/p/w185/60PTkqKGorxLkE4mYv71y1XzKzG.jpg	F	1	2003
+s	Feria Segredos Obacuros		F	1	
+s	Feria: Segredos Obscuros	https://image.tmdb.org/t/p/w185/1FRtaeF9ajc7dnSFTojW4t6sNHe.jpg	F	1	2022
+s	Ferias em Familia	https://image.tmdb.org/t/p/w185/7WKS0viK0MPJZiaFqgLrI1aaYJi.jpg	F	1	2019
+s	Feridas do Passado	https://image.tmdb.org/t/p/w185/74t3yaNDdOnaXWoV31UUWsFuyvP.jpg	F	1	2022
+s	Ferinha e a Fábrica de Tudo	https://image.tmdb.org/t/p/w185/mPoe7ZIuCHZ4Hw8owqddf77NLOd.jpg	F	1	2021
+s	Fermentando o Amor	https://image.tmdb.org/t/p/w185/rNY6p3Oi1ufgPYMH2gntAVqSoTC.jpg	F	1	2024
+s	Ferry: A Série	https://image.tmdb.org/t/p/w185/fOqYRj2OfbSREYBqheSUNcKQqVn.jpg	F	1	2023
+s	Festa da Salsicha: Comilândia	https://image.tmdb.org/t/p/w185/l8XFkTzWxObRLFqYlgZ1UBgvw5r.jpg	F	1	2024
+s	Feud	https://image.tmdb.org/t/p/w185/c5wn2eLRN3naOB1JxEbDIApRN2T.jpg	F	1	2017
+s	Feyenoord: Por Dentro do Time	https://image.tmdb.org/t/p/w185/rzqK4Wsq1u7RctucfxZHrtSWJdT.jpg	F	1	2021
+s	Fiasco	https://image.tmdb.org/t/p/w185/fWMCScVRF1YJ0ofNl3CqZy9Z2hM.jpg	F	1	2024
+s	Fichados: Primeira Vez Na Prisão	https://image.tmdb.org/t/p/w185/xCwlmWiLAwIy7KpqSDZRvFNFg94.jpg	F	1	2023
+s	Fidelidade	https://image.tmdb.org/t/p/w185/38eBCIbokpOKynFRuF0GvhU6UCK.jpg	F	1	2022
+s	Fiel ao Amor	https://image.tmdb.org/t/p/w185/rcZWU4PFTpchF15nliEwaIw2PWp.jpg	F	1	2023
+s	Fifties Professionals		F	1	
+s	Fight For You	https://image.tmdb.org/t/p/w185/Ac5pYnWeVQZGhODKLhxQ4a7NMRW.jpg	F	1	2025
+s	Fight League Gear Gadget Generators	https://image.tmdb.org/t/p/w185/6VKi7ZUKawEQLT5gcN52iA6MTnt.jpg	F	1	2019
+s	Fight Night: The Million Dollar Heist	https://image.tmdb.org/t/p/w185/ucxvu9kRykTd23m1omktBJZG2Q1.jpg	F	1	2024
+s	Fightland	https://image.tmdb.org/t/p/w185/wUqUxv3ZhF1spAx4HLxhP1NUK8G.jpg	F	1	2026
+s	Filhas de Eva	https://image.tmdb.org/t/p/w185/enaIAPc86XhgjvZTNxRFf6Tr6eL.jpg	F	1	2021
+s	Filhinho da Mamãe	https://image.tmdb.org/t/p/w185/qaGu6mysRg6ytttMuadNCec29L3.jpg	F	1	2020
+s	Filho Pródigo	https://image.tmdb.org/t/p/w185/rnXefHDdU73iK1YZiDlTZEPTl9C.jpg	F	1	2019
+s	Filhos da Anarquia	https://image.tmdb.org/t/p/w185/sa9VPlQneBi5xDz69kp7EJReUC1.jpg	F	1	2008
+s	Filhos da Liberdade	https://image.tmdb.org/t/p/w185/yb2n2Uply0YMhAmbUmrOoN3vZ8l.jpg	F	1	2015
+s	Filhos da Pátria	https://image.tmdb.org/t/p/w185/dbWJ41Qrm9O1ZMj3WKn2aAww6AA.jpg	F	1	2017
+s	Filhos de Cister	https://image.tmdb.org/t/p/w185/6DNe6KUoiNakoR4fZP0IpKJRiYm.jpg	F	1	2018
+s	Filhos do Chumbo	https://image.tmdb.org/t/p/w185/ous8IYSqDHNd8gOJDDQBL3kNqqW.jpg	F	1	2026
+s	Filhotes Selvagens	https://image.tmdb.org/t/p/w185/gDTYirqns8XFR4lRieLZQn5qHIH.jpg	F	1	2022
+s	Film Club	https://image.tmdb.org/t/p/w185/5koeXuj7klU2vfVEbLqYUfd0gqK.jpg	F	1	2025
+s	Filmes Que Marcam Época	https://image.tmdb.org/t/p/w185/l7p40cVratmPTdWrx4UFjZbANKF.jpg	F	1	2019
+s	Filthy Rich	https://image.tmdb.org/t/p/w185/df999yXdxdX5IOeUoEORoLwJrqY.jpg	F	1	2020
+s	Fim	https://image.tmdb.org/t/p/w185/pK3rX7JAcC5j1kvAqNtyvsMXQzf.jpg	F	1	2023
+s	Fim das Nações	https://image.tmdb.org/t/p/w185/z0EWZS5FtSTh5KmVAmcrzNP1HCj.jpg	F	1	2020
+s	Fim do Verao	https://image.tmdb.org/t/p/w185/2cZS1b2YjvfCAzugJMz5shuJBoR.jpg	F	1	
+s	Fina Estampa	https://image.tmdb.org/t/p/w185/2dGlShsFt7yZv0MJtKTLor7TzmM.jpg	F	1	2011
+s	Final Approach S3		F	1	
+s	Final Space	https://image.tmdb.org/t/p/w185/cf4chvwB40cEpsagSrRaEIqBFoG.jpg	F	1	2018
+s	Finalmente Adultos	https://image.tmdb.org/t/p/w185/9irqbxNO3bSxLpT6j2S3oY1eVYC.jpg	F	1	2023
+s	Fingida	https://image.tmdb.org/t/p/w185/m7res27eC3cion4JBBSpaZROV8o.jpg	F	1	2026
+s	Fique ao Meu Lado	https://image.tmdb.org/t/p/w185/d6n1E94EhcHEPW7ymrz6Pm1sJLM.jpg	F	1	2023
+s	Fique Comigo	https://image.tmdb.org/t/p/w185/kTlqckU8MYJacGDPkX17Qi2gGx5.jpg	F	1	2021
+s	Fire Country	https://image.tmdb.org/t/p/w185/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg	F	1	2022
+s	Fire Force	https://image.tmdb.org/t/p/w185/xDOSdE5NbXR0m82zfSVD8K3fRhg.jpg	F	1	2019
+s	Fired on Mars	https://image.tmdb.org/t/p/w185/7x4EO1UOvat2V78WuC2CpAqxjH8.jpg	F	1	2023
+s	Firefighter Daigo: Rescuer in Orange	https://image.tmdb.org/t/p/w185/cYJpxiCmEdbRhTxOffGdkduV9DK.jpg	F	1	2023
+s	Fireflies	https://image.tmdb.org/t/p/w185/xAD0lsaQc8uUXvBCHnvQA0bA1u6.jpg	F	1	2025
+s	Firefly Wedding (2026)	https://image.tmdb.org/t/p/w185/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg	F	1	2026
+s	First Love	https://image.tmdb.org/t/p/w185/lqxwZW6hhFH6eZZFLAO1Vn6RDuV.jpg	F	1	2022
+s	First love Again	https://image.tmdb.org/t/p/w185/uC6Y86LieZu1XJS0gc9VY0SHEC2.jpg	F	1	2021
+s	First Love Monster		F	1	
+s	First Note of Love	https://image.tmdb.org/t/p/w185/8W9YhOEL2ZDxy64plNNeI5pgTxp.jpg	F	1	2024
+s	Fishbowl Wives	https://image.tmdb.org/t/p/w185/vPufA7rzlODx1a6lRReTJRbZdRB.jpg	F	1	2022
+s	Fist of the North Star: Hokuto no Ken	https://image.tmdb.org/t/p/w185/8SRwvqBl3yzhy6PwvZVXy1A14rd.jpg	F	1	2026
+s	Fitness na Academia e no Amor	https://image.tmdb.org/t/p/w185/d6SubGZP1j0m5gNurPEizxzuzFR.jpg	F	1	2025
+s	Fix the Error	https://image.tmdb.org/t/p/w185/kEz0h48ssU7hRBQM11Ejqm0yaNW.jpg	F	1	2026
+s	Fix You	https://image.tmdb.org/t/p/w185/mFdzrVxHe2Zzrvj4JjQwncEyHnO.jpg	F	1	2020
+s	Flack	https://image.tmdb.org/t/p/w185/i2bW3nZE8iThEgqNYjaxAz3qZoo.jpg	F	1	2019
+s	Flagrantes de Família	https://image.tmdb.org/t/p/w185/h4OKxkPcHw7M5mFWkkELwDGNHpd.jpg	F	1	2019
+s	Flaked	https://image.tmdb.org/t/p/w185/v8zzGClqvkpPUc2wxZLrA89sSjB.jpg	F	1	2016
+s	Flash	https://image.tmdb.org/t/p/w185/lFxIoMKqkgTuxpghTPHBjoVstMV.jpg	F	1	2014
+s	Flashpoint	https://image.tmdb.org/t/p/w185/3Bp3vJrPxnrN8iRDaclsVUPwgWa.jpg	F	1	2008
+s	Flatbush Misdemeanors	https://image.tmdb.org/t/p/w185/lxvxx9NjQbl3nPCIP1v6uu2xx6T.jpg	F	1	2021
+s	FLCL	https://image.tmdb.org/t/p/w185/anr0fmIho046C7Wcz9oHkG52eca.jpg	F	0	2000
+s	Fleabag	https://image.tmdb.org/t/p/w185/vFn0nLPcIggPH5LTWWaJ2hcsGlc.jpg	F	1	2016
+s	Fleming	https://image.tmdb.org/t/p/w185/Ap2RdhXi8mEGsGrgfPpsVF01mSZ.jpg	F	1	2014
+s	Flesh and Blood	https://image.tmdb.org/t/p/w185/dhE6SvLTVkrEIS49Zppp8qAfP9i.jpg	F	1	2020
+s	Flesh and Bone	https://image.tmdb.org/t/p/w185/yP4vPgb7Inpmhxgy9iTEsy1faSy.jpg	F	1	2015
+s	Flex x Cop	https://image.tmdb.org/t/p/w185/aLrGyfe2nbfM9PvtSYoKy5jEOJu.jpg	F	1	2024
+s	Flint Town	https://image.tmdb.org/t/p/w185/rkQja9qgd4GB0ZdZBk7uYp9SlLI.jpg	F	1	2018
+s	Flint, o Detetive do Tempo	https://image.tmdb.org/t/p/w185/aX5aWe2432lHkx8TkbSwrvc8pxA.jpg	F	1	1998
+s	Flip Flappers	https://image.tmdb.org/t/p/w185/nn52MkIV5GM8XzDJq8oOUIJ8xO.jpg	F	1	2016
+s	Flor do Caribe	https://image.tmdb.org/t/p/w185/lNbX2HEcFBXyzjsnHmSNBaa9bXF.jpg	F	1	2013
+s	Flor do Caribe - Edicao Especial		F	1	
+s	Flordelis: Em Nome da Mãe	https://image.tmdb.org/t/p/w185/qGsEGRJNRuQODlfPdWCpfJczgfV.jpg	F	1	2022
+s	Flordelis: Questiona ou Adora	https://image.tmdb.org/t/p/w185/msSUnJv4msF2FmC1fwhxgJ2G3pi.jpg	F	1	2022
+s	Flores Azuis		F	1	
+s	Flores de Sangue	https://image.tmdb.org/t/p/w185/exMkqjpOrrRC8yAoSoQbeAzAxgH.jpg	F	1	2022
+s	Flores e Esperança	https://image.tmdb.org/t/p/w185/y02HnO1WFh5iAibu47R3KNAIIwp.jpg	F	1	
+s	Flores no Deserto	https://image.tmdb.org/t/p/w185/g90L9ho4seAjxEHlZzRYONMgYrD.jpg	F	1	2023
+s	Florescendo	https://image.tmdb.org/t/p/w185/xJzFiDr2VkhytJtCF5aAJgpOYSc.jpg	F	1	2024
+s	Floresta de Aço	https://image.tmdb.org/t/p/w185/abKwcuNbavcIGEFGTtLV11GT0dZ.jpg	F	1	2026
+s	Floresta do Medo	https://image.tmdb.org/t/p/w185/8ekNJkHbnXlRQBc5qgcZ9SJrLDW.jpg	F	1	2021
+s	Floribella	https://image.tmdb.org/t/p/w185/9u6dFJLOhWQ9SKMRqc6O2AEU1YN.jpg	F	1	2005
+s	Flower and Asura	https://image.tmdb.org/t/p/w185/2Y03i4RjGxrOhy2a65UVrPZa8Zz.jpg	F	1	2025
+s	Flower Boy	https://image.tmdb.org/t/p/w185/7gu9zKxG1stQecZ4Y3666s7MxjQ.jpg	F	1	2026
+s	Flower of Evil	https://image.tmdb.org/t/p/w185/pHzLvZEL2278Or9xCuKalIaz4N1.jpg	F	1	2020
+s	Fluffy Paradise	https://image.tmdb.org/t/p/w185/tDvb4SRltQLs1hkKe5WYQmpi6gJ.jpg	F	1	2024
+s	Flying Witch	https://image.tmdb.org/t/p/w185/1fU9uaXlyZfQSQKhk35cFiRQf2P.jpg	F	1	2016
+s	Fog Hill of Five Elements	https://image.tmdb.org/t/p/w185/5AJJ5eVX6pNkcpyU5nfOGNuMZH3.jpg	F	1	2020
+s	Fogo Ardente	https://image.tmdb.org/t/p/w185/c8z3JtI7hYAir7dxg0wpEv4s9nL.jpg	F	1	2022
+s	Fogo e Agua Criando os Filmes de Avatar	https://image.tmdb.org/t/p/w185/2qTcAVMuQIbZIFDvGTyglVmitzJ.jpg	F	1	2025
+s	Fogos de Artifício do Meu Coração	https://image.tmdb.org/t/p/w185/cLGD16hh6F57kbaLSMoNrzSKyv3.jpg	F	1	2023
+s	Folclore	https://image.tmdb.org/t/p/w185/gQfZUOs36epgFgC5iMALn470W0A.jpg	F	1	2018
+s	Folha Mágica	https://image.tmdb.org/t/p/w185/tDRGjzP2rvNAdBUpbY47w9ag9TP.jpg	F	1	2013
+s	Fome de Loba	https://image.tmdb.org/t/p/w185/guhxl5I8J1WVEA3yeDt8hwgpYWx.jpg	F	1	2014
+s	Fome de Respostas	https://image.tmdb.org/t/p/w185/cBY9G9ZPgNTl33HzP2ngPpy2EvF.jpg	F	1	2022
+s	Food for the Soul	https://image.tmdb.org/t/p/w185/2qMKqWsHGIHRTswQH3hXJlmRTJa.jpg	F	1	2025
+s	Food Truck - A Batalha	https://image.tmdb.org/t/p/w185/91w8KKrkUvgbQEncG4xzQZyGFTu.jpg	F	1	2024
+s	Food Wars! Shokugeki no Soma	https://image.tmdb.org/t/p/w185/txThYw4WP7XUFbcj5BEX2qjkVfL.jpg	F	1	2015
+s	Foodie Love	https://image.tmdb.org/t/p/w185/eJkekj427HeYuUYPU90wRhbWB01.jpg	F	1	2019
+s	Fool in love	https://image.tmdb.org/t/p/w185/qQgFY9HNKC1nuBLQB7frqb7jjx7.jpg	F	1	2026
+s	Fool Night	https://image.tmdb.org/t/p/w185/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg	F	1	2026
+s	For All Mankind	https://image.tmdb.org/t/p/w185/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg	F	1	2019
+s	For Life	https://image.tmdb.org/t/p/w185/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg	F	1	2001
+s	For Life: Lutando Por Justiça	https://image.tmdb.org/t/p/w185/yazieNwR0VsN8E5yBWgmWsDuVXz.jpg	F	1	2020
+s	For You in Full Blossom	https://image.tmdb.org/t/p/w185/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg	F	1	2026
+s	Fora da Bolha	https://image.tmdb.org/t/p/w185/eyRtBxtMRxBpF2cTnUFFPdx42DY.jpg	F	1	2023
+s	Fora da Prisão	https://image.tmdb.org/t/p/w185/vq0qj0pnbpSX1ZN95iseXQL29ml.jpg	F	1	2023
+s	Fora de Controle	https://image.tmdb.org/t/p/w185/54c7VczaCFKC3L39ZicaPrwEm78.jpg	F	1	2012
+s	Fora de Órbita	https://image.tmdb.org/t/p/w185/i1ROfeOW34wJ2vaOSgf0GHGlR8h.jpg	F	1	2022
+s	Foragida: A Busca pela Mulher Mais Procurada dos Estados Unidos	https://image.tmdb.org/t/p/w185/qP1X4p272W9gEwfdSk78EAOLiTl.jpg	F	1	2026
+s	Forasteiros em Bollywood	https://image.tmdb.org/t/p/w185/mPc50AB30y1WVYxG5p9VQXwVtgn.jpg	F	1	2025
+s	Forca de Mulher - Kadin	https://image.tmdb.org/t/p/w185/wdd4O3gS2JAJHOZly9FjlwFN4EL.jpg	F	1	2017
+s	Forca Negra A Lenda da Associacao Americana de Basquete	https://image.tmdb.org/t/p/w185/xwYEUZYpWPbE7TC8G8mCSwWvopf.jpg	F	1	2026
+s	Forest of Piano S2		F	1	
+s	Forever	https://image.tmdb.org/t/p/w185/dNKmZ96oGAAIHGB9KppVtLKOsdo.jpg	F	1	2018
+s	Forever: Uma Vida Eterna	https://image.tmdb.org/t/p/w185/4OnnU4j2tQEOnsPnRZswW91v9vr.jpg	F	1	2014
+s	Forging Justice	https://image.tmdb.org/t/p/w185/43iXOUo8dw7KfllwOnuu8JSyqFt.jpg	F	2	2026
+s	Formula 1 Dirigir para Viver	https://image.tmdb.org/t/p/w185/64goSMENABVHVgPKf5x92qkY5UG.jpg	F	2	
+s	Formula Dreams	https://image.tmdb.org/t/p/w185/cAn6UerbPG7PTbn8a3KlfoDnQJa.jpg	F	2	2024
+s	Formula E DRIVER	https://image.tmdb.org/t/p/w185/s4FE3H2L91JaXh95EgGzfIVwNl6.jpg	F	2	2025
+s	Fortnite x The Simpsons	https://image.tmdb.org/t/p/w185/lr3gn5BN80kc2vkmTOlPuHZlLP.jpg	F	2	2025
+s	Fortuna	https://image.tmdb.org/t/p/w185/zEsQXcECUWfPsAXF6ImQGRbDWMB.jpg	F	2	2013
+s	Força Danger	https://image.tmdb.org/t/p/w185/3VZuZpdSAlfyo0KtnCiROnFRr1t.jpg	F	2	2020
+s	Força de Elite	https://image.tmdb.org/t/p/w185/201vDfJMF5ZjdZcpXC0wGcZ98qD.jpg	F	2	2014
+s	Força de Mulher	https://image.tmdb.org/t/p/w185/wdd4O3gS2JAJHOZly9FjlwFN4EL.jpg	F	2	2017
+s	Força de um Desejo	https://image.tmdb.org/t/p/w185/4pGJNMZm6esnHPEG4N9FFEGkEzF.jpg	F	2	1999
+s	Força Policial Indiana	https://image.tmdb.org/t/p/w185/7OaWh6EPtl2Z2qpxLKDhkM63Zj2.jpg	F	2	2024
+s	Força! Nakamura-kun!		F	2	2026
+s	Força-Queer	https://image.tmdb.org/t/p/w185/knm4qJaDColjixmCRWxMvHeFyTa.jpg	F	2	2021
+s	Fragil	https://image.tmdb.org/t/p/w185/cZuFZuSe3GvZFtxuQt2Ph8jgaAa.jpg	F	2	2024
+s	Francesca	https://image.tmdb.org/t/p/w185/dJcrkA824jhcNHj8EcLmM0kEbz0.jpg	F	2	2014
+s	Frango Robô	https://image.tmdb.org/t/p/w185/qrxQwNcAaEQEP0MhqSppPErd4qd.jpg	F	2	2005
+s	Franjinha e Milena Em Busca da Ciencia	https://image.tmdb.org/t/p/w185/sRv85dGTb5hmmJCnoiFkYa7dlmj.jpg	F	2	2024
+s	Frankenstein Jr.		F	2	1966
+s	Frankenstein Jr. e Os Impossíveis	https://image.tmdb.org/t/p/w185/sHSaFAro34jghOa7ldMAuMdPWMe.jpg	F	2	1966
+s	Franklin	https://image.tmdb.org/t/p/w185/ep0ol2okz8IB8T0LxhfJMXvJ3Mk.jpg	F	2	1997
+s	Franquias	https://image.tmdb.org/t/p/w185/1lye2ah4QAiWNXRqF9RkUoWUfaV.jpg	F	2	
+s	Frasier	https://image.tmdb.org/t/p/w185/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg	F	2	1993
+s	Fraturas de um Passado	https://image.tmdb.org/t/p/w185/jqU1i3uFb7IIqki8C4hYnhZyoBA.jpg	F	2	2022
+s	Freakazoid: Alto Forte e Maluco	https://image.tmdb.org/t/p/w185/ig0pc2AhY5d3GEghcxEWwo9AUtg.jpg	F	2	1995
+s	Free Bert	https://image.tmdb.org/t/p/w185/18jsL1sUIDL3ice67KoNkq22K6m.jpg	F	2	2026
+s	Free!	https://image.tmdb.org/t/p/w185/owoZ7XlWMqnahtkIaQjWXPIHt3U.jpg	F	2	2013
+s	FreeKs	https://image.tmdb.org/t/p/w185/fN1E9SLgPUoPUe4oawAs9CKhct1.jpg	F	2	2023
+s	Freeridge	https://image.tmdb.org/t/p/w185/jSCM3IjyYoLqJW0z6OuIjmSUdYh.jpg	F	2	2023
+s	Freezing		F	2	
+s	Freud	https://image.tmdb.org/t/p/w185/74YUDyj091GVcKsq3N4EoRSDIP9.jpg	F	2	1984
+s	Friendly Rivalry	https://image.tmdb.org/t/p/w185/8LuzX83fwFZqvvrq2FRFUFnEZ0g.jpg	F	2	2025
+s	Friendly Rivalry (Rivalidade Amigável)	https://image.tmdb.org/t/p/w185/8LuzX83fwFZqvvrq2FRFUFnEZ0g.jpg	F	2	2025
+s	Friends	https://image.tmdb.org/t/p/w185/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg	F	2	1994
+s	Friends with Better Lives	https://image.tmdb.org/t/p/w185/amSUQrW7siuXgjINMajG3klqV1h.jpg	F	2	2014
+s	FriendZSpace	https://image.tmdb.org/t/p/w185/2OgyZoqhNdRddFeuVyUEX0Gt7h8.jpg	F	2	2022
+s	Frieren e a Jornada para o Além	https://image.tmdb.org/t/p/w185/qykTIEJQF8cunKD0CKOqab15wns.jpg	F	2	2023
+s	Frisco King	https://image.tmdb.org/t/p/w185/os92rN7yuta5okrQGldDIfWDJHk.jpg	F	2	2026
+s	Fritada		F	2	
+s	From Bureaucrat to Villainess: Dad's Been Reincarnated!	https://image.tmdb.org/t/p/w185/byRY71SZ76krFFkm273IeSTBmA.jpg	F	2	2025
+s	From Far Away	https://image.tmdb.org/t/p/w185/rHI61poyqC6GF0HRurV6Hq12K81.jpg	F	2	2026
+s	From Five to nine		F	2	
+s	From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage	https://image.tmdb.org/t/p/w185/b2FoMcfgBuCYvRUbZ1zjNNbGAa6.jpg	F	2	2026
+s	From The New World	https://image.tmdb.org/t/p/w185/24oILAH1MeU2MjUqTaUyYZeG3GT.jpg	F	2	2012
+s	Fronteira	https://image.tmdb.org/t/p/w185/7fnBTqzvpASoHZfFESA6BLDV3qv.jpg	F	2	
+s	Fronteiras	https://image.tmdb.org/t/p/w185/xDemPkYXt1BHXSEV8NSX8hV0eJ6.jpg	F	2	2008
+s	Frontier	https://image.tmdb.org/t/p/w185/raH6GTTpSLwpA8QfTKeu94Nc6Kc.jpg	F	2	2016
+s	Frozen Valentine	https://image.tmdb.org/t/p/w185/9FHAzzB4bJRvUbuIgY1II7UNvDQ.jpg	F	2	2026
+s	Fruits Basket	https://image.tmdb.org/t/p/w185/wVe8vcSqpJjLib5TWer6kgkGjjM.jpg	F	2	2019
+s	Fubar	https://image.tmdb.org/t/p/w185/6mztcJZ77SZ0u2hd2kLyzVd6Aaf.jpg	F	2	2023
+s	Fudêncio e Seus Amigos	https://image.tmdb.org/t/p/w185/frBE50gPrLjg3IDC2Vv0togtfQ2.jpg	F	2	2005
+s	Fugindo do Twin Flames	https://image.tmdb.org/t/p/w185/9zs2k9BXFA5QFzHh77n0bcW7FYB.jpg	F	2	2023
+s	Fugitivos, da Marvel	https://image.tmdb.org/t/p/w185/iixkIE4sjRGmskHAgMb2tPJofZE.jpg	F	2	2017
+s	Fukuyadou Honpo – Kyoto love story	https://image.tmdb.org/t/p/w185/6bCbCxb5ebF8DCH0RLG2tM4mwdT.jpg	F	2	2016
+s	Full Clearing Another World under a Goddess with Zero Believers	https://image.tmdb.org/t/p/w185/bD0PjbDtwSyt4CpIxvAQLHmNIKu.jpg	F	2	2026
+s	Full Count: Beisebol Coreano	https://image.tmdb.org/t/p/w185/iaqjk8LlWe6qy9xHkN5mn25wCmM.jpg	F	2	2023
+s	Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!	https://image.tmdb.org/t/p/w185/cfcYACAPhL9fcPboZR1ctEqJrKQ.jpg	F	2	2021
+s	Full Moon	https://image.tmdb.org/t/p/w185/AecYTAKiDXj8z2Sa1ccD5LDtzGm.jpg	F	2	2002
+s	Full Moon – Buscando a Lua Cheia		F	2	
+s	Fuller House	https://image.tmdb.org/t/p/w185/n4ZZB471d2UueUFEaOWnKetCxnY.jpg	F	2	2016
+s	Fullmetal Alchemist	https://image.tmdb.org/t/p/w185/hdTArWU0WEuaqXULBE4GzbhyqhI.jpg	F	2	2003
+s	Fullmetal Alchemist- Brotherhood	https://image.tmdb.org/t/p/w185/vIkH7fUQf8Olo8Apq56FQLGDXOo.jpg	F	2	2009
+s	Fumetsu no Anata e	https://image.tmdb.org/t/p/w185/bohMYRVSIG68md0zQobyWbV4S8e.jpg	F	2	2021
+s	Fundamentos do Prazer	https://image.tmdb.org/t/p/w185/kfso8oh0Syp4qHzreSGRilAnkqw.jpg	F	2	2022
+s	Fundação	https://image.tmdb.org/t/p/w185/6qRIQqWwnxVemvvDfFuK3kkIqpS.jpg	F	2	2021
+s	Funk Doc Popular e Proibido	https://image.tmdb.org/t/p/w185/a1XizO958bYhDeLX9N5xcqxXeNN.jpg	F	2	
+s	Funk.Doc: Popular & Proibido	https://image.tmdb.org/t/p/w185/a1XizO958bYhDeLX9N5xcqxXeNN.jpg	F	2	2022
+s	Funkbol	https://image.tmdb.org/t/p/w185/5Uivwkw514vNQJp5YjZeTYmnFKA.jpg	F	2	2022
+s	Furacao Katrina Corrida Contra o Tempo	https://image.tmdb.org/t/p/w185/93yFjtdWRbp8VuXfjBa3Udb0B00.jpg	F	2	2025
+s	Furioza	https://image.tmdb.org/t/p/w185/lbo7ByasqbnaaLCOztqdEOoaMLC.jpg	F	2	2022
+s	Futakoi	https://image.tmdb.org/t/p/w185/nnU6IXTxDC4QKNbO2jFMYCA7mvn.jpg	F	2	2004
+s	Futari wa Precure Splash☆Star		F	2	
+s	Futebol A Hora da Verdade	https://image.tmdb.org/t/p/w185/jf5PT0mjvrEuLnvO9BZ5NsW8lk2.jpg	F	2	2022
+s	Futebol de Rua	https://image.tmdb.org/t/p/w185/3ifDicPsEnOzdgOQvS3J2pQvfLF.jpg	F	2	2005
+s	Futsal Boys!!!!!	https://image.tmdb.org/t/p/w185/q5xQuacTBVqtW8FWfnbNhSqdEp5.jpg	F	2	2022
+s	Futsuu no Joshikousei ga Yattemita.	https://image.tmdb.org/t/p/w185/ciJydt7dsKSaL2KtkyRiwKse3YZ.jpg	F	0	2014
+s	Futurama	https://image.tmdb.org/t/p/w185/vC4gvBWA7hAvUl5ITh2tx8OhmB4.jpg	F	2	1999
+s	Future Man	https://image.tmdb.org/t/p/w185/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg	F	2	2017
+s	Futuro Deserto	https://image.tmdb.org/t/p/w185/seLCeeCuoK6vba3SRXdmaUkb5mL.jpg	F	2	2026
+s	FUUTO PI		F	0	
+s	Fuuto Tantei	https://image.tmdb.org/t/p/w185/pXvq3N1IxofBH8frzmyS6iqkZCw.jpg	F	2	2022
+s	Fuzuê	https://image.tmdb.org/t/p/w185/xWGi7jzvoIcOb4nPNQ3z9erpk1Z.jpg	F	2	2023
+s	FX Fighter Kurumi-chan	https://image.tmdb.org/t/p/w185/6Tf1ETXseEoNAMyofy3aRoJtqaR.jpg	F	0	2026
+s	Fábrica de Casamentos	https://image.tmdb.org/t/p/w185/bmE55pFzwprZpcVtEJuT8juBiDx.jpg	F	2	2017
+s	Fé na Vida	https://image.tmdb.org/t/p/w185/m7FBwRxiT1DSeROmW5mSDQAHuth.jpg	F	2	2021
+s	Fé nos Negócios	https://image.tmdb.org/t/p/w185/zQANIckmD1NZXa1ZexpmZciEbdS.jpg	F	2	2024
+s	Férias Mortais	https://image.tmdb.org/t/p/w185/soSsEgMDLyDQpljlkwdjzMBorfp.jpg	F	2	2006
+s	Férias Mortais O Assassinato Selvagem	https://image.tmdb.org/t/p/w185/fYlP51y2NTHPXdo8IWjcJ9SSVbb.jpg	F	2	2021
+s	Férias Mortais: O Assassino Selvagem	https://image.tmdb.org/t/p/w185/fYlP51y2NTHPXdo8IWjcJ9SSVbb.jpg	F	2	2021
+s	Física o química	https://image.tmdb.org/t/p/w185/5KLAEArPsbnbdNQ1hKjNDbzHbNU.jpg	F	2	2008
+s	Fúria	https://image.tmdb.org/t/p/w185/kCZJL17vGAu5SZLoAT05DqVBVrI.jpg	F	2	2026
+s	Fúria [292533]	https://image.tmdb.org/t/p/w185/o5rdLGzKH359Kh74KXbF9Acnv4n.jpg	F	2	
+s	Fúria no Trânsito	https://image.tmdb.org/t/p/w185/hZTaUfjsn2aYZt8pFrqmkgRvLRx.jpg	F	2	2023

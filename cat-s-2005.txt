@@ -1,0 +1,103 @@
+s	1 Litro de Lágrimas	https://image.tmdb.org/t/p/w185/nwPp8ClNZAFl7Mm4H1GrQHF23az.jpg	%23	0	2005
+s	A Lei de Ueki	https://image.tmdb.org/t/p/w185/A1400E3gPJWo9aC7ouaOC1jH45e.jpg	A	2	2005
+s	A Lua Me Disse	https://image.tmdb.org/t/p/w185/kVFCSXAIvVv5SwHcXkoGApWuwPR.jpg	A	2	2005
+s	A Madrasta	https://image.tmdb.org/t/p/w185/kt8bb1jcMlcYObzPpoQYV8Adf9p.jpg	A	2	2005
+s	A Paranormal	https://image.tmdb.org/t/p/w185/w27IIhZJ57hYo8HOCABUtuxFMrG.jpg	A	3	2005
+s	A Vida e Aventuras de Juniper Lee	https://image.tmdb.org/t/p/w185/mAobqkGDa4qE9pt53AqbLRWV5dY.jpg	A	4	2005
+s	Akagi	https://image.tmdb.org/t/p/w185/iX1iBjoniNVZurfE6vcYWZ15Q5F.jpg	A	6	2005
+s	American Dad!	https://image.tmdb.org/t/p/w185/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg	A	7	2005
+s	América	https://image.tmdb.org/t/p/w185/hSMaND7FiiwkpLafET7pUeiME7a.jpg	A	8	2005
+s	Aquarion Evol	https://image.tmdb.org/t/p/w185/n3gR3ajpnfFA2OKIt6FCoDduwxg.jpg	A	9	2005
+s	Aria The Animation	https://image.tmdb.org/t/p/w185/1XgXgWmsX1Un8eBHPjcBYpoae6M.jpg	A	10	2005
+s	Avatar: A Lenda de Aang	https://image.tmdb.org/t/p/w185/7IJhby0sfQCN5ZIIseAWCw6j3xm.jpg	A	11	2005
+s	Bang Bang	https://image.tmdb.org/t/p/w185/1oODZKc1dpQZvtZPaZVWR11dzEI.jpg	B	0	2005
+s	Basilisk	https://image.tmdb.org/t/p/w185/dHW4ZNEZDpUmkd8MOoGVnXkaNER.jpg	B	1	2005
+s	Belíssima	https://image.tmdb.org/t/p/w185/yViZbC40QzZ8uYZhHHVS185N3W2.jpg	B	1	2005
+s	Ben 10	https://image.tmdb.org/t/p/w185/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg	B	1	2005
+s	Blood	https://image.tmdb.org/t/p/w185/7IVCA6xcEYT0OwsyyD5q5pvBnKK.jpg	B	2	2005
+s	Bones	https://image.tmdb.org/t/p/w185/rElaRnNez2dXBCMv1THHdVcroFY.jpg	B	3	2005
+s	Boondocks	https://image.tmdb.org/t/p/w185/qsG7EPrOXtAUxbIzDQSCgHkjQh2.jpg	B	3	2005
+s	Buzzer BeateR	https://image.tmdb.org/t/p/w185/4wbsNRmV3xOohbNyq0UwLZg9AKM.jpg	B	4	2005
+s	Carandiru: Outras Histórias		C	0	2005
+s	Casados	https://image.tmdb.org/t/p/w185/dtH2Rn6MqZ8pstFzvEC2XGROKpt.jpg	C	1	2005
+s	Charlie e Lola	https://image.tmdb.org/t/p/w185/78XSc7oUweLLpmjCJ9q59y2Mi8e.jpg	C	2	2005
+s	Clara e o Chuveiro do Tempo	https://image.tmdb.org/t/p/w185/2tHxfaCsj6B1hj9NJPKMhr6UC1h.jpg	C	3	2005
+s	Como Eu Conheci Sua Mãe	https://image.tmdb.org/t/p/w185/578tlvbrpFwc959bQTT93W2RYA.jpg	C	4	2005
+s	Criminal Minds	https://image.tmdb.org/t/p/w185/trZTeHWcWDn6adkBBuSwfIhxAJn.jpg	C	6	2005
+s	Divisão Criminal	https://image.tmdb.org/t/p/w185/hRCFqfvmI4jk0M44X0hN3QmuvT3.jpg	D	3	2005
+s	Doctor Who	https://image.tmdb.org/t/p/w185/uvxLuymTnNeFyiphc8YpCU91agb.jpg	D	3	2005
+s	Erementar Gerad	https://image.tmdb.org/t/p/w185/kSnHKVL9cig9wZ5UZ72iFTwIuKQ.jpg	E	1	2005
+s	Eyeshield 21	https://image.tmdb.org/t/p/w185/rzOdJXyvzyLeRum8B7MXeKFiGY7.jpg	E	2	2005
+s	Floribella	https://image.tmdb.org/t/p/w185/9u6dFJLOhWQ9SKMRqc6O2AEU1YN.jpg	F	1	2005
+s	Frango Robô	https://image.tmdb.org/t/p/w185/qrxQwNcAaEQEP0MhqSppPErd4qd.jpg	F	2	2005
+s	Fudêncio e Seus Amigos	https://image.tmdb.org/t/p/w185/frBE50gPrLjg3IDC2Vv0togtfQ2.jpg	F	2	2005
+s	Futebol de Rua	https://image.tmdb.org/t/p/w185/3ifDicPsEnOzdgOQvS3J2pQvfLF.jpg	F	2	2005
+s	Ghost Whisperer	https://image.tmdb.org/t/p/w185/9ZtGupUFaHhws7mOcwhNTtRpRHC.jpg	G	0	2005
+s	Go Diego Go	https://image.tmdb.org/t/p/w185/p7Y6IPzPRkZ4oHU0D8DOIIis70a.jpg	G	1	2005
+s	Grey's Anatomy	https://image.tmdb.org/t/p/w185/vrChGRs0DsoCoaeHif8PlZY637Q.jpg	G	2	2005
+s	Greys Anatomy	https://image.tmdb.org/t/p/w185/vrChGRs0DsoCoaeHif8PlZY637Q.jpg	G	2	2005
+s	Hell Girl	https://image.tmdb.org/t/p/w185/cuxFxP9QxHcnCUyLkWmFR7NGACT.jpg	H	0	2005
+s	Hoje é Dia de Maria	https://image.tmdb.org/t/p/w185/iPXzJLl1zkSM1dT3jrv2K6qNi8q.jpg	H	1	2005
+s	How I Met Your Mother	https://image.tmdb.org/t/p/w185/578tlvbrpFwc959bQTT93W2RYA.jpg	H	2	2005
+s	Ichigo 100%	https://image.tmdb.org/t/p/w185/AaGbEKm5a0lS2vZwVveLgQrmxHN.jpg	I	0	2005
+s	Ichigo Mashimaro	https://image.tmdb.org/t/p/w185/ttyffNhA3dGlDixkUnFfLmmPTIX.jpg	I	0	2005
+s	It's Always Sunny in Philadelphia	https://image.tmdb.org/t/p/w185/oGaNgo86thTInAcbZL9VylbShEC.jpg	I	2	2005
+s	Its Always Sunny in Philadelphia	https://image.tmdb.org/t/p/w185/2UDlWXzHmSZnLY9qsWPQuTBJoY7.jpg	I	2	2005
+s	Izumo: Takeki Tsurugi no Senki	https://image.tmdb.org/t/p/w185/ranUOtHyupsGjlRzUZDoiSYW7FI.jpg	I	2	2005
+s	Jake Long: O Dragão Ocidental	https://image.tmdb.org/t/p/w185/o6JJMq2zg1Dl6Nx6rvUVJKzrKbm.jpg	J	0	2005
+s	Jinki Extend	https://image.tmdb.org/t/p/w185/pVvG79hkZp11aLgzoK5SRhv28Gx.jpg	J	0	2005
+s	Johnny Test	https://image.tmdb.org/t/p/w185/822dNUYXDqVRWfTiFnSKvA8fX2x.jpg	J	0	2005
+s	Karin	https://image.tmdb.org/t/p/w185/hZmo87aANSS0QFzKdlMQke6tosu.jpg	K	0	2005
+s	Krypto, o Supercão	https://image.tmdb.org/t/p/w185/9ZWfO5YVEpDC8F4cZp1T6Dh62qL.jpg	K	1	2005
+s	Lamune	https://image.tmdb.org/t/p/w185/my9axtYjFKOvx9GFSFQ57ZFEElO.jpg	L	0	2005
+s	Loveless	https://image.tmdb.org/t/p/w185/tyVjSxK1DNJcartGLY0pbiPtBtN.jpg	L	2	2005
+s	Mai Otome	https://image.tmdb.org/t/p/w185/uSAZrDrR8sySebreeK4FPfjyL0i.jpg	M	0	2005
+s	mar	https://image.tmdb.org/t/p/w185/dwbBOqCqfc6Fj136zdXUHZiaWOQ.jpg	M	6	2005
+s	Medium	https://image.tmdb.org/t/p/w185/w27IIhZJ57hYo8HOCABUtuxFMrG.jpg	M	2	2005
+s	Mentes Criminosas	https://image.tmdb.org/t/p/w185/trZTeHWcWDn6adkBBuSwfIhxAJn.jpg	M	2	2005
+s	Mestres do Terror (2005)	https://image.tmdb.org/t/p/w185/vgTy1Lfi5P1yD7ZvsuoPKYvxwzv.jpg	M	3	2005
+s	Meu Amigo da Escola é um Macaco	https://image.tmdb.org/t/p/w185/8BsJREuQyQ2lJW4ZIcEauFjBrve.jpg	M	3	2005
+s	Meu Nome é	https://image.tmdb.org/t/p/w185/8KK0cVDkHW7JSAi4jwARejeabkE.jpg	M	3	2005
+s	Meu Nome é Earl	https://image.tmdb.org/t/p/w185/8KK0cVDkHW7JSAi4jwARejeabkE.jpg	M	3	2005
+s	MUSHI-SHI	https://image.tmdb.org/t/p/w185/kA6A2xTk5QctNAQXWX0TZHH6pzy.jpg	M	0	2005
+s	My Name is Kim Sam Soon	https://image.tmdb.org/t/p/w185/pcCmzOSn2vfbo6gmGc4n5X4KMTj.jpg	M	6	2005
+s	Ninguém Como Tu	https://image.tmdb.org/t/p/w185/6zKE77wOMei1YHiHxecDZSAHqUV.jpg	N	1	2005
+s	Noein - Mou Hitori no Kimi e	https://image.tmdb.org/t/p/w185/mkx2XM8waeJUA8yibCOArYbAZkS.jpg	N	1	2005
+s	Nosso Segredo	https://image.tmdb.org/t/p/w185/myk4I55Tzrgnw7a8i0NnBiHaT0w.jpg	N	1	2005
+s	O Acampamento de Lazlo	https://image.tmdb.org/t/p/w185/si4UUSUN5tNLBrMJ5StJ1vCkkes.jpg	O	0	2005
+s	O Futuro	https://image.tmdb.org/t/p/w185/jzd80ryL0kTBgvXVLeh01cJdNFv.jpg	O	1	2005
+s	O Mistério Do Triângulo Das Bermudas	https://image.tmdb.org/t/p/w185/aBmUYEdUEYbhIcWNdk9dUQLQfw6.jpg	O	2	2005
+s	O Rato Esponja	https://image.tmdb.org/t/p/w185/niyghgju5ixi3ovWylhBp4ctnto.jpg	O	3	2005
+s	Okusama wa Mahou Shoujo	https://image.tmdb.org/t/p/w185/tlE9GYAw7qEJXT9KagE1JpV4iIH.jpg	O	5	2005
+s	Over There	https://image.tmdb.org/t/p/w185/u9bB7TKDuBn9N0vZcmOqMuCOcjX.jpg	O	8	2005
+s	Paradise Kiss	https://image.tmdb.org/t/p/w185/cnPYecp5Hw2IBCW0SZCe0bG1Wux.jpg	P	0	2005
+s	Paranormal	https://image.tmdb.org/t/p/w185/kibwnpITiWLpuqbpsyYesLEWnzJ.jpg	P	0	2005
+s	Peach Girl	https://image.tmdb.org/t/p/w185/wCruukiTYJXh3zz4Df7Zb1PaiHV.jpg	P	0	2005
+s	Pesca Mortal	https://image.tmdb.org/t/p/w185/c0VnIYgnQcNj9HnRZEC1IlvR8EZ.jpg	P	1	2005
+s	Pocoyo	https://image.tmdb.org/t/p/w185/1fmaC3t96Napg7TR9SsfOX8q11X.jpg	P	2	2005
+s	Prison Break	https://image.tmdb.org/t/p/w185/rK3Vwe0Wm0VXxf4IJCdlHeEREYx.jpg	P	3	2005
+s	Prison Break: Em Busca da Verdade	https://image.tmdb.org/t/p/w185/rK3Vwe0Wm0VXxf4IJCdlHeEREYx.jpg	P	3	2005
+s	Prova de Amor	https://image.tmdb.org/t/p/w185/wl1KBGFsEJcrnZdmk86GaLVBh6j.jpg	P	4	2005
+s	Roma	https://image.tmdb.org/t/p/w185/yzRt2ISorcvApXFUNJFQfMKGclL.jpg	R	2	2005
+s	Shakugan No Shana	https://image.tmdb.org/t/p/w185/1V98igFU3su5VEXvcCNMd2JuLAD.jpg	S	3	2005
+s	Shuffle!	https://image.tmdb.org/t/p/w185/5Bp4RzCoBzZ3C7cKau1CdgrRMv.jpg	S	3	2005
+s	Speed Grapher	https://image.tmdb.org/t/p/w185/uhqwYzfShA4A87yKEhhADPYO4vG.jpg	S	5	2005
+s	Sugar Sugar Rune	https://image.tmdb.org/t/p/w185/xdlCDOZtHWJ1fH4YwuwIktoFOeQ.jpg	S	6	2005
+s	Supernatural	https://image.tmdb.org/t/p/w185/ygS9SupLrUdERIiSfAYu7EC6dmw.jpg	S	6	2005
+s	Supernatural / Sobrenatural	https://image.tmdb.org/t/p/w185/eK4gEBWNGJoxCD67KFKzaKfSzWU.jpg	S	6	2005
+s	Surface		S	6	2005
+s	Suzuka	https://image.tmdb.org/t/p/w185/e2gyulTDHTbA9QYFM1ixfcmMAXv.jpg	S	6	2005
+s	The Boondocks	https://image.tmdb.org/t/p/w185/qsG7EPrOXtAUxbIzDQSCgHkjQh2.jpg	T	1	2005
+s	The Closer	https://image.tmdb.org/t/p/w185/hRCFqfvmI4jk0M44X0hN3QmuvT3.jpg	T	1	2005
+s	The Comeback	https://image.tmdb.org/t/p/w185/6UbFTZs2JRWJSWRRk0Qv79A4ZiH.jpg	T	1	2005
+s	The Office	https://image.tmdb.org/t/p/w185/50DVZEgPwGokQf4o0KHZGQMJqDD.jpg	T	3	2005
+s	The World of GOLDEN EGGS	https://image.tmdb.org/t/p/w185/r3bhAfTenebLmKrVNEJPJE30PK0.jpg	T	4	2005
+s	Todo Mundo Odeia o Chris	https://image.tmdb.org/t/p/w185/j7KcbOjhNIWOQqHGtL0P90nlfHB.jpg	T	5	2005
+s	Trabalho Sujo	https://image.tmdb.org/t/p/w185/pM844LEiiw6uS7tOdXk3eyzUFUO.jpg	T	6	2005
+s	Trinity Blood	https://image.tmdb.org/t/p/w185/8NvnyiNt284NHLHPuKqN2l7frJc.jpg	T	6	2005
+s	Tsubasa Chronicle	https://image.tmdb.org/t/p/w185/zVyrHP3xgNqvMXfxZhPepCjog7c.jpg	T	6	2005
+s	Vida de Escritório	https://image.tmdb.org/t/p/w185/50DVZEgPwGokQf4o0KHZGQMJqDD.jpg	V	1	2005
+s	Weeds	https://image.tmdb.org/t/p/w185/gKUsBTa5b0GY7U4iWBseeBalfjO.jpg	W	0	2005
+s	Zack & Cody: Gêmeos em Ação	https://image.tmdb.org/t/p/w185/9eXwgS4CC9UZmEclWPNFlSZ0sDd.jpg	Z	0	2005
+s	Zoey 101	https://image.tmdb.org/t/p/w185/3eOM57RTccTSvqcYFhWwm9DAba8.jpg	Z	0	2005
+s	トランスフォーマー ギャラクシーフォース	https://image.tmdb.org/t/p/w185/cylffI818pRo6GjP7XMKQz0py6v.jpg	%23	1	2005

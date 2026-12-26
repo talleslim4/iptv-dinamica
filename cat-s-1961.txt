@@ -1,0 +1,2 @@
+s	Manda-Chuva	https://image.tmdb.org/t/p/w185/ewGNQ2obyGXNx1dOMXum2FLAAIf.jpg	M	1	1961
+s	Zé Colmeia	https://image.tmdb.org/t/p/w185/mrHhLnWINtRinuJFv2PIwz2cOHj.jpg	Z	0	1961

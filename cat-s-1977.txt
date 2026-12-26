@@ -1,0 +1,10 @@
+s	Careta e Mutreta		C	0	1977
+s	Grant	https://image.tmdb.org/t/p/w185/m03ZVjhCnkS6KakipWjQ9xGtS65.jpg	G	1	1977
+s	Jesus de Nazaré	https://image.tmdb.org/t/p/w185/irXQmurOdZ759J2ki4wrfxR5KMg.jpg	J	0	1977
+s	Locomotivas	https://image.tmdb.org/t/p/w185/bid4LAJAkuK613gQyx9eexobWsy.jpg	L	1	1977
+s	O Incrível Hulk	https://image.tmdb.org/t/p/w185/zAim6MnM8LUY88GwIDoF9TX8ReU.jpg	O	2	1977
+s	Os	https://image.tmdb.org/t/p/w185/iGBVdCeI2hhWGhmlNckjZV3VRdq.jpg	O	6	1977
+s	Os Ho-ho-límpicos	https://image.tmdb.org/t/p/w185/AvtH8f6ApJNayoJzBeyNRKktb6j.jpg	O	6	1977
+s	Raízes	https://image.tmdb.org/t/p/w185/5TVIaFg3z1cKVud7B2ch9Cpu766.jpg	R	0	1977
+s	Sítio do Pica-Pau Amarelo	https://image.tmdb.org/t/p/w185/mgTYfLpqFtr19Z3zeNnEKqKnoop.jpg	S	7	1977
+s	無敵超人ザンボット3	https://image.tmdb.org/t/p/w185/qexbQteX7G3065zAksoPOdz165C.jpg	%23	1	1977

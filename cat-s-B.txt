@@ -1,0 +1,537 @@
+s	B Daman Crossfire	https://image.tmdb.org/t/p/w185/3VxTQ12nPsjQUezedSUjd4yn71D.jpg	B	0	2011
+s	B Gata H Kei	https://image.tmdb.org/t/p/w185/z4ORrDF2gX0QA81lDsZO8cmNNhd.jpg	B	0	2010
+s	B Positive	https://image.tmdb.org/t/p/w185/xi1FWI0ckVEurtRFRMplHtXHn9y.jpg	B	0	2020
+s	B-PROJECT	https://image.tmdb.org/t/p/w185/2GuZ8IRVYXkepzYZGz3kBsmr5ot.jpg	B	0	2016
+s	B-PROJECT S2		B	0	
+s	B.A.: O Futuro Está Morto	https://image.tmdb.org/t/p/w185/gEmz8c9iDH261jiiCKVcVXT06D6.jpg	B	0	2023
+s	B.O.	https://image.tmdb.org/t/p/w185/ua0xHfdvSsEn6sDPdD3lByMNSw8.jpg	B	0	2023
+s	B: The Beginning	https://image.tmdb.org/t/p/w185/60Gpt5IQNj6jHqq6IdQiMs8RpXB.jpg	B	0	2018
+s	Ba Da Bean	https://image.tmdb.org/t/p/w185/hN6JR9AwDCEw7pD0ntv7JcA3Mj1.jpg	B	0	2021
+s	Babanba Banban Vampire	https://image.tmdb.org/t/p/w185/eHO3t7hLXmvD39m553Pgp8YTgEB.jpg	B	0	2025
+s	Babilônia	https://image.tmdb.org/t/p/w185/4tfuofKH4UMBHwiiJ6mHizkF7Jx.jpg	B	0	2015
+s	Baby	https://image.tmdb.org/t/p/w185/zfTdeNTnnt0wkQwYQl0xl23p3eS.jpg	B	0	2018
+s	Baby Bandito	https://image.tmdb.org/t/p/w185/dKFSCimy2Lfqmh9bqXskzzLZrSC.jpg	B	0	2024
+s	Baby Looney Tunes	https://image.tmdb.org/t/p/w185/l7SLxIuRdyrpIVWSEDBdtxCOSCI.jpg	B	0	2002
+s	Baby Vampire Blues	https://image.tmdb.org/t/p/w185/c8NohRLXdYnAC7z6XOEumTMoVSn.jpg	B	0	2021
+s	BabyFirst: Sweet Dreams		B	0	2013
+s	Babylon	https://image.tmdb.org/t/p/w185/l3p04dCYjqzbV2USn1tweuVOolN.jpg	B	0	2019
+s	Babylon 5	https://image.tmdb.org/t/p/w185/td8O6KJQpN9ZRiuyFUILziXFMrk.jpg	B	0	1994
+s	Babylon Berlin	https://image.tmdb.org/t/p/w185/jYShWyYllx9DhOS6d92mN2yVsbA.jpg	B	0	2017
+s	Back Street Girls Gokudolls	https://image.tmdb.org/t/p/w185/kEdDC69YO2Jdau9prfYmJIFFJJ9.jpg	B	0	2018
+s	Back To The Island: Segredos da Ilha	https://image.tmdb.org/t/p/w185/7ujbS9ogl3MJQHmElLE48AJy0Rm.jpg	B	0	2017
+s	BackFlip	https://image.tmdb.org/t/p/w185/x8OolzKIDb5coJgGjVCQabtpMY7.jpg	B	0	2021
+s	Bad Blood	https://image.tmdb.org/t/p/w185/ukrAdTtJHHEaDRUJmi4XYwBUpRu.jpg	B	0	2017
+s	Bad Boy	https://image.tmdb.org/t/p/w185/rnojt7Kg5S6iTBUDvOpFt8QsCcI.jpg	B	0	2024
+s	Bad Boys e Bilionários: Índia	https://image.tmdb.org/t/p/w185/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg	B	0	2020
+s	Bad Buddy The Series	https://image.tmdb.org/t/p/w185/99bYXt95vzRjGiydoMJ0qFcnbDy.jpg	B	0	2021
+s	Bad Genius The Series	https://image.tmdb.org/t/p/w185/v22Y526XVu9JRbGdMAaeIpgAP4B.jpg	B	0	2025
+s	Bad Guys	https://image.tmdb.org/t/p/w185/dRIMX2AKSgeBmykrtOkkB6mLlqb.jpg	B	0	2014
+s	Bad Guys [209407]	https://image.tmdb.org/t/p/w185/dRIMX2AKSgeBmykrtOkkB6mLlqb.jpg	B	0	
+s	Bad Monkey	https://image.tmdb.org/t/p/w185/gZBkZMV4covtVRV5k06gZGrmIfW.jpg	B	0	2024
+s	Bad Prosecutor	https://image.tmdb.org/t/p/w185/9dHph3aTNdpgT2ZRytGeLQuJckF.jpg	B	0	2022
+s	Badzaat - Badzaat	https://image.tmdb.org/t/p/w185/905iRfqP6rWidI77F7dNuvR1W89.jpg	B	0	2022
+s	Bagdá Central	https://image.tmdb.org/t/p/w185/mbTOJgE012C0xms9Lf2Uv2obdr0.jpg	B	0	2020
+s	Bahar	https://image.tmdb.org/t/p/w185/Adjn7rsb1picDMUcYNjEDobhvAk.jpg	B	0	2024
+s	Baila Comigo		B	0	1981
+s	Bairros em Guerra	https://image.tmdb.org/t/p/w185/gz7HoLzH6oGmB0FGJeoSD2R3SIr.jpg	B	0	2012
+s	Baka to Test to Shoukanjuu	https://image.tmdb.org/t/p/w185/jrNrHEq1iezBQAYBnLMAkJmlBpx.jpg	B	0	2010
+s	Bake Me Please	https://image.tmdb.org/t/p/w185/yaHULvPT5uhYb5loQYBO8zHBHcI.jpg	B	0	2023
+s	Bake Off Brasil - Cereja do Bolo	https://image.tmdb.org/t/p/w185/gghLWUyRPfM40SRCM1jxamCxvWC.jpg	B	0	2020
+s	Bake Off Brasil Mao na Massa	https://image.tmdb.org/t/p/w185/xMfglnITWbfcRywuErjSPcZo5Is.jpg	B	0	2015
+s	Bake Off Brasil – Celebridades	https://image.tmdb.org/t/p/w185/uiytoqS7ooL3z7MZiczYRr225Pq.jpg	B	0	2021
+s	Baki - O Campeão	https://image.tmdb.org/t/p/w185/hTlJIKptJedaho7N42xCdX0dJyY.jpg	B	0	2018
+s	Baki Hanma	https://image.tmdb.org/t/p/w185/m6qcOPFIkqUOo87g6sP2371lolB.jpg	B	0	2021
+s	Baki the Grappler	https://image.tmdb.org/t/p/w185/yChp44odia7ZN4C6hsrq23yOocp.jpg	B	0	2001
+s	BAKI-DOU: O Samurai Invencível	https://image.tmdb.org/t/p/w185/gIuCoLJSD09qx16FUn2OckjL6CA.jpg	B	0	2026
+s	Bakugan	https://image.tmdb.org/t/p/w185/3Dsq2LRSja4sZrekqivZOR4h1Nz.jpg	B	0	2007
+s	Bakugan 3.1		B	0	2023
+s	Bakuman	https://image.tmdb.org/t/p/w185/fAVxZaCS4j93ebPIpGwTMLLpjOZ.jpg	B	0	2010
+s	Bakumatsu	https://image.tmdb.org/t/p/w185/tOEc28kvIfo19mEnvLpLnzI1urk.jpg	B	0	2018
+s	Bakumatsu Kikansetsu Irohanihoheto	https://image.tmdb.org/t/p/w185/us3sSvOQwu4BSJ5kpWbBOOnZJ91.jpg	B	0	2006
+s	Bakuretsu Hunters	https://image.tmdb.org/t/p/w185/7aEyMv1t26VAJVdxQxBDvcbeFG8.jpg	B	0	1995
+s	Bakuten!!	https://image.tmdb.org/t/p/w185/x8OolzKIDb5coJgGjVCQabtpMY7.jpg	B	0	2021
+s	Balacobaco	https://image.tmdb.org/t/p/w185/d1LMDMf5fdtiYvjNCJXnOs6kH6g.jpg	B	0	2012
+s	Balaraw: A Ilha de Sangue	https://image.tmdb.org/t/p/w185/tGE6eD5wvhlxl5i7DtgJPZ5fu2c.jpg	B	0	2026
+s	Ballard: Crimes Sem Resposta	https://image.tmdb.org/t/p/w185/v2x8iQMJnZIufc2xHww2oSdQLyn.jpg	B	0	2025
+s	Ballers	https://image.tmdb.org/t/p/w185/WyIazPyjmcFMC42nWEpI0jr56x.jpg	B	0	2015
+s	Balthazar	https://image.tmdb.org/t/p/w185/og51R7e0iqF9h0Hqu7WoHJyRkTr.jpg	B	0	2018
+s	Bambaska Biri		B	0	
+s	Bambolê	https://image.tmdb.org/t/p/w185/rgmuiMNXejGQeWw2o7OWTVAJ9Pg.jpg	B	0	1987
+s	Bamboo Blade	https://image.tmdb.org/t/p/w185/dH8eCmfiYZiTmrpw412goPm7xpC.jpg	B	0	2007
+s	Banana Fish	https://image.tmdb.org/t/p/w185/3GiB5Ybbhzt0ePRR2zgld9R56DB.jpg	B	0	2018
+s	Bananya	https://image.tmdb.org/t/p/w185/f49Ps67aCayBAYnt8YJy2gkqjlq.jpg	B	0	2016
+s	Banco Central sob Ataque	https://image.tmdb.org/t/p/w185/w9ZuACmkXZUUNGQO2rr07fzEXHX.jpg	B	0	2024
+s	Bancroft	https://image.tmdb.org/t/p/w185/mfJ1zdGMETbJjAhkx35gdp8cU2i.jpg	B	0	2017
+s	Bandeira Vermelha	https://image.tmdb.org/t/p/w185/vlyQk1qV85ivpCJvt3EVTs9Egw.jpg	B	0	2023
+s	Bandeira Vermelha - Al Sancak	https://image.tmdb.org/t/p/w185/vlyQk1qV85ivpCJvt3EVTs9Egw.jpg	B	0	2023
+s	Bandi	https://image.tmdb.org/t/p/w185/x3OUbjbHcTzasrhNe0QeASasJ3W.jpg	B	0	2026
+s	Bandidagem	https://image.tmdb.org/t/p/w185/3YHEdo8w7LsV7L64qKg2GhrFXp.jpg	B	0	2024
+s	Bandidos	https://image.tmdb.org/t/p/w185/3YHEdo8w7LsV7L64qKg2GhrFXp.jpg	B	0	2024
+s	Bandidos na TV	https://image.tmdb.org/t/p/w185/b5cnl6p3xTpHlDWVXhi9isf4yMd.jpg	B	0	2019
+s	Bandidos nao podem governar o Mundo - Eşkıya Dünyaya Hükümdar Olmaz		B	0	
+s	Bang Bang	https://image.tmdb.org/t/p/w185/1oODZKc1dpQZvtZPaZVWR11dzEI.jpg	B	0	2005
+s	Bang Bang Baby	https://image.tmdb.org/t/p/w185/7nuEdV5L60JlYnyFFPPR9NxZnUF.jpg	B	0	2022
+s	BanG Dream!	https://image.tmdb.org/t/p/w185/odOfS98nLcWcgz4NaGkTwI8jgq3.jpg	B	0	2017
+s	BanG Dream! Garupa Pico S3		B	0	
+s	BanG Dream! It's MyGO!!!!!	https://image.tmdb.org/t/p/w185/rV5YhLd0J1nf0DYUCTKQegAjYLw.jpg	B	0	2023
+s	BanG Dream! YUME∞MITA	https://image.tmdb.org/t/p/w185/etgqTDKW4WgMfzkpzpLzQCIRIST.jpg	B	0	2026
+s	Bangkok Buddies	https://image.tmdb.org/t/p/w185/9A5WxvuxXvW8ouwbXzubJIfls5s.jpg	B	0	2019
+s	Bangkok no Limite	https://image.tmdb.org/t/p/w185/21pfhnCBIzryBvsGhSGbPnvJ7Pk.jpg	B	0	2021
+s	Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside	https://image.tmdb.org/t/p/w185/mgYMsOsFrQ9Q5NjlQwKRWu0K3uM.jpg	B	0	2021
+s	Banksters	https://image.tmdb.org/t/p/w185/wQeq62HAOLCjza4M5ztFsDQbPYA.jpg	B	0	2026
+s	Banshee	https://image.tmdb.org/t/p/w185/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg	B	0	2013
+s	Banshee: Origins	https://image.tmdb.org/t/p/w185/2sDcs5S73hfDVF5dokYW9fRtEGj.jpg	B	0	2013
+s	Baptiste	https://image.tmdb.org/t/p/w185/xgu7gih8wYtd4As95uDhVajjkM4.jpg	B	0	2019
+s	Bar do Gogó	https://image.tmdb.org/t/p/w185/rFgElzlIA0pzg7g2czvFAXVXyQy.jpg	B	0	2023
+s	Barakamon	https://image.tmdb.org/t/p/w185/6V0Ko7e1KWoW9v82t6acQ04iMrZ.jpg	B	0	2014
+s	Barbapapa Uma Grande Familia	https://image.tmdb.org/t/p/w185/kCfUwhv6biJ8lnRAVw6TZswZsj2.jpg	B	0	2020
+s	Barbearia do Pão	https://image.tmdb.org/t/p/w185/wVieeabAjMxgvQ3y06JIxfXocfH.jpg	B	0	2019
+s	Barbie Dreamhouse Adventures: Go Team Roberts	https://image.tmdb.org/t/p/w185/jeYIRekZ6jTBUiEoefj4qEsttvI.jpg	B	0	2019
+s	Barbie: Dreamhouse Adventures	https://image.tmdb.org/t/p/w185/6MraV12DdZjQEgQztjTQ2s9t5CK.jpg	B	0	2018
+s	Barbie: It Takes Two	https://image.tmdb.org/t/p/w185/4KFeoNVIAKKxETRrbika8mAbswl.jpg	B	0	2022
+s	Barbie: Life in the Dreamhouse	https://image.tmdb.org/t/p/w185/c7HIZXKDaDekFAIcWU7bxP8cTv6.jpg	B	0	2012
+s	Barbie: Um Toque de Mágica		B	0	2023
+s	Barca de Palavras	https://image.tmdb.org/t/p/w185/kBqEznvZJFukkH8YZsOM5SruLa6.jpg	B	0	2016
+s	Barganha	https://image.tmdb.org/t/p/w185/hbNqMzxlsAHOVIBiw2ztRDK7Ofv.jpg	B	0	2022
+s	Barra Brava	https://image.tmdb.org/t/p/w185/wVsbOle5wUEEX127yD7kxXAFKvW.jpg	B	0	2020
+s	Barra Bravas	https://image.tmdb.org/t/p/w185/wVsbOle5wUEEX127yD7kxXAFKvW.jpg	B	0	2020
+s	Barrabrava	https://image.tmdb.org/t/p/w185/tqbHtvD89gmc8Sk1xP0gb58AAHS.jpg	B	1	2023
+s	Barracuda Queens	https://image.tmdb.org/t/p/w185/gnlWpchunjLzgFXt2KVJZT4Jonf.jpg	B	1	2023
+s	Barrados no Baile	https://image.tmdb.org/t/p/w185/HPGrWzYfFpIvQQtTl38YMUcjGM.jpg	B	1	1990
+s	Barrados no Baile: Nova Geração	https://image.tmdb.org/t/p/w185/wGnQy3PaadehKQ996FTB7KxZrMP.jpg	B	1	2008
+s	Barras Invisiveis	https://image.tmdb.org/t/p/w185/lldjWTEGkSxkxNKe7PfsOE7LhEr.jpg	B	1	2024
+s	Barriga de Aluguel	https://image.tmdb.org/t/p/w185/u6yZJbfbkJocgRggeKeMvhqkeFo.jpg	B	1	1990
+s	Barry	https://image.tmdb.org/t/p/w185/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg	B	1	2018
+s	BARTENDER Glass of God	https://image.tmdb.org/t/p/w185/9GKw0yE8TNW8Gme4FOvvNdx0bnn.jpg	B	0	2024
+s	Barão 40	https://image.tmdb.org/t/p/w185/m9X80NGGMk2sp19mDXl5IhWGwJX.jpg	B	1	2022
+s	Baseado Numa História Real	https://image.tmdb.org/t/p/w185/ju8ebFZ6VpH1ltR9DCu8kC23pFW.jpg	B	1	2023
+s	Basilisk	https://image.tmdb.org/t/p/w185/dHW4ZNEZDpUmkd8MOoGVnXkaNER.jpg	B	1	2005
+s	Baskets	https://image.tmdb.org/t/p/w185/kkbttiaCH1brriYAoBFVvNHHOcn.jpg	B	1	2016
+s	Bass ex Machina	https://image.tmdb.org/t/p/w185/y9c1AwrldWRsY9edSf21cOgbI0h.jpg	B	1	2026
+s	BASTARD!!	https://image.tmdb.org/t/p/w185/pKL0ukVXsCKyMpbuhlkKsGFSTnU.jpg	B	0	2022
+s	Bastidores da Memória - Rio de Janeiro	https://image.tmdb.org/t/p/w185/bi6iQqPx6XcvIzqkfHYmMGlLZCf.jpg	B	1	2021
+s	Bastidores de uma Conspiração	https://image.tmdb.org/t/p/w185/mD2hwHku220zLIMDTnO8byCYpiI.jpg	B	1	2023
+s	Bastidores do Pop: O Esquema das Boy Bands	https://image.tmdb.org/t/p/w185/2ZvpH7CW9bcTGrgZcwUUE2LDrWX.jpg	B	1	2024
+s	Bat Familia	https://image.tmdb.org/t/p/w185/tELm4SVadpetgGj0cczLl2NG6Q2.jpg	B	1	2025
+s	Batalha Bilionária: O Caso Google Earth	https://image.tmdb.org/t/p/w185/vI6LRqzv3hqehyuOEpl7glQUqJS.jpg	B	1	2021
+s	Batalha das Comidinhas	https://image.tmdb.org/t/p/w185/27DXPlKE4bcsalvgzPg8FvkNogE.jpg	B	1	2021
+s	Batalha das Solteiras	https://image.tmdb.org/t/p/w185/gxOLu1i4ZJANvPREGb5JAqFaA4d.jpg	B	1	2024
+s	Batalha de Açúcar: Natal	https://image.tmdb.org/t/p/w185/tGPwA5tVv04itJUV0ltYHpjgFY4.jpg	B	1	2019
+s	Batalha de Influencers	https://image.tmdb.org/t/p/w185/ee2b9lDgdcQcZ8yPa6bMsH7j32Z.jpg	B	1	2024
+s	Batalha de Massas	https://image.tmdb.org/t/p/w185/1FRtrTzbqAVNLYfKSAwftJ7txSP.jpg	B	1	2025
+s	Batalha do Churrasco	https://image.tmdb.org/t/p/w185/Z5H0AFYkea80S5QFo6HQ3q5hPs.jpg	B	1	2019
+s	Batalha dos Alfas	https://image.tmdb.org/t/p/w185/iMIRdpaAVLOaF6TDtqVPHwenLbR.jpg	B	1	2022
+s	Batalha dos Confeiteiros: América Latina	https://image.tmdb.org/t/p/w185/e5fL6kuVjBRMnnXDIsV6O99yXet.jpg	B	1	2014
+s	Batalha dos Cozinheiros America Latina	https://image.tmdb.org/t/p/w185/4NYXW6vLAv7TdrUSEiDeEmUxwc3.jpg	B	1	2016
+s	Batalha Makers Brasil	https://image.tmdb.org/t/p/w185/udajQI6Gv0Bswhps47fzeoIpX0d.jpg	B	1	2019
+s	Batalha pelo Céu	https://image.tmdb.org/t/p/w185/tHtGWzRS1zdlAYnY2rpKsRJ5bJa.jpg	B	1	2023
+s	Bate Coração	https://image.tmdb.org/t/p/w185/q6wMVG6dYAI9nORmRKsUYLQ8Lyq.jpg	B	1	2023
+s	Bate Papo BBB	https://image.tmdb.org/t/p/w185/zQE1lbWHd2jye3ALw06wOMUxv1R.jpg	B	1	2017
+s	Bateau Mouche: O Naufrágio da Justiça	https://image.tmdb.org/t/p/w185/bBwp5AjofA5qfE0jxa1CFVNolpd.jpg	B	1	2025
+s	Batman do Futuro	https://image.tmdb.org/t/p/w185/eZBw3lSgGVXnONV5BDhyVcD02aj.jpg	B	1	1999
+s	Batman e Robin	https://image.tmdb.org/t/p/w185/6vbxUh6LWHGhfuPI7GrimQaXNsQ.jpg	B	1	1966
+s	Batman: A Série Animada	https://image.tmdb.org/t/p/w185/nmL9VZi6eTX1zhhGRUVMOycS7bx.jpg	B	1	1992
+s	Batman: Cruzado Encapuzado	https://image.tmdb.org/t/p/w185/fwGsqQHeO7VcWiam3v2gp5HIzwj.jpg	B	1	2024
+s	Batman: Os Bravos e Destemidos	https://image.tmdb.org/t/p/w185/gTit8fYeQ0kp9FKFnsh9HQapbhT.jpg	B	1	2008
+s	Battle Camp	https://image.tmdb.org/t/p/w185/wuSaLjPrTagk892fEywXHA6i8Xu.jpg	B	1	2025
+s	Battle Creek	https://image.tmdb.org/t/p/w185/5oqPaAiwflr1o4PlNvkAGRC9DCX.jpg	B	1	2015
+s	Battle Game in 5 Seconds	https://image.tmdb.org/t/p/w185/vSAEYOen3HnXGLl1qTFifLrBOXt.jpg	B	1	2021
+s	Battle Girl High School: Battle Girl Project	https://image.tmdb.org/t/p/w185/vdngCetchUoxvBmWerIWu9UX8Kk.jpg	B	0	2017
+s	Battle Spirits: Burning Soul	https://image.tmdb.org/t/p/w185/pgSJrnncTdBcJnIT8YmH9oxbZQU.jpg	B	1	2015
+s	Battlestar Galactica	https://image.tmdb.org/t/p/w185/99PJSbcO2LeM10uOGWeFihNp77j.jpg	B	1	2004
+s	Batwheels	https://image.tmdb.org/t/p/w185/2BY0gFzJfVMAJkYameynkOkHcA1.jpg	B	1	2022
+s	Batwoman	https://image.tmdb.org/t/p/w185/1TMhq40rdP7BOgOdSTDq6rhcSPq.jpg	B	1	2019
+s	Baylen: Uma Vida sem Filtro	https://image.tmdb.org/t/p/w185/ngvqkwMXGTfNL5FxLltXL0FPipM.jpg	B	1	2025
+s	Baymax!	https://image.tmdb.org/t/p/w185/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg	B	1	2022
+s	BBB Tá On	https://image.tmdb.org/t/p/w185/dFAzVMwHq2NlU0J9XknRfzobeOi.jpg	B	0	2023
+s	BBB: O Documentário		B	0	2025
+s	BBK/BRNK	https://image.tmdb.org/t/p/w185/8IkRV2dgitDErodTcgMhhSGXDQ1.jpg	B	0	2016
+s	Beach Boys		B	1	
+s	Beach Life	https://image.tmdb.org/t/p/w185/lMPc5596jxPiUYdd7hP3vLUEcfE.jpg	B	1	2024
+s	Beakman's World: O Mundo de Beakman	https://image.tmdb.org/t/p/w185/x6wXEkbyhwh98kFWPtfjn5EdVHu.jpg	B	1	1992
+s	BEARBRICK	https://image.tmdb.org/t/p/w185/8QNmKKMhmjmSlQRtXQ0g1gIu7cM.jpg	B	0	2025
+s	Beartown	https://image.tmdb.org/t/p/w185/aZzVvUKpXDAEok1o0pPJOUSaBzs.jpg	B	1	2020
+s	Beast Games	https://image.tmdb.org/t/p/w185/cS9OE5qZDpZkUhrOBX6hnGZp1z1.jpg	B	1	2024
+s	Beast Tamer	https://image.tmdb.org/t/p/w185/zR4to7glpmL6nTBW0ZkrrKGtk5K.jpg	B	1	2022
+s	Beast Wars II: Super Life-Form Transformers	https://image.tmdb.org/t/p/w185/3Pj9UHvf5qvKDLzgZ2ekVkqIQp7.jpg	B	1	1998
+s	BEASTARS - O Lobo Bom	https://image.tmdb.org/t/p/w185/jJHykaBex66D01wlfPx0tcyEQ8E.jpg	B	0	2019
+s	Beat Bugs	https://image.tmdb.org/t/p/w185/wD8ghmK6oV0XxhvZlqI0tO9xIub.jpg	B	1	2016
+s	BEAT RUNNERS	https://image.tmdb.org/t/p/w185/kRErgFugDUqOKSvtfX9YjeN5BZ9.jpg	B	0	2026
+s	Beatless	https://image.tmdb.org/t/p/w185/2PtN9nZJYEXiklRe1T5DxwIKED9.jpg	B	1	2018
+s	Beautiful Mind	https://image.tmdb.org/t/p/w185/50DF27IJVz2cB4hFkuQb6geTUxE.jpg	B	1	2016
+s	Beauty in Black	https://image.tmdb.org/t/p/w185/qTZ4sYqgbxTBeIPOzw63H52Qqx2.jpg	B	1	2024
+s	Beavis e Butt-Head	https://image.tmdb.org/t/p/w185/lo0rRXOK2AEVzahr9QzdGmolNQc.jpg	B	1	2022
+s	Bebidas do Mundo com Shay Mitchell		B	1	2024
+s	Bebidas, Apostas e Sexo	https://image.tmdb.org/t/p/w185/nbnyX6jc6a4j07tPjyKVuFVIbs1.jpg	B	1	2022
+s	Bebê a Bordo	https://image.tmdb.org/t/p/w185/3fR3JKMrM4sSbpK92PnvpSqmO0w.jpg	B	1	1988
+s	Bebê Rena	https://image.tmdb.org/t/p/w185/5Qsao5QaFFu3BlFgUhB5asp4dzb.jpg	B	1	2024
+s	Bebês em Foco	https://image.tmdb.org/t/p/w185/m3vDzamSJDHdzMs7RVaPenhJcXi.jpg	B	1	2020
+s	Beckham	https://image.tmdb.org/t/p/w185/y9d3trMAczZWFqYvGSW6V695vf3.jpg	B	1	2023
+s	Beckham: Salve Nosso Time	https://image.tmdb.org/t/p/w185/9VAWvuIMBXbBTu2m7oGP9ujvrdc.jpg	B	1	2022
+s	Becoming Elizabeth	https://image.tmdb.org/t/p/w185/c8FMSLUGf4YcVLlPZpEWNc9V0wd.jpg	B	1	2022
+s	Bee e o Gatiorrinho	https://image.tmdb.org/t/p/w185/g3NPGc4sxguaxjxVxvEG6CWZLtv.jpg	B	1	2014
+s	Beelzebub	https://image.tmdb.org/t/p/w185/pKD21lpNb6LzdXi3FfqDirxPGEo.jpg	B	1	2011
+s	Beethoven	https://image.tmdb.org/t/p/w185/m9mp31hI22lCCEA7INKIjmGNnby.jpg	B	1	1994
+s	Beforeigners: Os Visitantes	https://image.tmdb.org/t/p/w185/bQsPJa6Y1JNPmeJS6HTSU9MvPwY.jpg	B	1	2019
+s	Behind Cut	https://image.tmdb.org/t/p/w185/vMVpZuEOL3sbU3A7rjWO1LpTyg3.jpg	B	1	2021
+s	Behind the Music		B	1	2021
+s	Behind Your Touch	https://image.tmdb.org/t/p/w185/h04dFQwpXXDLfFRK6ZONjtR4HDT.jpg	B	1	2023
+s	Beijo Brincalhão		B	1	2010
+s	Beijo Explosivo	https://image.tmdb.org/t/p/w185/kdVqCFaENSuXI97oaDnFeciJG4j.jpg	B	1	2025
+s	Beijo-Beijo	https://image.tmdb.org/t/p/w185/xpVN4ILZzwBZ3vJp2iDoQ6uBQf1.jpg	B	1	2011
+s	Bel-Air	https://image.tmdb.org/t/p/w185/nyMSWgmePY4I3rJGcwaXzXhIChf.jpg	B	1	2022
+s	Bela Vida	https://image.tmdb.org/t/p/w185/AgpvFGgpvHbdXIWcZ63amnwfVN4.jpg	B	1	2000
+s	Bela, a Feia	https://image.tmdb.org/t/p/w185/9AL657C8Ou2u9Xh1CH2VKJU3jqN.jpg	B	1	2009
+s	Bela, Recatada e do Lar	https://image.tmdb.org/t/p/w185/8L8oIpqKEUX3GXQkuFn2sBCzHyc.jpg	B	1	2016
+s	Belas Maldições	https://image.tmdb.org/t/p/w185/43nc7lgrrQIbZQl2NbtWwziQfUd.jpg	B	1	2019
+s	Beleza Fatal	https://image.tmdb.org/t/p/w185/gnqG5Ou3esy5OkhEK5w42vdaq9I.jpg	B	1	2025
+s	Beleza Impiedosa	https://image.tmdb.org/t/p/w185/e1qQxVAoqWy4dvOIUvT5c6VF21P.jpg	B	1	2022
+s	Beleza Plástica	https://image.tmdb.org/t/p/w185/zPEdOReKWutI2kpXec1CTWPD5j7.jpg	B	1	2026
+s	Beleza Pura	https://image.tmdb.org/t/p/w185/jLbQtAZVtUpztZFutF4AaKoz0b7.jpg	B	1	2008
+s	Beleza Sombrias	https://image.tmdb.org/t/p/w185/sjkyrNwmsGBg2p57JZl6lTwt3iq.jpg	B	1	2021
+s	Beleza Verdadeira	https://image.tmdb.org/t/p/w185/g7ocbs1UieVybM3kypqXBfPczaL.jpg	B	1	2020
+s	Beleza Verdadeira [239779]	https://image.tmdb.org/t/p/w185/ewI0MbWGfal6DtPTOgMTqruhMq0.jpg	B	1	
+s	Belgravia	https://image.tmdb.org/t/p/w185/glwPmxzDI3cbHOeFvHVohLpbcDb.jpg	B	1	2020
+s	Bella e os Bulldogs	https://image.tmdb.org/t/p/w185/tiVLc4ICHDq68C6Z5v24ggAhCHa.jpg	B	1	2015
+s	Belo: Perto Demais da Luz	https://image.tmdb.org/t/p/w185/grl37soCx4hzRQSIdCCu0J0XQoi.jpg	B	1	2024
+s	Below Deck	https://image.tmdb.org/t/p/w185/xMkYEWMGB7F7YfzJ24DPXoDj8vo.jpg	B	1	2013
+s	Below Deck Down Under		B	1	2022
+s	Belíssima	https://image.tmdb.org/t/p/w185/yViZbC40QzZ8uYZhHHVS185N3W2.jpg	B	1	2005
+s	Bem Juntinhos	https://image.tmdb.org/t/p/w185/u1Y5bJ2PLgeTBgayRVOFVmbSKNY.jpg	B	1	2021
+s	Bem-vindo a Utmark		B	1	
+s	Bem-vindo ao consultório de Irabu	https://image.tmdb.org/t/p/w185/gbfORJjQNJKdl2uhTzbvV8KDsFI.jpg	B	0	2009
+s	Bem-vindo à Família Plath	https://image.tmdb.org/t/p/w185/jKNKJn94n1pQq5aGEweXTXpsIhj.jpg	B	1	2019
+s	Bem-Vindos ao Clube da Sedução	https://image.tmdb.org/t/p/w185/n7Xfm5ueePQGDsQadtc0AJCfkPC.jpg	B	1	2022
+s	Bem-Vindos ao El Bulli		B	1	2026
+s	Bem-vindos ao Wrexham	https://image.tmdb.org/t/p/w185/s7RjBhxEqvXYCNNs6rMi6VGwQ27.jpg	B	1	2022
+s	Bem-vindos ao Éden	https://image.tmdb.org/t/p/w185/vXVwZmjfqfAmEOqbvj5UZJSe6WC.jpg	B	1	2022
+s	Bem-Vindos à Austrália	https://image.tmdb.org/t/p/w185/aUGfSkKDmldCnmOjlesgkqP2uGO.jpg	B	1	2023
+s	Bem-vindos à Terra	https://image.tmdb.org/t/p/w185/6tJMH9Qjbefj5kLoIeNcyR6Z4Ep.jpg	B	1	2021
+s	Bem-Vindos à Vizinhança	https://image.tmdb.org/t/p/w185/zwiiHRRsNP9ngb53yjC6R4jicSR.jpg	B	1	2022
+s	Ben 10	https://image.tmdb.org/t/p/w185/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg	B	1	2005
+s	Ben 10: Força Alienígena	https://image.tmdb.org/t/p/w185/h49Jc6onlySVTI2Tb9HFxr0exfV.jpg	B	1	2008
+s	Ben 10: Omniverse	https://image.tmdb.org/t/p/w185/Re9I5tauOspaJxYCIqRqavKT4F.jpg	B	1	2012
+s	Ben 10: Supremacia Alienígena	https://image.tmdb.org/t/p/w185/kP5ymRF6kFvox4CFJCEBK0NnSLq.jpg	B	1	2010
+s	Ben Hur	https://image.tmdb.org/t/p/w185/ejsJlDNpZDAKJN1ERa0zrz6MRHA.jpg	B	1	2010
+s	Ben-Hur: A Série	https://image.tmdb.org/t/p/w185/kZtYlwXBbTYuC177PeAQXKOyCBz.jpg	B	1	2026
+s	Ben-To	https://image.tmdb.org/t/p/w185/e9xpu2aYuAbqLuVykBQ4yagV4dj.jpg	B	1	2011
+s	Benjaman Kyle: O Homem Sem Identidade	https://image.tmdb.org/t/p/w185/m8wbPLkDANOWkkZcIzscQxjQrVi.jpg	B	1	2026
+s	Bento e Totó		B	1	
+s	Beorne Show	https://image.tmdb.org/t/p/w185/cDeAO6i4B070qODfkt4vjrEvzdC.jpg	B	1	2026
+s	Bergerac	https://image.tmdb.org/t/p/w185/1ZarXE2TfNYPl1ojXWov8wuqJTY.jpg	B	1	1981
+s	Berlim	https://image.tmdb.org/t/p/w185/aOv5c4PJmQn3sBdrGVThVIyxQpH.jpg	B	1	1945
+s	Berlim e a Dama com Arminho	https://image.tmdb.org/t/p/w185/m88fQoaNmGmHIzM3o21f6IrocTk.jpg	B	1	2026
+s	Berlim: 1945	https://image.tmdb.org/t/p/w185/pPubr9KgAyJap0w565U4Z25Yogn.jpg	B	1	1945
+s	Bernard-jou Iwaku.	https://image.tmdb.org/t/p/w185/lQ5BQTNRihmou1SmeIVL6MVDYOF.jpg	B	1	2016
+s	Bernie Madoff O Golpista de Wall Street	https://image.tmdb.org/t/p/w185/2kfwysP3Zj9Ui82AbYjo2pW2g25.jpg	B	1	2023
+s	Berserk	https://image.tmdb.org/t/p/w185/qsxalXLXwGqjlxG6PXfVeXYIMeu.jpg	B	1	1997
+s	Berço de Ouro	https://image.tmdb.org/t/p/w185/wymyH1yg2AeajEy98BQK1IMj1Md.jpg	B	2	2025
+s	Best Medicine	https://image.tmdb.org/t/p/w185/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg	B	2	2026
+s	Betaal	https://image.tmdb.org/t/p/w185/mhHzaSZVrltLOwCSCeKC3nXGMV1.jpg	B	2	2020
+s	Betinho: No Fio da Navalha	https://image.tmdb.org/t/p/w185/yPij9AR7HxDptwsJ1qXpcNdanzF.jpg	B	2	2023
+s	Betrayal	https://image.tmdb.org/t/p/w185/izEtHQS7WNZISy50NW97MXwRQSe.jpg	B	2	2013
+s	Betrayal: Segredos e Mentiras	https://image.tmdb.org/t/p/w185/4IAYXZNK1H32RIRH26INSHs8Bmv.jpg	B	2	2026
+s	Betrothed to My Sister's Ex	https://image.tmdb.org/t/p/w185/kwV4MylQoDhz14Qd54z3Hq4qppf.jpg	B	2	2025
+s	Better Call Saul	https://image.tmdb.org/t/p/w185/tFCPd8nOqrxjKpTs0ZAdPRydQFR.jpg	B	2	2015
+s	Better Than Us	https://image.tmdb.org/t/p/w185/lD1tBU6ghCz1HfsbLXqUGnNAlgy.jpg	B	2	2018
+s	Better Things	https://image.tmdb.org/t/p/w185/oydV7sWkFSBvHK57DfbPZzz4aDJ.jpg	B	2	2016
+s	Betty em Nova York	https://image.tmdb.org/t/p/w185/jkML2CvCbK1WPPGqx8ch2X6VtHQ.jpg	B	2	2019
+s	Betty, a Feia	https://image.tmdb.org/t/p/w185/iEBOiXiDGaxVR6w8aKgG5MEusuO.jpg	B	2	1999
+s	Betty, A Feia - A História Continua	https://image.tmdb.org/t/p/w185/1ke3hmcDMfSObDuZvwwKBpuBUn6.jpg	B	2	2024
+s	Between	https://image.tmdb.org/t/p/w185/5MvJDbbgG3xUSsFRG9i1uG6rxAe.jpg	B	2	2015
+s	Between Lands	https://image.tmdb.org/t/p/w185/9CoArNRTXUxiaGvR8CUX59jRB6k.jpg	B	2	2023
+s	Between the Sky and Sea	https://image.tmdb.org/t/p/w185/5I2cVh7XmuV8kowLvLsGwfGcc56.jpg	B	2	2018
+s	Beyblade	https://image.tmdb.org/t/p/w185/nIJC8EUydKMXf0Xy8qd4nCqrQGa.jpg	B	2	2001
+s	Beyblade Burst	https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg	B	2	2016
+s	Beyblade Burst Rise	https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg	B	2	2016
+s	Beyblade Burst Turbo	https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg	B	2	2016
+s	Beyblade Burst: Surge	https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg	B	2	2016
+s	Beyblade X	https://image.tmdb.org/t/p/w185/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg	B	2	2023
+s	Beyblade: Metal Fusion	https://image.tmdb.org/t/p/w185/8WWTb5sVADcxar0RXUJRE4XBB5L.jpg	B	2	2009
+s	Beyond the Boundary	https://image.tmdb.org/t/p/w185/h99ADMiMZ6h7f8g4Y07WEgle7hT.jpg	B	2	2013
+s	BIA	https://image.tmdb.org/t/p/w185/1Sh0lfkssqiBnGCNiE3A8Psfd75.jpg	B	0	2019
+s	Bicampeas	https://image.tmdb.org/t/p/w185/7xuYyTqM3TMvu8sg7blDRJPHzKq.jpg	B	2	2024
+s	Bicrossers		B	2	1985
+s	Biduzidos	https://image.tmdb.org/t/p/w185/phrRoWxoOZTlZxy1V2MDtIfvGgL.jpg	B	2	2018
+s	Big Ang		B	2	
+s	Big Bang: A Teoria	https://image.tmdb.org/t/p/w185/1oODZKc1dpQZvtZPaZVWR11dzEI.jpg	B	2	2007
+s	Big Blue		B	2	2021
+s	Big Blue: O Grande Oceano	https://image.tmdb.org/t/p/w185/si7lEf4yMaVw3IwRUnjvyq4mdXd.jpg	B	2	2021
+s	Big Brother Brasil	https://image.tmdb.org/t/p/w185/7n7uoEiIcpZkEFNZ83PFPrQzoaR.jpg	B	2	2002
+s	Big Brother Brasil A Eliminacao	https://image.tmdb.org/t/p/w185/hLpMcLL96VG8S8BSrKVbLVUkczI.jpg	B	2	2003
+s	Big Little Brawlers	https://image.tmdb.org/t/p/w185/bp0r9LrZeC4Rd0D4BBKnl1sIEYO.jpg	B	2	2024
+s	Big Little Lies	https://image.tmdb.org/t/p/w185/tlyvx2sgSdDgxP1a9JLMngOpOGG.jpg	B	2	2017
+s	Big Mouth	https://image.tmdb.org/t/p/w185/wK4wmV6ruhShWcbFzp59JETAjaz.jpg	B	2	2017
+s	Big Mouth: De Vigarista a Vingador	https://image.tmdb.org/t/p/w185/iZOUjCzZdfQDvxaCqZZy5Vp4m90.jpg	B	2	2022
+s	Big Nate	https://image.tmdb.org/t/p/w185/mvo5zgYvcvH0XscuSu4MLg6UlCw.jpg	B	2	2022
+s	Big Shot: Treinador de Elite	https://image.tmdb.org/t/p/w185/AoKpuxNBahqi9bHDgVUtAfUB5RS.jpg	B	2	2021
+s	Big Sky	https://image.tmdb.org/t/p/w185/4CUK42x0TvcWvuRXfjAFQlCeRdf.jpg	B	2	2020
+s	Big Time Rush	https://image.tmdb.org/t/p/w185/34y5JjZYj2paoxA0RXEppU5LRpb.jpg	B	2	2009
+s	Big Vape	https://image.tmdb.org/t/p/w185/dI0kGcAZ3SLikVYmfxkkdbKa68d.jpg	B	2	2023
+s	Big Vape The Rise and Fall of Juul	https://image.tmdb.org/t/p/w185/dI0kGcAZ3SLikVYmfxkkdbKa68d.jpg	B	2	2023
+s	Bikini Warriors	https://image.tmdb.org/t/p/w185/5Rw670afDjPI99jUJ6pC61O4GqR.jpg	B	2	2015
+s	Bilardo: O Doutor do Futebol	https://image.tmdb.org/t/p/w185/9UQiJJp5gsa2lwstCatnLzvOUD.jpg	B	2	2022
+s	Bill Russell: Lenda da NBA	https://image.tmdb.org/t/p/w185/xF0VXgGjivK05HNjcfV1X5ZZ76M.jpg	B	2	2023
+s	Billions	https://image.tmdb.org/t/p/w185/edwYPQdZE998d748AdwWLsfy0rl.jpg	B	2	2016
+s	Billy the Kid	https://image.tmdb.org/t/p/w185/hwPPA0sqlU9kGRHDDyl4cVp4Vum.jpg	B	2	2022
+s	Binbou Shimai Monogatari	https://image.tmdb.org/t/p/w185/vgzRbyaUkemyndhyouWRmrf8TeE.jpg	B	2	2006
+s	Binbougami Ga!	https://image.tmdb.org/t/p/w185/3gmBRiWz8Elnb1VoRHehhYtd0sj.jpg	B	2	2012
+s	Binchou-tan	https://image.tmdb.org/t/p/w185/aomKEJOmlqfWlF6T0w2YftUFRW8.jpg	B	2	2006
+s	Biohackers	https://image.tmdb.org/t/p/w185/xjcOhP2ETe8q3Zm0aIiKWJyp85x.jpg	B	2	2020
+s	Biologia Avançada	https://image.tmdb.org/t/p/w185/9fXt7kxYYrU5Vz2Diw0McFNaggD.jpg	B	2	2018
+s	Bipolar	https://image.tmdb.org/t/p/w185/7TXWDEHQmYO4K3Ots0O4k6H5kSv.jpg	B	2	2010
+s	Birdgirl	https://image.tmdb.org/t/p/w185/vL4O0WQG4P4O8MpbmIRrVUFNMGC.jpg	B	2	2021
+s	Birdie Wing -Golf Girls' Story	https://image.tmdb.org/t/p/w185/ey4pyW8RVAvoh2Zxs2xj5h0z66e.jpg	B	2	2022
+s	Bitch	https://image.tmdb.org/t/p/w185/b3zagQAHUUePg29xjp9SYoxtsv7.jpg	B	2	
+s	Bittersweet Love	https://image.tmdb.org/t/p/w185/8cp0T45VlImvWqnuJXxTEoDwKjG.jpg	B	2	2026
+s	Bizaardvark	https://image.tmdb.org/t/p/w185/r3zf9m6nvK55KhMukTqAg5rVEW7.jpg	B	2	2016
+s	Black		B	2	
+s	Black Bird	https://image.tmdb.org/t/p/w185/qu312pwM61NPTr7nexvovCClDNP.jpg	B	2	2022
+s	Black Blood Brothers	https://image.tmdb.org/t/p/w185/tAA1BKAqpRtnemHL8zF4cG7NtYn.jpg	B	2	2006
+s	Black Box	https://image.tmdb.org/t/p/w185/bjfxUhq0IflP9OOsZ19SOVAmhDR.jpg	B	2	2014
+s	Black Bullet	https://image.tmdb.org/t/p/w185/40VOiJkEVsF6cYeOtGE088VFwUw.jpg	B	2	2014
+s	Black Butler	https://image.tmdb.org/t/p/w185/tfjvfipG4FoKOeG3rpDuGWIvx4k.jpg	B	2	2008
+s	Black Cat	https://image.tmdb.org/t/p/w185/hCthQWb3xojDhgsm1c9LJVS0zbl.jpg	B	2	2024
+s	Black Clover	https://image.tmdb.org/t/p/w185/p3rUhlE81nWxPqpPR8F2u7a01Tl.jpg	B	2	2017
+s	Black Doves	https://image.tmdb.org/t/p/w185/79W18euAuGY6BnL6sPxRUoZcCIK.jpg	B	2	2024
+s	Black Dynamite	https://image.tmdb.org/t/p/w185/o1E5J4QQ3ATBpns69LR5FQy1QJI.jpg	B	2	2012
+s	Black Earth Rising	https://image.tmdb.org/t/p/w185/77MPYFMYiMi0PFXk1Kr5Nv9yaO7.jpg	B	2	2018
+s	Black ish	https://image.tmdb.org/t/p/w185/ga1zJ6UejPIfyL8BA22pK6dqsC8.jpg	B	2	2014
+s	Black Kamen Rider	https://image.tmdb.org/t/p/w185/Eoa5QzCTRgw44Y4MibXUV4HBCY.jpg	B	2	1987
+s	Black Knight	https://image.tmdb.org/t/p/w185/u7uMGI5snUDMOzaHC3J59wFPSqW.jpg	B	2	2023
+s	Black Lagoon	https://image.tmdb.org/t/p/w185/PTmMkCIMZ8m0Dc1FtEkVRZ12r3.jpg	B	2	2006
+s	Black Mirror	https://image.tmdb.org/t/p/w185/aCTL24B8ZuiI2osMwoUI5rqBXoF.jpg	B	2	2011
+s	Black Monday	https://image.tmdb.org/t/p/w185/yidvzRidnDDpLxAXpO7aLNXRsS8.jpg	B	2	2019
+s	Black Narcissus	https://image.tmdb.org/t/p/w185/uYMRWa178FDG5vphxjJSPS9w0BU.jpg	B	2	2020
+s	Black Rabbit	https://image.tmdb.org/t/p/w185/bCBLFjTyu5VYZ17t9AAOfMEiib1.jpg	B	2	2025
+s	Black Rock Shooter: Amanhecer	https://image.tmdb.org/t/p/w185/py3l6upcm5MDnRv7qHLI298qQ7T.jpg	B	2	2022
+s	Black Sails	https://image.tmdb.org/t/p/w185/x5eig1VHG1a5dSx5cwkFeQh3SCa.jpg	B	2	2014
+s	Black Snow	https://image.tmdb.org/t/p/w185/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg	B	2	2023
+s	Black Space	https://image.tmdb.org/t/p/w185/7BVj1ZiyyvDgehefwRsEXi3tWVc.jpg	B	2	2020
+s	Black Summer	https://image.tmdb.org/t/p/w185/d27fZpY8jSZDOs1k0JCL0RY0b94.jpg	B	2	2019
+s	Black Summoner	https://image.tmdb.org/t/p/w185/7Tz42T9L9zjM6u0rqPQicmYQmH6.jpg	B	2	2022
+s	BLACK TORCH	https://image.tmdb.org/t/p/w185/m0Y86byoQXcxbYPdg4pQ8feEjE1.jpg	B	0	2026
+s	Black Trick	https://image.tmdb.org/t/p/w185/A0cGHrGw8Ts3Ckvw21nx0T4wiCV.jpg	B	2	2026
+s	BLACK TRICK The Lawyer Who Controls Justice	https://image.tmdb.org/t/p/w185/A0cGHrGw8Ts3Ckvw21nx0T4wiCV.jpg	B	0	2026
+s	Blackout: Tarde Demais	https://image.tmdb.org/t/p/w185/A7VpDupmdlQgzAOPdgSHL4c5d1y.jpg	B	2	2021
+s	Black★Rock Shooter		B	2	
+s	Blade & Soul		B	2	
+s	Blade of the Immortal	https://image.tmdb.org/t/p/w185/nDl7kKonPMQwhs7apbUdWvrh71u.jpg	B	2	2008
+s	Blade Runner		B	2	2099
+s	Blade Runner 2099	https://image.tmdb.org/t/p/w185/8Huo5JEmtKV03VTzq50lYVDbD4N.jpg	B	2	2099
+s	Blade – A Lâmina do Imortal		B	2	
+s	Blade: A Série	https://image.tmdb.org/t/p/w185/2XL1XAkk4ZGUmtbc8YDfWG7LX24.jpg	B	2	2006
+s	Bladedance of Elementalers	https://image.tmdb.org/t/p/w185/4zbUJBbk1I2Sk6JRN4J9hXNhwiY.jpg	B	2	2014
+s	Blanca	https://image.tmdb.org/t/p/w185/ygLft4UvzyeMUZegHNwcCKo7TgG.jpg	B	2	2021
+s	BlazBlue Alter Memory	https://image.tmdb.org/t/p/w185/wmC3YkMj5SbnZv1e9uS1WU01Xws.jpg	B	2	2013
+s	Blaze and the Monster Machines	https://image.tmdb.org/t/p/w185/nvN6Zq12I2gtGgIH2DDzgOuqdM3.jpg	B	2	2014
+s	Blaze e os Monster Machines		B	2	
+s	Bleach	https://image.tmdb.org/t/p/w185/dx28DE7EgLy0FatOvnaUg0k9j92.jpg	B	2	2004
+s	Bleach: Thousand-Year Blood War	https://image.tmdb.org/t/p/w185/dx28DE7EgLy0FatOvnaUg0k9j92.jpg	B	2	2025
+s	Blend S	https://image.tmdb.org/t/p/w185/slrd0u0lHoQlTTpy7U0A62iWGxB.jpg	B	2	2017
+s	Blindspotting	https://image.tmdb.org/t/p/w185/igf2O23e4Jbc9QzI6vIPnxLhvvQ.jpg	B	2	2021
+s	Bling Ring: A História por Trás dos Roubos	https://image.tmdb.org/t/p/w185/306hW70SusXtnpqTHxIyaUmmTMV.jpg	B	2	2022
+s	Blinky Bill	https://image.tmdb.org/t/p/w185/zYtRLOo218EegHh2loeJ70jql6J.jpg	B	2	1993
+s	Blippi e As Profissões	https://image.tmdb.org/t/p/w185/8dvEwHSBdb1HnAqW92hkS5SoGEa.jpg	B	2	2025
+s	Blippi Wonders	https://image.tmdb.org/t/p/w185/7uQIxacaoTsXI3eAHnvwmwCSy3b.jpg	B	2	2021
+s	Blockbuster	https://image.tmdb.org/t/p/w185/1seIJ8wIKo3KXp7hnwS5wj69U8M.jpg	B	2	2022
+s	Blogueirinha Entrevista	https://image.tmdb.org/t/p/w185/duPN1Uk6OHc84jTpBN2c4zbqgtg.jpg	B	2	2026
+s	Blood	https://image.tmdb.org/t/p/w185/7IVCA6xcEYT0OwsyyD5q5pvBnKK.jpg	B	2	2005
+s	Blood Blockade Battlefront	https://image.tmdb.org/t/p/w185/uOUn6sBwkUjD72e9uf4F6nVfBRv.jpg	B	2	2015
+s	Blood Lad	https://image.tmdb.org/t/p/w185/2JmtUtysPQnSpZTpvlZ1rVsnStm.jpg	B	2	2013
+s	Blood Machines	https://image.tmdb.org/t/p/w185/63YJqpUJZ1d6JmeRawLMy4yYKsN.jpg	B	2	2020
+s	Blood-C	https://image.tmdb.org/t/p/w185/5Mn9uQf5mqZ4ZqsZoi7oCcQslUj.jpg	B	2	2011
+s	Bloom Life	https://image.tmdb.org/t/p/w185/hUQreV2LckQi25NTSIIGTP3yiJK.jpg	B	2	2026
+s	Blossom	https://image.tmdb.org/t/p/w185/qZVQ73nf4N43LLvKzs0cSkXRne5.jpg	B	2	1990
+s	Blossoms of power		B	2	
+s	Blossoms Shanghai (2023)	https://image.tmdb.org/t/p/w185/rV1owsdKtXytJ5eFMOOVTze3mrk.jpg	B	2	2023
+s	Blue Archive The Animation	https://image.tmdb.org/t/p/w185/mQUHs5srrBG3VtQkMFjMHnje2TI.jpg	B	2	2024
+s	Blue Box	https://image.tmdb.org/t/p/w185/shXf4cTKUbMpx5AVBKi4V0dMwY3.jpg	B	2	2024
+s	Blue Canvas of Youthful Days	https://image.tmdb.org/t/p/w185/he51AgTDq3cUomzh4qvtBSORst2.jpg	B	2	2024
+s	Blue Exorcist	https://image.tmdb.org/t/p/w185/8TTa91UMjuH3TUqB7dblTZzxSrj.jpg	B	3	2011
+s	Blue Gender	https://image.tmdb.org/t/p/w185/e1fkIjgSiFvW3edqtG9sSaurcFI.jpg	B	3	1999
+s	BLUE LOCK	https://image.tmdb.org/t/p/w185/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg	B	0	2022
+s	Blue Miburo	https://image.tmdb.org/t/p/w185/rADnozoUIkrJKBD1CMBPnOBWoqh.jpg	B	3	2024
+s	Blue Mountain State	https://image.tmdb.org/t/p/w185/lPAOv8kE2AuD4jliyJ6ziKQIAGi.jpg	B	3	2010
+s	Blue Period	https://image.tmdb.org/t/p/w185/uUkcPV1tPxloYShhNiKxqyHuXmK.jpg	B	3	2021
+s	Blue Ridge: A Série	https://image.tmdb.org/t/p/w185/9Q5rWbRdBAKRNLm9uMmyInL4fSH.jpg	B	3	2024
+s	Blue Skies	https://image.tmdb.org/t/p/w185/pui0mhQ3ZutkpeSDGA0UN771ioy.jpg	B	3	2026
+s	Blues de Madrasta e Enteada	https://image.tmdb.org/t/p/w185/pAou4ypOIWg3DBTxESERiO9Vyid.jpg	B	3	2018
+s	Bluey	https://image.tmdb.org/t/p/w185/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg	B	3	2018
+s	Bluff City Law	https://image.tmdb.org/t/p/w185/c4kMxeRENGn7YQVvllqNxIXtaK3.jpg	B	3	2019
+s	BMF	https://image.tmdb.org/t/p/w185/5gUlUufL3fom30qxKawwlWuD7kC.jpg	B	0	2021
+s	BNA	https://image.tmdb.org/t/p/w185/57tccw2UNqgTPxK8fScYTQ1SLrS.jpg	B	0	2020
+s	Boa Noite, Mundo	https://image.tmdb.org/t/p/w185/xoRwMPvORrZKqAvWKA0wm7vR250.jpg	B	3	2023
+s	Boa Sorte, Charlie!	https://image.tmdb.org/t/p/w185/xO0fhj3eWxylkLHYIlV3INTMs7N.jpg	B	3	2010
+s	Boardwalk Empire: O Império do Contrabando	https://image.tmdb.org/t/p/w185/ola5CT2hDKwS3Y3tDXlq1Luqmo1.jpg	B	3	2010
+s	Boate Kiss: A Tragédia de Santa Maria	https://image.tmdb.org/t/p/w185/wOCdlxYhYrDZ9SgCjfK7lSVQ6vB.jpg	B	3	2023
+s	Bob Burnquist: A Lenda do Skate	https://image.tmdb.org/t/p/w185/pIdw0q4WUSPzG0KLJK6GJLeT8VN.jpg	B	3	2024
+s	Bob Esponja Calça Quadrada	https://image.tmdb.org/t/p/w185/yXrtQINkVRyNmfUQFyVG2LuoTqm.jpg	B	3	1999
+s	Bob Zoom	https://image.tmdb.org/t/p/w185/yr83vGcXQmSfzEEOVj44nOrS3oP.jpg	B	3	2012
+s	Bob's Burgers	https://image.tmdb.org/t/p/w185/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg	B	3	2011
+s	Bob, o Construtor	https://image.tmdb.org/t/p/w185/6JdTZ7OlXeTjYirkb4pBWytRXtK.jpg	B	3	1999
+s	Bobby e Giada na Itália	https://image.tmdb.org/t/p/w185/3CHYZSpm7BKVg2u7eyuOGuOdPL1.jpg	B	3	2021
+s	Bobby e Sophie: Delícias à Beira-Mar	https://image.tmdb.org/t/p/w185/xvIZK52ZZ1YIost2ikezkMAMirN.jpg	B	3	2022
+s	Bobs Burgers	https://image.tmdb.org/t/p/w185/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg	B	3	2011
+s	Boca a Boca	https://image.tmdb.org/t/p/w185/lcrSQSKyctpBotO7bAhk53Tvgv1.jpg	B	3	2020
+s	Boca do Lixo	https://image.tmdb.org/t/p/w185/yPj34jMhBkxg9cZR9GDZ7CRoob6.jpg	B	3	1990
+s	BOCCHI THE ROCK!	https://image.tmdb.org/t/p/w185/se9xLGHlSqQwVgEzLw326CJjaRm.jpg	B	0	2022
+s	Bodkin	https://image.tmdb.org/t/p/w185/fvpYJkQaeon5kmxioIPHFmgA2v5.jpg	B	3	2024
+s	Body By Beth	https://image.tmdb.org/t/p/w185/5Wbfwd2b4naMmxq1uexvFoMCtT1.jpg	B	3	2024
+s	Bodycam - Registros Criminosos	https://image.tmdb.org/t/p/w185/b0pKiorkXcrEiL6gLWVK5mQ0pJd.jpg	B	3	2018
+s	BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.	https://image.tmdb.org/t/p/w185/33t9rt31ZKzi97VE9wjEd0whKHq.jpg	B	0	2020
+s	Bogus Skill Fruitmaster	https://image.tmdb.org/t/p/w185/ctnnqBBZoJ3O3Mvo6leqYWxjGos.jpg	B	0	2025
+s	Bogus Skill «Fruitmaster» ~About that time I became able to eat unlimited numbers of Skill Fruits (that kill you)~		B	3	
+s	Bogus Skill «Fruitmaster» ~About that time I became able to eat unlimited numbers of Skill Fruits ~		B	3	
+s	BoJack Horseman	https://image.tmdb.org/t/p/w185/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg	B	3	2014
+s	Boku no Hero Academia	https://image.tmdb.org/t/p/w185/3INu3n1sUa9K3O5OTPrqvJOetbd.jpg	B	3	2025
+s	Boku no Kokoro no Yabai Yatsu	https://image.tmdb.org/t/p/w185/hkzRP40C6yhBxZ63Z7pBHNhqdAs.jpg	B	3	2023
+s	Boku to Roboko	https://image.tmdb.org/t/p/w185/buZUnU5DmLMGo6jz5Sx959J8lyf.jpg	B	0	2022
+s	Boku wa Tomodachi ga Sukunai	https://image.tmdb.org/t/p/w185/k0D3MLLdOZfMYyHm5PeGCx6TogQ.jpg	B	3	2011
+s	Bokura ga Ita	https://image.tmdb.org/t/p/w185/vBYOXOnlKAB2wlw3H2BPhrcZQcw.jpg	B	3	2006
+s	Bokutachi no Remake	https://image.tmdb.org/t/p/w185/dUq8ZrPotvqy8kUWTuk1EKW765o.jpg	B	3	2021
+s	Bolinhos de Arroz	https://image.tmdb.org/t/p/w185/gpMrRBoRBEqvVUSsmYR0h9ePvdV.jpg	B	3	2026
+s	Bom Dia, Verônica	https://image.tmdb.org/t/p/w185/dKAxmkMdTgClkoYWe1DC2d45TI5.jpg	B	3	2020
+s	Bom Sucesso	https://image.tmdb.org/t/p/w185/cA5lfhZzgNI8GGrz20b6FWFOUWO.jpg	B	3	2019
+s	Bom-Bom e Mau-Mau	https://image.tmdb.org/t/p/w185/7QHhFs985O0Bm5DJ5zjLO6qh3fw.jpg	B	3	1968
+s	Bombaim: Cidade Sem Lei	https://image.tmdb.org/t/p/w185/4vJcOBFZahmn5cOeQlpNhAqfShr.jpg	B	3	2023
+s	Bon Appétit, Vossa Majestade	https://image.tmdb.org/t/p/w185/ixa2K64Cf0ewYaW8hY8kjqiYq4v.jpg	B	3	2025
+s	Boneca Russa	https://image.tmdb.org/t/p/w185/bDyNgbrryN6HTZejvTXXz16aEvA.jpg	B	3	2019
+s	Bones	https://image.tmdb.org/t/p/w185/rElaRnNez2dXBCMv1THHdVcroFY.jpg	B	3	2005
+s	Bonkers: De Astro a Tira	https://image.tmdb.org/t/p/w185/5kcBm2OyCVWAJsu1Enjv7rnZ2Kv.jpg	B	3	1993
+s	Bonnie e Clyde	https://image.tmdb.org/t/p/w185/tOLZpg3fxxdbkkMZWT3WfOM5d4k.jpg	B	3	2013
+s	Boo, Bitch	https://image.tmdb.org/t/p/w185/b3zagQAHUUePg29xjp9SYoxtsv7.jpg	B	3	2022
+s	Booba		B	3	2014
+s	Boogie Oogie	https://image.tmdb.org/t/p/w185/6Xrd9eC56xKQINbsaQQ2L3gKPYa.jpg	B	3	2014
+s	Boogiepop and Others	https://image.tmdb.org/t/p/w185/sNDK1G3wD0NTFkd3VwQVvpDg0GL.jpg	B	3	2019
+s	Boogiepop wa Warawanai	https://image.tmdb.org/t/p/w185/rkJsGLs0LGMtvzy7SJgLhtGwLoM.jpg	B	3	2000
+s	Boogye	https://image.tmdb.org/t/p/w185/zGKAN4NE0zUjVzmRMelX3Jr6RIK.jpg	B	3	2018
+s	Bookie	https://image.tmdb.org/t/p/w185/2g2ioERz9CwdfAXv5ykQR7h3Ie3.jpg	B	3	2023
+s	Boom Box: Música e Traição	https://image.tmdb.org/t/p/w185/zrterNBeoHAUFoYTix9QDZarZnd.jpg	B	3	2026
+s	Boondocks	https://image.tmdb.org/t/p/w185/qsG7EPrOXtAUxbIzDQSCgHkjQh2.jpg	B	3	2005
+s	Boots	https://image.tmdb.org/t/p/w185/AeCeUdRgCkp61Pe1Dxk7EknXJJi.jpg	B	3	2025
+s	Borboletas Negras	https://image.tmdb.org/t/p/w185/5oFXra5i4raGvokfSX7nlpoZlvq.jpg	B	3	2022
+s	Borderline	https://image.tmdb.org/t/p/w185/pITarGliaAOFryTslXtVPr3F9Oq.jpg	B	3	2024
+s	Bordertown	https://image.tmdb.org/t/p/w185/lGses7HbyZeHJu97quAeAjhiXjs.jpg	B	3	2016
+s	Borgen	https://image.tmdb.org/t/p/w185/3wB4R3Ac3lKSQWKpoU0zeRY8XqL.jpg	B	3	2010
+s	Borges	https://image.tmdb.org/t/p/w185/cK4oajKVnciZV1v94CxzRYDoGaa.jpg	B	3	1993
+s	Boris	https://image.tmdb.org/t/p/w185/jPZe3X3mfQdqtWMLlTg8VYB8y5N.jpg	B	3	2007
+s	Boruto: Naruto Next Generations	https://image.tmdb.org/t/p/w185/n4OLeeHqP4tpdvDxiloV65N6M5h.jpg	B	3	2017
+s	Bosch	https://image.tmdb.org/t/p/w185/vtacLvdLgW3BNUj8DrC76X39Lfi.jpg	B	3	2015
+s	Bosch: O Legado	https://image.tmdb.org/t/p/w185/l3rzKMa2MrHePatbLPqITp9TE2Y.jpg	B	3	2022
+s	Bosques da Peni_nsula Iberica A Vida no Limite	https://image.tmdb.org/t/p/w185/n9cKckj8HOi91DQi7Up64jterrk.jpg	B	3	2021
+s	Bosques da Península Ibérica: A Vida no Limite	https://image.tmdb.org/t/p/w185/n9cKckj8HOi91DQi7Up64jterrk.jpg	B	3	2021
+s	BOSS	https://image.tmdb.org/t/p/w185/tOMd1oZxW0FR0jATgSMavI4igcS.jpg	B	0	2009
+s	Boston Blue	https://image.tmdb.org/t/p/w185/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg	B	3	2025
+s	Bosé	https://image.tmdb.org/t/p/w185/dvZdLjhdlDyDB6XI9K4PkKqBFdR.jpg	B	3	2022
+s	Botan Kamiina Fully Blossoms When Drunk	https://image.tmdb.org/t/p/w185/se1dHUNQMRwUt75xRqkQRmXJicg.jpg	B	3	2026
+s	Botched By Nature	https://image.tmdb.org/t/p/w185/wVeNk75OjU2hv4LsCCXiBsoncME.jpg	B	3	2016
+s	Botched Presents: Plastic Surgery Rewind	https://image.tmdb.org/t/p/w185/9JAyAgbTA6SIwtIDd3BOk9KMEVG.jpg	B	3	2025
+s	Botched: Desastres do Bisturi	https://image.tmdb.org/t/p/w185/CjAyzlaM8bxaNnj8Jg3ox91LD6.jpg	B	3	2014
+s	Botched: Pesadelo na Bariátrica	https://image.tmdb.org/t/p/w185/dC40Ldl8xAP8wSI2RvZWJcRcZNz.jpg	B	3	2024
+s	Bottom-Tier Character Tomozaki	https://image.tmdb.org/t/p/w185/99lvxrZP8c7r57ShlM51TQTJ3cc.jpg	B	3	2021
+s	Botões Vermelhos - Kızıl Goncalar		B	3	
+s	Bounen No Xamdou	https://image.tmdb.org/t/p/w185/48dAreQbSLIn89Vkzx0HPiWn9Ys.jpg	B	3	2008
+s	Boybands: O Lado Sombrio da Fama	https://image.tmdb.org/t/p/w185/nXHCb5J2ByvuUyutCOpEhjF5kPS.jpg	B	3	2026
+s	Boys: Prazer Sem Limites	https://image.tmdb.org/t/p/w185/7yEDsLahUuIty5DjPxzcMWUG9za.jpg	B	3	2022
+s	Bozo Show	https://image.tmdb.org/t/p/w185/35X5OJ7XnIMO2FD5J5WmNKCRoCU.jpg	B	3	1958
+s	Branding in Seongsu	https://image.tmdb.org/t/p/w185/hRC3Dutd9Pmmh1YUOlAsKiJyM2m.jpg	B	3	2024
+s	Brasil	https://image.tmdb.org/t/p/w185/p8uzK1Lngu9q9dpnn4SwPKIT1H7.jpg	B	3	2050
+s	Brasil 70: A Saga do Tri	https://image.tmdb.org/t/p/w185/AbacRmw60119iQEiDf0dfseVDuk.jpg	B	3	2026
+s	Brasil Imperial	https://image.tmdb.org/t/p/w185/4BnXpUXOKjkxl3KaUkO9ff67CS5.jpg	B	3	2020
+s	Brasil na Pista		B	3	2020
+s	Brasil Raiz	https://image.tmdb.org/t/p/w185/dd999mGXyInZmV1S20aiozlWXzD.jpg	B	3	2023
+s	Brasil Visto de Cima	https://image.tmdb.org/t/p/w185/1eCFwJDcyghwWTEdJLwojQUgoeS.jpg	B	3	2014
+s	Brasil Visto de Cima à Noite	https://image.tmdb.org/t/p/w185/kgV8XP2bEiEJFfF1wpNsVzp2HrX.jpg	B	3	2024
+s	Brasil: A Última Cruzada	https://image.tmdb.org/t/p/w185/kHHWZyy7kaN0C3Onv25ZPwP7OY6.jpg	B	3	2022
+s	Brave 10	https://image.tmdb.org/t/p/w185/r2YEvFQfCOMlFteOiGMC3yTfDI5.jpg	B	3	2012
+s	Brave Bang Bravern!	https://image.tmdb.org/t/p/w185/4Tl5OoDqV9A0cQ8NWta55853xIP.jpg	B	3	2024
+s	Brave New World	https://image.tmdb.org/t/p/w185/zNvZrEROkCtva8NDbZ997PQ0PFx.jpg	B	3	2020
+s	Bravos Guerreiros	https://image.tmdb.org/t/p/w185/9h9nnMbBhXTRvbKKKr6enlk27Xn.jpg	B	3	2012
+s	Breadwinners	https://image.tmdb.org/t/p/w185/eOWAf4jeNPQX2JLMdJ3T1ad1kqR.jpg	B	3	2014
+s	Break Point	https://image.tmdb.org/t/p/w185/62QQG1qdCds8c0tslzaGib1wiuK.jpg	B	3	2023
+s	Breaking Bad	https://image.tmdb.org/t/p/w185/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg	B	3	2008
+s	Breaking Bad A Química do Mal	https://image.tmdb.org/t/p/w185/30erzlzIOtOK3k3T3BAl1GiVMP1.jpg	B	3	
+s	Breakthrough: Bem-Vindo ao Futuro	https://image.tmdb.org/t/p/w185/epoHwwoT4VAxOcSEUqjEFNeyQLh.jpg	B	3	2015
+s	Breathe	https://image.tmdb.org/t/p/w185/ts37YniMWRRIS0nifP6BnfwDMnI.jpg	B	3	2018
+s	Breathe: Pelas Sombras	https://image.tmdb.org/t/p/w185/ydvQscsnsQZnztraiwWpG6saF6Q.jpg	B	3	2020
+s	Breeders	https://image.tmdb.org/t/p/w185/cTz7gZuCd6wtvXWt55ALWlTqYc6.jpg	B	3	2020
+s	Breeze By The Sea	https://image.tmdb.org/t/p/w185/vzxunQ6M6kHwj0fGOcH4nDKMe8F.jpg	B	3	2024
+s	Brega & Chique	https://image.tmdb.org/t/p/w185/6VToHlX3DsWUb6dyEZU32YNqT2k.jpg	B	3	1987
+s	Briarpatch	https://image.tmdb.org/t/p/w185/3DwOQCVO6p87SlHKFwjwMmVvkcU.jpg	B	3	2020
+s	Brickleberry	https://image.tmdb.org/t/p/w185/nLeOBqvDWuZfyMq7DGRT13YDRNK.jpg	B	3	2012
+s	Bridgerton	https://image.tmdb.org/t/p/w185/eSrfwxnmMffTEI8gHTDde0iWuGB.jpg	B	3	2020
+s	Brigada Costa del Sol	https://image.tmdb.org/t/p/w185/z4dbQVKJjElrHY4PSSc7jaNrZvY.jpg	B	3	2019
+s	Bright Girls Success	https://image.tmdb.org/t/p/w185/uvBzKheGVwA9tAyrrGHP4AdIsw9.jpg	B	3	2002
+s	Bright Minds	https://image.tmdb.org/t/p/w185/cGaxpA7nSKtzxraAZsPHWXIV0B6.jpg	B	3	2020
+s	Brilhante Victória	https://image.tmdb.org/t/p/w185/okAuc7YcAdvOkgVPxAFCKXUo5A5.jpg	B	3	2010
+s	Brilho Perfeito	https://image.tmdb.org/t/p/w185/1pUbitKEv0gfqSvnMRYjcPHPH1y.jpg	B	3	2025
+s	Brincando com Fogo	https://image.tmdb.org/t/p/w185/gC6SA2KMP9FPSqZGYMqlW1775wO.jpg	B	3	2020
+s	Brincando com Fogo: Alemanha	https://image.tmdb.org/t/p/w185/5R1TUuMrf8AConXBbWac9SuYghO.jpg	B	3	2023
+s	Brincando com Fogo: América Latina		B	3	2021
+s	Brincando com Fogo: Brasil	https://image.tmdb.org/t/p/w185/m1d4SsVhd8X8BEllPUbofqf9G1e.jpg	B	3	2021
+s	Brincando com Fogo: Espanha	https://image.tmdb.org/t/p/w185/rswYYAtqsvIxmMInqguvXFaZhVq.jpg	B	3	2025
+s	Brincando com Fogo: Itália	https://image.tmdb.org/t/p/w185/1nBoQLJBOj5IMPqdfyQPAw7h1pn.jpg	B	3	
+s	Brincando com o Ursinho Pooh	https://image.tmdb.org/t/p/w185/5bx7j9PxAB8qoHG7B94GpQCsoAV.jpg	B	3	2023
+s	Brincando com Puppy Dog Pals	https://image.tmdb.org/t/p/w185/8etFBRuDkOidJXgAOacZ09EkPy2.jpg	B	3	2018
+s	Bring Back Alice	https://image.tmdb.org/t/p/w185/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg	B	3	2023
+s	Brinquedos que Marcam Época	https://image.tmdb.org/t/p/w185/ej0dhmjQmtxDvrsJf6ui4inONzd.jpg	B	3	2017
+s	Brinquedos que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/jB3cBad7RXYVcptJ7tappXqh2sf.jpg	B	4	2021
+s	Britannia	https://image.tmdb.org/t/p/w185/fjdXymXAas9NSehc6GCOHQcEM05.jpg	B	4	2018
+s	Broadchurch	https://image.tmdb.org/t/p/w185/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg	B	4	2013
+s	Brockmire	https://image.tmdb.org/t/p/w185/5qt3pvbEqIhCI2pBCAPES0v8zP3.jpg	B	4	2017
+s	Broken of Love		B	4	
+s	Brooklyn Nine Nine	https://image.tmdb.org/t/p/w185/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg	B	4	2013
+s	Brooklyn Nine-Nine: Lei e Desordem	https://image.tmdb.org/t/p/w185/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg	B	4	2013
+s	Brotherhood	https://image.tmdb.org/t/p/w185/1Qb3qTvq1Wo0HxzfwECTuj7Aa80.jpg	B	4	2006
+s	Brothers	https://image.tmdb.org/t/p/w185/wlIrFcLK3B4RA84ajR3yCRldEnF.jpg	B	4	2026
+s	Bruce Lee: A Lenda	https://image.tmdb.org/t/p/w185/8iJfbo6gHzGAeSkuVKuqvJmz6DX.jpg	B	4	2008
+s	Brutalt Broderskab: Bandidos		B	4	
+s	Btooom!	https://image.tmdb.org/t/p/w185/bABnkUVzG9iUMIWJwt7RUt09XJ7.jpg	B	4	2012
+s	BTS In the SOOP	https://image.tmdb.org/t/p/w185/9W753O1SJppFSRF9FkVjAnJZ4Ja.jpg	B	0	2020
+s	BTS Monuments: Beyond The Star	https://image.tmdb.org/t/p/w185/vM8ofwkC13UZUfXGSNUy49CAxDz.jpg	B	0	2023
+s	Bubba Wallace: Na Raça	https://image.tmdb.org/t/p/w185/i6bMxna66ZXOJl62EkUUlmvz3kA.jpg	B	4	2022
+s	Bubu e as Corujinhas	https://image.tmdb.org/t/p/w185/u9oTay9Ynpq9BcmBMoE84dtw2eV.jpg	B	4	2019
+s	BUCCHIGIRI?!	https://image.tmdb.org/t/p/w185/6WNDshG1wTRyqzDxw6HijqqBiWk.jpg	B	0	2024
+s	Bucky	https://image.tmdb.org/t/p/w185/ruxIv3RTec4QQkm3iMGnJgZjn52.jpg	B	4	1999
+s	Bucky O'Hare and the Toad Wars	https://image.tmdb.org/t/p/w185/6uMfwciXLDVzcbW09PvyfYWRUGj.jpg	B	4	1992
+s	Buddy Daddies	https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg	B	4	2023
+s	Buddy Thunderstruck	https://image.tmdb.org/t/p/w185/jEtXiQqeNHR0RB4EowR2U3ADi3L.jpg	B	4	2017
+s	Buddy vs Duff: O Duelo - Especial de Natal	https://image.tmdb.org/t/p/w185/3oBCTLh4cB4oD3r5bu2sG1pCaJx.jpg	B	4	2021
+s	Buddy vs. Duff: O Duelo	https://image.tmdb.org/t/p/w185/1NXz5Tm3C3F8AoSQMOElJvvPMZJ.jpg	B	4	2019
+s	Buffy: A Caça-Vampiros	https://image.tmdb.org/t/p/w185/kptDNMjnrZl4DnF4OdpqovsYdea.jpg	B	4	1997
+s	Build Divide: Code Black	https://image.tmdb.org/t/p/w185/pbBCMwz4fsah7zON2qEkUvmgaZ3.jpg	B	4	2021
+s	Bulgasal: Almas Imortais	https://image.tmdb.org/t/p/w185/A5ANNzHOkVHhTXHqJWmI64Fa4E3.jpg	B	4	2021
+s	Bull	https://image.tmdb.org/t/p/w185/ou5ObrRmt7nAV8vMrUYKtMXmBgY.jpg	B	4	2016
+s	BULLBUSTER	https://image.tmdb.org/t/p/w185/wT4v5C1Bm3xgk0Uko0BEe5frD8U.jpg	B	0	2023
+s	BULLET/BULLET	https://image.tmdb.org/t/p/w185/iHhC0D1B9IhD8beyMedHPUiakVK.jpg	B	0	2025
+s	Bump	https://image.tmdb.org/t/p/w185/hbgldqIwKWJehEWHkk48B8qkzJC.jpg	B	4	2021
+s	Bungo and Alchemist -Gears of Judgement		B	4	
+s	Bungo Stray Dogs	https://image.tmdb.org/t/p/w185/4WlY8Wflsa4ySLxwQzBSLORBQPy.jpg	B	4	2016
+s	Bungo Stray Dogs WAN!	https://image.tmdb.org/t/p/w185/tXJ3Ztc6vkXbaosNIFlCg9HPcuX.jpg	B	4	2021
+s	Bunnicula, O Vampiro Coelho	https://image.tmdb.org/t/p/w185/7EyLeebDK4Ar2YsXjhfc1ofjNvd.jpg	B	4	2016
+s	Buraco - Cukur		B	4	
+s	Burn Notice: Operacao Miami	https://image.tmdb.org/t/p/w185/aXG2Jx9Ft4lmZWw4lL6eKSybeaE.jpg	B	4	2007
+s	BURN THE WITCH	https://image.tmdb.org/t/p/w185/ipeab4BmCkSOoubAWi2mt4e5i97.jpg	B	0	2020
+s	Burn-Up! Excess		B	4	
+s	Burst Angel	https://image.tmdb.org/t/p/w185/7mvPoVJ81ZM6tNoszc4lFMN5cMe.jpg	B	4	2004
+s	Busca de Jade		B	4	
+s	Busca Imediata: Pessoas Desaparecidas	https://image.tmdb.org/t/p/w185/s8lfTnFCJRrchiPFcVUvScf3Jz7.jpg	B	4	2023
+s	Busca Implacável	https://image.tmdb.org/t/p/w185/5TgdridU2w1pVsbQB2pt1xvazBX.jpg	B	4	2017
+s	Buscando a Frida	https://image.tmdb.org/t/p/w185/jpXAkjCgMOZ2HkrAkgLk9pNUWPs.jpg	B	4	2021
+s	Buscando a Lua Cheia	https://image.tmdb.org/t/p/w185/AecYTAKiDXj8z2Sa1ccD5LDtzGm.jpg	B	4	2002
+s	Buscando Buskers	https://image.tmdb.org/t/p/w185/xBBThLDGJCaTVhDNjIVVNa9Y04k.jpg	B	4	2017
+s	Business as Usual	https://image.tmdb.org/t/p/w185/tVG2T62hZv28iNywqEYlL2cNyjD.jpg	B	4	2025
+s	Busou Renkin	https://image.tmdb.org/t/p/w185/ojwA0Xa03lGlLH5k97B7o5Nf8vC.jpg	B	4	2006
+s	Busou Shinki	https://image.tmdb.org/t/p/w185/6bMwmmBBsRdpo8iNgBp7RdZD1zP.jpg	B	4	2012
+s	Butareba -The Story of a Man Turned into a Pig-	https://image.tmdb.org/t/p/w185/pMYfvz5SLkiwqdTKiXBwqNgzCvE.jpg	B	4	2023
+s	Butlers X Battlers	https://image.tmdb.org/t/p/w185/llY8abczdVlKabZkR9gCeSkRV9C.jpg	B	4	2018
+s	Buttobi!! CPU	https://image.tmdb.org/t/p/w185/A17BCb2yDrj5biBLEADG4bFOgdQ.jpg	B	4	1997
+s	Buuu - Um chamado para a aventura	https://image.tmdb.org/t/p/w185/dqRAQ30CzUWYHnSSNYjcQzN6iq5.jpg	B	4	2015
+s	Buy My Boss	https://image.tmdb.org/t/p/w185/o681Zbbub75hDLdM5T5aW4USxzl.jpg	B	4	2026
+s	Buzzer BeateR	https://image.tmdb.org/t/p/w185/4wbsNRmV3xOohbNyq0UwLZg9AKM.jpg	B	4	2005
+s	By the Grace of the Gods	https://image.tmdb.org/t/p/w185/436ZoVzOmKuWKRRKDsI6crc5Tuj.jpg	B	4	2020
+s	Bye Bye, Earth	https://image.tmdb.org/t/p/w185/mPFow4Aw7Rq6n5qfpFUhZF3UKdl.jpg	B	4	2024
+s	Bárbaros	https://image.tmdb.org/t/p/w185/1VqjAWF5rW431wY4eEoV9oIyx0L.jpg	B	4	2021
+s	BÖRÜ: Esquadrão Lobo	https://image.tmdb.org/t/p/w185/jSJy27yMybtzou7eiUZTa03zWFI.jpg	B	4	2018
+s	Búnker	https://image.tmdb.org/t/p/w185/9BBCnlWri0fthxEZdRpLaRWfLEl.jpg	B	4	2021

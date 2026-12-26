@@ -1,0 +1,37 @@
+s	a Aprendiz de Feiticeira	https://image.tmdb.org/t/p/w185/vVZbJeahxbLWRkEV32miB5xYfQi.jpg	A	12	1996
+s	A Lenda do Zorro	https://image.tmdb.org/t/p/w185/gytF1nr4DgM07W36MittxLl15LX.jpg	A	2	1996
+s	After War Gundam X	https://image.tmdb.org/t/p/w185/cQjdvDKD37aZzqLj6kKzBaXhmOu.jpg	A	0	1996
+s	Arthur	https://image.tmdb.org/t/p/w185/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg	A	10	1996
+s	As Novas Aventuras de Gasparzinho	https://image.tmdb.org/t/p/w185/pD1ekWAH6uAp8wvSt2NUQ5DBO9q.jpg	A	11	1996
+s	Canavial de Paixões	https://image.tmdb.org/t/p/w185/nY3MMtRYG1f9Pos9opBf13uVYhE.jpg	C	0	1996
+s	Cocoricó	https://image.tmdb.org/t/p/w185/64NyFMaTxe89SXxzbyqXB2zbcgl.jpg	C	4	1996
+s	Detective Conan	https://image.tmdb.org/t/p/w185/gW14n6xxONXrya8CIDhRe5Ada7U.jpg	D	2	1996
+s	Detetive Conan	https://image.tmdb.org/t/p/w185/gW14n6xxONXrya8CIDhRe5Ada7U.jpg	D	2	1996
+s	Dragon Ball GT	https://image.tmdb.org/t/p/w185/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg	D	4	1996
+s	Edição de Amanhã	https://image.tmdb.org/t/p/w185/jpEki2ZvnL3y5SBPyRIZIYavyEJ.jpg	E	0	1996
+s	Ei Arnold!	https://image.tmdb.org/t/p/w185/5tFOLWsyZl9jRHauXZ6tBwvwd8C.jpg	E	0	1996
+s	Garotas Marionetes J	https://image.tmdb.org/t/p/w185/n3LApkobOxCK7z1jjfTAWiHiTpz.jpg	G	0	1996
+s	Hey Arnold!	https://image.tmdb.org/t/p/w185/5tFOLWsyZl9jRHauXZ6tBwvwd8C.jpg	H	1	1996
+s	Island	https://image.tmdb.org/t/p/w185/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg	I	1	1996
+s	Jigoku Sensei Nube	https://image.tmdb.org/t/p/w185/6NkKPwyJKE8aFWt7uGLglVVKiEp.jpg	J	0	1996
+s	Kenan e Kel	https://image.tmdb.org/t/p/w185/ftRkgMhF1CofVSLMeonh9Hjz7a4.jpg	K	0	1996
+s	Malhação de Verão	https://image.tmdb.org/t/p/w185/sW1RN0sgtRvVOxGdhrqlReeT863.jpg	M	0	1996
+s	O Fim do Mundo	https://image.tmdb.org/t/p/w185/jZsk45d9zARmvyW4pXvIhx7izRA.jpg	O	1	1996
+s	O Laboratório de Dexter	https://image.tmdb.org/t/p/w185/12rxsv2if1i0TudBRFfP7WznJw0.jpg	O	2	1996
+s	O Rei do Gado	https://image.tmdb.org/t/p/w185/gnRalif7ym8ovyDMr3glYVEq1tk.jpg	O	3	1996
+s	Os Super Patos	https://image.tmdb.org/t/p/w185/uSzDkvweaylvregFTGlklH84FEW.jpg	O	7	1996
+s	Pestinha e Feroz	https://image.tmdb.org/t/p/w185/jjpu8DcfeG1KLKqphjpe6OLJCaf.jpg	P	1	1996
+s	Promised Land	https://image.tmdb.org/t/p/w185/b3EMQiNs97Qpru81tYAwP8Tt8S6.jpg	P	3	1996
+s	Raymond e Companhia	https://image.tmdb.org/t/p/w185/7GAzXwyluc4Ti6RSknclxjRwzv6.jpg	R	0	1996
+s	Saber Marionette J	https://image.tmdb.org/t/p/w185/n3LApkobOxCK7z1jjfTAWiHiTpz.jpg	S	0	1996
+s	Sabrina, a Aprendiz de Feiticeira	https://image.tmdb.org/t/p/w185/vVZbJeahxbLWRkEV32miB5xYfQi.jpg	S	0	1996
+s	Sai de Baixo	https://image.tmdb.org/t/p/w185/s5ZehoCj2uuHGHn9Xz1lZ3KfkmZ.jpg	S	0	1996
+s	Samurai X	https://image.tmdb.org/t/p/w185/vagV7MDOzLVS1bvbHRtWiSpHmru.jpg	S	0	1996
+s	Shamanic Princess	https://image.tmdb.org/t/p/w185/8H5Ybs4E9epvPGPPSGj8hN2KL1C.jpg	S	3	1996
+s	Sigo te Amando	https://image.tmdb.org/t/p/w185/zSSFK65u6wN2nNWsAe6BsToxp3C.jpg	S	3	1996
+s	Superman: A Série Animada	https://image.tmdb.org/t/p/w185/1smIQtxTZBmnSAKyiFsc2eVI2A3.jpg	S	6	1996
+s	The Bite	https://image.tmdb.org/t/p/w185/dnz8XLoesHeQtgeKf4Aftcoqgf6.jpg	T	1	1996
+s	Todo Mundo Adora o Raymond	https://image.tmdb.org/t/p/w185/7GAzXwyluc4Ti6RSknclxjRwzv6.jpg	T	5	1996
+s	TV Quack	https://image.tmdb.org/t/p/w185/1crrCKgUNTWjKN9k8LUvlaQIZWo.jpg	T	0	1996
+s	Vira Lata	https://image.tmdb.org/t/p/w185/mRGuGRoe0WBsnUpoYnRKetq69Nm.jpg	V	1	1996
+s	Xica da Silva	https://image.tmdb.org/t/p/w185/uWxMIZeg1Mqz0KFOZ1etFdUIuXa.jpg	X	0	1996

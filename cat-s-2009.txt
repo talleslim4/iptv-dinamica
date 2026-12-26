@@ -1,0 +1,113 @@
+s	07 Ghost	https://image.tmdb.org/t/p/w185/v4pW812Jpqpf3Ih5gYGCu51kdDl.jpg	%23	0	2009
+s	11eyes	https://image.tmdb.org/t/p/w185/o0UnWewTlZbtkRQDQGrKMGzruVI.jpg	%23	0	2009
+s	A Certain Scientific Railgun	https://image.tmdb.org/t/p/w185/clPfDVNKT8hkmH7ydBSxQ3dxup9.jpg	A	0	2009
+s	A Escola de Susto do Gasparzinho	https://image.tmdb.org/t/p/w185/nMo1zADdaWZusWW2CXekhorRNvc.jpg	A	1	2009
+s	A Fazenda	https://image.tmdb.org/t/p/w185/yhtmlN21r2s4vCgpLgMkGqv8uaf.jpg	A	1	2009
+s	A Floricultura da Nana	https://image.tmdb.org/t/p/w185/p6XhpBw6nlXFGM2GXGmGXH1niMb.jpg	A	1	2009
+s	A Guerra dos Cupcakes	https://image.tmdb.org/t/p/w185/nXCE5bFjdfiuwtvQizZol5RPpIB.jpg	A	2	2009
+s	A Lei e o Crime	https://image.tmdb.org/t/p/w185/38M0eEKfpZvtckmr3sry8UCUxHx.jpg	A	2	2009
+s	Acumuladores Compulsivos		A	5	2009
+s	AIKa ZERO	https://image.tmdb.org/t/p/w185/w4tRLDshDPOyQTlt9rARCoLyV9l.jpg	A	5	2009
+s	Akikan	https://image.tmdb.org/t/p/w185/ve9cohhuPefy0jJdoIpEYlrK9HL.jpg	A	6	2009
+s	Armazém 13	https://image.tmdb.org/t/p/w185/4sKJkeeJN7IIWvQxOt0QVE6gcnW.jpg	A	10	2009
+s	Asura Cryin	https://image.tmdb.org/t/p/w185/9PMG7rbOMSbPSqWOuVVpCdO6usz.jpg	A	11	2009
+s	Bela, a Feia	https://image.tmdb.org/t/p/w185/9AL657C8Ou2u9Xh1CH2VKJU3jqN.jpg	B	1	2009
+s	Bem-vindo ao consultório de Irabu	https://image.tmdb.org/t/p/w185/gbfORJjQNJKdl2uhTzbvV8KDsFI.jpg	B	0	2009
+s	Beyblade: Metal Fusion	https://image.tmdb.org/t/p/w185/8WWTb5sVADcxar0RXUJRE4XBB5L.jpg	B	2	2009
+s	Big Time Rush	https://image.tmdb.org/t/p/w185/34y5JjZYj2paoxA0RXEppU5LRpb.jpg	B	2	2009
+s	BOSS	https://image.tmdb.org/t/p/w185/tOMd1oZxW0FR0jATgSMavI4igcS.jpg	B	0	2009
+s	Cake Boss	https://image.tmdb.org/t/p/w185/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg	C	0	2009
+s	Cama de Gato	https://image.tmdb.org/t/p/w185/2MUm6SvV8DdGNeXVS8dfTUCnXx7.jpg	C	0	2009
+s	Caminho das Índias	https://image.tmdb.org/t/p/w185/x4d6gqRBx5FCnPvXCTg2lAJwpqM.jpg	C	0	2009
+s	Canaan	https://image.tmdb.org/t/p/w185/pz6F0f9gmXOVH9IprXDm3XONad4.jpg	C	0	2009
+s	Caras & Bocas	https://image.tmdb.org/t/p/w185/pVh1kb32ZLqdyxOuHPjPZgrlrYM.jpg	C	0	2009
+s	Castle	https://image.tmdb.org/t/p/w185/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg	C	1	2009
+s	Cinquentinha	https://image.tmdb.org/t/p/w185/oNMNYnSoDpSlg8avptWK9uh2F0H.jpg	C	3	2009
+s	Community	https://image.tmdb.org/t/p/w185/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg	C	4	2009
+s	Confronto dos Deuses	https://image.tmdb.org/t/p/w185/nSDUqin5jZZHhOAj0pqAwbqjp9X.jpg	C	4	2009
+s	Confusões de Leslie	https://image.tmdb.org/t/p/w185/5onJu1lfvbKgzJ35b2Qjrt2xjSD.jpg	C	4	2009
+s	Crimes do Colarinho Branco	https://image.tmdb.org/t/p/w185/lXTp46LOqMV19WxN8cTUnnV4N96.jpg	C	6	2009
+s	Cross Game	https://image.tmdb.org/t/p/w185/zxB623CNBYJb5ibsA85QmQopotY.jpg	C	6	2009
+s	Deu a Louca no Tempo	https://image.tmdb.org/t/p/w185/q2he15LYjVLnFyMsC5GlRYklr53.jpg	D	2	2009
+s	Dinosaur	https://image.tmdb.org/t/p/w185/dk74p32q3uD9I4zF9vCLMSBPDz5.jpg	D	2	2009
+s	Diários de um Vampiro	https://image.tmdb.org/t/p/w185/lcGQaSrWkkxGuh0JJqyN2TkuNqb.jpg	D	3	2009
+s	Dragon Ball Z Kai	https://image.tmdb.org/t/p/w185/uAZmpZY9oCRgJ06f342sagwdjYL.jpg	D	4	2009
+s	Eden of the East	https://image.tmdb.org/t/p/w185/wneeAP6qIricJoFalw8yT36qje3.jpg	E	0	2009
+s	Engana-me Se Puder	https://image.tmdb.org/t/p/w185/jljveFwTYsMYfzxcLCds1MGIpeN.jpg	E	0	2009
+s	Esquadrão de Heróis	https://image.tmdb.org/t/p/w185/nWhJyfeVElaosx4mc7893YJmM77.jpg	E	1	2009
+s	Ezel	https://image.tmdb.org/t/p/w185/pHSjh4MINU2JnK7qQvjogQaX3wr.jpg	E	2	2009
+s	Fairy Tail	https://image.tmdb.org/t/p/w185/iuRJ2QRRNMIu2VdEIuLIaJvt1PZ.jpg	F	0	2009
+s	Família Moderna	https://image.tmdb.org/t/p/w185/gGOZeGx3ggP5O9qvswRPN7PRVWn.jpg	F	0	2009
+s	Fullmetal Alchemist- Brotherhood	https://image.tmdb.org/t/p/w185/vIkH7fUQf8Olo8Apq56FQLGDXOo.jpg	F	2	2009
+s	Glee: Em Busca da Fama	https://image.tmdb.org/t/p/w185/825vEXKUmlR7dy3L0rgvX9XA2ho.jpg	G	1	2009
+s	Grávida	https://image.tmdb.org/t/p/w185/pNNHlx6ySP9Xyfx7RetkI4hV5x1.jpg	G	2	2009
+s	Harper's Island: O Mistério da Ilha	https://image.tmdb.org/t/p/w185/jKpT5yt9Qtj7RG7Xn0ZHmKPjtdT.jpg	H	0	2009
+s	Hawthorne	https://image.tmdb.org/t/p/w185/bZuFnSA7RtgEQJUBdHqbhtlbpmp.jpg	H	0	2009
+s	Heaven's Lost Property	https://image.tmdb.org/t/p/w185/mbYJmN2QoPrAVx9x9hXDrEuPQnB.jpg	H	0	2009
+s	Higashi No Eden	https://image.tmdb.org/t/p/w185/sMUPkCG1Y1Z6dHcw7QOXuVsW6dr.jpg	H	1	2009
+s	Homem de Ferro: Série Animada	https://image.tmdb.org/t/p/w185/fS14XDeYvdhNVHgRInbsOIrk2S8.jpg	H	1	2009
+s	Homens de uma Certa Idade	https://image.tmdb.org/t/p/w185/8G9hjlji95ysRf2g32Dr6KU4btF.jpg	H	2	2009
+s	Hot Wheels Battle Force 5	https://image.tmdb.org/t/p/w185/eVAPZukaKJfkIfnsBxoAbOm6Zsc.jpg	H	2	2009
+s	II Guerra Mundial: Filmes Perdidos	https://image.tmdb.org/t/p/w185/QTHd9hBTzLHlW2IE7vfKj5pF77.jpg	I	0	2009
+s	Impacto	https://image.tmdb.org/t/p/w185/mabPj6jZuTEbdhPtPPJFNrrGlw5.jpg	I	0	2009
+s	Jin	https://image.tmdb.org/t/p/w185/dGyyuDIDkvP2eSNgxMRrbciM1vI.jpg	J	0	2009
+s	JONAS	https://image.tmdb.org/t/p/w185/wEsIQerKBbhFq8XIfktCv6EsDgm.jpg	J	0	2009
+s	K-ON!	https://image.tmdb.org/t/p/w185/bdOc8sVK5B0mE16BLyiI9hNEdic.jpg	K	0	2009
+s	Kampfer	https://image.tmdb.org/t/p/w185/elpfztHKiyjKbSD94RLJeSv3Uzk.jpg	K	0	2009
+s	Kdabra	https://image.tmdb.org/t/p/w185/jEM8OXzUFZSXRywfpF4A0tVRzS1.jpg	K	0	2009
+s	Kobato.	https://image.tmdb.org/t/p/w185/bzE0eksp2MpZh6UWjBBoSxW1Cth.jpg	K	1	2009
+s	Koukaku no Regios	https://image.tmdb.org/t/p/w185/plEeQh43tGHlIeeMvoIXbdtgFrv.jpg	K	1	2009
+s	Kurokami the Animation	https://image.tmdb.org/t/p/w185/2NhH5sGG86zhDFrFAKnFCr49Ho4.jpg	K	1	2009
+s	Law & Order: UK		L	0	2009
+s	Lei & Ordem: Reino Unido	https://image.tmdb.org/t/p/w185/9A9xiC9SqWkV5NHAaxGo9y63krp.jpg	L	0	2009
+s	Maria Holic	https://image.tmdb.org/t/p/w185/4FKRgY0cduckWZmAc606RfNxUFz.jpg	M	0	2009
+s	Masha e o Urso	https://image.tmdb.org/t/p/w185/ze2ocNwb3d2R3DLmzdL7kNFrx50.jpg	M	1	2009
+s	Meninos Antes de Flores	https://image.tmdb.org/t/p/w185/pWepiyoCrGqMxIbmPrlfxpj9ZGX.jpg	M	2	2009
+s	Meu Amor	https://image.tmdb.org/t/p/w185/rrPCrCRyjdQ8igXIVNcIuL5KcIA.jpg	M	3	2009
+s	Meu Pecado	https://image.tmdb.org/t/p/w185/mnnIKvYOGO0U1YZSLmzSsPhqqVi.jpg	M	3	2009
+s	Monogatari	https://image.tmdb.org/t/p/w185/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg	M	4	2009
+s	Monstros do Rio		M	5	2009
+s	Natsu No Arashi	https://image.tmdb.org/t/p/w185/liTIEsWXwYU7ixxSGCZCFeRJ9uK.jpg	N	0	2009
+s	NCIS: Los Angeles	https://image.tmdb.org/t/p/w185/gW2W2zJvn6PLgx1Blj1HJag14pJ.jpg	N	0	2009
+s	Needless	https://image.tmdb.org/t/p/w185/ZzH3D46034BJ7n2lfhN4jDn4FV.jpg	N	0	2009
+s	Nurse Jackie	https://image.tmdb.org/t/p/w185/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg	N	2	2009
+s	O Show do Garfield	https://image.tmdb.org/t/p/w185/zowh0nbBuXFTzDCAVsTfKdIH7JD.jpg	O	4	2009
+s	Os Cavaleiros do Zodíaco: The Lost Canvas	https://image.tmdb.org/t/p/w185/2KFlvSkrPVj64PGDzdCYPTiTiMg.jpg	O	6	2009
+s	Pandora Hearts	https://image.tmdb.org/t/p/w185/sTcIkpSNRBVEqVIpcujCnB1r6xO.jpg	P	0	2009
+s	Paraíso	https://image.tmdb.org/t/p/w185/mKaBj6NfBTprdLw1GvG73vPH1FW.jpg	P	0	2009
+s	Peixonauta	https://image.tmdb.org/t/p/w185/cy1jxlpJGG74aQ9mM0QDcbK4EFa.jpg	P	1	2009
+s	Phantom: Requiem for the Phantom	https://image.tmdb.org/t/p/w185/qT1trIeahTePikqC9TMApcxjl1P.jpg	P	1	2009
+s	Princess Lover!	https://image.tmdb.org/t/p/w185/r3KxdTblkMqQ2GDPlAbT4884maG.jpg	P	3	2009
+s	Que Chegue a Você: Kimi ni Todoke	https://image.tmdb.org/t/p/w185/swGezgkBg5kQDoc2i3i5PhLqQyM.jpg	Q	0	2009
+s	Queen's Blade	https://image.tmdb.org/t/p/w185/kj3ja1O7pOLbvSUXEhecppt9Hfj.jpg	Q	0	2009
+s	Ristorante Paradiso	https://image.tmdb.org/t/p/w185/vL7c0BsUpckCIRfRc3xKAa8K2Ii.jpg	R	2	2009
+s	Royal Pains	https://image.tmdb.org/t/p/w185/4WW26JPHeG5mgrFkgjvv3Qmgcwg.jpg	R	2	2009
+s	Sasameki Koto	https://image.tmdb.org/t/p/w185/ilxH4QQFrxtTiU1XMF6moQftVW0.jpg	S	1	2009
+s	se Puder	https://image.tmdb.org/t/p/w185/jljveFwTYsMYfzxcLCds1MGIpeN.jpg	S	7	2009
+s	Sengoku Basara	https://image.tmdb.org/t/p/w185/eNGtAMk6WCb84RRm9bRBtuf0H5E.jpg	S	2	2009
+s	Senjou no Valkyria	https://image.tmdb.org/t/p/w185/cVrpts7wFMdAOELgEg6SGXNj27g.jpg	S	2	2009
+s	Sortilégio	https://image.tmdb.org/t/p/w185/e4IRdU0jsXwowMkCwHS0cXUCqQ7.jpg	S	4	2009
+s	Southland: Cidade do Crime	https://image.tmdb.org/t/p/w185/flj41WynQKea6DVHgRbbPSWOB1t.jpg	S	5	2009
+s	Sunny entre Estrelas	https://image.tmdb.org/t/p/w185/9lPFSFTLQjPDLes5dKdtzWG270O.jpg	S	6	2009
+s	Supa Strikas	https://image.tmdb.org/t/p/w185/nx2OyMPYJZlgvK29mjovqy4WYnJ.jpg	S	6	2009
+s	Suzumiya Haruhi-chan no Yuuutsu	https://image.tmdb.org/t/p/w185/zIJVT0k8vSLl8sRSiLEb2v0vghc.jpg	S	6	2009
+s	Tegami Bachi	https://image.tmdb.org/t/p/w185/8kgG2MmEgzqeI3buqrpxebOnc6e.jpg	T	0	2009
+s	Tegami Bachi: Letter Bee	https://image.tmdb.org/t/p/w185/8kgG2MmEgzqeI3buqrpxebOnc6e.jpg	T	0	2009
+s	Tenchi Muyo! War on Geminar	https://image.tmdb.org/t/p/w185/tWq0Nbtq0ZbGSEyOwbOwNzycpNa.jpg	T	0	2009
+s	The Beast	https://image.tmdb.org/t/p/w185/hPSg8OjovXypwpmTXLuvKe3sI3X.jpg	T	1	2009
+s	The Cleveland Show	https://image.tmdb.org/t/p/w185/Qp4gvTc5Cp15VBdt77oXKQ54xF.jpg	T	1	2009
+s	The Good Wife - Pelo Direito de Recomeçar	https://image.tmdb.org/t/p/w185/d2kFoQpYTFMp5OI55OIwi7cn4Qe.jpg	T	2	2009
+s	The Middle	https://image.tmdb.org/t/p/w185/a3hPMvgOe9vOpEEHkuta63AtYnJ.jpg	T	3	2009
+s	The Middle: Uma Família Perdida no Meio do Nada	https://image.tmdb.org/t/p/w185/a3hPMvgOe9vOpEEHkuta63AtYnJ.jpg	T	3	2009
+s	The Sacred Blacksmith	https://image.tmdb.org/t/p/w185/cP3KmUi1m0Dnc8OqhPaL2NACyvF.jpg	T	4	2009
+s	Tokyo Magnitude 8.0	https://image.tmdb.org/t/p/w185/sGmtNIVyZHqB0MLmbleNG4GmRVV.jpg	T	5	2009
+s	Trato Feito		T	6	2009
+s	True Beauty	https://image.tmdb.org/t/p/w185/kXMsz2dKK43ripZZPaahLdWEojB.jpg	T	6	2009
+s	Tudo Novo de Novo	https://image.tmdb.org/t/p/w185/gmdqO7P9EyyaRMnkBingWqtsBTJ.jpg	T	6	2009
+s	V - Visitantes	https://image.tmdb.org/t/p/w185/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg	V	0	2009
+s	Viver a Vida	https://image.tmdb.org/t/p/w185/qMgASlyaHMTU4oGkIJWJfv4goSf.jpg	V	1	2009
+s	Você é Linda	https://image.tmdb.org/t/p/w185/zgS98RphToJLcUGGvpPR2W02qzD.jpg	V	1	2009
+s	White Album	https://image.tmdb.org/t/p/w185/2viKPQPB8uF6oD6z9mLfqLkgmHu.jpg	W	0	2009
+s	Wolverine e os X-Men	https://image.tmdb.org/t/p/w185/kbtNWl4gMoZ6hWKx8kVda3gZJDY.jpg	W	0	2009
+s	Yumeiro Pâtissière	https://image.tmdb.org/t/p/w185/wYO3e3MK2OcENzq1Yq55x49iQ1v.jpg	Y	0	2009
+s	Zeke e Luther	https://image.tmdb.org/t/p/w185/culTMW7FW1kDRp0jJVZA5aKWqCD.jpg	Z	0	2009

@@ -1,0 +1,235 @@
+s	V - A Minisérie Original	https://image.tmdb.org/t/p/w185/uGmyK0HjI1VVmjihleCUZxrh0e5.jpg	V	0	1983
+s	V - Visitantes	https://image.tmdb.org/t/p/w185/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg	V	0	2009
+s	V Wars	https://image.tmdb.org/t/p/w185/za38XlC45rZIqslrU4GqhAp4YTj.jpg	V	0	2019
+s	V: Os Extraterrestres no Planeta Terra	https://image.tmdb.org/t/p/w185/k1d8jTsE5hpg1mea3K4eBfVyyP4.jpg	V	0	1984
+s	Vade Retro	https://image.tmdb.org/t/p/w185/37Kx4SUuv83r2erZYoQxhPTqOOn.jpg	V	0	2017
+s	Vagalume - Ateşböceği		V	0	
+s	Vagrant Queen		V	0	2020
+s	Vai Anitta	https://image.tmdb.org/t/p/w185/7etoSnfpSmXY8UhaRZgnRWL63z1.jpg	V	0	2018
+s	Vai Dar Tudo Certo	https://image.tmdb.org/t/p/w185/l2izUWhDaBGwGyJp4rvNsrzrNNQ.jpg	V	0	2020
+s	Vai na Fé	https://image.tmdb.org/t/p/w185/6QNohzb7YUJ6eWZkXAYU8KGIq.jpg	V	0	2023
+s	Vai Processar	https://image.tmdb.org/t/p/w185/xjEEE7IySj6ZY7kTQKYJQYTgAyh.jpg	V	0	2022
+s	Vai Que Cola	https://image.tmdb.org/t/p/w185/zkzMxY964DsFMmS42pL1j4h4KyP.jpg	V	0	2013
+s	Vai!	https://image.tmdb.org/t/p/w185/zkzMxY964DsFMmS42pL1j4h4KyP.jpg	V	0	
+s	Val x Love	https://image.tmdb.org/t/p/w185/zKmojoCREjuXqUy3rejHdcIaZdS.jpg	V	0	2019
+s	Vale dos Esquecidos	https://image.tmdb.org/t/p/w185/dz1gXW2bmHaWpqwvE6IyY4XQKjV.jpg	V	0	2022
+s	Vale dos Reis: Tesouros do Egito	https://image.tmdb.org/t/p/w185/yepAD6s0yknRhji7Ea78aXVydHm.jpg	V	0	2019
+s	Vale o Escrito - A Guerra do Jogo do Bicho	https://image.tmdb.org/t/p/w185/qtlckAfiU6OLGTfSCTmtBoNxh1g.jpg	V	0	2023
+s	Vale Tudo	https://image.tmdb.org/t/p/w185/sK82sqOOjrzuxjFyWdgBWQTHYeu.jpg	V	0	2025
+s	Vale Tudo [46161]	https://image.tmdb.org/t/p/w185/sK82sqOOjrzuxjFyWdgBWQTHYeu.jpg	V	0	
+s	Vale Tudo com Tim Maia	https://image.tmdb.org/t/p/w185/5oHRA6RMf3rjlxFchdgC0halhmL.jpg	V	0	2022
+s	Valendo Ouro	https://image.tmdb.org/t/p/w185/zPn7q9J4htJMpFHTJBVq1ndGgA2.jpg	V	0	2020
+s	Valley of Flood and Fire	https://image.tmdb.org/t/p/w185/hp2hxSD7MXBfM081Lg9BEWeULbn.jpg	V	0	2017
+s	Valley of Tears	https://image.tmdb.org/t/p/w185/bscqaJmja9SWTpr9Zo3UaKve0s4.jpg	V	0	2020
+s	Valley of the Boom	https://image.tmdb.org/t/p/w185/ivKrYuFI4r9yOBqvuYJpPX3Bws2.jpg	V	0	2019
+s	Valor	https://image.tmdb.org/t/p/w185/pJKRWAp0ZO8zM5VhGlISusLrbXs.jpg	V	0	2017
+s	Valéria	https://image.tmdb.org/t/p/w185/9WN7hVLAx7LEhLn5ZPylUEghM4m.jpg	V	0	2020
+s	Vamos Brincar com a Turma da Mônica	https://image.tmdb.org/t/p/w185/ubDIp4UyigyrrxcF4zWHwCSffjB.jpg	V	0	2022
+s	Vamos Curtir	https://image.tmdb.org/t/p/w185/9lxGzfwTpk68UjkzkSl9b3KcrRY.jpg	V	0	2022
+s	Vamos Ficar Bem	https://image.tmdb.org/t/p/w185/g8Fe22Ud6vPsq5zTADQUIYKTzvz.jpg	V	0	2026
+s	Vamos Rodar com Otis	https://image.tmdb.org/t/p/w185/qVU5yu9kgXeiKKdts0mfAaZQMn7.jpg	V	0	2021
+s	Vamos Terminar Nossa Amizade Agora		V	0	
+s	Vamos Volei de Praia Feminino	https://image.tmdb.org/t/p/w185/iL3et3wmG11NRuTCCAw437aso8G.jpg	V	0	2024
+s	Vamp	https://image.tmdb.org/t/p/w185/uIU87AvtHQI8tr3kNvO8aegtQRI.jpg	V	0	1991
+s	Vampire Dormitory	https://image.tmdb.org/t/p/w185/dCJkD8y7tQJStY8VpIhkG4O1hI6.jpg	V	0	2024
+s	Vampire Holmes	https://image.tmdb.org/t/p/w185/mL7ydYZ746gCnvNy7qwUthwD6lA.jpg	V	0	2015
+s	Vampire Knight	https://image.tmdb.org/t/p/w185/cD7fAY2SKCQYbFPQ2tU02MctDO5.jpg	V	0	2008
+s	Vampire Princess Miyu	https://image.tmdb.org/t/p/w185/A5Ro3RpFXAWiV5Ntk7BoMcDcSUE.jpg	V	0	1997
+s	Vampirina	https://image.tmdb.org/t/p/w185/wGlzmtf0ae9vAFIthuU2CLNAUEL.jpg	V	0	2017
+s	Vampirina O Show das Sinistras	https://image.tmdb.org/t/p/w185/ylQHVh8K3IEjQxfQfqw0JheTH02.jpg	V	0	2018
+s	Vampirina: Uma Vampirinha Adolescente	https://image.tmdb.org/t/p/w185/xcdQeAsCfv8JkkUpTWvF96snppo.jpg	V	0	2025
+s	Vampiro no Jardim	https://image.tmdb.org/t/p/w185/c9qIppGueYxLlGSuebNMCUqfLaB.jpg	V	0	2022
+s	Vampiros	https://image.tmdb.org/t/p/w185/phQBw0g8NnsJxHa1YgtM82fIVHt.jpg	V	0	2020
+s	Van Helsing	https://image.tmdb.org/t/p/w185/r8ODGmfNbZQlNhiJl2xQENE2jsk.jpg	V	0	2016
+s	Vanda	https://image.tmdb.org/t/p/w185/aNsPraDR9Yq7xeK5K4jkPc6gnis.jpg	V	0	2022
+s	Vanderpump Villa Luxos e Segredos	https://image.tmdb.org/t/p/w185/s5zY5XRt0Pxom026UMWB1Q0d0DU.jpg	V	0	
+s	Vanderpump Villa: Luxo e Segredos	https://image.tmdb.org/t/p/w185/yRc1W4yXQ3kNB1re83XzM4KqX9E.jpg	V	0	2024
+s	Vandread	https://image.tmdb.org/t/p/w185/kzweSSRADVBgi7A2NbR18OnEaRK.jpg	V	0	2000
+s	Vanished	https://image.tmdb.org/t/p/w185/6Htrg4SobTHu9aYaYLGZaNLJvLX.jpg	V	0	2026
+s	Vanitas no Carte	https://image.tmdb.org/t/p/w185/sja5f0YyKe7G6bVtSrpaXCvd9ia.jpg	V	0	2021
+s	Vapor Humano	https://image.tmdb.org/t/p/w185/cpLc0SVNL5j34X7PGEiT1sMZERU.jpg	V	0	2026
+s	Vatican Kiseki Chousakan	https://image.tmdb.org/t/p/w185/5oSULexX5bCxp7LxjoRqQd1H7I2.jpg	V	0	2017
+s	VazzRock the Animation	https://image.tmdb.org/t/p/w185/7yZIgApiNvpEtJUrtrXeIAZS9w1.jpg	V	0	2022
+s	Veep	https://image.tmdb.org/t/p/w185/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg	V	0	2012
+s	Vefa Sultan	https://image.tmdb.org/t/p/w185/oDELdOgQuGW0L80MCPpdV9gID7L.jpg	V	0	2025
+s	Veio o Amor	https://image.tmdb.org/t/p/w185/tM40jWRR0HXdk5xkAaHS2VIcqFA.jpg	V	0	2016
+s	Vejo Você na Próxima Vida	https://image.tmdb.org/t/p/w185/pHcEkxwEzpA5gGARzoa8SZHAKvC.jpg	V	0	2023
+s	Velas Negras		V	0	
+s	Veleno: A Cidade das Crianças Perdidas	https://image.tmdb.org/t/p/w185/iaheQJWYae0om4UnG8pjjehLWy3.jpg	V	0	2021
+s	Velho Chico	https://image.tmdb.org/t/p/w185/kYReG9ukBkIcHTYGjnTuyxICNsk.jpg	V	0	2016
+s	Veliath		V	0	
+s	Velma	https://image.tmdb.org/t/p/w185/h5CdOTywSaR17hZygRDlg8xEa30.jpg	V	0	2023
+s	Velocidade e Amor	https://image.tmdb.org/t/p/w185/5NUddXQVP4Pf4mdfmlhqKPMUSHU.jpg	V	0	2025
+s	Velozes & Furiosos – Espiões do Asfalto		V	0	
+s	Velozes e Furiosos: Espiões do Asfalto	https://image.tmdb.org/t/p/w185/liC9NvzJzHW1LZi41KTKURDq2Pr.jpg	V	0	2019
+s	Vem kan slå Filip och Fredrik?		V	0	
+s	Vencer na Vida	https://image.tmdb.org/t/p/w185/6GGEXW8vzycCwRYFsKyGvTaKcOC.jpg	V	0	2023
+s	Vencer o Desamor	https://image.tmdb.org/t/p/w185/u3QcbT1TenLWhIPnsCp8h0TN9f4.jpg	V	0	2020
+s	Vencer o Medo	https://image.tmdb.org/t/p/w185/xzr9Ec9v2MMuEg62HmAT0VpGdhc.jpg	V	0	2020
+s	Vendemos e Trocamos	https://image.tmdb.org/t/p/w185/gw0lDuHkE96s3NbrpAmQJfq7zid.jpg	V	0	2021
+s	Veneno	https://image.tmdb.org/t/p/w185/cXVbEJ88JmIkibl84F80irRVe6.jpg	V	0	2020
+s	Venha E Me Abrace	https://image.tmdb.org/t/p/w185/8u7moDZ5D15hGJQf1dObewvzcdR.jpg	V	0	2018
+s	Venha o que vier - Kendi Düşen Ağlamaz		V	0	
+s	Venus em Marte	https://image.tmdb.org/t/p/w185/ydvp0XaF2aB2IwccrefusLYdTj9.jpg	V	0	2023
+s	Vera e o Reino do Arco-Iris	https://image.tmdb.org/t/p/w185/nwTtdCGBWItLHJfSEKdI3oh7OLe.jpg	V	0	2017
+s	Verdade Oculta	https://image.tmdb.org/t/p/w185/mM3vPLFMzE1J4Yc8WJPkDgNiyuX.jpg	V	0	2025
+s	Verdades Não Ditas	https://image.tmdb.org/t/p/w185/xhycK6oLa1KTmQfSqHgR13HxPUk.jpg	V	0	2017
+s	Verdades Ocultas - Yaz'in Oykusu - Story of Summer		V	0	
+s	Verdades Secretas	https://image.tmdb.org/t/p/w185/js4ME0psGSLwJQs3zbiYN2fhlEE.jpg	V	0	2015
+s	Verdades Secretas 2	https://image.tmdb.org/t/p/w185/kM32hmDGTxmqNeT1x8zJExJdDCM.jpg	V	0	2021
+s	Vereda Tropical	https://image.tmdb.org/t/p/w185/ztyooYP5RsznEY8gPSsdYFOmquk.jpg	V	0	1984
+s	Vergonha	https://image.tmdb.org/t/p/w185/1I0XYAtAl1R62xrHCs6BHeGY6xm.jpg	V	0	2017
+s	Vermeil in Gold	https://image.tmdb.org/t/p/w185/qP7RkMd5WZPOOueY0Vv8g6oMv8j.jpg	V	0	2022
+s	Vermelho Brasil	https://image.tmdb.org/t/p/w185/gYpuQ16T6sVwVQPXcWKfV6nREJt.jpg	V	0	2013
+s	Vermelho Sangue	https://image.tmdb.org/t/p/w185/xJ4UEA5VA7L1bpn0Q4xZw80K2xT.jpg	V	0	2025
+s	Veronica com K	https://image.tmdb.org/t/p/w185/uli8N8ycXE53TV4B0BEjyMRxu9F.jpg	V	0	2026
+s	Veronica Mars	https://image.tmdb.org/t/p/w185/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg	V	0	2004
+s	Veronika	https://image.tmdb.org/t/p/w185/958c86lW6I3DGD6288H9qVm4LhD.jpg	V	0	2024
+s	Vertex Force	https://image.tmdb.org/t/p/w185/q4Frct3HP4eaFs7hc8fHq04Rl6Y.jpg	V	0	2026
+s	Verão 90	https://image.tmdb.org/t/p/w185/zdmdrn3EqDGcjZVTPa2tHs1If0c.jpg	V	0	2019
+s	Verão Sem Fim	https://image.tmdb.org/t/p/w185/k3BdjZWuw2TFOsYzFeb46M7FgNh.jpg	V	0	2026
+s	Verônica	https://image.tmdb.org/t/p/w185/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg	V	0	
+s	Vestidas de Amor	https://image.tmdb.org/t/p/w185/c6UtwsPUsjLUwWPKEPZ1TIj6Cgi.jpg	V	0	2023
+s	Vestigios do Brasil	https://image.tmdb.org/t/p/w185/gNF9gHiXtvbGqS81NW2iBf8BLFB.jpg	V	0	2019
+s	Veterinario das Montanhas	https://image.tmdb.org/t/p/w185/vTyjjPGGY7b4mTo6JYBKmM55wPx.jpg	V	0	2015
+s	Veterinários do Texas	https://image.tmdb.org/t/p/w185/tTybZCRH9hgAwZitw1BQsYNxeIN.jpg	V	0	2016
+s	VGLY	https://image.tmdb.org/t/p/w185/SYvwtsk4vWPAtB0wlgLlecWCFc.jpg	V	0	2023
+s	Via Pública	https://image.tmdb.org/t/p/w185/8TiqXHlFeSKSJiM1w8fdlacL73M.jpg	V	0	2021
+s	Viagem a Portugal	https://image.tmdb.org/t/p/w185/ksjxLmPGzaEU7DahbJC82KU28yM.jpg	V	0	2022
+s	Viagem A Qualquer Custo		V	0	2020
+s	Viagem ao Centro da Terra	https://image.tmdb.org/t/p/w185/dUysXBkcumgImgkW8suNUy0hUxq.jpg	V	0	2023
+s	Viagem ao Fundo do Mar	https://image.tmdb.org/t/p/w185/33Aq5MVd5a3j2Q1U0fV9oVQqeSe.jpg	V	0	1964
+s	Viagra: A Pílula que Mudou o Mundo	https://image.tmdb.org/t/p/w185/cbo35whllp6qdEXx6gxMu1N9yrg.jpg	V	0	2022
+s	Vice Principals	https://image.tmdb.org/t/p/w185/hbAH3WlLpeAxJ06xpF4Uwg9j7kr.jpg	V	0	2016
+s	Viciadas Em Casamento		V	0	2021
+s	Vicky e a Musa	https://image.tmdb.org/t/p/w185/22VqI2kJLBpxAgNrwYh97rrV7N1.jpg	V	0	2023
+s	Victor	https://image.tmdb.org/t/p/w185/lEwjk6uO7nb9FoquLe7ww8hHnVg.jpg	V	0	2019
+s	Victoria	https://image.tmdb.org/t/p/w185/rgT6RUEbmUOyl9sx0DrtsIg9Lsh.jpg	V	0	2007
+s	Victoria Beckham	https://image.tmdb.org/t/p/w185/5XKVcCF3dwGq0YOvx28OeNYGwRJ.jpg	V	0	2025
+s	Victoria of Many Faces		V	0	
+s	Vida	https://image.tmdb.org/t/p/w185/9Ml7oytvsNekgaZiUvopV7oQeZg.jpg	V	0	2018
+s	Vida Após a Morte	https://image.tmdb.org/t/p/w185/xk87pgtyn7Kib8iV8yhmH0CnsWx.jpg	V	0	2021
+s	Vida Após a Morte com Tyler Henry	https://image.tmdb.org/t/p/w185/thDKIeJFwfzaU99vyIlw6myldkN.jpg	V	0	2022
+s	Vida de Casal	https://image.tmdb.org/t/p/w185/kj4A4MilkbFpCqTcl9u2vY4Iigj.jpg	V	1	2022
+s	Vida de Escritório	https://image.tmdb.org/t/p/w185/50DVZEgPwGokQf4o0KHZGQMJqDD.jpg	V	1	2005
+s	Vida de Madeireiro	https://image.tmdb.org/t/p/w185/nhaklAkFdKBPkbsCGCbMO5IrWfR.jpg	V	1	2020
+s	Vida de Rodeio	https://image.tmdb.org/t/p/w185/laTvH3G824ZsXHBJMja4vGRnLHR.jpg	V	1	2025
+s	Vida dos Suricatos	https://image.tmdb.org/t/p/w185/2NT8iWVeKurHTk2opo2kUQOv6jJ.jpg	V	1	2021
+s	Vida Dupla	https://image.tmdb.org/t/p/w185/jg4CY534dp8slT4D9KjBKuLhkDh.jpg	V	0	2011
+s	Vida Hoje - Hayat Bugün		V	0	
+s	Vida Imoral	https://image.tmdb.org/t/p/w185/3zKlf1E49sgX49VuhgtN7hCcg4y.jpg	V	0	2025
+s	Vida Interrompida: O Caso Natalee Holloway	https://image.tmdb.org/t/p/w185/lo1CMPtIlvI66w0PHjQ5s4TDSFx.jpg	V	0	2026
+s	Vida no Paraíso - Bahamas	https://image.tmdb.org/t/p/w185/oG8SFkSIdcBIzagAI21LgEe7KSv.jpg	V	1	2018
+s	Vida Perfeita	https://image.tmdb.org/t/p/w185/xJN06ndBaXxWC1vBi3e4peml7DG.jpg	V	0	2019
+s	Vida Remota	https://image.tmdb.org/t/p/w185/klAmlt6KuZdRaUYn40U4p7hWDei.jpg	V	0	2016
+s	Vida Remota: O Refúgio de Marty	https://image.tmdb.org/t/p/w185/qZ8srf4VumtErePtfC386R9wCm.jpg	V	1	
+s	Vida Rural da Geracao Z	https://image.tmdb.org/t/p/w185/leOvJrkv57Awzc1Myddcoc5T5ud.jpg	V	1	
+s	Vidas Alheias - Mare - Medcezir		V	1	
+s	Vidas Bandidas	https://image.tmdb.org/t/p/w185/qpbxBtMPmxFe4iVhK5eEtMjPDMc.jpg	V	1	2024
+s	Vidas Cruzadas - Kordugum		V	1	
+s	Vidas Ocultas	https://image.tmdb.org/t/p/w185/l4AxEMRyaGWDI6ZqMNiyulZRYqz.jpg	V	1	2021
+s	Vidas Ocultas - Kaderimin Oyunu	https://image.tmdb.org/t/p/w185/l4AxEMRyaGWDI6ZqMNiyulZRYqz.jpg	V	1	2021
+s	Vidas Opostas	https://image.tmdb.org/t/p/w185/yF2RNLzjnwhUVWqRYD7OqgDoY3K.jpg	V	1	2006
+s	Vidas Opostas - Kardeş Çocukları		V	1	
+s	Vidas Partidas - Paramparca	https://image.tmdb.org/t/p/w185/zqfZq8ZOFR7tDFo0KqZMlAdzgl2.jpg	V	1	2014
+s	Vidas Processadas	https://image.tmdb.org/t/p/w185/4xHsirLcngU8qyoEimKfQArEgTi.jpg	V	1	2025
+s	Vidas Roubadas A Saga de Isabella	https://image.tmdb.org/t/p/w185/g27Ng9SGekFwx3RFNbYMip4PrDR.jpg	V	1	2024
+s	Vidrados	https://image.tmdb.org/t/p/w185/2sUgxNyLGLRRwsIeeCQTFJ9WNSS.jpg	V	1	2019
+s	Vidrados no Natal	https://image.tmdb.org/t/p/w185/t1OEm8faI2WKjSqMwbhWS3fzlRP.jpg	V	1	2021
+s	Viewtiful Joe	https://image.tmdb.org/t/p/w185/A5qfZOO5VXao6IT3kLHi4835pp2.jpg	V	1	2004
+s	Vigilante	https://image.tmdb.org/t/p/w185/pgvRl9Bkq7ccIIzBemzVTbJElZT.jpg	V	1	2023
+s	Vikings	https://image.tmdb.org/t/p/w185/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg	V	1	2013
+s	Vikings: Valhalla	https://image.tmdb.org/t/p/w185/uCr7Ov7Rpzx0c0EPqbPcoEruTYl.jpg	V	1	2022
+s	Vikki RPM	https://image.tmdb.org/t/p/w185/8gFUibKNCHkqqSltuHUp229TQ1b.jpg	V	1	2017
+s	Vila Madalena	https://image.tmdb.org/t/p/w185/k3SjAFzfFx1vZk30Edeg2ApxwoJ.jpg	V	1	1999
+s	Vilanesco	https://image.tmdb.org/t/p/w185/9Mf4cr11OP8VT2Baej2sn24aOyd.jpg	V	1	2017
+s	Vilarejo Macabro	https://image.tmdb.org/t/p/w185/l3amr8DNfvhszpTR7wzr3Rb3RM.jpg	V	1	2023
+s	Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord	https://image.tmdb.org/t/p/w185/vsTjL8hO4iSUcEx7eNxAgMxDspa.jpg	V	1	2024
+s	Viloes por Toda Parte	https://image.tmdb.org/t/p/w185/8GWIOcVkdSmKdP2WaAqIJUH15uc.jpg	V	1	2025
+s	Vilões de Valley View	https://image.tmdb.org/t/p/w185/c8FbWxxujIsSdOFpgVzAJ0Bdh4L.jpg	V	1	2022
+s	Vinagre de Maçã	https://image.tmdb.org/t/p/w185/ls7v7QPGvmYqHkaetrWX8eRjkPL.jpg	V	1	2025
+s	Vincenzo	https://image.tmdb.org/t/p/w185/opMEH9JLmkYumUTJib321REvezr.jpg	V	1	2021
+s	Vingança Sabor Cereja	https://image.tmdb.org/t/p/w185/ueNCiEU0AvJPQzUr8oWiMRdeREQ.jpg	V	1	2021
+s	Vingança: Dinheiro e Poder	https://image.tmdb.org/t/p/w185/pef1mDc9wAdTWfq0wsbM7pzCd2j.jpg	V	1	2023
+s	VINLAND SAGA	https://image.tmdb.org/t/p/w185/ySPYLN1sHmgRdqdfLOE092JlNTp.jpg	V	0	2019
+s	Vintage Voltage	https://image.tmdb.org/t/p/w185/kzE2aDvLbHW3Juc4uxdSmsnqpwi.jpg	V	1	2020
+s	Vinte e Cinco, Vinte e Um	https://image.tmdb.org/t/p/w185/aa9XKslUlMEmRx5xMZuUlNvvcv1.jpg	V	1	2022
+s	Vinte e Poucos Anos: Em Austin	https://image.tmdb.org/t/p/w185/4QdMD2jNeDEwe5438Kt9ltYnAI3.jpg	V	1	2021
+s	Vinyl	https://image.tmdb.org/t/p/w185/t8RbNsFIvqHxwAEvgn2WXmJK8TL.jpg	V	1	2016
+s	Violet Evergarden	https://image.tmdb.org/t/p/w185/2pV3XjjwRjevbaHoWH0Z3orOSrL.jpg	V	1	2018
+s	Violeta como O Mar	https://image.tmdb.org/t/p/w185/w2338naLZ1X1QlfioGHfjsPhXyn.jpg	V	1	2022
+s	Violetta	https://image.tmdb.org/t/p/w185/uQfGGCb7Ulus60GMOdLJGBeSFd6.jpg	V	1	2012
+s	Violetta Momentos Favoritos	https://image.tmdb.org/t/p/w185/5ZRJoiBOVQ2jdmIYMCCEpGgztYy.jpg	V	1	2021
+s	Violência Excessiva: O Que Aconteceu com Todd Stermer?	https://image.tmdb.org/t/p/w185/hzyKh0AoQB0WoQ0HihQEAmQdLrE.jpg	V	1	2026
+s	Vira Lata	https://image.tmdb.org/t/p/w185/mRGuGRoe0WBsnUpoYnRKetq69Nm.jpg	V	1	1996
+s	Viral Hit	https://image.tmdb.org/t/p/w185/biUCx1p4dAImAuqti1caxqKVzE7.jpg	V	1	2024
+s	Virando o Jogo dos Campeões	https://image.tmdb.org/t/p/w185/1QzydYjhxyxkFeI28qpBZbdfrga.jpg	V	1	2021
+s	Virei Vampira	https://image.tmdb.org/t/p/w185/c4MXxFdb9Z2LPtJgx7jsP8igkud.jpg	V	1	2023
+s	Virgens	https://image.tmdb.org/t/p/w185/p4sPTt57b3ywSsKHIu8ErHOFRBx.jpg	V	1	
+s	Virgin River	https://image.tmdb.org/t/p/w185/o3p55Ipc3lk42n8EHJzRm1kUCjw.jpg	V	1	2019
+s	Vis a Vis	https://image.tmdb.org/t/p/w185/vIFsPAn5EFHZnimvekXhi4LJf1p.jpg	V	1	2015
+s	Vis a Vis: El Oasis	https://image.tmdb.org/t/p/w185/7EOWkNGxXq2MBZxfV3ZxjRM4vlH.jpg	V	1	2020
+s	Vis a Vis: Oásis	https://image.tmdb.org/t/p/w185/7EOWkNGxXq2MBZxfV3ZxjRM4vlH.jpg	V	1	2020
+s	VisionQuest	https://image.tmdb.org/t/p/w185/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg	V	1	2026
+s	Visitors	https://image.tmdb.org/t/p/w185/oYTetO99XH19bEA39KjuYeujuhM.jpg	V	1	2022
+s	Visual Prison	https://image.tmdb.org/t/p/w185/yqNlAgMyctxJ8zaCRSppidzazhT.jpg	V	1	2021
+s	Vitimas Digitais	https://image.tmdb.org/t/p/w185/gYv932T3fBCeOZnLZZWrJVRyoBT.jpg	V	1	2019
+s	Vitoria - Gulperi		V	1	
+s	Viva a Sua Juventude	https://image.tmdb.org/t/p/w185/284CHdJCrje99Q90lYnvG51xEFL.jpg	V	1	2026
+s	Viva a Sua Propria Vida	https://image.tmdb.org/t/p/w185/dvXbnZjFioAkGdNnBWZflN5LQMk.jpg	V	1	2023
+s	Viva o Cinema Uma Historia da Mostra de Sao Paulo	https://image.tmdb.org/t/p/w185/A97hE5bcUUm01WcfLj7cU3JOcdN.jpg	V	1	2024
+s	Vivant	https://image.tmdb.org/t/p/w185/fglk5oEn1wFVXSTQqeO148rZArw.jpg	V	1	2023
+s	Vivendo com o Inimigo	https://image.tmdb.org/t/p/w185/asQuV7Nn0jS7NaF6HwbmYb66EHP.jpg	V	1	2016
+s	Vivendo com o Inimigo: Criando um Assassino	https://image.tmdb.org/t/p/w185/KSzQ17OWSAodEtX7OS5XMHfODT.jpg	V	1	2026
+s	Vivendo com o Inimigo: De Frente com o Assassino	https://image.tmdb.org/t/p/w185/wmhFOF0QWSQ4Xe15xNMAB9FmRcb.jpg	V	1	2023
+s	Vivendo com o Inimigo: Sombras da Morte	https://image.tmdb.org/t/p/w185/v0Ra5ccG2P21BjFAOvbJ8XzFPrh.jpg	V	1	2020
+s	Vivendo sem Laços	https://image.tmdb.org/t/p/w185/nOndRgTrDDj4a582suRULBalBN8.jpg	V	1	2025
+s	Viver a Vida	https://image.tmdb.org/t/p/w185/qMgASlyaHMTU4oGkIJWJfv4goSf.jpg	V	1	2009
+s	Viver para Dançar	https://image.tmdb.org/t/p/w185/2UmohKyif7SyZlSFDrdHYJNGRU5.jpg	V	1	2024
+s	Viver Sertanejo	https://image.tmdb.org/t/p/w185/jH54D4kSmsabzNHDKSk28cfDRIE.jpg	V	1	2024
+s	Vivy- Fluorite Eye’s Song	https://image.tmdb.org/t/p/w185/mPFwA18HsqwvONVCi6ynjfy1TOZ.jpg	V	1	2021
+s	Vizinhos	https://image.tmdb.org/t/p/w185/weRO0AivdgLL7aICk8vW7YhJ011.jpg	V	1	2026
+s	Viúvas Negras: Vadias e Trambiqueiras	https://image.tmdb.org/t/p/w185/uFd5H2WiIr8tAJax3582UN2UANq.jpg	V	1	
+s	Vladimir	https://image.tmdb.org/t/p/w185/cQhv0HrWrxXikH5R8d0tF1w3QHg.jpg	V	1	2026
+s	Voce e Meu Amor - Sevdigim Sensin		V	1	
+s	Voce e o Meu Amor Destinado	https://image.tmdb.org/t/p/w185/gv3iOYJU2yXHZxuDW34vq0b478R.jpg	V	1	2026
+s	Voce E o Meu Primeiro	https://image.tmdb.org/t/p/w185/el5Tf7W0e2QkDa1y93MiJYsyIH0.jpg	V	1	2025
+s	Voce Precisa Ir	https://image.tmdb.org/t/p/w185/rUnvm3ibq1fpLMpjwFeLrjs8x8f.jpg	V	1	2021
+s	Você	https://image.tmdb.org/t/p/w185/ivqi64qY0S3ZAimvjlqXLEH7D6W.jpg	V	1	2018
+s	Você Estava Lá	https://image.tmdb.org/t/p/w185/utrGFclbnCqELR7GS34B4NMQkzo.jpg	V	1	2025
+s	Você Faria o Mesmo	https://image.tmdb.org/t/p/w185/hirIjCEkzQBD0ClnVfWwC2w3qUa.jpg	V	1	2023
+s	Você Nunca Esteve Sozinha: O Doc de Juliette	https://image.tmdb.org/t/p/w185/mZ7QsKl0RyiwJCfQr3KkEWParhD.jpg	V	1	2021
+s	Você Não é Especial	https://image.tmdb.org/t/p/w185/ApKWzs0VLKHd6dGeE6IEBAaoJmS.jpg	V	1	2022
+s	Você Radical	https://image.tmdb.org/t/p/w185/1d4BuYmTYGuCVdJA0TacAEsyKSN.jpg	V	1	
+s	Você Sobreviveria?	https://image.tmdb.org/t/p/w185/31NoD0DdSH70X5RMPfDKj0KxThu.jpg	V	1	2020
+s	Você é a Batida do Meu Coração	https://image.tmdb.org/t/p/w185/oMzcbrhJrwBhETKRI0vGj5aOICL.jpg	V	1	2022
+s	Você é Linda	https://image.tmdb.org/t/p/w185/zgS98RphToJLcUGGvpPR2W02qzD.jpg	V	1	2009
+s	Você é Minha Primavera	https://image.tmdb.org/t/p/w185/tWYjugKwHy6aTiKDdDxtsHKltEj.jpg	V	1	2021
+s	Você é o que Você Come: As Dietas dos Gêmeos	https://image.tmdb.org/t/p/w185/uRy6fpVNrxtjt03YgO2YdY4yoje.jpg	V	1	2024
+s	Você É Que Deveria Vir Me Beijar	https://image.tmdb.org/t/p/w185/kJq9ofgNaZjvqspKpBeLEsNnsT.jpg	V	1	2026
+s	Vocês Não Me Conhecem	https://image.tmdb.org/t/p/w185/iyKusMmRJ74eJabH76LAz2GJTtn.jpg	V	1	2021
+s	Voepass 2283: A Queda	https://image.tmdb.org/t/p/w185/kyhA75vhZ5OtWtLWSgNQloHdY9L.jpg	V	1	2026
+s	Voices of Fire: Novas Vozes do Gospel		V	1	2020
+s	Volta para Casa - Retorno ao Lar - Eve Donus - Torn Apart		V	1	
+s	Volta por Cima	https://image.tmdb.org/t/p/w185/nyN8R0P1Hqwq7ksJz4O2BIAUd4W.jpg	V	1	2024
+s	Volta Priscila	https://image.tmdb.org/t/p/w185/za3rDKjsuBdVhWqC7HA8itjKnNH.jpg	V	1	2024
+s	Voltando por Voce	https://image.tmdb.org/t/p/w185/oPvtN63xZwAxTkLx7feUooA8HYe.jpg	V	1	2024
+s	Voltando Pro Meu Corpo	https://image.tmdb.org/t/p/w185/22o4bve3q18CwgJwArn5zl9WKvM.jpg	V	1	2026
+s	Volte Sempre	https://image.tmdb.org/t/p/w185/y9WCPaC6NEbI5howHLkHNjuhpbg.jpg	V	1	2025
+s	Voltron: O Defensor Lendario		V	1	2016
+s	Voo 370: O Avião que Desapareceu	https://image.tmdb.org/t/p/w185/1RO3m6aITuqrbDrWA9zonAwTmZT.jpg	V	1	2023
+s	Voo Criminoso	https://image.tmdb.org/t/p/w185/wPMXlAIG1ogIAMZ7nhsZaqgxFwE.jpg	V	1	2024
+s	Voo IC 814: Sequestro a Bordo	https://image.tmdb.org/t/p/w185/nKPmQlQMMokp4WJHDMtqBoRhr2y.jpg	V	1	2024
+s	Vosso Reino	https://image.tmdb.org/t/p/w185/3W2TfU7K27NRJoW4pFcVHXXUUIT.jpg	V	1	2021
+s	Vou Viver de HQ	https://image.tmdb.org/t/p/w185/8ZXw14c2ZTazJoTEQKB7VkQfPSH.jpg	V	1	2022
+s	Vovô e Eu	https://image.tmdb.org/t/p/w185/1Wr4LlPS5DEOTTeZz8PmXXHyRMG.jpg	V	1	1992
+s	Vozes da Segunda Guerra	https://image.tmdb.org/t/p/w185/2bWYsqz74J22OxoW6TPkMNQlvm8.jpg	V	1	2023
+s	Vozes da Segunda Guerra: Atrás das Linhas Inimigas	https://image.tmdb.org/t/p/w185/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg	V	1	2026
+s	Vozes do Rio Pinheiros	https://image.tmdb.org/t/p/w185/Ai4LYFsQIOsrl7IGRFvwn1q5uWX.jpg	V	1	2022
+s	Vozes em Ascensão: A Música de Wakanda Para Sempre	https://image.tmdb.org/t/p/w185/mkfdFpYh8hLactBEePCxHuRfPkA.jpg	V	1	2023
+s	VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream	https://image.tmdb.org/t/p/w185/4s97rYWqJAsAOeDn8Is09fkLcsc.jpg	V	0	2024
+s	Vuslat - O Jogo da Vida	https://image.tmdb.org/t/p/w185/2zb2Oq6x7XFeUPI54MqIV8NwE4G.jpg	V	1	2019
+s	Várzea: Onde Nasce o Futebol	https://image.tmdb.org/t/p/w185/hw1GzjpTcxhhgaI5Rd4s6EP3gbX.jpg	V	1	2026
+s	Véspera	https://image.tmdb.org/t/p/w185/iKAFQ7E0j0i71ETe1EpSPhMc1hz.jpg	V	1	2022
+s	Véu de Sombras	https://image.tmdb.org/t/p/w185/57ypwClwVnY6HD3KY79dCaEp69t.jpg	V	1	2026
+s	Vídeos Paranormais	https://image.tmdb.org/t/p/w185/8UpK1HAsbYERphPlIHDWg9oYjG5.jpg	V	1	2019

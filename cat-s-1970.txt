@@ -1,0 +1,5 @@
+s	Ashita no Joe	https://image.tmdb.org/t/p/w185/DCUYZRP8xbzSyaSd2mjF24ttZv.jpg	A	11	1970
+s	Historia de Amor nos Anos	https://image.tmdb.org/t/p/w185/m29V68lr7lDBIxmkpEPk0qcRxJc.jpg	H	1	1970
+s	The Family	https://image.tmdb.org/t/p/w185/9NMfghSXtPjOOIpbS7oQPQlkMS4.jpg	T	2	1970
+s	The Odd Couple	https://image.tmdb.org/t/p/w185/5NYUeWc7lXq6pbHDP0Pz3xxKhPC.jpg	T	3	1970
+s	UFO	https://image.tmdb.org/t/p/w185/yJMF2BlJ3M7rXRQQpv91WInBtXO.jpg	U	0	1970

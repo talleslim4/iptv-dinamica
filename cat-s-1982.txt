@@ -1,0 +1,7 @@
+s	A Super Máquina	https://image.tmdb.org/t/p/w185/w2PPvITj7nSKgmMPYzyi84qK288.jpg	A	4	1982
+s	Cheers Aquele Bar	https://image.tmdb.org/t/p/w185/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg	C	2	1982
+s	Don Drácula		D	3	1982
+s	Elas por Elas	https://image.tmdb.org/t/p/w185/hCSH5KvSqShWXhFiXr88wtJXwlO.jpg	E	0	1982
+s	Lampiao e Maria Bonita	https://image.tmdb.org/t/p/w185/nHoYyZLi6fFVHR9CQImUk8lDCM2.jpg	L	0	1982
+s	Sol de Verao	https://image.tmdb.org/t/p/w185/6SWeBPkN2m7lrgCCYgBpFdgeIqr.jpg	S	4	1982
+s	Teatro dos Contos de Fada	https://image.tmdb.org/t/p/w185/xpGiqVzRXI6a9gXVinmHklNME2d.jpg	T	0	1982

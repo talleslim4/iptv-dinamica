@@ -1,0 +1,3 @@
+s	Bozo Show	https://image.tmdb.org/t/p/w185/35X5OJ7XnIMO2FD5J5WmNKCRoCU.jpg	B	3	1958
+s	Dom Pixote	https://image.tmdb.org/t/p/w185/evOoEGwt2iZhHyqRvNh1U6kAYAb.jpg	D	3	1958
+s	O Gato Félix	https://image.tmdb.org/t/p/w185/1KfMpT5nb9yfQaCOQDPW0uXjApw.jpg	O	1	1958

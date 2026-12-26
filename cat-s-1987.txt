@@ -1,0 +1,13 @@
+s	Bambolê	https://image.tmdb.org/t/p/w185/rgmuiMNXejGQeWw2o7OWTVAJ9Pg.jpg	B	0	1987
+s	Black Kamen Rider	https://image.tmdb.org/t/p/w185/Eoa5QzCTRgw44Y4MibXUV4HBCY.jpg	B	2	1987
+s	Brega & Chique	https://image.tmdb.org/t/p/w185/6VToHlX3DsWUb6dyEZU32YNqT2k.jpg	B	3	1987
+s	DuckTales: Os Caçadores de Aventuras	https://image.tmdb.org/t/p/w185/9FsIGJeCS3lCiXU7gICBSgjOPIW.jpg	D	4	1987
+s	Metalder, o Homem Máquina	https://image.tmdb.org/t/p/w185/A1hSmsKxmHiw7z8V12Hv3zYHKC.jpg	M	3	1987
+s	O Bombeiro Sam	https://image.tmdb.org/t/p/w185/hGJKIQABl6OqUtoZDU1dabBI6E3.jpg	O	0	1987
+s	O Crime do Século	https://image.tmdb.org/t/p/w185/8UPZoZacI8X0GEJQtwWZfbZFBb2.jpg	O	0	1987
+s	O Outro	https://image.tmdb.org/t/p/w185/oEAS4O73g67y5pLZzsdeox817Jz.jpg	O	3	1987
+s	Popeye e Filho	https://image.tmdb.org/t/p/w185/nZ6Oz2L72ESeZjoEES3zpgCeKSm.jpg	P	2	1987
+s	Sassaricando	https://image.tmdb.org/t/p/w185/apf7jsX5IzktDG3T9TDUnpEFr8y.jpg	S	1	1987
+s	Três é Demais	https://image.tmdb.org/t/p/w185/9wBKsH43J0ktwc8qWoHtp339NPE.jpg	T	6	1987
+s	Um Amor de Familia	https://image.tmdb.org/t/p/w185/nZ9Bu4tnQvw099fTL7oEMfqfnGL.jpg	U	0	1987
+s	Zillion	https://image.tmdb.org/t/p/w185/gYrPqdJ5uQmFBzADfJ8tIhR98cO.jpg	Z	0	1987

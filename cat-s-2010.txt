@@ -1,0 +1,124 @@
+s	4 Mulheres e 1 Marido	https://image.tmdb.org/t/p/w185/4AHGLmcYB4R9EZnmlKQLM3OMa6g.jpg	%23	0	2010
+s	5x Machado	https://image.tmdb.org/t/p/w185/2XXGyasbJyoWlOaFWqvhpdGd2tk.jpg	%23	0	2010
+s	A Batalha dos Piores Cozinheiros	https://image.tmdb.org/t/p/w185/i2TfbvFNDR8wM0flD1PVv96Xn6x.jpg	A	0	2010
+s	A Dona	https://image.tmdb.org/t/p/w185/7SaInNqNCVvElZl3l2XIzFAl6Iz.jpg	A	1	2010
+s	A História de Ester	https://image.tmdb.org/t/p/w185/mLAXUbqTzk6lZz7kIiWf90Zk510.jpg	A	2	2010
+s	A Hora do Arrepio	https://image.tmdb.org/t/p/w185/i1TpTLQPWWQuyTl6OE3ARyVRRbZ.jpg	A	2	2010
+s	A Turma da Pantera Cor-de-Rosa	https://image.tmdb.org/t/p/w185/nQFAnLtGF5npmnZyDItZmAMvf6M.jpg	A	4	2010
+s	Academia de Dança	https://image.tmdb.org/t/p/w185/hspdyH2YA3scYT0T3ncK2auUHcb.jpg	A	5	2010
+s	Adolepeixes	https://image.tmdb.org/t/p/w185/zphWcGZNIUuBTbZmmAu0e5b6RRr.jpg	A	5	2010
+s	Afinal, o que Querem as Mulheres?	https://image.tmdb.org/t/p/w185/bJf3ILZrl8kAHQJ6YeHG7NiBZBd.jpg	A	5	2010
+s	Alienígenas do Passado	https://image.tmdb.org/t/p/w185/dlFaRJ3LwVBrZ3KV4OK4QRScY7p.jpg	A	6	2010
+s	Alvo Humano	https://image.tmdb.org/t/p/w185/fnAn367SwvI6bbFbKMMDlwqlkTt.jpg	A	7	2010
+s	Amagami SS	https://image.tmdb.org/t/p/w185/jCfRJWiLPvOrZO0f7emXDxiRkBK.jpg	A	7	2010
+s	Angel Beats!	https://image.tmdb.org/t/p/w185/6FGbsF8k9dJrHfFVYV9mkoMRWvn.jpg	A	8	2010
+s	Apenas um Show	https://image.tmdb.org/t/p/w185/yzMCb7quOMGtR51CIsCqWzqx8rz.jpg	A	9	2010
+s	Apenas um Show / Regular Show	https://image.tmdb.org/t/p/w185/zsiUNYM8z9odHhEQPl3UR3fyTzT.jpg	A	9	2010
+s	Aquela Doença com C	https://image.tmdb.org/t/p/w185/qevfPlY77bmCgd3CUxXQziCFVdK.jpg	A	9	2010
+s	Araguaia	https://image.tmdb.org/t/p/w185/1tZmWj5uzYZtOM12yWYKTy4BAbJ.jpg	A	9	2010
+s	Arakawa Under the Bridge	https://image.tmdb.org/t/p/w185/xNxYeosP9jlO9RpHmEgvM3w8kml.jpg	A	9	2010
+s	Asobi ni Iku yo!	https://image.tmdb.org/t/p/w185/23gXKFeXV96sPwkkzpYWc8qIAXd.jpg	A	0	2010
+s	Aventuras do Didi	https://image.tmdb.org/t/p/w185/7NKowhSN0SfK1VEcsfbFVWJ4NEM.jpg	A	12	2010
+s	B Gata H Kei	https://image.tmdb.org/t/p/w185/z4ORrDF2gX0QA81lDsZO8cmNNhd.jpg	B	0	2010
+s	Baka to Test to Shoukanjuu	https://image.tmdb.org/t/p/w185/jrNrHEq1iezBQAYBnLMAkJmlBpx.jpg	B	0	2010
+s	Bakuman	https://image.tmdb.org/t/p/w185/fAVxZaCS4j93ebPIpGwTMLLpjOZ.jpg	B	0	2010
+s	Beijo Brincalhão		B	1	2010
+s	Ben 10: Supremacia Alienígena	https://image.tmdb.org/t/p/w185/kP5ymRF6kFvox4CFJCEBK0NnSLq.jpg	B	1	2010
+s	Ben Hur	https://image.tmdb.org/t/p/w185/ejsJlDNpZDAKJN1ERa0zrz6MRHA.jpg	B	1	2010
+s	Bipolar	https://image.tmdb.org/t/p/w185/7TXWDEHQmYO4K3Ots0O4k6H5kSv.jpg	B	2	2010
+s	Blue Mountain State	https://image.tmdb.org/t/p/w185/lPAOv8kE2AuD4jliyJ6ziKQIAGi.jpg	B	3	2010
+s	Boa Sorte, Charlie!	https://image.tmdb.org/t/p/w185/xO0fhj3eWxylkLHYIlV3INTMs7N.jpg	B	3	2010
+s	Boardwalk Empire: O Império do Contrabando	https://image.tmdb.org/t/p/w185/ola5CT2hDKwS3Y3tDXlq1Luqmo1.jpg	B	3	2010
+s	Borgen	https://image.tmdb.org/t/p/w185/3wB4R3Ac3lKSQWKpoU0zeRY8XqL.jpg	B	3	2010
+s	Brilhante Victória	https://image.tmdb.org/t/p/w185/okAuc7YcAdvOkgVPxAFCKXUo5A5.jpg	B	3	2010
+s	Caprica	https://image.tmdb.org/t/p/w185/wGCdHYsx0aY5Z5236XTC6JQMpNn.jpg	C	0	2010
+s	Caçadores de Relíquias	https://image.tmdb.org/t/p/w185/rZlL24ccw6i4ZuPgWWgMlEi7QRm.jpg	C	2	2010
+s	Como Funciona o Universo	https://image.tmdb.org/t/p/w185/nYrTo7JqiLZiP0fXeW8hxaXX9Tb.jpg	C	4	2010
+s	Covert Affairs: Assuntos Confidenciais	https://image.tmdb.org/t/p/w185/mGTaxzgG2WK6LbnHTtc66gERzW2.jpg	C	5	2010
+s	Dadivas de Campanella	https://image.tmdb.org/t/p/w185/dfhEhfU1phIaiVxEWvCJcFkFWW1.jpg	D	0	2010
+s	Destino Final: Palm Glade	https://image.tmdb.org/t/p/w185/44mkq0KpOngpJSs22m0LdP37Jpp.jpg	D	2	2010
+s	Digimon Xros Wars	https://image.tmdb.org/t/p/w185/v2y0eYhTepOG5gD2qfl4T5CycnH.jpg	D	2	2010
+s	Downton Abbey	https://image.tmdb.org/t/p/w185/myQhv9yxllx4bcoK72F3K3cCeJr.jpg	D	4	2010
+s	Durarara!!	https://image.tmdb.org/t/p/w185/eV227ZkWjjKhp9xrmY1rr9S8Kwg.jpg	D	4	2010
+s	Enigmas da História	https://image.tmdb.org/t/p/w185/hDDPooOGUWR8Z77I0ebtwqtdYXc.jpg	E	0	2010
+s	Escrito nas Estrelas	https://image.tmdb.org/t/p/w185/i95XboxtuMY4q4Ln8oR5u2oSeBz.jpg	E	1	2010
+s	Fatmagül: A Força do Amor	https://image.tmdb.org/t/p/w185/mXRxtzgu8Q3y8rSiSEf9qMQIpvM.jpg	F	0	2010
+s	Febre do Ouro	https://image.tmdb.org/t/p/w185/c1OqEWauZnYhzpWYSN5DTV0L9Uj.jpg	F	0	2010
+s	Grandes Migrações	https://image.tmdb.org/t/p/w185/oIfxC1YR1MAvUzrk8gL7eyyXwwD.jpg	G	1	2010
+s	Havaí Cinco-0	https://image.tmdb.org/t/p/w185/wGTE1SRuVB1xNfP63URLBQ7hwTd.jpg	H	0	2010
+s	Haven	https://image.tmdb.org/t/p/w185/aceumwROgphFLSyOXFfijaoSZJE.jpg	H	0	2010
+s	High School of the Dead	https://image.tmdb.org/t/p/w185/bKRK0jDz9jccNcqus2LP5mIhA24.jpg	H	1	2010
+s	Hora de Aventura	https://image.tmdb.org/t/p/w185/2EMpiF1GireQHs3f9JKCFoKElju.jpg	H	2	2010
+s	Joia da Coroa	https://image.tmdb.org/t/p/w185/qEZGbJL5PrETtqYN0lUy8x2D9d1.jpg	J	0	2010
+s	Justificado	https://image.tmdb.org/t/p/w185/50mg3loNOq6f2vNmOX5ycO3ryqV.jpg	J	1	2010
+s	Justified	https://image.tmdb.org/t/p/w185/50mg3loNOq6f2vNmOX5ycO3ryqV.jpg	J	1	2010
+s	Justiça Jovem	https://image.tmdb.org/t/p/w185/7sXJdUSIE7syMBV31Tcdcv9CB2J.jpg	J	1	2010
+s	Katanagatari	https://image.tmdb.org/t/p/w185/4AJZPi8RUIoWq3Wjmha35ElhFFh.jpg	K	0	2010
+s	Kick Buttowski: Um Projeto de Dublê	https://image.tmdb.org/t/p/w185/fo7ZDSeOVnc9aJW9KrhlaCyGaXD.jpg	K	0	2010
+s	Kiss x Sis	https://image.tmdb.org/t/p/w185/zWLnjUV9Jgo4bJtYa5gwPlYwHKe.jpg	K	1	2010
+s	Lost Girl	https://image.tmdb.org/t/p/w185/6eDCAW4jnyjtR0OwujK1JU2gu2u.jpg	L	1	2010
+s	Louca Compulsão	https://image.tmdb.org/t/p/w185/dgMjmFtS27KO7vaAgvPGYHGrfQM.jpg	L	2	2010
+s	Luther	https://image.tmdb.org/t/p/w185/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg	L	2	2010
+s	Masterchef EUA	https://image.tmdb.org/t/p/w185/tyqJFv8DZ7TzqMG28ZIKVdigQyQ.jpg	M	1	2010
+s	Mayoi Neko Overrun	https://image.tmdb.org/t/p/w185/8MEF4ipBV48CvUoj1cwQ72wRNT.jpg	M	2	2010
+s	Mike & Molly	https://image.tmdb.org/t/p/w185/7yzop68GDQhcUKvJ8yMyQbvsv2z.jpg	M	3	2010
+s	Mike & Molly Um Casal de Peso	https://image.tmdb.org/t/p/w185/7yzop68GDQhcUKvJ8yMyQbvsv2z.jpg	M	3	2010
+s	Missão Aviao	https://image.tmdb.org/t/p/w185/lxaPxPcaTHfR8AyvPXtWdPacgEE.jpg	M	4	2010
+s	Moranguinho: Aventuras em Tutti-Frutti	https://image.tmdb.org/t/p/w185/ijYO5jx9BmJIR8oD9CjlopRZ56z.jpg	M	5	2010
+s	Mutante Rex	https://image.tmdb.org/t/p/w185/jaJXANEo6toYsstDi2vUqX8mptc.jpg	M	6	2010
+s	My Little Pony:  A Amizade é Mágica	https://image.tmdb.org/t/p/w185/qrp4ExXJhbAo1lKWbfiBKn6vXAF.jpg	M	6	2010
+s	Nikita	https://image.tmdb.org/t/p/w185/762vNuJRCKv4Dw27cSza77YTvJz.jpg	N	1	2010
+s	Nilba e os Desastronautas	https://image.tmdb.org/t/p/w185/5Lu66hhUxE19uaoFw0BzwuOTjl7.jpg	N	1	2010
+s	No Ritmo	https://image.tmdb.org/t/p/w185/zVAGEwEaxg7t8rxZVyE8lj1Ezli.jpg	N	1	2010
+s	O Pacífico	https://image.tmdb.org/t/p/w185/7bsZXJ90sesqdL4qDzkMvUSMWln.jpg	O	3	2010
+s	O Que Querem As Mulheres	https://image.tmdb.org/t/p/w185/bJf3ILZrl8kAHQJ6YeHG7NiBZBd.jpg	O	3	2010
+s	O Relogio da Aventura	https://image.tmdb.org/t/p/w185/5TO6gj5gLagFk5paFNFrQw49oZD.jpg	O	3	2010
+s	Octonautas	https://image.tmdb.org/t/p/w185/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg	O	5	2010
+s	Omamori Himari	https://image.tmdb.org/t/p/w185/ncJgORlIC4zwaVMmiPvoxTbx8HE.jpg	O	5	2010
+s	Ookami-san to Shichinin no Nakama-tachi	https://image.tmdb.org/t/p/w185/9lYEfSzCvOzuwOVX8scJYKZeieo.jpg	O	5	2010
+s	Oreimo	https://image.tmdb.org/t/p/w185/raKrlL3SRa7TBjil3Eyftd4fj5n.jpg	O	6	2010
+s	Os Caras de Pau		O	6	2010
+s	Os Pilares da Terra	https://image.tmdb.org/t/p/w185/y5dmLPeukiA56kR3aBFIx5AnMO8.jpg	O	7	2010
+s	Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	https://image.tmdb.org/t/p/w185/iiYtIM23iBJoN79meqIUapdZKwX.jpg	O	7	2010
+s	Otome Yokai Zakuro	https://image.tmdb.org/t/p/w185/qQWY4n8wWKnwf92p8bgGGAIb4JO.jpg	O	7	2010
+s	Panty & Stocking With Garterbelt	https://image.tmdb.org/t/p/w185/RPiVM7JIoAsOZEX0rW8tKQFvCR.jpg	P	0	2010
+s	Par de Reis	https://image.tmdb.org/t/p/w185/6ZGkD5kfaiBgiBzLmqJTnHUfQ26.jpg	P	0	2010
+s	Parenthood - Minha Família	https://image.tmdb.org/t/p/w185/v9dbPtRxWYj6Ch9kPerhks0XoH7.jpg	P	0	2010
+s	Passione	https://image.tmdb.org/t/p/w185/d3TjhYwBkrJwHlD9XWwCWbCkgf0.jpg	P	0	2010
+s	Planeta Sheen	https://image.tmdb.org/t/p/w185/bJp7QKEWIVMAxcJdDml6DxFjcNM.jpg	P	2	2010
+s	Pretty Little Liars	https://image.tmdb.org/t/p/w185/lntOFDrvVPBAULcrE8NoUlExa11.jpg	P	3	2010
+s	Quando Me Apaixono	https://image.tmdb.org/t/p/w185/fhYIvnjMDLhsJdXm67tXTLIfFGv.jpg	Q	0	2010
+s	Rainbow: Nisha Rokubou No Shichinin	https://image.tmdb.org/t/p/w185/ll7aQeBKhsPvXgBiy4RSFFzuz4E.jpg	R	0	2010
+s	Raising Hope	https://image.tmdb.org/t/p/w185/uoQlWrYVERlifyUjDVUHiSu2ELo.jpg	R	0	2010
+s	Rei Demônio Daimao	https://image.tmdb.org/t/p/w185/zQJbDAUkul82aRPiguq3D9iRQiN.jpg	R	1	2010
+s	Rizzoli & Isles	https://image.tmdb.org/t/p/w185/kuCNyr4XVQ4MZWiNjVS6DypE988.jpg	R	2	2010
+s	Rookie Blue	https://image.tmdb.org/t/p/w185/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg	R	2	2010
+s	Samurai Girls	https://image.tmdb.org/t/p/w185/3FeLHQChvAMElHPGsYKDWslTaK6.jpg	S	0	2010
+s	Sangue Azul	https://image.tmdb.org/t/p/w185/ovcXCEON7zvzAfJZKOywW132JwB.jpg	S	0	2010
+s	Scooby-Doo! Mistério S/A	https://image.tmdb.org/t/p/w185/75ZldxGKFQDRHFn2G6FngCvlVzu.jpg	S	1	2010
+s	Scooby-Doo! Mistério SA	https://image.tmdb.org/t/p/w185/75ZldxGKFQDRHFn2G6FngCvlVzu.jpg	S	1	2010
+s	Seikimatsu Occult Gakuin	https://image.tmdb.org/t/p/w185/ArVhRpCxv2BXd4QrfJ04zdjgZGS.jpg	S	2	2010
+s	Seikon no Qwaser	https://image.tmdb.org/t/p/w185/hjQJ2TKLilPqNE9r3cyZiJTl8cd.jpg	S	2	2010
+s	Separacao	https://image.tmdb.org/t/p/w185/lou479cfoLhVvTGshSD7JvEpq3t.jpg	S	2	2010
+s	Sherlock	https://image.tmdb.org/t/p/w185/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg	S	3	2010
+s	Shiki	https://image.tmdb.org/t/p/w185/ri36Hs263WfvnpclFmvHugYCv7y.jpg	S	3	2010
+s	Shinrei Tantei Yakumo	https://image.tmdb.org/t/p/w185/3Ho10HGN8DwkakwyhhTXmEQzXI3.jpg	S	3	2010
+s	So Ra No Wo To	https://image.tmdb.org/t/p/w185/nloUpXc2REDruYFaFCXevQ58kGy.jpg	S	4	2010
+s	Soredemo Machi Wa Mawatteiru	https://image.tmdb.org/t/p/w185/3AEG2IcSO4BoG7zXUxoSU6wzgdN.jpg	S	4	2010
+s	Spartacus	https://image.tmdb.org/t/p/w185/c2GKN4VHCj1dnjFMANRpGkCVBae.jpg	S	5	2010
+s	Squid Girl	https://image.tmdb.org/t/p/w185/dZrxnMoeEn0VgNC0Cr8fMCA2cEe.jpg	S	5	2010
+s	Star Driver: Kagayaki No Takuto	https://image.tmdb.org/t/p/w185/xqdgSLJwEdvO7T16zVfmqezYGDY.jpg	S	5	2010
+s	Strike Back	https://image.tmdb.org/t/p/w185/c0ItaC2Grf4WVJ06G87BjNn9pRs.jpg	S	6	2010
+s	Take Dois com Phineas e Ferb	https://image.tmdb.org/t/p/w185/bx23xAiqdN8kLGt6HgUz4QW0p7Q.jpg	T	0	2010
+s	Team Umizoomi	https://image.tmdb.org/t/p/w185/y090DrGOIK5LyrCq3GeA8TZZ4lY.jpg	T	0	2010
+s	Teresa	https://image.tmdb.org/t/p/w185/5Thydptu5Ym3mq0XTGJXpdl624Y.jpg	T	1	2010
+s	The Betrayal Knows My Name (Uragiri wa Boku no Namae wo Shitteiru)	https://image.tmdb.org/t/p/w185/lNeuChd9HPA1yiOgdeIwQyVyOV9.jpg	T	1	2010
+s	The Walking Dead	https://image.tmdb.org/t/p/w185/9lb02gTh4LLB17yAEXFd4C3R4JP.jpg	T	4	2010
+s	Ti Ti Ti	https://image.tmdb.org/t/p/w185/YhejeGfdWkd2aLjHAkD3QfKoKh.jpg	T	5	2010
+s	Titã Simbiônico	https://image.tmdb.org/t/p/w185/e1HgZg7ReDfS4UXDho7CTSRcGXr.jpg	T	5	2010
+s	Transformers: Prime	https://image.tmdb.org/t/p/w185/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg	T	6	2010
+s	Triunfo do Amor	https://image.tmdb.org/t/p/w185/fuM7MWRoqqECloXEwB7VEm0XL7A.jpg	T	6	2010
+s	Wagnaria!!	https://image.tmdb.org/t/p/w185/t8kIc0vLaoheCu9xIAnD71nO637.jpg	W	0	2010
+s	Yojouhan Shinwa Taikei	https://image.tmdb.org/t/p/w185/3Ngmk2kNh6JTdqPwMdiZvDSdlGH.jpg	Y	0	2010
+s	Zero	https://image.tmdb.org/t/p/w185/wuSYYEDo4qZCWXZT0eKFO2vjERp.jpg	Z	0	2010
+s	Zig e Sharko	https://image.tmdb.org/t/p/w185/cdnKMeCCji3nA5HPt2qboIFPzOc.jpg	Z	0	2010

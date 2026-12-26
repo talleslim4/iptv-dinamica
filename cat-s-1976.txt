@@ -1,0 +1,7 @@
+s	As Panteras	https://image.tmdb.org/t/p/w185/kGegHTleO2gf9ZlLDJKJm1TcfXE.jpg	A	11	1976
+s	Dinamite, o Bionicão	https://image.tmdb.org/t/p/w185/xWJTcMnmiubw1KVNXa1Rwepjfjl.jpg	D	2	1976
+s	Escrava Isaura	https://image.tmdb.org/t/p/w185/gPSCKSxfqm1lW3JRENXtKg856H4.jpg	E	1	1976
+s	Muppet Show	https://image.tmdb.org/t/p/w185/jhnXjOGfGSoGJRiYOdKYKj2LPp6.jpg	M	5	1976
+s	Papai	https://image.tmdb.org/t/p/w185/hDBZubrXgVEACqiSMTM7LTpAnEl.jpg	P	0	1976
+s	Turma da Mônica	https://image.tmdb.org/t/p/w185/jsI9PztwfMBE9LyJqPkWJOAvHD6.jpg	T	7	1976
+s	Tutubarão	https://image.tmdb.org/t/p/w185/bLUdXaenwSR2Lz0WAU28aWVzF06.jpg	T	7	1976

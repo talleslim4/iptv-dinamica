@@ -1,0 +1,18 @@
+s	Contratempos	https://image.tmdb.org/t/p/w185/gKkxWhFa1g4AZSNjAWWwK9KoPhZ.jpg	C	5	1989
+s	Delegacia de Mulheres	https://image.tmdb.org/t/p/w185/qY23HXBFlzp3QgDqKXWy3T1cM7P.jpg	D	1	1989
+s	Dragon Ball Z	https://image.tmdb.org/t/p/w185/kbkuYkaFsDwL6cyMgnBf77LczEo.jpg	D	4	1989
+s	Galera do Barulho	https://image.tmdb.org/t/p/w185/yUQPc70okhwmjbBFX2ZgYwvry3e.jpg	G	0	1989
+s	O Salvador da Pátria	https://image.tmdb.org/t/p/w185/znTohwOxX7CsY4LE8PdoNA8OUjU.jpg	O	3	1989
+s	O Sexo dos Anjos	https://image.tmdb.org/t/p/w185/hVCFhER9dRGUVbTCbGINirwCuuZ.jpg	O	4	1989
+s	Os Simpsons	https://image.tmdb.org/t/p/w185/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg	O	7	1989
+s	Patlabor: The Mobile Police	https://image.tmdb.org/t/p/w185/5ZToN5e6bvi3TNlwTK7DnsXgqaQ.jpg	P	0	1989
+s	Que Rei Sou Eu?	https://image.tmdb.org/t/p/w185/uk3wzUAEr21qh8KiQpSeTd9x4tV.jpg	Q	0	1989
+s	Ranma ½	https://image.tmdb.org/t/p/w185/wZttTDFfgxwqR9JtQ0r8g1ZU5uZ.jpg	R	0	1989
+s	Seinfeld	https://image.tmdb.org/t/p/w185/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg	S	2	1989
+s	Shurato	https://image.tmdb.org/t/p/w185/7CrlgdCfOrZQRO1KdNBvnZWAzxq.jpg	S	3	1989
+s	Simplemente Maria	https://image.tmdb.org/t/p/w185/dUfLvb5d23hARuH6PwkcvbrhZyf.jpg	S	3	1989
+s	The Kids in the Hall	https://image.tmdb.org/t/p/w185/2dNiB88EBv64V9rcicXwNGQosJW.jpg	T	3	1989
+s	Tico e Teco: Defensores da Lei	https://image.tmdb.org/t/p/w185/6eZcg9v5bIZ1sc6TxtfOl5fFg89.jpg	T	5	1989
+s	Tieta	https://image.tmdb.org/t/p/w185/3YNb7mSpuaP18W4yAXjtaV5W2lI.jpg	T	5	1989
+s	Top Model	https://image.tmdb.org/t/p/w185/i0KFKX1yO9Tig2pZvJdohMMCo3i.jpg	T	5	1989
+s	絶愛	https://image.tmdb.org/t/p/w185/xfZjXJNX6wnEGkhdGtqUbKdhhKp.jpg	%23	1	1989

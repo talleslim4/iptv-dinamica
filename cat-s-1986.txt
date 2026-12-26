@@ -1,0 +1,19 @@
+s	ALF, o ETeimoso	https://image.tmdb.org/t/p/w185/eAjQP2Q75lg6WgwlnhpdcBgeoOf.jpg	A	5	1986
+s	Anos Dourados	https://image.tmdb.org/t/p/w185/R0lPAg94HErZbHqm8coHVyVRl0.jpg	A	9	1986
+s	As Novas Aventuras de Jonny Quest	https://image.tmdb.org/t/p/w185/wrtBKhLEuWbD64yzxSBtugV47la.jpg	A	11	1986
+s	Cambalacho		C	0	1986
+s	Comando Estelar Flashman	https://image.tmdb.org/t/p/w185/7ERo7GdiS8Su3iBezjijTugUjTt.jpg	C	4	1986
+s	Dona Beija	https://image.tmdb.org/t/p/w185/zg8ZQqwA4q4XpSDhpuDSJmG6G44.jpg	D	3	1986
+s	Dragon Ball	https://image.tmdb.org/t/p/w185/1YIJYarVZKH3nq89n1lVAxeVktg.jpg	D	4	1986
+s	Dragon Ball Classico	https://image.tmdb.org/t/p/w185/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg	D	4	1986
+s	Ginga Nagareboshi	https://image.tmdb.org/t/p/w185/zzXoPEkf7pjNmdM2aytCzP8IfbE.jpg	G	0	1986
+s	Hipertensão	https://image.tmdb.org/t/p/w185/ikbnsVv5lKi7Wj6DLx9FNiP0tU2.jpg	H	1	1986
+s	o ETeimoso	https://image.tmdb.org/t/p/w185/eAjQP2Q75lg6WgwlnhpdcBgeoOf.jpg	O	8	1986
+s	Os Cavaleiros do Zodiaco	https://image.tmdb.org/t/p/w185/e4cC6W5sSAKE8lQYRBTqU9jfdya.jpg	O	6	1986
+s	Os Caça-Fantasmas	https://image.tmdb.org/t/p/w185/6RjSQGuqwY2kqpNN7ibono0e1Cc.jpg	O	6	1986
+s	Os Flintstones Kids	https://image.tmdb.org/t/p/w185/coPJGBQovvmqoPiCG6v0jKzVBtI.jpg	O	6	1986
+s	Pingu	https://image.tmdb.org/t/p/w185/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg	P	2	1986
+s	Roda de Fogo	https://image.tmdb.org/t/p/w185/9g38SsaZP7eLOD73VWmQphFAfBJ.jpg	R	2	1986
+s	Selva de Pedra	https://image.tmdb.org/t/p/w185/l460AnERQr7NBgOM4sOHtYNypOf.jpg	S	2	1986
+s	SilverHawks	https://image.tmdb.org/t/p/w185/mOEWtpkuqNMfY9c2UcWEIDQzo0o.jpg	S	3	1986
+s	Uma Turma Genial	https://image.tmdb.org/t/p/w185/hHa7u2ySBgRtUGpxAkd1Maf6ws6.jpg	U	1	1986

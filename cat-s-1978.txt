@@ -1,0 +1,8 @@
+s	A Ilha da Fantasia	https://image.tmdb.org/t/p/w185/kEjKSKuUtnFayCer9OM0iYxwy1W.jpg	A	2	1978
+s	A Sucessora	https://image.tmdb.org/t/p/w185/6vZihUjSrNDr44EDWwoGngbqgLx.jpg	A	4	1978
+s	Arnold	https://image.tmdb.org/t/p/w185/6KVpCjcrvrvRRw25FzW6ihk68Ta.jpg	A	10	1978
+s	Capitão Harlock	https://image.tmdb.org/t/p/w185/jnNdw6qlZTGXGXOWedwfd7xX2hs.jpg	C	0	1978
+s	Conan: O Menino do Futuro	https://image.tmdb.org/t/p/w185/5m1zIFKyEjFYimGgtLBLVdWzqw7.jpg	C	4	1978
+s	Dallas	https://image.tmdb.org/t/p/w185/jmqo8bgHrhKYPc0RK5F71GHa8rm.jpg	D	0	1978
+s	Dancin' Days	https://image.tmdb.org/t/p/w185/ffMvs0kWV2iMnAR3nSpyMJZNOyU.jpg	D	0	1978
+s	Matador	https://image.tmdb.org/t/p/w185/aPAOnEESzuOHvCjPSveUfsiBPuP.jpg	M	1	1978

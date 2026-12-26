@@ -1,0 +1,686 @@
+s	#blackAF	https://image.tmdb.org/t/p/w185/rZsWeJzJbsb14IjNgTeBP3FEmvx.jpg	%23	0	2020
+s	100 Days Wild	https://image.tmdb.org/t/p/w185/q3GUfstW6NwYlBVGUFdEKCcEh2a.jpg	%23	0	2020
+s	100 Dias para Morar Começando do Zero	https://image.tmdb.org/t/p/w185/f5Lxmf9ON5dRBBZe1cFl26FZ0Ad.jpg	%23	0	2020
+s	100 Humanos	https://image.tmdb.org/t/p/w185/zKrJv2vIAaq3kRAPgvVcFNY3UU5.jpg	%23	0	2020
+s	100-man no Inochi no Ue ni Ore wa Tatte Iru	https://image.tmdb.org/t/p/w185/fbBY1UEW7Vx2alMrjg6xNNM3Pv9.jpg	%23	0	2020
+s	100-man No Inochi No Ue Ni Ore Wa Tatteiru	https://image.tmdb.org/t/p/w185/fbBY1UEW7Vx2alMrjg6xNNM3Pv9.jpg	%23	0	2020
+s	18 Outra Vez	https://image.tmdb.org/t/p/w185/2SBZY5MHUVtypBAnDV4Lj5ErCKg.jpg	%23	0	2020
+s	2020 - Japão Submerso	https://image.tmdb.org/t/p/w185/4cAN9ssi58CLuS3HCv3TfyVXPQp.jpg	%23	0	2020
+s	22 7	https://image.tmdb.org/t/p/w185/cjWycw8txvMmEwrvKe3ECIPYFNK.jpg	%23	0	2020
+s	30 Moedas	https://image.tmdb.org/t/p/w185/yo3udZRKPbhfzI7sWaI2hhyfhRM.jpg	%23	0	2020
+s	365 Repita o Ano	https://image.tmdb.org/t/p/w185/hivTCkAfb2tc5RhlnJl3j37KsRI.jpg	%23	0	2020
+s	40m	https://image.tmdb.org/t/p/w185/gTi48Rgoego7IkngSFRJZhg67vy.jpg	%23	0	2020
+s	40m²	https://image.tmdb.org/t/p/w185/gTi48Rgoego7IkngSFRJZhg67vy.jpg	%23	0	2020
+s	8 em Istambul	https://image.tmdb.org/t/p/w185/5VBqM6qbUrCOr5csR96MjraPAnz.jpg	%23	0	2020
+s	9-1-1: Lone Star	https://image.tmdb.org/t/p/w185/BOTITv548LYGB4xRD3rHfbwkqm.jpg	%23	0	2020
+s	A Acusação	https://image.tmdb.org/t/p/w185/vogzYOEb5PogXwmGQ05Bpnrvfxi.jpg	A	0	2020
+s	A Aventura do Anel		A	0	2020
+s	A Bela e o Padeiro	https://image.tmdb.org/t/p/w185/5xLeagwKgi7KdB4QgwZw22MzjJS.jpg	A	0	2020
+s	A Bênção	https://image.tmdb.org/t/p/w185/7box11foqtnEwFQieRaJrR1yNBY.jpg	A	0	2020
+s	A Bíblia: Salmos	https://image.tmdb.org/t/p/w185/inghdmsVLHLgAR2QXW0z4Sdf187.jpg	A	0	2020
+s	A Casa Coruja	https://image.tmdb.org/t/p/w185/c3ygNz5qEETOUSAWa7v6B7gT8JS.jpg	A	0	2020
+s	A Cobertura		A	0	2020
+s	A Comissária de Bordo	https://image.tmdb.org/t/p/w185/oCK0o8CWV46Z0PUdh7CKXnjD2Po.jpg	A	0	2020
+s	A Cor do Poder	https://image.tmdb.org/t/p/w185/jYwTFTd6RTNc53oySS1FARB1iB2.jpg	A	0	2020
+s	A Culpa é da Carlota	https://image.tmdb.org/t/p/w185/cAvJIaq2fMQKGB0vWYHv9NxpTso.jpg	A	1	2020
+s	A Desordem que Ficou	https://image.tmdb.org/t/p/w185/9omomtrgIBPipXioMIDfiAz0UBT.jpg	A	1	2020
+s	A Era dos Dados	https://image.tmdb.org/t/p/w185/u1xTMUr9aCplVLi67zsJ0DOpbz0.jpg	A	1	2020
+s	A Escolha	https://image.tmdb.org/t/p/w185/ojNBwSNzIje9hyJkYLIbKXwt10N.jpg	A	1	2020
+s	A Indústria da Cura	https://image.tmdb.org/t/p/w185/bC1CSudFJCvDm679fRtqdVHlDc3.jpg	A	2	2020
+s	A Lenda de Lady Ferrari	https://image.tmdb.org/t/p/w185/e514tqmZnLAwW6qajz2bChGoPOq.jpg	A	2	2020
+s	A Linha Invisível	https://image.tmdb.org/t/p/w185/4evwYwGpGjW3XWlyBSFh7hSpdCC.jpg	A	2	2020
+s	A Love So Beautiful	https://image.tmdb.org/t/p/w185/cAwhWPgBSTGUmdF9Jzq8p2FiX0S.jpg	A	2	2020
+s	A Magia do Disney's Animal Kingdom	https://image.tmdb.org/t/p/w185/1k48p56wTzTQa3kkzcJlC6VwbK9.jpg	A	2	2020
+s	A Maldição da Mansão Bly	https://image.tmdb.org/t/p/w185/V6Zy46oHLDSvL3ITh94NbL4OEo.jpg	A	2	2020
+s	A Matilha	https://image.tmdb.org/t/p/w185/iRZX9p0miSsBVV7eBgH0HSjnmE2.jpg	A	3	2020
+s	A Mente do Assassino: Aaron Hernandez	https://image.tmdb.org/t/p/w185/3qDIMhggyEvGQqSR8KXh2wfPcxd.jpg	A	3	2020
+s	A Morte do Patriarca	https://image.tmdb.org/t/p/w185/cm8ZNUl2zFF7bygxaneJtQrBjII.jpg	A	3	2020
+s	A Máfia dos Tigres	https://image.tmdb.org/t/p/w185/s7Qvh9LKFctHagDVUYrWLaplhj1.jpg	A	3	2020
+s	A Negociadora	https://image.tmdb.org/t/p/w185/r5jG1H9EmizetqzsMQCGvolQYfL.jpg	A	3	2020
+s	A Noiva do Titã	https://image.tmdb.org/t/p/w185/lapaHCSPKgTef9fFuDfsTK3PL51.jpg	A	3	2020
+s	A Pacificadora	https://image.tmdb.org/t/p/w185/7pvGas6oXM2DrpDsvHux1cvGhNM.jpg	A	3	2020
+s	A Penúltima Palavra	https://image.tmdb.org/t/p/w185/o0N0D4r86lICGsDegiY1q3sygiu.jpg	A	3	2020
+s	A Teacher	https://image.tmdb.org/t/p/w185/rH2eEuThzRQh87Uxz6SY3BuVNBD.jpg	A	4	2020
+s	A Terra à Noite	https://image.tmdb.org/t/p/w185/dKrX0hF1CqLWlCXnksd7jvrb7tw.jpg	A	4	2020
+s	A Unidade	https://image.tmdb.org/t/p/w185/aciCrZXkFn8NcpnshEiZOoEQBUF.jpg	A	4	2020
+s	A Viagem de Gurzi	https://image.tmdb.org/t/p/w185/odNxIsgHYQEiRHmX0fJvHsRodyR.jpg	A	4	2020
+s	A Vida e a História de Madam C.J. Walker	https://image.tmdb.org/t/p/w185/5CvqTjqEfOXoxlX8b6f0jUjWuEC.jpg	A	4	2020
+s	A Vida em Outros Planetas	https://image.tmdb.org/t/p/w185/sZWK6P5sb4KZSSiIT5X4XJHqmHo.jpg	A	4	2020
+s	A Vida Secreta dos Chimpanzés	https://image.tmdb.org/t/p/w185/A3DILLyzJXNsfjbDq88utgBy0Kh.jpg	A	4	2020
+s	A Vinganca de Analia	https://image.tmdb.org/t/p/w185/A6loUkR3w1hRqiUmiOCTXZoJysa.jpg	A	4	2020
+s	A Vinganca de Analia - La Venganza de Analia	https://image.tmdb.org/t/p/w185/A6loUkR3w1hRqiUmiOCTXZoJysa.jpg	A	4	2020
+s	A World of Calm	https://image.tmdb.org/t/p/w185/mAHwKoRDxL0ZeNdTIBBrzbVYcaA.jpg	A	4	2020
+s	A Última Jornada dos Vikings	https://image.tmdb.org/t/p/w185/n43aNMQ2muEN21llfi0H2x5s68U.jpg	A	5	2020
+s	Aceleradas	https://image.tmdb.org/t/p/w185/1hHQntkBMaV88UUMuQQTSck8f0R.jpg	A	5	2020
+s	Adachi and Shimamura	https://image.tmdb.org/t/p/w185/tirBanHz2pb9F4Ff5a4y7t3ipmP.jpg	A	5	2020
+s	Admirável Mundo Novo	https://image.tmdb.org/t/p/w185/zNvZrEROkCtva8NDbZ997PQ0PFx.jpg	A	5	2020
+s	Adult Material	https://image.tmdb.org/t/p/w185/niPoxn9jPgB322BvujD7ZdlfOJd.jpg	A	5	2020
+s	Aeroporto: Estados Unidos	https://image.tmdb.org/t/p/w185/srltefAUWZsKtEF9dgkg4Ssgjsw.jpg	A	5	2020
+s	Agentes do Caos	https://image.tmdb.org/t/p/w185/lfNm9JtlwPU370qWDkjJzobKgOL.jpg	A	6	2020
+s	Agora Muppets	https://image.tmdb.org/t/p/w185/porL1UExXMIWH78lTAESV7x4l1j.jpg	A	6	2020
+s	AJ and the Queen	https://image.tmdb.org/t/p/w185/f4rxVYDVCTeHAyZf1W8tlUMvd1.jpg	A	5	2020
+s	Akudama Drive	https://image.tmdb.org/t/p/w185/cpef8xR9Jw3ElML5zKZef1loIlD.jpg	A	6	2020
+s	Alasca: Reabilitação Selvagem	https://image.tmdb.org/t/p/w185/wH8q5G6NM5ZSoeqxBT8u9DH1eTg.jpg	A	6	2020
+s	Alex Rider	https://image.tmdb.org/t/p/w185/oC8im3gU79tCXFncs2td5wLhPOE.jpg	A	6	2020
+s	Alguém tem que morrer	https://image.tmdb.org/t/p/w185/phM7yIMYHj9ZaUCnLaytCd7XpTd.jpg	A	6	2020
+s	Alice in Borderland	https://image.tmdb.org/t/p/w185/i0i7kGDrArtM1sCd8niZDC7iboV.jpg	A	6	2020
+s	Alien TV	https://image.tmdb.org/t/p/w185/eQISlCSpbUUY3RbAODuFCffs8Hc.jpg	A	6	2020
+s	All The Way Up: Caminho para A Fama	https://image.tmdb.org/t/p/w185/ecPhVHxfBjv1JiF29oRclPTvAfw.jpg	A	6	2020
+s	Almost Paradise	https://image.tmdb.org/t/p/w185/wtmV4qF9ADKn8BQ1nHq3eTFjuaS.jpg	A	7	2020
+s	Alta Fidelidade	https://image.tmdb.org/t/p/w185/tKtx6QEq9kjPeTzWTTpJ4QCqcVy.jpg	A	7	2020
+s	Além do Som	https://image.tmdb.org/t/p/w185/90QWtnLPfI5nJltVz0tmp2N8sEY.jpg	A	7	2020
+s	Amigos Sorridentes	https://image.tmdb.org/t/p/w185/3rEKbOA94NcQuD63QmlMEUVfA3v.jpg	A	7	2020
+s	Amor e Anarquia	https://image.tmdb.org/t/p/w185/9l6246bl2s4NjxCsTG4EqHCAFnN.jpg	A	8	2020
+s	Amor e Sorte	https://image.tmdb.org/t/p/w185/1mLLNO2xP2lernxmuPRMkQsxRfi.jpg	A	8	2020
+s	Amy e Tammy: Irmãs contra o peso	https://image.tmdb.org/t/p/w185/9Yb2NxLIv2ZvN2KOJPfEd0gqd6r.jpg	A	8	2020
+s	Amy Schumer na Cozinha – Sem Censura	https://image.tmdb.org/t/p/w185/mCdxV7iCImqX2RoiAc5Rko6LziI.jpg	A	8	2020
+s	Amélio: O Homem de Verdade	https://image.tmdb.org/t/p/w185/gF3N0ycBX1EP4bWXWhohbFRqP3e.jpg	A	8	2020
+s	América do Sul: Animais Extraordinários	https://image.tmdb.org/t/p/w185/s1pJYXWY0z4znypLZD7GnV6CxK8.jpg	A	8	2020
+s	Anitta: Made in Honório	https://image.tmdb.org/t/p/w185/cT9JANVgLvxRKAjubFbC0jpN5Ib.jpg	A	9	2020
+s	Anjo da Morte	https://image.tmdb.org/t/p/w185/aoAzWCsZKNpIWM9URobfM7zP3en.jpg	A	9	2020
+s	Antidistúrbios		A	9	2020
+s	Any Malu Show	https://image.tmdb.org/t/p/w185/qdM7yVYqy6DTcC5c3Gl3VysptnF.jpg	A	9	2020
+s	Apaixonados na Cidade	https://image.tmdb.org/t/p/w185/ouWxMIY0pyVdDDJoDhvjRpGJrQW.jpg	A	9	2020
+s	Apostando Alto	https://image.tmdb.org/t/p/w185/7k9fFAIDGREJnGupxAfR3VFPVUc.jpg	A	9	2020
+s	Arcanjo Renegado	https://image.tmdb.org/t/p/w185/p7gsnKeSQsyNYO7QrW5xedd3QTe.jpg	A	9	2020
+s	Ares	https://image.tmdb.org/t/p/w185/iVUiL32XmwQyba3EH2E3g77dXge.jpg	A	10	2020
+s	ARP Backstage Pass	https://image.tmdb.org/t/p/w185/sNizur7SsRX3VfhrJWWY4wPE1Ba.jpg	A	5	2020
+s	Arremesso Final	https://image.tmdb.org/t/p/w185/3a50zkySihNjgRfhLl2qIdhie7p.jpg	A	10	2020
+s	As 93 Vítimas de Samuel Little	https://image.tmdb.org/t/p/w185/10QrN6xpFxhGzTm9WVHPwgQ5jUw.jpg	A	10	2020
+s	As Crônicas de Gumball	https://image.tmdb.org/t/p/w185/gVOMUYPd7Mft8KSMxecUsAAgtHl.jpg	A	10	2020
+s	As Five	https://image.tmdb.org/t/p/w185/3vWANjNHJvgkwBzE2x6kWOiKSXo.jpg	A	10	2020
+s	Ascensão: Império Otomano	https://image.tmdb.org/t/p/w185/mv8lU5qlzAjoSAJT2cOgrU8mobQ.jpg	A	11	2020
+s	Ashley Garcia: A de Amor	https://image.tmdb.org/t/p/w185/3jc1qyJooZbvXHFhjV4AiXx0qTR.jpg	A	11	2020
+s	Assassinato em Middle Beach	https://image.tmdb.org/t/p/w185/mor12qNCrwip4eQYLd92jffRF3q.jpg	A	11	2020
+s	Atlanta's Missing and Murdered: The Lost Children	https://image.tmdb.org/t/p/w185/sj7ypoywE2RooXnTjcggd0ooYPC.jpg	A	11	2020
+s	Auto Posto	https://image.tmdb.org/t/p/w185/gqKJ0Xsj1R1j9WnGUraRRh5N8lF.jpg	A	11	2020
+s	Avenue 5	https://image.tmdb.org/t/p/w185/inSe4HBqnwIoeqoChGlagVs0avG.jpg	A	12	2020
+s	Away	https://image.tmdb.org/t/p/w185/lkT776mSvQ9wZ8wkYsnpQuogp10.jpg	A	12	2020
+s	B Positive	https://image.tmdb.org/t/p/w185/xi1FWI0ckVEurtRFRMplHtXHn9y.jpg	B	0	2020
+s	Bad Boys e Bilionários: Índia	https://image.tmdb.org/t/p/w185/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg	B	0	2020
+s	Bagdá Central	https://image.tmdb.org/t/p/w185/mbTOJgE012C0xms9Lf2Uv2obdr0.jpg	B	0	2020
+s	Bake Off Brasil - Cereja do Bolo	https://image.tmdb.org/t/p/w185/gghLWUyRPfM40SRCM1jxamCxvWC.jpg	B	0	2020
+s	Barbapapa Uma Grande Familia	https://image.tmdb.org/t/p/w185/kCfUwhv6biJ8lnRAVw6TZswZsj2.jpg	B	0	2020
+s	Barra Brava	https://image.tmdb.org/t/p/w185/wVsbOle5wUEEX127yD7kxXAFKvW.jpg	B	0	2020
+s	Barra Bravas	https://image.tmdb.org/t/p/w185/wVsbOle5wUEEX127yD7kxXAFKvW.jpg	B	0	2020
+s	Beartown	https://image.tmdb.org/t/p/w185/aZzVvUKpXDAEok1o0pPJOUSaBzs.jpg	B	1	2020
+s	Bebês em Foco	https://image.tmdb.org/t/p/w185/m3vDzamSJDHdzMs7RVaPenhJcXi.jpg	B	1	2020
+s	Beleza Verdadeira	https://image.tmdb.org/t/p/w185/g7ocbs1UieVybM3kypqXBfPczaL.jpg	B	1	2020
+s	Belgravia	https://image.tmdb.org/t/p/w185/glwPmxzDI3cbHOeFvHVohLpbcDb.jpg	B	1	2020
+s	Betaal	https://image.tmdb.org/t/p/w185/mhHzaSZVrltLOwCSCeKC3nXGMV1.jpg	B	2	2020
+s	Big Sky	https://image.tmdb.org/t/p/w185/4CUK42x0TvcWvuRXfjAFQlCeRdf.jpg	B	2	2020
+s	Biohackers	https://image.tmdb.org/t/p/w185/xjcOhP2ETe8q3Zm0aIiKWJyp85x.jpg	B	2	2020
+s	Black Narcissus	https://image.tmdb.org/t/p/w185/uYMRWa178FDG5vphxjJSPS9w0BU.jpg	B	2	2020
+s	Black Space	https://image.tmdb.org/t/p/w185/7BVj1ZiyyvDgehefwRsEXi3tWVc.jpg	B	2	2020
+s	Blood Machines	https://image.tmdb.org/t/p/w185/63YJqpUJZ1d6JmeRawLMy4yYKsN.jpg	B	2	2020
+s	BNA	https://image.tmdb.org/t/p/w185/57tccw2UNqgTPxK8fScYTQ1SLrS.jpg	B	0	2020
+s	Boca a Boca	https://image.tmdb.org/t/p/w185/lcrSQSKyctpBotO7bAhk53Tvgv1.jpg	B	3	2020
+s	BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.	https://image.tmdb.org/t/p/w185/33t9rt31ZKzi97VE9wjEd0whKHq.jpg	B	0	2020
+s	Bom Dia, Verônica	https://image.tmdb.org/t/p/w185/dKAxmkMdTgClkoYWe1DC2d45TI5.jpg	B	3	2020
+s	Brasil Imperial	https://image.tmdb.org/t/p/w185/4BnXpUXOKjkxl3KaUkO9ff67CS5.jpg	B	3	2020
+s	Brasil na Pista		B	3	2020
+s	Brave New World	https://image.tmdb.org/t/p/w185/zNvZrEROkCtva8NDbZ997PQ0PFx.jpg	B	3	2020
+s	Breathe: Pelas Sombras	https://image.tmdb.org/t/p/w185/ydvQscsnsQZnztraiwWpG6saF6Q.jpg	B	3	2020
+s	Breeders	https://image.tmdb.org/t/p/w185/cTz7gZuCd6wtvXWt55ALWlTqYc6.jpg	B	3	2020
+s	Briarpatch	https://image.tmdb.org/t/p/w185/3DwOQCVO6p87SlHKFwjwMmVvkcU.jpg	B	3	2020
+s	Bridgerton	https://image.tmdb.org/t/p/w185/eSrfwxnmMffTEI8gHTDde0iWuGB.jpg	B	3	2020
+s	Bright Minds	https://image.tmdb.org/t/p/w185/cGaxpA7nSKtzxraAZsPHWXIV0B6.jpg	B	3	2020
+s	Brincando com Fogo	https://image.tmdb.org/t/p/w185/gC6SA2KMP9FPSqZGYMqlW1775wO.jpg	B	3	2020
+s	BTS In the SOOP	https://image.tmdb.org/t/p/w185/9W753O1SJppFSRF9FkVjAnJZ4Ja.jpg	B	0	2020
+s	BURN THE WITCH	https://image.tmdb.org/t/p/w185/ipeab4BmCkSOoubAWi2mt4e5i97.jpg	B	0	2020
+s	By the Grace of the Gods	https://image.tmdb.org/t/p/w185/436ZoVzOmKuWKRRKDsI6crc5Tuj.jpg	B	4	2020
+s	Cacadores de Dinossauros	https://image.tmdb.org/t/p/w185/uTQNId0cn3ptnH8b0VsB1oBLYPT.jpg	C	0	2020
+s	Cachorros Grandes	https://image.tmdb.org/t/p/w185/uhPAbMlhfFUIXI5mSsU7iVsCgX7.jpg	C	0	2020
+s	Califado	https://image.tmdb.org/t/p/w185/fsWfQKENB36NJgxQ0fAGHitoglz.jpg	C	0	2020
+s	Caminantes: A Trilha do Medo	https://image.tmdb.org/t/p/w185/guBNE8M4o4kaoQsp7qGW6sNdNvl.jpg	C	0	2020
+s	Campeões do Barbecue	https://image.tmdb.org/t/p/w185/4yf81AlYGP5sDKtAwluGmcPjMlU.jpg	C	0	2020
+s	Capture Lover	https://image.tmdb.org/t/p/w185/dks5rRBX08GYIK5roVATYDilkMq.jpg	C	0	2020
+s	Carros Irados - A Disputa	https://image.tmdb.org/t/p/w185/ca3sHqMkLgSJZEsclPoxI7eUya6.jpg	C	1	2020
+s	Carta ao Rei	https://image.tmdb.org/t/p/w185/pvLHX43Btkayypqp23fWaROILa5.jpg	C	1	2020
+s	Casa em Ordem com Cas Aarssen	https://image.tmdb.org/t/p/w185/n3EwCQcVui6plmdRPzMQWoAvrBR.jpg	C	1	2020
+s	Casamento à Indiana		C	1	2020
+s	Casamento às Cegas	https://image.tmdb.org/t/p/w185/mupqEILhTRga3ewccTbbFSdRODE.jpg	C	1	2020
+s	Caçadoras de Recompensas	https://image.tmdb.org/t/p/w185/nSb5egw9t4Z89mZVcVJ210xI1F9.jpg	C	1	2020
+s	Caçadores	https://image.tmdb.org/t/p/w185/iaXuRmehFSX8uU9XX6gfIDdqajg.jpg	C	1	2020
+s	Caçadores de Bugs	https://image.tmdb.org/t/p/w185/hQMgyyCihjbzgLy7WwtQ3dAvRzm.jpg	C	2	2020
+s	Caçadores de Demônios	https://image.tmdb.org/t/p/w185/blL4dpmy2Vc65VtnJwlEX7w0uEf.jpg	C	2	2020
+s	Central Park	https://image.tmdb.org/t/p/w185/ckmEgQdbSAw0jiJFJT1a1W1LEFy.jpg	C	2	2020
+s	Chacrinha - A Minissérie	https://image.tmdb.org/t/p/w185/sHW9jcFh2jbwgiOxuzVvt5MBiJE.jpg	C	2	2020
+s	Challenger: Voo Final	https://image.tmdb.org/t/p/w185/nJqCgP3vzu79mtf3i51Dv2B20Oy.jpg	C	2	2020
+s	Chibi Tiny Tales	https://image.tmdb.org/t/p/w185/oeiqDZgfc70VDnrjfggL972reWA.jpg	C	2	2020
+s	Clubinho Pikwik	https://image.tmdb.org/t/p/w185/q2Cy2ibLU0sTggfhrkIA5AXHBYW.jpg	C	3	2020
+s	Clãs: Sangue e Poder	https://image.tmdb.org/t/p/w185/6n0UyuvnUKLsLVOPJCGHfxUSMYs.jpg	C	3	2020
+s	Code 404	https://image.tmdb.org/t/p/w185/4mxnGq5ysyqSDF1UyBj9wAI3TwF.jpg	C	4	2020
+s	Coletivo Terror	https://image.tmdb.org/t/p/w185/5k1tuWmBBplNTWjIE1T8efCQDVu.jpg	C	4	2020
+s	Color Rush	https://image.tmdb.org/t/p/w185/xNRXkLSTNhE882vrCKsJMivga7a.jpg	C	4	2020
+s	Com Amor, Victor	https://image.tmdb.org/t/p/w185/mdzn5PtLDtKRj1vd7MLFwkemcTv.jpg	C	4	2020
+s	Como Acabar Com o Natal: O Casamento	https://image.tmdb.org/t/p/w185/puNgOw46sFwA2tawfeqfIa46VJN.jpg	C	4	2020
+s	Como Sobreviver Solteiro	https://image.tmdb.org/t/p/w185/s4jqsWhgXlxF8Own01Kt9b83YQc.jpg	C	4	2020
+s	Condenados pela Mídia	https://image.tmdb.org/t/p/w185/7AhMUw8JbGKi7MfILtBaHauS8Q8.jpg	C	4	2020
+s	Confissões de Mulheres de 50	https://image.tmdb.org/t/p/w185/zFf0vctifJkYOmpHyPyy55jAYKL.jpg	C	4	2020
+s	Conhecendo as Esculturas e Modelagens dos Filmes Disney	https://image.tmdb.org/t/p/w185/xUOdaD2gABkzq7LOIjHGdGB7KUI.jpg	C	4	2020
+s	Contos do Loop	https://image.tmdb.org/t/p/w185/g3IH9ErCLrHB0CL4JyGlM6HElFM.jpg	C	5	2020
+s	Control Z	https://image.tmdb.org/t/p/w185/8VNA0RdrPk8Ec7XVjpeT0Rnui79.jpg	C	5	2020
+s	Council of Dads: Lembranças do Meu Pai	https://image.tmdb.org/t/p/w185/9syaotZsH2viH4mQo7pYivSZZf3.jpg	C	5	2020
+s	Craftopia	https://image.tmdb.org/t/p/w185/3UCJoNuzpfSk6UliwUxY4m4UA3j.jpg	C	5	2020
+s	Crazy Delicious		C	5	2020
+s	Crimes Misteriosos: Quem Matou Jeffrey Epstein		C	6	2020
+s	Crimes que Abalaram o Mundo	https://image.tmdb.org/t/p/w185/umkIyMu4Z6g7kxFkMm1ZmvfZRkN.jpg	C	6	2020
+s	Crimes que Viralizaram	https://image.tmdb.org/t/p/w185/aqy23g0PHRW32X60CHoxkYJJJ4E.jpg	C	6	2020
+s	Critter Fixers: Hospital Veterinário	https://image.tmdb.org/t/p/w185/jCJswUdHx1magEWhIei9R7DV7.jpg	C	6	2020
+s	Crossing Swords	https://image.tmdb.org/t/p/w185/dMTW0ibDvi4Wo2DbFWAo2iO7AAf.jpg	C	6	2020
+s	Curon	https://image.tmdb.org/t/p/w185/vmNpI4C0LDfWGiSYWyKLVkCSaOi.jpg	C	6	2020
+s	Cursed - A Lenda do Lago	https://image.tmdb.org/t/p/w185/xvNHCHbpK26T5gDrJIOWN7JVGfQ.jpg	C	6	2020
+s	Cursed Films	https://image.tmdb.org/t/p/w185/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg	C	6	2020
+s	Curta Essa com Zac Efron	https://image.tmdb.org/t/p/w185/j2fJGp3MBgVvkpKx68H1pFZ28iC.jpg	C	6	2020
+s	D4DJ	https://image.tmdb.org/t/p/w185/cdwGRZbx3bf1HPGINlztepouVAV.jpg	D	0	2020
+s	Dando um Tempo com Bert Kreischer	https://image.tmdb.org/t/p/w185/6pGq8TMpkmFjK33tiiOtRWbtHX4.jpg	D	0	2020
+s	Darwin's Game	https://image.tmdb.org/t/p/w185/g7stqGU4WYUXyRon46NoNlN3mAY.jpg	D	0	2020
+s	Dash & Lily	https://image.tmdb.org/t/p/w185/mWyMdDcu9otQkcZyfqRytsJHrrD.jpg	D	0	2020
+s	DAVE	https://image.tmdb.org/t/p/w185/iorStu3DHuscNfQiIyQomvMyO0h.jpg	D	0	2020
+s	De Brutas, Nada		D	0	2020
+s	De Férias com o Ex: VIPS	https://image.tmdb.org/t/p/w185/pVomgYqNUPL8z8NY4Qe7rqNXdR1.jpg	D	0	2020
+s	De Um Jeito ou de Outro	https://image.tmdb.org/t/p/w185/vM86olnVuMy2LMokIZZ3B2UuZ0d.jpg	D	0	2020
+s	Dear...		D	1	2020
+s	DECA-DENCE	https://image.tmdb.org/t/p/w185/i0XUehTP9Brtmb8YevpJYMNEWZT.jpg	D	0	2020
+s	Deer Squad	https://image.tmdb.org/t/p/w185/mX2ufYlYGEIyieypljCfYgAYcd0.jpg	D	1	2020
+s	Deputy: O Novo Xerife	https://image.tmdb.org/t/p/w185/5shPt9oZNtpimZRpQxj37LSr8bD.jpg	D	1	2020
+s	Desafio Selvagem: 100 Dias no Alasca	https://image.tmdb.org/t/p/w185/q3GUfstW6NwYlBVGUFdEKCcEh2a.jpg	D	1	2020
+s	Desalma	https://image.tmdb.org/t/p/w185/iup4ism2LHRueXyoQ7kZCRnQiuT.jpg	D	1	2020
+s	Desejo Sombrio	https://image.tmdb.org/t/p/w185/7nBrKoiH3vXFQtxJmM3v5cRMdpj.jpg	D	1	2020
+s	Despachos de Outro Lugar	https://image.tmdb.org/t/p/w185/2GD6yW9V83Lxmas7ZqSit4R9UL1.jpg	D	2	2020
+s	Destiladores: Mestre Destilador	https://image.tmdb.org/t/p/w185/xyc1SEi771AIfZDIVPYLJqTawRH.jpg	D	2	2020
+s	Destinos Inesperados	https://image.tmdb.org/t/p/w185/uvIQhIwupS0yOG9BrbXVlhpzCch.jpg	D	2	2020
+s	Desvendando os Oceanos com Jeremy Wade	https://image.tmdb.org/t/p/w185/9pBjKH88SX082U2dFZZ7XR8kdRV.jpg	D	2	2020
+s	Devils	https://image.tmdb.org/t/p/w185/l4Pl7APWpRANULCirWTrcMPfdIl.jpg	D	2	2020
+s	Devs	https://image.tmdb.org/t/p/w185/uv63iNWOh69bSJYJQZjiX6n8B3m.jpg	D	2	2020
+s	Digimon Adventure	https://image.tmdb.org/t/p/w185/vYoiupxiXVJBT8Bz0hCBwi1FLdL.jpg	D	2	2020
+s	Disney Jovens Construtores	https://image.tmdb.org/t/p/w185/7qfiIGVDMD11AHirJmex54nOIuh.jpg	D	3	2020
+s	Distanciamento Social	https://image.tmdb.org/t/p/w185/yHEWcDbCaa5cNFsSj9b00BpGhCI.jpg	D	3	2020
+s	Divorciados	https://image.tmdb.org/t/p/w185/vKKoN7lK81zwhwKSwwqmQb7EZiT.jpg	D	3	2020
+s	Diz-Me Quem Sou	https://image.tmdb.org/t/p/w185/a1lDn1epe7IbodAMvPuqER5SVWH.jpg	D	3	2020
+s	Diário de Pilar	https://image.tmdb.org/t/p/w185/3rd5nZAmZ4JOinbyKzySqi3BNeG.jpg	D	3	2020
+s	Diário de um Confinado	https://image.tmdb.org/t/p/w185/ggXbMvopbdNWAQM3GsFkc3oiE2z.jpg	D	3	2020
+s	Diário de Uma Futura Presidente	https://image.tmdb.org/t/p/w185/bf2LsF3q5eg7obe7Zqc5MQw1Oty.jpg	D	3	2020
+s	DOC – Uma Nova Vida	https://image.tmdb.org/t/p/w185/4i89pLutzGxfzX91yLXkxDoDQfR.jpg	D	0	2020
+s	Doces Magnólias	https://image.tmdb.org/t/p/w185/2yICQ4Hqtftk3snSJvG3jnOloHQ.jpg	D	3	2020
+s	Dorohedoro	https://image.tmdb.org/t/p/w185/mmpGV6laOLyNeo21aOFM9oB9HYw.jpg	D	4	2020
+s	Doug - O Robô Curioso	https://image.tmdb.org/t/p/w185/oBGqSbxKAFK0Rtn3ipiiOQSr3Kl.jpg	D	4	2020
+s	Dra Cathy	https://image.tmdb.org/t/p/w185/51qz91MF10y8Hj74sj7osye1S1A.jpg	D	4	2020
+s	Dragon Quest: A Aventura de Dai	https://image.tmdb.org/t/p/w185/spo9ZaCbIRaU2esyOycSEVZpMe3.jpg	D	4	2020
+s	Dragon's Dogma	https://image.tmdb.org/t/p/w185/vj0alCBuOutq55ZhmlLwEkalZpR.jpg	D	4	2020
+s	Drifting Dragons	https://image.tmdb.org/t/p/w185/pdSAcireZWWqj0l75WLzwojpjZe.jpg	D	4	2020
+s	Drogas: Oferta e Demanda	https://image.tmdb.org/t/p/w185/blyObONhcnleib1xqcwS9uvAfIM.jpg	D	4	2020
+s	Dude, o Cãopanheiro	https://image.tmdb.org/t/p/w185/oM3TaNKBnq8O8cDcuhrDUtY6pDk.jpg	D	4	2020
+s	Duncanville	https://image.tmdb.org/t/p/w185/fLJ74pNLxYrAMFBNI95VSDPiOGd.jpg	D	4	2020
+s	Eizouken ni wa Te wo Dasu na	https://image.tmdb.org/t/p/w185/bNmSrJlvNbJ1YryUX7cenCz2LQT.jpg	E	0	2020
+s	El Cid	https://image.tmdb.org/t/p/w185/qgKB7PgoAIUXNAs8xr4OjThgp4C.jpg	E	0	2020
+s	El Presidente	https://image.tmdb.org/t/p/w185/vvfAMMnzcg1bj6nyvJgahw7RQQI.jpg	E	0	2020
+s	Elas No Singular	https://image.tmdb.org/t/p/w185/yrQJiCuT4TQBRSmTBkb8CkWH5cQ.jpg	E	0	2020
+s	Em Busca da Casa Perfeita: Comediantes Sem Filtro	https://image.tmdb.org/t/p/w185/lxv5kkdj4n2q3VJawZoH9PuBtOk.jpg	E	0	2020
+s	Em Busca das Luzes do Norte	https://image.tmdb.org/t/p/w185/2jt9jW9HtqEdN1rzkMPptUBjEP1.jpg	E	0	2020
+s	Em Defesa de Jacob	https://image.tmdb.org/t/p/w185/xu3eBwkqK3CGpepcbFQjuiqHRHV.jpg	E	0	2020
+s	Em Nome de Deus	https://image.tmdb.org/t/p/w185/7xptYxbQsUQjNvRjViAaJmqnchy.jpg	E	0	2020
+s	Emanet		E	0	2020
+s	Emily em Paris	https://image.tmdb.org/t/p/w185/2QeSY4fkl3tKRAg3HEiTHxSJg8j.jpg	E	0	2020
+s	En of Love	https://image.tmdb.org/t/p/w185/ndLC9UNpDPqHdNtKvouKyQ0gXuk.jpg	E	0	2020
+s	Encontro Selvagem com Coyote Peterson	https://image.tmdb.org/t/p/w185/pvCMeh9KfsWfzfYiGr6m7uIHVA.jpg	E	0	2020
+s	Enfermeira Exorcista	https://image.tmdb.org/t/p/w185/22TAQzPnzREQ7g6eHoaIagOLtlD.jpg	E	0	2020
+s	Equinox	https://image.tmdb.org/t/p/w185/bnU3Rz3nR844WZNOyrCk8W52DUs.jpg	E	1	2020
+s	Espadas e Poder	https://image.tmdb.org/t/p/w185/dMTW0ibDvi4Wo2DbFWAo2iO7AAf.jpg	E	1	2020
+s	Estado Zero	https://image.tmdb.org/t/p/w185/i3GrdpvcYEIS3INh1Pj9sikcRIA.jpg	E	1	2020
+s	Eu Nunca...	https://image.tmdb.org/t/p/w185/3aWbTDZnfjuCE26epqd8zUr1AVM.jpg	E	2	2020
+s	Eu Sei Que Isso é Verdade	https://image.tmdb.org/t/p/w185/y6bjZiYZa1U8UJ2KxgJuU0B8M5K.jpg	E	2	2020
+s	Eu Terei Sumido na Escuridão	https://image.tmdb.org/t/p/w185/oEmHwdHexGXLX8ase0jahft5ZCp.jpg	E	2	2020
+s	Expedição Extrema	https://image.tmdb.org/t/p/w185/bORdkpxlkMvLC53ma6mN2Otkyb2.jpg	E	2	2020
+s	Explicando O Sexo	https://image.tmdb.org/t/p/w185/kqSFFExFwVChd00k1n3fk89zgi0.jpg	E	2	2020
+s	Expresso do Amanhã	https://image.tmdb.org/t/p/w185/mt7mmif11QXf8hsfgDAlOGJwJcV.jpg	E	2	2020
+s	Extracurricular	https://image.tmdb.org/t/p/w185/1njufegWZktcwJ85SeArXwl3HK8.jpg	E	2	2020
+s	Favela Gay- Periferias LGBTQI+	https://image.tmdb.org/t/p/w185/kkpPWnEB0z8KgvFH4FSIJu2c3JB.jpg	F	0	2020
+s	Fazendas Historicas	https://image.tmdb.org/t/p/w185/xkJQMsS0igeMSDTIcnyGEQc8WXA.jpg	F	0	2020
+s	FBI: Os Mais Procurados	https://image.tmdb.org/t/p/w185/vRoyQUWQIba6CVu2rhTGAHKgZRZ.jpg	F	0	2020
+s	Feel Good	https://image.tmdb.org/t/p/w185/ri3dx91b3QeRGB35gnEiHGhXxdP.jpg	F	0	2020
+s	Filhinho da Mamãe	https://image.tmdb.org/t/p/w185/qaGu6mysRg6ytttMuadNCec29L3.jpg	F	1	2020
+s	Filthy Rich	https://image.tmdb.org/t/p/w185/df999yXdxdX5IOeUoEORoLwJrqY.jpg	F	1	2020
+s	Fim das Nações	https://image.tmdb.org/t/p/w185/z0EWZS5FtSTh5KmVAmcrzNP1HCj.jpg	F	1	2020
+s	Fix You	https://image.tmdb.org/t/p/w185/mFdzrVxHe2Zzrvj4JjQwncEyHnO.jpg	F	1	2020
+s	Flesh and Blood	https://image.tmdb.org/t/p/w185/dhE6SvLTVkrEIS49Zppp8qAfP9i.jpg	F	1	2020
+s	Flower of Evil	https://image.tmdb.org/t/p/w185/pHzLvZEL2278Or9xCuKalIaz4N1.jpg	F	1	2020
+s	Fog Hill of Five Elements	https://image.tmdb.org/t/p/w185/5AJJ5eVX6pNkcpyU5nfOGNuMZH3.jpg	F	1	2020
+s	For Life: Lutando Por Justiça	https://image.tmdb.org/t/p/w185/yazieNwR0VsN8E5yBWgmWsDuVXz.jpg	F	1	2020
+s	Força Danger	https://image.tmdb.org/t/p/w185/3VZuZpdSAlfyo0KtnCiROnFRr1t.jpg	F	2	2020
+s	Game dos Clones	https://image.tmdb.org/t/p/w185/oWCKA2ty4Z7uMUWacair7kPlC7P.jpg	G	0	2020
+s	Gangues de Londres	https://image.tmdb.org/t/p/w185/4ShIC9bbvIMwHCUh6lZRIAxWU6g.jpg	G	0	2020
+s	Gatos Selvagens da Índia	https://image.tmdb.org/t/p/w185/smOUFWSyaqNgaXNBFQDnpIhuNa5.jpg	G	0	2020
+s	Gentefied	https://image.tmdb.org/t/p/w185/eFuObt9gK46r0MsjWqqmKuAWlwt.jpg	G	0	2020
+s	Gleipnir	https://image.tmdb.org/t/p/w185/1hPI4AAM4hOMNV2ucOvsVg7LJsV.jpg	G	1	2020
+s	Go! Go! Cory Carson	https://image.tmdb.org/t/p/w185/atgbow7Z65jSc57N5S1OA0xtpnV.jpg	G	1	2020
+s	Goedam	https://image.tmdb.org/t/p/w185/8uki437wGs5bOCnFOBf3x6xnnqe.jpg	G	1	2020
+s	Good Casting	https://image.tmdb.org/t/p/w185/5XGwqTh6IW6JdKteCpmCrJm7LIF.jpg	G	1	2020
+s	Grand Army	https://image.tmdb.org/t/p/w185/muCLCLA9RiYsVhk7pjzcbShsUYq.jpg	G	1	2020
+s	Grandes Chefs: Torneio dos Campeões	https://image.tmdb.org/t/p/w185/nIXTIiR2iXfou4LA0PITjgw1qUa.jpg	G	1	2020
+s	Great Pretender	https://image.tmdb.org/t/p/w185/F8GyqlAlKLEZ42ERAP2ymWc8MN.jpg	G	1	2020
+s	Greatness Code		G	2	2020
+s	Guerra às Drogas	https://image.tmdb.org/t/p/w185/bSLIKnyPJ2O4gAkj0coCVU3sd70.jpg	G	2	2020
+s	Guraburu!	https://image.tmdb.org/t/p/w185/fN9PzJzQycLiFxApLEjQcF1rhmH.jpg	G	2	2020
+s	Halloween of Car City	https://image.tmdb.org/t/p/w185/fNDBs3dQ2VS5i5AwwqPcrwWDToy.jpg	H	0	2020
+s	Hanako kun e os Misterios do Colegio Kamome	https://image.tmdb.org/t/p/w185/sPXvmpUW4tFf7DuNeovSomcTWLF.jpg	H	0	2020
+s	Hard	https://image.tmdb.org/t/p/w185/j1cGmHM12wAJcDLYclrOFWFmRPx.jpg	H	0	2020
+s	Hatena☆Illusion	https://image.tmdb.org/t/p/w185/e2y8pQ2ciROH43aMlRJYd9Ot4hU.jpg	H	0	2020
+s	Heaven Official’s Blessing	https://image.tmdb.org/t/p/w185/aDNWhM6F9BSP688AIRs4h7JePtf.jpg	H	0	2020
+s	Helluva Boss	https://image.tmdb.org/t/p/w185/bcrp2ovxirKH81XSMYQZ7eEunzX.jpg	H	0	2020
+s	Helstrom	https://image.tmdb.org/t/p/w185/5QmcKsepYpO9XYsWNLwsiULoaAu.jpg	H	1	2020
+s	Heróis da Selva	https://image.tmdb.org/t/p/w185/7WZ0ebGqb5j4EhNe3IX7t7Ctg1g.jpg	H	1	2020
+s	High Fidelity	https://image.tmdb.org/t/p/w185/tKtx6QEq9kjPeTzWTTpJ4QCqcVy.jpg	H	1	2020
+s	Hightown	https://image.tmdb.org/t/p/w185/69hornrvpKWIzBMCNzsVTZOggOw.jpg	H	1	2020
+s	Higurashi: When They Cry - GOU	https://image.tmdb.org/t/p/w185/6zSPrZq7rCLO5TgMXVi7wKCya6R.jpg	H	1	2020
+s	História: Direto ao Assunto	https://image.tmdb.org/t/p/w185/3wY1EwinwrtpNZCwFmpDHZ5ISaK.jpg	H	1	2020
+s	Histórias da Quarentena	https://image.tmdb.org/t/p/w185/7lrIzTL0JwBFOMU58Ydvc9WSvCx.jpg	H	1	2020
+s	Histórias Maravilhosas	https://image.tmdb.org/t/p/w185/fWqy4ApCHnRrMPkhUPII3yjJZN3.jpg	H	1	2020
+s	Hollywood	https://image.tmdb.org/t/p/w185/8AvVBcuCpESqdQicuX7s4WOGo1V.jpg	H	1	2020
+s	Holo, Meu Amor	https://image.tmdb.org/t/p/w185/xqKa1Z0hKqF4MUJrXA0v78zZhaM.jpg	H	1	2020
+s	Home Before Dark	https://image.tmdb.org/t/p/w185/mt4P2epJrSaqrlkMP9fTUKLP9OE.jpg	H	1	2020
+s	Homens e Deuses	https://image.tmdb.org/t/p/w185/yDsGtrnygKfyIhFFlg1oqO433OK.jpg	H	2	2020
+s	Hoops	https://image.tmdb.org/t/p/w185/3umUQ5DcZe7mSZGImCAStl2FRbm.jpg	H	2	2020
+s	Hora de Aventura: Terras Distantes	https://image.tmdb.org/t/p/w185/6J2SIY8huMTNPWudjd1cInMkcLs.jpg	H	2	2020
+s	Hospital Playlist	https://image.tmdb.org/t/p/w185/zy0FJYPsKkfOrZG5r5lFtTIx1up.jpg	H	2	2020
+s	HYPNOSISMIC -Division Rap Battle- Rhyme Anima	https://image.tmdb.org/t/p/w185/nTA3B5GfxOd2uViYBZP6KRO5xQd.jpg	H	0	2020
+s	I Am Not Okay with This	https://image.tmdb.org/t/p/w185/kf3yX0ILNlLJ42X3lX2iYJ3QRp6.jpg	I	0	2020
+s	I Know This Much Is True	https://image.tmdb.org/t/p/w185/y6bjZiYZa1U8UJ2KxgJuU0B8M5K.jpg	I	0	2020
+s	I May Destroy You	https://image.tmdb.org/t/p/w185/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg	I	0	2020
+s	I'm Standing on a Million Lives	https://image.tmdb.org/t/p/w185/fbBY1UEW7Vx2alMrjg6xNNM3Pv9.jpg	I	0	2020
+s	ID:Invaded	https://image.tmdb.org/t/p/w185/74F3ughk6mPIDMLYHKtipGTNmt8.jpg	I	0	2020
+s	Ilhas Tropicais	https://image.tmdb.org/t/p/w185/efAshsb9FdE3Bdqoms1mRdXyO8p.jpg	I	0	2020
+s	Iludida	https://image.tmdb.org/t/p/w185/xC9vUFVIrxnhZiEYLeMDVqxj7og.jpg	I	0	2020
+s	Immigration Nation	https://image.tmdb.org/t/p/w185/lqMU6yRjho7w6advYliIK2Od4n4.jpg	I	0	2020
+s	Império de Mentiras	https://image.tmdb.org/t/p/w185/fNAhBhWxEB6ZIPx4wSB9Ke2B1bP.jpg	I	0	2020
+s	Imóveis de Luxo em Família	https://image.tmdb.org/t/p/w185/mbIMQAbnb2dWW1A0XW8QrX824I.jpg	I	0	2020
+s	In/Spectre	https://image.tmdb.org/t/p/w185/b1nJin8czMWxUtPZpt3srL4RSrr.jpg	I	0	2020
+s	Industry	https://image.tmdb.org/t/p/w185/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg	I	0	2020
+s	Infinite Dendrogram	https://image.tmdb.org/t/p/w185/ua0G0Sb7WG9B3UHCi2n8FgiAxAy.jpg	I	1	2020
+s	Interrogation	https://image.tmdb.org/t/p/w185/oJAvkzejtQzqwsDjkd8Y0m2oDL9.jpg	I	1	2020
+s	Interspecies Reviewers	https://image.tmdb.org/t/p/w185/9enqv9UjBLF0Yz1XVgxaofh73FF.jpg	I	1	2020
+s	Intimidade Fatal	https://image.tmdb.org/t/p/w185/90BQembHf9oFyUlrfHnpZm7plJn.jpg	I	1	2020
+s	Invasor de Sonhos	https://image.tmdb.org/t/p/w185/y9eUkGM1rVe5bFv9XWU4jxcev5f.jpg	I	1	2020
+s	Itaewon Class	https://image.tmdb.org/t/p/w185/2tTMci6Hq99gkagpYe19RulNXRr.jpg	I	2	2020
+s	Iwa Kakeru! Sport Climbing Girls	https://image.tmdb.org/t/p/w185/9X4ubebN3m53E672kpufos4IBz4.jpg	I	2	2020
+s	James May - O Mestre-Cuca!	https://image.tmdb.org/t/p/w185/wn3Zd6B564ORG5sulu8xBQ337If.jpg	J	0	2020
+s	James May Nosso Homem no Japao	https://image.tmdb.org/t/p/w185/qIoGE9kSuBE5NiaLclNDfHTpwhu.jpg	J	0	2020
+s	James May: Nosso Homem no ...	https://image.tmdb.org/t/p/w185/qIoGE9kSuBE5NiaLclNDfHTpwhu.jpg	J	0	2020
+s	Japao Submerso	https://image.tmdb.org/t/p/w185/4cAN9ssi58CLuS3HCv3TfyVXPQp.jpg	J	0	2020
+s	Jeffrey Epstein: Poder e Perversão	https://image.tmdb.org/t/p/w185/vV72HIa2a1nnqb5nCHUf5Dn2Y5d.jpg	J	0	2020
+s	Jogo da Lava	https://image.tmdb.org/t/p/w185/7t1Wg2YX0nYCNjmmytjMEcKRjwK.jpg	J	0	2020
+s	Joias Sobre Rodas: O Sonho	https://image.tmdb.org/t/p/w185/pajtnp8ifJtY9g8Q0Lk6CTfCOgd.jpg	J	0	2020
+s	Jornada nas Estrelas: Picard	https://image.tmdb.org/t/p/w185/aiMnGnyNYxp1DSYN0LIPl6UxlWZ.jpg	J	0	2020
+s	Jornada nas Estrelas: Subalternos	https://image.tmdb.org/t/p/w185/zesRgabB6QBLohnQ97tOvIodwAF.jpg	J	0	2020
+s	José Comilão	https://image.tmdb.org/t/p/w185/7rkx95oDNfGqtovwXcpZ1GLYdrF.jpg	J	0	2020
+s	Jovens Construtores	https://image.tmdb.org/t/p/w185/7qfiIGVDMD11AHirJmex54nOIuh.jpg	J	0	2020
+s	Jujutsu Kaisen	https://image.tmdb.org/t/p/w185/8R1mMSC1gX1cg5ed7ns49JOEqw3.jpg	J	1	2020
+s	Julie and the Phantoms	https://image.tmdb.org/t/p/w185/m6uNY62Rx6gpUkC7urCOrOTlaj2.jpg	J	1	2020
+s	Julie e os Fantasmas	https://image.tmdb.org/t/p/w185/m6uNY62Rx6gpUkC7urCOrOTlaj2.jpg	J	1	2020
+s	Jurassic World: Acampamento Jurássico	https://image.tmdb.org/t/p/w185/kClnDGBEXkiiXK5IZ1BY0VgoPhK.jpg	J	1	2020
+s	Kakushigoto	https://image.tmdb.org/t/p/w185/e4tZPNriIM0RjcGLDojB0GhSKvV.jpg	K	0	2020
+s	Kanojo, Okarishimasu	https://image.tmdb.org/t/p/w185/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg	K	0	2020
+s	Katy Keene	https://image.tmdb.org/t/p/w185/bUTZY7EHg9mWrORKFY4piD0PehY.jpg	K	0	2020
+s	Keep Your Hands Off Eizouken!	https://image.tmdb.org/t/p/w185/6sZdzYquPK3DNdyKqTia9uappIM.jpg	K	0	2020
+s	King's Raid: Ishi wo Tsugumono-tachi	https://image.tmdb.org/t/p/w185/5z2YQG9X4esFFKcKgcbzpImKphn.jpg	K	1	2020
+s	Kipo e os Animonstros	https://image.tmdb.org/t/p/w185/hRJeycKL6a194urVeg4FpjfDKFB.jpg	K	1	2020
+s	Kit de Sobrevivência	https://image.tmdb.org/t/p/w185/lM4eaiJvPgzqmSsYSFmPGV00MTx.jpg	K	1	2020
+s	Kuma Kuma Kuma Bear	https://image.tmdb.org/t/p/w185/2CN43d4PfuG4Kh30GuQNJKThKTF.jpg	K	1	2020
+s	La Garçonne: Dupla Identidade	https://image.tmdb.org/t/p/w185/eKYzJzgIj7r9FyMgA4gPkJvop1q.jpg	L	0	2020
+s	La Jauría	https://image.tmdb.org/t/p/w185/iRZX9p0miSsBVV7eBgH0HSjnmE2.jpg	L	0	2020
+s	La Révolution	https://image.tmdb.org/t/p/w185/9NkBL8Qj29M3Uc2WuYk9jHL7azy.jpg	L	0	2020
+s	Ladrões da Floresta	https://image.tmdb.org/t/p/w185/tNAFSZyLXGtydSExjGeZ1B544UE.jpg	L	0	2020
+s	Laetitia	https://image.tmdb.org/t/p/w185/llKtau8eDQwZFe1lA9OrcoJVyzR.jpg	L	0	2020
+s	Largados e Pelados: Sozinhos	https://image.tmdb.org/t/p/w185/hf1x2jcptMjZKM2ejBJC3mtKdQq.jpg	L	0	2020
+s	Legendary	https://image.tmdb.org/t/p/w185/4ZIPELWwcKnR6cG11a6mbn7lc4J.jpg	L	0	2020
+s	Lendas da Natureza	https://image.tmdb.org/t/p/w185/tkTpd9tQ2Df8sNMR9J5yyOsglEh.jpg	L	1	2020
+s	Lenox Hill	https://image.tmdb.org/t/p/w185/1MvaZ5WbRAqjhkiMGH3trRXcYgG.jpg	L	1	2020
+s	Life Love on the Line	https://image.tmdb.org/t/p/w185/sv6rkGsCgQWM8vAJuOLe0euKRPo.jpg	L	1	2020
+s	Lincoln Rhyme: A Caçada pelo Colecionador de Ossos	https://image.tmdb.org/t/p/w185/u0SpcYDdudUZhuNVSDQTvh0hsbu.jpg	L	1	2020
+s	Little America	https://image.tmdb.org/t/p/w185/8lAMdxL8uirqyavsD6H3QGQmTkA.jpg	L	1	2020
+s	Little Birds	https://image.tmdb.org/t/p/w185/8rX24A3fV8jjnsDnLZ9O8OL4td6.jpg	L	1	2020
+s	Little Voice	https://image.tmdb.org/t/p/w185/vxzWAyNw7T7r7a6aQdPe2bahMPh.jpg	L	1	2020
+s	Locke & Key	https://image.tmdb.org/t/p/w185/zuxGfRKziGHPogipnEXXykdDmyT.jpg	L	1	2020
+s	Looney Tunes Cartoons	https://image.tmdb.org/t/p/w185/awkCt4P9g9TBU6cWpvfoxlevszM.jpg	L	1	2020
+s	Losing Alice	https://image.tmdb.org/t/p/w185/9H1ZnmIVSiC4YmhdwdH3MxKTa3i.jpg	L	1	2020
+s	Love 101	https://image.tmdb.org/t/p/w185/l6pLzAgUU2QpJ6KlsReqSqwWnfa.jpg	L	2	2020
+s	Love in the Time of Corona	https://image.tmdb.org/t/p/w185/kJ79Ha5ySFQ67yslYdtyeR7ni4J.jpg	L	2	2020
+s	Love Life	https://image.tmdb.org/t/p/w185/yIlbPxb7KC4k112v8vattKwLsN7.jpg	L	2	2020
+s	Love, Victor	https://image.tmdb.org/t/p/w185/8iie5Q0aXy5Ynr2M3iRmozqWfPJ.jpg	L	2	2020
+s	Lovecraft Country	https://image.tmdb.org/t/p/w185/fz7bdjxPColvEWCGr5Kiclzc86d.jpg	L	2	2020
+s	Madagascar: Pequenos Selvagens	https://image.tmdb.org/t/p/w185/uGjZfrUe4A3T55JAxhZyxymhyGM.jpg	M	0	2020
+s	Magatsu Wahrheit: Zuerst	https://image.tmdb.org/t/p/w185/b1QTrOrbkmj6lp70GyDpwU0zqw8.jpg	M	0	2020
+s	Magia Record Mahou Shoujo Madoka☆Magica Gaiden	https://image.tmdb.org/t/p/w185/syBNkb4sSD1cqMJEnlwwcQGt4Qu.jpg	M	0	2020
+s	Magia Record: Puella Magi Madoka Magica Side Story	https://image.tmdb.org/t/p/w185/syBNkb4sSD1cqMJEnlwwcQGt4Qu.jpg	M	0	2020
+s	Magos: Contos da Arcadia	https://image.tmdb.org/t/p/w185/coZxp6ZHSgDfIAa2OvQY9hFqzaj.jpg	M	0	2020
+s	Malory Towers: Escola Para Meninas	https://image.tmdb.org/t/p/w185/zU5yHvPmAWFIdz0cbCAmw0ONYQU.jpg	M	0	2020
+s	Manayek	https://image.tmdb.org/t/p/w185/eANbMbXQ1PiQf5LESX0e9sMukWc.jpg	M	1	2020
+s	Maravilhas Ocultas da África	https://image.tmdb.org/t/p/w185/jVHgBFAMA6mjQZWm5njuHdMg0qO.jpg	M	1	2020
+s	Marielle: O Documentário	https://image.tmdb.org/t/p/w185/rzOflKW4wtkprwiIjJV8RZgU7T0.jpg	M	1	2020
+s	Marvel 616	https://image.tmdb.org/t/p/w185/wBOIVb6zgsnfRhvCgdX04pLaYXQ.jpg	M	1	2020
+s	Matches	https://image.tmdb.org/t/p/w185/5tgiN1a1LayhAz9ZVWtXebNmVIo.jpg	M	2	2020
+s	McMillion$	https://image.tmdb.org/t/p/w185/xyUciqZC5hGYJqefmbGbTy5fxYh.jpg	M	2	2020
+s	Meherposh	https://image.tmdb.org/t/p/w185/5qe5JdSKVQg2D0IENYFzuYnU7oc.jpg	M	2	2020
+s	Memórias de Idhún	https://image.tmdb.org/t/p/w185/a3krj7LThH1Ktumbs2qnzkuozeq.jpg	M	2	2020
+s	Mercado Ilegal com Mariana van Zeller	https://image.tmdb.org/t/p/w185/54R1Bm9q5qb7FouO91JJaiyyAy2.jpg	M	2	2020
+s	Messiah	https://image.tmdb.org/t/p/w185/qXWSlaizMJ1czYUiVxhgUixVdgJ.jpg	M	2	2020
+s	Meu Empregado Doméstico Nagisa	https://image.tmdb.org/t/p/w185/djStdZH33QYMtcvYCojB0c14OaX.jpg	M	3	2020
+s	Meu pai, o Assassino do Zodíaco	https://image.tmdb.org/t/p/w185/u13gKUHiDKEumiCOrux0JqJP5s6.jpg	M	3	2020
+s	Meus Pés Estão me Matando	https://image.tmdb.org/t/p/w185/tRQDazsa06KNg5XdD3HMsGHroFd.jpg	M	3	2020
+s	Mewkledreamy	https://image.tmdb.org/t/p/w185/rgXnNqDlZz9jcGyfxsCVW1p1n3i.jpg	M	0	2020
+s	Milton e o Clube da Esquina	https://image.tmdb.org/t/p/w185/qCNEBPl1BdrJx9GSXEA0bd10eXP.jpg	M	3	2020
+s	Minha Receita	https://image.tmdb.org/t/p/w185/xoljCDsIZMvVe3HzPcZHM5kDGy3.jpg	M	4	2020
+s	Mira, a Detetive do Reino	https://image.tmdb.org/t/p/w185/tgRogmpbKXso0yzEdR9ZPneL78a.jpg	M	4	2020
+s	Mirage	https://image.tmdb.org/t/p/w185/959XRbttKDlsLGAYE6HW0yuj7km.jpg	M	4	2020
+s	Mistérios sem Solução	https://image.tmdb.org/t/p/w185/1bOXbWqNsRU2ykPiE586I18coLf.jpg	M	4	2020
+s	Mistérios Subterrâneos		M	4	2020
+s	Momonstros	https://image.tmdb.org/t/p/w185/1xXAY62hNFtckgN78yQ11rkP6aw.jpg	M	4	2020
+s	Monsterland	https://image.tmdb.org/t/p/w185/trfjxF8LN8NuXxSsmGToRCFMdoH.jpg	M	4	2020
+s	Monstro do Amor	https://image.tmdb.org/t/p/w185/m8PgssCvSOI1o17pdVw8rkAixTP.jpg	M	4	2020
+s	Montanha da Morte: O Incidente na Passagem Dyatlov	https://image.tmdb.org/t/p/w185/cR9wHLDegtEAKue2KkrXB7GFVTK.jpg	M	5	2020
+s	Morando na Estrada	https://image.tmdb.org/t/p/w185/t7g26dwzw8aBfvzG0i6vtraJ1JL.jpg	M	5	2020
+s	Moriarty the Patriot	https://image.tmdb.org/t/p/w185/xncRpoO8W20GAe56SAqTdsrzBtp.jpg	M	5	2020
+s	Motherland: Fort Salem	https://image.tmdb.org/t/p/w185/s2dBDw3ns9rss51ikDtcINehMQM.jpg	M	5	2020
+s	Mrs. America	https://image.tmdb.org/t/p/w185/82OxxE93DG0ArPj7JvOeNEBW8iT.jpg	M	5	2020
+s	MS Estonia: Tragédia em Alto Mar	https://image.tmdb.org/t/p/w185/45jG9V9jj0PL8Lln88FLLzpNqyu.jpg	M	0	2020
+s	Mundo Mistério	https://image.tmdb.org/t/p/w185/2TDA3sIwNh3QxUcLdCeg83bDZRG.jpg	M	5	2020
+s	Mushikago no Cagaster	https://image.tmdb.org/t/p/w185/sFARPnODS1rajzJBosY2yidwjZA.jpg	M	5	2020
+s	My Next Life as a Villainess: All Routes Lead to Doom!	https://image.tmdb.org/t/p/w185/zdMq2C89KXjJNdRnviIrMiolt0M.jpg	M	6	2020
+s	Mya Go	https://image.tmdb.org/t/p/w185/rUGJ0zA55t0rUHzCZb6Fx4DiZgp.jpg	M	6	2020
+s	Mystic Pop Up Bar	https://image.tmdb.org/t/p/w185/4xjtsQgxLkVKfkig5p6MoVoz6PH.jpg	M	6	2020
+s	Mythic Quest	https://image.tmdb.org/t/p/w185/lqvDyDrVqd9uEpP0CedTxFVwZ2k.jpg	M	6	2020
+s	Mães: Amor e Vida	https://image.tmdb.org/t/p/w185/1ybxPQgoMBhRBJnvtLzjaATe7wE.jpg	M	6	2020
+s	Na Direção do Amor	https://image.tmdb.org/t/p/w185/a6oZ7GDonjmFsymoAxDL2uQ61h1.jpg	N	0	2020
+s	Na Trilha dos Elefantes	https://image.tmdb.org/t/p/w185/nqm0TIcodsgpcFPkkVUCcuYbw2l.jpg	N	0	2020
+s	Nada Ortodoxa	https://image.tmdb.org/t/p/w185/mdH0FbD328BIann1TPVwsPdCi0G.jpg	N	0	2020
+s	Namoro na Cozinha	https://image.tmdb.org/t/p/w185/smiXBTOVZdblbSn7JeKZ2mxrO6q.jpg	N	0	2020
+s	Nasce Uma Rainha		N	0	2020
+s	Nascidos de Novo	https://image.tmdb.org/t/p/w185/8AolvH71cOPaGqGxBY0VVrdFnCk.jpg	N	0	2020
+s	Nasdrovia	https://image.tmdb.org/t/p/w185/AcaCW0cMUUwQEeows8Q6o0DbCJC.jpg	N	0	2020
+s	Nekopara	https://image.tmdb.org/t/p/w185/fZ7zL2fDkayXa8Lgesg8aPOEDAy.jpg	N	0	2020
+s	Next in Fashion	https://image.tmdb.org/t/p/w185/r571zPr9McSe4UNhh7WKigt2Hys.jpg	N	1	2020
+s	Ninguém Mandou	https://image.tmdb.org/t/p/w185/5RRvKrrYqN61kxouHIDJ9ZnNaGL.jpg	N	1	2020
+s	Ninja Collection	https://image.tmdb.org/t/p/w185/6J5dDvCdWwFgGrjUpl8ZD9g9rPO.jpg	N	1	2020
+s	No Mans Land	https://image.tmdb.org/t/p/w185/jdf3GaBuyPBWnC84HtcJlyBawWb.jpg	N	1	2020
+s	Noblesse	https://image.tmdb.org/t/p/w185/czcrMXV7oCwg0gRfTAHcphmSnVl.jpg	N	1	2020
+s	Noite Adentro	https://image.tmdb.org/t/p/w185/cLeWHF5cZhq7yCmdfJA3fN25kto.jpg	N	1	2020
+s	Noite na Terra em Cores	https://image.tmdb.org/t/p/w185/zabRFOr7LHzZdDKEdKDK3NooYD4.jpg	N	1	2020
+s	Normal People	https://image.tmdb.org/t/p/w185/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg	N	1	2020
+s	Noturnos	https://image.tmdb.org/t/p/w185/mKXHxR18x8H9xMYPvEyHR2toALg.jpg	N	1	2020
+s	Nova York Contra a Máfia	https://image.tmdb.org/t/p/w185/5vDGvg369Ti63TnYzjfsaryieSm.jpg	N	2	2020
+s	Nua e Crua	https://image.tmdb.org/t/p/w185/zFiPZ2RgkPYRA7NwfPdbO12Vuah.jpg	N	2	2020
+s	Nurses: Plantão Enfermagem	https://image.tmdb.org/t/p/w185/iIhogvWwktaRCYt6CFCtJEsgqxe.jpg	N	2	2020
+s	Não Fale com Estranhos	https://image.tmdb.org/t/p/w185/60ZucrnG1YkcxAKnIHQVbB6z1WY.jpg	N	2	2020
+s	O Beijo do Duende	https://image.tmdb.org/t/p/w185/n7LpXbOys3qNAryJDHYanyb6jYd.jpg	O	0	2020
+s	O Cavalo Amarelo	https://image.tmdb.org/t/p/w185/oumBpMfOQ36IYYHd4kmpaFiYJbB.jpg	O	0	2020
+s	O Clube	https://image.tmdb.org/t/p/w185/hysJmmYOXMio9blEcRQSn8QzMny.jpg	O	0	2020
+s	O Clube das Babás	https://image.tmdb.org/t/p/w185/uMRXMbXr5Vwt8XXp0RJJU3pwF0R.jpg	O	0	2020
+s	O Crush Perfeito	https://image.tmdb.org/t/p/w185/uPKhQIvm3jkCALqW9BSNTszaBn1.jpg	O	0	2020
+s	O Dilema de Suzie	https://image.tmdb.org/t/p/w185/7Lw95mhqCQX9M7QcZbRJ2CoHwhZ.jpg	O	1	2020
+s	O DNA da Justiça	https://image.tmdb.org/t/p/w185/summ8ctaf2Ho8qpmpqkFNtw5KZg.jpg	O	1	2020
+s	O Exército Esquecido	https://image.tmdb.org/t/p/w185/8rAM0HCEsZIDfBobmsZtURZfqfN.jpg	O	1	2020
+s	O Gambito da Rainha	https://image.tmdb.org/t/p/w185/ubWpLTkwcms5PfZJMFZkNXVYXqJ.jpg	O	1	2020
+s	O Grito: Origens	https://image.tmdb.org/t/p/w185/dbYO9ZZcdfeS9mTg699LGHz3nze.jpg	O	1	2020
+s	O Jogo da Corrupção	https://image.tmdb.org/t/p/w185/vvfAMMnzcg1bj6nyvJgahw7RQQI.jpg	O	2	2020
+s	O Jogo Inglês	https://image.tmdb.org/t/p/w185/vvOccQ5Mcn665KXS2KSnldhpvva.jpg	O	2	2020
+s	O Jovem Wallander	https://image.tmdb.org/t/p/w185/8Bb737Ht477XdS2spXhJDsswN0D.jpg	O	2	2020
+s	O Lab da Emily	https://image.tmdb.org/t/p/w185/5iEyWTmcOSqmVVzPOAN02g9CrLI.jpg	O	2	2020
+s	O Mar Lá Fora	https://image.tmdb.org/t/p/w185/4IpkNGjL2E35Ij8zgw8mlYubeCl.jpg	O	2	2020
+s	O Misterioso Triângulo do Alasca	https://image.tmdb.org/t/p/w185/h5Gxp1gvQ4KjIKaUONGJEW1Lwt2.jpg	O	2	2020
+s	O Mundo dos Casados	https://image.tmdb.org/t/p/w185/6JcBPXNsEwAkiiZM9ch1kHBVAxz.jpg	O	2	2020
+s	O Mundo Maravilhoso de Mickey Mouse	https://image.tmdb.org/t/p/w185/luOC3wRRJBUvP8x8mpnNXkLTXCp.jpg	O	2	2020
+s	O Palmar de Troya		O	3	2020
+s	O Portal do Ollie	https://image.tmdb.org/t/p/w185/vHVIL1zKmB2qY2TqcuaxwUFqdqO.jpg	O	3	2020
+s	O Preço da Perfeição	https://image.tmdb.org/t/p/w185/3kRHSMg0cuxR0raTWicmQ17hQh1.jpg	O	3	2020
+s	O Rei Eterno	https://image.tmdb.org/t/p/w185/blA5XvYThXDLoSYYKUKrxgtEFYD.jpg	O	3	2020
+s	O Sangue de Zeus	https://image.tmdb.org/t/p/w185/uJQLr38lPns27rthb7fs80U3kGA.jpg	O	3	2020
+s	O Segredo do Rancho Skinwalker	https://image.tmdb.org/t/p/w185/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg	O	4	2020
+s	Ochikobore Fruit Tart	https://image.tmdb.org/t/p/w185/tvopB9tAHuvWitoxAS37NaqLCRb.jpg	O	5	2020
+s	October Faction	https://image.tmdb.org/t/p/w185/7yrXh19tH2ThJHXriORT16WKbBi.jpg	O	5	2020
+s	Oda Cinnamon Nobunaga	https://image.tmdb.org/t/p/w185/jvjOTAnqubo3c02UIjBgswUfYZz.jpg	O	5	2020
+s	Oh My Baby	https://image.tmdb.org/t/p/w185/sCGIFKm3zvnKWE2kP63ZVTKPefL.jpg	O	5	2020
+s	Oh Suddenly Egyptian God	https://image.tmdb.org/t/p/w185/bqj2EOG6SJNMLO0UUsqgB3NwjGP.jpg	O	5	2020
+s	Oktoberfest: Sangue e Cerveja	https://image.tmdb.org/t/p/w185/2Fva5AZaAQ0XtFzlNDDQAqx3n5S.jpg	O	5	2020
+s	Onde Seus Olhos se Prolongam	https://image.tmdb.org/t/p/w185/2NYR7CXTQfm5JfMoav0LOAS94oc.jpg	O	5	2020
+s	Onisciente	https://image.tmdb.org/t/p/w185/2JyTw2q9ytOcBp1OajmoIhW2xw5.jpg	O	5	2020
+s	Onyx Equinox	https://image.tmdb.org/t/p/w185/lCPi4hXHjLQWv7j2TVsWoLE99Uw.jpg	O	5	2020
+s	Operação Fronteira- América do Sul	https://image.tmdb.org/t/p/w185/8K4q7lFzms9Zr2kEZjwdPET80dO.jpg	O	5	2020
+s	Operação Pacífico	https://image.tmdb.org/t/p/w185/mzWb2cy7iHqqYkG526YLppEEmvP.jpg	O	5	2020
+s	Os Astronautas	https://image.tmdb.org/t/p/w185/adnc6gSSbqHEGcYVWFisye0ev7v.jpg	O	6	2020
+s	Os Cavaleiros de Castelcorvo	https://image.tmdb.org/t/p/w185/meLz43OqTnlxXuhyc7i4rROOIEa.jpg	O	6	2020
+s	Os Empoderados	https://image.tmdb.org/t/p/w185/2yqo5H0XvQEw93UjLE27dXHCRhW.jpg	O	6	2020
+s	Os Mais Procurados do Mundo	https://image.tmdb.org/t/p/w185/dDaIGQvHHP4xixwqwhgwn8WMZx.jpg	O	7	2020
+s	Os Osbournes: Investigação Paranormal	https://image.tmdb.org/t/p/w185/j47eNlkPT7VfeHvTjhfMYAWs86W.jpg	O	7	2020
+s	Os Segredos do Everest	https://image.tmdb.org/t/p/w185/rZElCBXuoNbg3RUzQ0HATGlfgJO.jpg	O	7	2020
+s	Our Last Crusade or the Rise of a New World	https://image.tmdb.org/t/p/w185/wCL3MkW9QNnBKpeFC9O3i0mpiIb.jpg	O	7	2020
+s	Outbreak	https://image.tmdb.org/t/p/w185/2qMooSzgxNjRyOzyIvTabtPK6QK.jpg	O	8	2020
+s	Outer Banks	https://image.tmdb.org/t/p/w185/ovDgO2LPfwdVRfvScAqo9aMiIW.jpg	O	8	2020
+s	Oxygen The Series	https://image.tmdb.org/t/p/w185/cS1aPtFiitrIrqUWQ6Pc5EHS7A8.jpg	O	8	2020
+s	P Valley	https://image.tmdb.org/t/p/w185/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg	P	0	2020
+s	Pandemia	https://image.tmdb.org/t/p/w185/3UledxyPndc0Bdq4cc20RVh0lE2.jpg	P	0	2020
+s	Passageiros: A Última Viagem	https://image.tmdb.org/t/p/w185/gqh1Zg9Kg9UhAXun7ruBgG2Cb2B.jpg	P	0	2020
+s	Passarela de Sonhos	https://image.tmdb.org/t/p/w185/bHS4SHCIf3AZ1m50JILqjg0cMhE.jpg	P	0	2020
+s	Patria	https://image.tmdb.org/t/p/w185/7tprukjJUH3f3Z4V9JDk4rGGuNw.jpg	P	0	2020
+s	Patrulha Médica	https://image.tmdb.org/t/p/w185/6Zy5AtrKJOMnVWgDqHtnogOfI40.jpg	P	0	2020
+s	Penny Dreadful: Cidade dos Anjos	https://image.tmdb.org/t/p/w185/s4IOVyNUSUekl6APNypeuwKl79o.jpg	P	1	2020
+s	Pequenas Maravilhas	https://image.tmdb.org/t/p/w185/97NICgU4LxAdHcKcAE2blUeNeBH.jpg	P	1	2020
+s	Pequeno Gigante	https://image.tmdb.org/t/p/w185/9fj251cgdAkyMwDH0P31fwoVKTn.jpg	P	1	2020
+s	Pequenos Incêndios por Toda Parte	https://image.tmdb.org/t/p/w185/pYKJP2Pz4Mk4DATSw1MNNGv0cRG.jpg	P	1	2020
+s	Perdida	https://image.tmdb.org/t/p/w185/v4kNHEq0pMxMMfmpLOyp6h1C8m1.jpg	P	1	2020
+s	Perry Mason	https://image.tmdb.org/t/p/w185/sK6JvgNFP1ClT4aF4nPAZiDpAdk.jpg	P	1	2020
+s	Pesadelos da Cirurgia Plástica	https://image.tmdb.org/t/p/w185/oF0bnpoJnpCVrO6Gsj0raK7eADN.jpg	P	1	2020
+s	Pesca Mortal: Aventura no Sangue	https://image.tmdb.org/t/p/w185/5d4GsHBTuUIOIp3rQ16CeoNuxVk.jpg	P	1	2020
+s	Peter Grill and the Philosopher's Time	https://image.tmdb.org/t/p/w185/k6fagonjajYZ9fLjSmlQnafHtUJ.jpg	P	1	2020
+s	Planeta Bizarro	https://image.tmdb.org/t/p/w185/ygjOrscFEsckuzfoDPfQ98Skp3.jpg	P	2	2020
+s	Plunderer	https://image.tmdb.org/t/p/w185/cp1iGqNNy5JRhWbpP3qoANgz1gV.jpg	P	2	2020
+s	Por Dentro da Disney	https://image.tmdb.org/t/p/w185/YSCnoHqo3u3Rm4YrHWLMKkHLB2.jpg	P	2	2020
+s	Por Dentro da Pixar	https://image.tmdb.org/t/p/w185/jWSWOEi3ejvC8JviVaiAn7XdZ9j.jpg	P	2	2020
+s	Por Que Matei Minha Familia?	https://image.tmdb.org/t/p/w185/5KJXIxAWuI5iXGDfUICCcRDGSsf.jpg	P	2	2020
+s	Por Um Respiro	https://image.tmdb.org/t/p/w185/7QLnGblyNlwFpEadyQVG1kyROvX.jpg	P	2	2020
+s	Possessions	https://image.tmdb.org/t/p/w185/fJP3yPvPqhXpGNLalnA7TpVsdoP.jpg	P	3	2020
+s	Power Book II: Ghost	https://image.tmdb.org/t/p/w185/8rbxvwGpPd9MWjdhAoSBj016cns.jpg	P	3	2020
+s	Precise Shot	https://image.tmdb.org/t/p/w185/9zcGcxMyihTJ5xTTxpw48E82VHd.jpg	P	3	2020
+s	Princess Connect! Re Dive	https://image.tmdb.org/t/p/w185/plTwjdbtx42e6CjMtC81tHTZRWl.jpg	P	3	2020
+s	Pátria Educadora	https://image.tmdb.org/t/p/w185/v4JTl6g4IzRoH3qOeW6JHGTQEPu.jpg	P	4	2020
+s	Quarto 2806: A Acusação	https://image.tmdb.org/t/p/w185/37RH9DRUXQfCdF9qnlbKoIyVLhk.jpg	Q	0	2020
+s	Quase Feliz	https://image.tmdb.org/t/p/w185/lpUHI2qiebYAxtVSqhaeiKJbk0R.jpg	Q	0	2020
+s	Queen Sono	https://image.tmdb.org/t/p/w185/zCq56uFGe16RrrEl9D9lKjzdAnE.jpg	Q	0	2020
+s	Quem Financiou Hitler?	https://image.tmdb.org/t/p/w185/cjR1LiBfTrqXEV3HLukMufXUka3.jpg	Q	0	2020
+s	Ragnarok	https://image.tmdb.org/t/p/w185/abB39KcMPQEIg7FA5IjYJsOqKVi.jpg	R	0	2020
+s	Rail Romanesque	https://image.tmdb.org/t/p/w185/gajw26hYTqToXC3qKQDXoHeoETu.jpg	R	0	2020
+s	Rainbow High	https://image.tmdb.org/t/p/w185/cQ3Mpj0MI4avOdpmGvonzjiVcmr.jpg	R	0	2020
+s	Raised by Wolves	https://image.tmdb.org/t/p/w185/pMGM7vJdbDgmqC1G8xbM6TOKOqp.jpg	R	0	2020
+s	Ramo: Entre o Amor e o Poder	https://image.tmdb.org/t/p/w185/zMmNfFkPLEyv5dDsx2LpvDSiI0o.jpg	R	0	2020
+s	Ratched	https://image.tmdb.org/t/p/w185/hBM45Um4b3kBEsxEcUzpseWbV1R.jpg	R	0	2020
+s	Raw Terror	https://image.tmdb.org/t/p/w185/luAMx7V27gbIGFlWRB7c0kp5hEW.jpg	R	0	2020
+s	Reality Z	https://image.tmdb.org/t/p/w185/wJ56eshpiSkQUSqaCvCveKwnFNJ.jpg	R	0	2020
+s	Receita da Boa	https://image.tmdb.org/t/p/w185/jyQ2DISRo2KjzJB8pQEGG4PCRlz.jpg	R	0	2020
+s	Red Light	https://image.tmdb.org/t/p/w185/96Upz586VYBWqaDjh1E78jdkX5i.jpg	R	0	2020
+s	Reformar Para Vender: Dicas do Tarek		R	1	2020
+s	Registros Paranormais	https://image.tmdb.org/t/p/w185/g7t9dBRLmETc6tlHQkawRyswVbU.jpg	R	1	2020
+s	Reis de Joanesburgo	https://image.tmdb.org/t/p/w185/uV8E8KJTuIoiU09rUgxb3RLHDzs.jpg	R	1	2020
+s	Remy & Boo	https://image.tmdb.org/t/p/w185/3fypRYITEs6t3aMcrFxwVsEUXrQ.jpg	R	1	2020
+s	Rent-a-Girlfriend	https://image.tmdb.org/t/p/w185/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg	R	1	2020
+s	Restaurantes em Risco	https://image.tmdb.org/t/p/w185/20I6eNGgJdag3h9oR8s7nC5vYJB.jpg	R	1	2020
+s	Rikei ga Koi ni Ochita no de Shoumei shitemita	https://image.tmdb.org/t/p/w185/pokU2f5EgD5E6EJoK9jhfbkQNXe.jpg	R	1	2020
+s	Rocky & Hudson: Os Caubóis Gays	https://image.tmdb.org/t/p/w185/7WGHV4sPaZ3jFPXPrhWz8wuTNg6.jpg	R	2	2020
+s	Rocky &amp; Hudson: Os Caubóis Gays	https://image.tmdb.org/t/p/w185/7WGHV4sPaZ3jFPXPrhWz8wuTNg6.jpg	R	2	2020
+s	Romulus	https://image.tmdb.org/t/p/w185/AjW7vdqgPG3ooQEdIp4P3EdkDQr.jpg	R	2	2020
+s	Room Camp	https://image.tmdb.org/t/p/w185/pIciB0LZdxBTYEo6a5be97LyTgc.jpg	R	2	2020
+s	Rua Do Sobe E Desce Numero Que Desaparece	https://image.tmdb.org/t/p/w185/yioxliStcX5P7LfMdVDxWtrN6T7.jpg	R	2	2020
+s	Ruas Mundo Afora	https://image.tmdb.org/t/p/w185/y2bntjWVQqZRt4HTo9NGq1MdFac.jpg	R	2	2020
+s	Rumo ao Desconhecido: Mistérios Paranormais	https://image.tmdb.org/t/p/w185/3aOqxLdfKmCXd4KFevAmrKKjjwX.jpg	R	2	2020
+s	Salvando Reformas com Jasmine Roth	https://image.tmdb.org/t/p/w185/xwOAHPu22rmnID9b7z2TcqjTxYJ.jpg	S	0	2020
+s	Salve-se Quem Puder	https://image.tmdb.org/t/p/w185/qyhHrk9dq116KJ6jaa3tucIl3H0.jpg	S	0	2020
+s	Sandy & Junior- A História	https://image.tmdb.org/t/p/w185/rp0ZjQDKUHNyXF2imPs71pDt9WR.jpg	S	0	2020
+s	Sangue e Água	https://image.tmdb.org/t/p/w185/wYy8XSYQQAjgTT98qkR3WkeVsen.jpg	S	0	2020
+s	Santiago dos Mares	https://image.tmdb.org/t/p/w185/ktvIQi6HRLLbCO5GbLUYyaT0w44.jpg	S	1	2020
+s	Science Fell in Love, So I Tried to Prove it	https://image.tmdb.org/t/p/w185/pokU2f5EgD5E6EJoK9jhfbkQNXe.jpg	S	1	2020
+s	Se Sobreviver, Case	https://image.tmdb.org/t/p/w185/1j4uvfBoXsrAaUI5IiGzHBwL92R.jpg	S	1	2020
+s	Secret Celebrity RuPaul's Drag Race		S	1	2020
+s	Seduced- Inside the NXIVM Cult	https://image.tmdb.org/t/p/w185/2algVl1riUbFcFBxxy1Ops6FNM7.jpg	S	1	2020
+s	Segredos das Múmias	https://image.tmdb.org/t/p/w185/pvX8uBNyIpdB2CCpv5QJWoBGGsb.jpg	S	1	2020
+s	Segredos de Guerra	https://image.tmdb.org/t/p/w185/g4FFzub0ud62CMhmw7Hert4KAiP.jpg	S	1	2020
+s	Seguidores	https://image.tmdb.org/t/p/w185/lOh3ejcmXjM43iXpc0MhVj3M9ih.jpg	S	1	2020
+s	Seja Nosso Chef	https://image.tmdb.org/t/p/w185/zzCcRtdGkXzz3MO4maHNqPMRsa8.jpg	S	2	2020
+s	Selena + Chef	https://image.tmdb.org/t/p/w185/97TlFTlUOMcqOeY8XXHw5N1LcLL.jpg	S	2	2020
+s	Selena: A Série	https://image.tmdb.org/t/p/w185/j4e3yAAc2sCtK9liKmHNsXVsgoF.jpg	S	2	2020
+s	Sem Maturidade para Isso	https://image.tmdb.org/t/p/w185/tnN5SvJxHYkUccLfVbuVdahDYd1.jpg	S	2	2020
+s	Sereno: O Panda Zen	https://image.tmdb.org/t/p/w185/k76d4mjTfF9uzCcdt9oraFOdgOx.jpg	S	2	2020
+s	Será Isso Amor?	https://image.tmdb.org/t/p/w185/cccW8YiPphlbcbOzj84imtDSPZN.jpg	S	2	2020
+s	Seton Academy: Join the Pack!	https://image.tmdb.org/t/p/w185/pxCeen40VDkUdDe1dUmGl9vNqYJ.jpg	S	2	2020
+s	Sex: Atração Secreta	https://image.tmdb.org/t/p/w185/af2WkK4PqG09paffASqPeaIw5wH.jpg	S	2	2020
+s	Shachou, Battle no Jikan Desu!	https://image.tmdb.org/t/p/w185/bIAKziQytefCClDFWhLTpkdXaS3.jpg	S	3	2020
+s	Shadowverse	https://image.tmdb.org/t/p/w185/jxHLdfpZfkc7wPEhY6nZz5tr0eu.jpg	S	3	2020
+s	Shadowverse Flame	https://image.tmdb.org/t/p/w185/jxHLdfpZfkc7wPEhY6nZz5tr0eu.jpg	S	3	2020
+s	Shark Academy - Canções para crianças	https://image.tmdb.org/t/p/w185/jlPzYRHszhf1Tczfg0ALMIu5CEj.jpg	S	3	2020
+s	Shin Sakura Taisen the Animation	https://image.tmdb.org/t/p/w185/gFMkIKUKWqQlbTgC7CqN6r8IZzM.jpg	S	3	2020
+s	Show do Elmo	https://image.tmdb.org/t/p/w185/bqJxiiZuO1lKz3k26YL49S7pBBl.jpg	S	3	2020
+s	Side Hustle: Uma Tarefa Complicada	https://image.tmdb.org/t/p/w185/sTDn4xp6KcnjDLCpOarymUoSlAz.jpg	S	3	2020
+s	Silêncio na Floresta	https://image.tmdb.org/t/p/w185/9frAI9Ivj2WUEkRWhrM6IKV8h6I.jpg	S	3	2020
+s	SING \"YESTERDAY\" FOR ME	https://image.tmdb.org/t/p/w185/gWxdO5f74SJPrCsud4LfGqB6LV8.jpg	S	0	2020
+s	Small Axe	https://image.tmdb.org/t/p/w185/qAafv0Ao1y8C2dLux9BBg6nVuc1.jpg	S	4	2020
+s	Smiling Friends	https://image.tmdb.org/t/p/w185/3rEKbOA94NcQuD63QmlMEUVfA3v.jpg	S	4	2020
+s	Sneakerheads	https://image.tmdb.org/t/p/w185/nyNFE30mDGiVBxebUS38nPmmc0j.jpg	S	4	2020
+s	Sobe na Minha Moto	https://image.tmdb.org/t/p/w185/y9weqTw95vxCqv6aAPN4KCJVGL2.jpg	S	4	2020
+s	Sobre Viver	https://image.tmdb.org/t/p/w185/6TOcbePt7D4QQsDU2eW3saCgpfn.jpg	S	4	2020
+s	Sobrevivendo a Jeffrey Epstein	https://image.tmdb.org/t/p/w185/3BZS3xqniTSkAMjmvIAWsnaVZp.jpg	S	4	2020
+s	Sobrevoando	https://image.tmdb.org/t/p/w185/sZpAVpAB2FgqQBZCN2dFRMguagZ.jpg	S	4	2020
+s	Solar Opposites	https://image.tmdb.org/t/p/w185/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg	S	4	2020
+s	Soltos	https://image.tmdb.org/t/p/w185/np53iSd0N83z3tmegLytUPStcV8.jpg	S	4	2020
+s	Somali and the Forest Spirit	https://image.tmdb.org/t/p/w185/Wkby0Wjbu3pzTxDnDhjQ3WWJxP.jpg	S	4	2020
+s	Sombras da Guerra	https://image.tmdb.org/t/p/w185/vKWqlJ61exCULoGanpKLtevURwN.jpg	S	4	2020
+s	Sou um Assassino: Em Liberdade	https://image.tmdb.org/t/p/w185/4bdGCNpdAbU20oLpVVRCkCusoJm.jpg	S	4	2020
+s	Soulmates	https://image.tmdb.org/t/p/w185/g2mvINQCGACb9sswdKXh1KwpwzB.jpg	S	4	2020
+s	Space Force	https://image.tmdb.org/t/p/w185/zgu3p4NvisS8CI68cUfBKbvAvu8.jpg	S	5	2020
+s	Spinning Out	https://image.tmdb.org/t/p/w185/bAEGuEK0z4KTlrsx5UYpIvmPIPc.jpg	S	5	2020
+s	Spy City	https://image.tmdb.org/t/p/w185/vJ8yzWLX5gww7rp8Ivlrf0wP2N5.jpg	S	5	2020
+s	Sr. Errado	https://image.tmdb.org/t/p/w185/uu7L7eNIoymPmRJdODf9fN6dW8.jpg	S	5	2020
+s	Sr. Rainha	https://image.tmdb.org/t/p/w185/zbOirTHricdr0Z2lN6likIHzXVL.jpg	S	5	2020
+s	Stargirl	https://image.tmdb.org/t/p/w185/JJxVsQPPiuLcArALotMHsCubeo.jpg	S	5	2020
+s	Stella Models	https://image.tmdb.org/t/p/w185/f8lTfilkExsq294HCLu5juVCjTl.jpg	S	5	2020
+s	Street Food: América Latina	https://image.tmdb.org/t/p/w185/hFx3HUYFe7gCDEPGCyI1YpQYPqi.jpg	S	6	2020
+s	Submersos	https://image.tmdb.org/t/p/w185/9fkm1Ak7e6ytvx60XKEt3pfQdtr.jpg	S	6	2020
+s	Sweet Home	https://image.tmdb.org/t/p/w185/tB3N2GfA5krC53vQCChLZaCRT6n.jpg	S	6	2020
+s	Talentless Nana	https://image.tmdb.org/t/p/w185/wMXNJRa7OV6DwYQ53WuE0hXX6KB.jpg	T	0	2020
+s	Tardezinha	https://image.tmdb.org/t/p/w185/xV4dscxAxPbhzG2ecG9f9UvZxhQ.jpg	T	0	2020
+s	Taste the Nation with Padma Lakshmi	https://image.tmdb.org/t/p/w185/8IQSs2FZ2YxI9S6xk6k0VKxjfTm.jpg	T	0	2020
+s	Te Dou A Vida	https://image.tmdb.org/t/p/w185/xDyiHa124z0gq3bFRJSnN08YrOP.jpg	T	0	2020
+s	Ted Bundy: As Sobreviventes	https://image.tmdb.org/t/p/w185/oo2mgl6FDUraGWzqE4kpoRnmrV4.jpg	T	0	2020
+s	Ted Lasso	https://image.tmdb.org/t/p/w185/A9yoXfCOedWwvvzuad8sGyAg7Oh.jpg	T	0	2020
+s	Teerã	https://image.tmdb.org/t/p/w185/l7V6xd2JX4Wihd4FWNC4PNafVyd.jpg	T	0	2020
+s	Temperature of Love	https://image.tmdb.org/t/p/w185/fiDkvJDw5lKZO5Ee6S1nQnilFZT.jpg	T	0	2020
+s	The Circle	https://image.tmdb.org/t/p/w185/bQRxhfXXsH4ccScOBHs51bgwNe4.jpg	T	1	2020
+s	The Circle Brasil	https://image.tmdb.org/t/p/w185/w0SInlIR3VS7MNVBVdh8J17S3od.jpg	T	1	2020
+s	The Comey Rule	https://image.tmdb.org/t/p/w185/wftjHCpgqziAw42JZWdFWhro3km.jpg	T	1	2020
+s	The Con		T	1	2020
+s	The Daily Life of the Immortal King	https://image.tmdb.org/t/p/w185/AiUzqwU9Dom6rH1Kt6jRXXGDD7p.jpg	T	2	2020
+s	The Day I Became a God	https://image.tmdb.org/t/p/w185/vE0GqiDa3uNZ5zXUrFtLO6BYghc.jpg	T	2	2020
+s	The Devil Punisher	https://image.tmdb.org/t/p/w185/5IqheXmeFSymI4GDhJQcAHwXotg.jpg	T	2	2020
+s	The Eddy	https://image.tmdb.org/t/p/w185/dfpB5bU70zPtwhKDT6s9N3iNXbU.jpg	T	2	2020
+s	The End	https://image.tmdb.org/t/p/w185/cDaCNvwuJa8l31lwwZD0BxqyNzK.jpg	T	2	2020
+s	The Flemish Bandits	https://image.tmdb.org/t/p/w185/tNAFSZyLXGtydSExjGeZ1B544UE.jpg	T	2	2020
+s	The Game Towards Zero	https://image.tmdb.org/t/p/w185/aqIjQKWWC58wtAk1iGd6nSx3aiX.jpg	T	2	2020
+s	The Gloaming	https://image.tmdb.org/t/p/w185/tgPN0Ur45f3upig342nu3cPzz5C.jpg	T	2	2020
+s	The God of High School	https://image.tmdb.org/t/p/w185/gfMBnUVzWTlal8Hr0RfgnVe6kHW.jpg	T	2	2020
+s	The Good Lord Bird	https://image.tmdb.org/t/p/w185/bNFcWrxlnFXvrjJezId6bAoePzT.jpg	T	2	2020
+s	The Goop Lab	https://image.tmdb.org/t/p/w185/33F17SSRglzIdBH1zsGA6Rv5QT1.jpg	T	2	2020
+s	The Great	https://image.tmdb.org/t/p/w185/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg	T	2	2020
+s	The Head Mistério na Antártida	https://image.tmdb.org/t/p/w185/dMk8GHlr4VBaesc7eLqWYAt4hEr.jpg	T	2	2020
+s	The Home Edit: A Arte de Organizar	https://image.tmdb.org/t/p/w185/kdzO1OPrZqAE9pzOPKm94274cEP.jpg	T	3	2020
+s	The King Eternal Monarch	https://image.tmdb.org/t/p/w185/blA5XvYThXDLoSYYKUKrxgtEFYD.jpg	T	3	2020
+s	The Liberator	https://image.tmdb.org/t/p/w185/kivHJpsGFWgqnDMRDnnpOSgLD1s.jpg	T	3	2020
+s	The Midnight Gospel	https://image.tmdb.org/t/p/w185/me3kxfiFRkdto6SmDQv0nczjfmP.jpg	T	3	2020
+s	The Misfit of Demon King Academy	https://image.tmdb.org/t/p/w185/eVJyT5RJ4xNsxs4y0SbrJa3LKif.jpg	T	3	2020
+s	The Outsider	https://image.tmdb.org/t/p/w185/sDT2ZU9Xd2dt0svfO4qYYtziVP5.jpg	T	3	2020
+s	The Playbook	https://image.tmdb.org/t/p/w185/5uF9KDU5oxcWdAw2x4k2QGMPyQm.jpg	T	3	2020
+s	The Plot Against America	https://image.tmdb.org/t/p/w185/rC5GUHvKxlk3WPyCh4mQ5q6HDxG.jpg	T	3	2020
+s	The Real Housewives of Salt Lake City		T	4	2020
+s	The Stand	https://image.tmdb.org/t/p/w185/w6XiuRK5QQaLNmIqDRCWOpEcHwi.jpg	T	4	2020
+s	The Third Day	https://image.tmdb.org/t/p/w185/cW3xE7FKgkXRE1RdZyvUJIoDBFg.jpg	T	4	2020
+s	The Undoing	https://image.tmdb.org/t/p/w185/fQ1DBYexHUyj7L3YYYKvN8OQDBb.jpg	T	4	2020
+s	The Vow	https://image.tmdb.org/t/p/w185/7AwKXXri13OIiGJIYhVELkx4pb5.jpg	T	4	2020
+s	The Walking Dead: Um Novo Universo	https://image.tmdb.org/t/p/w185/iJc0W299BpNyfHVPSVV4goFZ3pq.jpg	T	4	2020
+s	The Wilds: Vidas Selvagens	https://image.tmdb.org/t/p/w185/sWFL1YpgQhfO1hLbBoMXlsXlYSR.jpg	T	4	2020
+s	Three Busy Debras	https://image.tmdb.org/t/p/w185/8sv0zrTgag4RcCGUrpgTWlnreQy.jpg	T	5	2020
+s	ThunderCats Roar	https://image.tmdb.org/t/p/w185/ixXYN0ODQ1NtObDYXVfh6enuxbo.jpg	T	5	2020
+s	Tigue e Lupa: Os Detetives	https://image.tmdb.org/t/p/w185/2Sad2Q8jR0YbfT0fTMGIm90G0cg.jpg	T	5	2020
+s	Todas as Mulheres do Mundo	https://image.tmdb.org/t/p/w185/37yfOQT3sKvjuds90N0umo7MhCJ.jpg	T	5	2020
+s	Todxs Nós	https://image.tmdb.org/t/p/w185/cSnH3z11orsFkngkVt59vi4DnZJ.jpg	T	5	2020
+s	Tokyo Love Story	https://image.tmdb.org/t/p/w185/dOrWt39RBxRrCnIwauw1GhQfqTM.jpg	T	5	2020
+s	TONIKAWA: Over The Moon For You	https://image.tmdb.org/t/p/w185/fy0mtGho6qwjcNZOkTGeQZe93NP.jpg	T	0	2020
+s	Topo Gigio	https://image.tmdb.org/t/p/w185/1od2M7UIIKS4pxgAgaFheI4TVva.jpg	T	5	2020
+s	Tower of God	https://image.tmdb.org/t/p/w185/h8Nx28MtC8LHtTXbaZ2HqpA3SUb.jpg	T	6	2020
+s	Traficantes Invisíveis	https://image.tmdb.org/t/p/w185/rSanIa9rfV7jzQjbFICMVdbqMUp.jpg	T	6	2020
+s	Transformers: War for Cybertron: O Cerco	https://image.tmdb.org/t/p/w185/jOZ1P4pLAR2SSM87w9J6agBZQtV.jpg	T	6	2020
+s	Transformers: War for Cybertron: O Nascer da Terra	https://image.tmdb.org/t/p/w185/76N0zN2B95ZNDHoffOmcKGdBlkc.jpg	T	6	2020
+s	Transplant: Uma Nova Vida	https://image.tmdb.org/t/p/w185/4J84tDaDDFN6V4qkfu4h5A6V3IE.jpg	T	6	2020
+s	Trickster: O Agente do Caos	https://image.tmdb.org/t/p/w185/vx312NdpGte3M0GQBL70gsovJS3.jpg	T	6	2020
+s	Trigger - Gatilho Mental	https://image.tmdb.org/t/p/w185/uuazbi6lYO7NsFrslI4UU96NJ30.jpg	T	6	2020
+s	Trigonometry	https://image.tmdb.org/t/p/w185/1VoKtxF99V0mige4JtWnPfEeWgV.jpg	T	6	2020
+s	Truth Seekers	https://image.tmdb.org/t/p/w185/zRva67XCxkCRt4WuobrVVysdufU.jpg	T	6	2020
+s	Trying	https://image.tmdb.org/t/p/w185/m7ghIS0CGEkAORaa5N9tQvPrQKE.jpg	T	6	2020
+s	Três Metros Acima do Céu	https://image.tmdb.org/t/p/w185/qjtG8T18ZbgF8KMhcJFz5EDyASd.jpg	T	6	2020
+s	Tudo Bem Nao Ser Normal	https://image.tmdb.org/t/p/w185/8yLqWlFSLMucnotlXFC8SHkfNTj.jpg	T	6	2020
+s	Tudo ou nada: Seleçao Brasileira	https://image.tmdb.org/t/p/w185/7CFK6UI2emPFDZF3y7bbLgyY7zR.jpg	T	7	2020
+s	Tudo ou Nada: Tottenham Hotspur	https://image.tmdb.org/t/p/w185/bV66uduqHx9qshQwAz7uAXeTZC.jpg	T	7	2020
+s	Two Weeks to Live	https://image.tmdb.org/t/p/w185/cOhQYHbHVo03elgWA4mTW5bzNAg.jpg	T	7	2020
+s	Tyler Perry's Assisted Living	https://image.tmdb.org/t/p/w185/A4Sw20fSr9rLV8ei2efU9Sn2Xqm.jpg	T	7	2020
+s	Tá Puxado!	https://image.tmdb.org/t/p/w185/eN6PPkkBw1ijeyOZrNI5HXTIZvq.jpg	T	7	2020
+s	Um Dia Qualquer	https://image.tmdb.org/t/p/w185/4hhqLdxBlKERoBPYlekrUCFvOmE.jpg	U	0	2020
+s	Um Pedaco da Sua Mente	https://image.tmdb.org/t/p/w185/edKXF09Hb3sTdZb0cjJmSVlmOBZ.jpg	U	0	2020
+s	Um Rapaz Adequado	https://image.tmdb.org/t/p/w185/41uoxs7ZbKCf9K2s2wRWb8meWny.jpg	U	0	2020
+s	Uma Conspiração Sueca	https://image.tmdb.org/t/p/w185/5t2sugRKJncxQLd9G5o601MGvR8.jpg	U	0	2020
+s	Uma Imensidão de Erros: O Caso de Jeffrey MacDonald	https://image.tmdb.org/t/p/w185/435hshm3TS0VZhV8NkiYrXkIpqC.jpg	U	1	2020
+s	Uma Morte em Vermelho	https://image.tmdb.org/t/p/w185/xKfMOhklUhBhciznvi3BZMaHYR6.jpg	U	1	2020
+s	Uma Nova Vida	https://image.tmdb.org/t/p/w185/5QIrMMX50Zanfbd9a5LgTWBtmcd.jpg	U	1	2020
+s	Uma Nova Vida - Yeni Hayat	https://image.tmdb.org/t/p/w185/5QIrMMX50Zanfbd9a5LgTWBtmcd.jpg	U	1	2020
+s	Uma Pitada de Magia: Cidade Misteriosa	https://image.tmdb.org/t/p/w185/oR88pTU4sShVcYpX8RfVrm12JUp.jpg	U	1	2020
+s	Uma Vida Nova	https://image.tmdb.org/t/p/w185/4J84tDaDDFN6V4qkfu4h5A6V3IE.jpg	U	1	2020
+s	Universo Ashley Garcia	https://image.tmdb.org/t/p/w185/3jc1qyJooZbvXHFhjV4AiXx0qTR.jpg	U	1	2020
+s	Upload	https://image.tmdb.org/t/p/w185/6TPGDrU9MyWbn2TpggJphVAVXiq.jpg	U	1	2020
+s	Upload: Realidade Virtual		U	1	2020
+s	Utopia	https://image.tmdb.org/t/p/w185/oMY53BtS9vOTAhKgWr2gNYyLBOw.jpg	U	1	2020
+s	Uzaki-chan wa Asobitai!	https://image.tmdb.org/t/p/w185/uUU2BTMXaX5g09lDP6pAbsN8EG5.jpg	U	1	2020
+s	Uzaki-chan Wants to Hang Out!	https://image.tmdb.org/t/p/w185/uUU2BTMXaX5g09lDP6pAbsN8EG5.jpg	U	1	2020
+s	Vagrant Queen		V	0	2020
+s	Vai Dar Tudo Certo	https://image.tmdb.org/t/p/w185/l2izUWhDaBGwGyJp4rvNsrzrNNQ.jpg	V	0	2020
+s	Valendo Ouro	https://image.tmdb.org/t/p/w185/zPn7q9J4htJMpFHTJBVq1ndGgA2.jpg	V	0	2020
+s	Valley of Tears	https://image.tmdb.org/t/p/w185/bscqaJmja9SWTpr9Zo3UaKve0s4.jpg	V	0	2020
+s	Valéria	https://image.tmdb.org/t/p/w185/9WN7hVLAx7LEhLn5ZPylUEghM4m.jpg	V	0	2020
+s	Vampiros	https://image.tmdb.org/t/p/w185/phQBw0g8NnsJxHa1YgtM82fIVHt.jpg	V	0	2020
+s	Vencer o Desamor	https://image.tmdb.org/t/p/w185/u3QcbT1TenLWhIPnsCp8h0TN9f4.jpg	V	0	2020
+s	Vencer o Medo	https://image.tmdb.org/t/p/w185/xzr9Ec9v2MMuEg62HmAT0VpGdhc.jpg	V	0	2020
+s	Veneno	https://image.tmdb.org/t/p/w185/cXVbEJ88JmIkibl84F80irRVe6.jpg	V	0	2020
+s	Viagem A Qualquer Custo		V	0	2020
+s	Vida de Madeireiro	https://image.tmdb.org/t/p/w185/nhaklAkFdKBPkbsCGCbMO5IrWfR.jpg	V	1	2020
+s	Vintage Voltage	https://image.tmdb.org/t/p/w185/kzE2aDvLbHW3Juc4uxdSmsnqpwi.jpg	V	1	2020
+s	Vis a Vis: El Oasis	https://image.tmdb.org/t/p/w185/7EOWkNGxXq2MBZxfV3ZxjRM4vlH.jpg	V	1	2020
+s	Vis a Vis: Oásis	https://image.tmdb.org/t/p/w185/7EOWkNGxXq2MBZxfV3ZxjRM4vlH.jpg	V	1	2020
+s	Vivendo com o Inimigo: Sombras da Morte	https://image.tmdb.org/t/p/w185/v0Ra5ccG2P21BjFAOvbJ8XzFPrh.jpg	V	1	2020
+s	Você Sobreviveria?	https://image.tmdb.org/t/p/w185/31NoD0DdSH70X5RMPfDKj0KxThu.jpg	V	1	2020
+s	Voices of Fire: Novas Vozes do Gospel		V	1	2020
+s	Wandering Witch: The Journey of Elaina	https://image.tmdb.org/t/p/w185/4DlztdILPzMn4gOWCX4WdWa1Ur8.jpg	W	0	2020
+s	Warrior Nun	https://image.tmdb.org/t/p/w185/fLP0mA7FiERZhDP1NJUaHpm6XM8.jpg	W	0	2020
+s	Was It Love?	https://image.tmdb.org/t/p/w185/hWlIioMzGKDTFGmvYdCXmVkw9Cj.jpg	W	0	2020
+s	Way Back Love	https://image.tmdb.org/t/p/w185/2tYs3cCG8aT4cc468FLE80oiJCa.jpg	W	0	2020
+s	We Are Who We Are	https://image.tmdb.org/t/p/w185/33btSKKmjmc24hK9Vj1sRWQGfyh.jpg	W	0	2020
+s	We're Here		W	0	2020
+s	When My Love Blooms	https://image.tmdb.org/t/p/w185/5BKSGbCRFuelgKq0O7Tdhwe1b6S.jpg	W	0	2020
+s	White Lines	https://image.tmdb.org/t/p/w185/9qqLWKitz6s5BvJswA88EWheEX4.jpg	W	0	2020
+s	Who Killed Jeffrey Epstein	https://image.tmdb.org/t/p/w185/szRWXPbzLAhPRpS2qS76K1CtuFm.jpg	W	0	2020
+s	Why R U-	https://image.tmdb.org/t/p/w185/tAHbvGejEO7wGk6JmWuEC0Dkm7.jpg	W	0	2020
+s	Wish You Sua Melodia Em Meu Coracao	https://image.tmdb.org/t/p/w185/grdJIbG59M3msvuYHZvYSx0YRgs.jpg	W	0	2020
+s	WWII: Corrida para a Vitória	https://image.tmdb.org/t/p/w185/g0Vygy76b5OlIjL9xFKxH5ZK9VW.jpg	W	0	2020
+s	Yabba-Dabba Dinossauros	https://image.tmdb.org/t/p/w185/5q0o3WiOrLur7eKLcwpF982iR2y.jpg	Y	0	2020
+s	Yao Jing Zhong Zhi Shou Ce	https://image.tmdb.org/t/p/w185/h7vc5gVnlxWDcupQw3zd9qAYx9k.jpg	Y	0	2020
+s	Yashahime Princess Half Demon	https://image.tmdb.org/t/p/w185/e8YcgLVnTcI7wtqgvLY1z1oYaJ8.jpg	Y	0	2020
+s	YOLO	https://image.tmdb.org/t/p/w185/skQ2X9dkXLqnb2PaBssEX9Znxy5.jpg	Y	0	2020
+s	Your Honor	https://image.tmdb.org/t/p/w185/b3aTZMhvGxq5NQeJC249UcNQn43.jpg	Y	0	2020
+s	Yu-Gi-Oh! Sevens	https://image.tmdb.org/t/p/w185/cu92tvByRG9TPIXRrP5SjPNLDnh.jpg	Y	0	2020
+s	ZeroZeroZero	https://image.tmdb.org/t/p/w185/4hItk81SXZIt4nHjgGEXp4vYhSV.jpg	Z	0	2020
+s	Zoey e a Sua Fantástica Playlist	https://image.tmdb.org/t/p/w185/97lHEDDsIRE5Z9CBMFop0opB3Z5.jpg	Z	0	2020
+s	Zoey e Sua Fantástica Playlist	https://image.tmdb.org/t/p/w185/97lHEDDsIRE5Z9CBMFop0opB3Z5.jpg	Z	0	2020
+s	Zona de Separação	https://image.tmdb.org/t/p/w185/2n3Z6ruKJrZlLsn9W4LO4tr8VJY.jpg	Z	0	2020
+s	Zé Coleta	https://image.tmdb.org/t/p/w185/ygMkTNS1pLkDY042MVAgUDus3RS.jpg	Z	0	2020

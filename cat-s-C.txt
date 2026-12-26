@@ -1,0 +1,798 @@
+s	C. B. Strike	https://image.tmdb.org/t/p/w185/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg	C	0	2017
+s	C.H.U.E.C.O	https://image.tmdb.org/t/p/w185/oif2PgNBGLeEdKigOUkhNnfA6in.jpg	C	0	2023
+s	Cabanas: Histórias Especiais	https://image.tmdb.org/t/p/w185/o7vDbH2xFowIHGAPgAwzLcmGBDj.jpg	C	0	2021
+s	Cabeça Quente	https://image.tmdb.org/t/p/w185/dt1RGQTZs1wqywXSdygWU62zCmX.jpg	C	0	2022
+s	Cabo do Medo	https://image.tmdb.org/t/p/w185/2gi4vszQOpVsB33FDgt000VIQMo.jpg	C	0	2026
+s	Cabo: Amor e Desejo	https://image.tmdb.org/t/p/w185/fcZWtnEBvoP6BignOTCPuAPHp0t.jpg	C	0	2022
+s	Cabocla	https://image.tmdb.org/t/p/w185/h9EQxpMg4uJpqPzr31RhSw5DPZ9.jpg	C	0	2004
+s	Cacador de Marajas	https://image.tmdb.org/t/p/w185/tsf5nLz0QCt95TKoRbJxG3qV3WX.jpg	C	0	2025
+s	Cacadores de Dinossauros	https://image.tmdb.org/t/p/w185/uTQNId0cn3ptnH8b0VsB1oBLYPT.jpg	C	0	2020
+s	Cacau - Cacau	https://image.tmdb.org/t/p/w185/nNCFBKZ68fmr008moWSzLdu2mUP.jpg	C	0	2024
+s	Cachorrinhos do Outro Mundo	https://image.tmdb.org/t/p/w185/vNW169bVhPqPSJqf0wuhUDiOu3A.jpg	C	0	2022
+s	Cachorro. Vai!	https://image.tmdb.org/t/p/w185/bopkMm64RqzERSlfQTI0mLNp90a.jpg	C	0	2021
+s	Cachorros Grandes	https://image.tmdb.org/t/p/w185/uhPAbMlhfFUIXI5mSsU7iVsCgX7.jpg	C	0	2020
+s	Cada Minuto Conta	https://image.tmdb.org/t/p/w185/bDTnMmQ3ZVZxPt6S0mW6lYXAESw.jpg	C	0	2024
+s	Cadê Meu Avião	https://image.tmdb.org/t/p/w185/eobwQG9JEaLZ8HdiYpVKnw3ca3z.jpg	C	0	2022
+s	Cafe com Chef	https://image.tmdb.org/t/p/w185/oS7snYHKstmFWZvj4n9RtLZs5C1.jpg	C	0	2024
+s	Café com Aroma de Mulher	https://image.tmdb.org/t/p/w185/ztyJqTdS7RApGgl6ZXmFdGZX3g0.jpg	C	0	1994
+s	Café do Príncipe	https://image.tmdb.org/t/p/w185/cwkw3P2o2gwEuvZswDd6DK1YmFI.jpg	C	0	2007
+s	Café Minamdang	https://image.tmdb.org/t/p/w185/gMpxfSN5ycvDIpF44XcyPoLcHlI.jpg	C	0	2022
+s	Café, Almoço e Jantar		C	0	2019
+s	Caillou	https://image.tmdb.org/t/p/w185/owEulie4od308GZd2jTVaX1Y0OP.jpg	C	0	1997
+s	Cair em Tentação	https://image.tmdb.org/t/p/w185/1VSooFyF4eeZN9W3Js8tkZdpWQQ.jpg	C	0	2017
+s	Caixa de Jogos	https://image.tmdb.org/t/p/w185/2c21wyHeCk4ugZSSgYpMOV6CTaa.jpg	C	0	1999
+s	Cake Boss	https://image.tmdb.org/t/p/w185/9OkrZDHC23Q8xc2dKX0yVJDjnLt.jpg	C	0	2009
+s	Cala a Boca e Assiste Isso	https://image.tmdb.org/t/p/w185/mK37SvfXCEhlYCHbAY63iFhJKrx.jpg	C	0	2026
+s	Calabasas Confidential	https://image.tmdb.org/t/p/w185/i9saZWnE3evcp1MCdK6chKY2sxq.jpg	C	0	2026
+s	Caleidoscópio	https://image.tmdb.org/t/p/w185/ruuqKu320BcKganFoOITKjyU6WH.jpg	C	0	2023
+s	Califado	https://image.tmdb.org/t/p/w185/fsWfQKENB36NJgxQ0fAGHitoglz.jpg	C	0	2020
+s	Californication	https://image.tmdb.org/t/p/w185/jPqOY8cq9KXQN4bD7zJGHCNvcb4.jpg	C	0	2007
+s	Califórnia em Chamas	https://image.tmdb.org/t/p/w185/rD5SYb7Yk8PHuHWBrQ1I5iAbCDb.jpg	C	0	2021
+s	Caligula	https://image.tmdb.org/t/p/w185/x9yTT1euc432Efre6X85BBJkxek.jpg	C	0	2018
+s	Call DiCaprio	https://image.tmdb.org/t/p/w185/sLqNqAt9sLg3llcJ5YitKZDLlix.jpg	C	0	2018
+s	Call Me Alpha		C	0	
+s	Call Me By No Name	https://image.tmdb.org/t/p/w185/iWRPz5nJiGYm1bi8cdHFqd9DQxa.jpg	C	0	2025
+s	Call Me Kat	https://image.tmdb.org/t/p/w185/eEwTV4Z397UgMlbJN3FQDdTOMpO.jpg	C	0	2021
+s	Calls	https://image.tmdb.org/t/p/w185/mvp8wW6wm6LulWRtjjeBQcVXMBt.jpg	C	0	2021
+s	Cama de Gato	https://image.tmdb.org/t/p/w185/2MUm6SvV8DdGNeXVS8dfTUCnXx7.jpg	C	0	2009
+s	Cambalacho		C	0	1986
+s	Camden	https://image.tmdb.org/t/p/w185/uuU3zaqThvbTzsCKL6b9L6QCh5K.jpg	C	0	2024
+s	Camila	https://image.tmdb.org/t/p/w185/ci4lzRwYsWkUGQWLwiFdtyACWCu.jpg	C	0	1998
+s	Caminantes: A Trilha do Medo	https://image.tmdb.org/t/p/w185/guBNE8M4o4kaoQsp7qGW6sNdNvl.jpg	C	0	2020
+s	Caminho das Índias	https://image.tmdb.org/t/p/w185/x4d6gqRBx5FCnPvXCTg2lAJwpqM.jpg	C	0	2009
+s	Caminhos dos Orixas	https://image.tmdb.org/t/p/w185/bOYFrQHhbhsC5qHj5nd1C7xsc94.jpg	C	0	2023
+s	Campeões do Barbecue	https://image.tmdb.org/t/p/w185/4yf81AlYGP5sDKtAwluGmcPjMlU.jpg	C	0	2020
+s	Campeões do Sendokai	https://image.tmdb.org/t/p/w185/4llYBYXMccsZLoCSWm3sIheQe39.jpg	C	0	2013
+s	Campfire Cooking in Another World with My Absurd Skill	https://image.tmdb.org/t/p/w185/6IZkTbgZEkzeVPKqfe644mSxbfF.jpg	C	0	2023
+s	Campione! Matsurowanu Kamigami to Kamigoroshi no Maou	https://image.tmdb.org/t/p/w185/jCuU95wiqJLsdLEb2elZZmluAZE.jpg	C	0	2012
+s	Campus Drivers	https://image.tmdb.org/t/p/w185/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg	C	0	2026
+s	Can a Boy-Girl Friendship Survive?	https://image.tmdb.org/t/p/w185/74Oi8x6kwqgeDgfIgNVQwl9b0FT.jpg	C	0	2025
+s	Can You Hear My Heart	https://image.tmdb.org/t/p/w185/fjZm22oqpTY7luCl13X8XlhhsKt.jpg	C	0	2011
+s	Canaan	https://image.tmdb.org/t/p/w185/pz6F0f9gmXOVH9IprXDm3XONad4.jpg	C	0	2009
+s	Canadá Shore	https://image.tmdb.org/t/p/w185/gItzF0zia8qMaAqniM6mhPgbbsl.jpg	C	0	2026
+s	Canavial de Paixões	https://image.tmdb.org/t/p/w185/nY3MMtRYG1f9Pos9opBf13uVYhE.jpg	C	0	1996
+s	Cancoes da Noite	https://image.tmdb.org/t/p/w185/dlSzlYFUqQ3baTYxM6DAZ4hLgPH.jpg	C	0	2022
+s	Cancoes de Halloween do Mickey e da Minnie	https://image.tmdb.org/t/p/w185/5S29KvRPWoebERt6qLGnLutwlUp.jpg	C	0	
+s	Candice Renoir	https://image.tmdb.org/t/p/w185/neBfPA12q9hUQ6ep5CMv8MA3jTJ.jpg	C	0	2013
+s	Candy	https://image.tmdb.org/t/p/w185/dhdcNOgApEpdwmwtUqWekHRdzwM.jpg	C	0	2026
+s	Candy Caries	https://image.tmdb.org/t/p/w185/a7sm6GnT2NfO9l7N4e8JGpYw7eN.jpg	C	0	2026
+s	Candy Color Paradox	https://image.tmdb.org/t/p/w185/ah8ojci5xTamrvA9zQmggJCvsdV.jpg	C	0	2022
+s	Candy Cruz	https://image.tmdb.org/t/p/w185/bSk3Rxx2kgYRF5albYAYyRlL8d0.jpg	C	0	2023
+s	Candy: Uma História de Paixão e Crime	https://image.tmdb.org/t/p/w185/dhdcNOgApEpdwmwtUqWekHRdzwM.jpg	C	0	2022
+s	Cangaço Novo	https://image.tmdb.org/t/p/w185/wEmtgTyNTjLonxxazdruwcdoxiy.jpg	C	0	2023
+s	Canibal	https://image.tmdb.org/t/p/w185/s5g8IfNYI0IbMBrWmp2IiTxbWL7.jpg	C	0	2022
+s	Cannabis: What’s the Harm?		C	0	
+s	Cannon Busters	https://image.tmdb.org/t/p/w185/21pFKgmMJOucGGIzKWBpkjT7FN1.jpg	C	0	2019
+s	Cantando com Ping e Pong	https://image.tmdb.org/t/p/w185/5kYi9ib4Wlas6NrMAVbnqe8ykNj.jpg	C	0	2018
+s	Canto ao Tempo	https://image.tmdb.org/t/p/w185/f0oOT88cZmRhymy2djcDQpr3qeu.jpg	C	0	2023
+s	Canto Para Não Chorar - Arelys Henao	https://image.tmdb.org/t/p/w185/tCJAPtPg6b2JckKbbIeeOiFPTdD.jpg	C	0	2022
+s	Canvas 2: Niji-iro no Sketch		C	0	
+s	Canção de Amor no Inverno	https://image.tmdb.org/t/p/w185/zXdl9MIQSfAZlxuDO6H8jUqglln.jpg	C	0	2024
+s	Capadocia	https://image.tmdb.org/t/p/w185/rZUQWgXbDCVdhb38ZOpIWzD5jTb.jpg	C	0	2008
+s	Capitao Tsubasa	https://image.tmdb.org/t/p/w185/5ebcN4fDDk9QdGTvVrD7TIa18za.jpg	C	0	2018
+s	Capitães	https://image.tmdb.org/t/p/w185/nalIf3uJ6ZsApdEGomza0MeO5bV.jpg	C	0	2022
+s	Capitães da América	https://image.tmdb.org/t/p/w185/2fB9nLLesHxUlOhXtraH8ItD0Ah.jpg	C	0	2022
+s	Capitães do Mundo	https://image.tmdb.org/t/p/w185/wvaAQpfj7bxQCuOIdYIMbZ1pVax.jpg	C	0	2023
+s	Capitão Fall	https://image.tmdb.org/t/p/w185/qJk5ks6g9FYT2nQ82UzkJDTKRDW.jpg	C	0	2023
+s	Capitão Harlock	https://image.tmdb.org/t/p/w185/jnNdw6qlZTGXGXOWedwfd7xX2hs.jpg	C	0	1978
+s	Capitão Laserhawk: Remix Blood Dragon	https://image.tmdb.org/t/p/w185/9ToVSk31CdWP8OrTqNjlFP1yEA0.jpg	C	0	2023
+s	Capitão Planeta	https://image.tmdb.org/t/p/w185/8MBuy8wWfenL00ORgNHOZslMjiN.jpg	C	0	1990
+s	Capoeiras	https://image.tmdb.org/t/p/w185/b7jed4y4CSURJtnT4TwK7Wz0poI.jpg	C	0	2025
+s	Caprica	https://image.tmdb.org/t/p/w185/wGCdHYsx0aY5Z5236XTC6JQMpNn.jpg	C	0	2010
+s	Captain Fantastic	https://image.tmdb.org/t/p/w185/xjcXm42Q3pk4itLAaXPntTOTvjx.jpg	C	0	2022
+s	Captain Tsubasa	https://image.tmdb.org/t/p/w185/5ebcN4fDDk9QdGTvVrD7TIa18za.jpg	C	0	2018
+s	Captivated	https://image.tmdb.org/t/p/w185/6yQzw3oe9LXJ0u130uawrKW8Ohd.jpg	C	0	2024
+s	Captive: Histórias sobre Reféns	https://image.tmdb.org/t/p/w185/9x27AnEbcQ64IBtMNFSfgy7S4GP.jpg	C	0	2016
+s	Capture Lover	https://image.tmdb.org/t/p/w185/dks5rRBX08GYIK5roVATYDilkMq.jpg	C	0	2020
+s	Cara & Coroa		C	0	1995
+s	Cara e Coragem	https://image.tmdb.org/t/p/w185/8CXbCCGiJxi4AXPBQ1QPrehMIGG.jpg	C	0	2022
+s	Cara E Coroa	https://image.tmdb.org/t/p/w185/d3ZWBPAlcmYwvA183aI5z1mosv7.jpg	C	0	1983
+s	Cara Gente Branca	https://image.tmdb.org/t/p/w185/9hywTPaMNYsPasBa8DuIWJrAQsl.jpg	C	0	2017
+s	Carandiru: Outras Histórias		C	0	2005
+s	Carangas Absurdas	https://image.tmdb.org/t/p/w185/kJwu7sXrLOlq3gm5aa3YSaRI9ZU.jpg	C	0	2021
+s	Carangas x Carrões		C	0	
+s	Caras	https://image.tmdb.org/t/p/w185/j8SPM2M1Ui2dwBBj1gazkHwbOT2.jpg	C	0	2023
+s	Caras & Bocas	https://image.tmdb.org/t/p/w185/pVh1kb32ZLqdyxOuHPjPZgrlrYM.jpg	C	0	2009
+s	Caravana das Drags	https://image.tmdb.org/t/p/w185/m6T9XRWzzQT502DanRkcIHekqiu.jpg	C	0	2023
+s	Carcereiros	https://image.tmdb.org/t/p/w185/odn7gdoSfOwXZbm3Tf1JBOkAkdr.jpg	C	0	2017
+s	Cardcaptor Sakura	https://image.tmdb.org/t/p/w185/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg	C	0	1998
+s	Cardcaptor Sakura / Sakura Card Captors: Clear Card	https://image.tmdb.org/t/p/w185/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg	C	0	1998
+s	Cardfight Vanguard overDress	https://image.tmdb.org/t/p/w185/mjKtwfnz1X7ehbFgHqRoVoDT8DR.jpg	C	0	2021
+s	Cardinal	https://image.tmdb.org/t/p/w185/c1ZSmaRsqV8WSgwkWkeW3E1vFbg.jpg	C	0	2017
+s	Careta e Mutreta		C	0	1977
+s	Carga Explosiva: A Série	https://image.tmdb.org/t/p/w185/23ESZ6mTcJw8zHOkW4G38uIz147.jpg	C	0	2013
+s	Carga Pesada	https://image.tmdb.org/t/p/w185/9jz89yRGaizbKJZN9CV7697U4B8.jpg	C	0	2003
+s	Carinha de Anjo	https://image.tmdb.org/t/p/w185/xz8L7sMk3WICvQtFVEceIuVT8Th.jpg	C	0	2016
+s	Carlinhos Brown em Meia Lua Inteira	https://image.tmdb.org/t/p/w185/xWol7vP0AvzWxZm651MzQyRPijU.jpg	C	0	2026
+s	Carlo	https://image.tmdb.org/t/p/w185/kBx264yhzdjdpVTKnIVWaLydb14.jpg	C	0	2018
+s	Carlos Alcaraz: Do Meu Jeito	https://image.tmdb.org/t/p/w185/7RwcrNpCS7xCLnYcfuPZdq3xN54.jpg	C	0	2025
+s	Carma	https://image.tmdb.org/t/p/w185/tdJhm2csXLPZk7MLxb4GeJCbguj.jpg	C	0	2025
+s	Carmen Sandiego	https://image.tmdb.org/t/p/w185/lGSOOzYtg3fqdzjlXKwPa0vH9mp.jpg	C	1	2019
+s	Carnaval da Sabrina	https://image.tmdb.org/t/p/w185/w4egrDU2RwkGNUwwWdzp93atZR5.jpg	C	1	2022
+s	Carnaval RJ	https://image.tmdb.org/t/p/w185/8uY2QOvaYUFHXIaEVOXZDIZYhr6.jpg	C	1	2016
+s	Carnaval SP		C	1	2023
+s	Carniceiros	https://image.tmdb.org/t/p/w185/huGrbJJjRDE9cNhUCA6LzxDXUdP.jpg	C	1	2024
+s	Carnival Phantasm	https://image.tmdb.org/t/p/w185/tDqPa3IOm8kavnoqJu3R1csV3QQ.jpg	C	1	2011
+s	Carnival Row	https://image.tmdb.org/t/p/w185/jyhxT10e2z9IDsKoIQDKhyxSQJt.jpg	C	1	2019
+s	Carnivàle	https://image.tmdb.org/t/p/w185/5pKvfZ3qLuKJd8PQfKcPxN9jTO9.jpg	C	1	2003
+s	Carol e o Fim do Mundo	https://image.tmdb.org/t/p/w185/pUHvR7n149Chmt6oMoLYUmWvpxh.jpg	C	1	2023
+s	Carole e Tuesday	https://image.tmdb.org/t/p/w185/mTXHS0EhTMY0gdsmzYDb9HLg2Wp.jpg	C	1	2019
+s	Caroline Flack A Busca Pela Verdade	https://image.tmdb.org/t/p/w185/oMbYwkD5xTBrfLKj9XwQjau9kKX.jpg	C	1	2025
+s	Carrie, a Estranha	https://image.tmdb.org/t/p/w185/pgi67D7ERtedbywBHXY9Tj2vk2L.jpg	C	1	2026
+s	Carro Ostentação com Will Castro	https://image.tmdb.org/t/p/w185/wMfhHeGwnaj6xG5nObyJFbCugoj.jpg	C	1	2016
+s	Carros dos Sonhos com Robert Downey Jr		C	1	2023
+s	Carros Irado	https://image.tmdb.org/t/p/w185/wee7eFvWtSEQ4jadhz9l7caLE21.jpg	C	1	2014
+s	Carros Irados	https://image.tmdb.org/t/p/w185/wee7eFvWtSEQ4jadhz9l7caLE21.jpg	C	1	2014
+s	Carros Irados - A Disputa	https://image.tmdb.org/t/p/w185/ca3sHqMkLgSJZEsclPoxI7eUya6.jpg	C	1	2020
+s	Carros na Estrada	https://image.tmdb.org/t/p/w185/9ZITSb1caAovpxHC8agOzAnivlx.jpg	C	1	2022
+s	Carros Únicos	https://image.tmdb.org/t/p/w185/lDjqIh519jhg5pYf8QozOxdsBaq.jpg	C	1	2023
+s	Carrossel	https://image.tmdb.org/t/p/w185/A1LKJad8NhssAcj4aFSWbLQfnCL.jpg	C	1	2012
+s	Carrossel [139400]	https://image.tmdb.org/t/p/w185/6cEXps55wtebaWldBSOLD1Yoxqx.jpg	C	1	
+s	Carta ao Rei	https://image.tmdb.org/t/p/w185/pvLHX43Btkayypqp23fWaROILa5.jpg	C	1	2020
+s	Cartas do Passado	https://image.tmdb.org/t/p/w185/17mg5iOfCkFh44IaOYNooXVHfkT.jpg	C	1	2025
+s	Cartas na Manga: A Série	https://image.tmdb.org/t/p/w185/iEJMW2zGXyhXPBPxwJLeWBQdxuV.jpg	C	1	2026
+s	Cartas Para Eva		C	1	
+s	Cartel Crew	https://image.tmdb.org/t/p/w185/jgO3JIlOZ8fR3qiDN32ryuvZnzV.jpg	C	1	2019
+s	Carter	https://image.tmdb.org/t/p/w185/ugPqPRSfa6RmraIej6lp7yoeEUK.jpg	C	1	2018
+s	Cartões-postais		C	1	2024
+s	Carême - O Rebelde da Culinária	https://image.tmdb.org/t/p/w185/q3r2UkTnS0BZIqZ82PxKJs0H9F5.jpg	C	1	2025
+s	Caríssima	https://image.tmdb.org/t/p/w185/6e4ivA7v8vlzardz4IXPXzqxRrE.jpg	C	1	2026
+s	Casa das Facas: A Batalha	https://image.tmdb.org/t/p/w185/uBAkbjWbLDShbuxG1p4kA8wRwZl.jpg	C	1	2025
+s	Casa de Davi	https://image.tmdb.org/t/p/w185/fazOtYrDnlDi3YXdJeBSdr51exl.jpg	C	1	2025
+s	Casa de Mentiras	https://image.tmdb.org/t/p/w185/p38hsM2HVDLezXGx6UYeNP6XUW8.jpg	C	1	2026
+s	Casa do Patrão	https://image.tmdb.org/t/p/w185/o7qewxkzfZqRiM9JGDO7tWOA0BS.jpg	C	1	2026
+s	Casa em Obra: Do Pesadelo ao Sonho	https://image.tmdb.org/t/p/w185/lb1RnEeoB7XCb9sxCdDkKxfq9re.jpg	C	1	2023
+s	Casa em Ordem com Cas Aarssen	https://image.tmdb.org/t/p/w185/n3EwCQcVui6plmdRPzMQWoAvrBR.jpg	C	1	2020
+s	Casa Fantasma Hospedeiro Fantasma	https://image.tmdb.org/t/p/w185/seYWG9Ui7o2gZbJM8Jb1AUjShJG.jpg	C	1	2022
+s	Casa Feia Nunca Mais!	https://image.tmdb.org/t/p/w185/6uhhzNPNYQnrnO7kUenJB8EF0kM.jpg	C	1	2022
+s	Casa Kalimann	https://image.tmdb.org/t/p/w185/ji4YNXOgtY9dWFEeXUDI5JikPUq.jpg	C	1	2021
+s	Casada, mas	https://image.tmdb.org/t/p/w185/tibpmF30yseIBx8lfBw9UIJoyJ9.jpg	C	1	2025
+s	Casadas e Caçadoras	https://image.tmdb.org/t/p/w185/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg	C	1	2025
+s	Casados	https://image.tmdb.org/t/p/w185/dtH2Rn6MqZ8pstFzvEC2XGROKpt.jpg	C	1	2005
+s	Casados com o Inimigo	https://image.tmdb.org/t/p/w185/80m9Jh9KKohL7rtJ1XFnpLpxJcC.jpg	C	1	2023
+s	Casais em Terapia	https://image.tmdb.org/t/p/w185/8XoQxsUHsliR5AhcCJS9L0rXh83.jpg	C	1	2026
+s	Casamento Arranjado	https://image.tmdb.org/t/p/w185/xtRPmtOiqt0U58BrWc2jgNkBiLX.jpg	C	1	2022
+s	Casamento e Divórcio	https://image.tmdb.org/t/p/w185/y4cmq0P14YqaqperqiICJEIWXHo.jpg	C	1	2021
+s	Casamento Impossível	https://image.tmdb.org/t/p/w185/pwYE1YcUXYPKnXbAQNv4NVvYTGs.jpg	C	1	2024
+s	Casamento sem Filtro	https://image.tmdb.org/t/p/w185/evQbhMe2QGgsAzcIjao0Uvm2Xsa.jpg	C	1	2021
+s	Casamento à Indiana		C	1	2020
+s	Casamento à Moda Judaica	https://image.tmdb.org/t/p/w185/c3mZtKijfErQEwvj9WZcf6vZLvS.jpg	C	1	2023
+s	Casamento às Cegas	https://image.tmdb.org/t/p/w185/mupqEILhTRga3ewccTbbFSdRODE.jpg	C	1	2020
+s	Casamento às Cegas: Alemanha	https://image.tmdb.org/t/p/w185/wsMIoTsVRg4f6nkQ9OQ6a90fXiA.jpg	C	1	2025
+s	Casamento às Cegas: Argentina	https://image.tmdb.org/t/p/w185/dfD3oJRBf6qVO9Zf59HHjJs2Feq.jpg	C	1	2024
+s	Casamento às Cegas: Brasil	https://image.tmdb.org/t/p/w185/718VDCzJKzfCSepnG7MeEoprZ5B.jpg	C	1	2021
+s	Casamento às Cegas: França	https://image.tmdb.org/t/p/w185/nn8NZQjlbqjl6vOmgMV0ZYci69p.jpg	C	1	2025
+s	Casamento às Cegas: Habibi	https://image.tmdb.org/t/p/w185/noXP9CTBksASmsVzoUK2WcNy71z.jpg	C	1	2024
+s	Casamento às Cegas: Itália	https://image.tmdb.org/t/p/w185/sHbSAEG7ZH1M9vg4u6LYiKQ13r0.jpg	C	1	2025
+s	Casamento às Cegas: Japão	https://image.tmdb.org/t/p/w185/uELGJ1AW524AoO3xxgwcsiojhAQ.jpg	C	1	2022
+s	Casamento às Cegas: México	https://image.tmdb.org/t/p/w185/zBb0ZbSOHI37SSDdydzqVTwXd2J.jpg	C	1	2024
+s	Casamento às Cegas: Países Baixos	https://image.tmdb.org/t/p/w185/6zRBZpedwwbXmmPZbINZjVIyqBi.jpg	C	1	2026
+s	Casamento às Cegas: Polônia	https://image.tmdb.org/t/p/w185/1Xaoq2d6mcIhtEvqFR6g6q1h1pg.jpg	C	1	2026
+s	Casamento às Cegas: Reino Unido	https://image.tmdb.org/t/p/w185/1EPL2e0fon7P1GK1HlPXdeNMOY9.jpg	C	1	2024
+s	Casamento às Cegas: Suécia	https://image.tmdb.org/t/p/w185/i0XlEv3klfs5S52eslcCZ74UCRh.jpg	C	1	2024
+s	Casamento às Cegas: África do Sul	https://image.tmdb.org/t/p/w185/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg	C	1	2026
+s	Casar com um Assassino	https://image.tmdb.org/t/p/w185/AeY7DEEGn7cH3HoUDd9K8FZ1jCv.jpg	C	1	2026
+s	Casar com VOCÊ	https://image.tmdb.org/t/p/w185/x2nQQPyZPhY2zC4XxWZMtELapn1.jpg	C	1	2024
+s	Casas Estranhas	https://image.tmdb.org/t/p/w185/5QyNhbWZtMlld6ACQ7P3QQMkobO.jpg	C	1	2012
+s	Casas Muito Loucas	https://image.tmdb.org/t/p/w185/9L465ZYR5Ejr4PQ9uCK2D0vrQ5d.jpg	C	1	2024
+s	Casas na Árvore	https://image.tmdb.org/t/p/w185/pkqJxkQTtsh7yIVke2LL4Ei63Lk.jpg	C	1	2013
+s	Casas Sobre Rodas	https://image.tmdb.org/t/p/w185/9Jn2aDeoWUudah1BYXCLNB4ZLOX.jpg	C	1	2021
+s	Case	https://image.tmdb.org/t/p/w185/7WPgmTXqotx7fhULhKqzPp6DX1k.jpg	C	1	2003
+s	Case X Decoded	https://image.tmdb.org/t/p/w185/wTAPiOLwQSVRs6kv6oKxRrGBHTj.jpg	C	1	2026
+s	Case-se com Ele no Lugar Dela	https://image.tmdb.org/t/p/w185/l15ILLExT9Vd8EkM2ZQisgn7ofU.jpg	C	1	2025
+s	Casey Anthony Where the Truth Lies	https://image.tmdb.org/t/p/w185/kw2DlUigeSPSt5OQaY9lvsogg2t.jpg	C	1	2022
+s	Cashero	https://image.tmdb.org/t/p/w185/1Z2NreNYQ0ZneDKl8egbx3F2Grp.jpg	C	1	2025
+s	Caso Arquivado: Os Assassinatos do Tylenol	https://image.tmdb.org/t/p/w185/sazsYi7l4oFJYjbRG4REMewuthh.jpg	C	1	2025
+s	Caso Arquivado: Quem Matou JonBenét Ramsey	https://image.tmdb.org/t/p/w185/6B5ZBBh4V4p8PsAqNR54ZLY4Lz0.jpg	C	1	2024
+s	Caso Henry Borel: A Marca da Maldade		C	1	2026
+s	Caso Jean Charles: Um Brasileiro Morto por Engano	https://image.tmdb.org/t/p/w185/wur6FPgqQGbHwQ1zMRfh5vSK9Bw.jpg	C	1	2025
+s	Caso Roswell: O Veredito Final	https://image.tmdb.org/t/p/w185/cqdVJmU6LRbiexaAkcDWh75kxfC.jpg	C	1	2021
+s	Casos Arquivados Mortes no Velho Oeste	https://image.tmdb.org/t/p/w185/q0hxuV5aa3itwMH2ezTZOdgs5C4.jpg	C	1	2025
+s	Casos Arquivados: Os Assassinatos de Rifkin	https://image.tmdb.org/t/p/w185/1PGWWGjoLsIW2zQTe1wqVo9SYGE.jpg	C	1	2023
+s	Casos Bizarros	https://image.tmdb.org/t/p/w185/hR2VKNjbpyga13uFitNCkByOYHa.jpg	C	1	2022
+s	Casos Chocantes da História	https://image.tmdb.org/t/p/w185/5hVjtg3stvmI90tC3PnaX0aKfIU.jpg	C	1	2025
+s	Cassandra	https://image.tmdb.org/t/p/w185/9ZkaVSaotpJ0vUv6OIR1c5Ris5o.jpg	C	1	2025
+s	Casshern Sins	https://image.tmdb.org/t/p/w185/nbJNItndfJF05MbB7DG5qSznMlC.jpg	C	1	2008
+s	Castelo Ra Tim Bum	https://image.tmdb.org/t/p/w185/p9Yo9plrovUUl8sa3UFt3Q9bxpE.jpg	C	1	1994
+s	Castle	https://image.tmdb.org/t/p/w185/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg	C	1	2009
+s	Castle Rock	https://image.tmdb.org/t/p/w185/6dnUpv9ghx84pgxlMOb4uuJrWDs.jpg	C	1	2018
+s	Castlevania	https://image.tmdb.org/t/p/w185/WzFHnJY44uDERER0xi1jOdoafT.jpg	C	1	2017
+s	Castlevania: Noturno	https://image.tmdb.org/t/p/w185/1NKFHKKsECxbz3djGqQxtIIl7q4.jpg	C	1	2023
+s	Casual	https://image.tmdb.org/t/p/w185/wWxTA0T98HRaIqP01iQtuY9QlOC.jpg	C	1	2015
+s	Casão- Num Jogo Sem Regras	https://image.tmdb.org/t/p/w185/tbdKGo51mgD56tU8fvXd4pzvK8C.jpg	C	1	2022
+s	Cat e Keet	https://image.tmdb.org/t/p/w185/6JrBKB3fn8wTTkmjWNsha40BM0g.jpg	C	1	
+s	Cat's Eye	https://image.tmdb.org/t/p/w185/fyTm8Z8eJAKtLwHvW47fGh3VVyc.jpg	C	1	2025
+s	Catalendas	https://image.tmdb.org/t/p/w185/iNLRDPpS2nKxyoUamaGaU0RtXfE.jpg	C	1	
+s	Catarina A Grande	https://image.tmdb.org/t/p/w185/urNIL8B91rzdwwgvJafGEMBiTSF.jpg	C	1	2019
+s	Catch Me at the Ballpark!	https://image.tmdb.org/t/p/w185/eFcMiWEpry6ZslhXq5e5Q5UTGQ9.jpg	C	1	2025
+s	CatDog	https://image.tmdb.org/t/p/w185/fkSCg9negcHAVO3gXohqEidqrsX.jpg	C	1	1998
+s	Catedrais	https://image.tmdb.org/t/p/w185/7LQKFR1iOlIZkbDLbhcLOBWfmXk.jpg	C	1	2026
+s	Catfish Brasil	https://image.tmdb.org/t/p/w185/kgmS9JpnaxpIybW7pyynkCVl93u.jpg	C	1	2016
+s	Catfish UK	https://image.tmdb.org/t/p/w185/c9T0Di5GrU5kXtjVB8VqaqiWMGY.jpg	C	1	2021
+s	Catherine the Great	https://image.tmdb.org/t/p/w185/urNIL8B91rzdwwgvJafGEMBiTSF.jpg	C	1	2019
+s	Cats Eye	https://image.tmdb.org/t/p/w185/k9O0WANUszBSpPfSQgRSSD7XHOw.jpg	C	1	2025
+s	Cats Eyes	https://image.tmdb.org/t/p/w185/sLrUScBosE83TSwCoeM8jBylZid.jpg	C	1	2024
+s	Catálogo	https://image.tmdb.org/t/p/w185/85NgPJnx2XbbTHTrdP3jfNaGz0Q.jpg	C	1	
+s	Catástrofes da Engenharia	https://image.tmdb.org/t/p/w185/p7W0RalebwnHPXc5B0wQzowH69H.jpg	C	1	2021
+s	Cautiva por amor	https://image.tmdb.org/t/p/w185/2Ozao8saDr8YL7RKsp6mMPUzAIm.jpg	C	1	2025
+s	Cavaleiro da Lua	https://image.tmdb.org/t/p/w185/tkc7AVyUoG9VEeDvukN0TVqa24C.jpg	C	1	2022
+s	Cavalos e Carrascos	https://image.tmdb.org/t/p/w185/5a9lezkgPelWGdnIpC2UO9CG9eP.jpg	C	1	2025
+s	Caverna do Dragão	https://image.tmdb.org/t/p/w185/t0DT8Tgg6nRdxsIU93r0i7XUfcp.jpg	C	1	1983
+s	Cazalbe O Herdeiro da Graca	https://image.tmdb.org/t/p/w185/7kZP39oJP3f0IgzgR33Cm0MMWzv.jpg	C	1	2024
+s	Caça aos Famosos com Bear Grylls	https://image.tmdb.org/t/p/w185/1Alx4egtgpz28gdZu774dPj9ToR.jpg	C	1	2025
+s	Caça às Nozes com Tico e Teco		C	1	2017
+s	Caça-Tempestades	https://image.tmdb.org/t/p/w185/j7V3buy3S4JXkafvPCNUlVYI91w.jpg	C	1	2025
+s	Caçador de Demônios	https://image.tmdb.org/t/p/w185/woaDbwKqj1938QJrqxF8tn9QCKy.jpg	C	1	2025
+s	Caçadora de Relíquias	https://image.tmdb.org/t/p/w185/fw79cufwWId7b1KZmwONyutytoS.jpg	C	1	1999
+s	Caçadoras de Recompensas	https://image.tmdb.org/t/p/w185/nSb5egw9t4Z89mZVcVJ210xI1F9.jpg	C	1	2020
+s	Caçadores	https://image.tmdb.org/t/p/w185/iaXuRmehFSX8uU9XX6gfIDdqajg.jpg	C	1	2020
+s	Caçadores da Verdade	https://image.tmdb.org/t/p/w185/bdtUdFty62jg5o38wFFYcUAhJW.jpg	C	1	2026
+s	Caçadores de Bugs	https://image.tmdb.org/t/p/w185/hQMgyyCihjbzgLy7WwtQ3dAvRzm.jpg	C	2	2020
+s	Caçadores de Demônios	https://image.tmdb.org/t/p/w185/blL4dpmy2Vc65VtnJwlEX7w0uEf.jpg	C	2	2020
+s	Caçadores de Ditadores	https://image.tmdb.org/t/p/w185/9zAsnBZ9mXmNKisgrBkpzqHA4N3.jpg	C	2	2024
+s	Caçadores de Fantasmas	https://image.tmdb.org/t/p/w185/4tl8Jg5LLEG9lidcfncysMQYBpY.jpg	C	2	
+s	Caçadores de Fugitivos	https://image.tmdb.org/t/p/w185/wuG97tT2PssDQCiue4jsc0qHfNO.jpg	C	2	2025
+s	Caçadores de Naufrágios Austrália	https://image.tmdb.org/t/p/w185/wOgv3wHdBfWcaTq93eIFTJ1nEVn.jpg	C	2	2022
+s	Caçadores de Pítons	https://image.tmdb.org/t/p/w185/3un5BFvV8W5k48PK8e6ssT2r2Oj.jpg	C	2	2019
+s	Caçadores de Relíquias	https://image.tmdb.org/t/p/w185/rZlL24ccw6i4ZuPgWWgMlEi7QRm.jpg	C	2	2010
+s	Caçadores de Tempestades	https://image.tmdb.org/t/p/w185/ArEg5qE7DdCIGhdcG5V39EIi53f.jpg	C	2	2021
+s	Caçadores de Trolls	https://image.tmdb.org/t/p/w185/58dBUuVIpLWN0oeQttbZp6WZpZP.jpg	C	2	2016
+s	Caçadores de Veneno	https://image.tmdb.org/t/p/w185/qsxnlBRYWQXIayiUNnrdXJlvaFW.jpg	C	2	2016
+s	Caçando Hitler		C	2	2015
+s	Cecilia	https://image.tmdb.org/t/p/w185/yc5Ikrd6HclkOk1AtpckKTW9ING.jpg	C	2	2021
+s	Cela 211	https://image.tmdb.org/t/p/w185/zeMmOTrm25ooHdYQxjM1kRViszZ.jpg	C	2	2025
+s	Celebridade	https://image.tmdb.org/t/p/w185/w1ROW7YvjoPVkQJ6P1yp6rLNOTS.jpg	C	2	2003
+s	Celebridades à Prova de Tudo	https://image.tmdb.org/t/p/w185/biiT1nieJ19rEHpYOt7D0Dv6qVG.jpg	C	2	2014
+s	Celebridades à Prova de Tudo: O Desafio	https://image.tmdb.org/t/p/w185/qvktTzGhaGpKAB83qDu7l5sHVfL.jpg	C	2	2022
+s	Celebrity	https://image.tmdb.org/t/p/w185/5wnYgf4qu8gXmPP9KherAbt2iTD.jpg	C	2	2008
+s	Celia	https://image.tmdb.org/t/p/w185/dDJxMY7HxoqbZhPgh34KljS4aXT.jpg	C	2	1993
+s	Cells at Work!	https://image.tmdb.org/t/p/w185/6fQ8KyHVPJ94fuZMmwJCDVdBwss.jpg	C	2	2018
+s	Celtics City	https://image.tmdb.org/t/p/w185/sPwE7NtveUK0lMUgr3g3ZygIsqB.jpg	C	2	2025
+s	Cem Anos de Solidão	https://image.tmdb.org/t/p/w185/7wzqSXKqa7CVnyVz8dSHrVeRf16.jpg	C	2	2024
+s	Cemitério	https://image.tmdb.org/t/p/w185/eVXLATZYGDjDIDgknnxtmJu0P2.jpg	C	2	2022
+s	Cemitério de Animais: Assassinatos e Assombração	https://image.tmdb.org/t/p/w185/dnXnlSMXp9Kigp29s57NJmymmkA.jpg	C	2	2026
+s	Cena do Crime – Assassinatos na Alemanha	https://image.tmdb.org/t/p/w185/anzEJfGd3ANFlQ38PYbo2pL8Nmh.jpg	C	2	2024
+s	Cena do Crime: Arquivos Confidenciais	https://image.tmdb.org/t/p/w185/6Jpm7z79oZcWlHY5B2fk3oFdzrG.jpg	C	2	2022
+s	Cena do Crime: Mistério e Morte no Hotel Cecil	https://image.tmdb.org/t/p/w185/7YhEHOMS3DPxZI9LqOwhy4kE10o.jpg	C	2	2021
+s	Cena do Crime: O Campo da Morte no Texas	https://image.tmdb.org/t/p/w185/3e5a1A8o12HekjNTkZhoUGLbuQl.jpg	C	2	2022
+s	Cenas de Amor	https://image.tmdb.org/t/p/w185/kuSlYXjygbI6jeR41Ratm3zdVOl.jpg	C	2	2021
+s	Cenas de um Casamento	https://image.tmdb.org/t/p/w185/wlsivaJuU6HScCFKcgv1cgtdmQt.jpg	C	2	2021
+s	Cenas de um Crime	https://image.tmdb.org/t/p/w185/gE1W8V6DdVqozGIOaNDwxf9pohJ.jpg	C	2	2025
+s	Central de Bicos	https://image.tmdb.org/t/p/w185/61v8yXSzdxPF6hq7WDwz3EChhKQ.jpg	C	2	2021
+s	Central Park	https://image.tmdb.org/t/p/w185/ckmEgQdbSAw0jiJFJT1a1W1LEFy.jpg	C	2	2020
+s	Cerberus	https://image.tmdb.org/t/p/w185/dFKUmHIeT2Ezjbdgi3oZK1oEJJP.jpg	C	2	2016
+s	Cerco ao Palácio	https://image.tmdb.org/t/p/w185/ju6k9yjDo4kmGq2nylFtBCSmfML.jpg	C	2	2026
+s	Cesar Millan: Melhores Humanos, Melhores Cachorros	https://image.tmdb.org/t/p/w185/ytuxWxP1lSgG2YKiXlXn1ffYREy.jpg	C	2	2021
+s	Cestvs: The Roman Fighter	https://image.tmdb.org/t/p/w185/zOd8z1HCYP5EApiXyrC6nx2Kk68.jpg	C	2	2021
+s	Chacrinha - A Minissérie	https://image.tmdb.org/t/p/w185/sHW9jcFh2jbwgiOxuzVvt5MBiJE.jpg	C	2	2020
+s	Chad	https://image.tmdb.org/t/p/w185/8i3KBIgdnxpHgzE0eBr0CuKWTF5.jpg	C	2	2021
+s	Chad Powers: O Quarterback	https://image.tmdb.org/t/p/w185/buUbLRAMSHbFyBCCG7WGv0FCNir.jpg	C	2	2025
+s	Chai Chai	https://image.tmdb.org/t/p/w185/gxTzGUtmhrHj2mjh0lbmQBBXvT0.jpg	C	2	2019
+s	Chaika -The Coffin Princess- S2		C	2	
+s	Chainsaw Man	https://image.tmdb.org/t/p/w185/mIz0eKhzHuSPeRSePCyoCt9bKVp.jpg	C	2	2022
+s	Chainsmoker Cat	https://image.tmdb.org/t/p/w185/1OEYjA3bpPlXNPwV51WJhGWx8Mk.jpg	C	2	2026
+s	Challenger: Voo Final	https://image.tmdb.org/t/p/w185/nJqCgP3vzu79mtf3i51Dv2B20Oy.jpg	C	2	2020
+s	Chamadas Criminosas	https://image.tmdb.org/t/p/w185/arZBkjG85nL2rrMqbuCszu4MEWs.jpg	C	2	2021
+s	Chamas da Vida	https://image.tmdb.org/t/p/w185/4Cl5oc3HrD1ydkxr61NKCP2Piza.jpg	C	2	2008
+s	Chamas do Destino	https://image.tmdb.org/t/p/w185/cmCeCWidJbgCgqSo4B5Bpmjg0ga.jpg	C	2	2019
+s	Chame a Parteira	https://image.tmdb.org/t/p/w185/dFJZtbcPFGkHXvFVS0Co60tJCo2.jpg	C	2	2012
+s	Champignon Witch	https://image.tmdb.org/t/p/w185/fnMlh7jvoPvqoIqz5bYnw8MkQwO.jpg	C	2	2026
+s	Champion	https://image.tmdb.org/t/p/w185/bwkr5TtDp82XsBvGwo5wntzj8dw.jpg	C	2	2023
+s	Champions	https://image.tmdb.org/t/p/w185/p0lsqyrRwV7rKBLuXAl7WgWQoRt.jpg	C	2	2018
+s	Chana e nadini - Chana e nadini		C	2	
+s	Channel Zero	https://image.tmdb.org/t/p/w185/oCutmhFznao1Pzy6wM1C32kxAEu.jpg	C	2	2016
+s	Chantel e Pedro em Família	https://image.tmdb.org/t/p/w185/mQdX0Ia6fdu5suWX71NU67bHR4D.jpg	C	2	2019
+s	Chaos Dragon	https://image.tmdb.org/t/p/w185/43N8CQpjwTStpWyael57Xhs7nH1.jpg	C	2	2015
+s	Chaos;Head	https://image.tmdb.org/t/p/w185/lewQtkay1zX2VeedVLAbOoSzzBp.jpg	C	2	2008
+s	Chaotic	https://image.tmdb.org/t/p/w185/j4RYuHTJhG4WiAfrvbLmglX0Nxd.jpg	C	2	2006
+s	Chapolin Colorado	https://image.tmdb.org/t/p/w185/nuOrzFX2UrfCFWDKE6sBdugoKeP.jpg	C	2	1973
+s	Chapolin e Os Colorados	https://image.tmdb.org/t/p/w185/hxb5sC1ZMXN4bEs1t6RKmLWhqt0.jpg	C	2	2026
+s	Charles: O Novo Rei	https://image.tmdb.org/t/p/w185/aoNtpaBQoAUlvPpuwTrU1jzzINr.jpg	C	2	2022
+s	Charlie Brown - Os Viajantes Mayflower	https://image.tmdb.org/t/p/w185/1q745vkaoHZ9F9zaElmbUK6cwsV.jpg	C	2	
+s	Charlie e Lola	https://image.tmdb.org/t/p/w185/78XSc7oUweLLpmjCJ9q59y2Mi8e.jpg	C	2	2005
+s	Charlotte	https://image.tmdb.org/t/p/w185/rMOGHPGfuywDViL9Oc0tA29oxtA.jpg	C	2	2015
+s	Charmed: Jovens Bruxas	https://image.tmdb.org/t/p/w185/lVpoG2ILzS4njYNx3Wiv50rHAnt.jpg	C	2	1998
+s	Charmed: Nova Geração	https://image.tmdb.org/t/p/w185/eTNwDgWSchfTSu0ISNkEjBhdDuL.jpg	C	2	2018
+s	Chaves	https://image.tmdb.org/t/p/w185/mgMgigPW43fWMqkhsOX55FmJssk.jpg	C	2	1973
+s	Chaves Em Desenho Animado	https://image.tmdb.org/t/p/w185/gIApIbyHEb3UcoxbHtbgqtXbHbq.jpg	C	2	2006
+s	Cheaters: Amor e Traição	https://image.tmdb.org/t/p/w185/otS5xLOuxpdc4VyZwc7LKWzjUdf.jpg	C	2	2022
+s	Cheating Craft	https://image.tmdb.org/t/p/w185/8xgSahlLxsIsfnXZHol0Qzj6d.jpg	C	2	2016
+s	Cheers Aquele Bar	https://image.tmdb.org/t/p/w185/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg	C	2	1982
+s	Cheese In the Trap	https://image.tmdb.org/t/p/w185/8ZzzgBh20L5Uh6i0JzY8K8m75Sf.jpg	C	2	2016
+s	Chef 5 Estrelas	https://image.tmdb.org/t/p/w185/r3UvYHyV5ZJa4b8B3nCnCAJPh7b.jpg	C	2	2023
+s	Chef Alex Contra Todos	https://image.tmdb.org/t/p/w185/2EmPoQvgct7dFuHl8dLSEyFfq5V.jpg	C	2	2022
+s	Chef de Alto Nível	https://image.tmdb.org/t/p/w185/1yV8XWtynziH78XNezQcGe7SMol.jpg	C	2	2025
+s	Chef Kath Fang: Legado de Família	https://image.tmdb.org/t/p/w185/7SFcewZEVACxCc1wU3iA6kKepyy.jpg	C	2	2022
+s	Chef's Table	https://image.tmdb.org/t/p/w185/2aTdai1vsWr2NjdYEBDxA2hffXb.jpg	C	2	2015
+s	Chef's Table- Pizza	https://image.tmdb.org/t/p/w185/njvosvJOslDGZ2r9hXdna1LSANJ.jpg	C	2	2022
+s	Chefe da Casa	https://image.tmdb.org/t/p/w185/pBTbV9x3JiPWfWsr87LEQaBM61V.jpg	C	2	2024
+s	Chefe de Guerra	https://image.tmdb.org/t/p/w185/xBnBefKIVPFLkhNech2OrUJmhhk.jpg	C	2	2025
+s	Chefs - A Nova Geração	https://image.tmdb.org/t/p/w185/dBFeaMi6JTvHJlSESArEbug2b4B.jpg	C	2	2025
+s	Chefs de Alto Nível com Gordon Ramsay	https://image.tmdb.org/t/p/w185/2KifXFDsUDnoWdunVP0dfU6Pc7z.jpg	C	2	2022
+s	Chefs de Alto Nível com Gordon Ramsay: Reino Unido	https://image.tmdb.org/t/p/w185/yhG7B9N4kW5nwyVjEk4CKWnfEmJ.jpg	C	2	2023
+s	Chefs Em Treinamento	https://image.tmdb.org/t/p/w185/rK6jkbpb80ZJ2YX9fxBiKy52I98.jpg	C	2	2021
+s	Chefs invasores o combate	https://image.tmdb.org/t/p/w185/5OBG8CsoZlw6LHElBBsBXSygmaN.jpg	C	2	2021
+s	Chefs Sob Pressão	https://image.tmdb.org/t/p/w185/vRrbA7n1evBY0S3Y2C19a695xHb.jpg	C	2	2023
+s	Chefs Table	https://image.tmdb.org/t/p/w185/bCzhHCqjOKqG8Sh4XsKQ6UVw4YZ.jpg	C	2	2025
+s	Chefs Table Lendas	https://image.tmdb.org/t/p/w185/bCzhHCqjOKqG8Sh4XsKQ6UVw4YZ.jpg	C	2	2025
+s	Chefs Table Macarrao	https://image.tmdb.org/t/p/w185/aCwplm9wjkqc6gi2O16O9AqjZpY.jpg	C	2	2024
+s	Chega de Bagunca com Stacey Solomon		C	2	
+s	Chega Mais	https://image.tmdb.org/t/p/w185/dN6lkmUjiZhtc3Hx1Gc1shwVBpD.jpg	C	2	1980
+s	Chegou a Hora da Verdade!		C	2	
+s	Cheias de Charme	https://image.tmdb.org/t/p/w185/3S4I5gWnrk6cV783mQto3orO12C.jpg	C	2	2012
+s	Chernobyl	https://image.tmdb.org/t/p/w185/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg	C	2	2019
+s	Cherry Blossoms After Winter	https://image.tmdb.org/t/p/w185/4jKBjM4aWpfnBX59jaaM7lTENWv.jpg	C	2	2022
+s	Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!	https://image.tmdb.org/t/p/w185/1rv6Lw43ARlUaHXyCQASkcM43Uk.jpg	C	2	2024
+s	Chesapeake Shores	https://image.tmdb.org/t/p/w185/wAWnKnDwrhfUZZ3hKlwr23yBOwM.jpg	C	2	2016
+s	Chespirito: Sem Querer Querendo	https://image.tmdb.org/t/p/w185/nNicd3JYAjbbo93WCpgBc6UJzrF.jpg	C	2	2025
+s	Cheyenne	https://image.tmdb.org/t/p/w185/osdglTGStAMbThkUsVJ0DRzvwrq.jpg	C	2	1955
+s	ChiaroScuro	https://image.tmdb.org/t/p/w185/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg	C	2	2026
+s	Chibi Tiny Tales	https://image.tmdb.org/t/p/w185/oeiqDZgfc70VDnrjfggL972reWA.jpg	C	2	2020
+s	Chibiverso	https://image.tmdb.org/t/p/w185/sfLdBGHL0qsIqP7IsuMxgTYA890.jpg	C	2	2022
+s	Chica Vampiro	https://image.tmdb.org/t/p/w185/mWpTjJO99SMusPHdV12UuMwtoNc.jpg	C	2	2013
+s	Chicago Fire: Heróis Contra o Fogo	https://image.tmdb.org/t/p/w185/iD8lx0VgmpCZMhycI0Xw72wCuRS.jpg	C	2	2012
+s	Chicago Justice: A Serviço da Lei	https://image.tmdb.org/t/p/w185/hZ76A8l1JoONy2NoL0BF4AU2g3c.jpg	C	2	2017
+s	Chicago Med: Atendimento de Emergência	https://image.tmdb.org/t/p/w185/nu6RzHO4QahyICKJPkK7xYgUfzM.jpg	C	2	2015
+s	Chicago P.D.: Distrito 21	https://image.tmdb.org/t/p/w185/3k9YHHlENlcIT8g2BqeXsaDI2Hh.jpg	C	2	2014
+s	Chicken Nugget	https://image.tmdb.org/t/p/w185/g4hSAfG5HQgt65Tvwz1N5Ml6W0d.jpg	C	2	2024
+s	Chico Anysio Um Homem a Procura de Um Personagem	https://image.tmdb.org/t/p/w185/6ASge54fBjPgPX8SbTDa7JeopEI.jpg	C	2	2025
+s	Chico Xavier- A Série	https://image.tmdb.org/t/p/w185/uBbGdca9RZvksJ6yVQtrBQLkCf8.jpg	C	2	2023
+s	Chihayafuru	https://image.tmdb.org/t/p/w185/w1oIhPunv4HIMPvMW8SJB04RNTS.jpg	C	2	2011
+s	Chihayafuru: Ciclo Completo	https://image.tmdb.org/t/p/w185/50q71XeUTcn4WQ6rucL4Fompy9m.jpg	C	2	2025
+s	Chilean Mine Rescue: Race Against Time	https://image.tmdb.org/t/p/w185/b0AQ9aCyRtiTEKhl1au78kksSgN.jpg	C	2	2026
+s	Chillin in Another World with Level 2 Super Cheat Powers	https://image.tmdb.org/t/p/w185/uU8JO4PsbgpuZmbkUMPjdpxEjBO.jpg	C	2	2024
+s	Chillin&#039; in Another World with Level 2 Super Cheat Powers	https://image.tmdb.org/t/p/w185/uU8JO4PsbgpuZmbkUMPjdpxEjBO.jpg	C	2	2024
+s	Chillin' in My 30s after Getting Fired from the Demon King's Army	https://image.tmdb.org/t/p/w185/2XkeBWqMY59mAnNQJNI7qVxC3sn.jpg	C	2	2023
+s	Chimp Crazy	https://image.tmdb.org/t/p/w185/kdiqhuYK7WDCSihybbBsXBII0Zq.jpg	C	2	2024
+s	Chio’s School Road	https://image.tmdb.org/t/p/w185/qKovHkuixL1yhH3SR4x8vOKTyPh.jpg	C	2	2018
+s	Chip & Joanna: No Caminho do Sucesso	https://image.tmdb.org/t/p/w185/d7TrGEJ0EbHEZuvIx0o6BZvuNEy.jpg	C	2	2021
+s	Chip e Potato	https://image.tmdb.org/t/p/w185/df2OtvZdUgiNhxRoB9cvwTBttrm.jpg	C	2	2018
+s	Chiquinha Gonzaga	https://image.tmdb.org/t/p/w185/3iV3rs2Gcmm7N4HxB8dlAQhyyJ4.jpg	C	3	1999
+s	Chiquititas	https://image.tmdb.org/t/p/w185/b23MVqShzKA6JcRYuFqTRc7MmRB.jpg	C	3	2013
+s	Chiquititas [26440]	https://image.tmdb.org/t/p/w185/b23MVqShzKA6JcRYuFqTRc7MmRB.jpg	C	3	
+s	Chiruran Shinsengumi Requiem	https://image.tmdb.org/t/p/w185/7kjwonjSY4jY1JwNEj8GUyvCmLB.jpg	C	3	
+s	Chitaozinho e Xororo Uma Historia de Sucesso	https://image.tmdb.org/t/p/w185/90qGafPwlPJm7cSDJbdnS2MFFzc.jpg	C	3	
+s	Chitose Is in the Ramune Bottle	https://image.tmdb.org/t/p/w185/xCsz0dWkpoya5XK3y2UaEkXnin5.jpg	C	3	2025
+s	Chivalry of a Failed Knight	https://image.tmdb.org/t/p/w185/d48gIgIwhOBBeOYCPZEa52V1YPl.jpg	C	3	2015
+s	Chloe	https://image.tmdb.org/t/p/w185/3sHAsDMik5CyJCwrfb0KS6EaBdR.jpg	C	3	2022
+s	Chobits	https://image.tmdb.org/t/p/w185/slYEhE26dIiYfVKee5MzJSCXwJW.jpg	C	3	2002
+s	Choboraunyopomi Gekijou Ai Mai Mii	https://image.tmdb.org/t/p/w185/1hVJnWV0ghfhN3TLKFUxkYn9S2i.jpg	C	3	2013
+s	Chocolate com Pimenta	https://image.tmdb.org/t/p/w185/vPh5Fo4ptnHrI8Ku0QplHrSoeDe.jpg	C	3	2003
+s	Chopped Junior	https://image.tmdb.org/t/p/w185/98edwGR4cAXVBWoZwH6tYltvw3N.jpg	C	3	2015
+s	Chopped: Doce Desafio	https://image.tmdb.org/t/p/w185/8fO0HOJGPReUjgRkE7fy1RN2UBW.jpg	C	3	2019
+s	Chopped: Nova Geração	https://image.tmdb.org/t/p/w185/c6LZONS4IdRjUJhcpi7zUVesNpu.jpg	C	3	2021
+s	Choque de Cultura	https://image.tmdb.org/t/p/w185/gBzm8P5VUmgdUmehxuAWnBIZwvp.jpg	C	3	2016
+s	Choque de Cultura: A Série	https://image.tmdb.org/t/p/w185/b5Dj79y5ohvV5mxVpa9fQImdKtw.jpg	C	3	2025
+s	Chosen	https://image.tmdb.org/t/p/w185/9Um6qPWSWHP8cl60fTtOU15uXqb.jpg	C	3	
+s	Choujigen Game Neptune: The Animation	https://image.tmdb.org/t/p/w185/ESiSb88Gb2R5kDGxPJ7yPjdmla.jpg	C	3	2013
+s	Chowder	https://image.tmdb.org/t/p/w185/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg	C	3	2007
+s	Chrissy e Dave Jantam Fora		C	3	2024
+s	Christina Boyer No Corredor da Morte	https://image.tmdb.org/t/p/w185/ky9LZXQZ8hY51fygs8OuoU3YOLG.jpg	C	3	2023
+s	Chrno Crusade	https://image.tmdb.org/t/p/w185/oqmCYHEqiEhArl0hFx7xoWlyCCc.jpg	C	3	2003
+s	Chronos Ruler	https://image.tmdb.org/t/p/w185/pGeeJ9hEbIUaoP5WXX2IDCnfgZo.jpg	C	3	2017
+s	Chuck	https://image.tmdb.org/t/p/w185/vEZvGVVMjk1TRs59nfypTI5lAXj.jpg	C	3	2007
+s	Chuck Norris: O Homem da Lei	https://image.tmdb.org/t/p/w185/jGGNZQas9jftcEwj1GHwm2lDakB.jpg	C	3	1993
+s	Chucky	https://image.tmdb.org/t/p/w185/nuvR6WFpaMUVCblevRdvLqXEDiD.jpg	C	3	2021
+s	Chucky A Série	https://image.tmdb.org/t/p/w185/hBRb6VZBbGD4Faz1VK2HH9ihqX8.jpg	C	3	
+s	Churchill em Guerra	https://image.tmdb.org/t/p/w185/8SqZXGrNWg5nvAYrq0przLqBvVU.jpg	C	3	2024
+s	Churrasqueiros do Texas	https://image.tmdb.org/t/p/w185/aR34P8M3VRwDE9Hfv4reqAUUrau.jpg	C	3	2021
+s	Chuteira Preta	https://image.tmdb.org/t/p/w185/wo30ISxCwLUF97aWaMrI6ZaH27w.jpg	C	3	2019
+s	Chuu-Bra!!		C	3	
+s	Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.	https://image.tmdb.org/t/p/w185/KcJ3PvLlFxEcJ9hBBGgnac567H.jpg	C	0	2025
+s	Chuva Negra	https://image.tmdb.org/t/p/w185/mNFZpuZIrQBUp5hTKKvXaJy9Fy.jpg	C	3	2023
+s	CIA	https://image.tmdb.org/t/p/w185/8XbgWv137Umc8resTDeWh9ff7Y0.jpg	C	0	2026
+s	Ciao House: A Competição	https://image.tmdb.org/t/p/w185/scymlJX3hs6dLDAinRQDpZqjdVI.jpg	C	3	2023
+s	Cidade Cruel	https://image.tmdb.org/t/p/w185/ys7l6zoWCiCqPSCSjlV1Sxs77jS.jpg	C	3	2019
+s	Cidade das Esmeraldas	https://image.tmdb.org/t/p/w185/sC4hWGKsQFulCGoTYC5hWbfreeG.jpg	C	3	2017
+s	Cidade das Estrelas	https://image.tmdb.org/t/p/w185/yjiWWcaxTsJ6teVwnR87rWyA56P.jpg	C	3	2026
+s	Cidade de Deus: A Luta Não Para	https://image.tmdb.org/t/p/w185/bROpzy08O9nSyfDgBUlgUoMp9nw.jpg	C	3	2024
+s	Cidade de Fantasmas	https://image.tmdb.org/t/p/w185/rGSNlbq14XAn92SH22j3kao7CbS.jpg	C	3	2021
+s	Cidade de Sangue	https://image.tmdb.org/t/p/w185/qKIQ1FO7D422UAY4Ib5vFel8Vy2.jpg	C	3	2026
+s	Cidade de Sombras	https://image.tmdb.org/t/p/w185/662flFfrMwW41D8vKLvcTlAoH06.jpg	C	3	2025
+s	Cidade do Caos	https://image.tmdb.org/t/p/w185/jfQvIZEQ9qbFgboOtynOpzr06Of.jpg	C	3	2023
+s	Cidade dos Campeões	https://image.tmdb.org/t/p/w185/dqy9PwKHMI2k2otdHyndHLnvQ1i.jpg	C	3	2021
+s	Cidade dos Homens	https://image.tmdb.org/t/p/w185/8wq7tVRXXJcfSGBE2zPBNYw7GRv.jpg	C	3	
+s	Cidade dos Mortos	https://image.tmdb.org/t/p/w185/AbKwJKeitPkOb7iAE1P1dEkVCP1.jpg	C	3	2019
+s	Cidade dos Pinguins	https://image.tmdb.org/t/p/w185/3LtKOlUBdk6t3B01gbaR332YI2U.jpg	C	3	None
+s	Cidade em Chamas	https://image.tmdb.org/t/p/w185/whxvqUUsLnqJjYsrT2jUysWwiXE.jpg	C	3	2023
+s	Cidade Em Uma Colina	https://image.tmdb.org/t/p/w185/rxa00ipClA8SUQxTdZQOyt2NlB8.jpg	C	3	2019
+s	Cidade Fantasma: Terror em Montana	https://image.tmdb.org/t/p/w185/a9oDIg1H0DxMNRhkiOexcuotfJ8.jpg	C	3	2022
+s	Cidade Invisível	https://image.tmdb.org/t/p/w185/u9bQPxILScuQCZPV1clEYxqFTL8.jpg	C	3	2021
+s	Cidade Pacata, Crime Cruel	https://image.tmdb.org/t/p/w185/ys7l6zoWCiCqPSCSjlV1Sxs77jS.jpg	C	3	2017
+s	Cidade Proibida	https://image.tmdb.org/t/p/w185/jUsrswN8ISrFzGCwGrtBfbUMh9c.jpg	C	3	2017
+s	Cidade Secreta	https://image.tmdb.org/t/p/w185/c8MWyp6WuA3QT1WwTc3SmASEhN2.jpg	C	3	2016
+s	Cidade Subterrânea	https://image.tmdb.org/t/p/w185/ZmGOPU7F2ZtfzfBeBpitEAIhSK.jpg	C	3	2026
+s	Cidade Tóxica	https://image.tmdb.org/t/p/w185/uZr7TRL3iYcXldJNr8p1jyjYMOq.jpg	C	3	2025
+s	Cidades Assombradas	https://image.tmdb.org/t/p/w185/h49MzcQYawxGgze9UrvPllDgO2X.jpg	C	3	2017
+s	Cidades Desvendadas com Albert Lin	https://image.tmdb.org/t/p/w185/jUgNtR4ScLH3mZJ2XxXobV9X171.jpg	C	3	2023
+s	cientista	https://image.tmdb.org/t/p/w185/vHoHuYdtCkQlj8UtqePjnvUZf80.jpg	C	6	
+s	Cilada	https://image.tmdb.org/t/p/w185/7i5Ou6tEEDiRHMFpkLdf8YoEdn3.jpg	C	3	2025
+s	Cinco Dias	https://image.tmdb.org/t/p/w185/snxF5IzrNUua7noFCp2rGWsxpb4.jpg	C	3	2007
+s	Cinco Dias no Hospital Memorial	https://image.tmdb.org/t/p/w185/3aEbYC23gg2nhLs3ysU0wEjqSPa.jpg	C	3	2022
+s	Cinco Quartos	https://image.tmdb.org/t/p/w185/9uLCTVRrPEpjVNoBUR8Ayi1synU.jpg	C	3	2019
+s	Cinderella Chef	https://image.tmdb.org/t/p/w185/dGqk4dNCipfcq4Lo2Bq78nvq5mJ.jpg	C	3	2018
+s	Cinderella Closet	https://image.tmdb.org/t/p/w185/vgI1sXvM8idd15SdaozQsEEieaL.jpg	C	3	2025
+s	Cinderella Game	https://image.tmdb.org/t/p/w185/d9e3lllSb9NISv6vf1q6KQzAueY.jpg	C	3	2024
+s	Cindy La Regia: Adolescência	https://image.tmdb.org/t/p/w185/pO0k0EsYXwZ8fQBNk3WcGZI9uBM.jpg	C	3	2023
+s	Cine Holliúdy	https://image.tmdb.org/t/p/w185/zgw7ODqQPKasG2vhhKrcGpUyAXa.jpg	C	3	2019
+s	Cine Holliúdy: A Série	https://image.tmdb.org/t/p/w185/zgw7ODqQPKasG2vhhKrcGpUyAXa.jpg	C	3	2019
+s	Cinquentinha	https://image.tmdb.org/t/p/w185/oNMNYnSoDpSlg8avptWK9uh2F0H.jpg	C	3	2009
+s	Cinquentões de Elite	https://image.tmdb.org/t/p/w185/wY9ruUjIX2OQt7GZpzwYhSCZamB.jpg	C	3	2026
+s	Ciranda De Pedra	https://image.tmdb.org/t/p/w185/lM1L0pkpP6H5ZRS6GAiiXRMt4lU.jpg	C	3	1981
+s	Cirurgia Plástica: Vai Encarar?	https://image.tmdb.org/t/p/w185/xf6bKsc9BJDO2quF6IUEQ0KCWun.jpg	C	3	2019
+s	Cirurgias e Artimanhas	https://image.tmdb.org/t/p/w185/gJBwPKogYUjEz8JA3fxaVSWFwGT.jpg	C	3	2023
+s	Cirurgião do Mal	https://image.tmdb.org/t/p/w185/aKye2DBV6BdECaKLoKR2pHfWAiV.jpg	C	3	2023
+s	Cirurgiões no Limite da Vida	https://image.tmdb.org/t/p/w185/7azcwgOWr3590qIPBElh6pnJJjB.jpg	C	3	2018
+s	Cisne Vermelho	https://image.tmdb.org/t/p/w185/yjtBrmaTl1Hku8xdnrMx1fR1GK0.jpg	C	3	2024
+s	Citadel	https://image.tmdb.org/t/p/w185/1lHFhM6dZNAR0EByY4By2u6FjUL.jpg	C	3	2023
+s	Citadel Honey Bunny	https://image.tmdb.org/t/p/w185/lzZ9J2FOsaq1DCuD7k2f4ogbXdD.jpg	C	3	2024
+s	Citadel: Diana	https://image.tmdb.org/t/p/w185/3iYf2GHc2jA6eBH2gMXXVJIKGt0.jpg	C	3	2024
+s	Citrus	https://image.tmdb.org/t/p/w185/joruQ3fXvV8FghH5pzkRsndQfc4.jpg	C	3	2018
+s	City On a Hill	https://image.tmdb.org/t/p/w185/rxa00ipClA8SUQxTdZQOyt2NlB8.jpg	C	3	2019
+s	CITY THE ANIMATION	https://image.tmdb.org/t/p/w185/iF1lDNPZtqqUk200IBFnOe4K26m.jpg	C	0	2025
+s	Ciência de Tudo com Stephen Hawking	https://image.tmdb.org/t/p/w185/hsYGc4pp16u3KC4bGcxD33Gbdrg.jpg	C	3	2016
+s	ClaireBell	https://image.tmdb.org/t/p/w185/vytkrWR9TWThsgGiin8boRJwWXA.jpg	C	3	2025
+s	Clangold: Roubo em Berlim	https://image.tmdb.org/t/p/w185/eQwgc2Gr0m1R5cH5fzByqu2aL2C.jpg	C	3	2026
+s	Clannad	https://image.tmdb.org/t/p/w185/cfhHgzzcpYjBzDGfiJJ3y6QBaUA.jpg	C	3	2007
+s	Clara e o Chuveiro do Tempo	https://image.tmdb.org/t/p/w185/2tHxfaCsj6B1hj9NJPKMhr6UC1h.jpg	C	3	2005
+s	Clarice	https://image.tmdb.org/t/p/w185/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg	C	3	2021
+s	Clark	https://image.tmdb.org/t/p/w185/2ysvG4hRZpmxoDXfZKr53Izmmtw.jpg	C	3	2022
+s	Clarêncio, O Otimista	https://image.tmdb.org/t/p/w185/6CcaOPC5qSJ7BOO1orFsw0NxdKc.jpg	C	3	2014
+s	Class	https://image.tmdb.org/t/p/w185/qC6c8Bx5LiWuZ5t9v3Iyn0818FL.jpg	C	3	2016
+s	Class Crush Crisis	https://image.tmdb.org/t/p/w185/cSeaHoDPVpfqwMt68xJBq64GmYz.jpg	C	3	2026
+s	Classe dos Heróis Fracos	https://image.tmdb.org/t/p/w185/kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg	C	3	2022
+s	Classe Mortal	https://image.tmdb.org/t/p/w185/u2GSiPazSXpyNQz0yymOUCUm944.jpg	C	3	2019
+s	Classes	https://image.tmdb.org/t/p/w185/xJOsikmRfPdqwHdkuI4tbsgn5zo.jpg	C	3	2023
+s	Classic Stars	https://image.tmdb.org/t/p/w185/lnUVgXsD0oiKvCuqq3k62nexeeC.jpg	C	3	2025
+s	Classroom of the Elite	https://image.tmdb.org/t/p/w185/mmhx3dImdsfYpcFm3J1tlQt5IRN.jpg	C	3	2017
+s	Claws	https://image.tmdb.org/t/p/w185/3XtQTSWYpmv9NpC9MJt96nJ9fbf.jpg	C	3	2017
+s	Claymore	https://image.tmdb.org/t/p/w185/aIdsCf6XAzR2AmylK8PF22RUw1D.jpg	C	3	2007
+s	Cleo & Cuquin	https://image.tmdb.org/t/p/w185/3C1rt8mSL1jvafiSOIXx9MDmV0O.jpg	C	3	2018
+s	Clevatess	https://image.tmdb.org/t/p/w185/avajalKjBP5QjwIEb5Xs8QXg1K.jpg	C	3	2025
+s	Click BBB	https://image.tmdb.org/t/p/w185/3jndPSIiG1fzXR0rN4njYYrGTHm.jpg	C	3	2022
+s	Clickbait	https://image.tmdb.org/t/p/w185/q42t4S113jebD1khigJt8z3m1mD.jpg	C	3	2021
+s	Clima do Amor	https://image.tmdb.org/t/p/w185/dL0HlaKJnZUly3kIW5RL2o2GSEQ.jpg	C	3	2022
+s	Clique	https://image.tmdb.org/t/p/w185/e1e44kWC2XhXDotHPQDxyO5qs1B.jpg	C	3	2013
+s	Club 57	https://image.tmdb.org/t/p/w185/juvqXhMrhjRLQxJDy5cXW4ySdzN.jpg	C	3	2019
+s	Clube da Aventura	https://image.tmdb.org/t/p/w185/4iYbC42l7ZhevDWspPT08Sx9Y89.jpg	C	3	2022
+s	Clube das Mães	https://image.tmdb.org/t/p/w185/UOpNwIeNAj9YzCgHoHuZb4JK6o.jpg	C	3	2022
+s	Clube do Medo	https://image.tmdb.org/t/p/w185/eGTdPq0St6V5pWtQ0geRpuJDrXD.jpg	C	3	2021
+s	Clube do Terror	https://image.tmdb.org/t/p/w185/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg	C	3	1992
+s	Clube Spelunca	https://image.tmdb.org/t/p/w185/r0kC08mkA7fIuk5E36K4HkpyOBz.jpg	C	3	2025
+s	Clube Winx: A Magia está de volta	https://image.tmdb.org/t/p/w185/bxYCLQ5K8gpVHt8GQipiccN0g3G.jpg	C	3	2025
+s	Clubinho Pikwik	https://image.tmdb.org/t/p/w185/q2Cy2ibLU0sTggfhrkIA5AXHBYW.jpg	C	3	2020
+s	Clássico Americano	https://image.tmdb.org/t/p/w185/Pvgniei9rvEt16sMPPKlsQdSJd.jpg	C	3	2026
+s	Clãs: Sangue e Poder	https://image.tmdb.org/t/p/w185/6n0UyuvnUKLsLVOPJCGHfxUSMYs.jpg	C	3	2020
+s	Clímax	https://image.tmdb.org/t/p/w185/zN3Vg1KAhLsOuUxIzB8buu6XmC6.jpg	C	3	2026
+s	Clínica Animal com Dr. Pol	https://image.tmdb.org/t/p/w185/8JInj5s4adwhcxLxFn8zZrok8Lb.jpg	C	3	2011
+s	Cobra	https://image.tmdb.org/t/p/w185/zLPql2lI5yUFbKMhP049QGD5RPO.jpg	C	3	2024
+s	Cobra Kai	https://image.tmdb.org/t/p/w185/6GDW4EsgsXlYrL1ASb5eCHQK4er.jpg	C	3	2018
+s	Cobras & Lagartos	https://image.tmdb.org/t/p/w185/2u5e0zlurzsyDhfb7ybhaS0cgly.jpg	C	3	2006
+s	Cobras e Escadas	https://image.tmdb.org/t/p/w185/aZHUupsZ8rEvZsQZncpozsgoRvm.jpg	C	3	2025
+s	Cocaine Cowboys- The Kings of Miami	https://image.tmdb.org/t/p/w185/im79m2HKfzmuUlpfkXwTFomIisw.jpg	C	3	2021
+s	Cocaine Island		C	4	
+s	CoComelon: The Melon Patch		C	3	
+s	Cocoricó	https://image.tmdb.org/t/p/w185/64NyFMaTxe89SXxzbyqXB2zbcgl.jpg	C	4	1996
+s	Code 404	https://image.tmdb.org/t/p/w185/4mxnGq5ysyqSDF1UyBj9wAI3TwF.jpg	C	4	2020
+s	Code Black	https://image.tmdb.org/t/p/w185/3T1b6YK6vLrZoLZC5hd65ZuRLq8.jpg	C	4	2015
+s	Code Geass	https://image.tmdb.org/t/p/w185/rRZaSvgFK3NGC480RpA1kuBnc5Z.jpg	C	4	2006
+s	CODE GEASS: Rozé da Reconquista	https://image.tmdb.org/t/p/w185/4e3BethUwm6Q9uyzXKuhieRdAf2.jpg	C	0	2024
+s	Code:Breaker	https://image.tmdb.org/t/p/w185/iwUWYgItga8EdVkqgS5R1q0V5md.jpg	C	4	2012
+s	Codex 632	https://image.tmdb.org/t/p/w185/vHZXbxI1ChUDmXGpD3GRrl5vCHW.jpg	C	4	2023
+s	Coffee Melody	https://image.tmdb.org/t/p/w185/qrxAtZYD9NolH3LC6g49LgUKenO.jpg	C	4	2022
+s	Coffee, do me a favor		C	4	
+s	Coiote, Herói e Fera	https://image.tmdb.org/t/p/w185/b5QsTEUMc9Wpr2M5PSpyQqJjfXQ.jpg	C	4	2025
+s	Coisa de Menino	https://image.tmdb.org/t/p/w185/cz7VKYi4R5RXWQBqfUQ1aLXB1nj.jpg	C	4	2023
+s	Coisa Mais Linda	https://image.tmdb.org/t/p/w185/sRAsr1Z4QS4OzHnm9GtbflPlpZ.jpg	C	4	2019
+s	Colapso	https://image.tmdb.org/t/p/w185/oVNt8cPfsU9ogTOydyPn8sBUVd9.jpg	C	4	2025
+s	Coletivo Terror	https://image.tmdb.org/t/p/w185/5k1tuWmBBplNTWjIE1T8efCQDVu.jpg	C	4	2020
+s	Colin em Preto e Branco	https://image.tmdb.org/t/p/w185/nXpp4an9Dn49hpjtHlD3JWLY8Ad.jpg	C	4	2021
+s	Colin from Accounts	https://image.tmdb.org/t/p/w185/6UqWYRSQbjq3AywzWdWIBxzhAq.jpg	C	4	2022
+s	Coliseu	https://image.tmdb.org/t/p/w185/3LKKAAIfMSyrIGkhAQkTgKV05ip.jpg	C	4	
+s	Colisão	https://image.tmdb.org/t/p/w185/mnwBM9LIY9nrvghRIRJV7QqUBpN.jpg	C	4	2026
+s	Collateral	https://image.tmdb.org/t/p/w185/3ekqFDb0IbY7pJbL772TEs2GifX.jpg	C	4	2018
+s	Colony	https://image.tmdb.org/t/p/w185/qfS0mp22XfTig2EK3jWKiyx7kNy.jpg	C	4	2016
+s	Color Rush	https://image.tmdb.org/t/p/w185/xNRXkLSTNhE882vrCKsJMivga7a.jpg	C	4	2020
+s	Colosio: Assassinato Político	https://image.tmdb.org/t/p/w185/itBSLSwciPftAiwYfD7NVLTrMyn.jpg	C	4	2026
+s	Columbo	https://image.tmdb.org/t/p/w185/2JCD8vab3fircOU8cM2HJCxfv4I.jpg	C	4	1971
+s	Colônia	https://image.tmdb.org/t/p/w185/9rSojHOHKD59jpXUyi7GnL1wYFC.jpg	C	4	2021
+s	Colônia Dignidade: Uma Seita Nazista no Chile	https://image.tmdb.org/t/p/w185/bNELomN08aduocxuxcQtQ6JAS8i.jpg	C	4	2021
+s	Com a Permissão do Tribunal	https://image.tmdb.org/t/p/w185/uV4W9k3wUZH9kjmMOQf7hkw1B5H.jpg	C	4	2022
+s	Com Amor	https://image.tmdb.org/t/p/w185/m8IVBg7zsxlJvhhK3ewDstfuVb7.jpg	C	4	2021
+s	Com Amor, Meghan	https://image.tmdb.org/t/p/w185/nddpqqmT7efjMoI9EcqJm4G3Ps6.jpg	C	4	2025
+s	Com Amor, Victor	https://image.tmdb.org/t/p/w185/mdzn5PtLDtKRj1vd7MLFwkemcTv.jpg	C	4	2020
+s	Com Carinho, Kitty	https://image.tmdb.org/t/p/w185/5CDVvBVSXGUp9mnElkkclauEtgK.jpg	C	4	2023
+s	com Papa Francisco	https://image.tmdb.org/t/p/w185/by6XRXG5Rp0fOnNMUoyWTkkP1kT.jpg	C	6	2021
+s	Com Pocoes Eu Me Garanto	https://image.tmdb.org/t/p/w185/aQc8hk0jJeajoDxVMD6KSv0rIiF.jpg	C	4	2023
+s	Com Água até o Pescoço	https://image.tmdb.org/t/p/w185/faiDzPGnSlU4XWsQVpAQwapLDJ8.jpg	C	4	2011
+s	Comando das Criaturas	https://image.tmdb.org/t/p/w185/8my6Pj4DdR4CrJtDxFtG6upNzvM.jpg	C	4	2024
+s	Comando Estelar Flashman	https://image.tmdb.org/t/p/w185/7ERo7GdiS8Su3iBezjijTugUjTt.jpg	C	4	1986
+s	Combatants Will Be Dispatched!	https://image.tmdb.org/t/p/w185/67H5NuJtldqNfb6VsfZBwS7AwzA.jpg	C	4	2021
+s	Come Back Mister	https://image.tmdb.org/t/p/w185/kCutp1PjzLd5XqtWzLw0Bxp7ai9.jpg	C	4	2016
+s	Comedy Revenge	https://image.tmdb.org/t/p/w185/vrXpJDIwFYwctYxJxJwDMcAh9uG.jpg	C	4	2024
+s	Comer, Correr, Amar	https://image.tmdb.org/t/p/w185/ee8DBgl3btULqnFaUiMriJXo7Dx.jpg	C	4	2025
+s	Cometerra	https://image.tmdb.org/t/p/w185/gAX5PO9Lhw51AGswaJiakBky46j.jpg	C	4	2025
+s	Começar de Novo	https://image.tmdb.org/t/p/w185/vGYpl6xBc8U7VH0oOWFHKidDNPH.jpg	C	4	2004
+s	Comic Party S4		C	4	
+s	Comidas Cheias de História	https://image.tmdb.org/t/p/w185/4JBlGuZWcot3EdOkeG9IFalIyWR.jpg	C	4	2013
+s	Community	https://image.tmdb.org/t/p/w185/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg	C	4	2009
+s	Como (Não) Se Livrar de Um Corpo	https://image.tmdb.org/t/p/w185/gi8d1E4NLQIrjhjsnRlqorh0Dzn.jpg	C	4	2024
+s	Como Acabar com o Amor	https://image.tmdb.org/t/p/w185/yGwIvVxGv1MRbNjn500GyPWu7ud.jpg	C	4	2024
+s	Como Acabar com o Diwali	https://image.tmdb.org/t/p/w185/8HhaOOJGqXCpU0RgzJvLZInD4Go.jpg	C	4	2026
+s	Como Acabar Com o Natal: O Casamento	https://image.tmdb.org/t/p/w185/puNgOw46sFwA2tawfeqfIa46VJN.jpg	C	4	2020
+s	Como Criar um Escândalo Sexual	https://image.tmdb.org/t/p/w185/mN1VpSxee3QQivoosYuzXS7s9Oy.jpg	C	4	2023
+s	Como Criar um Quarto do Sexo	https://image.tmdb.org/t/p/w185/b6IDmb5PdhgptLczAv9N9HtVZuY.jpg	C	4	2022
+s	Como Defender um Assassino	https://image.tmdb.org/t/p/w185/W2BUuw3cFR5lfxOkMjW2o7gJHE.jpg	C	4	2014
+s	Como Eu Conheci Sua Mãe	https://image.tmdb.org/t/p/w185/578tlvbrpFwc959bQTT93W2RYA.jpg	C	4	2005
+s	Como Ficar Rico	https://image.tmdb.org/t/p/w185/ymWnrPb0mLx09WaargMuBfQdAhR.jpg	C	4	2023
+s	Como Funciona o Universo	https://image.tmdb.org/t/p/w185/nYrTo7JqiLZiP0fXeW8hxaXX9Tb.jpg	C	4	2010
+s	Como Ganhar na Loteria	https://image.tmdb.org/t/p/w185/wLbMEXcWRK32IfSp4sU6iRnvwBT.jpg	C	4	2025
+s	Como Mudar sua Mente	https://image.tmdb.org/t/p/w185/5DbHSxayqHVkXEvTG0fTaDVv7xU.jpg	C	4	2022
+s	Como Raeliana Foi Parar na Mansão do Duque	https://image.tmdb.org/t/p/w185/lwdIT4FlGs4CXHYG4WJmahWtjti.jpg	C	4	2023
+s	Como Se Livrar de Um Corpo	https://image.tmdb.org/t/p/w185/gi8d1E4NLQIrjhjsnRlqorh0Dzn.jpg	C	4	2024
+s	Como Se Tornar um Chefe do Crime	https://image.tmdb.org/t/p/w185/s6tFEGwTPzU3y6DoijzKaaJAjjs.jpg	C	4	2023
+s	Como Se Tornar um Líder de Seita	https://image.tmdb.org/t/p/w185/alwNMWdZfo0jn4IxkUJyTQJMp56.jpg	C	4	2023
+s	Como Se Tornar um Tirano	https://image.tmdb.org/t/p/w185/tn7XGVltyp22fqIEAy8s0Momm6l.jpg	C	4	2021
+s	Como Se Tornar Uma Divindade na Flórida	https://image.tmdb.org/t/p/w185/eBCTE59DftkKloAlQRn5MaQDxdK.jpg	C	4	2019
+s	Como Sobreviver Entre Irmãos	https://image.tmdb.org/t/p/w185/19q2YkukG4keapdVqMIFp864PXm.jpg	C	4	2021
+s	Como Sobreviver Solteiro	https://image.tmdb.org/t/p/w185/s4jqsWhgXlxF8Own01Kt9b83YQc.jpg	C	4	2020
+s	Como Treinar Seu Dragao As Lendas	https://image.tmdb.org/t/p/w185/hcldqxiA5NEJ2Q7mZGqeq4nNQH9.jpg	C	4	
+s	Como um Relâmpago	https://image.tmdb.org/t/p/w185/n91xX0iLrcEThxJqs9Zyg92gJLg.jpg	C	4	2025
+s	Como uma Onda	https://image.tmdb.org/t/p/w185/14TMRhy5yB7HNKE7TuPTyyreoVb.jpg	C	4	2004
+s	Como vender drogas online	https://image.tmdb.org/t/p/w185/5TyQQQngkhZaYljdArGmtBwbc0C.jpg	C	4	2019
+s	Como vender drogas online (rápido)	https://image.tmdb.org/t/p/w185/5TyQQQngkhZaYljdArGmtBwbc0C.jpg	C	4	2019
+s	Como Virar um Cowboy	https://image.tmdb.org/t/p/w185/iI8FdyODT9b6ydXfPLTYaPVko5i.jpg	C	4	2021
+s	Como Viver até os 100: Os Segredos das Zonas Azuis	https://image.tmdb.org/t/p/w185/bS93PHoDHCFULKRi3NxVTYA3vkf.jpg	C	4	2023
+s	Como Voce Pode	https://image.tmdb.org/t/p/w185/sgVBl9UD2s8GZDBia65WFkIViso.jpg	C	4	2026
+s	Como Walt Disney Mudou o Mundo	https://image.tmdb.org/t/p/w185/y6HxcjKdT5kJf2002OK95n8Ka8Q.jpg	C	4	2024
+s	Como Água para Chocolate	https://image.tmdb.org/t/p/w185/nqd1XPd4R8dFYT8iMTRnkDxMXZl.jpg	C	4	2024
+s	Como é Possível?	https://image.tmdb.org/t/p/w185/io3uvUopH09yKUVkWoJPgV16kLU.jpg	C	4	2006
+s	Companheiros de Viagem	https://image.tmdb.org/t/p/w185/lY8hmnVMTYCESraqlc6PtxprkE2.jpg	C	4	2023
+s	Complexo de Salvador	https://image.tmdb.org/t/p/w185/55gLVj0GnWFLni4B5XKB11f9zjA.jpg	C	4	
+s	Complexo de Salvador [233600]	https://image.tmdb.org/t/p/w185/55gLVj0GnWFLni4B5XKB11f9zjA.jpg	C	4	
+s	Compro Likes	https://image.tmdb.org/t/p/w185/8JkCpb4U36KhKYa4xozGfJeHjZb.jpg	C	4	2023
+s	Compulsion	https://image.tmdb.org/t/p/w185/bdUvSiw0t6G86FRAP2CGYh0ReD6.jpg	C	4	2022
+s	Comédia do Caos		C	4	2024
+s	Conan O'Brien Vai Nessa	https://image.tmdb.org/t/p/w185/v9ekRj6shzFsgB7niG9joRQ1qAC.jpg	C	4	2024
+s	Conan: O Menino do Futuro	https://image.tmdb.org/t/p/w185/5m1zIFKyEjFYimGgtLBLVdWzqw7.jpg	C	4	1978
+s	Conception	https://image.tmdb.org/t/p/w185/nrOaefw3x3iXjnMb0FpJABIzAc0.jpg	C	4	2018
+s	Concrete Revolutio	https://image.tmdb.org/t/p/w185/AdJYIIsMX2ijapZImmGOY9lyiNN.jpg	C	4	2015
+s	Condenados pela Mídia	https://image.tmdb.org/t/p/w185/7AhMUw8JbGKi7MfILtBaHauS8Q8.jpg	C	4	2020
+s	Condor	https://image.tmdb.org/t/p/w185/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg	C	4	2018
+s	Conexão: Comer, Amar e Matar	https://image.tmdb.org/t/p/w185/rCahu7vDhbFjWCxJNBzBiu8pHBp.jpg	C	4	2022
+s	Conexões	https://image.tmdb.org/t/p/w185/5qmYUJRNhEn6Y1IWZt8Opyk1a7e.jpg	C	4	2023
+s	Conexões Traiçoeiras	https://image.tmdb.org/t/p/w185/7uF9G1h6WjUyZhUUqNkx8vatYom.jpg	C	4	2024
+s	Confeiteiros em Acao Desafios de Pascoa		C	4	
+s	Confess		C	4	
+s	Confie em Mim	https://image.tmdb.org/t/p/w185/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg	C	4	2022
+s	Confie em Mim [73199]	https://image.tmdb.org/t/p/w185/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg	C	4	
+s	Confie em Mim: O Falso Profeta	https://image.tmdb.org/t/p/w185/emukhfluHEAjj0oAPqwn4y6Reg.jpg	C	4	2026
+s	Confinada	https://image.tmdb.org/t/p/w185/zO1GWhhhy9kjpD4dBH3ejmdQARZ.jpg	C	4	2026
+s	Confissões de Assassinos: Verdades Perturbadoras	https://image.tmdb.org/t/p/w185/aurSOkkKxD7QXs2uGc6aO7N5qu1.jpg	C	4	2026
+s	Confissões de Mulheres de 50	https://image.tmdb.org/t/p/w185/zFf0vctifJkYOmpHyPyy55jAYKL.jpg	C	4	2020
+s	Confissões de um Crime	https://image.tmdb.org/t/p/w185/f1PU458M3AcnnkFN0oUXtEeBnoD.jpg	C	4	2024
+s	Confissões de um Serial Killer	https://image.tmdb.org/t/p/w185/cQuVVQdNM2MEyHOKZscExu9n6kx.jpg	C	4	2022
+s	Confissões Diabólicas	https://image.tmdb.org/t/p/w185/w44s5SYIKIE3fhHeHk2Xj13ktxR.jpg	C	4	2015
+s	Confissões do Assassino da Times Square	https://image.tmdb.org/t/p/w185/e5IfdL0Vvg3tYM66Pb9OlxLVWne.jpg	C	4	2023
+s	Confrontando um Serial Killer	https://image.tmdb.org/t/p/w185/eIo395bDTDQ3jj7ZFvEGR5sFBIG.jpg	C	4	2021
+s	Confronto dos Deuses	https://image.tmdb.org/t/p/w185/nSDUqin5jZZHhOAj0pqAwbqjp9X.jpg	C	4	2009
+s	Confronto Entre Potências	https://image.tmdb.org/t/p/w185/k6Rvnsq95Wim7u7jiljODWQwhsz.jpg	C	4	2021
+s	Confusões de Leslie	https://image.tmdb.org/t/p/w185/5onJu1lfvbKgzJ35b2Qjrt2xjSD.jpg	C	4	2009
+s	Congonhas: Tragédia Anunciada	https://image.tmdb.org/t/p/w185/8aP7RCqYr9AFlwLKmB6eIfJYePq.jpg	C	4	2025
+s	Congresso Bitcoin	https://image.tmdb.org/t/p/w185/vMqQX10ZjwGTKF2sb3ncwOBQfe4.jpg	C	4	2026
+s	Congresso Brasil Paralelo	https://image.tmdb.org/t/p/w185/iXtAgKuFR2YupumXhcycYcGAlot.jpg	C	4	2016
+s	Congresso S01		C	4	
+s	Conhecendo as Esculturas e Modelagens dos Filmes Disney	https://image.tmdb.org/t/p/w185/xUOdaD2gABkzq7LOIjHGdGB7KUI.jpg	C	4	2020
+s	Conheça Homem de Ferro e seus Amigos Incríveis	https://image.tmdb.org/t/p/w185/pmHfKSqwmU1qsEwjTD07wS5ntZm.jpg	C	4	2025
+s	Conheço Você	https://image.tmdb.org/t/p/w185/3ssw79FQoUIkB8YVYVlkO3zs47a.jpg	C	4	2026
+s	CONMEBOL Libertadores 2026: A Glória Eterna		C	0	2026
+s	Conor McGregor: Além do Octógono	https://image.tmdb.org/t/p/w185/agKDbrT37buWEvgAsFn5ehr2nE7.jpg	C	4	2023
+s	Conquistando o Shopping	https://image.tmdb.org/t/p/w185/awZejt5KgmNzqlQIReQa4vJelx4.jpg	C	4	2026
+s	Consciencia	https://image.tmdb.org/t/p/w185/kqeKO3FlhJ1YqwoPEjot4nXeh1O.jpg	C	4	2019
+s	Consciência³	https://image.tmdb.org/t/p/w185/kqeKO3FlhJ1YqwoPEjot4nXeh1O.jpg	C	4	2019
+s	Conspiracao do Amor	https://image.tmdb.org/t/p/w185/99EjSv9c0yKDNkZIBwnk6hsnifc.jpg	C	4	2025
+s	Conspiração Americana: Os Crimes da Octopus	https://image.tmdb.org/t/p/w185/fAUvVKbFD9fwfjmbOUVV4G4C6o.jpg	C	4	2024
+s	Constantine	https://image.tmdb.org/t/p/w185/gQ3bA1DBKyZwkDCHJFEAT0MkKpu.jpg	C	4	2014
+s	Constelação	https://image.tmdb.org/t/p/w185/4IWNc61VRGyc0qu2iCQlV9Ek2Vd.jpg	C	4	2024
+s	Construindo a Justiça	https://image.tmdb.org/t/p/w185/43iXOUo8dw7KfllwOnuu8JSyqFt.jpg	C	5	2026
+s	Construindo no Alasca	https://image.tmdb.org/t/p/w185/oA3BmVLj3M36ofro8pw3COifiG8.jpg	C	5	2012
+s	Construções que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/iGWFDz01X9Cti2o0Bm5N7UwaXKM.jpg	C	5	2021
+s	Construções Remotas	https://image.tmdb.org/t/p/w185/lJuSP8wDxZTxH9YQvKvzdWuA3l4.jpg	C	5	2014
+s	Consumidas pelo Fogo	https://image.tmdb.org/t/p/w185/cY7hmDBRH53OKPSUo7NbrTsA5bu.jpg	C	5	2023
+s	Contagem Regressiva	https://image.tmdb.org/t/p/w185/amIxsDLVvJp974KHLLnV6wUBUf8.jpg	C	5	2018
+s	Contagem Regressiva: Jake Paul vs. Mike Tyson	https://image.tmdb.org/t/p/w185/prIFPe2pLMIhS0q2hh98CsKotOC.jpg	C	5	2024
+s	Contatos Imediatos Oceania	https://image.tmdb.org/t/p/w185/6HUmUuRnFiEBPVNZtvTJDOLyir1.jpg	C	5	2023
+s	Conte Tudo Para Mim	https://image.tmdb.org/t/p/w185/6dHdJubEOxMJZ9saMlxNuELf7y5.jpg	C	5	2022
+s	Continuum	https://image.tmdb.org/t/p/w185/ckeF0gNdw9mvjiNEebNbeoKZcwt.jpg	C	5	2012
+s	Contos	https://image.tmdb.org/t/p/w185/5hC8CertBqHbXNPcfm1LZ18VcjD.jpg	C	5	2026
+s	Contos Assustadores da Masha	https://image.tmdb.org/t/p/w185/yrU7juhCAQKM8hyaP44dei2mQQh.jpg	C	5	2014
+s	Contos da Noite	https://image.tmdb.org/t/p/w185/2ah8irNR08fONfeQkMlvnc3143w.jpg	C	5	2026
+s	Contos de The Walking Dead	https://image.tmdb.org/t/p/w185/jDwjAEQJXP9dkGmh5MWZgbDjFMv.jpg	C	5	2022
+s	Contos de Verão		C	5	
+s	Contos do Loop	https://image.tmdb.org/t/p/w185/g3IH9ErCLrHB0CL4JyGlM6HElFM.jpg	C	5	2020
+s	Contos Futurísticos	https://image.tmdb.org/t/p/w185/zGiG9lpGU92Gab5pMCTJYqbr1oK.jpg	C	5	2022
+s	Contra a Correnteza	https://image.tmdb.org/t/p/w185/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg	C	5	2026
+s	Contracapa	https://image.tmdb.org/t/p/w185/vuSQzMKsQtkUAn38qJacIOe68ig.jpg	C	5	2018
+s	Contraste	https://image.tmdb.org/t/p/w185/gF9uvsknSthHhbelLzwis4Nzoee.jpg	C	5	2026
+s	Contratempos	https://image.tmdb.org/t/p/w185/gKkxWhFa1g4AZSNjAWWwK9KoPhZ.jpg	C	5	1989
+s	Contrato de Casamento	https://image.tmdb.org/t/p/w185/sunFrwHueMAfOoznqAXxypMatU1.jpg	C	5	2016
+s	Control Z	https://image.tmdb.org/t/p/w185/8VNA0RdrPk8Ec7XVjpeT0Rnui79.jpg	C	5	2020
+s	Conversa com Bial	https://image.tmdb.org/t/p/w185/fAuObbfKA13hSlwZCW9CFRgz3eG.jpg	C	5	2017
+s	Conversando com um serial killer A Mente de Charles Manson	https://image.tmdb.org/t/p/w185/tCVHTlGdco73etaNGsRdFXx0LPy.jpg	C	5	2026
+s	Conversando com um Serial Killer: O Canibal de Milwaukee	https://image.tmdb.org/t/p/w185/2ZanSihKwPWeVRCn2LPNrtFYiL0.jpg	C	5	2022
+s	Conversando com um serial killer: O Filho de Sam	https://image.tmdb.org/t/p/w185/AfvtpIYC9ZbJ3iixzTFjTAstDAC.jpg	C	5	2025
+s	Conversando com um serial killer: o Palhaço Assassino	https://image.tmdb.org/t/p/w185/vRhDeXlivrQX2ZYjEmj8x1uADg2.jpg	C	5	2022
+s	Conversas Entre Amigos	https://image.tmdb.org/t/p/w185/cyiCa0WwhDdg0BlZYF86R0kjwxQ.jpg	C	5	2022
+s	Cook Island- Ilha do Sabor	https://image.tmdb.org/t/p/w185/6VljAy33ZmWYG3g9Ua4YqoSQhkm.jpg	C	5	2022
+s	Cookies de Natal - O Desafio	https://image.tmdb.org/t/p/w185/rA5kqPR4LkqdDtzxwf2DG7ZxSHw.jpg	C	5	2017
+s	Cooking Crush	https://image.tmdb.org/t/p/w185/6eOGr4TBEGFY6JOlqqVBSy0stTk.jpg	C	5	2023
+s	Cooper & Fry		C	5	
+s	Cop Craft	https://image.tmdb.org/t/p/w185/7g3vyoMBPhLih3h6KP0Ps4KBQUo.jpg	C	5	2019
+s	Copa Rio, Vira-latas e o Supermundial	https://image.tmdb.org/t/p/w185/aNMoqyunh2oVvc8ZafEvnJM3mEV.jpg	C	5	2025
+s	Copan	https://image.tmdb.org/t/p/w185/4eeIuUfJWxP0ypHSAJCY0OM5rNZ.jpg	C	5	
+s	Copenhagen Cowboy	https://image.tmdb.org/t/p/w185/gee0HSmgYdrhVha6aY9x5akM8J7.jpg	C	5	2023
+s	Coppelion	https://image.tmdb.org/t/p/w185/1gAlIj2rciQQMgt8NH4TWweThLF.jpg	C	5	2013
+s	Coppers: Justiça Implacável	https://image.tmdb.org/t/p/w185/gWA4QqyplBE6ktJvr3TjEoGTJv4.jpg	C	5	2016
+s	Coracao Alado	https://image.tmdb.org/t/p/w185/rXkRO8wy1pSI4EBCic4UnhnhVhR.jpg	C	5	1980
+s	Coragem, Irmão!	https://image.tmdb.org/t/p/w185/ulZfGXWULk9XbVSFH6kiwqeD0Hr.jpg	C	5	2024
+s	Coragem, o Cão Covarde	https://image.tmdb.org/t/p/w185/yLn8nI9Ec3LZ1WflYxo9MjF4BBg.jpg	C	5	1999
+s	Coraçao de Mãe	https://image.tmdb.org/t/p/w185/bRSOk9UL6BxrtR3aQtg7NdCUpgJ.jpg	C	5	2023
+s	Coração Acelerado	https://image.tmdb.org/t/p/w185/gcDOIldUeHmyeE6qYxv1P39Pu4Q.jpg	C	5	2026
+s	Coração de Estudante	https://image.tmdb.org/t/p/w185/s98cSGwltzSK804v8UHxHLmbDGW.jpg	C	5	2002
+s	Coração de Ferro	https://image.tmdb.org/t/p/w185/yRanvKZhy5NdF64amF0WNOAIuQu.jpg	C	5	2025
+s	Coração de Vidro	https://image.tmdb.org/t/p/w185/w6i4iEaycLclxTo4t5ErIhrAA7d.jpg	C	5	2025
+s	Coração Ferido	https://image.tmdb.org/t/p/w185/ycnQMLfvJ7grq296fM1ckrjPECY.jpg	C	5	2021
+s	Coração Indomável	https://image.tmdb.org/t/p/w185/q1AiGP2NDcLBbPXZIP19wD3B12T.jpg	C	5	2013
+s	Coração Inimigo	https://image.tmdb.org/t/p/w185/oPX5XXw8xlsu8BaU2EcYRLELJEE.jpg	C	5	2022
+s	Coração Marcado	https://image.tmdb.org/t/p/w185/kZ5nYy77w0ptpZB1RH4ZQBRwboR.jpg	C	5	2022
+s	Coração Negro	https://image.tmdb.org/t/p/w185/vYNDquFqSdMJq98b34ttKBA2Dee.jpg	C	5	2024
+s	Coração Parasita	https://image.tmdb.org/t/p/w185/wHVoF7ykBtHpwNhKQtT7aVVOjzw.jpg	C	5	2026
+s	Coração Que Mente	https://image.tmdb.org/t/p/w185/xmH51jGILGGaGdnGTZnQFo7QwSj.jpg	C	5	2016
+s	Coração Selvagem	https://image.tmdb.org/t/p/w185/YfXjfTLrRgrR08LXehtUtJWn0g.jpg	C	5	1992
+s	Coração Selvagem - Corazón salvaje	https://image.tmdb.org/t/p/w185/osQGk3B8WvaeIs0ln8Vq8eQmkt2.jpg	C	5	2023
+s	Coração Sombrio	https://image.tmdb.org/t/p/w185/gCchWPUkFgLkMV4FsUtL7jGGZfc.jpg	C	5	2022
+s	Coração Suburbano	https://image.tmdb.org/t/p/w185/uhek0w4bm8bGVjv9vXLGsGjm20T.jpg	C	5	2022
+s	Corações Destinados	https://image.tmdb.org/t/p/w185/y7dABcBNwtLotIHMXs8g3Snnixl.jpg	C	5	2025
+s	Corações Feridos	https://image.tmdb.org/t/p/w185/aA4egjBegVYq2nlK3nKSF5xD7pf.jpg	C	5	2012
+s	Cordel Encantado	https://image.tmdb.org/t/p/w185/5RAEdRVymAyipE7hkcuTUltX10Z.jpg	C	5	2011
+s	Cordélicos	https://image.tmdb.org/t/p/w185/tnDW4yJjLXJKvscauqoT2pWg9Qw.jpg	C	5	2022
+s	Coroas em Crise	https://image.tmdb.org/t/p/w185/bxHPE2BYoZuFrPSE65et97btSDM.jpg	C	5	2023
+s	Coroner	https://image.tmdb.org/t/p/w185/7zEVxcNEDxVtRf29zvjjy6cazm4.jpg	C	5	2019
+s	Corpo Dourado	https://image.tmdb.org/t/p/w185/4BmKvi3YhCWsLejvVOl8A5mj1KY.jpg	C	5	1998
+s	Corpo em Chamas	https://image.tmdb.org/t/p/w185/2ItfrKO3vkoj342L1NlZb75HCSJ.jpg	C	5	2023
+s	Corpo Humano: Nosso Mundo Interior	https://image.tmdb.org/t/p/w185/t4v9CDJYBwmScook6nZ856MUpgs.jpg	C	5	2021
+s	Corpos	https://image.tmdb.org/t/p/w185/wmvbYCRtdV6YwgyaikV2o94CoCl.jpg	C	5	2023
+s	Corpos Extraordinários	https://image.tmdb.org/t/p/w185/kHfGsekW6AP3QPuDKZF64ERi84r.jpg	C	5	2008
+s	Corpos no Porão	https://image.tmdb.org/t/p/w185/A2mKlBjfSlWzBy7xBY6mq2iPCdF.jpg	C	5	2023
+s	Corpse Party: Tortured Souls	https://image.tmdb.org/t/p/w185/2g7s4sT5ybJENO5AMOlZ0dor4q.jpg	C	5	2013
+s	Corre, Compra e Cozinha	https://image.tmdb.org/t/p/w185/xKbD8wU269ijXFMSKDUyZYinU3H.jpg	C	5	2019
+s	Corregidora: A Noite Mais Negra do Futebol Mexicano	https://image.tmdb.org/t/p/w185/1nc5a4D7kQfbCdg5dqYZZjSv9tE.jpg	C	5	2026
+s	Corrente Implacável	https://image.tmdb.org/t/p/w185/cI3q8gqQOgLtzngyaP7n3FmuF5G.jpg	C	5	2025
+s	Corretores de Luxo em Marbella	https://image.tmdb.org/t/p/w185/iGcmL9Zdq3hD89SEte505TTFdQ3.jpg	C	5	2024
+s	Corrida ao Redor da Terra	https://image.tmdb.org/t/p/w185/9kpM573VhNRf0rvyctkrC9kpZo9.jpg	C	5	2021
+s	Corrida Maluca	https://image.tmdb.org/t/p/w185/npvIKcUvQqDlW6zINy6rA7jAUp2.jpg	C	5	1968
+s	Corrida na Lama	https://image.tmdb.org/t/p/w185/sTrMMf011UwGLDi8kKectIJ4SZQ.jpg	C	5	2024
+s	Corridas Proibidas: Memphis		C	5	2018
+s	Corridas Proibidas: Os Melhores da América	https://image.tmdb.org/t/p/w185/Sk1VXZ6z85RmP2VGjTspmlojnv.jpg	C	5	2021
+s	Corridas Proibidas: Reis das Pistas: G-8	https://image.tmdb.org/t/p/w185/a1tUQPhX1lx3ESgkBcU4cxftsg.jpg	C	5	2022
+s	Corridas Proibidas: Tudo ou Nada	https://image.tmdb.org/t/p/w185/rscZZMXaduszlQ8nMghtCaIJNS6.jpg	C	5	2021
+s	Cortina de Fumaça	https://image.tmdb.org/t/p/w185/dkxMAOiRz1zjlgFAMc3P72xSB3u.jpg	C	5	2025
+s	Cosme & Damião: Quase Santos	https://image.tmdb.org/t/p/w185/wVPq4jr9pm3z1V7nYjVEPPLuzDi.jpg	C	5	2024
+s	Cosme e Damiao Quase Santos	https://image.tmdb.org/t/p/w185/5o72hJWRazyPHjB36wygziUM28T.jpg	C	5	
+s	Cosmic Baton Girl コメットさん☆		C	5	
+s	Cosmo O Cosmonauta	https://image.tmdb.org/t/p/w185/AvRz9Gf1Pk9LBorLE9hgjQ0yavv.jpg	C	5	2024
+s	Cosmos	https://image.tmdb.org/t/p/w185/47f0rqHHwWVJnEHL1JOR8SHznBZ.jpg	C	5	
+s	Cosmos Mundos Possiveis	https://image.tmdb.org/t/p/w185/47f0rqHHwWVJnEHL1JOR8SHznBZ.jpg	C	5	2014
+s	Costume Quest	https://image.tmdb.org/t/p/w185/b4JjNAlEy4wNW40nbEng7LaRXbM.jpg	C	5	2019
+s	Council of Dads: Lembranças do Meu Pai	https://image.tmdb.org/t/p/w185/9syaotZsH2viH4mQo7pYivSZZf3.jpg	C	5	2020
+s	Counterpart: Mundo Paralelo	https://image.tmdb.org/t/p/w185/eeJtl9GYggXugQ3TERijoJLlMJS.jpg	C	5	2017
+s	Coven Academy	https://image.tmdb.org/t/p/w185/wnyszkmpoJbwdJMSPYPtidB2Cgh.jpg	C	5	2026
+s	Covert Affairs: Assuntos Confidenciais	https://image.tmdb.org/t/p/w185/mGTaxzgG2WK6LbnHTtc66gERzW2.jpg	C	5	2010
+s	Cowboy Bebop	https://image.tmdb.org/t/p/w185/hbLDwYri1pyiEIMpICgftu7s8NE.jpg	C	5	1998
+s	Coyote	https://image.tmdb.org/t/p/w185/dzAwoFc87V2zku5FqYoijKfCOvh.jpg	C	5	2021
+s	Coyotes	https://image.tmdb.org/t/p/w185/vpwfI3LRoWIQuoY9BlzT8DPWrT4.jpg	C	5	2021
+s	Cozinha de Alto Nível	https://image.tmdb.org/t/p/w185/nVcloHNQiEDGrBhFQfEfcVOJRvh.jpg	C	5	2025
+s	Cozinha em Conta	https://image.tmdb.org/t/p/w185/12UdXjnR6i5FJJ3J8wv0Cc5o5uX.jpg	C	5	2022
+s	Cozinha Selvagem: O Duelo	https://image.tmdb.org/t/p/w185/8PFpvJcnWm6k9EIW5v0urlzd4XS.jpg	C	5	2022
+s	Cozinhando com Paris Hilton	https://image.tmdb.org/t/p/w185/ywS9JyFFruoYiv0Rmju0VOmTDVm.jpg	C	5	2021
+s	Cozinhando em 420	https://image.tmdb.org/t/p/w185/6wU0kZ93zyN4FFlUwMx4Jsn95ch.jpg	C	5	2018
+s	Cozinhando em 4:20	https://image.tmdb.org/t/p/w185/6wU0kZ93zyN4FFlUwMx4Jsn95ch.jpg	C	5	2018
+s	Cozinhando o Impossível	https://image.tmdb.org/t/p/w185/dOkZ613mO5W1vJPNcCp0sxhZhss.jpg	C	5	2021
+s	Cracked	https://image.tmdb.org/t/p/w185/HNrO8xEGK4mAcBgMcQ4PqNUf7W.jpg	C	5	2013
+s	Craftopia	https://image.tmdb.org/t/p/w185/3UCJoNuzpfSk6UliwUxY4m4UA3j.jpg	C	5	2020
+s	Crash Landing On You	https://image.tmdb.org/t/p/w185/sLBtmtaqrngZegQwbnL2fSzzTBJ.jpg	C	5	2019
+s	Crashing	https://image.tmdb.org/t/p/w185/iImLsPrc45QjbyFxqEY3Yk21JFr.jpg	C	5	2017
+s	Crazy Delicious		C	5	2020
+s	Crazy Ex-Girlfriend	https://image.tmdb.org/t/p/w185/pvYh3fdrRvreWmqw4onWJJmRXf5.jpg	C	5	2015
+s	Crazy Love	https://image.tmdb.org/t/p/w185/nhhfvJRIXC5a7d5eOZOhu1vrTWG.jpg	C	5	2022
+s	Creepshow	https://image.tmdb.org/t/p/w185/fassm77VqtSDHv9x17eJ3DkGVml.jpg	C	5	2019
+s	Crepúsculo de Um Crime	https://image.tmdb.org/t/p/w185/sbk5nOGoENOXbQkHnfkg4r1e6fV.jpg	C	5	2019
+s	Crepúsculo dos Deuses	https://image.tmdb.org/t/p/w185/y9kUngo5ACIU6UJXsJrS0x0950W.jpg	C	5	2024
+s	Crescendo		C	5	2016
+s	Criadas e Malvadas	https://image.tmdb.org/t/p/w185/gn61HHk9KRa9RKeFCz476EqLR61.jpg	C	5	2013
+s	Criadores de Diversão	https://image.tmdb.org/t/p/w185/cCsBAUska0KY9Z5j64Yc1RuCjlX.jpg	C	5	2022
+s	Criadores de Supercarros	https://image.tmdb.org/t/p/w185/ik8ypnpPNKpzE2k8d2unyEeLwj6.jpg	C	5	2016
+s	Criadores do Futuro	https://image.tmdb.org/t/p/w185/yo3CzTvtmrgKB3H121fJZZN5O0e.jpg	C	5	2017
+s	Criando Dion	https://image.tmdb.org/t/p/w185/tCn2frHycvjdz8HiEBvbTvKj2Cf.jpg	C	6	2019
+s	Criaturas Estranhas	https://image.tmdb.org/t/p/w185/7U0agXw5q8lKxYcRv9zO1eXtYHn.jpg	C	6	2015
+s	Criaturas Misteriosas com Forrest Galante	https://image.tmdb.org/t/p/w185/2fzA5PZNw4bemKu5EdLpbStLGgy.jpg	C	6	2021
+s	Criaturinhas	https://image.tmdb.org/t/p/w185/z5zajY25wQRFWnpH05YAjlNpZ08.jpg	C	6	2024
+s	Crime Cruel	https://image.tmdb.org/t/p/w185/ys7l6zoWCiCqPSCSjlV1Sxs77jS.jpg	C	6	2017
+s	Crime de uma Dinastia: O Caso Murdaugh	https://image.tmdb.org/t/p/w185/affclX4VpJo18y7Oq3OZj5DIqIJ.jpg	C	6	2025
+s	Crime em Tempo Real	https://image.tmdb.org/t/p/w185/l1FkdVhded2l4qLa16PSU9Z7EU7.jpg	C	6	2022
+s	Crime Scene Zero	https://image.tmdb.org/t/p/w185/dn063T8HejPlTXCel6RsXp2Kxjz.jpg	C	6	2025
+s	Crimes do Colarinho Branco	https://image.tmdb.org/t/p/w185/lXTp46LOqMV19WxN8cTUnnV4N96.jpg	C	6	2009
+s	Crimes Graves	https://image.tmdb.org/t/p/w185/3ez2bo2myh0Hiybo5gZOl01bYdl.jpg	C	6	2012
+s	Crimes Misteriosos: Quem Matou Jeffrey Epstein		C	6	2020
+s	Crimes na Cabana	https://image.tmdb.org/t/p/w185/8wwOTi9pSIsDjEHa87oUpsFt5hu.jpg	C	6	2024
+s	Crimes no Vale do Silício	https://image.tmdb.org/t/p/w185/dnqCCS6Gvrml0Qj9vWX5r6bg1Pc.jpg	C	6	2026
+s	Crimes que Abalaram o Mundo	https://image.tmdb.org/t/p/w185/umkIyMu4Z6g7kxFkMm1ZmvfZRkN.jpg	C	6	2020
+s	Crimes que Viralizaram	https://image.tmdb.org/t/p/w185/aqy23g0PHRW32X60CHoxkYJJJ4E.jpg	C	6	2020
+s	Criminal - Alemanha	https://image.tmdb.org/t/p/w185/x2wmWc43NNd0wzb9KA8N3svIEFF.jpg	C	6	2019
+s	Criminal - Espanha	https://image.tmdb.org/t/p/w185/89denc4U2Uq47DkOMqXL8fS0OEO.jpg	C	6	2019
+s	Criminal - França	https://image.tmdb.org/t/p/w185/yZSJQtLqd5pfPwkF3XdUiHZke6L.jpg	C	6	2019
+s	Criminal Minds	https://image.tmdb.org/t/p/w185/trZTeHWcWDn6adkBBuSwfIhxAJn.jpg	C	6	2005
+s	Criminal Minds: Beyond Borders	https://image.tmdb.org/t/p/w185/yZXvir0d00Cn9j6Ht2fkEpauupB.jpg	C	6	2016
+s	Criminal- UK	https://image.tmdb.org/t/p/w185/4WOdzg0BHuGLyB7lSj1rHFYEU2G.jpg	C	6	2019
+s	Criminosos	https://image.tmdb.org/t/p/w185/qbtet97EtBaCwhw5gab1hokoQNJ.jpg	C	6	2024
+s	Crise em Seis Cenas	https://image.tmdb.org/t/p/w185/goFDvIcldeTGVNOa1Bz6F1CCGHx.jpg	C	6	2016
+s	Crisálida	https://image.tmdb.org/t/p/w185/koydFyEaJBTa4gzK7VmF3MWbN0Q.jpg	C	6	2019
+s	Critter Fixers: Hospital Veterinário	https://image.tmdb.org/t/p/w185/jCJswUdHx1magEWhIei9R7DV7.jpg	C	6	2020
+s	Cromañon: A Noite do Incêndio	https://image.tmdb.org/t/p/w185/6B5MR1x8QaqV7TU0VyvlxpyK7dS.jpg	C	6	2024
+s	Cronicas da Deusa Gato	https://image.tmdb.org/t/p/w185/gKoea05HfKVd2VJ7PRVCkiUnA2Z.jpg	C	0	2011
+s	Croods,o Início	https://image.tmdb.org/t/p/w185/fMgw0Bz2lXMnEFdirxBX2HdjACp.jpg	C	6	2015
+s	CROSS ANGE Rondo of Angel and Dragon		C	0	
+s	Cross Game	https://image.tmdb.org/t/p/w185/zxB623CNBYJb5ibsA85QmQopotY.jpg	C	6	2009
+s	Crossing Lines	https://image.tmdb.org/t/p/w185/ow8RQrZJUQfOeR5alsj9OAXoxic.jpg	C	6	2013
+s	Crossing Swords	https://image.tmdb.org/t/p/w185/dMTW0ibDvi4Wo2DbFWAo2iO7AAf.jpg	C	6	2020
+s	Crossover	https://image.tmdb.org/t/p/w185/fp9J5aw4ptAHMACwCmzLw36EGCk.jpg	C	6	2023
+s	Cruel Summer	https://image.tmdb.org/t/p/w185/x7CMVS7kjWJFdt1wdtj5rdvTwss.jpg	C	6	2021
+s	Crushology 101	https://image.tmdb.org/t/p/w185/tq4W5HzpvOAGkQyafBBQSQrs2Wz.jpg	C	6	2025
+s	Crutch	https://image.tmdb.org/t/p/w185/9tDDG9mLfhJmqOyvolWneeF6Y1g.jpg	C	6	2025
+s	Crystal Lake	https://image.tmdb.org/t/p/w185/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg	C	6	2026
+s	Crystal Lake (2026)	https://image.tmdb.org/t/p/w185/sIj9WcA1LkcjGbYjrbfV3pGegbF.jpg	C	6	2026
+s	Crônicas de Arthdal	https://image.tmdb.org/t/p/w185/96hs3Yz7bjeiRchsCVoogZ9WQ9M.jpg	C	6	2019
+s	Crônicas de Metal Hurlant	https://image.tmdb.org/t/p/w185/m5GXXqXemWtinkIllv23Uia1VTM.jpg	C	6	2012
+s	Crônicas de São Francisco		C	6	
+s	Crônicas de um Aristocrata em Outro Mundo	https://image.tmdb.org/t/p/w185/zPuT9PlTQ8gympp72OzjBM80pgp.jpg	C	6	2023
+s	CSI Miami: Casos Reais	https://image.tmdb.org/t/p/w185/3MHy5sZwTKNYfQRfs91DxuFDa1Q.jpg	C	0	2024
+s	CSI: Cyber	https://image.tmdb.org/t/p/w185/p56xB5YJDeYaGGOaYFtsjWycTYl.jpg	C	0	2015
+s	CSI: Investigação Criminal	https://image.tmdb.org/t/p/w185/1OOXYxrLLupCiUP78fDVGwaq0As.jpg	C	0	2000
+s	CSI: Miami	https://image.tmdb.org/t/p/w185/uMLbHU7a7RWTg1vacCNtHnnzbPU.jpg	C	0	2002
+s	CSI: Nova York	https://image.tmdb.org/t/p/w185/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg	C	0	2004
+s	CSI: Vegas	https://image.tmdb.org/t/p/w185/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg	C	0	2021
+s	Cuba Libre	https://image.tmdb.org/t/p/w185/cvkiJkZtyOqoS3FOdlXzzr7d6Ks.jpg	C	6	2022
+s	Cube x Cursed x Curious (C³)	https://image.tmdb.org/t/p/w185/ykN5y5EMM35cXMTg4noiWIvK0ML.jpg	C	6	2011
+s	Cucumber	https://image.tmdb.org/t/p/w185/baCOB8P4yeOtqubCNFdNVtVBhHP.jpg	C	6	2015
+s	Cuidado com o Anjo	https://image.tmdb.org/t/p/w185/sO1RyZAHbLw9FOPcN6qFFWkCuOF.jpg	C	6	2008
+s	Cultural Exchange with a Game Centre Girl	https://image.tmdb.org/t/p/w185/gUJ9aChrCzf2yCCEj9M7dNRxcnZ.jpg	C	6	2025
+s	Cumbia Ninja	https://image.tmdb.org/t/p/w185/6SDqqVnWnVrOM6tQp1VGPpYNDl0.jpg	C	6	2013
+s	Cupertino	https://image.tmdb.org/t/p/w185/70AhJpOqU2oKyQF2paJA764CSje.jpg	C	6	2026
+s	Cuphead: A Série	https://image.tmdb.org/t/p/w185/qI8jy4kXyQmIZWFvyjQO8nxIez4.jpg	C	6	2022
+s	Cupid’s Chocolates S2		C	6	
+s	Cupom Mania		C	6	2011
+s	Curon	https://image.tmdb.org/t/p/w185/vmNpI4C0LDfWGiSYWyKLVkCSaOi.jpg	C	6	2020
+s	Cursed - A Lenda do Lago	https://image.tmdb.org/t/p/w185/xvNHCHbpK26T5gDrJIOWN7JVGfQ.jpg	C	6	2020
+s	Cursed Films	https://image.tmdb.org/t/p/w185/qrdhQ2jVx8Ewu33ahp7HbhT1hHn.jpg	C	6	2020
+s	Curta Essa com Zac Efron	https://image.tmdb.org/t/p/w185/j2fJGp3MBgVvkpKx68H1pFZ28iC.jpg	C	6	2020
+s	Curto Circuito	https://image.tmdb.org/t/p/w185/7JvcjEivcVZDQ8Bk6UH0v15rMvb.jpg	C	6	1985
+s	Cuspirei Em Seus Túmulos	https://image.tmdb.org/t/p/w185/3SllfEHHHsOaMMcNEAKUADu5k2d.jpg	C	6	2024
+s	Custe o que Custar	https://image.tmdb.org/t/p/w185/sneYTU5eo7BNShFFsy5rEH8cGCk.jpg	C	6	2026
+s	Cute High Earth Defense Club LOVE!	https://image.tmdb.org/t/p/w185/iT30nyH7OJtXxoLk1lJtLimVQu.jpg	C	6	2015
+s	Cuticle Detective Inaba		C	6	
+s	Cutie Honey	https://image.tmdb.org/t/p/w185/rh6bZ3aD1qVKeF8w21NewZH7jDM.jpg	C	0	2018
+s	Cyberchase: A Corrida do Espaço	https://image.tmdb.org/t/p/w185/rNBxZw1GqLkt8FB9TL9p9jSEBl8.jpg	C	6	2002
+s	Cyberpunk: Mercenários	https://image.tmdb.org/t/p/w185/nWvAY8yHE873adMws83XqBPf7W2.jpg	C	6	2022
+s	Cycle of Sin	https://image.tmdb.org/t/p/w185/f9EvPS3aFAwjXPEBq3xwqZBra04.jpg	C	6	2026
+s	Cyclops Shoujo Saipuu	https://image.tmdb.org/t/p/w185/j9h1MKl8G2D88sX67xNoVaJe2e6.jpg	C	6	2013
+s	Câmera Entre Balas	https://image.tmdb.org/t/p/w185/tqHx4riqBrqs48v7UuV0gfCnQ3S.jpg	C	6	2025
+s	Cães de Berlim	https://image.tmdb.org/t/p/w185/Aq61haNuUjoqQxRXbhvXVSB1QN7.jpg	C	6	2018
+s	Cães de Caça	https://image.tmdb.org/t/p/w185/uFNHrunRIlyzRlRS7c9InUVgFDa.jpg	C	6	2023
+s	Cãezinhos no Passeio	https://image.tmdb.org/t/p/w185/hwlWcwKHdOOmu9DUNfZtanLAGoJ.jpg	C	6	2025
+s	Céu Selvagem	https://image.tmdb.org/t/p/w185/2vl4JTWlSnMApi8sdq7LRHHdRRc.jpg	C	6	2025
+s	Círculo de Fogo: The Black	https://image.tmdb.org/t/p/w185/4q1GGq86k5xmd9WJ30R3i6px1Yv.jpg	C	6	2021
+s	Círculo Fechado	https://image.tmdb.org/t/p/w185/rIkBQg9c15lw6ydUFUotHqH7BI0.jpg	C	6	2023
+s	Código do Silêncio	https://image.tmdb.org/t/p/w185/fV6OTF3EaBVOxLnEGqwV8ItrO3F.jpg	C	6	2025
+s	Código Negro	https://image.tmdb.org/t/p/w185/3T1b6YK6vLrZoLZC5hd65ZuRLq8.jpg	C	6	2015
+s	Cúmplices de um Resgate	https://image.tmdb.org/t/p/w185/nZJcJJ8ZSItxZZOb70mKVXs0TyX.jpg	C	6	2002
+s	Çirkin		C	6	

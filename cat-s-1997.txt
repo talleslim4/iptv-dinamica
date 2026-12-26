@@ -1,0 +1,33 @@
+s	101 Dálmatas: A Série	https://image.tmdb.org/t/p/w185/A7gzczpkPO68KAtecmJSWZchZce.jpg	%23	0	1997
+s	A Alma Não Tem Cor	https://image.tmdb.org/t/p/w185/dpENsjYw8JaViyj9BOFdCuvK6EP.jpg	A	0	1997
+s	A Chama de Recca	https://image.tmdb.org/t/p/w185/wFxZGM7nS7O7sBpboPWXDPxq3x4.jpg	A	0	1997
+s	A Indomada	https://image.tmdb.org/t/p/w185/qa3DYa4aA71kdxP1wIvy1kQLxGI.jpg	A	2	1997
+s	A Vaca e o Frango	https://image.tmdb.org/t/p/w185/6Mbi0VjgMJvGkblSkhed5fOcB69.jpg	A	4	1997
+s	Aika	https://image.tmdb.org/t/p/w185/9i5tejp6j1Qf01UjBZURs6Yku8r.jpg	A	6	1997
+s	Ana Pimentinha	https://image.tmdb.org/t/p/w185/7UcKjOziAGzLWuj6GD5z94cshib.jpg	A	8	1997
+s	Anjo Mau	https://image.tmdb.org/t/p/w185/hN9pF4XjjpUE6Ik1VFdCB9baWyv.jpg	A	9	1997
+s	As Aventuras do Batman	https://image.tmdb.org/t/p/w185/waIHYzicBTUDBJQ3qdChcu1uK9e.jpg	A	10	1997
+s	As Novas Aventuras do Batman	https://image.tmdb.org/t/p/w185/waIHYzicBTUDBJQ3qdChcu1uK9e.jpg	A	11	1997
+s	Berserk	https://image.tmdb.org/t/p/w185/qsxalXLXwGqjlxG6PXfVeXYIMeu.jpg	B	1	1997
+s	Buffy: A Caça-Vampiros	https://image.tmdb.org/t/p/w185/kptDNMjnrZl4DnF4OdpqovsYdea.jpg	B	4	1997
+s	Buttobi!! CPU	https://image.tmdb.org/t/p/w185/A17BCb2yDrj5biBLEADG4bFOgdQ.jpg	B	4	1997
+s	Caillou	https://image.tmdb.org/t/p/w185/owEulie4od308GZd2jTVaX1Y0OP.jpg	C	0	1997
+s	Esmeralda	https://image.tmdb.org/t/p/w185/lSQZj3JatF1wlqZJFITtIFhRxyG.jpg	E	1	1997
+s	Eu Sou o Máximo	https://image.tmdb.org/t/p/w185/cnMXDncKdt8EGn4qabqz4WxynK2.jpg	E	2	1997
+s	Franklin	https://image.tmdb.org/t/p/w185/ep0ol2okz8IB8T0LxhfJMXvJ3Mk.jpg	F	2	1997
+s	Hora do Recreio	https://image.tmdb.org/t/p/w185/uWF1Mr32mgERhT6AVC59rk5Ibig.jpg	H	2	1997
+s	Johnny Bravo	https://image.tmdb.org/t/p/w185/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg	J	0	1997
+s	La Femme Nikita	https://image.tmdb.org/t/p/w185/pFao5i4giBsGl7QQBXi7oMUPzCn.jpg	L	0	1997
+s	Mandacaru	https://image.tmdb.org/t/p/w185/42obzyVI47EC89JnkSN3uJwdHLr.jpg	M	1	1997
+s	Night Warriors: Darkstalkers Revenge	https://image.tmdb.org/t/p/w185/33fW2eJKFwf9mKHeuA9Agtw2Dzl.jpg	N	1	1997
+s	O Iluminado	https://image.tmdb.org/t/p/w185/wzPRTPYMiGqOdXooX3VRyls75Oc.jpg	O	1	1997
+s	O Rei Do Pedaço	https://image.tmdb.org/t/p/w185/g76WniUEGwagikUoYLxcZZfpkgV.jpg	O	3	1997
+s	Olhar de Mulher	https://image.tmdb.org/t/p/w185/aOqmIfovFtLyJY7iKiWwFAvLpcL.jpg	O	5	1997
+s	Oz	https://image.tmdb.org/t/p/w185/oTQ9PUnCgf9CimYeWuDGp8iaT07.jpg	O	8	1997
+s	Pokémon	https://image.tmdb.org/t/p/w185/ck1nfqYxMkiGvBVztIuM6b7fHoC.jpg	P	2	1997
+s	Por Amor	https://image.tmdb.org/t/p/w185/5PgrVl41V6aH3vhbEO4oYtuK6Xq.jpg	P	2	1997
+s	Shoujo Kakumei Utena	https://image.tmdb.org/t/p/w185/pOjDuclpsWGV13Nj7XtZukuZj6f.jpg	S	3	1997
+s	South Park	https://image.tmdb.org/t/p/w185/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg	S	5	1997
+s	Spawn - O Soldado do Inferno	https://image.tmdb.org/t/p/w185/q1tEwxKoFBhhA9zjjFqgKOZ0A2.jpg	S	5	1997
+s	Stargate SG-1	https://image.tmdb.org/t/p/w185/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg	S	5	1997
+s	Vampire Princess Miyu	https://image.tmdb.org/t/p/w185/A5Ro3RpFXAWiV5Ntk7BoMcDcSUE.jpg	V	0	1997

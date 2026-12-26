@@ -1,0 +1,86 @@
+s	A Garota do Blog	https://image.tmdb.org/t/p/w185/sbxqT0TixODWRYzuaw6JFba0KKO.jpg	A	1	2007
+s	A Mulher Biônica	https://image.tmdb.org/t/p/w185/nMS1jJPLh7tsWAiqAqeKZz8VW0H.jpg	A	3	2007
+s	A Princesa Assassina	https://image.tmdb.org/t/p/w185/9jy4PvYezI6GhWeJHtoCKNrN38A.jpg	A	3	2007
+s	Acorrentada	https://image.tmdb.org/t/p/w185/bvjnXHvPtpg4oM4tsFt2eaiTuQp.jpg	A	5	2007
+s	Afro Samurai	https://image.tmdb.org/t/p/w185/1wif9a57obZA5N1UujiluoUahkI.jpg	A	5	2007
+s	Amigas & Rivais	https://image.tmdb.org/t/p/w185/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg	A	7	2007
+s	Bakugan	https://image.tmdb.org/t/p/w185/3Dsq2LRSja4sZrekqivZOR4h1Nz.jpg	B	0	2007
+s	Bamboo Blade	https://image.tmdb.org/t/p/w185/dH8eCmfiYZiTmrpw412goPm7xpC.jpg	B	0	2007
+s	Big Bang: A Teoria	https://image.tmdb.org/t/p/w185/1oODZKc1dpQZvtZPaZVWR11dzEI.jpg	B	2	2007
+s	Boris	https://image.tmdb.org/t/p/w185/jPZe3X3mfQdqtWMLlTg8VYB8y5N.jpg	B	3	2007
+s	Burn Notice: Operacao Miami	https://image.tmdb.org/t/p/w185/aXG2Jx9Ft4lmZWw4lL6eKSybeaE.jpg	B	4	2007
+s	Café do Príncipe	https://image.tmdb.org/t/p/w185/cwkw3P2o2gwEuvZswDd6DK1YmFI.jpg	C	0	2007
+s	Californication	https://image.tmdb.org/t/p/w185/jPqOY8cq9KXQN4bD7zJGHCNvcb4.jpg	C	0	2007
+s	Chowder	https://image.tmdb.org/t/p/w185/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg	C	3	2007
+s	Chuck	https://image.tmdb.org/t/p/w185/vEZvGVVMjk1TRs59nfypTI5lAXj.jpg	C	3	2007
+s	Cinco Dias	https://image.tmdb.org/t/p/w185/snxF5IzrNUua7noFCp2rGWsxpb4.jpg	C	3	2007
+s	Clannad	https://image.tmdb.org/t/p/w185/cfhHgzzcpYjBzDGfiJJ3y6QBaUA.jpg	C	3	2007
+s	Claymore	https://image.tmdb.org/t/p/w185/aIdsCf6XAzR2AmylK8PF22RUw1D.jpg	C	3	2007
+s	Damages	https://image.tmdb.org/t/p/w185/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg	D	0	2007
+s	Darker Than Black	https://image.tmdb.org/t/p/w185/34afXj0quZcmFmRhoH4BT82uVIT.jpg	D	0	2007
+s	Deltora Quest	https://image.tmdb.org/t/p/w185/tz4DRWdlL79TyMLNPz89nQkYe6w.jpg	D	1	2007
+s	Desejo Proibido	https://image.tmdb.org/t/p/w185/jWDIAVWrgRGtMKxe1nb14eU8sGi.jpg	D	1	2007
+s	Destilando Amor	https://image.tmdb.org/t/p/w185/L3MPoQSvfbHZAJEdskXTM1vdHi.jpg	D	2	2007
+s	Dinossauro Rei	https://image.tmdb.org/t/p/w185/o6tV6JzuiM26mpzzalkq5Xo9zrX.jpg	D	2	2007
+s	Duas Caras	https://image.tmdb.org/t/p/w185/xZpHdhEMnN5HRvhUuNUP2OL001P.jpg	D	4	2007
+s	Dá Cá	https://image.tmdb.org/t/p/w185/1ZL1OV57BXM6FjbDiMkKBfAwl98.jpg	D	4	2007
+s	EF - A Tale of Memories	https://image.tmdb.org/t/p/w185/cx5A0on1ZXhdnJmOO08KcbXzKQj.jpg	E	0	2007
+s	Gakuen Utopia Manabi Straight!	https://image.tmdb.org/t/p/w185/kfbfOuMTiNPepY6WkSyOsR8rx76.jpg	G	0	2007
+s	Ghost Hound	https://image.tmdb.org/t/p/w185/afpSaASwM3OzRYxFFcKY8KggolK.jpg	G	0	2007
+s	Gurren Lagann	https://image.tmdb.org/t/p/w185/geFiRX5g4nHNaw0uvA9wHZfPWIS.jpg	G	2	2007
+s	Hayate No Gotoku	https://image.tmdb.org/t/p/w185/4ljW1dS3EoTvf00Niq5GyeIPCyh.jpg	H	0	2007
+s	Heartland	https://image.tmdb.org/t/p/w185/uc2gtWczT58BiAUJWFz9P5aZmNF.jpg	H	0	2007
+s	Hotelier	https://image.tmdb.org/t/p/w185/bkO9OFHymiEYCDjHas0S8SGJsQ2.jpg	H	2	2007
+s	Kaibutsu Oujo	https://image.tmdb.org/t/p/w185/ArCdlSghK94kf5qgkwX9Le843Q0.jpg	K	0	2007
+s	Kaiji	https://image.tmdb.org/t/p/w185/5xrFchDg4yKEux9YPcw4l9vT3Gf.jpg	K	0	2007
+s	Kaze No Stigma	https://image.tmdb.org/t/p/w185/846dVxRSvw4EJFG2SplqXXudH5C.jpg	K	0	2007
+s	KimiKiss Pure Rouge	https://image.tmdb.org/t/p/w185/naUpOu9yGGczI7p5uxgAdITA4LC.jpg	K	0	2007
+s	Kingdom	https://image.tmdb.org/t/p/w185/c0kLtHi4K08asQkj48CWLxS3YY.jpg	K	1	2007
+s	Kiss Dum: Engage Planet	https://image.tmdb.org/t/p/w185/c7KAeDmqfPU28JW6fLDU9glfNMA.jpg	K	1	2007
+s	Kodomo No Jikan	https://image.tmdb.org/t/p/w185/w6BeXOpOkP3lF0uHw99nUiWbAzb.jpg	K	1	2007
+s	Koutetsushin Jeeg	https://image.tmdb.org/t/p/w185/yL09A3PeMWeNArNYpDd8iD7Y8a8.jpg	K	1	2007
+s	Kyoshiro to Towa no Sora	https://image.tmdb.org/t/p/w185/iDq52wxtyxNkB2jcfgohmiZNRA8.jpg	K	1	2007
+s	Lalola		L	0	2007
+s	Les Miserables	https://image.tmdb.org/t/p/w185/17IPKO2OCc3djgK1clCOcKk4ggA.jpg	L	1	2007
+s	Life	https://image.tmdb.org/t/p/w185/4zTDeRJxdMqH3Si2fIZjQi44k17.jpg	L	1	2007
+s	Lovely Complex	https://image.tmdb.org/t/p/w185/upz1NpOpWo4coEicGFKb2VwWhmV.jpg	L	2	2007
+s	Lucky Star	https://image.tmdb.org/t/p/w185/dJWzzeCuqMMbVyTbIfpa30AUDTW.jpg	L	2	2007
+s	MAD	https://image.tmdb.org/t/p/w185/lpMdJzQUD0gXafoFo5L92DNg9QU.jpg	M	0	2007
+s	Mad Men: Inventando Verdades	https://image.tmdb.org/t/p/w185/wa7b51oQx1cFPUEMpNsb4b4c6Lu.jpg	M	0	2007
+s	Maria Esperança	https://image.tmdb.org/t/p/w185/hrZOjFBPPSk9Ov2u1zzLCkw0hsK.jpg	M	1	2007
+s	Minami-ke	https://image.tmdb.org/t/p/w185/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg	M	3	2007
+s	Mononoke	https://image.tmdb.org/t/p/w185/g2Hm6h1tQU0w0A1wH7gwB4tH7e7.jpg	M	4	2007
+s	Moonlight	https://image.tmdb.org/t/p/w185/3rWk9g0Oup5WHcrpjvw5zW1WhLc.jpg	M	5	2007
+s	Moribito: O Guardião do Espírito	https://image.tmdb.org/t/p/w185/rsn6ukPDA0NRt8qIilAFY59fhHn.jpg	M	5	2007
+s	Moyashimon	https://image.tmdb.org/t/p/w185/A8swodH66BGLr8vLRFdZ4mQQvEN.jpg	M	5	2007
+s	Naruto Shippuden	https://image.tmdb.org/t/p/w185/nRJmByfK9XdtOY73VArcN8KpKVs.jpg	N	0	2007
+s	Nodame Cantabile	https://image.tmdb.org/t/p/w185/7KE73lnzBFV1kdpAYaI9Ok8Bkpf.jpg	N	1	2007
+s	o Carneiro	https://image.tmdb.org/t/p/w185/sFWtf3oArii0hIe9nNb2w161qgy.jpg	O	8	2007
+s	O Segredo dos Animais: A Série	https://image.tmdb.org/t/p/w185/9O988PZT6hOyA9Pqb14YAEA1r6C.jpg	O	4	2007
+s	Ookiku Furikabutte	https://image.tmdb.org/t/p/w185/mXj8IzaAovQGYpUujMkZ4Fe9GWO.jpg	O	5	2007
+s	Os Feiticeiros de Waverly Place	https://image.tmdb.org/t/p/w185/ifRCJhpboIIVN0CJxLNmj3jSp42.jpg	O	6	2007
+s	Paraíso Tropical	https://image.tmdb.org/t/p/w185/1njDNkBHYLL7LS6KmvAsmxqnMxD.jpg	P	0	2007
+s	Pesadelo na Cozinha com Gordon Ramsey	https://image.tmdb.org/t/p/w185/cvbESziD9WO08moXU50D7srJP1B.jpg	P	1	2007
+s	Phineas e Ferb	https://image.tmdb.org/t/p/w185/cu2nJgERq8ZmRUlBFPsamdJb7rh.jpg	P	1	2007
+s	Private Practice	https://image.tmdb.org/t/p/w185/6cjr5eZX4Rxd0p1UsDURACcXt2W.jpg	P	3	2007
+s	Quando Toca o Sino	https://image.tmdb.org/t/p/w185/uokkBeC1VP8GWWV9M82O6rRh0W.jpg	Q	0	2007
+s	RBD: A Família	https://image.tmdb.org/t/p/w185/v3bH1I62J7LW5NNy9MhDJ82ux2K.jpg	R	0	2007
+s	Regras do Amor	https://image.tmdb.org/t/p/w185/zvgVTUnT7Dlo7VLmGhfdVhUL4bI.jpg	R	1	2007
+s	Romeo x Julieta	https://image.tmdb.org/t/p/w185/ePfk141oZ4Wra3vAsudDjfEE0qs.jpg	R	0	2007
+s	School Days	https://image.tmdb.org/t/p/w185/cBQEXNsxQrecTazuzwBIglWzKd6.jpg	S	1	2007
+s	Sete Pecados	https://image.tmdb.org/t/p/w185/gKa1lU1OPq7v4n65cmDf64Byvv4.jpg	S	2	2007
+s	Seto no Hanayome	https://image.tmdb.org/t/p/w185/vnsw0EjrTTDAH269Ge86LdlHfFU.jpg	S	2	2007
+s	Shaun, o Carneiro	https://image.tmdb.org/t/p/w185/sFWtf3oArii0hIe9nNb2w161qgy.jpg	S	3	2007
+s	Shigurui	https://image.tmdb.org/t/p/w185/mKldGIqfbsYftjLiGrqxxVqFlky.jpg	S	3	2007
+s	Shining Tears X Wind	https://image.tmdb.org/t/p/w185/3lfzNR5LSqSEurftpGvARDoIEun.jpg	S	3	2007
+s	Shugo Chara!	https://image.tmdb.org/t/p/w185/cP1oeOZCDv1KlQcaV7IpDAUpoFc.jpg	S	3	2007
+s	Skins - Juventude à flor da pele	https://image.tmdb.org/t/p/w185/3lINq40kw9T52ipjwN8Rht4rnrj.jpg	S	3	2007
+s	The Tudors	https://image.tmdb.org/t/p/w185/oiRSRTJX5aFrYue4psaDMggdsNK.jpg	T	4	2007
+s	Time Between Dog and Wolf	https://image.tmdb.org/t/p/w185/jNVEILjc7gTZwrQgHA5pHiqv6na.jpg	T	5	2007
+s	Tokyo Majin Gakuen Kenpucho: Tou	https://image.tmdb.org/t/p/w185/1ioIWC6MSGU0J7FhZgfyjvzkFnh.jpg	T	5	2007
+s	Toma Lá, Dá Cá	https://image.tmdb.org/t/p/w185/1ZL1OV57BXM6FjbDiMkKBfAwl98.jpg	T	5	2007
+s	Um Toque de Vida		U	0	2007
+s	Unmasked	https://image.tmdb.org/t/p/w185/fF2QHe3cSZpU5sRSik4TZsrRxNW.jpg	U	1	2007
+s	Victoria	https://image.tmdb.org/t/p/w185/rgT6RUEbmUOyl9sx0DrtsIg9Lsh.jpg	V	0	2007
+s	Wangan Midnight	https://image.tmdb.org/t/p/w185/f9kBeRotr3tNvEpLtRBWzQUC59i.jpg	W	0	2007
+s	Zombie-Loan	https://image.tmdb.org/t/p/w185/lcfubN14JxIFpUjtG03xdhp4GTQ.jpg	Z	0	2007

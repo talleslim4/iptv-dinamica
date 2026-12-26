@@ -1,0 +1,23 @@
+s	A Pequena Sereia	https://image.tmdb.org/t/p/w185/wrdVQhUeswpZiRmNU2zK1pHP5wH.jpg	A	3	1992
+s	A Turma do Pateta	https://image.tmdb.org/t/p/w185/ne45TYziIFTE2Y12ogLlWGzUNdN.jpg	A	4	1992
+s	Batman: A Série Animada	https://image.tmdb.org/t/p/w185/nmL9VZi6eTX1zhhGRUVMOycS7bx.jpg	B	1	1992
+s	Beakman's World: O Mundo de Beakman	https://image.tmdb.org/t/p/w185/x6wXEkbyhwh98kFWPtfjn5EdVHu.jpg	B	1	1992
+s	Bucky O'Hare and the Toad Wars	https://image.tmdb.org/t/p/w185/6uMfwciXLDVzcbW09PvyfYWRUGj.jpg	B	4	1992
+s	Clube do Terror	https://image.tmdb.org/t/p/w185/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg	C	3	1992
+s	Coração Selvagem	https://image.tmdb.org/t/p/w185/YfXjfTLrRgrR08LXehtUtJWn0g.jpg	C	5	1992
+s	Desenhos Biblicos	https://image.tmdb.org/t/p/w185/2HXJPrBLRlfTImDRVRdNsbB8m1a.jpg	D	1	1992
+s	Despedida de Solteiro	https://image.tmdb.org/t/p/w185/cTiEQafzkZ3cfwsLfkCLOPaxe8u.jpg	D	2	1992
+s	Deus Nos Acuda	https://image.tmdb.org/t/p/w185/tOgSIfGCUmmMIaHCiKmRH3fi2Fx.jpg	D	2	1992
+s	Heartbeat	https://image.tmdb.org/t/p/w185/naMIm2WuIFcBk2yNWAQcRAhZFyU.jpg	H	0	1992
+s	Highlander: A Série	https://image.tmdb.org/t/p/w185/rlJzuTbdMAa6jOdpKxxTx8KVN88.jpg	H	1	1992
+s	Louco por Você	https://image.tmdb.org/t/p/w185/cjeTWcMs0OUF93c489G3xIx6jFd.jpg	L	2	1992
+s	Maria Mercedes	https://image.tmdb.org/t/p/w185/g2lvFNJkmqubfJdvFOfOyuHX3jM.jpg	M	1	1992
+s	O Clube do Terror	https://image.tmdb.org/t/p/w185/5BO6UporfDKmCD5DhE4P8Msi5yH.jpg	O	0	1992
+s	O Mundo de Beakman	https://image.tmdb.org/t/p/w185/x6wXEkbyhwh98kFWPtfjn5EdVHu.jpg	O	2	1992
+s	Pedra Sobre Pedra	https://image.tmdb.org/t/p/w185/uJnh5xyZliZOIxEpKLIrnQUbI06.jpg	P	1	1992
+s	Perigosas Peruas	https://image.tmdb.org/t/p/w185/q0z76pf629jmTtqR662xoovhnUZ.jpg	P	1	1992
+s	Sailor Moon	https://image.tmdb.org/t/p/w185/zc6RQu0ptwam2Ng1OJJrR62kGxU.jpg	S	0	1992
+s	Tokyo Babylon	https://image.tmdb.org/t/p/w185/5eePOJgFvhEj1YVKxEtr0kfIYKI.jpg	T	5	1992
+s	Vovô e Eu	https://image.tmdb.org/t/p/w185/1Wr4LlPS5DEOTTeZz8PmXXHyRMG.jpg	V	1	1992
+s	X-Men	https://image.tmdb.org/t/p/w185/jRGOY8KvL7hHrJcfKfXe99C4pc5.jpg	X	0	1992
+s	X-Men Serie Animada	https://image.tmdb.org/t/p/w185/jRGOY8KvL7hHrJcfKfXe99C4pc5.jpg	X	0	1992

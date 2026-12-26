@@ -1,0 +1,15 @@
+s	As Aventuras de Tintim	https://image.tmdb.org/t/p/w185/umlovDiFIbnR0mkFsDzmiHoxVOH.jpg	A	10	1991
+s	Darkwing Duck	https://image.tmdb.org/t/p/w185/9AY9vKG4e56HD4szrbJbALMaUAH.jpg	D	0	1991
+s	Doug	https://image.tmdb.org/t/p/w185/fEzGDVHsUlOhU59EKSePobldyIf.jpg	D	4	1991
+s	Família Dinossauros	https://image.tmdb.org/t/p/w185/tmho9KQniTBvsPfJMn60CJQ3akM.jpg	F	0	1991
+s	Família em Obras	https://image.tmdb.org/t/p/w185/1I5dmwZOQaBqvStm6HdIB1nLbA0.jpg	F	0	1991
+s	Felicidade	https://image.tmdb.org/t/p/w185/go3l8u9cyZXotJWqorI8jWW2Jn7.jpg	F	0	1991
+s	Meu Marido	https://image.tmdb.org/t/p/w185/1wHRPA5XuqATz7ILyT8QPw2BajS.jpg	M	3	1991
+s	O Dono do Mundo	https://image.tmdb.org/t/p/w185/1m3Y4iYkpdMXoZ2NypKLqb1Gms2.jpg	O	1	1991
+s	Perdido nas Estrelas	https://image.tmdb.org/t/p/w185/dFv6CtuZgOFBvclyMi6FEPtFm2U.jpg	P	1	1991
+s	Ren e Stimpy		R	1	1991
+s	Rugrats: Os Anjinhos	https://image.tmdb.org/t/p/w185/bMpBRY1btB3lQpUme8V1zOviPPl.jpg	R	2	1991
+s	Super Equipe de Resgate Solbrain		S	6	1991
+s	Taz-Mania	https://image.tmdb.org/t/p/w185/aHEFGrDzaGiuGDPFc0wGKjmP8H.jpg	T	0	1991
+s	Tintin	https://image.tmdb.org/t/p/w185/umlovDiFIbnR0mkFsDzmiHoxVOH.jpg	T	5	1991
+s	Vamp	https://image.tmdb.org/t/p/w185/uIU87AvtHQI8tr3kNvO8aegtQRI.jpg	V	0	1991

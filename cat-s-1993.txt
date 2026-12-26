@@ -1,0 +1,34 @@
+s	2 Cachorros Bobos	https://image.tmdb.org/t/p/w185/8IyAuqj9bInCzd0fDizxYTK2h3f.jpg	%23	0	1993
+s	A Vida Moderna de Rocko	https://image.tmdb.org/t/p/w185/7La4vH5uePT8Nkplyz3NKSxts96.jpg	A	4	1993
+s	Alif - Alif	https://image.tmdb.org/t/p/w185/1AlvcolDeKqpJ0M3CayzYwrhAFO.jpg	A	6	1993
+s	Alif Laila	https://image.tmdb.org/t/p/w185/1AlvcolDeKqpJ0M3CayzYwrhAFO.jpg	A	6	1993
+s	Animaniacs	https://image.tmdb.org/t/p/w185/6Iu6stPN3XSCH0sfBliaeAwU2hM.jpg	A	9	1993
+s	Arquivo X	https://image.tmdb.org/t/p/w185/bA4XkQR5VAuiszhbfDhR0siZgiI.jpg	A	10	1993
+s	As Aventuras de Blinky Bill	https://image.tmdb.org/t/p/w185/zYtRLOo218EegHh2loeJ70jql6J.jpg	A	10	1993
+s	Blinky Bill	https://image.tmdb.org/t/p/w185/zYtRLOo218EegHh2loeJ70jql6J.jpg	B	2	1993
+s	Bonkers: De Astro a Tira	https://image.tmdb.org/t/p/w185/5kcBm2OyCVWAJsu1Enjv7rnZ2Kv.jpg	B	3	1993
+s	Borges	https://image.tmdb.org/t/p/w185/cK4oajKVnciZV1v94CxzRYDoGaa.jpg	B	3	1993
+s	Celia	https://image.tmdb.org/t/p/w185/dDJxMY7HxoqbZhPgh34KljS4aXT.jpg	C	2	1993
+s	Chuck Norris: O Homem da Lei	https://image.tmdb.org/t/p/w185/jGGNZQas9jftcEwj1GHwm2lDakB.jpg	C	3	1993
+s	Droopy, Master Detective		D	4	1993
+s	Fera Ferida	https://image.tmdb.org/t/p/w185/h12BFCn33NccMbFNdMgVlpCEEOL.jpg	F	1	1993
+s	Frasier	https://image.tmdb.org/t/p/w185/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg	F	2	1993
+s	Jornada nas Estrelas: A Nova Missão	https://image.tmdb.org/t/p/w185/wtraXjUqwVAcFiBEM1BywyrxoF4.jpg	J	0	1993
+s	Kung Fu: A Lenda Continua	https://image.tmdb.org/t/p/w185/x6LUqN2g0M3umke5N6SKRzBtzrT.jpg	K	1	1993
+s	Lois & Clark: As Novas Aventuras do Superman	https://image.tmdb.org/t/p/w185/oPdLESpP7aTFQEWY9lx2kWRh471.jpg	L	1	1993
+s	Mulheres de Areia	https://image.tmdb.org/t/p/w185/zxjJx1m2Mz4zf1HtFrtyWzZfw6m.jpg	M	5	1993
+s	Nova York Contra o Crime	https://image.tmdb.org/t/p/w185/mvDqyTpenahxM7ITQfYLX3JIDoM.jpg	N	2	1993
+s	O Mundo é dos Jovens	https://image.tmdb.org/t/p/w185/8nHZYVUSlinmyjIZXD58g7zzUux.jpg	O	2	1993
+s	Perdida no Tempo	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	1	1993
+s	Power Rangers	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Beast Morphers	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Dino Fury	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Forca do Tempo	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers Furia Cosmica	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Power Rangers: Ninja Storm	https://image.tmdb.org/t/p/w185/sfRvYImG1sgYyP8RI1vcOZ3KpS2.jpg	P	3	1993
+s	Sex Appeal	https://image.tmdb.org/t/p/w185/hKrHOPuXZjAzdqt5zTPBFgHluJ7.jpg	S	2	1993
+s	Slam Dunk	https://image.tmdb.org/t/p/w185/jabve6ukmlej2TQu2Q7DOm01DUk.jpg	S	3	1993
+s	Sonho Meu	https://image.tmdb.org/t/p/w185/rHtCgszGmxgHBzf1e7eLF1Lfcph.jpg	S	4	1993
+s	Swat Kats: O Esquadrão Radical	https://image.tmdb.org/t/p/w185/5g4Vp9Sk7YuRrh08NyI7isilktT.jpg	S	6	1993
+s	The Nanny	https://image.tmdb.org/t/p/w185/4syShXMjaPAP3mG81ekhruv94sd.jpg	T	3	1993
+s	TV Colosso	https://image.tmdb.org/t/p/w185/vzVbjj3CdMwtbYI5zBaRpmspqZ4.jpg	T	0	1993

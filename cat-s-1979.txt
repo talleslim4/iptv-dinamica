@@ -1,0 +1,8 @@
+s	Malu Mulher	https://image.tmdb.org/t/p/w185/2FOGOACQrmbIrxrsKKu5g07VkgO.jpg	M	0	1979
+s	Marron Glacé		M	1	1979
+s	Os Gigantes	https://image.tmdb.org/t/p/w185/3grNms2qokoFaNIakTeMizAgazK.jpg	O	6	1979
+s	Pai Herói	https://image.tmdb.org/t/p/w185/i0t899pNu0z9NKe0AkreeRLsksx.jpg	P	0	1979
+s	Plantão de Polícia	https://image.tmdb.org/t/p/w185/2fZlpDMhkmOaa0WGr8pl2zmIESA.jpg	P	2	1979
+s	Scooby-Doo e Scooby-Loo	https://image.tmdb.org/t/p/w185/4Qbn97SvuPScCynn64zOED3uzH3.jpg	S	1	1979
+s	Super Mouse	https://image.tmdb.org/t/p/w185/F4pRvifXeoGveohfHsff6AqLBl.jpg	S	6	1979
+s	The Super Globetrotters		T	4	1979

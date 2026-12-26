@@ -1,0 +1,66 @@
+s	.hack	https://image.tmdb.org/t/p/w185/2NPyujrmZXdnDOlQCMUQ8Nw8uCh.jpg	%23	0	2002
+s	8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes	https://image.tmdb.org/t/p/w185/pAENwk5kSrcPppK8TuxTsW67a0x.jpg	%23	0	2002
+s	A Escuta	https://image.tmdb.org/t/p/w185/taMUpRAnpZzi5yEaDQ45KhKGRyu.jpg	A	1	2002
+s	Ai Yori Aoshi	https://image.tmdb.org/t/p/w185/icMMC28fBvXs2EsXSdrqnDnIxeR.jpg	A	6	2002
+s	As Aventuras de Jimmy Neutron, O Menino Gênio	https://image.tmdb.org/t/p/w185/g0Uaf1MFGTT6p9Zka3YHu6AsGqu.jpg	A	10	2002
+s	Auto Esporte	https://image.tmdb.org/t/p/w185/tgTs2Vd1lmZq9jIA7XiAZZJRMpa.jpg	A	11	2002
+s	Azumanga Daioh	https://image.tmdb.org/t/p/w185/7QTvOTafhP9IraqxzHi4trgPgjd.jpg	A	12	2002
+s	Baby Looney Tunes	https://image.tmdb.org/t/p/w185/l7SLxIuRdyrpIVWSEDBdtxCOSCI.jpg	B	0	2002
+s	Big Brother Brasil	https://image.tmdb.org/t/p/w185/7n7uoEiIcpZkEFNZ83PFPrQzoaR.jpg	B	2	2002
+s	Bright Girls Success	https://image.tmdb.org/t/p/w185/uvBzKheGVwA9tAyrrGHP4AdIsw9.jpg	B	3	2002
+s	Buscando a Lua Cheia	https://image.tmdb.org/t/p/w185/AecYTAKiDXj8z2Sa1ccD5LDtzGm.jpg	B	4	2002
+s	Chobits	https://image.tmdb.org/t/p/w185/slYEhE26dIiYfVKee5MzJSCXwJW.jpg	C	3	2002
+s	Coração de Estudante	https://image.tmdb.org/t/p/w185/s98cSGwltzSK804v8UHxHLmbDGW.jpg	C	5	2002
+s	CSI: Miami	https://image.tmdb.org/t/p/w185/uMLbHU7a7RWTg1vacCNtHnnzbPU.jpg	C	0	2002
+s	Cyberchase: A Corrida do Espaço	https://image.tmdb.org/t/p/w185/rNBxZw1GqLkt8FB9TL9p9jSEBl8.jpg	C	6	2002
+s	Cúmplices de um Resgate	https://image.tmdb.org/t/p/w185/nZJcJJ8ZSItxZZOb70mKVXs0TyX.jpg	C	6	2002
+s	Desaparecidos	https://image.tmdb.org/t/p/w185/7nJsh0nllN1FeW4YeFdxUqITanv.jpg	D	1	2002
+s	Digimon Frontier	https://image.tmdb.org/t/p/w185/hzlqEyPhDURcCXi4snIOdlLdZjo.jpg	D	2	2002
+s	Dinotopia: A Terra dos Dinossauros	https://image.tmdb.org/t/p/w185/jVlT8Zt0DJaiEOYWX8sP2E0z603.jpg	D	3	2002
+s	Dragon Drive	https://image.tmdb.org/t/p/w185/2xL4ePDknC2V4tqqzIxBLLdF8Lz.jpg	D	4	2002
+s	Everwood: Uma Segunda Chance	https://image.tmdb.org/t/p/w185/cmFANetD8BPJh4s2FX0uaGWdl5J.jpg	E	2	2002
+s	Fastlane: Vivendo no Limite		F	0	2002
+s	Full Moon	https://image.tmdb.org/t/p/w185/AecYTAKiDXj8z2Sa1ccD5LDtzGm.jpg	F	2	2002
+s	Gata Selvagem	https://image.tmdb.org/t/p/w185/jxEDUPlaJJ20UzI0woepdfjdUBR.jpg	G	0	2002
+s	Get Backers	https://image.tmdb.org/t/p/w185/rU0plBxW0FkB5zYmuUvZcqH7HY2.jpg	G	0	2002
+s	Ghost in the Shell: Stand Alone Complex	https://image.tmdb.org/t/p/w185/cN5xiie7ZvN5JbXdsl1YA09Sh8i.jpg	G	0	2002
+s	He-Man e os Mestres do Universo	https://image.tmdb.org/t/p/w185/gW4OSQbNLt6Fv2fuALAViqWslOa.jpg	H	0	2002
+s	Ilha Rá-Tim-Bum	https://image.tmdb.org/t/p/w185/yWXnHIHFK0f3cCgP4GeQ62o1Yez.jpg	I	0	2002
+s	Kim Possible	https://image.tmdb.org/t/p/w185/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg	K	0	2002
+s	Kisarazu Cat's Eye	https://image.tmdb.org/t/p/w185/z9uSERpcJag3CsGMBsdBHHVUizQ.jpg	K	1	2002
+s	KND: A Turma do Bairro	https://image.tmdb.org/t/p/w185/5mCYlxhiWzyxjwZsf7uMsg5QiOI.jpg	K	0	2002
+s	La Academia		L	0	2002
+s	Marisol	https://image.tmdb.org/t/p/w185/fBZa4RU6dkOUAHJFLaUGEWQMfTq.jpg	M	1	2002
+s	Mobile Suit Gundam SEED	https://image.tmdb.org/t/p/w185/uyUrtOMfgYMDtaxpggZmavWaXSL.jpg	M	4	2002
+s	Monk: Um Detetive Diferente	https://image.tmdb.org/t/p/w185/e3mVFigU7u7jSM9iSv4wI1slZky.jpg	M	4	2002
+s	Monkey Typhoon	https://image.tmdb.org/t/p/w185/3bayoU8Qk7aocQDpyhfqIFCvmas.jpg	M	4	2002
+s	Mr. Bean: A Série Animada	https://image.tmdb.org/t/p/w185/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg	M	5	2002
+s	Mucha Lucha	https://image.tmdb.org/t/p/w185/w12B6di7moo2otX4X4y3y3gKagz.jpg	M	5	2002
+s	Naruto	https://image.tmdb.org/t/p/w185/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg	N	0	2002
+s	O Beijo do Vampiro	https://image.tmdb.org/t/p/w185/fQsnoRyA9Fd0Zw6AUldw4sxrYyR.jpg	O	0	2002
+s	O Que Há de Novo, Scooby-Doo	https://image.tmdb.org/t/p/w185/72UZkvTLAQJGzlHsjr8AKltnAFI.jpg	O	3	2002
+s	O Quinto dos Infernos	https://image.tmdb.org/t/p/w185/1sG0oKrxY2lr5hxu9t3cwAQ1MeL.jpg	O	3	2002
+s	O Sucesso da Garota Brilhante	https://image.tmdb.org/t/p/w185/uvBzKheGVwA9tAyrrGHP4AdIsw9.jpg	O	4	2002
+s	O Vidente	https://image.tmdb.org/t/p/w185/g9fkTc5cu1Rc43dZVB07s1BQxqz.jpg	O	4	2002
+s	Onegai Teacher	https://image.tmdb.org/t/p/w185/yyFm23BNb9NudC7HvUM0zijGZCh.jpg	O	5	2002
+s	Os Cavaleiros do Zodíaco: A Saga de Hades	https://image.tmdb.org/t/p/w185/8nCfBKaGVftgH65FpKoGFIUNOob.jpg	O	6	2002
+s	Paizões	https://image.tmdb.org/t/p/w185/g5upQNE4wR65cBxCcGypEYHUdBO.jpg	P	0	2002
+s	Piano	https://image.tmdb.org/t/p/w185/s1aZ1IaXoa4LgbC2sT8cLd6qKpW.jpg	P	1	2002
+s	Players	https://image.tmdb.org/t/p/w185/pOzdh78YXRXkkIeNF1KbfHuWnGG.jpg	P	2	2002
+s	Pokémon Crônicas	https://image.tmdb.org/t/p/w185/rpXeBQGUA5FbvyO82tWv8OnBUix.jpg	P	2	2002
+s	Princess Tutu	https://image.tmdb.org/t/p/w185/j3M7bcYD9qq1SmmymRDzKxYLro1.jpg	P	3	2002
+s	Rizelmine	https://image.tmdb.org/t/p/w185/y4v22tWtRbTBh5ArN4J667ALFKa.jpg	R	2	2002
+s	Rose Red - A Casa Adormecida	https://image.tmdb.org/t/p/w185/5GvAUv97OhCLKkoK8ksEeWLhsMc.jpg	R	2	2002
+s	Shinseikiden Maazu	https://image.tmdb.org/t/p/w185/hNLGHUl85GjT1yThL6AOGraxWPC.jpg	S	3	2002
+s	Sonata de Inverno	https://image.tmdb.org/t/p/w185/azS7WUisS4Ay4cPqF8rlJiIo0Sx.jpg	S	4	2002
+s	Spiral Suiri No Kizuna	https://image.tmdb.org/t/p/w185/3Bpo40FzWMFCFcmx66AEPGR42kF.jpg	S	5	2002
+s	Stargate Infinity	https://image.tmdb.org/t/p/w185/fvcZJmspoiAeWNYeVmjfExea1FY.jpg	S	5	2002
+s	Super Campeoes Road To	https://image.tmdb.org/t/p/w185/oLiMci0LZzjMv3YOf0yNgZxqk9B.jpg	S	6	2002
+s	Taken	https://image.tmdb.org/t/p/w185/ooPBolAXa0TwgmJu4sWKnYkh8ej.jpg	T	0	2002
+s	Tenchi Muyo! GXP	https://image.tmdb.org/t/p/w185/quyk1SmAliNbZbDTQ8tAsGkrxO6.jpg	T	0	2002
+s	The Shield: Acima da Lei	https://image.tmdb.org/t/p/w185/AfdZXqqlFsPUEfi6kWWWthxw7Nz.jpg	T	4	2002
+s	The Twelve Kingdoms	https://image.tmdb.org/t/p/w185/5aZdd5SHDnSnjSHR6hDXMHqFW8b.jpg	T	4	2002
+s	Tokyo Underground	https://image.tmdb.org/t/p/w185/kLU6cgNT8V0cwtKj5g0NgsQNRCn.jpg	T	5	2002
+s	Três Espiãs Demais!	https://image.tmdb.org/t/p/w185/5z5NiXdx7z30ZLzthaEyjY6asvF.jpg	T	6	2002
+s	UFO Princess Valkyrie	https://image.tmdb.org/t/p/w185/yl3aRONkLlct2SMgGheyEPiKV8q.jpg	U	0	2002
+s	Witch Hunter Robin	https://image.tmdb.org/t/p/w185/uqsoTTEzLVKUacVR9cqtjqEYEAb.jpg	W	0	2002

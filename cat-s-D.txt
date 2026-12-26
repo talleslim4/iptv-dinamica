@@ -1,0 +1,599 @@
+s	D.B. Cooper: Desaparecimento no Ar	https://image.tmdb.org/t/p/w185/lUuLpCdqQFIW197xGmmf5OK1HjE.jpg	D	0	2022
+s	D.C. Reino e Império	https://image.tmdb.org/t/p/w185/xEZddPPXBFPBtyIj3gjc9sv9pLq.jpg	D	0	2015
+s	D.P Dog Day	https://image.tmdb.org/t/p/w185/ufovksqVTNogMdU5LlCVbJSiMVa.jpg	D	0	2021
+s	D.P.A. - Detetives do Prédio Azul	https://image.tmdb.org/t/p/w185/rrfp63IFXcQLXdR0xlFRwmt2F3h.jpg	D	0	2012
+s	D1ÁR10S	https://image.tmdb.org/t/p/w185/3zkYLNzRBbdRu2fBbWYWFCYTcyV.jpg	D	0	2022
+s	D4DJ	https://image.tmdb.org/t/p/w185/cdwGRZbx3bf1HPGINlztepouVAV.jpg	D	0	2020
+s	Da Cor Do Pecado	https://image.tmdb.org/t/p/w185/u93Sewx6YHaK81K03pWdUqXxabx.jpg	D	0	2004
+s	da Marvel	https://image.tmdb.org/t/p/w185/6MfdrtyKKlGnG3XQgbq7x7V1YMl.jpg	D	4	2017
+s	Da Ponte pra Lá	https://image.tmdb.org/t/p/w185/d5yLnhBBzpG5rvABhu9A3VdK3ll.jpg	D	0	2024
+s	Da Terra à Lua	https://image.tmdb.org/t/p/w185/sSnYvoVT2PYWJbF0aWdUFvLqKhR.jpg	D	0	1998
+s	Da Vinci's Demons	https://image.tmdb.org/t/p/w185/sR8m3EUxmRJi4S9u5sfBDRLce1Z.jpg	D	0	2013
+s	Da África aos EUA: Uma Jornada Gastronômica		D	0	
+s	Dadivas de Campanella	https://image.tmdb.org/t/p/w185/dfhEhfU1phIaiVxEWvCJcFkFWW1.jpg	D	0	2010
+s	Daemons do Reino das Sombras	https://image.tmdb.org/t/p/w185/58p2QB5HFzUHenNicej8ziAkSLz.jpg	D	0	2026
+s	Dagashi Kashi	https://image.tmdb.org/t/p/w185/bFuDrR4cAU6JkAnqeBZu06A4Yp6.jpg	D	0	2016
+s	Dahab Ghali	https://image.tmdb.org/t/p/w185/dlDc7nYOL4W5Qc7laBHNCeWhAjP.jpg	D	0	2024
+s	Dahlia in Bloom Crafting a Fresh Start with Magical Tools	https://image.tmdb.org/t/p/w185/m7Kh9um0MCzIz81ZVTB1dxFtaGT.jpg	D	0	2024
+s	Dahmer: Um Canibal Americano	https://image.tmdb.org/t/p/w185/b0yY2BOCprAI1Ug3JASheUrfATY.jpg	D	0	2022
+s	Dai-Shogun – Great Revolution		D	0	
+s	Daily Lives of High School Boys	https://image.tmdb.org/t/p/w185/gLF5bdnf0oINep5FUcobqviv8U5.jpg	D	0	2012
+s	Daisy Jones & The Six	https://image.tmdb.org/t/p/w185/ltfscPUljehY7IwGG85vij2TEbQ.jpg	D	0	2023
+s	DAKAICHI -I’m being harassed by the sexiest man of the year		D	0	
+s	Dali and the Cocky Prince	https://image.tmdb.org/t/p/w185/2BuwNyTiMjlStKweY1VRIBsusRJ.jpg	D	0	2021
+s	Dallas	https://image.tmdb.org/t/p/w185/jmqo8bgHrhKYPc0RK5F71GHa8rm.jpg	D	0	1978
+s	Damages	https://image.tmdb.org/t/p/w185/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg	D	0	2007
+s	Damas da TV	https://image.tmdb.org/t/p/w185/O3I6f7Co9bsGMBvpu8IKBMvxRT.jpg	D	0	2013
+s	Damnation	https://image.tmdb.org/t/p/w185/rmoUClMYqrQ7EWWQXvgzWcjlb1W.jpg	D	0	2017
+s	DAN DA DAN	https://image.tmdb.org/t/p/w185/vtQug1eOyeU2VXIpNoDF1lTlcH4.jpg	D	0	2024
+s	Dance 100	https://image.tmdb.org/t/p/w185/hD3F4iXS2w8vfkcqSsuvcUJ1m1h.jpg	D	0	2023
+s	Dance Brothers	https://image.tmdb.org/t/p/w185/855MsZTPvlSETzSYwvl5aSrijIY.jpg	D	0	2023
+s	Dance Dance Danseur	https://image.tmdb.org/t/p/w185/yIbb1QjetZka2klNf4fbKpeaDp1.jpg	D	0	2022
+s	Dance with Devils	https://image.tmdb.org/t/p/w185/zO5qNYWmA4lFwxuBJCc6P1mIHfo.jpg	D	0	2015
+s	Dances with the Dragons		D	0	
+s	Danchigai	https://image.tmdb.org/t/p/w185/upCe1lboYysrt8SANIhaHjuEtXQ.jpg	D	0	2015
+s	Dancin' Days	https://image.tmdb.org/t/p/w185/ffMvs0kWV2iMnAR3nSpyMJZNOyU.jpg	D	0	1978
+s	Dando um Tempo com Bert Kreischer	https://image.tmdb.org/t/p/w185/6pGq8TMpkmFjK33tiiOtRWbtHX4.jpg	D	0	2020
+s	Dang!	https://image.tmdb.org/t/p/w185/spCD7BNNI9ULvncVDHReWx4Lomo.jpg	D	0	2026
+s	Danganronpa: The Animation	https://image.tmdb.org/t/p/w185/pMNulQv3b9yaxh09sEkGFn3LiSG.jpg	D	0	2013
+s	Danger & Eggs	https://image.tmdb.org/t/p/w185/3ZugH9DMsxLzhdp81cXLCziQgVq.jpg	D	0	2017
+s	Dani Se	https://image.tmdb.org/t/p/w185/kVGyZfSgHgDyndd8FFQpeTSmgti.jpg	D	0	2021
+s	Dani Who	https://image.tmdb.org/t/p/w185/Ro8UFt3a8nm7hJ3fq9hjQgHSMh.jpg	D	0	2019
+s	Daniel Tigre	https://image.tmdb.org/t/p/w185/4xYEbqOm7AUF3Y6D8cY0jM2yXE9.jpg	D	0	2012
+s	Daniel, o Caçador de Magia	https://image.tmdb.org/t/p/w185/aWMGhbVPbv5skChk6wZALz3PNcO.jpg	D	0	2022
+s	DanMachi: É Errado Tentar Pegar Garotas em uma Masmorra?	https://image.tmdb.org/t/p/w185/eanhJgkvsqGPf5Bot77kjuuZVco.jpg	D	0	2015
+s	Danny Phantom	https://image.tmdb.org/t/p/w185/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg	D	0	2004
+s	Dança no Gelo: Rumo ao Ouro	https://image.tmdb.org/t/p/w185/irrdulKrIPIjUwpZMwdtoo80CLW.jpg	D	0	2026
+s	Dara-san of the Reiwa Era	https://image.tmdb.org/t/p/w185/gYY22ONn1dg8ISPzCRRqSBdcPaA.jpg	D	0	2026
+s	Dare To Love	https://image.tmdb.org/t/p/w185/yittELZuPu4u25HXcYPu4rMK0iq.jpg	D	0	2021
+s	Dark	https://image.tmdb.org/t/p/w185/gw8ZlIXEg6SIx3FgMEQqmBkPYKV.jpg	D	0	2017
+s	Dark Gathering	https://image.tmdb.org/t/p/w185/3Cuja7qMSQi49LUEmcpntv2mOVu.jpg	D	0	2023
+s	DARK MACHINE THE ANIMATION	https://image.tmdb.org/t/p/w185/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg	D	0	2026
+s	Dark Matter	https://image.tmdb.org/t/p/w185/oWYOFBvIMkW64n51uD4mdje6k2u.jpg	D	0	2015
+s	DARK MOON: THE BLOOD ALTAR	https://image.tmdb.org/t/p/w185/qgy4z9HsdotSpVUy44ZMUt7J9tL.jpg	D	0	2026
+s	Dark Winds	https://image.tmdb.org/t/p/w185/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg	D	0	2022
+s	Darker Than Black	https://image.tmdb.org/t/p/w185/34afXj0quZcmFmRhoH4BT82uVIT.jpg	D	0	2007
+s	Darkwing Duck	https://image.tmdb.org/t/p/w185/9AY9vKG4e56HD4szrbJbALMaUAH.jpg	D	0	1991
+s	DARLING in the FRANXX	https://image.tmdb.org/t/p/w185/rR8HgnD9tqFaSiJ69FpruHo9Gm9.jpg	D	0	2018
+s	Darmaduman	https://image.tmdb.org/t/p/w185/yIuXNHjsmPXzQvaV4R1MQryuUFw.jpg	D	0	2022
+s	Darwin's Game	https://image.tmdb.org/t/p/w185/g7stqGU4WYUXyRon46NoNlN3mAY.jpg	D	0	2020
+s	Das Boot - O Barco Inferno No Mar	https://image.tmdb.org/t/p/w185/eXA9Ch2MKz24aUmxGw4ySKDXiCp.jpg	D	0	2018
+s	Das Cinzas ao Trono	https://image.tmdb.org/t/p/w185/kyUT56S7i5OapPpF0iZDlYo6A6J.jpg	D	0	2026
+s	Dash & Lily	https://image.tmdb.org/t/p/w185/mWyMdDcu9otQkcZyfqRytsJHrrD.jpg	D	0	2020
+s	Date A Live	https://image.tmdb.org/t/p/w185/vzaf5B2S00Ww3CwUck9IryUuFqP.jpg	D	0	2013
+s	Dated and Related	https://image.tmdb.org/t/p/w185/wspbyKlcTEhUlzbPCgpZGM80vIy.jpg	D	0	2022
+s	Dating Naked UK	https://image.tmdb.org/t/p/w185/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg	D	0	2024
+s	DAVE	https://image.tmdb.org/t/p/w185/iorStu3DHuscNfQiIyQomvMyO0h.jpg	D	0	2020
+s	David Blaine: Magia Inesperada	https://image.tmdb.org/t/p/w185/uSShdCZONxrBEwyiUT1DMx0Ky5B.jpg	D	0	2025
+s	Dawson's Creek	https://image.tmdb.org/t/p/w185/arT93dBemanftfWTcf9I0JRIlxU.jpg	D	0	1998
+s	Day of the Dead	https://image.tmdb.org/t/p/w185/iBeWa2Ds2uCjTOlMikiBqETsS2X.jpg	D	0	2021
+s	Day One	https://image.tmdb.org/t/p/w185/T6t1N2Z3sZ3vKTn5hKCrhWeeyT.jpg	D	0	2026
+s	Daybreak	https://image.tmdb.org/t/p/w185/AbnOGmAe7harXNwRAz7XywpHr8F.jpg	D	0	2019
+s	Days	https://image.tmdb.org/t/p/w185/p2ZcAwKodFRhUiUpIvG3NgfaUOP.jpg	D	0	2016
+s	Days with My Stepsister	https://image.tmdb.org/t/p/w185/u9Em1XurYnmR0m36VntK6PakxIx.jpg	D	0	2024
+s	DC Super Hero Girls	https://image.tmdb.org/t/p/w185/6F2Sg6IFKdBHNkXd1zIUbenKbnB.jpg	D	0	2019
+s	DC's Legends Of Tomorrow	https://image.tmdb.org/t/p/w185/xS1BsFVT99uywJRjLZh41KZ1MXX.jpg	D	0	2016
+s	De Ator a Cantor	https://image.tmdb.org/t/p/w185/iS8oxzP6GM59D4KmdvwjxSRAJQ4.jpg	D	0	2024
+s	De Belfast ao Paraíso	https://image.tmdb.org/t/p/w185/z8oNlIMorG4pnt6xZSHZhTGyKCl.jpg	D	0	2026
+s	De Bilionário a Presidiário	https://image.tmdb.org/t/p/w185/uxntXFQ6SqY4celQejnUC9y6TQ3.jpg	D	0	2025
+s	De Brutas, Nada		D	0	2020
+s	De Caipira a Mestre Espadachim	https://image.tmdb.org/t/p/w185/eAYuBIJxifz8NRkjQ2n1atpFdHq.jpg	D	0	2025
+s	De Casa Nova	https://image.tmdb.org/t/p/w185/66OzcCYP23at5i6nZ2ev3remUHl.jpg	D	0	2016
+s	De Casa Nova: Cidade Renovada	https://image.tmdb.org/t/p/w185/aSVuorYUvzyfL0USvSI6Hb8uh31.jpg	D	0	2021
+s	De Casa Nova: Oficina do Ben	https://image.tmdb.org/t/p/w185/bXv2Rog06bk9oQB4AjbXlzkHnAX.jpg	D	0	2021
+s	De Criança Para Criança	https://image.tmdb.org/t/p/w185/e9ATvzvmINxfRT3Trbqvy5bV6cv.jpg	D	0	2023
+s	De Ferias com o Ex Brasil - A Treta nao Tira Ferias	https://image.tmdb.org/t/p/w185/Cpub7iVjqFpXTJebl0XMy5uYmd.jpg	D	0	2018
+s	De Ferias com Travis Japan	https://image.tmdb.org/t/p/w185/nhh0XQiEsSex1AhfPY8SbHMfMXf.jpg	D	0	2026
+s	De Férias com o Ex Brasil	https://image.tmdb.org/t/p/w185/vSYlNoUWagwR1jpftExIVeMm3Kc.jpg	D	0	2016
+s	De Férias com o Ex Caribe	https://image.tmdb.org/t/p/w185/f3MaWWh4cio8DWBZTK28JXBQOmk.jpg	D	0	2022
+s	De Férias com o Ex Diretoria	https://image.tmdb.org/t/p/w185/p7heZ4EBKqcXHjkPbeiv9uDlunC.jpg	D	0	2024
+s	De Férias com o Ex: A Ressaca	https://image.tmdb.org/t/p/w185/5B9OFCDJnEzzMTQblZ3bdsqZQ3c.jpg	D	0	2023
+s	De Férias com o Ex: América Latina	https://image.tmdb.org/t/p/w185/qTzH1MujlEGOso0EO9SEAyJWWn5.jpg	D	0	2021
+s	De Férias com o Ex: EUA	https://image.tmdb.org/t/p/w185/p01omvarYexNK0bApEuI60o74sB.jpg	D	0	2018
+s	De Férias com o Ex: UK	https://image.tmdb.org/t/p/w185/adCkFsWQKt0yBWFGCYsmdY77Tp6.jpg	D	0	2014
+s	De Férias com o Ex: VIPS	https://image.tmdb.org/t/p/w185/pVomgYqNUPL8z8NY4Qe7rqNXdR1.jpg	D	0	2020
+s	De La Calle	https://image.tmdb.org/t/p/w185/hAJClygDr1qGLDPVCsesb41LTKQ.jpg	D	0	2023
+s	De Mal a Pior	https://image.tmdb.org/t/p/w185/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg	D	0	2026
+s	De Memphis as Montanhas	https://image.tmdb.org/t/p/w185/6m87vQ724979HL8hvjwpqy4RW4y.jpg	D	0	2025
+s	De Polo a Polo com Will Smith	https://image.tmdb.org/t/p/w185/1NWQclca8WjP2Ao6nbmiof6sMBD.jpg	D	0	2026
+s	De Quem Estamos Fugindo?	https://image.tmdb.org/t/p/w185/pn4nIJKURTcZVl1DWtS7kCvubBL.jpg	D	0	2023
+s	De Repente Humana	https://image.tmdb.org/t/p/w185/mRvUoGI4ktDoDgaC4zjQa7lUhb5.jpg	D	0	2026
+s	De Repente Pais	https://image.tmdb.org/t/p/w185/A90x0Jf8VxkQzfHTnpLUsdkOgOi.jpg	D	0	2017
+s	de Ricky Gervais	https://image.tmdb.org/t/p/w185/ugFj2ulrmGJuGqj30yWMjY38SVL.jpg	D	4	2026
+s	De Um Jeito ou de Outro	https://image.tmdb.org/t/p/w185/vM86olnVuMy2LMokIZZ3B2UuZ0d.jpg	D	0	2020
+s	De Volta ao Mundo Amish	https://image.tmdb.org/t/p/w185/j89s6mETypixSn1mc1pciN7f1aW.jpg	D	0	2014
+s	De Volta aos 15	https://image.tmdb.org/t/p/w185/yq7gYEYHU3u4UtlpqqX4kGa7SR7.jpg	D	0	2022
+s	De Volta aos Anos 70	https://image.tmdb.org/t/p/w185/u1vlAx2DEYJfNTy9pdE2cFHNqC8.jpg	D	0	1998
+s	De Volta aos Rafters	https://image.tmdb.org/t/p/w185/qdxkV39u7bY5sI13PF811TuZVDI.jpg	D	0	2021
+s	De Volta para o Jogo	https://image.tmdb.org/t/p/w185/nAPi0Cg59fW7DThyKeB1QzgJFev.jpg	D	0	2022
+s	De volta para você	https://image.tmdb.org/t/p/w185/dgV65oFNPlJXsWfKFwvx7e0uIsG.jpg	D	1	2026
+s	De Volta pra Pista	https://image.tmdb.org/t/p/w185/cqJ8WdI7h2fQvChYovt6kTyJOar.jpg	D	1	2021
+s	De Volta à Grande Festa	https://image.tmdb.org/t/p/w185/hUW9t43qJPe5jkf5qUd3Ltlwbw3.jpg	D	1	2023
+s	De Volta à Terra	https://image.tmdb.org/t/p/w185/7T8wunfLrZZtdw0lwLCA1wLeF2l.jpg	D	1	2021
+s	De Volta às Raízes	https://image.tmdb.org/t/p/w185/tUkjcpOZqrL1eGgdns7yd7QX9Oh.jpg	D	1	2023
+s	Dead Account	https://image.tmdb.org/t/p/w185/3KxyECISY5arB72ADxUuY4DUwJL.jpg	D	1	2026
+s	Dead like me: a morte lhe cai bem	https://image.tmdb.org/t/p/w185/92pJimSg6exk0Dt5u5XB1O5DZtz.jpg	D	1	2003
+s	Dead Mount Death Play	https://image.tmdb.org/t/p/w185/rfpFibe2JIuFLGZ9WPTrNlAYQnA.jpg	D	1	2023
+s	Dead of Summer	https://image.tmdb.org/t/p/w185/aYnBbx6VA9soKqFZcj0iEwGM47B.jpg	D	1	2016
+s	Deadbeat	https://image.tmdb.org/t/p/w185/lI2RqTe5akOZZbGeTh2WxmSsMyB.jpg	D	1	2014
+s	Deadloch	https://image.tmdb.org/t/p/w185/7rI7T4AfSzOx0Rqw73AusyIpeXf.jpg	D	1	2023
+s	Deadly Class	https://image.tmdb.org/t/p/w185/u2GSiPazSXpyNQz0yymOUCUm944.jpg	D	1	2019
+s	Deadman Wonderland	https://image.tmdb.org/t/p/w185/sO4MXuqhFeXwpdsMQELxQ7C6Irn.jpg	D	1	2011
+s	Deadwind	https://image.tmdb.org/t/p/w185/lFvTHBf09t4hyT53SNhMWwKPimQ.jpg	D	1	2018
+s	Deadwood	https://image.tmdb.org/t/p/w185/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg	D	1	2004
+s	Deaimon: Recipe for Happiness	https://image.tmdb.org/t/p/w185/zRTYbnQXdk9YCDea6SItv6iD4Qa.jpg	D	1	2022
+s	Dealing with Mikadono Sisters Is a Breeze	https://image.tmdb.org/t/p/w185/mxF9aNmM9Sq9CP3ObEh7JDkGaQj.jpg	D	1	2025
+s	Dean Potter: O Bruxo Sombrio	https://image.tmdb.org/t/p/w185/iXKBAp1RY1begrv9xOPpbb2Tp0F.jpg	D	1	2026
+s	Dear Hyeri	https://image.tmdb.org/t/p/w185/vkTNqyiBZObOgXZMSrcuZ22gKPO.jpg	D	1	2024
+s	Dear Killer Nannies: Criado por Assassinos	https://image.tmdb.org/t/p/w185/wm8IR8UIKhf1OSNMhd7gqaZEnNb.jpg	D	1	2026
+s	Dear My Secretary	https://image.tmdb.org/t/p/w185/yaHjGFhvnZFwDOMk3PTC27UDYc5.jpg	D	1	2025
+s	Dear X Who Doesn't Love Me		D	1	
+s	Dear...		D	1	2020
+s	Death & Robots	https://image.tmdb.org/t/p/w185/vL5BQvXH96cJzmNK5n7QliQxy90.jpg	D	1	2019
+s	Death Inc	https://image.tmdb.org/t/p/w185/7r61uEjUyJiNrbrqV0lh311LVZn.jpg	D	1	2024
+s	Death Note	https://image.tmdb.org/t/p/w185/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg	D	1	2006
+s	Death of the Pastor's Wife	https://image.tmdb.org/t/p/w185/h06KRyOLV8C2VUfJAk5LXxcsRd1.jpg	D	1	2026
+s	Death Parade	https://image.tmdb.org/t/p/w185/pgnHXXTn2Uy0unuNCKFKHhL7BHR.jpg	D	1	2015
+s	Debaixo da Ponte: A Verdadeira História do Assassinato de Reena Virk	https://image.tmdb.org/t/p/w185/ca8oSnPFQ3zOykasqnsWF9K2zfo.jpg	D	1	2024
+s	Debi e Lóide - A Série Animada		D	1	1995
+s	Debris	https://image.tmdb.org/t/p/w185/cILrZGHgsIEpZ6VKEB3VwC2CadB.jpg	D	1	2021
+s	DECA-DENCE	https://image.tmdb.org/t/p/w185/i0XUehTP9Brtmb8YevpJYMNEWZT.jpg	D	0	2020
+s	Decameron	https://image.tmdb.org/t/p/w185/7jxX4EQLeGMQb8SA4YgiaUowz8n.jpg	D	1	2024
+s	Deceit	https://image.tmdb.org/t/p/w185/peIkWRJNnufq5n8al7Ngzmk9ujZ.jpg	D	1	2021
+s	Deception		D	1	
+s	Decifrando seu Sorriso	https://image.tmdb.org/t/p/w185/6WoEfN9ePMaR8MSB76KDI0B9bT8.jpg	D	1	2024
+s	Decodificando Desastres	https://image.tmdb.org/t/p/w185/fJKQJluhPiW8vHf1fpOeopqyCbp.jpg	D	1	2023
+s	Decoração Vintage com Lara Spencer	https://image.tmdb.org/t/p/w185/fRP0pekSu2Aac4yBS7q6Zsg7767.jpg	D	1	2026
+s	Deep In	https://image.tmdb.org/t/p/w185/9HH3S9jjN8mQsvrC6wpS4xiCEcR.jpg	D	1	2026
+s	Deep Insanity THE LOST CHILD	https://image.tmdb.org/t/p/w185/eyp0ZUVJq3mpYrLhjYzADzQrWLn.jpg	D	1	2021
+s	Deep Water	https://image.tmdb.org/t/p/w185/6WmHTpRCY0yKRgtxVvmT4B3g1eE.jpg	D	1	2019
+s	Deepa e Anoop	https://image.tmdb.org/t/p/w185/tO8KI59jKM38PC0e2oDmCVnFykm.jpg	D	1	2022
+s	Deer Squad	https://image.tmdb.org/t/p/w185/mX2ufYlYGEIyieypljCfYgAYcd0.jpg	D	1	2020
+s	Defiance	https://image.tmdb.org/t/p/w185/4Xo2D2MX8v4FoHi70Y9jEghJGUI.jpg	D	1	2013
+s	Degrassi: Next Class		D	1	
+s	Deha		D	1	2024
+s	Deixa Ela Entrar	https://image.tmdb.org/t/p/w185/oG1Ao5ap5eXzww2HYmpDgeHOvhr.jpg	D	1	2022
+s	Deixa Rolar	https://image.tmdb.org/t/p/w185/34AVAssg5mj2ytBCeBwiucPuv46.jpg	D	1	2019
+s	Deixando Neverland	https://image.tmdb.org/t/p/w185/y2CXPUrNFY9m35HoXd5SA0LcJNL.jpg	D	1	2019
+s	Deixe-me Apresentá-la	https://image.tmdb.org/t/p/w185/cmPZ93Vc9ciib8xUVGRSCY6QzB6.jpg	D	1	2018
+s	Dele & Dela	https://image.tmdb.org/t/p/w185/ib9AXiiZPOHlU8TwvPAI8Uo0Sdp.jpg	D	1	2026
+s	Dele e Dela	https://image.tmdb.org/t/p/w185/ebj5F2A86unLGYv4TP4frIgobZa.jpg	D	1	2023
+s	Delegacia de Mulheres	https://image.tmdb.org/t/p/w185/qY23HXBFlzp3QgDqKXWy3T1cM7P.jpg	D	1	1989
+s	Delegado	https://image.tmdb.org/t/p/w185/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg	D	1	2026
+s	Delete	https://image.tmdb.org/t/p/w185/bTcIV7RfuFPDTdqmZApLjEs7STv.jpg	D	1	2023
+s	Deli Boys	https://image.tmdb.org/t/p/w185/zsjiNaXqbWUCKFyU72N5HpALcUu.jpg	D	1	2025
+s	Delicious Party Pretty Cure	https://image.tmdb.org/t/p/w185/ymMOZFrzRgJnuP9tuvNB5pauFSy.jpg	D	0	2022
+s	Delico's Nursery	https://image.tmdb.org/t/p/w185/gtJ7jnoRE0a7SUvqB8vakdqKZuN.jpg	D	1	2024
+s	Delightfully Deceitful	https://image.tmdb.org/t/p/w185/tZH2jty1MaWQFBJihThJxB1lm6H.jpg	D	1	2023
+s	Delikanlı		D	1	
+s	Deltora Quest	https://image.tmdb.org/t/p/w185/tz4DRWdlL79TyMLNPz89nQkYe6w.jpg	D	1	2007
+s	Delusional Monthly Magazine	https://image.tmdb.org/t/p/w185/6Ei5yD3veVdp2UXylL1xgZvjKR4.jpg	D	1	2024
+s	Delícias da Miss Brown	https://image.tmdb.org/t/p/w185/bWH6ia5laX0zHWSAe1ioGI0paVN.jpg	D	1	2019
+s	Delírio	https://image.tmdb.org/t/p/w185/19zFTSlEkgBOVJT4xSrb5gGyB7s.jpg	D	1	2025
+s	Demolidor	https://image.tmdb.org/t/p/w185/x7zUHG5cko4ZXQO2209Qc2aoyrc.jpg	D	1	2015
+s	Demolidor: Renascido	https://image.tmdb.org/t/p/w185/r5hNFtkNAauxc2G4VUlnJOaVIb0.jpg	D	1	2025
+s	DEMON LORD	https://image.tmdb.org/t/p/w185/mU7QgTm2WadwVoT7jDyMY9Czpsj.jpg	D	0	2099
+s	Demon Lord, Retry!	https://image.tmdb.org/t/p/w185/fJyzb38WxPvBelzk57RyokFc6OH.jpg	D	1	2019
+s	Demon Slayer: Kimetsu no Yaiba	https://image.tmdb.org/t/p/w185/7Uj6vqmznWQ3w3hpQ1eIY9mMyMw.jpg	D	1	2019
+s	Denki Gai no Honya san	https://image.tmdb.org/t/p/w185/14PhcmHTo0djt9Wr3HahiDkLqYU.jpg	D	1	2014
+s	Dennis, o Pimentinha [3518]	https://image.tmdb.org/t/p/w185/Z5NPNEnLeCiDGF5jiBUqRTDxxX.jpg	D	1	
+s	Dente-de-Leão	https://image.tmdb.org/t/p/w185/ol5mLd4a7oEPEQD6PtaonILToow.jpg	D	1	2026
+s	Dentro do Círculo	https://image.tmdb.org/t/p/w185/aEZAm3zZw8MeNNYueW5SC8L4gMV.jpg	D	1	2026
+s	Departamento de Conspirações	https://image.tmdb.org/t/p/w185/g3V4TNxoeeRw2G9oBydDwQK4dwT.jpg	D	1	2021
+s	Departure: A Investigação	https://image.tmdb.org/t/p/w185/tbzWZIpLTI9QL91VvwljKuXhLUc.jpg	D	1	2019
+s	Depois da Cabana	https://image.tmdb.org/t/p/w185/p3UrH56Jv7TzS4qMVneSF9WZTfM.jpg	D	1	2023
+s	Depois da Chuva	https://image.tmdb.org/t/p/w185/5FlxKDVZirsDa1AjheoDl2Xkmq4.jpg	D	1	2018
+s	Depois da Festa	https://image.tmdb.org/t/p/w185/ecjr5fu7DgtrN13t2CtaVOaO9EK.jpg	D	1	2022
+s	Depois Daquele Ano	https://image.tmdb.org/t/p/w185/mLiHp8gkyYRixfeITGo4zelSPrS.jpg	D	1	2026
+s	Depois de Chernobyl	https://image.tmdb.org/t/p/w185/jleYUE7CrlQqeKZi1S9FUTkmjTL.jpg	D	1	2016
+s	Depois do Acidente	https://image.tmdb.org/t/p/w185/cf5kuuhJhXATnpyr46PbRN1hwLZ.jpg	D	1	2024
+s	Depois do Adeus	https://image.tmdb.org/t/p/w185/ctWDo1qe0gFtYWfNKK8ZgSP2Uto.jpg	D	1	2013
+s	Depois do Julgamento	https://image.tmdb.org/t/p/w185/eb1RD2AKCCAeoo2ckoF8U92oqva.jpg	D	1	2022
+s	Dept. Q	https://image.tmdb.org/t/p/w185/e4ctTDJsRexIF3vjxeDrSbeOuep.jpg	D	1	2025
+s	Deputy: O Novo Xerife	https://image.tmdb.org/t/p/w185/5shPt9oZNtpimZRpQxj37LSr8bD.jpg	D	1	2020
+s	Der Pass	https://image.tmdb.org/t/p/w185/lJlrSR3D6SknyRBHkmI3E6YNWRq.jpg	D	1	2019
+s	Der Scheich	https://image.tmdb.org/t/p/w185/uphDFBGcRX3ZegFHECeeH8hv1Te.jpg	D	1	2022
+s	Derretendo Pouco a Pouco	https://image.tmdb.org/t/p/w185/bnooLKK5a5yLrCFP8MCLkeR7upm.jpg	D	1	2019
+s	Desafio dos Cookies de Escoteiras		D	1	
+s	Desafio dos Corretores	https://image.tmdb.org/t/p/w185/cpjGDutWr5rMA1nIPG0MJKJlSci.jpg	D	1	2022
+s	Desafio em Dose Dupla Brasil	https://image.tmdb.org/t/p/w185/pH5vBtwTQGhMu5xysukzpfNNO7S.jpg	D	1	2012
+s	Desafio em Dose Dupla Brasil: Leo e Leite		D	1	2012
+s	Desafio em Dose Dupla: Colômbia	https://image.tmdb.org/t/p/w185/1JY3OmBDmZHJb5toSVjh9RKmsO0.jpg	D	1	2016
+s	Desafio em Dose Dupla: México	https://image.tmdb.org/t/p/w185/7tReuBtXgyLdUSBSszwpQvk6KEx.jpg	D	1	2024
+s	Desafio Selvagem: 100 Dias no Alasca	https://image.tmdb.org/t/p/w185/q3GUfstW6NwYlBVGUFdEKCcEh2a.jpg	D	1	2020
+s	Desafio Sob Fogo: America Latina	https://image.tmdb.org/t/p/w185/w7xtTnDNp9yeSuI2Rmn7dW2ETe7.jpg	D	1	2018
+s	Desafios Culinários Julia Child	https://image.tmdb.org/t/p/w185/oUblh2SZTeWQHRfnDEsnCaxNV52.jpg	D	1	
+s	Desalma	https://image.tmdb.org/t/p/w185/iup4ism2LHRueXyoQ7kZCRnQiuT.jpg	D	1	2020
+s	Desaparecida	https://image.tmdb.org/t/p/w185/hWLzO9fUFOaePehHYnCm4y0YnQA.jpg	D	1	2026
+s	Desaparecidas: Caça ao Assassino de Long Island	https://image.tmdb.org/t/p/w185/k7y1k3eyVCC4skfWSiTLqF6hP1R.jpg	D	1	2025
+s	Desaparecido Para Sempre	https://image.tmdb.org/t/p/w185/faBCgiN749OKfTcVdpN8dSGxZvW.jpg	D	1	2021
+s	Desaparecidos	https://image.tmdb.org/t/p/w185/7nJsh0nllN1FeW4YeFdxUqITanv.jpg	D	1	2002
+s	Desaparecimento na Noruega	https://image.tmdb.org/t/p/w185/7cSXOYpQZOjLMRlKa1VvsrLUjkS.jpg	D	1	2022
+s	Desapegue Se For Capaz	https://image.tmdb.org/t/p/w185/4Pz3NWBNTxhOTJGoj2BkTx7OKGg.jpg	D	1	2022
+s	Desastre Total: Storm Area 51	https://image.tmdb.org/t/p/w185/xUSRQpmaWTaT1TEpC8CtHQ5yflA.jpg	D	1	2025
+s	Descendentes do Sol	https://image.tmdb.org/t/p/w185/pNdMKYl9j4fC5xFBO0rB2NFMnUM.jpg	D	1	2016
+s	Descobrindo a Europa	https://image.tmdb.org/t/p/w185/z1ptOmOBkkIBBpQRMZKRAza3Tvl.jpg	D	1	2019
+s	Descobrindo o Egito	https://image.tmdb.org/t/p/w185/iGFiFnCcAmvYsstn21MQFCEFsdo.jpg	D	1	2019
+s	Desculpas Pelo Incômodo	https://image.tmdb.org/t/p/w185/cMlpkOouGdNDOuEJvVJkhwiZFwr.jpg	D	1	2022
+s	Desejo Ardente	https://image.tmdb.org/t/p/w185/yo7LpxTaptErKsm1DR6ur3daFmq.jpg	D	1	2025
+s	Desejo de Vingança	https://image.tmdb.org/t/p/w185/qgm2YkcMylcCbiGcbgF7lODgl9m.jpg	D	1	2022
+s	Desejo Fatal	https://image.tmdb.org/t/p/w185/29nVmj5VCKEc7jRzNmstjtZoVAR.jpg	D	1	2023
+s	Desejo Obsessivo	https://image.tmdb.org/t/p/w185/dr0HeCzwRkvGQlvD3Xd44klMphR.jpg	D	1	2023
+s	Desejo Proibido	https://image.tmdb.org/t/p/w185/jWDIAVWrgRGtMKxe1nb14eU8sGi.jpg	D	1	2007
+s	Desejo Sombrio	https://image.tmdb.org/t/p/w185/7nBrKoiH3vXFQtxJmM3v5cRMdpj.jpg	D	1	2020
+s	Desejos S.A.	https://image.tmdb.org/t/p/w185/AuVe8DcIAxOlsJIhLMsISa8wVxc.jpg	D	1	2024
+s	Desejos SA	https://image.tmdb.org/t/p/w185/AuVe8DcIAxOlsJIhLMsISa8wVxc.jpg	D	1	2024
+s	Desenhos Biblicos	https://image.tmdb.org/t/p/w185/2HXJPrBLRlfTImDRVRdNsbB8m1a.jpg	D	1	1992
+s	Desert Punk	https://image.tmdb.org/t/p/w185/lGeAQUfzA8QPu6wVve6zvwgQCD4.jpg	D	1	2004
+s	Deserto Selvagem	https://image.tmdb.org/t/p/w185/q4HDYIDFKmAiwcphR3mzFGUqmQc.jpg	D	1	2023
+s	Desgraça ao seu Dispor	https://image.tmdb.org/t/p/w185/pnO3KILdMILZFl0Zq6MxX6CyRjM.jpg	D	1	2021
+s	Design Fora da Curva com Lil' Jon	https://image.tmdb.org/t/p/w185/27U6jIaK4vOtADIVY3iR4xRjI7c.jpg	D	1	2022
+s	Designated Survivor	https://image.tmdb.org/t/p/w185/iWjzw7ei1kHjuFP3paLpxsW6LbV.jpg	D	1	2016
+s	Designers do Brasil	https://image.tmdb.org/t/p/w185/f2OCDIcHSTMSoawqiNzob3Zw8im.jpg	D	2	2018
+s	Designers, Só Que Não!	https://image.tmdb.org/t/p/w185/fQbGza59IKkMm7BrRL8zJUpGIcs.jpg	D	2	2021
+s	Desjuntados	https://image.tmdb.org/t/p/w185/omkz52Su5eyFOQnc8klBWRaJpT.jpg	D	2	2021
+s	Deslocados: A Série	https://image.tmdb.org/t/p/w185/7YvFCODtGVF2EqewgOYxoev9VP2.jpg	D	2	2021
+s	Deslumbrada	https://image.tmdb.org/t/p/w185/6yQzw3oe9LXJ0u130uawrKW8Ohd.jpg	D	2	2024
+s	Deslumbrante	https://image.tmdb.org/t/p/w185/qxw496RMOKj4bBMXlpjqZE9Rh80.jpg	D	2	2026
+s	Desmascarado	https://image.tmdb.org/t/p/w185/4BXb4okDyVWIBCAQT4KaMAIbnpx.jpg	D	2	2025
+s	Desmascarando um Monstro: Aileen Wuornos	https://image.tmdb.org/t/p/w185/220ukHwJDGt6O8CqvSvN5vx4cwi.jpg	D	2	2026
+s	Desobedientes	https://image.tmdb.org/t/p/w185/dSAwiJCW5tV1G1ETih1v475Kats.jpg	D	2	2025
+s	Desordem Pública	https://image.tmdb.org/t/p/w185/f14uHqqsBLJnHJEK0g7IAITTuzh.jpg	D	2	2025
+s	Despachos de Outro Lugar	https://image.tmdb.org/t/p/w185/2GD6yW9V83Lxmas7ZqSit4R9UL1.jpg	D	2	2020
+s	Despedaçado	https://image.tmdb.org/t/p/w185/xvwcRQiE7aanggwKgwj9T3x4pdt.jpg	D	2	2017
+s	Despedida de Solteiro	https://image.tmdb.org/t/p/w185/cTiEQafzkZ3cfwsLfkCLOPaxe8u.jpg	D	2	1992
+s	Desperate Housewives	https://image.tmdb.org/t/p/w185/q7pPKBq79FwgPRA8jaETWrURd5R.jpg	D	2	2004
+s	Despercebida	https://image.tmdb.org/t/p/w185/xdua55TZuk0pAQebhTWwjDJ22st.jpg	D	2	2023
+s	Despertar Mortal	https://image.tmdb.org/t/p/w185/i3jbmcy0tpJHRr1S6ZZwYvXdbUr.jpg	D	2	
+s	Desplugados	https://image.tmdb.org/t/p/w185/driDYYjbugOhu1fdLtBr1MeiBZ8.jpg	D	2	2019
+s	Desprazer em Te Conhecer	https://image.tmdb.org/t/p/w185/9SWkM0d5nocTD0GOZeE7R6i8NUL.jpg	D	2	2025
+s	Desserviço ao Consumidor	https://image.tmdb.org/t/p/w185/42njPFgW3cQcMrOpLYeA4IM2xlC.jpg	D	2	2019
+s	Destiladores	https://image.tmdb.org/t/p/w185/1SGGYTeaplpkirgTVyAUVM4NqNT.jpg	D	2	2011
+s	Destiladores: Clássicos Americanos	https://image.tmdb.org/t/p/w185/fK8ywY9y2tNiQnw7uWAlDZrbU0l.jpg	D	2	2022
+s	Destiladores: Mestre Destilador	https://image.tmdb.org/t/p/w185/xyc1SEi771AIfZDIVPYLJqTawRH.jpg	D	2	2020
+s	Destilando Amor	https://image.tmdb.org/t/p/w185/L3MPoQSvfbHZAJEdskXTM1vdHi.jpg	D	2	2007
+s	Destino Deporte		D	2	
+s	Destino e Salvação	https://image.tmdb.org/t/p/w185/qNUKG9PLqxD8OqL7q4uUDz2l1EN.jpg	D	2	2025
+s	Destino Final: Palm Glade	https://image.tmdb.org/t/p/w185/44mkq0KpOngpJSs22m0LdP37Jpp.jpg	D	2	2010
+s	Destino Maior	https://image.tmdb.org/t/p/w185/n2FBLfjVWrpK8B02shM6gNvSjFe.jpg	D	2	2026
+s	Destino Paranormal		D	2	2008
+s	Destino Paranormal: Chamados do Lar	https://image.tmdb.org/t/p/w185/AiyjgY5WsJmLsqMkBPDwrU8odnJ.jpg	D	2	2022
+s	Destino Paranormal: Top 10	https://image.tmdb.org/t/p/w185/g9dOKbLRNcLBQoVkB5zz7G73Bqg.jpg	D	2	2021
+s	Destino: La Templanza	https://image.tmdb.org/t/p/w185/acVKcsxZpdVsgOAOABjYQ8kBoD2.jpg	D	2	2021
+s	Destinos dos Amaldiçoados com Zak Bagans	https://image.tmdb.org/t/p/w185/mQwQquBtYzGZYZADDU6d4fxtKTR.jpg	D	2	2024
+s	Destinos Inesperados	https://image.tmdb.org/t/p/w185/uvIQhIwupS0yOG9BrbXVlhpzCch.jpg	D	2	2020
+s	Destrancados: Um Experimento na Prisão	https://image.tmdb.org/t/p/w185/viL2K9vyFOcvhPn0gRDjlUDUx0j.jpg	D	2	2024
+s	Desvelar: Vento de Jade	https://image.tmdb.org/t/p/w185/hqXGqLLjRxgbjhJkIAOmLMatGo.jpg	D	2	2026
+s	Desvendando o Passado	https://image.tmdb.org/t/p/w185/s2mPASWQtd4N4ZCMqUFQ8R6UIsK.jpg	D	2	2021
+s	Desvendando os Oceanos com Jeremy Wade	https://image.tmdb.org/t/p/w185/9pBjKH88SX082U2dFZZ7XR8kdRV.jpg	D	2	2020
+s	Desvendando Segredos da Bíblia com Albert Lin		D	2	2019
+s	Desventuras de Amor em Paris	https://image.tmdb.org/t/p/w185/P8z9esP4cV4ZGSP75O6bnBK1X.jpg	D	2	2022
+s	Desventuras em Série	https://image.tmdb.org/t/p/w185/2JHWZOaEc426dQnXnTJFurmXpu.jpg	D	2	2017
+s	Detective Conan	https://image.tmdb.org/t/p/w185/gW14n6xxONXrya8CIDhRe5Ada7U.jpg	D	2	1996
+s	Detective Forst	https://image.tmdb.org/t/p/w185/m2UGZGtVTsmVLlmw8D08kjiiqSN.jpg	D	2	2024
+s	Detectives in Trouble	https://image.tmdb.org/t/p/w185/bKidbJ2hAXqExlMHHCjI4vD3MFm.jpg	D	2	2011
+s	Detetive Alex Cross	https://image.tmdb.org/t/p/w185/P1OVTaCRbeFI6xNLqt7DAfMngh.jpg	D	2	2024
+s	Detetive Americano com Joe Kenda	https://image.tmdb.org/t/p/w185/2R9H3bJzAy5iOUvPaF9aVb8AH1X.jpg	D	2	2021
+s	Detetive Belascoarán	https://image.tmdb.org/t/p/w185/jmr8YzjWfQzUCbsoxJOXauuc3wb.jpg	D	2	2022
+s	Detetive Conan	https://image.tmdb.org/t/p/w185/gW14n6xxONXrya8CIDhRe5Ada7U.jpg	D	2	1996
+s	Detetive Conan Hanzawa o Culpado	https://image.tmdb.org/t/p/w185/t5ghJxJioNnvNVfahZAqithHoRf.jpg	D	2	2022
+s	Detetive da Mesa de Jantar	https://image.tmdb.org/t/p/w185/4QWLO92rjsPhIMS2ZyaxIiWJZpl.jpg	D	2	2025
+s	Detetive Forst	https://image.tmdb.org/t/p/w185/m2UGZGtVTsmVLlmw8D08kjiiqSN.jpg	D	2	2024
+s	Detetive Meena	https://image.tmdb.org/t/p/w185/59tVNbN95XZXfSBbRdiDfgokKul.jpg	D	2	2023
+s	Detox	https://image.tmdb.org/t/p/w185/rAlsYy9x0aaEhoKA2hNCX6DMJks.jpg	D	2	2022
+s	Deu a Louca no Tempo	https://image.tmdb.org/t/p/w185/q2he15LYjVLnFyMsC5GlRYklr53.jpg	D	2	2009
+s	Deus me Adicionou	https://image.tmdb.org/t/p/w185/u2LsYYVniqK95fKHid85x2kngRT.jpg	D	2	2018
+s	Deus Nos Acuda	https://image.tmdb.org/t/p/w185/tOgSIfGCUmmMIaHCiKmRH3fi2Fx.jpg	D	2	1992
+s	Deus Salve o Rei	https://image.tmdb.org/t/p/w185/jwykQZcoTo3ZGyknTwB65qwhvaX.jpg	D	2	2018
+s	Deuses Americanos	https://image.tmdb.org/t/p/w185/jPylofcSv0xhhXIPIlcciFfUOLT.jpg	D	2	2017
+s	Deuses Egípcios	https://image.tmdb.org/t/p/w185/wyD0xL4xejiKon8HsxWWNU25jeu.jpg	D	2	2023
+s	Devil in Disguise: John Wayne Gacy	https://image.tmdb.org/t/p/w185/vsXSxLYsAq0VsjWIMRpQGorjLjh.jpg	D	2	2025
+s	Devil May Cry	https://image.tmdb.org/t/p/w185/75KximV3WhtvlWFneTrf1Pw61cu.jpg	D	2	2025
+s	Devil May Cry [12577]	https://image.tmdb.org/t/p/w185/75KximV3WhtvlWFneTrf1Pw61cu.jpg	D	2	
+s	Devil Survivor 2 The Animation	https://image.tmdb.org/t/p/w185/yYErEL2GpFMGYHXS7kU1MCPqgJ4.jpg	D	2	2013
+s	Devilman Crybaby	https://image.tmdb.org/t/p/w185/vFIk26CGrhDrWgYkTdVqp6dZc48.jpg	D	2	2018
+s	Devilman Lady		D	2	
+s	Devils	https://image.tmdb.org/t/p/w185/l4Pl7APWpRANULCirWTrcMPfdIl.jpg	D	2	2020
+s	Devils Line	https://image.tmdb.org/t/p/w185/ots5hAy2vwmqu9b6R1DbTqG5oMs.jpg	D	2	2018
+s	Devils&#039; Crest	https://image.tmdb.org/t/p/w185/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg	D	2	2026
+s	Devolva-me a Vida	https://image.tmdb.org/t/p/w185/oD9LhXvRW7wQtJtELLV2wq20nbK.jpg	D	2	
+s	Devs	https://image.tmdb.org/t/p/w185/uv63iNWOh69bSJYJQZjiX6n8B3m.jpg	D	2	2020
+s	Dexter	https://image.tmdb.org/t/p/w185/f1nV5NBIFwfQLw5g8FVrdt90FAy.jpg	D	2	2006
+s	Dexter: New Blood	https://image.tmdb.org/t/p/w185/v95YfP2MvoGOC7FrBD1v5nlWBHv.jpg	D	2	2021
+s	Dexter: Pecado Original	https://image.tmdb.org/t/p/w185/w1iM0vkMz9XVCH1ZBiU3m1288G5.jpg	D	2	2024
+s	Dexter: Ressurreição	https://image.tmdb.org/t/p/w185/wnQ99OpwyVUxRZbfeqhNE1aab6h.jpg	D	2	2025
+s	Dexter: Sangue Novo	https://image.tmdb.org/t/p/w185/v95YfP2MvoGOC7FrBD1v5nlWBHv.jpg	D	2	2021
+s	DH Divisao de Homicidios	https://image.tmdb.org/t/p/w185/wSR8oP1Gi0tEeuDA6QOkcS3cNZH.jpg	D	0	2015
+s	Dia Zero	https://image.tmdb.org/t/p/w185/zG6dUIJ7gNIyKKrDpPionW2J83J.jpg	D	2	2025
+s	Diablero	https://image.tmdb.org/t/p/w185/aygtFvxFMMxX42vLAgzqexcN0qL.jpg	D	2	2018
+s	Diabolik Lovers	https://image.tmdb.org/t/p/w185/s47IdJi9JSvrOSr1fbswI9EUSEE.jpg	D	2	2013
+s	Diamantes Brutos	https://image.tmdb.org/t/p/w185/8yCDWAnjqy4wCgiO3kCiXdNqx6U.jpg	D	2	2023
+s	Diamond no Ace	https://image.tmdb.org/t/p/w185/2kqZX7OKVHkLm2XmI2AXxAd0MrA.jpg	D	2	2013
+s	Diarra de Detroit	https://image.tmdb.org/t/p/w185/ljiBWwDIWcQxEjRPNsB3fusv34n.jpg	D	2	2024
+s	Dias de Golfe	https://image.tmdb.org/t/p/w185/9w9e2vtw4xrlq03GX4uZIxm5fRT.jpg	D	2	2023
+s	Dias Melhores	https://image.tmdb.org/t/p/w185/zSLrECouGZySPVE6G0zZarITMfe.jpg	D	2	2022
+s	Dias Perfeitos	https://image.tmdb.org/t/p/w185/ijRwa5MYYEQgTzg5G2Ym9ZjEHZD.jpg	D	2	2025
+s	Dick Vigarista e Muttley	https://image.tmdb.org/t/p/w185/kq4RiiymUGPLkEQklmO7vvZ8Pi4.jpg	D	2	1969
+s	Dickinson	https://image.tmdb.org/t/p/w185/dDdcAfHBZ6Aalv53iR6o35CSLWA.jpg	D	2	2019
+s	Dicky e Dawn	https://image.tmdb.org/t/p/w185/nBkA2uXAaySBmlrinn5KroFZn94.jpg	D	2	2014
+s	Didn’t I Say to Make My Abilities Average in the Next Life?!		D	2	
+s	Dies Irae	https://image.tmdb.org/t/p/w185/VV9z6sb2dM4IFiezBd7O3v7Mfg.jpg	D	2	2017
+s	Difamação		D	2	2024
+s	Digimon	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Digimon Adventure	https://image.tmdb.org/t/p/w185/vYoiupxiXVJBT8Bz0hCBwi1FLdL.jpg	D	2	2020
+s	Digimon Adventure tri		D	2	
+s	Digimon Adventure: 20 Shuunen Memorial Story	https://image.tmdb.org/t/p/w185/gsKlxSkuiLGCL9tq6SE7q1IAaxM.jpg	D	0	2019
+s	Digimon Beatbreak	https://image.tmdb.org/t/p/w185/bdKO0jm7Bwp6ft2JEg7DiVHCON3.jpg	D	2	2025
+s	Digimon Data Squad	https://image.tmdb.org/t/p/w185/mghmdyXQWJKETQEXx7er0PwVj5k.jpg	D	2	2006
+s	Digimon Digital Monsters	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Digimon Frontier	https://image.tmdb.org/t/p/w185/hzlqEyPhDURcCXi4snIOdlLdZjo.jpg	D	2	2002
+s	Digimon Ghost Game	https://image.tmdb.org/t/p/w185/35CCplTVFoowx3DqtDdQXbDKOu0.jpg	D	2	2021
+s	Digimon Savers	https://image.tmdb.org/t/p/w185/mghmdyXQWJKETQEXx7er0PwVj5k.jpg	D	2	2006
+s	Digimon Tamers	https://image.tmdb.org/t/p/w185/pxv1aOcl5crXKaWN0dsUeqoSpfP.jpg	D	2	2001
+s	Digimon Xros Wars	https://image.tmdb.org/t/p/w185/v2y0eYhTepOG5gD2qfl4T5CycnH.jpg	D	2	2010
+s	Digimon Zero Two	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Digman!	https://image.tmdb.org/t/p/w185/yt6yvFBpeWVaqowRqmeXmvU3IsT.jpg	D	2	2023
+s	Dignidade	https://image.tmdb.org/t/p/w185/frfglATu6M9yr3XRwzKr4tON9Rt.jpg	D	2	2019
+s	Dilema	https://image.tmdb.org/t/p/w185/rlH5cg2BbBXEBCdDwxzPRN6A0Wa.jpg	D	2	2019
+s	Dimension W	https://image.tmdb.org/t/p/w185/ztTPoH9H3NFrd71qYgmAVJjnpvP.jpg	D	2	2016
+s	Dinamite, o Bionicão	https://image.tmdb.org/t/p/w185/xWJTcMnmiubw1KVNXa1Rwepjfjl.jpg	D	2	1976
+s	Dinastia	https://image.tmdb.org/t/p/w185/aPj2qKRkZSn4sVXaOsHQjKO3aiT.jpg	D	2	2017
+s	Dinastia: A Família Murdoch	https://image.tmdb.org/t/p/w185/3Kk8jGWxZv0UIoEui5ZimXCamgG.jpg	D	2	2026
+s	Dinastias	https://image.tmdb.org/t/p/w185/jJ9Dzx3Btqzfak3Xky0ZSJVVxF8.jpg	D	2	2018
+s	Dinheiro Fácil: A Série	https://image.tmdb.org/t/p/w185/45ZfQtCxL2gpQhqUf3e4qCKudI3.jpg	D	2	2021
+s	Dinheiro Sujo	https://image.tmdb.org/t/p/w185/sYCOQbb7bXra6BMgV8HQfNO1YNu.jpg	D	2	2019
+s	Dinheiro Sujo e Amor	https://image.tmdb.org/t/p/w185/ud39J949yldVdbmyLottd9E2VeW.jpg	D	2	2014
+s	Dinheiro à Mesa		D	2	
+s	Dino Boy		D	2	1966
+s	Dino Girl Gauko	https://image.tmdb.org/t/p/w185/yIqPGfSgNckM4JnARvNCoCM6ClV.jpg	D	2	2019
+s	Dino Ranch	https://image.tmdb.org/t/p/w185/wqCJE65UmNI4mWMvm43TxZXHZO6.jpg	D	2	2021
+s	Dino the Dinosaur	https://image.tmdb.org/t/p/w185/zkHJRdKD6sAAfs7eu64d2mVocMP.jpg	D	2	2016
+s	Dinoarmaduras	https://image.tmdb.org/t/p/w185/qSJG6dmowA6qgvndaRolVM02jLr.jpg	D	2	2025
+s	Dinosaur	https://image.tmdb.org/t/p/w185/dk74p32q3uD9I4zF9vCLMSBPDz5.jpg	D	2	2009
+s	Dinossauro Rei	https://image.tmdb.org/t/p/w185/o6tV6JzuiM26mpzzalkq5Xo9zrX.jpg	D	2	2007
+s	Dinossauros Atrapalhados		D	3	2024
+s	Dinoster: Os Heróis Quânticos	https://image.tmdb.org/t/p/w185/5x4coBrHq761MuIyFCnVCYrnwz0.jpg	D	3	
+s	Dinotopia: A Terra dos Dinossauros	https://image.tmdb.org/t/p/w185/jVlT8Zt0DJaiEOYWX8sP2E0z603.jpg	D	3	2002
+s	Dinotrux	https://image.tmdb.org/t/p/w185/22D5ZIpIScucytjbLYDaerR9gkT.jpg	D	3	2015
+s	Diogo na Cozinha	https://image.tmdb.org/t/p/w185/cRk6xmPFjjRJYmtsupE9fVWTKun.jpg	D	3	2025
+s	Direito De Amar	https://image.tmdb.org/t/p/w185/uXfmcYjTXv5clu6JkFpX1dRMDhw.jpg	D	3	
+s	Direto pro Inferno	https://image.tmdb.org/t/p/w185/iBdXm7XHXKlBD5NYWaxzGtb3yFd.jpg	D	3	2026
+s	Dirk Gently's Holistic Detective Agency	https://image.tmdb.org/t/p/w185/q8oMpXPEAUJJ0KztsRs5K51T2lo.jpg	D	3	2016
+s	Dirty John: O Golpe do Amor	https://image.tmdb.org/t/p/w185/5QWYsyYuVIdfF7GmUPBZDshILKr.jpg	D	3	2018
+s	Dirty Talk A Era Dourada Dos Talk Shows	https://image.tmdb.org/t/p/w185/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg	D	3	2026
+s	Disclaimer	https://image.tmdb.org/t/p/w185/fxYhbfGMqeBJ4XBTBzPNPWP9hF.jpg	D	3	2024
+s	Disjointed	https://image.tmdb.org/t/p/w185/gMVzoGfyFNew1RTn4UaMjn3iHCT.jpg	D	3	2017
+s	Disney Entre Laços	https://image.tmdb.org/t/p/w185/9PWWD5lB3KC4qGyhPc8ROehQp1E.jpg	D	3	2021
+s	Disney Jovens Construtores	https://image.tmdb.org/t/p/w185/7qfiIGVDMD11AHirJmex54nOIuh.jpg	D	3	2020
+s	Disney Junior Ariel	https://image.tmdb.org/t/p/w185/ylcCGPPK6kxAh5yS6O26XNdqDLc.jpg	D	3	2024
+s	Disney Junior Ariel, A Pequena Sereia: As Canções da Caverna de Cristal	https://image.tmdb.org/t/p/w185/yLQHIREcd6j6AO9wfldZLpqgDEZ.jpg	D	3	2025
+s	Disney Twisted Wonderland A Serie	https://image.tmdb.org/t/p/w185/nqrPLxtgjDZjIqXKGqSUuNs4F7D.jpg	D	3	2025
+s	Disque Amiga para Matar	https://image.tmdb.org/t/p/w185/skSSGAaqPDgftcqjY5gY9lEZ5Kk.jpg	D	3	2019
+s	Disque Prazer	https://image.tmdb.org/t/p/w185/3DV6RxWAarWX84TEhfcEFqafB56.jpg	D	3	2022
+s	Dissociação	https://image.tmdb.org/t/p/w185/lzm2aTpDwv5qaYL3CbjjV42ZSw2.jpg	D	3	2025
+s	Distanciamento Social	https://image.tmdb.org/t/p/w185/yHEWcDbCaa5cNFsSj9b00BpGhCI.jpg	D	3	2020
+s	Distrito Selvagem	https://image.tmdb.org/t/p/w185/kcp2pHSrq8FsPzhOXbYH0TSFGLk.jpg	D	3	2018
+s	Diva à Deriva	https://image.tmdb.org/t/p/w185/hoIxD4v4OC0Aq0VjhalapvuK2Ec.jpg	D	3	2023
+s	Dive Club	https://image.tmdb.org/t/p/w185/ddrMOcH8uhdpzoJ9yrhgEJrPeTP.jpg	D	3	2021
+s	Diversão Animal	https://image.tmdb.org/t/p/w185/9k3qSNH1eVu93lquMRg2GmerGpb.jpg	D	3	2019
+s	Divina Christina	https://image.tmdb.org/t/p/w185/4KFMpUh4XvRjKpN71l1qKdhIBEh.jpg	D	3	2024
+s	Divisão Criminal	https://image.tmdb.org/t/p/w185/hRCFqfvmI4jk0M44X0hN3QmuvT3.jpg	D	3	2005
+s	Divisão Palermo	https://image.tmdb.org/t/p/w185/m7NDfGuTBslh3ClkYMeBx665fhO.jpg	D	3	2023
+s	Divorce	https://image.tmdb.org/t/p/w185/1guXVT5XwvDTBjsvrFpk1p2E9Fd.jpg	D	3	2016
+s	Divorciados	https://image.tmdb.org/t/p/w185/vKKoN7lK81zwhwKSwwqmQb7EZiT.jpg	D	3	2020
+s	Dix pour cent	https://image.tmdb.org/t/p/w185/1ipPwpGuSLyPPLIngl36MINw8Yy.jpg	D	3	2015
+s	Diz-Me Quem Sou	https://image.tmdb.org/t/p/w185/a1lDn1epe7IbodAMvPuqER5SVWH.jpg	D	3	2020
+s	Diário das Fadas	https://image.tmdb.org/t/p/w185/aGW5wMt29hIIL1HpUkmcUOfmhHw.jpg	D	3	2023
+s	Diário de Horrores	https://image.tmdb.org/t/p/w185/1tlWhcqiXcL3GIu0GXf6TkQJJon.jpg	D	3	2017
+s	Diário de Pilar	https://image.tmdb.org/t/p/w185/3rd5nZAmZ4JOinbyKzySqi3BNeG.jpg	D	3	2020
+s	Diário de um Confinado	https://image.tmdb.org/t/p/w185/ggXbMvopbdNWAQM3GsFkc3oiE2z.jpg	D	3	2020
+s	Diário de um Gigolô	https://image.tmdb.org/t/p/w185/z6zCXe2289w9q1vHiklGjvtPKoU.jpg	D	3	2022
+s	Diário de Uma Futura Presidente	https://image.tmdb.org/t/p/w185/bf2LsF3q5eg7obe7Zqc5MQw1Oty.jpg	D	3	2020
+s	Diário de uma Garota que Coleciona Foras	https://image.tmdb.org/t/p/w185/4JM3rQ380quyld6DGyo2kNkvz5t.jpg	D	3	2025
+s	Diário do Futuro	https://image.tmdb.org/t/p/w185/uX8HwI7cruWh64UERnqQFxOYv6M.jpg	D	3	2011
+s	Diários de Andy Warhol	https://image.tmdb.org/t/p/w185/ls3Ek39IKSiAYJES1CZHPj90TEZ.jpg	D	3	2022
+s	Diários de Armário: Descendentes	https://image.tmdb.org/t/p/w185/xUnSNM6PJkOouwcRHEzgtl5NAo7.jpg	D	3	2026
+s	Diários de Armário: Zombies	https://image.tmdb.org/t/p/w185/mac8KBhFc2mUKCMJ0W0ZlBDzNOy.jpg	D	3	2026
+s	Diários de Guerra	https://image.tmdb.org/t/p/w185/r0eqTmYaxqOKvt4Z8B0vOFKq2Xn.jpg	D	3	2016
+s	Diários de Quarto: Lentes Que Revelam	https://image.tmdb.org/t/p/w185/t7zdfJci0AeLfX4JuNp0vahcLoW.jpg	D	3	2022
+s	Diários de um Robô-Assassino	https://image.tmdb.org/t/p/w185/uPUBMzhNn2xhQoGO8uf3wFKpBdl.jpg	D	3	2025
+s	Diários de um Vampiro	https://image.tmdb.org/t/p/w185/lcGQaSrWkkxGuh0JJqyN2TkuNqb.jpg	D	3	2009
+s	Diários de uma Apotecária	https://image.tmdb.org/t/p/w185/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg	D	3	2023
+s	DMC: O Mestre das Ilusões	https://image.tmdb.org/t/p/w185/ittCNIVvnx4k6bBxUh60SMuV6S6.jpg	D	0	2014
+s	DMZ	https://image.tmdb.org/t/p/w185/wnug9DhsenurS5dWCypjZSRFnH6.jpg	D	0	2022
+s	DNA DO CRIME	https://image.tmdb.org/t/p/w185/cqg7OXDPSWSCsfAs9BuBp0r7kO3.jpg	D	0	2023
+s	DNA²	https://image.tmdb.org/t/p/w185/6JFx2Tzio2BId8ZUBdFlQpZUY2w.jpg	D	0	1994
+s	Do Alto Do Seu Conhecimento	https://image.tmdb.org/t/p/w185/iereafsYdICljToj1Ycma1gzlEO.jpg	D	3	2025
+s	Do amor e de luta	https://image.tmdb.org/t/p/w185/lylBw1hEXfvraOdbCctdUWRrRe0.jpg	D	3	2023
+s	Do Caos ao Sonho com a Família Holmes	https://image.tmdb.org/t/p/w185/6u5dWC6xzOEBX1E9hdJBBOGyRgO.jpg	D	3	2021
+s	Do Dia Para a Noite	https://image.tmdb.org/t/p/w185/qoMMZewrhU2TWMswpsNGEFpm7C4.jpg	D	3	2024
+s	Do Esboço à Realidade	https://image.tmdb.org/t/p/w185/lwjXiyE8u8dZiPp9q5cvId4gYYz.jpg	D	3	2022
+s	Do Escândalo a Paixão	https://image.tmdb.org/t/p/w185/6K4EG6bTrQiK2COYAuGQFPeUkjz.jpg	D	3	2024
+s	Do It Yourself!!	https://image.tmdb.org/t/p/w185/oaFicf24La7xfwhzFnAGGV8GJjW.jpg	D	3	2022
+s	Do Jeito Delas	https://image.tmdb.org/t/p/w185/jBwAuLAKcfETn5ZS3PskI5c0FCL.jpg	D	3	2022
+s	Do Nada, Grávida	https://image.tmdb.org/t/p/w185/3IB4i5gdWQF8KGvt5dwjRv2lMfM.jpg	D	3	2022
+s	Do Pelo ao Cabelo - Autoestima por um Fio	https://image.tmdb.org/t/p/w185/llCaS53Hrygl3QJa1K2xNP13mug.jpg	D	3	2022
+s	Do Que Riem?	https://image.tmdb.org/t/p/w185/b2tKBfphrDFeZ7sCcbPUjOa2Pls.jpg	D	3	2023
+s	Do Velho Ao Novo	https://image.tmdb.org/t/p/w185/1O9xcX15kY0U6LMplMQvWOscnHR.jpg	D	3	2013
+s	Do Velho ao Novo: O Hotel	https://image.tmdb.org/t/p/w185/5hWnPjpbjM7S86T4fBT3in29vzO.jpg	D	3	2023
+s	Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?	https://image.tmdb.org/t/p/w185/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg	D	3	2019
+s	Do You Love Your Mom and Her TwoHit MultiTarget Attacks	https://image.tmdb.org/t/p/w185/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg	D	3	2019
+s	Doc	https://image.tmdb.org/t/p/w185/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg	D	3	2021
+s	Doc Investigacao	https://image.tmdb.org/t/p/w185/xalGKUNauJzIYbnaLiE2Bo7URgP.jpg	D	3	2024
+s	DOC – Uma Nova Vida	https://image.tmdb.org/t/p/w185/4i89pLutzGxfzX91yLXkxDoDQfR.jpg	D	0	2020
+s	Doce Engano	https://image.tmdb.org/t/p/w185/tZH2jty1MaWQFBJihThJxB1lm6H.jpg	D	3	2023
+s	Doce Mistério	https://image.tmdb.org/t/p/w185/o57PMIa1KMpnJ2gcgqnLLcl79AB.jpg	D	3	2023
+s	Doce Reencarnação	https://image.tmdb.org/t/p/w185/dPmbLLoCgvdxsG0kpm8mF9aY4fK.jpg	D	0	2023
+s	Doce Veneno	https://image.tmdb.org/t/p/w185/fKLFWoscovufu4nCgkFDbPJc4wC.jpg	D	3	2022
+s	Doce Vingança	https://image.tmdb.org/t/p/w185/pN4PB0dU9rzJkuwk3RNuGg2dnjm.jpg	D	3	2026
+s	Doces Magnólias	https://image.tmdb.org/t/p/w185/2yICQ4Hqtftk3snSJvG3jnOloHQ.jpg	D	3	2020
+s	Docinho	https://image.tmdb.org/t/p/w185/rJC2DGZ3CaI2CeuLgfdsj6XL4di.jpg	D	3	2022
+s	Doctor Elise: The Royal Lady with the Lamp	https://image.tmdb.org/t/p/w185/7WfU7lHVTS5kEPTZrglfChlkOBs.jpg	D	3	2024
+s	Doctor Foster	https://image.tmdb.org/t/p/w185/gJiaterDM3tZ2yioR24RzJpLhzD.jpg	D	3	2015
+s	Doctor John	https://image.tmdb.org/t/p/w185/wMKgkgWt4jzZfPlCSsi0ESbyRiE.jpg	D	3	2019
+s	Doctor Odyssey	https://image.tmdb.org/t/p/w185/78KamrNZE0ZzPLBjEug16BASJ5M.jpg	D	3	2024
+s	Doctor Prisoner	https://image.tmdb.org/t/p/w185/67FLhynveUGytuBetOQANZRmNKQ.jpg	D	3	2019
+s	Doctor Who	https://image.tmdb.org/t/p/w185/uvxLuymTnNeFyiphc8YpCU91agb.jpg	D	3	2005
+s	Doctor Who [121]	https://image.tmdb.org/t/p/w185/2hYT8Sg85f1adGhVhBjT7724lz0.jpg	D	3	
+s	Doctor Who [57243]	https://image.tmdb.org/t/p/w185/2hYT8Sg85f1adGhVhBjT7724lz0.jpg	D	3	
+s	Doctor Who: Especiais		D	3	2023
+s	Doctor X: A Máfia do Jaleco Branco	https://image.tmdb.org/t/p/w185/xFnT1WFf4y9durKpIFiwrI0lvxq.jpg	D	3	2026
+s	Doenças Misteriosas	https://image.tmdb.org/t/p/w185/xifo6afsehI5qfpRGlIDW7c7Jkd.jpg	D	3	2015
+s	Dog Days	https://image.tmdb.org/t/p/w185/4briyesPidYOFxvGt9g4dRwef0Y.jpg	D	3	2011
+s	Dois em Cena Encontro de Geracoes	https://image.tmdb.org/t/p/w185/nMHAVVRwKzlRGUHcQyjsvRRS5JV.jpg	D	3	2023
+s	Dois Homens e Meio	https://image.tmdb.org/t/p/w185/b53xHGj5Ys6O81D5v10mZQEPNSR.jpg	D	3	2003
+s	Dois Irmãos	https://image.tmdb.org/t/p/w185/sPOaWlYXuPujpQvjU2LvD86FuuC.jpg	D	3	2017
+s	Dois Tempos	https://image.tmdb.org/t/p/w185/7Ba7UvLgXYiKh0kjMqT2eHPt5uW.jpg	D	3	2023
+s	Dois Verões	https://image.tmdb.org/t/p/w185/jZTtz8BcJaNBBHcEopfCO4LdHMc.jpg	D	3	2022
+s	Dokidoki! Precure	https://image.tmdb.org/t/p/w185/afZmkzUIcpwBl0GAzQbtqWFxihj.jpg	D	3	2013
+s	Dollar	https://image.tmdb.org/t/p/w185/d8nuQGs0RxoWUHYvQJl91xYm4Az.jpg	D	3	2019
+s	Dolls' Frontline	https://image.tmdb.org/t/p/w185/c5GOXlm4kfRdK4w6XXwDGabW6A0.jpg	D	3	2022
+s	Dolunay	https://image.tmdb.org/t/p/w185/1DItT96CQSBzJkCh885eg5dfdH1.jpg	D	3	2017
+s	DOM	https://image.tmdb.org/t/p/w185/xGhqldvAL7xxWMSRjoGxNCernDn.jpg	D	0	1980
+s	Dom de Iludir	https://image.tmdb.org/t/p/w185/odOJLtScJ7Wj4zFpZwAeThcUocR.jpg	D	3	2026
+s	Dom Pixote	https://image.tmdb.org/t/p/w185/evOoEGwt2iZhHyqRvNh1U6kAYAb.jpg	D	3	1958
+s	Domestic Girlfriend	https://image.tmdb.org/t/p/w185/AezyTUrSLsOvGcBlX9Qwp756Z1B.jpg	D	3	2019
+s	Domina	https://image.tmdb.org/t/p/w185/n0VBBiQmmYmskL4FVnOi9EsMxkD.jpg	D	3	2021
+s	Dominando Manhattan	https://image.tmdb.org/t/p/w185/6Jwru4BEGxVWvlntrr6DaN9pD6P.jpg	D	3	2024
+s	Dominion	https://image.tmdb.org/t/p/w185/2rBiS2m5hZbTSxorXQmUcbt2cTU.jpg	D	3	2014
+s	Dominion and Devotion	https://image.tmdb.org/t/p/w185/jGShO4DyvOXJRwnilCH8iSH48Qs.jpg	D	3	2025
+s	Domênica Montero	https://image.tmdb.org/t/p/w185/1B47AOwnURMftWUGmhGEe5kRZrq.jpg	D	3	2025
+s	Don Drácula		D	3	1982
+s	Don't Hurt Me, My Healer!	https://image.tmdb.org/t/p/w185/yvgSonbC67Ltc2TAHiF1TmdJ424.jpg	D	3	2022
+s	DON'T TOY WITH ME, MISS NAGATORO	https://image.tmdb.org/t/p/w185/kbJoQBdl9PONnLfjGQFSwn6ZGbB.jpg	D	0	2021
+s	Dona Beija	https://image.tmdb.org/t/p/w185/zg8ZQqwA4q4XpSDhpuDSJmG6G44.jpg	D	3	1986
+s	Dona Beja	https://image.tmdb.org/t/p/w185/eN3jw7AEOwNtTQTsGVHlEPvs6OC.jpg	D	3	2026
+s	Dona de Mim	https://image.tmdb.org/t/p/w185/1iBQHzNhuW03u79xhkREKkLRf94.jpg	D	3	2025
+s	Donas de Casa Desesperadas	https://image.tmdb.org/t/p/w185/q7pPKBq79FwgPRA8jaETWrURd5R.jpg	D	3	2004
+s	Dongjae: entre o bem e o mal	https://image.tmdb.org/t/p/w185/2256DNdBYvLSqw3XtkgL13fvKIK.jpg	D	3	2024
+s	Donzelas Intankaveis	https://image.tmdb.org/t/p/w185/t6KS7H9HPsHwviZ7JB6yUg03Gcp.jpg	D	3	2008
+s	Doogie Kamealoha: Doutora Precoce	https://image.tmdb.org/t/p/w185/bjle6QeXZycG21D8XrcmnNc3ChE.jpg	D	3	2021
+s	Doom at Your Service		D	3	2021
+s	Doona	https://image.tmdb.org/t/p/w185/ukSHjdKVDZXckRq3J6TjRV4hDza.jpg	D	3	2023
+s	Dopamin		D	3	2022
+s	Dopamina	https://image.tmdb.org/t/p/w185/sOqftXmEkHeoyU60qOrUGQzGlun.jpg	D	3	2022
+s	Dope	https://image.tmdb.org/t/p/w185/lQuT7R5MTeNHKm7jeyihABMS9Pe.jpg	D	3	2025
+s	Dope Girls	https://image.tmdb.org/t/p/w185/coqkRoO5pQBzqrFCsy0pxN8BqUR.jpg	D	3	2025
+s	Dopesick	https://image.tmdb.org/t/p/w185/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg	D	3	2021
+s	Dor	https://image.tmdb.org/t/p/w185/qy6zkF6M1q5tpDwR3QUDnZpoxoa.jpg	D	3	2022
+s	DORA	https://image.tmdb.org/t/p/w185/jga8v6e4S5ZPJRpMuEwiyXbTJuf.jpg	D	0	2024
+s	Dora e Seus Amigos: Na Cidade!	https://image.tmdb.org/t/p/w185/k517CMDGKGC4qYN3NC0zUgvKqdn.jpg	D	3	2014
+s	Dora, a Aventureira	https://image.tmdb.org/t/p/w185/tP2Wv3y1cBQRLiTqhMvc28d54Tb.jpg	D	3	2000
+s	Doraemon S2		D	3	
+s	Dorei-ku The Animation	https://image.tmdb.org/t/p/w185/zNVz4OMER51g6TQzy7cgQZymn70.jpg	D	4	2018
+s	Dorohedoro	https://image.tmdb.org/t/p/w185/mmpGV6laOLyNeo21aOFM9oB9HYw.jpg	D	4	2020
+s	Dororo	https://image.tmdb.org/t/p/w185/6TX5aQHlJKdRZqV9nFPty3dOdfe.jpg	D	4	2019
+s	Dossiê Chapecó- O Jogo por Trás da Tragédia	https://image.tmdb.org/t/p/w185/uOihR7ODsWOhji9FvHl4NLnBFGk.jpg	D	4	2022
+s	Dot	https://image.tmdb.org/t/p/w185/q3yGxx4rNbSLFHG2VJ74UxXVnSl.jpg	D	4	2016
+s	DOTA: Dragon's Blood	https://image.tmdb.org/t/p/w185/8sa6A1DlRMWVAwWlScunrikYb5Z.jpg	D	0	2021
+s	Double Helix	https://image.tmdb.org/t/p/w185/1uuVhAwTRvileHfXdO46dYTiJef.jpg	D	4	2026
+s	Doubt	https://image.tmdb.org/t/p/w185/vZ8TpyyLKpx8w1OzP6gNh9YNUrw.jpg	D	4	2017
+s	Doug	https://image.tmdb.org/t/p/w185/fEzGDVHsUlOhU59EKSePobldyIf.jpg	D	4	1991
+s	Doug - O Robô Curioso	https://image.tmdb.org/t/p/w185/oBGqSbxKAFK0Rtn3ipiiOQSr3Kl.jpg	D	4	2020
+s	Dough: O Ganha-Pão	https://image.tmdb.org/t/p/w185/6XbDbxL81so3t7BHFjMqGAgCe05.jpg	D	4	2021
+s	Doutor a Beira do Amor	https://image.tmdb.org/t/p/w185/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg	D	4	2026
+s	Doutor Advogado	https://image.tmdb.org/t/p/w185/mU3m53pqFAGGyHoEgBSUEc6POJg.jpg	D	4	2022
+s	Doutor Castor	https://image.tmdb.org/t/p/w185/j11ZZgDJtr2TdAB0N2v2IByx54Z.jpg	D	4	2021
+s	Doutor Clímax	https://image.tmdb.org/t/p/w185/pxNVNXykzLUrbgEdI47EBtGPFPx.jpg	D	4	2024
+s	Doutor Shin	https://image.tmdb.org/t/p/w185/peEwymomU7YuznO62wSVnnFZkzj.jpg	D	4	2026
+s	Doutora Brinquedos	https://image.tmdb.org/t/p/w185/kq4pPi2wucTcOMYU61WauSJUzzU.jpg	D	4	2012
+s	Down for Love		D	4	2022
+s	Downton Abbey	https://image.tmdb.org/t/p/w185/myQhv9yxllx4bcoK72F3K3cCeJr.jpg	D	4	2010
+s	Doze Anos Para Sempre	https://image.tmdb.org/t/p/w185/xJocMECVkXeBw0gRyjE5FEeiAmT.jpg	D	4	2019
+s	Doze Jurados	https://image.tmdb.org/t/p/w185/qiECo6dpLrDl6A6ZW1JyiNI7ao6.jpg	D	4	2019
+s	Dr. Brain	https://image.tmdb.org/t/p/w185/nxfyXDghW2SbQbwRen6uh12OzXV.jpg	D	4	2021
+s	Dr. Calça Dimensional	https://image.tmdb.org/t/p/w185/8fVhnQeqEgzk4KTZXogIjuudtPR.jpg	D	4	2014
+s	Dr. Death	https://image.tmdb.org/t/p/w185/pNnmxTSc2ixac4xk8T80wchec0r.jpg	D	4	2021
+s	Dr. Death The Undoctored Story	https://image.tmdb.org/t/p/w185/38OL5fgHrxJnAG1UbKrWXsjXeGh.jpg	D	4	2021
+s	Dr. Delirium e os Experimentos em Edgewood		D	4	
+s	Dr. House	https://image.tmdb.org/t/p/w185/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg	D	4	2004
+s	Dr. Katz, Professional Therapist		D	4	1995
+s	Dr. Now: Diarios de Peso	https://image.tmdb.org/t/p/w185/rFJTPGvI5FHqjvYgxB5yfJyNYjj.jpg	D	4	2025
+s	Dr. Romântico	https://image.tmdb.org/t/p/w185/eBbxLx6Gzz7sG1oE8FXNQPjYOV7.jpg	D	4	2016
+s	Dr. Stone	https://image.tmdb.org/t/p/w185/xEbnuDJXA0MYVV1zjizGWgOhSPE.jpg	D	4	2019
+s	dr4g0n	https://image.tmdb.org/t/p/w185/ikt7ZQhKKM9qkEpc6FTjjqhYbK9.jpg	D	4	2024
+s	Dra Cathy	https://image.tmdb.org/t/p/w185/51qz91MF10y8Hj74sj7osye1S1A.jpg	D	4	2020
+s	Dra K: Animais Exóticos	https://image.tmdb.org/t/p/w185/gtPuGZmqt1rIcAkYeziWt3waipW.jpg	D	4	2014
+s	Dra. Cathy Davies		D	4	
+s	Dra. Cha	https://image.tmdb.org/t/p/w185/5ftPqF6IHXsvO4Kp5nSdQhEWyAs.jpg	D	4	2023
+s	Dra. Colón: A Rainha dos Estalos	https://image.tmdb.org/t/p/w185/3z48IRpBuKXdBiOhU7M5Rm1LPfx.jpg	D	4	2023
+s	Dra. Emma: Uma Questão de Pele	https://image.tmdb.org/t/p/w185/uaQwhhkgAnlblUBH02X96cI5RhJ.jpg	D	4	2019
+s	Dra. Joya: Dermatologista Animal	https://image.tmdb.org/t/p/w185/1ya8kfk5FSAzLNRXPEOEmJuqWep.jpg	D	4	2022
+s	Dra. Mercy: Além da Pele	https://image.tmdb.org/t/p/w185/3lL5Ph1qym5KlxMc9EOnhTx6esU.jpg	D	4	2021
+s	Dra. Sandra Lee: A Rainha dos Cravos	https://image.tmdb.org/t/p/w185/hbYfeTpO9ljrXopJRz0aDM3YfNS.jpg	D	4	2018
+s	Dracula	https://image.tmdb.org/t/p/w185/oQUU8LKVl10ejpxJC0qfsSuPZeF.jpg	D	4	2013
+s	Drag Race Brasil	https://image.tmdb.org/t/p/w185/hOEBbpeMcSLP17PbIlwLOXdh9lL.jpg	D	4	2023
+s	Drag Race Espanha	https://image.tmdb.org/t/p/w185/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg	D	4	2021
+s	Drag Race Mexico	https://image.tmdb.org/t/p/w185/4KtgXVfX41JHxIeEriY9K25R1NU.jpg	D	4	2026
+s	Dragon Age: Absolvição	https://image.tmdb.org/t/p/w185/tUCKP531G5ttqKGP6QatGalW3vk.jpg	D	4	2022
+s	Dragon Ball	https://image.tmdb.org/t/p/w185/1YIJYarVZKH3nq89n1lVAxeVktg.jpg	D	4	1986
+s	Dragon Ball Classico	https://image.tmdb.org/t/p/w185/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg	D	4	1986
+s	Dragon Ball DAIMA	https://image.tmdb.org/t/p/w185/qlLJvJO8rsltmnWWbKgT13hP90I.jpg	D	4	2024
+s	Dragon Ball GT	https://image.tmdb.org/t/p/w185/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg	D	4	1996
+s	Dragon Ball Heroes		D	4	
+s	Dragon Ball Super	https://image.tmdb.org/t/p/w185/cQDCIp92rTzTnd8mjb1syLhrAqy.jpg	D	4	2015
+s	Dragon Ball Super: Beerus	https://image.tmdb.org/t/p/w185/w5ai45092PIlV1Vbt7kswry2C03.jpg	D	4	2026
+s	Dragon Ball Z	https://image.tmdb.org/t/p/w185/kbkuYkaFsDwL6cyMgnBf77LczEo.jpg	D	4	1989
+s	Dragon Ball Z Kai	https://image.tmdb.org/t/p/w185/uAZmpZY9oCRgJ06f342sagwdjYL.jpg	D	4	2009
+s	Dragon Drive	https://image.tmdb.org/t/p/w185/2xL4ePDknC2V4tqqzIxBLLdF8Lz.jpg	D	4	2002
+s	Dragon Girl		D	4	
+s	Dragon Goes House-Hunting		D	4	
+s	Dragon Quest: A Aventura de Dai	https://image.tmdb.org/t/p/w185/spo9ZaCbIRaU2esyOycSEVZpMe3.jpg	D	4	2020
+s	Dragon Raja	https://image.tmdb.org/t/p/w185/4VLHu3LGgKJ6wcOtcbsYZJtWZr6.jpg	D	4	2022
+s	Dragon Striker	https://image.tmdb.org/t/p/w185/5aELUnMSAIcJf4CAmcgIWcKmO8c.jpg	D	4	2026
+s	Dragon's Dogma	https://image.tmdb.org/t/p/w185/vj0alCBuOutq55ZhmlLwEkalZpR.jpg	D	4	2020
+s	Dragonar Academy	https://image.tmdb.org/t/p/w185/a71a5pDmyDT2ZwXZcEAZEpooYkS.jpg	D	4	2014
+s	Dragons of Wonderhatch	https://image.tmdb.org/t/p/w185/5DBQgY7nqJeTudCeRH2oEZk6Av1.jpg	D	4	2023
+s	Dragões de Wonderhatch	https://image.tmdb.org/t/p/w185/5DBQgY7nqJeTudCeRH2oEZk6Av1.jpg	D	4	2023
+s	Dragões: A Série	https://image.tmdb.org/t/p/w185/4VNCNifeC0KJ0EoPQZTUJW1rYMI.jpg	D	4	2012
+s	Dragões: Corrida até o Limite	https://image.tmdb.org/t/p/w185/4jvXpTLS83SMOXhOqIhnQMzI9uv.jpg	D	4	2015
+s	Dragões: Equipe de Resgate		D	4	2019
+s	Dragões: Equipe de Resgate ‑ Heróis do Céu	https://image.tmdb.org/t/p/w185/tB4lfRiOgDHROOaKheKWpA0x41J.jpg	D	4	2021
+s	Dragões: Os Nove Reinos	https://image.tmdb.org/t/p/w185/pMC9ZDNGpQ47LB1z0XOcmVSwNLh.jpg	D	4	2021
+s	Drake & Josh	https://image.tmdb.org/t/p/w185/udCvGctktHvvf8w51XyTPfcmzDa.jpg	D	4	2004
+s	Drake e Josh	https://image.tmdb.org/t/p/w185/udCvGctktHvvf8w51XyTPfcmzDa.jpg	D	4	2004
+s	Draw This, Then Die!	https://image.tmdb.org/t/p/w185/4Ij8l8rYAhreybSVueK9xKR8Ltp.jpg	D	4	2026
+s	DREAM STAG		D	0	
+s	DREAM STAGE	https://image.tmdb.org/t/p/w185/mhyCmaCvorjq4c3QHzWd0TC6kA1.jpg	D	0	2026
+s	Dreamland (2026)	https://image.tmdb.org/t/p/w185/lZ88hdOO2J7EX40fctU1leGgZFu.jpg	D	4	2026
+s	Drifting Dragons	https://image.tmdb.org/t/p/w185/pdSAcireZWWqj0l75WLzwojpjZe.jpg	D	4	2020
+s	Drink Masters	https://image.tmdb.org/t/p/w185/9tk4nWiP39MWQisrt8IoxvbHhgt.jpg	D	4	2022
+s	Drinques Pelo Mundo	https://image.tmdb.org/t/p/w185/6AKpxs5xTDkrmYVzFCpoGfWn6QB.jpg	D	4	2014
+s	Drogas: Oferta e Demanda	https://image.tmdb.org/t/p/w185/blyObONhcnleib1xqcwS9uvAfIM.jpg	D	4	2020
+s	Droopy, Master Detective		D	4	1993
+s	Drop Dead Diva- Sob Medida	https://image.tmdb.org/t/p/w185/jMj2y1CxA6SCrnmW5CsyxD6OQtX.jpg	D	4	
+s	Drug Store in Another World The Slow Life of a Cheat Pharmacist	https://image.tmdb.org/t/p/w185/1KFPLrrRg98zSUuXHovRU8RK6VR.jpg	D	4	2021
+s	Drunk History: A Historia Bebada	https://image.tmdb.org/t/p/w185/kTOpAg26R0gnxKR4DPhruVwLIi4.jpg	D	4	2017
+s	DTF St. Louis	https://image.tmdb.org/t/p/w185/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg	D	0	2026
+s	Du, Dudu e Edu	https://image.tmdb.org/t/p/w185/ipLfSfDrRRRzoPSa2VT6pCpW3B6.jpg	D	4	1999
+s	Duas Caras	https://image.tmdb.org/t/p/w185/xZpHdhEMnN5HRvhUuNUP2OL001P.jpg	D	4	2007
+s	Duas Covas	https://image.tmdb.org/t/p/w185/fNdUF2iL5CuCvhDifL1VFrvc8zJ.jpg	D	4	2025
+s	Duas Garotas Em Apuros Dublado	https://image.tmdb.org/t/p/w185/sH7yOr2zmQ7ywZkoCTKIQKJ8PIi.jpg	D	4	2011
+s	Duas Mulheres Duas Vidas	https://image.tmdb.org/t/p/w185/thONDvCfFjWFWECRravmwYC7UbI.jpg	D	4	2021
+s	Duas Semanas	https://image.tmdb.org/t/p/w185/iZmxh5WZKZ6t4WaKG2yc6vAtQdG.jpg	D	4	2013
+s	Duas Sonatas	https://image.tmdb.org/t/p/w185/fxjh3IQjn5Duc5diImX1ayQ88AB.jpg	D	4	2026
+s	Dubai Ostentação	https://image.tmdb.org/t/p/w185/oDpsCJRa7P6EwsrHH0ZeUzIMPIa.jpg	D	4	2022
+s	Dubai Ostentação: Milionários Indianos	https://image.tmdb.org/t/p/w185/26TTFiR3kLzqrzPw2ZJEavpTPHD.jpg	D	4	2026
+s	Dublin Murders		D	4	2019
+s	Duck Dodgers	https://image.tmdb.org/t/p/w185/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg	D	4	2003
+s	DuckTales: Os Caçadores de Aventuras	https://image.tmdb.org/t/p/w185/9FsIGJeCS3lCiXU7gICBSgjOPIW.jpg	D	4	1987
+s	DuckTales: Os Caçadores de Aventuras [720]	https://image.tmdb.org/t/p/w185/9FsIGJeCS3lCiXU7gICBSgjOPIW.jpg	D	4	
+s	Dude, o Cãopanheiro	https://image.tmdb.org/t/p/w185/oM3TaNKBnq8O8cDcuhrDUtY6pDk.jpg	D	4	2020
+s	Duelo com Bobby Flay	https://image.tmdb.org/t/p/w185/5goXqzn6peCcq4grdAHACSzcBZr.jpg	D	4	2013
+s	Duelo de Restaurantes: Irvine vs. Taffer	https://image.tmdb.org/t/p/w185/nDP2GTfOsuDOPie17OfTrZfbMvj.jpg	D	4	2022
+s	Duelo Xiaolin		D	4	2003
+s	Duna: A Profecia	https://image.tmdb.org/t/p/w185/9kyqa103Ih22hT955ZaZdipAOAD.jpg	D	4	2024
+s	Duncanville	https://image.tmdb.org/t/p/w185/fLJ74pNLxYrAMFBNI95VSDPiOGd.jpg	D	4	2020
+s	Dungeon Meshi	https://image.tmdb.org/t/p/w185/A7SBIS42Kmg4FmzDuNvQSPaI3kc.jpg	D	4	2024
+s	Dungeon People	https://image.tmdb.org/t/p/w185/bYVk7ebSih03ya6yXkZymQXUdax.jpg	D	4	2024
+s	Dupla do Barulho	https://image.tmdb.org/t/p/w185/wH8PplOjIZZsHit9y3yEfHhjnQb.jpg	D	4	1995
+s	Dupla do Barulho ao Resgate	https://image.tmdb.org/t/p/w185/9T6lmdjuMRouJPADnrDd3GqrSmw.jpg	D	4	2017
+s	Dupla Identidade	https://image.tmdb.org/t/p/w185/eo1miDpvXy9i1Ga3LCbRacFHjlZ.jpg	D	4	2014
+s	Durarara!!	https://image.tmdb.org/t/p/w185/eV227ZkWjjKhp9xrmY1rr9S8Kwg.jpg	D	4	2010
+s	Durians Affair	https://image.tmdb.org/t/p/w185/5N0wxho9p28p9dJJCZWFWOgyil5.jpg	D	4	2023
+s	Duster	https://image.tmdb.org/t/p/w185/h3cbwxUdUev04z2KBEsvvJ2QwYE.jpg	D	4	2025
+s	Dynamic Chord	https://image.tmdb.org/t/p/w185/z863SJou1vmNeYfY2DhIVZkWrIK.jpg	D	4	2017
+s	Dystopia		D	4	
+s	Dá Cá	https://image.tmdb.org/t/p/w185/1ZL1OV57BXM6FjbDiMkKBfAwl98.jpg	D	4	2007
+s	Dúvida	https://image.tmdb.org/t/p/w185/3hB2opv80uPA4jBFLVM54Mji1O8.jpg	D	4	2024
+s	Dúvida Razoável: Uma História de Dois Sequestros	https://image.tmdb.org/t/p/w185/3hB2opv80uPA4jBFLVM54Mji1O8.jpg	D	4	2021

@@ -1,0 +1,3 @@
+s	Mr. Magoo	https://image.tmdb.org/t/p/w185/po5CfSBmmATuCNIt7M1G7xOPuUK.jpg	M	5	1960
+s	O Marinheiro Popeye	https://image.tmdb.org/t/p/w185/iQRxHKkrR7DPuXcwPfwGFtYiCfM.jpg	O	2	1960
+s	Os Flintstones	https://image.tmdb.org/t/p/w185/kJpL6zkMyoN0CuoPKftWxEJ6Y9T.jpg	O	6	1960

@@ -1,0 +1,5 @@
+s	Josie e as Gatinhas no Espaço	https://image.tmdb.org/t/p/w185/yXzbfLEwxPJMUZ2oDeMuhiWrmbW.jpg	J	0	1972
+s	Kung Fu	https://image.tmdb.org/t/p/w185/qDbaafRfWkOuQAhOOeI4kcFJl3a.jpg	K	1	1972
+s	Os Novos Filmes do Scooby-Doo	https://image.tmdb.org/t/p/w185/i3FFCnNO9Dztzp64KpZ4OyCuiGT.jpg	O	7	1972
+s	Uma Rosa com Amor	https://image.tmdb.org/t/p/w185/sRvImtH82fYy7eFwf7tF8A85uQ0.jpg	U	1	1972
+s	Urgente	https://image.tmdb.org/t/p/w185/9Hpeu6FfEsWuy2rED3JuAMdNKhk.jpg	U	1	1972

@@ -1,0 +1,4 @@
+s	Baila Comigo		B	0	1981
+s	Bergerac	https://image.tmdb.org/t/p/w185/1ZarXE2TfNYPl1ojXWov8wuqJTY.jpg	B	1	1981
+s	Ciranda De Pedra	https://image.tmdb.org/t/p/w185/lM1L0pkpP6H5ZRS6GAiiXRMt4lU.jpg	C	3	1981
+s	Os Smurfs	https://image.tmdb.org/t/p/w185/uXLeMyXWvzihqvtPtnHDJpWz8VD.jpg	O	7	1981

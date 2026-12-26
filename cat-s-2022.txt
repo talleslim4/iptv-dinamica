@@ -1,0 +1,1083 @@
+s	11 Tiros	https://image.tmdb.org/t/p/w185/6KOq9yLVNIVRPTbZjY3z3BVjZN7.jpg	%23	0	2022
+s	1899	https://image.tmdb.org/t/p/w185/qmpUDEgZawIlDU5HP3IJ9HjnpI3.jpg	%23	0	2022
+s	190: Inteligência Contra o Crime	https://image.tmdb.org/t/p/w185/kapqgnjRDf5HPH7fBTDcLW6kQxx.jpg	%23	0	2022
+s	1923	https://image.tmdb.org/t/p/w185/t2BpkYRH8GRX9sSDirXQGPz58aG.jpg	%23	0	2022
+s	28 Dias Assombrados	https://image.tmdb.org/t/p/w185/1MxVHXE8woWTQaprkQ1gFR2HDln.jpg	%23	0	2022
+s	3 Tonelada$: Assalto ao Banco Central	https://image.tmdb.org/t/p/w185/qzYfiX3t8b9Kg7RhAHl5WDi5usI.jpg	%23	0	2022
+s	30 Segundos	https://image.tmdb.org/t/p/w185/dC0IshQIPDRFpQJ2m1TUYBhxmpI.jpg	%23	0	2022
+s	42 Dias de Escuridão	https://image.tmdb.org/t/p/w185/cLEF0d66x6UC9tJ5KYI8OlEU4DR.jpg	%23	0	2022
+s	7 Chances Para...	https://image.tmdb.org/t/p/w185/6312oradpXb5zcw98dfDTYYLIVm.jpg	%23	0	2022
+s	90 Dias Para Casar Reino Unido	https://image.tmdb.org/t/p/w185/ylKVGYdDfJIl2A2MqGFxQ78ZRWW.jpg	%23	0	2022
+s	A Adorável Fazendinha		A	0	2022
+s	A Artista da Enganação	https://image.tmdb.org/t/p/w185/4MQN4YkyJNw17RxziTzEvzwxIXs.jpg	A	0	2022
+s	A Batalha das Pizzas	https://image.tmdb.org/t/p/w185/wrqlHXTLpSbsXM5ZDzV99MrmQo1.jpg	A	0	2022
+s	A Casa do Dragão	https://image.tmdb.org/t/p/w185/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg	A	0	2022
+s	A Cidade É Nossa	https://image.tmdb.org/t/p/w185/3IBgk16t3nBAWCn1j7P2BgoLV1k.jpg	A	0	2022
+s	A Comida de Amanhã	https://image.tmdb.org/t/p/w185/65eAXqnum6wm6T4mnwiHLPQaqLg.jpg	A	0	2022
+s	A Couple of Cuckoos	https://image.tmdb.org/t/p/w185/rK5ZZ9BdA3xcaNmnJIvf4FBA8xT.jpg	A	0	2022
+s	A Cozinha de Eduardo Garcia	https://image.tmdb.org/t/p/w185/iWqwS6Vs5982Y8Oyx1Iprk6h3zQ.jpg	A	0	2022
+s	A Crise dos Três Poderes	https://image.tmdb.org/t/p/w185/nms3eo2UWY6C9wuW3SkGBwJdqCz.jpg	A	1	2022
+s	A Culinária Caseira de Duff	https://image.tmdb.org/t/p/w185/txmSBp6ZIzXJEnxij1dRjqyF12x.jpg	A	1	2022
+s	A Era do Gelo: Histórias do Scrat	https://image.tmdb.org/t/p/w185/cf0BfoQKBrnGRNQEsIC86z1vApg.jpg	A	1	2022
+s	A Escada	https://image.tmdb.org/t/p/w185/2JqD6rGoLv9PrBwVvfUSR197RsX.jpg	A	1	2022
+s	A Escola Amaldiçoada	https://image.tmdb.org/t/p/w185/mQhR6dkZ5iFr6c8uIwd3cp8oJr1.jpg	A	1	2022
+s	A Ex-mulher	https://image.tmdb.org/t/p/w185/vp5Vs17MUizJ7bQNMRsUcvDVquC.jpg	A	1	2022
+s	A Família Radical: Maior e Melhor	https://image.tmdb.org/t/p/w185/htRQu49YVqNZgBgw9USM0Il4j3u.jpg	A	1	2022
+s	A Faxineira	https://image.tmdb.org/t/p/w185/9pmZnTKKF5B9kiaTFUrCITQ4BnM.jpg	A	1	2022
+s	A Flor Mais Bela	https://image.tmdb.org/t/p/w185/oIiDdWpR0zsFgdzzgVjEDZ8xrsl.jpg	A	1	2022
+s	A Friend of the Family	https://image.tmdb.org/t/p/w185/bmJkzDE6s0QYBGtpA4i2JLBco0j.jpg	A	1	2022
+s	A Gangue da Luva Verde	https://image.tmdb.org/t/p/w185/sFqwIgB35MWb1DzamP2joQVfSjV.jpg	A	1	2022
+s	A Garota Desaparecida do Vaticano	https://image.tmdb.org/t/p/w185/ytWjMPudblp3fPM6Jyas5Z4H8jK.jpg	A	1	2022
+s	A Garota Que Ele Nunca Notou	https://image.tmdb.org/t/p/w185/ssyV3gIqPSxpjjX6SmkV1txGmJW.jpg	A	1	2022
+s	A Hora do Diabo	https://image.tmdb.org/t/p/w185/qFHKmswojrg4PmZOAgJ1oqVnrWS.jpg	A	2	2022
+s	A Idade Dourada	https://image.tmdb.org/t/p/w185/agrNZZDXsOThmNFB0cjXeb35BvQ.jpg	A	2	2022
+s	A Ilha	https://image.tmdb.org/t/p/w185/mYqxw3XH70DBArWeKxjMhJLekyv.jpg	A	2	2022
+s	A Ilha das Sombras	https://image.tmdb.org/t/p/w185/urusDr7Cfv2QZ6rNzzMB0rGJPci.jpg	A	2	2022
+s	A Imperatriz	https://image.tmdb.org/t/p/w185/7TAbbWAbuqz66a8jYR5BajHDKlf.jpg	A	2	2022
+s	A Incrível Vida dos Nossos Bichinhos	https://image.tmdb.org/t/p/w185/gTyNGygrJafshR5plpb0NnwAIBE.jpg	A	2	2022
+s	A Inglesa	https://image.tmdb.org/t/p/w185/iset8RxTaEpcipeYaYdYRe7GEHl.jpg	A	2	2022
+s	A Inimiga do Povo	https://image.tmdb.org/t/p/w185/tPzZucyT4hA4vQdlXwvUGsQFtAB.jpg	A	2	2022
+s	A Internet do Mal	https://image.tmdb.org/t/p/w185/btTaA58H4cOIP6Ixloc0cPuecKj.jpg	A	2	2022
+s	A Inundação do Milênio	https://image.tmdb.org/t/p/w185/siALqcr4el9rHhvxfx5oXX4WIX6.jpg	A	2	2022
+s	A Jornada Heroica do Príncipe Ivandoé	https://image.tmdb.org/t/p/w185/xnqDc8dskwA0ThU4TjQsniUrXL0.jpg	A	2	2022
+s	A Jornalista	https://image.tmdb.org/t/p/w185/j9GVxOe6RpnUCbsgvdfJ3gUN2Nr.jpg	A	2	2022
+s	A Lenda de Vox Machina	https://image.tmdb.org/t/p/w185/nG5McMUgXe50auVSNNf4nd98Xpd.jpg	A	2	2022
+s	A Lenda do Tesouro Perdido: No Limiar da História	https://image.tmdb.org/t/p/w185/dCYWk5cqGLaQ1pqXgV8AxeNGoCh.jpg	A	2	2022
+s	A Lista de Compras do Assassino	https://image.tmdb.org/t/p/w185/in9ZrZF4QrXtK397RZ0c7aEDs5r.jpg	A	2	2022
+s	A Lista Terminal	https://image.tmdb.org/t/p/w185/hu5POLSgwt3YHyRTV2Wyi748Jun.jpg	A	2	2022
+s	A Lição	https://image.tmdb.org/t/p/w185/bnTXjwOwdUz8MKFyQCNf0hG4fdL.jpg	A	2	2022
+s	A Loja de Plantas Retrô da Mikey e da Joanna	https://image.tmdb.org/t/p/w185/FVDoKTnny4XY3HeRsMZKUzqS2n.jpg	A	2	2022
+s	A Magia dos Jardins	https://image.tmdb.org/t/p/w185/zfgy28MrL7owCeEZYh1a843xJi4.jpg	A	2	2022
+s	A Maldição Do Triângulo Das Bermudas	https://image.tmdb.org/t/p/w185/2HETFR0zTj13ASVM8Z9E2KHnHWR.jpg	A	2	2022
+s	a Menina das Estrelas	https://image.tmdb.org/t/p/w185/ts78UV7RyAKVsHxNnX597gbcGuM.jpg	A	12	2022
+s	A Mulher do Diabo	https://image.tmdb.org/t/p/w185/8veayceUqkoM9YXJQhuJU6PfSiC.jpg	A	3	2022
+s	A Mulher do Viajante no Tempo	https://image.tmdb.org/t/p/w185/y5pmoeuAsc9CvGRcs8kzIKmoneI.jpg	A	3	2022
+s	A Mulher dos Mortos	https://image.tmdb.org/t/p/w185/4Jm2PehfLAghQjAZ5qLqHRPoicl.jpg	A	3	2022
+s	A Nova Vida de Toby	https://image.tmdb.org/t/p/w185/roUcQuLQ3bVtAoqekYEa6M988oD.jpg	A	3	2022
+s	A Novata: Feds	https://image.tmdb.org/t/p/w185/ttqpW20UVabyy8DQFWe56ov1JHS.jpg	A	3	2022
+s	A Oferta	https://image.tmdb.org/t/p/w185/I2jSHg815NgjLCfQ94n9z4B2Pe.jpg	A	3	2022
+s	A Origem da Eternidade	https://image.tmdb.org/t/p/w185/hMe0UjQqQtHJOvHwGX89XDe0mOM.jpg	A	3	2022
+s	A Persistencia da Memoria	https://image.tmdb.org/t/p/w185/p6sirrTgls3GIDU8RTeeWm2uuuR.jpg	A	3	2022
+s	A Ponte: The Bridge Brasil	https://image.tmdb.org/t/p/w185/9c3W1W5bNCSJX7fEqQjSNB2yThG.jpg	A	3	2022
+s	A Primeira-dama	https://image.tmdb.org/t/p/w185/yyRYJjxKBQOFa5h49HoZwXq6MYV.jpg	A	3	2022
+s	A Próxima Aposta	https://image.tmdb.org/t/p/w185/uuOuAYIUHIpoQbnL4VZkiJFf0vv.jpg	A	3	2022
+s	A Rainha Serpente	https://image.tmdb.org/t/p/w185/xvCSR9T4E7I6LTFn7Q72Xv9pWp4.jpg	A	3	2022
+s	A Rocha Encantada: De Volta à Caverna	https://image.tmdb.org/t/p/w185/mcWlt5kTXbWmVo5s69OkWfVpQ4A.jpg	A	4	2022
+s	A Saga Wingfeather	https://image.tmdb.org/t/p/w185/wRquZNWAqtp6cPUEM4RS4DZULLs.jpg	A	4	2022
+s	A Serpente de Essex	https://image.tmdb.org/t/p/w185/6qCCbuJ5jn6MNH8oxV0LgK5T3qL.jpg	A	4	2022
+s	A Serpente do Essex	https://image.tmdb.org/t/p/w185/6qCCbuJ5jn6MNH8oxV0LgK5T3qL.jpg	A	4	2022
+s	A Sogra Que Te Pariu	https://image.tmdb.org/t/p/w185/p5gdZUmXHEhapJBuSn7Dov650kl.jpg	A	4	2022
+s	A Surda Absurda	https://image.tmdb.org/t/p/w185/or4DeJV8J7turAzHAPB0KrJHqN1.jpg	A	4	2022
+s	A Taça é Nuestra	https://image.tmdb.org/t/p/w185/i6csdsPcbaUDstOBslFVNp9bwPi.jpg	A	4	2022
+s	A Trama	https://image.tmdb.org/t/p/w185/27ZvQGDi9cgPdRgRULtWZkVLqc6.jpg	A	4	2022
+s	A Vida Segundo Ella	https://image.tmdb.org/t/p/w185/swNt7H2NvU41e9KF3xYRuNHoWnD.jpg	A	4	2022
+s	A Vizinha da Mulher na Janela	https://image.tmdb.org/t/p/w185/1dK8PUpwn4dlAnHBGFi1g2QOxk4.jpg	A	4	2022
+s	Abdelmassih- Do Milagre ao Crime	https://image.tmdb.org/t/p/w185/3xuDHWvqXtmaoS30i8VtGL36Mdc.jpg	A	5	2022
+s	Abominável e a Cidade Escondida	https://image.tmdb.org/t/p/w185/NoFgKGf5BXUKEPfG3znbUYS1PR.jpg	A	5	2022
+s	Abraham Lincoln	https://image.tmdb.org/t/p/w185/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg	A	5	2022
+s	Academia de Vampiros	https://image.tmdb.org/t/p/w185/eFSYVQPJ5LGDP72T3BWlprLuZHf.jpg	A	5	2022
+s	Adak: Ilha do Tesouro	https://image.tmdb.org/t/p/w185/xx94yIaOwq0vF55gxX8GFZ4IB5x.jpg	A	5	2022
+s	Adamas: O Diamante Assassino	https://image.tmdb.org/t/p/w185/xJY84jYMHwPCdk20XlhsETCTri3.jpg	A	5	2022
+s	Adriano Imperador	https://image.tmdb.org/t/p/w185/xUT8smWNpwDGF6IDcFGkker2gZy.jpg	A	5	2022
+s	Afterglow	https://image.tmdb.org/t/p/w185/qTwu6aeJjapbZMDx7V1LNJejddB.jpg	A	5	2022
+s	Agência	https://image.tmdb.org/t/p/w185/3vudBS5EfNiC8ppIagb5XfA5zJa.jpg	A	6	2022
+s	Agência de Celebridades	https://image.tmdb.org/t/p/w185/mbOIIQbkmfqi5rUOT8mOdqD56db.jpg	A	6	2022
+s	Aharen-san wa Hakarenai	https://image.tmdb.org/t/p/w185/3Pqe5r4THECyIsJ58C4YLFZD6nj.jpg	A	6	2022
+s	Akebi's Sailor Uniform	https://image.tmdb.org/t/p/w185/luZhX5AQnk527jAdTnSrmoHErGK.jpg	A	6	2022
+s	Akiba Maid War	https://image.tmdb.org/t/p/w185/xtoKI0gu03scuXJ9dI4gQSWh5t0.jpg	A	6	2022
+s	Akuyaku Reijou nanode Last Boss wo Kattemimashita	https://image.tmdb.org/t/p/w185/haGd2ClBvrYzUFAl8TH4AHGO15a.jpg	A	6	2022
+s	Alasca: Em Busca da Notícia	https://image.tmdb.org/t/p/w185/hKcua4nHAB8GrQF9hCZB6ZqElTE.jpg	A	6	2022
+s	Alasca: Sabedoria Nativa	https://image.tmdb.org/t/p/w185/k2B6QSoyAgK0PG6qq4WzkmTeGOO.jpg	A	6	2022
+s	Alerta Reforma! Lucro em Risco	https://image.tmdb.org/t/p/w185/q57lFeZa6fhKIsWbiVU8mx9k9TA.jpg	A	6	2022
+s	Algum Dia, Eu Serei o Amor de Alguém	https://image.tmdb.org/t/p/w185/s0PMqeFxSSagEzzVPGCppGYBfLe.jpg	A	6	2022
+s	Alguém em Algum Lugar	https://image.tmdb.org/t/p/w185/zzkNJaklMxUlioa1llrTqoQoi8d.jpg	A	6	2022
+s	Alice na Doceria das Maravilhas	https://image.tmdb.org/t/p/w185/yGrFwcZgPmzCSN4GfXDS6YSVbYV.jpg	A	6	2022
+s	All American: Novos Começos	https://image.tmdb.org/t/p/w185/4K8NWoKYy8Y2NdLfp78Zq6IBRN.jpg	A	6	2022
+s	All of Us Are Dead	https://image.tmdb.org/t/p/w185/d9yefq8dNke4UbuqStBtUcO9TxD.jpg	A	6	2022
+s	All Star Shore	https://image.tmdb.org/t/p/w185/eT8BpxEIJqbBRztWBloHMKfO0bv.jpg	A	6	2022
+s	Alma	https://image.tmdb.org/t/p/w185/gNfr9zw06cOyPvtMG4L0rDiWi3Q.jpg	A	6	2022
+s	Alquimia das Almas	https://image.tmdb.org/t/p/w185/1PmLJGwX61w32dlu4bwmxtizWwt.jpg	A	7	2022
+s	Alto Luxo, Baixo Custo	https://image.tmdb.org/t/p/w185/flGhDP8RUiVwFu5frXZ5BtdhH0C.jpg	A	7	2022
+s	Além da Ilusão	https://image.tmdb.org/t/p/w185/8BzuwDAMamf5TX4TepbDDEq7ima.jpg	A	7	2022
+s	Além da Margem	https://image.tmdb.org/t/p/w185/9rDKU8MkzgB3rAprEB2d8N7RFFq.jpg	A	7	2022
+s	Amanhã	https://image.tmdb.org/t/p/w185/zMTpB0cx3egwDU0MjUBIykUDnXm.jpg	A	7	2022
+s	Amar e Matar	https://image.tmdb.org/t/p/w185/rCahu7vDhbFjWCxJNBzBiu8pHBp.jpg	A	7	2022
+s	Amber Brown	https://image.tmdb.org/t/p/w185/mD17KMP7egrkpxnBPsqeLRnOC2B.jpg	A	7	2022
+s	Amigas Unidas Contra o Peso	https://image.tmdb.org/t/p/w185/puDn844TLOSULiCm3pTwzZlaTbU.jpg	A	7	2022
+s	Amor Atrás das Grades	https://image.tmdb.org/t/p/w185/j7GY7jG9qoNMFq4zEIhHvZGBNbh.jpg	A	7	2022
+s	Amor e Outros Dramas	https://image.tmdb.org/t/p/w185/qIrXC2RvCXBiXKjeSE5yQ0QTYZC.jpg	A	8	2022
+s	Amor entre Fada e Demônio	https://image.tmdb.org/t/p/w185/tm98bHMUIrRD4wk27Iur0YyLsxw.jpg	A	8	2022
+s	Amor Fora da Caixa	https://image.tmdb.org/t/p/w185/jxXiaZ3aS3RsehYnPpOUultvQv8.jpg	A	7	2022
+s	Amor Moderno Tóquio	https://image.tmdb.org/t/p/w185/w62ni22NtGUcsSUHxdUssN3Bo4x.jpg	A	7	2022
+s	Amor na Selva	https://image.tmdb.org/t/p/w185/nReSZxKqLmtAGe5equN2IXX76HI.jpg	A	8	2022
+s	Amor no Ar	https://image.tmdb.org/t/p/w185/jhgXvueCV6nf7xW39hLCzpn53uN.jpg	A	8	2022
+s	Amor no Contrato	https://image.tmdb.org/t/p/w185/ktyUOAV8uQvX4yav5tEEOJz58a6.jpg	A	8	2022
+s	Amor no Espectro EUA	https://image.tmdb.org/t/p/w185/fpEaxdJR7t4y5c4ZlJJduRU1359.jpg	A	8	2022
+s	Amor no Natal	https://image.tmdb.org/t/p/w185/jsGDQuZ9eESvVto6jscIvkdFCWC.jpg	A	8	2022
+s	Amor para Recomeçar	https://image.tmdb.org/t/p/w185/a1wOS9mZ401LKebD3LEUELTxpWO.jpg	A	8	2022
+s	Amor Rural	https://image.tmdb.org/t/p/w185/9PjVVgsReXt8EXAgfGseWF1Er2h.jpg	A	7	2022
+s	Amores que Enganam	https://image.tmdb.org/t/p/w185/vygx8ubd8mswqXwBAQHrHSYw9J5.jpg	A	8	2022
+s	Amsterdam	https://image.tmdb.org/t/p/w185/jeZ98Lh9kCQIDQSLoODljapaKUg.jpg	A	8	2022
+s	Amy & Kate: Cantinhos Únicos	https://image.tmdb.org/t/p/w185/2SOxxjCIwYusJAHrEY4F7ceVpjv.jpg	A	8	2022
+s	Anatomia de um Escândalo	https://image.tmdb.org/t/p/w185/9ScwDEHhynHy2bZoSvPI0I9jK3b.jpg	A	8	2022
+s	Andor	https://image.tmdb.org/t/p/w185/jWw20ofO2Yn4gCWmPqrCrMYiu2G.jpg	A	8	2022
+s	Andropausa	https://image.tmdb.org/t/p/w185/g9leUJ1rlN1Ts3xwgIy9saPrpl6.jpg	A	8	2022
+s	Angelyne: Por Trás do Ícone de Hollywood	https://image.tmdb.org/t/p/w185/etFiziVE43Jxx2dZJRBCo3LAwWf.jpg	A	9	2022
+s	Angry Birds- Summer Madness	https://image.tmdb.org/t/p/w185/cvemCfNkx64x2VkRN4VFGWLpNi4.jpg	A	9	2022
+s	Anita Mui: A Rainha Pop da Ásia	https://image.tmdb.org/t/p/w185/4mNxIOfmELXh4sFgzUJtLVdfmxe.jpg	A	9	2022
+s	Anjos Ignorantes	https://image.tmdb.org/t/p/w185/nBjOywrzg2GP7mDrbz4IsORZMYH.jpg	A	9	2022
+s	Anomalia	https://image.tmdb.org/t/p/w185/dKjbri0EktLoj3L6PTcRNrpaqch.jpg	A	9	2022
+s	Anos-luz	https://image.tmdb.org/t/p/w185/x6AwvBjSN90oAEqQvwdawVR58tW.jpg	A	9	2022
+s	Aoashi	https://image.tmdb.org/t/p/w185/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg	A	9	2022
+s	Aos Olhos do Mundo	https://image.tmdb.org/t/p/w185/cOZmIfpK4WluMG8hxoGJfMFMyab.jpg	A	9	2022
+s	Aqueles Olhos Negros	https://image.tmdb.org/t/p/w185/jtS38CTGr0v2N85Wvsc0nIb74YF.jpg	A	9	2022
+s	Are You The One? UK	https://image.tmdb.org/t/p/w185/vFowka34RzVmURDNbNsaqbA4xnq.jpg	A	9	2022
+s	Arknights	https://image.tmdb.org/t/p/w185/yvNkvdYNS8Pzyu4Rsiflvdg8ogh.jpg	A	10	2022
+s	Armas de Mulher	https://image.tmdb.org/t/p/w185/sPl4bJUO1NbfoYcwnQ29wJFx1R.jpg	A	10	2022
+s	Arquivo 81	https://image.tmdb.org/t/p/w185/as0QIRSbRCOE1nr6CZyOJmqQ1z3.jpg	A	10	2022
+s	Arvolândia	https://image.tmdb.org/t/p/w185/f7s7e8BDuDJG2ePAWJQvVpjNgM5.jpg	A	10	2022
+s	As 7 Vidas de Lea	https://image.tmdb.org/t/p/w185/e8O7T7UHs3Q7QaADgdh60qNgb49.jpg	A	10	2022
+s	As Aventuras de Bertie Gregory	https://image.tmdb.org/t/p/w185/nVS14l2HQqe4uL99sDLTLPQQ8cD.jpg	A	10	2022
+s	As Aventuras de Gudetama	https://image.tmdb.org/t/p/w185/z6wsptlplFIWb2RBGCMtQWZRsqo.jpg	A	10	2022
+s	As Crônicas de Usagi: O Coelho Samurai	https://image.tmdb.org/t/p/w185/z3k6XjOgHxcz0UAnGPnr7byOXk3.jpg	A	10	2022
+s	As Falsificadoras	https://image.tmdb.org/t/p/w185/jN8Ed4abgYMDNwhfmLQv0kHNlci.jpg	A	10	2022
+s	As Garotas do Fundão	https://image.tmdb.org/t/p/w185/z3izFIJH6PgTa21fonBhK35HgFU.jpg	A	10	2022
+s	As Ginastas	https://image.tmdb.org/t/p/w185/cbZ3hBynkwonuEnv9iglmUVuksg.jpg	A	10	2022
+s	As Irmãs Culpo	https://image.tmdb.org/t/p/w185/iLxNLSoaAhnDHFUeOyXJQaQUnXp.jpg	A	10	2022
+s	As Maravilhas dos Estados Unidos	https://image.tmdb.org/t/p/w185/iGzzBzrCuvm0wYnOSvzJXVWd8WD.jpg	A	10	2022
+s	As Meninas de Surfside	https://image.tmdb.org/t/p/w185/fq9N06LlnShJvCf7G4EZxAb8qZf.jpg	A	10	2022
+s	As Novas Super Gatinhas	https://image.tmdb.org/t/p/w185/uHLLmEwn9PPpHyGypv0TV7A9oiL.jpg	A	11	2022
+s	As Seguidoras	https://image.tmdb.org/t/p/w185/e1WgEUT6GWMrPAq9RSrssBcOeSA.jpg	A	11	2022
+s	As Três Irmãs	https://image.tmdb.org/t/p/w185/gjWCBpkbbE7eCe7au2mT3MhK6Uq.jpg	A	11	2022
+s	As Vidas Secretas da Família Uysal	https://image.tmdb.org/t/p/w185/nrA9oYkfqHRkt2vX0xbfXGXH2Xq.jpg	A	11	2022
+s	Asas da Ambição	https://image.tmdb.org/t/p/w185/2JyzndMufaXyJn4nXLe0JP5cf8G.jpg	A	11	2022
+s	Assassinato de uma Sexta à Noite	https://image.tmdb.org/t/p/w185/wGrsm6wCmJUgC2EL03PO96YYXEY.jpg	A	11	2022
+s	Assassinos Indianos: Assassinato na Corte	https://image.tmdb.org/t/p/w185/wlxrIG7LDiFxbPNQWAF0CjHTfoY.jpg	A	11	2022
+s	Assassinos Indianos: O Estripador de Déli	https://image.tmdb.org/t/p/w185/dcpA5cUN3C2ShtNy6Qflywe2KOO.jpg	A	11	2022
+s	Assassinos Indianos: O Monstro de Bangalore	https://image.tmdb.org/t/p/w185/n6uk2wUZl9DCLQ2NQXQcm6xjRBb.jpg	A	11	2022
+s	Atras do Veu Sobrevivendo a Igreja a Luz do Mundo	https://image.tmdb.org/t/p/w185/1KxLtuINd48AooaZqZ0wwAanNV.jpg	A	11	2022
+s	Até que o Dinheiro nos Separe	https://image.tmdb.org/t/p/w185/wWlPY4zmuJDelcOwb4ph9lGo5Ew.jpg	A	11	2022
+s	Até Que O Restaurante Nos Separe!	https://image.tmdb.org/t/p/w185/2seyqEE6fLZQ4T6nBQQua0jiCco.jpg	A	11	2022
+s	Até que se Prove o Contrário	https://image.tmdb.org/t/p/w185/xPMbeeQtoGnszxWCpoP4dFH7bB2.jpg	A	11	2022
+s	Aula de Amor	https://image.tmdb.org/t/p/w185/j4PAXhpcVsqHXf2SqHlJGAN3IYF.jpg	A	11	2022
+s	Avisa Lá Que Eu Vou	https://image.tmdb.org/t/p/w185/n7fOa8q4Wckc4o0iwk9qSldkk6q.jpg	A	12	2022
+s	Bad Prosecutor	https://image.tmdb.org/t/p/w185/9dHph3aTNdpgT2ZRytGeLQuJckF.jpg	B	0	2022
+s	Badzaat - Badzaat	https://image.tmdb.org/t/p/w185/905iRfqP6rWidI77F7dNuvR1W89.jpg	B	0	2022
+s	Bang Bang Baby	https://image.tmdb.org/t/p/w185/7nuEdV5L60JlYnyFFPPR9NxZnUF.jpg	B	0	2022
+s	Barbie: It Takes Two	https://image.tmdb.org/t/p/w185/4KFeoNVIAKKxETRrbika8mAbswl.jpg	B	0	2022
+s	Barganha	https://image.tmdb.org/t/p/w185/hbNqMzxlsAHOVIBiw2ztRDK7Ofv.jpg	B	0	2022
+s	Barão 40	https://image.tmdb.org/t/p/w185/m9X80NGGMk2sp19mDXl5IhWGwJX.jpg	B	1	2022
+s	BASTARD!!	https://image.tmdb.org/t/p/w185/pKL0ukVXsCKyMpbuhlkKsGFSTnU.jpg	B	0	2022
+s	Batalha dos Alfas	https://image.tmdb.org/t/p/w185/iMIRdpaAVLOaF6TDtqVPHwenLbR.jpg	B	1	2022
+s	Batwheels	https://image.tmdb.org/t/p/w185/2BY0gFzJfVMAJkYameynkOkHcA1.jpg	B	1	2022
+s	Baymax!	https://image.tmdb.org/t/p/w185/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg	B	1	2022
+s	Beast Tamer	https://image.tmdb.org/t/p/w185/zR4to7glpmL6nTBW0ZkrrKGtk5K.jpg	B	1	2022
+s	Beavis e Butt-Head	https://image.tmdb.org/t/p/w185/lo0rRXOK2AEVzahr9QzdGmolNQc.jpg	B	1	2022
+s	Bebidas, Apostas e Sexo	https://image.tmdb.org/t/p/w185/nbnyX6jc6a4j07tPjyKVuFVIbs1.jpg	B	1	2022
+s	Beckham: Salve Nosso Time	https://image.tmdb.org/t/p/w185/9VAWvuIMBXbBTu2m7oGP9ujvrdc.jpg	B	1	2022
+s	Becoming Elizabeth	https://image.tmdb.org/t/p/w185/c8FMSLUGf4YcVLlPZpEWNc9V0wd.jpg	B	1	2022
+s	Bel-Air	https://image.tmdb.org/t/p/w185/nyMSWgmePY4I3rJGcwaXzXhIChf.jpg	B	1	2022
+s	Beleza Impiedosa	https://image.tmdb.org/t/p/w185/e1qQxVAoqWy4dvOIUvT5c6VF21P.jpg	B	1	2022
+s	Below Deck Down Under		B	1	2022
+s	Bem-Vindos ao Clube da Sedução	https://image.tmdb.org/t/p/w185/n7Xfm5ueePQGDsQadtc0AJCfkPC.jpg	B	1	2022
+s	Bem-vindos ao Wrexham	https://image.tmdb.org/t/p/w185/s7RjBhxEqvXYCNNs6rMi6VGwQ27.jpg	B	1	2022
+s	Bem-vindos ao Éden	https://image.tmdb.org/t/p/w185/vXVwZmjfqfAmEOqbvj5UZJSe6WC.jpg	B	1	2022
+s	Bem-Vindos à Vizinhança	https://image.tmdb.org/t/p/w185/zwiiHRRsNP9ngb53yjC6R4jicSR.jpg	B	1	2022
+s	Big Mouth: De Vigarista a Vingador	https://image.tmdb.org/t/p/w185/iZOUjCzZdfQDvxaCqZZy5Vp4m90.jpg	B	2	2022
+s	Big Nate	https://image.tmdb.org/t/p/w185/mvo5zgYvcvH0XscuSu4MLg6UlCw.jpg	B	2	2022
+s	Bilardo: O Doutor do Futebol	https://image.tmdb.org/t/p/w185/9UQiJJp5gsa2lwstCatnLzvOUD.jpg	B	2	2022
+s	Billy the Kid	https://image.tmdb.org/t/p/w185/hwPPA0sqlU9kGRHDDyl4cVp4Vum.jpg	B	2	2022
+s	Birdie Wing -Golf Girls' Story	https://image.tmdb.org/t/p/w185/ey4pyW8RVAvoh2Zxs2xj5h0z66e.jpg	B	2	2022
+s	Black Bird	https://image.tmdb.org/t/p/w185/qu312pwM61NPTr7nexvovCClDNP.jpg	B	2	2022
+s	Black Rock Shooter: Amanhecer	https://image.tmdb.org/t/p/w185/py3l6upcm5MDnRv7qHLI298qQ7T.jpg	B	2	2022
+s	Black Summoner	https://image.tmdb.org/t/p/w185/7Tz42T9L9zjM6u0rqPQicmYQmH6.jpg	B	2	2022
+s	Bling Ring: A História por Trás dos Roubos	https://image.tmdb.org/t/p/w185/306hW70SusXtnpqTHxIyaUmmTMV.jpg	B	2	2022
+s	Blockbuster	https://image.tmdb.org/t/p/w185/1seIJ8wIKo3KXp7hnwS5wj69U8M.jpg	B	2	2022
+s	BLUE LOCK	https://image.tmdb.org/t/p/w185/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg	B	0	2022
+s	Bobby e Sophie: Delícias à Beira-Mar	https://image.tmdb.org/t/p/w185/xvIZK52ZZ1YIost2ikezkMAMirN.jpg	B	3	2022
+s	BOCCHI THE ROCK!	https://image.tmdb.org/t/p/w185/se9xLGHlSqQwVgEzLw326CJjaRm.jpg	B	0	2022
+s	Boku to Roboko	https://image.tmdb.org/t/p/w185/buZUnU5DmLMGo6jz5Sx959J8lyf.jpg	B	0	2022
+s	Boo, Bitch	https://image.tmdb.org/t/p/w185/b3zagQAHUUePg29xjp9SYoxtsv7.jpg	B	3	2022
+s	Borboletas Negras	https://image.tmdb.org/t/p/w185/5oFXra5i4raGvokfSX7nlpoZlvq.jpg	B	3	2022
+s	Bosch: O Legado	https://image.tmdb.org/t/p/w185/l3rzKMa2MrHePatbLPqITp9TE2Y.jpg	B	3	2022
+s	Bosé	https://image.tmdb.org/t/p/w185/dvZdLjhdlDyDB6XI9K4PkKqBFdR.jpg	B	3	2022
+s	Boys: Prazer Sem Limites	https://image.tmdb.org/t/p/w185/7yEDsLahUuIty5DjPxzcMWUG9za.jpg	B	3	2022
+s	Brasil: A Última Cruzada	https://image.tmdb.org/t/p/w185/kHHWZyy7kaN0C3Onv25ZPwP7OY6.jpg	B	3	2022
+s	Bubba Wallace: Na Raça	https://image.tmdb.org/t/p/w185/i6bMxna66ZXOJl62EkUUlmvz3kA.jpg	B	4	2022
+s	Cabeça Quente	https://image.tmdb.org/t/p/w185/dt1RGQTZs1wqywXSdygWU62zCmX.jpg	C	0	2022
+s	Cabo: Amor e Desejo	https://image.tmdb.org/t/p/w185/fcZWtnEBvoP6BignOTCPuAPHp0t.jpg	C	0	2022
+s	Cachorrinhos do Outro Mundo	https://image.tmdb.org/t/p/w185/vNW169bVhPqPSJqf0wuhUDiOu3A.jpg	C	0	2022
+s	Cadê Meu Avião	https://image.tmdb.org/t/p/w185/eobwQG9JEaLZ8HdiYpVKnw3ca3z.jpg	C	0	2022
+s	Café Minamdang	https://image.tmdb.org/t/p/w185/gMpxfSN5ycvDIpF44XcyPoLcHlI.jpg	C	0	2022
+s	Cancoes da Noite	https://image.tmdb.org/t/p/w185/dlSzlYFUqQ3baTYxM6DAZ4hLgPH.jpg	C	0	2022
+s	Candy Color Paradox	https://image.tmdb.org/t/p/w185/ah8ojci5xTamrvA9zQmggJCvsdV.jpg	C	0	2022
+s	Candy: Uma História de Paixão e Crime	https://image.tmdb.org/t/p/w185/dhdcNOgApEpdwmwtUqWekHRdzwM.jpg	C	0	2022
+s	Canibal	https://image.tmdb.org/t/p/w185/s5g8IfNYI0IbMBrWmp2IiTxbWL7.jpg	C	0	2022
+s	Canto Para Não Chorar - Arelys Henao	https://image.tmdb.org/t/p/w185/tCJAPtPg6b2JckKbbIeeOiFPTdD.jpg	C	0	2022
+s	Capitães	https://image.tmdb.org/t/p/w185/nalIf3uJ6ZsApdEGomza0MeO5bV.jpg	C	0	2022
+s	Capitães da América	https://image.tmdb.org/t/p/w185/2fB9nLLesHxUlOhXtraH8ItD0Ah.jpg	C	0	2022
+s	Captain Fantastic	https://image.tmdb.org/t/p/w185/xjcXm42Q3pk4itLAaXPntTOTvjx.jpg	C	0	2022
+s	Cara e Coragem	https://image.tmdb.org/t/p/w185/8CXbCCGiJxi4AXPBQ1QPrehMIGG.jpg	C	0	2022
+s	Carnaval da Sabrina	https://image.tmdb.org/t/p/w185/w4egrDU2RwkGNUwwWdzp93atZR5.jpg	C	1	2022
+s	Carros na Estrada	https://image.tmdb.org/t/p/w185/9ZITSb1caAovpxHC8agOzAnivlx.jpg	C	1	2022
+s	Casa Fantasma Hospedeiro Fantasma	https://image.tmdb.org/t/p/w185/seYWG9Ui7o2gZbJM8Jb1AUjShJG.jpg	C	1	2022
+s	Casa Feia Nunca Mais!	https://image.tmdb.org/t/p/w185/6uhhzNPNYQnrnO7kUenJB8EF0kM.jpg	C	1	2022
+s	Casamento Arranjado	https://image.tmdb.org/t/p/w185/xtRPmtOiqt0U58BrWc2jgNkBiLX.jpg	C	1	2022
+s	Casamento às Cegas: Japão	https://image.tmdb.org/t/p/w185/uELGJ1AW524AoO3xxgwcsiojhAQ.jpg	C	1	2022
+s	Casey Anthony Where the Truth Lies	https://image.tmdb.org/t/p/w185/kw2DlUigeSPSt5OQaY9lvsogg2t.jpg	C	1	2022
+s	Casos Bizarros	https://image.tmdb.org/t/p/w185/hR2VKNjbpyga13uFitNCkByOYHa.jpg	C	1	2022
+s	Casão- Num Jogo Sem Regras	https://image.tmdb.org/t/p/w185/tbdKGo51mgD56tU8fvXd4pzvK8C.jpg	C	1	2022
+s	Cavaleiro da Lua	https://image.tmdb.org/t/p/w185/tkc7AVyUoG9VEeDvukN0TVqa24C.jpg	C	1	2022
+s	Caçadores de Naufrágios Austrália	https://image.tmdb.org/t/p/w185/wOgv3wHdBfWcaTq93eIFTJ1nEVn.jpg	C	2	2022
+s	Celebridades à Prova de Tudo: O Desafio	https://image.tmdb.org/t/p/w185/qvktTzGhaGpKAB83qDu7l5sHVfL.jpg	C	2	2022
+s	Cemitério	https://image.tmdb.org/t/p/w185/eVXLATZYGDjDIDgknnxtmJu0P2.jpg	C	2	2022
+s	Cena do Crime: Arquivos Confidenciais	https://image.tmdb.org/t/p/w185/6Jpm7z79oZcWlHY5B2fk3oFdzrG.jpg	C	2	2022
+s	Cena do Crime: O Campo da Morte no Texas	https://image.tmdb.org/t/p/w185/3e5a1A8o12HekjNTkZhoUGLbuQl.jpg	C	2	2022
+s	Chainsaw Man	https://image.tmdb.org/t/p/w185/mIz0eKhzHuSPeRSePCyoCt9bKVp.jpg	C	2	2022
+s	Charles: O Novo Rei	https://image.tmdb.org/t/p/w185/aoNtpaBQoAUlvPpuwTrU1jzzINr.jpg	C	2	2022
+s	Cheaters: Amor e Traição	https://image.tmdb.org/t/p/w185/otS5xLOuxpdc4VyZwc7LKWzjUdf.jpg	C	2	2022
+s	Chef Alex Contra Todos	https://image.tmdb.org/t/p/w185/2EmPoQvgct7dFuHl8dLSEyFfq5V.jpg	C	2	2022
+s	Chef Kath Fang: Legado de Família	https://image.tmdb.org/t/p/w185/7SFcewZEVACxCc1wU3iA6kKepyy.jpg	C	2	2022
+s	Chef's Table- Pizza	https://image.tmdb.org/t/p/w185/njvosvJOslDGZ2r9hXdna1LSANJ.jpg	C	2	2022
+s	Chefs de Alto Nível com Gordon Ramsay	https://image.tmdb.org/t/p/w185/2KifXFDsUDnoWdunVP0dfU6Pc7z.jpg	C	2	2022
+s	Cherry Blossoms After Winter	https://image.tmdb.org/t/p/w185/4jKBjM4aWpfnBX59jaaM7lTENWv.jpg	C	2	2022
+s	Chibiverso	https://image.tmdb.org/t/p/w185/sfLdBGHL0qsIqP7IsuMxgTYA890.jpg	C	2	2022
+s	Chloe	https://image.tmdb.org/t/p/w185/3sHAsDMik5CyJCwrfb0KS6EaBdR.jpg	C	3	2022
+s	Cidade Fantasma: Terror em Montana	https://image.tmdb.org/t/p/w185/a9oDIg1H0DxMNRhkiOexcuotfJ8.jpg	C	3	2022
+s	Cinco Dias no Hospital Memorial	https://image.tmdb.org/t/p/w185/3aEbYC23gg2nhLs3ysU0wEjqSPa.jpg	C	3	2022
+s	Clark	https://image.tmdb.org/t/p/w185/2ysvG4hRZpmxoDXfZKr53Izmmtw.jpg	C	3	2022
+s	Classe dos Heróis Fracos	https://image.tmdb.org/t/p/w185/kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg	C	3	2022
+s	Click BBB	https://image.tmdb.org/t/p/w185/3jndPSIiG1fzXR0rN4njYYrGTHm.jpg	C	3	2022
+s	Clima do Amor	https://image.tmdb.org/t/p/w185/dL0HlaKJnZUly3kIW5RL2o2GSEQ.jpg	C	3	2022
+s	Clube da Aventura	https://image.tmdb.org/t/p/w185/4iYbC42l7ZhevDWspPT08Sx9Y89.jpg	C	3	2022
+s	Clube das Mães	https://image.tmdb.org/t/p/w185/UOpNwIeNAj9YzCgHoHuZb4JK6o.jpg	C	3	2022
+s	Coffee Melody	https://image.tmdb.org/t/p/w185/qrxAtZYD9NolH3LC6g49LgUKenO.jpg	C	4	2022
+s	Colin from Accounts	https://image.tmdb.org/t/p/w185/6UqWYRSQbjq3AywzWdWIBxzhAq.jpg	C	4	2022
+s	Com a Permissão do Tribunal	https://image.tmdb.org/t/p/w185/uV4W9k3wUZH9kjmMOQf7hkw1B5H.jpg	C	4	2022
+s	Como Criar um Quarto do Sexo	https://image.tmdb.org/t/p/w185/b6IDmb5PdhgptLczAv9N9HtVZuY.jpg	C	4	2022
+s	Como Mudar sua Mente	https://image.tmdb.org/t/p/w185/5DbHSxayqHVkXEvTG0fTaDVv7xU.jpg	C	4	2022
+s	Compulsion	https://image.tmdb.org/t/p/w185/bdUvSiw0t6G86FRAP2CGYh0ReD6.jpg	C	4	2022
+s	Conexão: Comer, Amar e Matar	https://image.tmdb.org/t/p/w185/rCahu7vDhbFjWCxJNBzBiu8pHBp.jpg	C	4	2022
+s	Confie em Mim	https://image.tmdb.org/t/p/w185/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg	C	4	2022
+s	Confissões de um Serial Killer	https://image.tmdb.org/t/p/w185/cQuVVQdNM2MEyHOKZscExu9n6kx.jpg	C	4	2022
+s	Conte Tudo Para Mim	https://image.tmdb.org/t/p/w185/6dHdJubEOxMJZ9saMlxNuELf7y5.jpg	C	5	2022
+s	Contos de The Walking Dead	https://image.tmdb.org/t/p/w185/jDwjAEQJXP9dkGmh5MWZgbDjFMv.jpg	C	5	2022
+s	Contos Futurísticos	https://image.tmdb.org/t/p/w185/zGiG9lpGU92Gab5pMCTJYqbr1oK.jpg	C	5	2022
+s	Conversando com um Serial Killer: O Canibal de Milwaukee	https://image.tmdb.org/t/p/w185/2ZanSihKwPWeVRCn2LPNrtFYiL0.jpg	C	5	2022
+s	Conversando com um serial killer: o Palhaço Assassino	https://image.tmdb.org/t/p/w185/vRhDeXlivrQX2ZYjEmj8x1uADg2.jpg	C	5	2022
+s	Conversas Entre Amigos	https://image.tmdb.org/t/p/w185/cyiCa0WwhDdg0BlZYF86R0kjwxQ.jpg	C	5	2022
+s	Cook Island- Ilha do Sabor	https://image.tmdb.org/t/p/w185/6VljAy33ZmWYG3g9Ua4YqoSQhkm.jpg	C	5	2022
+s	Coração Inimigo	https://image.tmdb.org/t/p/w185/oPX5XXw8xlsu8BaU2EcYRLELJEE.jpg	C	5	2022
+s	Coração Marcado	https://image.tmdb.org/t/p/w185/kZ5nYy77w0ptpZB1RH4ZQBRwboR.jpg	C	5	2022
+s	Coração Sombrio	https://image.tmdb.org/t/p/w185/gCchWPUkFgLkMV4FsUtL7jGGZfc.jpg	C	5	2022
+s	Coração Suburbano	https://image.tmdb.org/t/p/w185/uhek0w4bm8bGVjv9vXLGsGjm20T.jpg	C	5	2022
+s	Cordélicos	https://image.tmdb.org/t/p/w185/tnDW4yJjLXJKvscauqoT2pWg9Qw.jpg	C	5	2022
+s	Corridas Proibidas: Reis das Pistas: G-8	https://image.tmdb.org/t/p/w185/a1tUQPhX1lx3ESgkBcU4cxftsg.jpg	C	5	2022
+s	Cozinha em Conta	https://image.tmdb.org/t/p/w185/12UdXjnR6i5FJJ3J8wv0Cc5o5uX.jpg	C	5	2022
+s	Cozinha Selvagem: O Duelo	https://image.tmdb.org/t/p/w185/8PFpvJcnWm6k9EIW5v0urlzd4XS.jpg	C	5	2022
+s	Crazy Love	https://image.tmdb.org/t/p/w185/nhhfvJRIXC5a7d5eOZOhu1vrTWG.jpg	C	5	2022
+s	Criadores de Diversão	https://image.tmdb.org/t/p/w185/cCsBAUska0KY9Z5j64Yc1RuCjlX.jpg	C	5	2022
+s	Crime em Tempo Real	https://image.tmdb.org/t/p/w185/l1FkdVhded2l4qLa16PSU9Z7EU7.jpg	C	6	2022
+s	Cuba Libre	https://image.tmdb.org/t/p/w185/cvkiJkZtyOqoS3FOdlXzzr7d6Ks.jpg	C	6	2022
+s	Cuphead: A Série	https://image.tmdb.org/t/p/w185/qI8jy4kXyQmIZWFvyjQO8nxIez4.jpg	C	6	2022
+s	Cyberpunk: Mercenários	https://image.tmdb.org/t/p/w185/nWvAY8yHE873adMws83XqBPf7W2.jpg	C	6	2022
+s	D.B. Cooper: Desaparecimento no Ar	https://image.tmdb.org/t/p/w185/lUuLpCdqQFIW197xGmmf5OK1HjE.jpg	D	0	2022
+s	D1ÁR10S	https://image.tmdb.org/t/p/w185/3zkYLNzRBbdRu2fBbWYWFCYTcyV.jpg	D	0	2022
+s	Dahmer: Um Canibal Americano	https://image.tmdb.org/t/p/w185/b0yY2BOCprAI1Ug3JASheUrfATY.jpg	D	0	2022
+s	Dance Dance Danseur	https://image.tmdb.org/t/p/w185/yIbb1QjetZka2klNf4fbKpeaDp1.jpg	D	0	2022
+s	Daniel, o Caçador de Magia	https://image.tmdb.org/t/p/w185/aWMGhbVPbv5skChk6wZALz3PNcO.jpg	D	0	2022
+s	Dark Winds	https://image.tmdb.org/t/p/w185/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg	D	0	2022
+s	Darmaduman	https://image.tmdb.org/t/p/w185/yIuXNHjsmPXzQvaV4R1MQryuUFw.jpg	D	0	2022
+s	Dated and Related	https://image.tmdb.org/t/p/w185/wspbyKlcTEhUlzbPCgpZGM80vIy.jpg	D	0	2022
+s	De Férias com o Ex Caribe	https://image.tmdb.org/t/p/w185/f3MaWWh4cio8DWBZTK28JXBQOmk.jpg	D	0	2022
+s	De Volta aos 15	https://image.tmdb.org/t/p/w185/yq7gYEYHU3u4UtlpqqX4kGa7SR7.jpg	D	0	2022
+s	De Volta para o Jogo	https://image.tmdb.org/t/p/w185/nAPi0Cg59fW7DThyKeB1QzgJFev.jpg	D	0	2022
+s	Deaimon: Recipe for Happiness	https://image.tmdb.org/t/p/w185/zRTYbnQXdk9YCDea6SItv6iD4Qa.jpg	D	1	2022
+s	Deepa e Anoop	https://image.tmdb.org/t/p/w185/tO8KI59jKM38PC0e2oDmCVnFykm.jpg	D	1	2022
+s	Deixa Ela Entrar	https://image.tmdb.org/t/p/w185/oG1Ao5ap5eXzww2HYmpDgeHOvhr.jpg	D	1	2022
+s	Delicious Party Pretty Cure	https://image.tmdb.org/t/p/w185/ymMOZFrzRgJnuP9tuvNB5pauFSy.jpg	D	0	2022
+s	Depois da Festa	https://image.tmdb.org/t/p/w185/ecjr5fu7DgtrN13t2CtaVOaO9EK.jpg	D	1	2022
+s	Depois do Julgamento	https://image.tmdb.org/t/p/w185/eb1RD2AKCCAeoo2ckoF8U92oqva.jpg	D	1	2022
+s	Der Scheich	https://image.tmdb.org/t/p/w185/uphDFBGcRX3ZegFHECeeH8hv1Te.jpg	D	1	2022
+s	Desafio dos Corretores	https://image.tmdb.org/t/p/w185/cpjGDutWr5rMA1nIPG0MJKJlSci.jpg	D	1	2022
+s	Desaparecimento na Noruega	https://image.tmdb.org/t/p/w185/7cSXOYpQZOjLMRlKa1VvsrLUjkS.jpg	D	1	2022
+s	Desapegue Se For Capaz	https://image.tmdb.org/t/p/w185/4Pz3NWBNTxhOTJGoj2BkTx7OKGg.jpg	D	1	2022
+s	Desculpas Pelo Incômodo	https://image.tmdb.org/t/p/w185/cMlpkOouGdNDOuEJvVJkhwiZFwr.jpg	D	1	2022
+s	Desejo de Vingança	https://image.tmdb.org/t/p/w185/qgm2YkcMylcCbiGcbgF7lODgl9m.jpg	D	1	2022
+s	Design Fora da Curva com Lil' Jon	https://image.tmdb.org/t/p/w185/27U6jIaK4vOtADIVY3iR4xRjI7c.jpg	D	1	2022
+s	Destiladores: Clássicos Americanos	https://image.tmdb.org/t/p/w185/fK8ywY9y2tNiQnw7uWAlDZrbU0l.jpg	D	2	2022
+s	Destino Paranormal: Chamados do Lar	https://image.tmdb.org/t/p/w185/AiyjgY5WsJmLsqMkBPDwrU8odnJ.jpg	D	2	2022
+s	Desventuras de Amor em Paris	https://image.tmdb.org/t/p/w185/P8z9esP4cV4ZGSP75O6bnBK1X.jpg	D	2	2022
+s	Detetive Belascoarán	https://image.tmdb.org/t/p/w185/jmr8YzjWfQzUCbsoxJOXauuc3wb.jpg	D	2	2022
+s	Detetive Conan Hanzawa o Culpado	https://image.tmdb.org/t/p/w185/t5ghJxJioNnvNVfahZAqithHoRf.jpg	D	2	2022
+s	Detox	https://image.tmdb.org/t/p/w185/rAlsYy9x0aaEhoKA2hNCX6DMJks.jpg	D	2	2022
+s	Dias Melhores	https://image.tmdb.org/t/p/w185/zSLrECouGZySPVE6G0zZarITMfe.jpg	D	2	2022
+s	Disque Prazer	https://image.tmdb.org/t/p/w185/3DV6RxWAarWX84TEhfcEFqafB56.jpg	D	3	2022
+s	Diário de um Gigolô	https://image.tmdb.org/t/p/w185/z6zCXe2289w9q1vHiklGjvtPKoU.jpg	D	3	2022
+s	Diários de Andy Warhol	https://image.tmdb.org/t/p/w185/ls3Ek39IKSiAYJES1CZHPj90TEZ.jpg	D	3	2022
+s	Diários de Quarto: Lentes Que Revelam	https://image.tmdb.org/t/p/w185/t7zdfJci0AeLfX4JuNp0vahcLoW.jpg	D	3	2022
+s	DMZ	https://image.tmdb.org/t/p/w185/wnug9DhsenurS5dWCypjZSRFnH6.jpg	D	0	2022
+s	Do Esboço à Realidade	https://image.tmdb.org/t/p/w185/lwjXiyE8u8dZiPp9q5cvId4gYYz.jpg	D	3	2022
+s	Do It Yourself!!	https://image.tmdb.org/t/p/w185/oaFicf24La7xfwhzFnAGGV8GJjW.jpg	D	3	2022
+s	Do Jeito Delas	https://image.tmdb.org/t/p/w185/jBwAuLAKcfETn5ZS3PskI5c0FCL.jpg	D	3	2022
+s	Do Nada, Grávida	https://image.tmdb.org/t/p/w185/3IB4i5gdWQF8KGvt5dwjRv2lMfM.jpg	D	3	2022
+s	Do Pelo ao Cabelo - Autoestima por um Fio	https://image.tmdb.org/t/p/w185/llCaS53Hrygl3QJa1K2xNP13mug.jpg	D	3	2022
+s	Doce Veneno	https://image.tmdb.org/t/p/w185/fKLFWoscovufu4nCgkFDbPJc4wC.jpg	D	3	2022
+s	Docinho	https://image.tmdb.org/t/p/w185/rJC2DGZ3CaI2CeuLgfdsj6XL4di.jpg	D	3	2022
+s	Dois Verões	https://image.tmdb.org/t/p/w185/jZTtz8BcJaNBBHcEopfCO4LdHMc.jpg	D	3	2022
+s	Dolls' Frontline	https://image.tmdb.org/t/p/w185/c5GOXlm4kfRdK4w6XXwDGabW6A0.jpg	D	3	2022
+s	Don't Hurt Me, My Healer!	https://image.tmdb.org/t/p/w185/yvgSonbC67Ltc2TAHiF1TmdJ424.jpg	D	3	2022
+s	Dopamin		D	3	2022
+s	Dopamina	https://image.tmdb.org/t/p/w185/sOqftXmEkHeoyU60qOrUGQzGlun.jpg	D	3	2022
+s	Dor	https://image.tmdb.org/t/p/w185/qy6zkF6M1q5tpDwR3QUDnZpoxoa.jpg	D	3	2022
+s	Dossiê Chapecó- O Jogo por Trás da Tragédia	https://image.tmdb.org/t/p/w185/uOihR7ODsWOhji9FvHl4NLnBFGk.jpg	D	4	2022
+s	Doutor Advogado	https://image.tmdb.org/t/p/w185/mU3m53pqFAGGyHoEgBSUEc6POJg.jpg	D	4	2022
+s	Down for Love		D	4	2022
+s	Dra. Joya: Dermatologista Animal	https://image.tmdb.org/t/p/w185/1ya8kfk5FSAzLNRXPEOEmJuqWep.jpg	D	4	2022
+s	Dragon Age: Absolvição	https://image.tmdb.org/t/p/w185/tUCKP531G5ttqKGP6QatGalW3vk.jpg	D	4	2022
+s	Dragon Raja	https://image.tmdb.org/t/p/w185/4VLHu3LGgKJ6wcOtcbsYZJtWZr6.jpg	D	4	2022
+s	Drink Masters	https://image.tmdb.org/t/p/w185/9tk4nWiP39MWQisrt8IoxvbHhgt.jpg	D	4	2022
+s	Dubai Ostentação	https://image.tmdb.org/t/p/w185/oDpsCJRa7P6EwsrHH0ZeUzIMPIa.jpg	D	4	2022
+s	Duelo de Restaurantes: Irvine vs. Taffer	https://image.tmdb.org/t/p/w185/nDP2GTfOsuDOPie17OfTrZfbMvj.jpg	D	4	2022
+s	E Agora	https://image.tmdb.org/t/p/w185/qDIewnQCQyn9qfxyJ3oXkFBe9SJ.jpg	E	0	2022
+s	East New York: Uma Nova Lei	https://image.tmdb.org/t/p/w185/2XsVs01utW2kW2aOC4Rk8SwJLS4.jpg	E	0	2022
+s	Echo 3	https://image.tmdb.org/t/p/w185/qaNu2gdgmeXcVfHFib4y2SlrgiH.jpg	E	0	2022
+s	Echoes	https://image.tmdb.org/t/p/w185/hz8YGIZETHJhXYWGaHsFPVwU4YU.jpg	E	0	2022
+s	Ed Stafford: Vida de Cigano	https://image.tmdb.org/t/p/w185/isNtH4vyDdctJx1tkOTExS3Q4YU.jpg	E	0	2022
+s	Eikyuu Shounen: Eternal Boys	https://image.tmdb.org/t/p/w185/fFYOFJEacvGTrAPH34QqxOHHYi8.jpg	E	0	2022
+s	Ele Não	https://image.tmdb.org/t/p/w185/cjKuxobrz7odRbaNDYbGBqdtn6t.jpg	E	0	2022
+s	Eleita	https://image.tmdb.org/t/p/w185/hVBx0whRPfulm0NtOmGyQxVjyeB.jpg	E	0	2022
+s	Ella, a Menina das Estrelas	https://image.tmdb.org/t/p/w185/ts78UV7RyAKVsHxNnX597gbcGuM.jpg	E	0	2022
+s	Elza & Mané- Amor em Linhas Tortas	https://image.tmdb.org/t/p/w185/8yamsZDdaYV1FkBsFpOoig4soPX.jpg	E	0	2022
+s	Em Busca de Vingança	https://image.tmdb.org/t/p/w185/zVgQMMHkceHmiGXMh8M8HYK3KYc.jpg	E	0	2022
+s	Em Busca do Unicórnio	https://image.tmdb.org/t/p/w185/xPPgXqkvCB0IyZJRu3cVYgSoKTZ.jpg	E	0	2022
+s	Em Nome do Céu	https://image.tmdb.org/t/p/w185/g6BLTTiLSQBkJRGflwUyQOM5N9b.jpg	E	0	2022
+s	Encantado's	https://image.tmdb.org/t/p/w185/mnkwveRzYc8p57KJ6V8N4co94uF.jpg	E	0	2022
+s	Engage Kiss	https://image.tmdb.org/t/p/w185/6Kicbd8AmHtqHOULNUw312V22bZ.jpg	E	0	2022
+s	Engenharia Extrema	https://image.tmdb.org/t/p/w185/qtlpTqjjlQmscJaYYcZA3jaGRsg.jpg	E	0	2022
+s	Enigmas do Universo	https://image.tmdb.org/t/p/w185/a2nqf5uvfEDdGmO0Z6J57w1duGm.jpg	E	0	2022
+s	Entre Casamentos	https://image.tmdb.org/t/p/w185/tFzcZav8BJfIgoH92ohppwGrzAo.jpg	E	1	2022
+s	Entre Lobos	https://image.tmdb.org/t/p/w185/kXnLyY8ggBsfPyvoSb54fCpvZbm.jpg	E	1	2022
+s	Entrevista com o Vampiro	https://image.tmdb.org/t/p/w185/IXwje9xtS8fvXhS4DkKN6RuxTa.jpg	E	1	2022
+s	Entrevías	https://image.tmdb.org/t/p/w185/6hZ3cqnkRFgnrxKzil35hFcyD0G.jpg	E	1	2022
+s	Equipe de Emergência	https://image.tmdb.org/t/p/w185/xe5Zm5Yb7YDeawSPILSqXV0A7j3.jpg	E	1	2022
+s	Equipe de Resgate	https://image.tmdb.org/t/p/w185/huYI7ftZE5Mm7sBizkj6HMcczTJ.jpg	E	1	2022
+s	Ershan Kuneri: Um Produtor Atrevido	https://image.tmdb.org/t/p/w185/vdRkaKOtpornsPHJAFKArP8z0jQ.jpg	E	1	2022
+s	Esportes pelo Mundo	https://image.tmdb.org/t/p/w185/vrabCpb0NFQnLPVgvVyqODWCnIy.jpg	E	1	2022
+s	Esquemas da FIFA	https://image.tmdb.org/t/p/w185/ajJl0eZfZCxeWiPoudfu4PgCAO4.jpg	E	1	2022
+s	Esta É para Você	https://image.tmdb.org/t/p/w185/kclbQbV0xfEYsuxxkAIhDGvB44Q.jpg	E	1	2022
+s	Estab Life: Great Escape	https://image.tmdb.org/t/p/w185/wRpMV2uEVBxFuZs92zZDaps1jDU.jpg	E	1	2022
+s	Este Tonto	https://image.tmdb.org/t/p/w185/zxSCi0RA1fZuAZmFS3wwm4rzoI3.jpg	E	1	2022
+s	Estrada sem Saída	https://image.tmdb.org/t/p/w185/1AeJ24ZEdQV0nIblPIRbaiUT2Ks.jpg	E	1	2022
+s	Eternal Yesterday	https://image.tmdb.org/t/p/w185/omFFDfB8K0P6XUBJhkVyfcQgCvh.jpg	E	1	2022
+s	Etiqueta pelo Mundo	https://image.tmdb.org/t/p/w185/8UlaOMZcG5J9fnJDAJXIn6w98ip.jpg	E	1	2022
+s	Eu e Mickey	https://image.tmdb.org/t/p/w185/zcJmZG4RV1eiRuCb5RpUAAvJksf.jpg	E	2	2022
+s	Eu Estava Lá	https://image.tmdb.org/t/p/w185/A6rZEAP8as4pzVRM493Ykgc58Iu.jpg	E	2	2022
+s	Eu Matei Meu Pai	https://image.tmdb.org/t/p/w185/eqtM4BGjHpND7LHC8YI0FGCtOVt.jpg	E	2	2022
+s	Eu Odeio Natal	https://image.tmdb.org/t/p/w185/mYObH60eyvXKPR74o4l9kdW4ZMz.jpg	E	2	2022
+s	Eu Serei o Amor de Alguém	https://image.tmdb.org/t/p/w185/s0PMqeFxSSagEzzVPGCppGYBfLe.jpg	E	2	2022
+s	Eu Sou Groot	https://image.tmdb.org/t/p/w185/5MVybYeuZY7HSt3FhYvk4dMmYbD.jpg	E	2	2022
+s	Evil By Design: Surviving Nygård	https://image.tmdb.org/t/p/w185/m9HEX3sQjtrevpyP0XRqERE0BQf.jpg	E	2	2022
+s	exception	https://image.tmdb.org/t/p/w185/5i6brHMAczSKnR1tvGIMkjz1wft.jpg	E	2	2022
+s	Expedições Secretas dos Nazistas	https://image.tmdb.org/t/p/w185/hix6oR2e1DBEjdvhAu0QKEuA4kG.jpg	E	2	2022
+s	Express	https://image.tmdb.org/t/p/w185/6d4dqELxuj4QUuDpb3sqWl8HD2c.jpg	E	2	2022
+s	Extreme Hearts	https://image.tmdb.org/t/p/w185/3SIytMEeYpjBa6a80XzPwdF1HCJ.jpg	E	2	2022
+s	Família Gil	https://image.tmdb.org/t/p/w185/wHvrIikxLHxgKN67JHOLRGeDEY7.jpg	F	0	2022
+s	Família Paraíso	https://image.tmdb.org/t/p/w185/wjFCVMaPwPdoV6k7tyQSlgq3Nsi.jpg	F	0	2022
+s	Fanfare of Adolescence	https://image.tmdb.org/t/p/w185/lwemAReugVfFG1N61CdVOZacQf6.jpg	F	0	2022
+s	Fantasy Bishoujo Juniku Ojisan to	https://image.tmdb.org/t/p/w185/8g9hBo48dLEKq88Mst0axux1pIS.jpg	F	0	2022
+s	Fanático	https://image.tmdb.org/t/p/w185/tJqcMYTs5BqYAK2zdE2W1Akl5X4.jpg	F	0	2022
+s	Farzar	https://image.tmdb.org/t/p/w185/h89bKlWrHcFSBGXsNNi1ArnUPHf.jpg	F	0	2022
+s	Fatal Injections	https://image.tmdb.org/t/p/w185/sOqftXmEkHeoyU60qOrUGQzGlun.jpg	F	0	2022
+s	Fatih Terim: Lenda do Futebol	https://image.tmdb.org/t/p/w185/71eWIpW9haXvwaW4gwfzdBHQW3W.jpg	F	0	2022
+s	Faz-me Rir	https://image.tmdb.org/t/p/w185/mHYaSvnyon3TKK3726EyCHXRZw7.jpg	F	0	2022
+s	Febre do Ouro: Família Hoffman	https://image.tmdb.org/t/p/w185/fzd9osrWmzhewBSsnwLbJu0lFQ2.jpg	F	0	2022
+s	Feria: Segredos Obscuros	https://image.tmdb.org/t/p/w185/1FRtaeF9ajc7dnSFTojW4t6sNHe.jpg	F	1	2022
+s	Feridas do Passado	https://image.tmdb.org/t/p/w185/74t3yaNDdOnaXWoV31UUWsFuyvP.jpg	F	1	2022
+s	Fidelidade	https://image.tmdb.org/t/p/w185/38eBCIbokpOKynFRuF0GvhU6UCK.jpg	F	1	2022
+s	Filhotes Selvagens	https://image.tmdb.org/t/p/w185/gDTYirqns8XFR4lRieLZQn5qHIH.jpg	F	1	2022
+s	Fire Country	https://image.tmdb.org/t/p/w185/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg	F	1	2022
+s	First Love	https://image.tmdb.org/t/p/w185/lqxwZW6hhFH6eZZFLAO1Vn6RDuV.jpg	F	1	2022
+s	Fishbowl Wives	https://image.tmdb.org/t/p/w185/vPufA7rzlODx1a6lRReTJRbZdRB.jpg	F	1	2022
+s	Flordelis: Em Nome da Mãe	https://image.tmdb.org/t/p/w185/qGsEGRJNRuQODlfPdWCpfJczgfV.jpg	F	1	2022
+s	Flordelis: Questiona ou Adora	https://image.tmdb.org/t/p/w185/msSUnJv4msF2FmC1fwhxgJ2G3pi.jpg	F	1	2022
+s	Flores de Sangue	https://image.tmdb.org/t/p/w185/exMkqjpOrrRC8yAoSoQbeAzAxgH.jpg	F	1	2022
+s	Fogo Ardente	https://image.tmdb.org/t/p/w185/c8z3JtI7hYAir7dxg0wpEv4s9nL.jpg	F	1	2022
+s	Fome de Respostas	https://image.tmdb.org/t/p/w185/cBY9G9ZPgNTl33HzP2ngPpy2EvF.jpg	F	1	2022
+s	Fora de Órbita	https://image.tmdb.org/t/p/w185/i1ROfeOW34wJ2vaOSgf0GHGlR8h.jpg	F	1	2022
+s	Fraturas de um Passado	https://image.tmdb.org/t/p/w185/jqU1i3uFb7IIqki8C4hYnhZyoBA.jpg	F	2	2022
+s	FriendZSpace	https://image.tmdb.org/t/p/w185/2OgyZoqhNdRddFeuVyUEX0Gt7h8.jpg	F	2	2022
+s	Fundamentos do Prazer	https://image.tmdb.org/t/p/w185/kfso8oh0Syp4qHzreSGRilAnkqw.jpg	F	2	2022
+s	Funk.Doc: Popular & Proibido	https://image.tmdb.org/t/p/w185/a1XizO958bYhDeLX9N5xcqxXeNN.jpg	F	2	2022
+s	Funkbol	https://image.tmdb.org/t/p/w185/5Uivwkw514vNQJp5YjZeTYmnFKA.jpg	F	2	2022
+s	Furioza	https://image.tmdb.org/t/p/w185/lbo7ByasqbnaaLCOztqdEOoaMLC.jpg	F	2	2022
+s	Futebol A Hora da Verdade	https://image.tmdb.org/t/p/w185/jf5PT0mjvrEuLnvO9BZ5NsW8lk2.jpg	F	2	2022
+s	Futsal Boys!!!!!	https://image.tmdb.org/t/p/w185/q5xQuacTBVqtW8FWfnbNhSqdEp5.jpg	F	2	2022
+s	Fuuto Tantei	https://image.tmdb.org/t/p/w185/pXvq3N1IxofBH8frzmyS6iqkZCw.jpg	F	2	2022
+s	Gabriel Monteiro – Herói Fake	https://image.tmdb.org/t/p/w185/2VGS793EwS4Fv7IqmRYHREP7lVS.jpg	G	0	2022
+s	GameStop Contra Wall Street	https://image.tmdb.org/t/p/w185/oUE70eErgBjyWYCsKh8paKfxTPw.jpg	G	0	2022
+s	García!	https://image.tmdb.org/t/p/w185/q2egY2xKaDuTOMuESJ8qCgfTnr.jpg	G	0	2022
+s	Gaslit	https://image.tmdb.org/t/p/w185/o8LBdstmN18UapAojYSzIxSIAxs.jpg	G	0	2022
+s	Gensou Sangokushi: Tengen Reishinki	https://image.tmdb.org/t/p/w185/eCHFmXtjGpsJw1XHPhBvbDGLB6K.jpg	G	0	2022
+s	George & Tammy	https://image.tmdb.org/t/p/w185/byer2whf1IaMlXYrmzTbaJMCitu.jpg	G	0	2022
+s	Geração Z no Perrengue	https://image.tmdb.org/t/p/w185/q7HR8kdtDuKG3QEX0vm2kXy821Z.jpg	G	0	2022
+s	Ghost Doctor	https://image.tmdb.org/t/p/w185/gjoSTHCir9xQh4vMbuSlHLki7I9.jpg	G	0	2022
+s	Gigolô Americano	https://image.tmdb.org/t/p/w185/6r9GIhaf20cG8ndJp9jdtxsBTuX.jpg	G	1	2022
+s	Gol Contra	https://image.tmdb.org/t/p/w185/9vqkM576PihvYMeNlqoNwaBOV0n.jpg	G	1	2022
+s	Grande Dragão	https://image.tmdb.org/t/p/w185/1AVIfTUMTDPlLLuuMxH29PrbYQv.jpg	G	1	2022
+s	Gretel e o Hamster	https://image.tmdb.org/t/p/w185/aNjZKfpArmal6dEyWVgmYag6WzE.jpg	G	2	2022
+s	Grid	https://image.tmdb.org/t/p/w185/neRaf6bYzUFxw9UV2NyR94EHAg4.jpg	G	2	2022
+s	Guardiões da Floresta	https://image.tmdb.org/t/p/w185/5m8tEttieDmSQVzDXDmJVctmRdr.jpg	G	2	2022
+s	Guardiões da Justiça	https://image.tmdb.org/t/p/w185/u5o2FLLAGUUAHYuRbNU1t66LT3Y.jpg	G	2	2022
+s	Guardiões da Mansão do Terror	https://image.tmdb.org/t/p/w185/nvg41UyDJ64XcY0jhJuo03UXCKX.jpg	G	2	2022
+s	Guerra do Imaginário: A Jornada de Chesterton, Lewis e Tolkien	https://image.tmdb.org/t/p/w185/bPsyyI6Ia5aJhs5p8KMDYpIiupz.jpg	G	2	2022
+s	Guerreiras	https://image.tmdb.org/t/p/w185/1lUKNslcQBKScmbbSWLElOCDJkJ.jpg	G	2	2022
+s	Guerrero	https://image.tmdb.org/t/p/w185/ewjLqzw6OtiGkTBOmmq0jGexBSa.jpg	G	2	2022
+s	Guillermo Pérez Roldán Confidencial	https://image.tmdb.org/t/p/w185/1mpHcD8FTzrl8a1lQ2Q1F98DjwK.jpg	G	2	2022
+s	Guy's Chance of a Lifetime	https://image.tmdb.org/t/p/w185/cd2GmErSGRr4mJC6yEAy4wDW5IE.jpg	G	2	2022
+s	Hakozume: Kouban Joshi no Gyakushuu	https://image.tmdb.org/t/p/w185/9mK8skHGUBepjiPhQbUJSTmfKOH.jpg	H	0	2022
+s	Halo	https://image.tmdb.org/t/p/w185/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg	H	0	2022
+s	Hanabi-chan wa Okuregachi	https://image.tmdb.org/t/p/w185/p7eHnuydyPmG4ncpGo2vgNCg6nu.jpg	H	0	2022
+s	Happy Ending Romance	https://image.tmdb.org/t/p/w185/fXmWewqNrx64ON1JRuHp9gx438K.jpg	H	0	2022
+s	Harem in the Labyrinth of Another World	https://image.tmdb.org/t/p/w185/wPvm5sHwDEoPsu0IIPwt6MlKhqq.jpg	H	0	2022
+s	Harina	https://image.tmdb.org/t/p/w185/8ynYXaiqi7juDz7xwsClsPY27tJ.jpg	H	0	2022
+s	Harry e Meghan	https://image.tmdb.org/t/p/w185/ohhyA2ZCJVm0IBpZKuQr2vPnyau.jpg	H	0	2022
+s	Healer Girl	https://image.tmdb.org/t/p/w185/g72GaMR0HTLpLtUVoQYvxvcGApX.jpg	H	0	2022
+s	Heartbreak High: Onde Tudo Acontece	https://image.tmdb.org/t/p/w185/fvcunpCCpYgYVbtnt0j9AHFNUw4.jpg	H	0	2022
+s	Heartstopper	https://image.tmdb.org/t/p/w185/7h8ZHFmx73HnEagDI6KbWAw4ea3.jpg	H	0	2022
+s	Hebe: Um Brinde à Vida	https://image.tmdb.org/t/p/w185/maBc2t80ZJGz4oTM9JNxGPE98b8.jpg	H	0	2022
+s	Hello Kitty Super Style	https://image.tmdb.org/t/p/w185/7UHhvqLFmCwIAxDh7acMFInA0B2.jpg	H	0	2022
+s	Heroines Run the Show	https://image.tmdb.org/t/p/w185/fvBCizhqatl0d3l3iQknNMuZ9Bs.jpg	H	1	2022
+s	Hierarquia	https://image.tmdb.org/t/p/w185/j1X4qF7zYBTOGUMTfQ4FaK2dIdb.jpg	H	1	2022
+s	Hillsong: O Escândalo por Trás da Megaigreja	https://image.tmdb.org/t/p/w185/nxUZ5NTb3LiDAAvBPLFihWOS8T7.jpg	H	1	2022
+s	Histórias da Pequena Margo	https://image.tmdb.org/t/p/w185/ju1dqSQcCRZ61KkTq6tLGr6SoFS.jpg	H	1	2022
+s	Histórias de Verão	https://image.tmdb.org/t/p/w185/UtwuPu56HQzLMDPrc4uSv5dWME.jpg	H	1	2022
+s	Hitler: Imagens Nunca Vistas	https://image.tmdb.org/t/p/w185/fsgrS5vMUVpS3S3VkFvXK0jE2ZI.jpg	H	1	2022
+s	HIV 40 anos AIDS e Suas Historias	https://image.tmdb.org/t/p/w185/iaywsSEtw79RITuUE3JLRzn0Da.jpg	H	0	2022
+s	Homem Interior	https://image.tmdb.org/t/p/w185/7tZONSnzKylgzHJvtoOGjRmYlgU.jpg	H	1	2022
+s	Homem x Abelha: A Batalha	https://image.tmdb.org/t/p/w185/yuVKmbBqUT9GconRygJjPnF2sXk.jpg	H	1	2022
+s	Homens da Montanha: Franco Atirador	https://image.tmdb.org/t/p/w185/uUevSgU0VI6s3JFnAMBHLOorX2E.jpg	H	2	2022
+s	Hora da história		H	2	2022
+s	Horóscopo do Amor	https://image.tmdb.org/t/p/w185/eW95H1H6l2KIpaIb1godC4EQIJA.jpg	H	2	2022
+s	Hotel Portofino	https://image.tmdb.org/t/p/w185/916OfS7N9bp18ZtpOUyGwhWu95h.jpg	H	2	2022
+s	House of Hammer: Segredos de Família	https://image.tmdb.org/t/p/w185/nUIhSJ3BxL0d1LhWz4RnRFUKYbf.jpg	H	2	2022
+s	Housing Complex C	https://image.tmdb.org/t/p/w185/dJHp3WlbbBhhKo2h0avTHTrwp4C.jpg	H	2	2022
+s	How I Met Your Father	https://image.tmdb.org/t/p/w185/bPmNbLQYL6lRmAUZLl39EiSOnme.jpg	H	2	2022
+s	I Love That for You	https://image.tmdb.org/t/p/w185/AhNp9oNhHcRJRwwYN6ZOVZu9Y5A.jpg	I	0	2022
+s	I'm Quitting Heroing	https://image.tmdb.org/t/p/w185/oz5upj4Be6u0WVKFUOObEggNcJ5.jpg	I	0	2022
+s	I'm the Villainess, So I'm Taming the Final Boss	https://image.tmdb.org/t/p/w185/haGd2ClBvrYzUFAl8TH4AHGO15a.jpg	I	0	2022
+s	Ideias à Venda	https://image.tmdb.org/t/p/w185/o7NJ2yXJNOEYBwJ5BjjDzl6aV1x.jpg	I	0	2022
+s	Identidade - Shauna Rae, Maior de Idade	https://image.tmdb.org/t/p/w185/xmDHCOSl90HowFspintX5rE054U.jpg	I	0	2022
+s	Identidade Fragmentada	https://image.tmdb.org/t/p/w185/5ElJK6FzxqpCVIFblighIMwNNlQ.jpg	I	0	2022
+s	If You Wish Upon Me	https://image.tmdb.org/t/p/w185/qRZXoe2B3QyrZvCjOpnzzANgTBh.jpg	I	0	2022
+s	Iluminadas	https://image.tmdb.org/t/p/w185/1oFhTXVp1u8oNB9WacQMYd8s362.jpg	I	0	2022
+s	Imperfeitos	https://image.tmdb.org/t/p/w185/ypHH4OPrJ3G46XgvR8HgISoWul4.jpg	I	0	2022
+s	In the Heart of Kunoichi Tsubaki	https://image.tmdb.org/t/p/w185/acXJefroePixW2HYQ4W28c3HWqP.jpg	I	0	2022
+s	In the Land of Leadale	https://image.tmdb.org/t/p/w185/hIrHm8blexgdIFq4LUYuN3ZSc9T.jpg	I	0	2022
+s	IN THE SOOP Friendcation	https://image.tmdb.org/t/p/w185/uvJKENzAAP8FNWDv48G8ae6Hdsq.jpg	I	0	2022
+s	Inconveniencias Historicas	https://image.tmdb.org/t/p/w185/lP9b6NUqSAIe9LyKCStemuSAI6i.jpg	I	0	2022
+s	Infiltrados nas Gangues	https://image.tmdb.org/t/p/w185/aY9lY9v0zab2hn5ZWeKzLBE6Kme.jpg	I	1	2022
+s	Infiniti	https://image.tmdb.org/t/p/w185/nQetektTsSnfaBJiGByc76boATG.jpg	I	1	2022
+s	Interligados	https://image.tmdb.org/t/p/w185/4pGy7QC1vEgALDVv2L1HNIEgd1N.jpg	I	1	2022
+s	Intimidade	https://image.tmdb.org/t/p/w185/1GZrApt0AxA28lFp8IkvDBAau5M.jpg	I	1	2022
+s	Inventando Anna	https://image.tmdb.org/t/p/w185/h8e5vYPuFTK9Dhv79CEiCVMq11c.jpg	I	1	2022
+s	Investimento de Risco	https://image.tmdb.org/t/p/w185/22WbocQ1EezGq1DwlxAhy3NQZt2.jpg	I	1	2022
+s	Iosi, O Espião Arrependido	https://image.tmdb.org/t/p/w185/nz6FrukdPbO4jtb3JhWqphYuVDS.jpg	I	1	2022
+s	Irma Vep	https://image.tmdb.org/t/p/w185/gVST8KoYxV8A0ZtlitzEaKeE5L2.jpg	I	1	2022
+s	Iron Chef Brasil	https://image.tmdb.org/t/p/w185/xXwZruNz8qFkDDVtMTpzswWMRuq.jpg	I	1	2022
+s	Iron Chef- México	https://image.tmdb.org/t/p/w185/ypjZXTThTQ9L0CYaw2n4GaqWx56.jpg	I	1	2022
+s	Iron Chef: Em Busca de uma Lenda	https://image.tmdb.org/t/p/w185/eA0ET9lBEI0238kscLUxDXiX6Ka.jpg	I	1	2022
+s	Irreverent	https://image.tmdb.org/t/p/w185/kczUA9Sbcjx2bIJoZqMFQLXl705.jpg	I	1	2022
+s	Isso Vai Doer	https://image.tmdb.org/t/p/w185/bUTv4ZJ8GLjCne0ajTlFMpwJ0fS.jpg	I	1	2022
+s	Isso é um Bolo	https://image.tmdb.org/t/p/w185/tvuoZQ7cuvbHMkxXSU2Wn2UTLMD.jpg	I	1	2022
+s	Jamie Vs Britney: O Julgamento da Família Spears	https://image.tmdb.org/t/p/w185/xlI7dgGGXZSqYFtkaUKE0S9DhxR.jpg	J	0	2022
+s	jeen-yuhs Trilogia Kanye	https://image.tmdb.org/t/p/w185/qX9Li9ozQFQIhkg5A6Bs0xiKdiC.jpg	J	1	2022
+s	Jeitos de Morar	https://image.tmdb.org/t/p/w185/qS7TfJ2P5cVofsTcdDUQ7o121zE.jpg	J	0	2022
+s	Joao Rock		J	0	2022
+s	Joe Mazza: O Homem das Casas	https://image.tmdb.org/t/p/w185/q4OCFoh1yC7Y08BG8pKFHVo0z76.jpg	J	0	2022
+s	Jogando com o Amor	https://image.tmdb.org/t/p/w185/g7CtSL3RQqGRIqateQMeIWnANQo.jpg	J	0	2022
+s	Jogos Copa do Mundo		J	0	2022
+s	Jovem Diaba	https://image.tmdb.org/t/p/w185/7hRGQjQMf1KbYyBfN7r4IRqVrpz.jpg	J	0	2022
+s	Jovens Herdeiros	https://image.tmdb.org/t/p/w185/dKdn89hiA3j8OHSXNejUZEnpBsq.jpg	J	1	2022
+s	Jovens Virgens	https://image.tmdb.org/t/p/w185/p4sPTt57b3ywSsKHIu8ErHOFRBx.jpg	J	1	2022
+s	Julia	https://image.tmdb.org/t/p/w185/hf9pQ311qdpg6uPz2cQt5pscCtm.jpg	J	1	2022
+s	Justiça por Malik Oussekine	https://image.tmdb.org/t/p/w185/yU97KbyAFCu4hlSjpOcLQmnqf2D.jpg	J	1	2022
+s	Juvenile Justice	https://image.tmdb.org/t/p/w185/sWhB5ufz3hrJQMtxxlQzqjlrv2l.jpg	J	1	2022
+s	Kabe Koji	https://image.tmdb.org/t/p/w185/1ZeZ8fxHaBEBTJJDHpXoXcxSflW.jpg	K	0	2022
+s	Kacis Fuga Terrorista	https://image.tmdb.org/t/p/w185/h9nnbzYbq13sWqBoX0ZRfDNCpBR.jpg	K	0	2022
+s	Kakegurui Twin	https://image.tmdb.org/t/p/w185/br3Xpg2jIpg5Gb0tG5TXjg4uGbj.jpg	K	0	2022
+s	Kakkou no Iinazuke	https://image.tmdb.org/t/p/w185/rK5ZZ9BdA3xcaNmnJIvf4FBA8xT.jpg	K	0	2022
+s	Kalahari Land of Secret Alliances	https://image.tmdb.org/t/p/w185/cbqsDKwz0Q28XhTha55EQ7WlZFW.jpg	K	0	2022
+s	Kami Kuzu Idol	https://image.tmdb.org/t/p/w185/IdfV3itweGwvm8se5ct65qKhie.jpg	K	0	2022
+s	Kawaii dake ja Nai Shikimori-san	https://image.tmdb.org/t/p/w185/haxobwMfwQLaz1tgh0Ngp58kmRW.jpg	K	0	2022
+s	Kaçış: Fuga Terrorista	https://image.tmdb.org/t/p/w185/h9nnbzYbq13sWqBoX0ZRfDNCpBR.jpg	K	0	2022
+s	Kentaro Hiyama: O Homem que Engravidou	https://image.tmdb.org/t/p/w185/iXvP4c8QZBibWt2bdbn616jvvAS.jpg	K	0	2022
+s	Kiddie Kai: O Universo das Artes Marciais	https://image.tmdb.org/t/p/w185/bDsGQPlgnhnQ6PPk1T4gWXJShVU.jpg	K	0	2022
+s	Kindaichi: O Jovem Detetive	https://image.tmdb.org/t/p/w185/lvJNHiKAEPUmv3qzPPtDUpPc8UD.jpg	K	0	2022
+s	Kindred: Segredos e Raízes	https://image.tmdb.org/t/p/w185/yMxeqvMSc3JITR82BAsPf6Mzk7d.jpg	K	1	2022
+s	KinnPorsche	https://image.tmdb.org/t/p/w185/mZTfgB9Wi1dtHa5gQAYvbPH15YO.jpg	K	1	2022
+s	Kissable Lips	https://image.tmdb.org/t/p/w185/yCELJBOE64JFTHcDc7nh70dVkZH.jpg	K	1	2022
+s	Kleo	https://image.tmdb.org/t/p/w185/2ahFUJPV6eBah5YqB0eNx5XTHei.jpg	K	1	2022
+s	Koi wa Sekai Seifuku no Ato de	https://image.tmdb.org/t/p/w185/8QKM7fWxRSoDfljnUUdgTXDxMHM.jpg	K	1	2022
+s	Kotaro Vai Morar Sozinho	https://image.tmdb.org/t/p/w185/bR144FenQIvt5ugXxoNp6npnVts.jpg	K	1	2022
+s	Kung Fu Panda: O Cavaleiro Dragão	https://image.tmdb.org/t/p/w185/13J3kqXccDfDC2NDdLWNZVQXanU.jpg	K	1	2022
+s	Kunoichi Tsubaki no Mune no Uchi	https://image.tmdb.org/t/p/w185/acXJefroePixW2HYQ4W28c3HWqP.jpg	K	1	2022
+s	La Casa de Papel: Coreia	https://image.tmdb.org/t/p/w185/kIjuNTP6qYKsw0uRKc7EoBqFYbU.jpg	L	0	2022
+s	La divina gula	https://image.tmdb.org/t/p/w185/wROX6TYSbOWp2IRFvzyvQ4VudzH.jpg	L	0	2022
+s	Lakers: Hora de Vencer	https://image.tmdb.org/t/p/w185/eo1C79iZR10hGas9pRtRPaXSmvq.jpg	L	0	2022
+s	Largados e Pelados: Latinos	https://image.tmdb.org/t/p/w185/haX5JWo1IViABq2hMQ5AiJhFatV.jpg	L	0	2022
+s	Las Bravas F.C	https://image.tmdb.org/t/p/w185/45gWJBV1JNbiP4nIPjb8oFYSjv.jpg	L	0	2022
+s	Las Bravas FC	https://image.tmdb.org/t/p/w185/45gWJBV1JNbiP4nIPjb8oFYSjv.jpg	L	0	2022
+s	Last Light	https://image.tmdb.org/t/p/w185/eO3lnmd5ubKoweXhrGpoieGhmkJ.jpg	L	0	2022
+s	Leadale no Daichi nite	https://image.tmdb.org/t/p/w185/hIrHm8blexgdIFq4LUYuN3ZSc9T.jpg	L	0	2022
+s	Legacy: A Verdadeira História dos Lakers	https://image.tmdb.org/t/p/w185/rDlqFoi4gOK7TBrI5lT5dEu2EPb.jpg	L	0	2022
+s	Legalmente Amor	https://image.tmdb.org/t/p/w185/5AdPkvN6uqYQulfeZeJvwLBIzh5.jpg	L	0	2022
+s	Legend of Mana -The Teardrop Crystal-	https://image.tmdb.org/t/p/w185/au32F8uWsO57yQ2oY2qWSMGqGZx.jpg	L	0	2022
+s	Lei da Selva - A História do Jogo do Bicho	https://image.tmdb.org/t/p/w185/hO4FNXL6ZpKS9fMWx0lm2pYE9cj.jpg	L	0	2022
+s	Lembre de Mim	https://image.tmdb.org/t/p/w185/FFyxC7sLBiPnvAWe9udmJ3WZPS.jpg	L	1	2022
+s	Leopard Skin	https://image.tmdb.org/t/p/w185/5U5EscRz89quJnLdNgLEbhQtO18.jpg	L	1	2022
+s	Let Me Check the Walkthrough First	https://image.tmdb.org/t/p/w185/wjqu0Sgs0a9zJhrrO70sDGucOLD.jpg	L	1	2022
+s	Lewis e Tolkien	https://image.tmdb.org/t/p/w185/bPsyyI6Ia5aJhs5p8KMDYpIiupz.jpg	L	1	2022
+s	Life & Beth	https://image.tmdb.org/t/p/w185/sjU7AvVR7LmP1YiOhC5mYEbi2GE.jpg	L	1	2022
+s	Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout	https://image.tmdb.org/t/p/w185/8g9hBo48dLEKq88Mst0axux1pIS.jpg	L	1	2022
+s	Light & Magic	https://image.tmdb.org/t/p/w185/tqWaho7qF5t7lraogxvMY9RwWSz.jpg	L	1	2022
+s	Limbo	https://image.tmdb.org/t/p/w185/ohbXOVHOUPUb9lRRdMmXJJhovNz.jpg	L	1	2022
+s	Lincoln's Dilemma	https://image.tmdb.org/t/p/w185/aoYswHnRSDodkLvDz0CTDZkMgLM.jpg	L	1	2022
+s	Little Angel	https://image.tmdb.org/t/p/w185/l4tej0fqv8c4L3P2ufMdGIBqYK0.jpg	L	1	2022
+s	Longe Demais	https://image.tmdb.org/t/p/w185/iH94JBWThuy8EMNYqY9e1EJSORn.jpg	L	1	2022
+s	Lookism	https://image.tmdb.org/t/p/w185/b4DjQI8jkQKrlyYly3iiUDYQo6n.jpg	L	1	2022
+s	Lov3	https://image.tmdb.org/t/p/w185/5vEnasSUxuhV8WvsnuDCasuavAx.jpg	L	2	2022
+s	Love After World Domination	https://image.tmdb.org/t/p/w185/8QKM7fWxRSoDfljnUUdgTXDxMHM.jpg	L	2	2022
+s	Love Alarm	https://image.tmdb.org/t/p/w185/44iLo52v84zmPLZLYv7hCNVxzKx.jpg	L	2	2022
+s	Love All Play	https://image.tmdb.org/t/p/w185/AvkDDOD1dy4ZygO0Z433o42hxsd.jpg	L	2	2022
+s	Love of Kill	https://image.tmdb.org/t/p/w185/xSn1VQ8nvf7vH4qMh0k2FiJMrrv.jpg	L	2	2022
+s	Love Touch	https://image.tmdb.org/t/p/w185/171qM05fd5xKfTxIyBw7aMYhTSr.jpg	L	2	2022
+s	Lovely Little Farm	https://image.tmdb.org/t/p/w185/ft4FCipTavS6cWAuTvHskf2Uwit.jpg	L	2	2022
+s	Lucifer and the Biscuit Hammer	https://image.tmdb.org/t/p/w185/tgfw4kCVBsFKD27L6b3QuIZVeP4.jpg	L	2	2022
+s	Ludik	https://image.tmdb.org/t/p/w185/pNdYJdE1sSACnjgWjnIJAm7lfiV.jpg	L	2	2022
+s	Lycoris Recoil	https://image.tmdb.org/t/p/w185/1GJMVzfL7lRy4XqvS8UjsX2tzHt.jpg	L	2	2022
+s	Machos Alfa	https://image.tmdb.org/t/p/w185/hnwP1TW2kcO7EVr3Vx7VWCPxcy8.jpg	M	0	2022
+s	Maggie: A Vidente	https://image.tmdb.org/t/p/w185/gIB6swSFwhGMCf2StV6NNk3IoxA.jpg	M	0	2022
+s	Magpie Murders	https://image.tmdb.org/t/p/w185/79L8AHJdoDtxtwyBNqNM1HRJ8q5.jpg	M	0	2022
+s	Mahoutsukai Reimeiki	https://image.tmdb.org/t/p/w185/pQw7WrP2iDFwxNz7t5gQd6hDk4q.jpg	M	0	2022
+s	Maior de Idade	https://image.tmdb.org/t/p/w185/xmDHCOSl90HowFspintX5rE054U.jpg	M	0	2022
+s	Mal de Família	https://image.tmdb.org/t/p/w185/yAkwOx16FaLFon6XmOhgyzQ7j0c.jpg	M	0	2022
+s	Maldito Rap	https://image.tmdb.org/t/p/w185/rcxf3kiTv7IAQMElJJag8fCT2Wm.jpg	M	0	2022
+s	Maldivas	https://image.tmdb.org/t/p/w185/tTGH2NXwFwFv2VmrrPY0b4cVgFz.jpg	M	0	2022
+s	Mansão Hype	https://image.tmdb.org/t/p/w185/sIppViBWffdcN2m6ffOsl0NKhHw.jpg	M	1	2022
+s	Mar do Sertão	https://image.tmdb.org/t/p/w185/ixgnqO8xhFMb1zr8RRFsyeZ9CdD.jpg	M	1	2022
+s	María Marta: O Assassinato no Country Clube	https://image.tmdb.org/t/p/w185/xT5IzsSIRMF2xMzGziKfIepQxFT.jpg	M	1	2022
+s	Match VIP	https://image.tmdb.org/t/p/w185/nl2IBDBsqeALCixAicZUPJ0sH6X.jpg	M	2	2022
+s	MaveriX	https://image.tmdb.org/t/p/w185/kb6NH1HXMBoSprurYr6ftRJjZ3p.jpg	M	2	2022
+s	ME & ROBOCO	https://image.tmdb.org/t/p/w185/buZUnU5DmLMGo6jz5Sx959J8lyf.jpg	M	0	2022
+s	Me Conte Mentiras	https://image.tmdb.org/t/p/w185/ifyPotB2JuLlrhMEliZPsTh0IaM.jpg	M	2	2022
+s	Me Salva Dessa!	https://image.tmdb.org/t/p/w185/ugPzLIRCbdhonyyZPjDER169u4P.jpg	M	2	2022
+s	Mecânica em Família	https://image.tmdb.org/t/p/w185/AsjJ77dfFbv8R3AHHGw1eKQFOgJ.jpg	M	2	2022
+s	Meekah	https://image.tmdb.org/t/p/w185/i6WigFrHgZg7k72NYwpAl7bpUgt.jpg	M	2	2022
+s	Meia-Noite no Hotel Pera Palace	https://image.tmdb.org/t/p/w185/nV4VxpCTtUVMW2I9sJXKSnWOIKY.jpg	M	2	2022
+s	Meio-heróis	https://image.tmdb.org/t/p/w185/AgBomUWJmzqrfVkLbqPOEyzv0wc.jpg	M	2	2022
+s	Meio-irmãos, Meio-heróis	https://image.tmdb.org/t/p/w185/AgBomUWJmzqrfVkLbqPOEyzv0wc.jpg	M	2	2022
+s	Meka Builders	https://image.tmdb.org/t/p/w185/pDPYBJxJCLq0D6uwuLY9IquoRqP.jpg	M	2	2022
+s	Meninas do Benfica	https://image.tmdb.org/t/p/w185/vm9RkbbZWsZeJarpHi02xAXBD3M.jpg	M	2	2022
+s	Meow: Orelhas para Cima!	https://image.tmdb.org/t/p/w185/vBmSWYYOxpYt3mGiXBxrS3bkPeh.jpg	M	2	2022
+s	Mestres da Enganação	https://image.tmdb.org/t/p/w185/aK6s9YZbZ5UI2zqqRN2DrYp4B1z.jpg	M	3	2022
+s	Metegol: Underdogs United	https://image.tmdb.org/t/p/w185/aJMSXt56C4Xvva2txbgcLXrV2rm.jpg	M	3	2022
+s	Meu caminho é te amar	https://image.tmdb.org/t/p/w185/fb7VS43lRRM0jgkohzD0fDOmdVG.jpg	M	3	2022
+s	Meu Dente, Seu Amor	https://image.tmdb.org/t/p/w185/9k11z79zbmN56ddqHNRXoFoxWn0.jpg	M	3	2022
+s	Meu Diário para a Liberdade	https://image.tmdb.org/t/p/w185/4uwWzrkkMOzx1KEc6jgGiManXkP.jpg	M	3	2022
+s	Meu Encontro com o Mal	https://image.tmdb.org/t/p/w185/wepmAKAfDuVlZGmkIqdLWORa7A3.jpg	M	3	2022
+s	Meu Papai Ainda é Noel	https://image.tmdb.org/t/p/w185/5H3R3dCvEbXKNReT0SxU3dWBPhr.jpg	M	3	2022
+s	Meu Papai é Noel	https://image.tmdb.org/t/p/w185/5H3R3dCvEbXKNReT0SxU3dWBPhr.jpg	M	3	2022
+s	Meu Querido Zelador	https://image.tmdb.org/t/p/w185/cKBzAVQbZaQ9YNriSs9dY8Iooaj.jpg	M	3	2022
+s	Meu Tio	https://image.tmdb.org/t/p/w185/zTzKhiyo9p1aHBl8PGSCfGL4vrY.jpg	M	3	2022
+s	Mexicânicos: Sem Fronteiras	https://image.tmdb.org/t/p/w185/l8TgPp3Iece0XEH7XEuvhFuEI7P.jpg	M	3	2022
+s	Mike Judge's Beavis and Butt-Head	https://image.tmdb.org/t/p/w185/lo0rRXOK2AEVzahr9QzdGmolNQc.jpg	M	3	2022
+s	Mike: Além de Tyson	https://image.tmdb.org/t/p/w185/2cZCfifyh5ElYv0rbFFqkqs0bp5.jpg	M	3	2022
+s	Miliki Family	https://image.tmdb.org/t/p/w185/pcVIKLmQ1lygyzcvC9ecNTk934o.jpg	M	3	2022
+s	Minha Família em Jogo	https://image.tmdb.org/t/p/w185/nOXRbQmkDwUQDRib44HWuzdylDh.jpg	M	4	2022
+s	Minha Vida Animal	https://image.tmdb.org/t/p/w185/f4We6NCKt3BUriM85PJ0nPPaTWY.jpg	M	4	2022
+s	Minx: Uma Para Elas	https://image.tmdb.org/t/p/w185/hpcQzgOAcYBXdV0XpPocoUgGxfM.jpg	M	4	2022
+s	Miss KUROITSU from the Monster Development Department	https://image.tmdb.org/t/p/w185/7cHkbyzejWa66hOyZjW0MfrsSeM.jpg	M	4	2022
+s	Miss Shachiku and the Little Baby Ghost	https://image.tmdb.org/t/p/w185/A99G8PDEToveNpCSRLuUVplyuYS.jpg	M	4	2022
+s	Missão Sobrevivência	https://image.tmdb.org/t/p/w185/eRVM7PVrOn2ty8g8mHGDV0DEVp5.jpg	M	4	2022
+s	Mo	https://image.tmdb.org/t/p/w185/x3ojdK36AKestQaL2nAE6A7JYWO.jpg	M	4	2022
+s	Mobile Suit Gundam- The Witch from Mercury	https://image.tmdb.org/t/p/w185/h1qliYBRsnQdxCbFWQxcnBRW3pm.jpg	M	4	2022
+s	Monarch: O Legado do Country	https://image.tmdb.org/t/p/w185/gwF3jnxoRhnp0D1alh5UgopnlW2.jpg	M	4	2022
+s	Monkey Wrench	https://image.tmdb.org/t/p/w185/bZZnN2Mf9hcpCZStK0xbZ7zabYU.jpg	M	4	2022
+s	Monster High	https://image.tmdb.org/t/p/w185/t6M7K3YnUcbEeYHNIGeTjWo3LWz.jpg	M	4	2022
+s	Monstros da Cracóvia	https://image.tmdb.org/t/p/w185/gmiTxIQhVNawPbUSrH1oCxUwOdq.jpg	M	5	2022
+s	Moonhaven	https://image.tmdb.org/t/p/w185/nvEkr0zhe4DKdgf2ylcwFxyEFok.jpg	M	5	2022
+s	Morador Indesejado	https://image.tmdb.org/t/p/w185/gtQPkgGgUGmogdG8Fd6Ui43bi02.jpg	M	5	2022
+s	More than a Married Couple, but Not Lovers	https://image.tmdb.org/t/p/w185/blGP300ByaQEtZ5r8V5bF75rxso.jpg	M	5	2022
+s	Morte e Mentiras	https://image.tmdb.org/t/p/w185/2ZoSgxcNiCTuHnnPL2mmU61hdKO.jpg	M	5	2022
+s	Morte no Deserto	https://image.tmdb.org/t/p/w185/gemsbM7p5MyjtIWhJvysxaY0UGI.jpg	M	5	2022
+s	Morte no Vale do Silício	https://image.tmdb.org/t/p/w185/m6U9akXZhCo7GMyCeeTJWXB1ttK.jpg	M	5	2022
+s	Mr Unlucky Has No Choice but to Kiss	https://image.tmdb.org/t/p/w185/sOV54r4vXMWrWcDWcEn3cviBeXG.jpg	M	5	2022
+s	Ms. Marvel	https://image.tmdb.org/t/p/w185/8Rzkt43GnMyTN0srvn3Z4u7C7VU.jpg	M	5	2022
+s	Mulher-Hulk: Defensora de Heróis	https://image.tmdb.org/t/p/w185/5o8Nw4mBCqyO5dtfpPAZXjv5XJ2.jpg	M	5	2022
+s	Mulheres do Movimento	https://image.tmdb.org/t/p/w185/AbpI1jLQo3nhpxtWFQfzgmpFZOb.jpg	M	5	2022
+s	Munich Games	https://image.tmdb.org/t/p/w185/ap67kIekmu6HOUt3NBuLyaOjB6j.jpg	M	5	2022
+s	Murabito A ni Tensei Suru	https://image.tmdb.org/t/p/w185/oDmhdUnR7tatB4s2NmmmwUrpv2e.jpg	M	5	2022
+s	Murderville	https://image.tmdb.org/t/p/w185/q55FVqMOG5C091tGENGixgRggcx.jpg	M	5	2022
+s	My Dress-Up Darling	https://image.tmdb.org/t/p/w185/yDry50KhVrNJyS0Cjzv6auNJ0cx.jpg	M	6	2022
+s	My Stepmom's Daughter Is My Ex	https://image.tmdb.org/t/p/w185/seG0zsW4vz5J8AxRoi1XBNobcNb.jpg	M	6	2022
+s	Médico Fantasma	https://image.tmdb.org/t/p/w185/gjoSTHCir9xQh4vMbuSlHLki7I9.jpg	M	6	2022
+s	Nada Suspeitos	https://image.tmdb.org/t/p/w185/43tAwJwz3fJwKl5TqNIkYgatuXY.jpg	N	0	2022
+s	Nada é o que Parece Ser	https://image.tmdb.org/t/p/w185/3onGscw9QpSe3YsqQDU5HJwAIEv.jpg	N	0	2022
+s	Namoro no Sigilo	https://image.tmdb.org/t/p/w185/2OvXxrSLEKaMqwancOyJSdwog3M.jpg	N	0	2022
+s	Nao Atenda o Telefone	https://image.tmdb.org/t/p/w185/t0hkS7QNAUmhqPqgUu0tUsCL1c0.jpg	N	0	2022
+s	Naomi	https://image.tmdb.org/t/p/w185/xwS6ggTI8hTkVTz1I4U6BZ48pgZ.jpg	N	0	2022
+s	Narco-Santos	https://image.tmdb.org/t/p/w185/kMQGHCo4UzJ865qOyYIwaIYMgo8.jpg	N	0	2022
+s	Nevasca de Natal	https://image.tmdb.org/t/p/w185/aqJ1mf7umoS8bCLg6Rbi8wtWXB3.jpg	N	0	2022
+s	Neymar: O Caos Perfeito	https://image.tmdb.org/t/p/w185/aMKNSwbkuCE3VoT3BfwVjQgrdmX.jpg	N	1	2022
+s	Ninguém Mandou Se Meter com a Gente	https://image.tmdb.org/t/p/w185/sNYDiNERVltV82PIkwZvODdS6AL.jpg	N	1	2022
+s	Ninguém Pode Ouvir Seu Grito	https://image.tmdb.org/t/p/w185/uJcdP5S3ToQXoVnDZfpLtpK4DYV.jpg	N	1	2022
+s	Ninguém Pode Saber	https://image.tmdb.org/t/p/w185/s1meF0XgKY2REZ5wMNZp7bJhVBi.jpg	N	1	2022
+s	No Caminho com Irina Rimes		N	1	2022
+s	No Mundo da Luna	https://image.tmdb.org/t/p/w185/mBMjRgyRvqT5DNeqU5fUaKJE5BT.jpg	N	1	2022
+s	No Xadrez	https://image.tmdb.org/t/p/w185/lUS4bVNj4Mqp3kdSgKYYepoMyBT.jpg	N	1	2022
+s	Nobody Knows	https://image.tmdb.org/t/p/w185/j2O4YU4c1VLARgE7y4ZLQz5tDWL.jpg	N	1	2022
+s	Nois na Firma	https://image.tmdb.org/t/p/w185/ygRMl9xADUouLsUq3RJcnsxxmLt.jpg	N	1	2022
+s	Noiva por Vingança	https://image.tmdb.org/t/p/w185/6SgRSLPs8hE2mqGuEJ6I0f6fbo0.jpg	N	1	2022
+s	Nossa Bandeira é a Morte	https://image.tmdb.org/t/p/w185/2EvT7ljGJIfMKverKSaVsd1z8P7.jpg	N	1	2022
+s	Nosso Jeito de Ser	https://image.tmdb.org/t/p/w185/i78zP1uYFiNXs9szVApcnOnKZar.jpg	N	1	2022
+s	Notre-Dame: Catedral em Chamas	https://image.tmdb.org/t/p/w185/nM1qbs9vJRAL0PNT5J8s6tlqywF.jpg	N	1	2022
+s	Now and Then: O Segredo que Nos Une	https://image.tmdb.org/t/p/w185/7V3fdWHUy7rYFPp1DbgxNkQfpSI.jpg	N	2	2022
+s	Não Foi Minha Culpa: Brasil	https://image.tmdb.org/t/p/w185/z5cE0WI9VQSvGDdW19AvIE1iwc6.jpg	N	2	2022
+s	O Assassinato Não Solucionado de Beverly Lynn Smith	https://image.tmdb.org/t/p/w185/96FdKhAu0YPsnoUq0GVpNI7JIB5.jpg	O	0	2022
+s	O Bebê	https://image.tmdb.org/t/p/w185/bmyNAL1ApCHeLBgxXo76SUmOgxW.jpg	O	0	2022
+s	O Beijo do Destino	https://image.tmdb.org/t/p/w185/o8d746CG0BCh6pG7C0dlRbzqUkk.jpg	O	0	2022
+s	O Blefe de 1 Milhão!	https://image.tmdb.org/t/p/w185/xWHgaLmG7AHlYEW56sAwsNsrT8m.jpg	O	0	2022
+s	O Bonde	https://image.tmdb.org/t/p/w185/alLXahUwaJUfNXdKK1H3kr9A70r.jpg	O	0	2022
+s	O Cangaceiro do Futuro	https://image.tmdb.org/t/p/w185/j0TdeK3G8FIsZ6rtY1G22UN5mKi.jpg	O	0	2022
+s	O Canto do Pássaro	https://image.tmdb.org/t/p/w185/1nJA6ARS2UCZi3iyP0JnVUPPf2n.jpg	O	0	2022
+s	O Canto Livre de Nara Leão	https://image.tmdb.org/t/p/w185/7GJRVQ4XYsj9lY6GtWrlh9D9vxk.jpg	O	0	2022
+s	O Caso Celso Daniel	https://image.tmdb.org/t/p/w185/rDdyrafaDi4zhhqNRABY6bivDhK.jpg	O	0	2022
+s	o Caçador de Magia	https://image.tmdb.org/t/p/w185/aWMGhbVPbv5skChk6wZALz3PNcO.jpg	O	8	2022
+s	O Chefinho: De Volta ao Berço	https://image.tmdb.org/t/p/w185/wz8Fu7xgUQbcHGM0mmat6bB9iNH.jpg	O	0	2022
+s	O Clube da Meia-Noite	https://image.tmdb.org/t/p/w185/9j67wXS4uhPueFBwhAIoD4GxOP3.jpg	O	0	2022
+s	o Coelhinho Perdido	https://image.tmdb.org/t/p/w185/dAPZtK2y5GK5op5lDux5cZSGNfS.jpg	O	8	2022
+s	O Coro: Sucesso, Aqui Vou Eu	https://image.tmdb.org/t/p/w185/q8bps20S0F5kRDoSrc0q7zcjXPe.jpg	O	0	2022
+s	O Curioso Mundo de James	https://image.tmdb.org/t/p/w185/6i1QJrkQhK955Kk1uk5KxwCCjJS.jpg	O	1	2022
+s	O Degelo	https://image.tmdb.org/t/p/w185/sK1LSksdYxmQ3V3MOzqvCCeZd1M.jpg	O	1	2022
+s	O Desastre de Chernobyl	https://image.tmdb.org/t/p/w185/oAgLqwBjxKoG5KzEvThd0Lre910.jpg	O	1	2022
+s	O Detetive das Sombras	https://image.tmdb.org/t/p/w185/qqXRs5CmekyOTROt55ntlHwA4Hq.jpg	O	1	2022
+s	O Diabo em Ohio	https://image.tmdb.org/t/p/w185/ubfgydKfgAYxGAx9wNMIR16XAG2.jpg	O	1	2022
+s	O Ensaio	https://image.tmdb.org/t/p/w185/sUqZpweQmYCFxZcxaxYvhHTmD05.jpg	O	1	2022
+s	O Estrangulador de HillsideO Estrangulador de Hillside	https://image.tmdb.org/t/p/w185/wMEyboN5HgsE0uJ5haQgubr25SK.jpg	O	1	2022
+s	O Filho Bastardo do Diabo	https://image.tmdb.org/t/p/w185/ouXonegTx61MazMH7NA60hylNPk.jpg	O	1	2022
+s	O Fim da Beleza	https://image.tmdb.org/t/p/w185/nqcWiSSPDHKbwxNi07EwUNtWBs2.jpg	O	1	2022
+s	O Fim do Amor	https://image.tmdb.org/t/p/w185/x9Tq1h4SI8f4BGd3f0XUNbEY1sl.jpg	O	1	2022
+s	O Gabinete de Curiosidades de Guillermo Del Toro	https://image.tmdb.org/t/p/w185/sxMMOIuV99LOwcJICx1Wy4O8fgi.jpg	O	1	2022
+s	O Galã: A TV Mudou, Ele Não	https://image.tmdb.org/t/p/w185/cjKuxobrz7odRbaNDYbGBqdtn6t.jpg	O	1	2022
+s	O Homem Mais Odiado da Internet		O	1	2022
+s	O Idiota Favorito de Deus	https://image.tmdb.org/t/p/w185/6xSeOMzlyfdb8c1YF2NMYb3fwjl.jpg	O	1	2022
+s	O Imortal	https://image.tmdb.org/t/p/w185/xAb46dXm5ZCZXU30w0mc6JB2riJ.jpg	O	1	2022
+s	O Isqueiro e o vestido da Princesa	https://image.tmdb.org/t/p/w185/4sTPsdWANtK4oo9eGeQAI1ugi54.jpg	O	2	2022
+s	O Jardim dos Esquecidos: A Origem	https://image.tmdb.org/t/p/w185/2yFLRchT8OHKPfmcoN7MW1KYX5e.jpg	O	2	2022
+s	O Jogo da Fama	https://image.tmdb.org/t/p/w185/iu7ss1V9Kz1PXyS3GEO8RFrzBOK.jpg	O	2	2022
+s	O Ladrão, Sua Esposa e a Canoa	https://image.tmdb.org/t/p/w185/lPdxhtaSc8V7Gg67LvCeIOqqQL.jpg	O	2	2022
+s	O Lago	https://image.tmdb.org/t/p/w185/betkMwcCodw9QXUgMA23Ack2EgC.jpg	O	2	2022
+s	O Livro Queer	https://image.tmdb.org/t/p/w185/wP71ktYl7nvMzJbd6JPaYD2N4uD.jpg	O	2	2022
+s	O Maestro e o Mar	https://image.tmdb.org/t/p/w185/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg	O	2	2022
+s	O Mal na Porta ao Lado	https://image.tmdb.org/t/p/w185/mPWLgUtS9juPMb9EYwk9qEkNqbb.jpg	O	2	2022
+s	O Menino Maluquinho	https://image.tmdb.org/t/p/w185/37aj7Vuci28GJz1AXiESAb74tGM.jpg	O	2	2022
+s	O Misterioso Caso do Homem sem Coração	https://image.tmdb.org/t/p/w185/fz6kklGu9zFaPM8qQ78nXbuSFt.jpg	O	2	2022
+s	O Mistério de Midwich	https://image.tmdb.org/t/p/w185/tRhpKJ3mjrVpFenw55MzqoNM2WC.jpg	O	2	2022
+s	O Negociador	https://image.tmdb.org/t/p/w185/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg	O	2	2022
+s	O Paciente	https://image.tmdb.org/t/p/w185/ab6A08ihBr1t8FCE6KFbxkHDEkx.jpg	O	3	2022
+s	O Piloto Invisível	https://image.tmdb.org/t/p/w185/34pHwSQlwF97InaD4vC1xrXrNL2.jpg	O	3	2022
+s	O Poder e a Lei	https://image.tmdb.org/t/p/w185/MpEOCJ59l35NMiwiDgXx5hGb1j.jpg	O	3	2022
+s	O Presidente da Minha Escola	https://image.tmdb.org/t/p/w185/1WH2dUBvA07dvgLsKeYDmSJ2spi.jpg	O	3	2022
+s	O Promotor Militar Dobermann	https://image.tmdb.org/t/p/w185/zWIRuJMq1f85bNaezM7cF2bRq2C.jpg	O	3	2022
+s	O Próximo Grande Chef	https://image.tmdb.org/t/p/w185/pk1LzdeUCEyWyo0UVQg6vDr1xRQ.jpg	O	3	2022
+s	O Que Você Não Sabia Sobre o Humor Brasileiro	https://image.tmdb.org/t/p/w185/bJ76f5Vt8r6tYhtnTksHR3JXiNZ.jpg	O	3	2022
+s	O Refúgio	https://image.tmdb.org/t/p/w185/6GMgyvpBSOzHuiydCMsmI4iXSUj.jpg	O	3	2022
+s	O Rei da TV	https://image.tmdb.org/t/p/w185/6Wo3lnnZnKMBEAN8wk5IQL3icn6.jpg	O	3	2022
+s	O Renovador	https://image.tmdb.org/t/p/w185/ajSt0Ta5GYwLy1svYD2qFTEF4QQ.jpg	O	3	2022
+s	O Repatriado	https://image.tmdb.org/t/p/w185/nuLMODGCjNo5eBpQG7LjD65BaLY.jpg	O	3	2022
+s	O Resgate na Caverna Tailandesa	https://image.tmdb.org/t/p/w185/slrl43vF7gINx2HO87N4JSnLRyL.jpg	O	3	2022
+s	O Sabor do Destino	https://image.tmdb.org/t/p/w185/rXGIUAnRCREyvSnMWUH0tXaD3ST.jpg	O	3	2022
+s	O Sabotador	https://image.tmdb.org/t/p/w185/nG4ucNjT9jLFo96WHvC9bTCiot1.jpg	O	3	2022
+s	O Segredo da Família Greco	https://image.tmdb.org/t/p/w185/9zoBKFZJTJn5NbaGzBRHFUcwXSL.jpg	O	3	2022
+s	O Senhor dos Anéis: Os Anéis de Poder	https://image.tmdb.org/t/p/w185/b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg	O	4	2022
+s	O Som da Magia	https://image.tmdb.org/t/p/w185/fZUHoANJaXgB82pVqgHm44jeYXT.jpg	O	4	2022
+s	O Submarino	https://image.tmdb.org/t/p/w185/yTxuTw3Vq0kTmE4nlyvMNnzVF1G.jpg	O	4	2022
+s	O Terremoto do Everest	https://image.tmdb.org/t/p/w185/kbzqDGgPKynwboxgP2tvARN11Gs.jpg	O	4	2022
+s	O Tio de Outro Mundo	https://image.tmdb.org/t/p/w185/5U2M2xRZ1TAMIvDXvJxU8MxLoaw.jpg	O	4	2022
+s	O Turista	https://image.tmdb.org/t/p/w185/fxe2t7uQkpnEGD7S1FW2bXtBjti.jpg	O	4	2022
+s	O Ultimato: Ou Casa ou Vaza	https://image.tmdb.org/t/p/w185/3gIjoY2mn9ptiu30z4tMpVyjmZ8.jpg	O	4	2022
+s	O Urso	https://image.tmdb.org/t/p/w185/tAJYUFaWot3jn5vtDUoxNNIw9aF.jpg	O	4	2022
+s	O Verão Que Mudou Minha Vida	https://image.tmdb.org/t/p/w185/49AV6vqypkekwI5kjKTvBokB9n1.jpg	O	4	2022
+s	O Vilão	https://image.tmdb.org/t/p/w185/bh7aDC57KDsc7mcDO3qDlhoy2DH.jpg	O	4	2022
+s	O Índice do Medo	https://image.tmdb.org/t/p/w185/3tHlSs9Zjux9xxQNHoExy5vjOL0.jpg	O	4	2022
+s	O Último Ônibus do Mundo	https://image.tmdb.org/t/p/w185/tXMTgsKsgivQaYtcuWXdhi1ku9D.jpg	O	4	2022
+s	Obi-Wan Kenobi	https://image.tmdb.org/t/p/w185/dnHP6MdJ4jMZgKvNrOYTjrgqn9l.jpg	O	5	2022
+s	Ocean Likes Me	https://image.tmdb.org/t/p/w185/brjI8zYGLsX5fwjJX6rtRyu3xiC.jpg	O	5	2022
+s	Oficina TexMex	https://image.tmdb.org/t/p/w185/qTH66eJeGvnGd61cF6dZ5wQs3Vh.jpg	O	5	2022
+s	Oh My Assistant	https://image.tmdb.org/t/p/w185/qZkCjoGbZhKOSrCr1u1Uzy3XDjG.jpg	O	5	2022
+s	Old Fashion Cupcake	https://image.tmdb.org/t/p/w185/14Zv44QlQm4Ln210lS6Qja2yZPI.jpg	O	5	2022
+s	Onda Boa com Ivete	https://image.tmdb.org/t/p/w185/mTODpBsWgqf9ry2LyrRBZrYclMq.jpg	O	5	2022
+s	ONI: A Lenda do Deus do Trovão	https://image.tmdb.org/t/p/w185/d1U6qallvzUYU3EHDYyVdIG0yNg.jpg	O	4	2022
+s	Onipan!	https://image.tmdb.org/t/p/w185/qJ6N45zbC7caCuCit11ML6q2a7b.jpg	O	5	2022
+s	Operação Fronteira Brasil	https://image.tmdb.org/t/p/w185/7ygmos12ltuu67GK4JJUrOh3BZy.jpg	O	5	2022
+s	Operação Maré Negra	https://image.tmdb.org/t/p/w185/vLfBkhB20LoIdiFSIohIMnhGhgD.jpg	O	5	2022
+s	Operação Maré Negra: A Travessia Suicida	https://image.tmdb.org/t/p/w185/8Rsux9VoZLf9AGnU1mXDP9Spil2.jpg	O	5	2022
+s	Orange County à Venda	https://image.tmdb.org/t/p/w185/rfwtyXEUqRa9SOxHoPyrReWqk7f.jpg	O	6	2022
+s	Orient	https://image.tmdb.org/t/p/w185/bxTq9NmHnbcBGPLonj7c9Nidwqs.jpg	O	6	2022
+s	Origem	https://image.tmdb.org/t/p/w185/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg	O	6	2022
+s	Origem /  From	https://image.tmdb.org/t/p/w185/j4DJV91VGx7eAIWPeolV0nOtT1G.jpg	O	6	2022
+s	Os 20 Dias de Lázaro	https://image.tmdb.org/t/p/w185/i6S0nnk0PuNhTAvfh7PlxE062ke.jpg	O	6	2022
+s	Os Caminhos de Jesus	https://image.tmdb.org/t/p/w185/ndKhTdXTm6HKlI9G1eC75Oy7soJ.jpg	O	6	2022
+s	Os Celtas: A História Não Contada	https://image.tmdb.org/t/p/w185/hKfiEONp0FU0rZBbzJlkLLr03c9.jpg	O	6	2022
+s	Os Corretores de Beverly Hills	https://image.tmdb.org/t/p/w185/8LmR7E020KAKNPJr1mXnuUKZQUK.jpg	O	6	2022
+s	Os Crimes da Nossa Mãe	https://image.tmdb.org/t/p/w185/7hLmyXBMHd2ISVuzFE7bL4EtBSY.jpg	O	6	2022
+s	Os Fantasmas de Devil Perch	https://image.tmdb.org/t/p/w185/guYMRvZ9iP5W2i7ZYUroYQhn70m.jpg	O	6	2022
+s	Os Franceses	https://image.tmdb.org/t/p/w185/udkyex5JeqyCxGmWqsWzHrTx8ef.jpg	O	6	2022
+s	Os Grandiosos Irmãos Robôs	https://image.tmdb.org/t/p/w185/wNr1cBonUKx6yE8VhhTdLvhkJd9.jpg	O	6	2022
+s	Os Herdeiros da Terra	https://image.tmdb.org/t/p/w185/npe2Z02oExWu0x1febUqcbXsY78.jpg	O	6	2022
+s	Os Lobos da Ilha de Vancouver	https://image.tmdb.org/t/p/w185/5BQYk4ZKd4KbwwYUiRwdlUkDDjt.jpg	O	7	2022
+s	Os Mistérios de Rock Island	https://image.tmdb.org/t/p/w185/OWeBj7yLnbfKgAWrzKAM3Y9DLs.jpg	O	7	2022
+s	Os Montaner	https://image.tmdb.org/t/p/w185/3a6O3S52v3t3pY3rVD61y3Qb64Y.jpg	O	7	2022
+s	Os Padrinhos Mágicos: Mais Mágicos Que Nunca	https://image.tmdb.org/t/p/w185/zpENUVs55Y4FuAUDaST1cNXvISK.jpg	O	7	2022
+s	Os Parques Nacionais Mais Fascinantes do Mundo	https://image.tmdb.org/t/p/w185/4jDsKHRBhqVPDgFeE7GSpDuP3U1.jpg	O	7	2022
+s	Os Protetores	https://image.tmdb.org/t/p/w185/r6Uy7MPfaytUtkse7Yhhgjxh1Z1.jpg	O	7	2022
+s	Os Queridinhos de Byron Bay	https://image.tmdb.org/t/p/w185/pSryd0p4sJry2NJTwV8g9znQcuB.jpg	O	7	2022
+s	Os Ricos Também Choram	https://image.tmdb.org/t/p/w185/crBJLtDQxZbf4RYDGRVBnCCjAM5.jpg	O	7	2022
+s	Os Top Dez dos Anos 80	https://image.tmdb.org/t/p/w185/mp3N2jSCD5TcY1uzkdXcpEhel5G.jpg	O	7	2022
+s	Os Winchesters	https://image.tmdb.org/t/p/w185/oR3HR0UOSRZH4Idgst6yvdSBYiN.jpg	O	7	2022
+s	Os Últimos Dias de Ptolemy Grey	https://image.tmdb.org/t/p/w185/vevgBVsunx9wjRW0JKy3BazI5rX.jpg	O	7	2022
+s	Pachinko	https://image.tmdb.org/t/p/w185/wUTXdmL6oNjhiStGveOaPeuFOYQ.jpg	P	0	2022
+s	Pacificador	https://image.tmdb.org/t/p/w185/fbW4ym5rgMRkNjNAzpZQX5vkxMf.jpg	P	0	2022
+s	Pacto Brutal: O Assassinato de Daniella Perez	https://image.tmdb.org/t/p/w185/7tE21vgcDLCxRd5LpuMC0tJPqYH.jpg	P	0	2022
+s	Pais Por Acidente	https://image.tmdb.org/t/p/w185/jmT9qOLWDaf9CRQho33WgozscSQ.jpg	P	0	2022
+s	Paixão Secreta por Você	https://image.tmdb.org/t/p/w185/9bMl1oiBvANUgGifsZ2AkN8wo68.jpg	P	0	2022
+s	PaJaMa	https://image.tmdb.org/t/p/w185/tOV9h6RF3VbyowxZAHceSxxGbrh.jpg	P	0	2022
+s	Pam & Tommy	https://image.tmdb.org/t/p/w185/nR8yFI8e0ZzDOclpedRTIhajeYz.jpg	P	0	2022
+s	Panhandle	https://image.tmdb.org/t/p/w185/mt8cGIRth22K0Uv22XZvUI0Xmkg.jpg	P	0	2022
+s	Pantheon	https://image.tmdb.org/t/p/w185/28xQt18ryWRcx9tBkK0MBsNNRw5.jpg	P	0	2022
+s	Papel de Rainha	https://image.tmdb.org/t/p/w185/wmLeuQSSBNTBoWSTJZteeFbzSaX.jpg	P	0	2022
+s	Paper Girls	https://image.tmdb.org/t/p/w185/6eaySyOW29li0CgXHqy7pgb0IUT.jpg	P	0	2022
+s	Parallel World Pharmacy	https://image.tmdb.org/t/p/w185/oKrrx9khD5uwCzvC5HKp1ESHlvZ.jpg	P	0	2022
+s	Paripi Koumei	https://image.tmdb.org/t/p/w185/vKhZ5nCdIEEAlmNV1HlFuKbFwIv.jpg	P	0	2022
+s	Parques Nacionais dos Estados Unidos	https://image.tmdb.org/t/p/w185/bnpR0WOR3AxtwfO00bR81LrkReP.jpg	P	0	2022
+s	Patagônia Extraordinária	https://image.tmdb.org/t/p/w185/h8yIgB8I18DJzXqhTpnW8luxJTE.jpg	P	0	2022
+s	Patrulheiros em Ação	https://image.tmdb.org/t/p/w185/g9kvkPsBD5Uzb3vQ8ZPoT3vhm0d.jpg	P	0	2022
+s	PCC: Poder Secreto	https://image.tmdb.org/t/p/w185/jatkeB0a9RvlGJhhaeeZCekEKd0.jpg	P	0	2022
+s	Pegos na Rede	https://image.tmdb.org/t/p/w185/ohBuPxHmzP07qV6RjyPK5HvqZmh.jpg	P	1	2022
+s	Pepsi, Cadê Meu Avião	https://image.tmdb.org/t/p/w185/eobwQG9JEaLZ8HdiYpVKnw3ca3z.jpg	P	1	2022
+s	Pequeno Problema	https://image.tmdb.org/t/p/w185/4UEchqaMP8yp0sC6WAGlyrFlp3C.jpg	P	1	2022
+s	Perdido no Amor		P	1	2022
+s	Perdido pela Fama	https://image.tmdb.org/t/p/w185/vEYlJxNqCfJ4DFiOBQgameE3U1e.jpg	P	1	2022
+s	Periféricos	https://image.tmdb.org/t/p/w185/8sDaiKVFPx1MSKn5Qsa4Z2J2cfJ.jpg	P	1	2022
+s	Perninha em Obras	https://image.tmdb.org/t/p/w185/78IAfz9TrYtqNwSUZzyDWsyGTC9.jpg	P	1	2022
+s	Perícia Lab	https://image.tmdb.org/t/p/w185/uTgsu2Ct1IgY1V28ttlKlHP9hhB.jpg	P	1	2022
+s	Pesca Mortal: O Retorno do Viking	https://image.tmdb.org/t/p/w185/wOQubb0tRD3ohoaYnCIRzRIGiUH.jpg	P	1	2022
+s	Petit	https://image.tmdb.org/t/p/w185/it4bJ5g1VozLPAiTGkNoPij5tPN.jpg	P	1	2022
+s	Petronix Defenders	https://image.tmdb.org/t/p/w185/ikSqUfN0Yldry8PXqqcqTmhsNiQ.jpg	P	1	2022
+s	Phoenix Rising: Renascendo das Cinzas	https://image.tmdb.org/t/p/w185/ejphWemrY0mC6prQbDJuaoyjr7B.jpg	P	1	2022
+s	Pinha e Pony	https://image.tmdb.org/t/p/w185/hH2zSIrjWOVsuNqllklSbLdlBUR.jpg	P	2	2022
+s	Pink Lie: O Jogo da Mentira	https://image.tmdb.org/t/p/w185/y01gStkjb4WeSpJlKdfU0tv0VOE.jpg	P	2	2022
+s	Pipoca da Ivete	https://image.tmdb.org/t/p/w185/hlHfn2bzopl0DgscmlXtzdvg7Gx.jpg	P	2	2022
+s	Pisando Fundo	https://image.tmdb.org/t/p/w185/Zb5VPmB0VWLb5kYYd5vwLone4P.jpg	P	2	2022
+s	Pistol	https://image.tmdb.org/t/p/w185/qHswJ2FXpN9jJIqNlxgc5ZooFb4.jpg	P	2	2022
+s	Pivoting: Rodando Na Vida	https://image.tmdb.org/t/p/w185/ynJo3c7XnuXWe8Qb2n0ePLDOUK3.jpg	P	2	2022
+s	Planeta Pré-Histórico	https://image.tmdb.org/t/p/w185/i2FxS4LjBlzLH2h1aFfZgwVqyBi.jpg	P	2	2022
+s	Planeta Tubarão	https://image.tmdb.org/t/p/w185/dFPBg3orqxUnt40aB2g3Dsnx04r.jpg	P	2	2022
+s	Plantão Sem Fim	https://image.tmdb.org/t/p/w185/msZyx7DMS4ouQCyDoZGZ5W86241.jpg	P	2	2022
+s	Play It Cool,Guys	https://image.tmdb.org/t/p/w185/2CnXuF3rxRCG1Et8vrPdAcPbvwd.jpg	P	2	2022
+s	Pokémon: As Neves de Hisui	https://image.tmdb.org/t/p/w185/dS1PgsmZ2Gsuh9p0hzC1zoJOXgU.jpg	P	2	2022
+s	Poliana Moça	https://image.tmdb.org/t/p/w185/sSRFeVwpyUffmqvreVbbNILHYbY.jpg	P	2	2022
+s	Policial ou Bandido: O Enigma de Eirik Jensen	https://image.tmdb.org/t/p/w185/vGdTK56LZtCXvrhBEZSWVWVBtTo.jpg	P	2	2022
+s	Por que Diacho Comprei Essa Casa?	https://image.tmdb.org/t/p/w185/cxMwBvQY078cx0XPdheIOqSdmmm.jpg	P	2	2022
+s	Posso Ajudar?	https://image.tmdb.org/t/p/w185/qOMiUV7qWwp2gFqDvARaKt4ZY8u.jpg	P	3	2022
+s	Power Book IV: Force	https://image.tmdb.org/t/p/w185/yzL4Tqbw2JA9MCsHJWFC4xV1IYU.jpg	P	3	2022
+s	Predadores do Mundo Animal	https://image.tmdb.org/t/p/w185/sO4zfgOpn8gzfIBjgijT7unCivz.jpg	P	3	2022
+s	Pretendente Surpresa	https://image.tmdb.org/t/p/w185/cCwOdavFOCPIyzsv1C2PsEFR7vN.jpg	P	3	2022
+s	Pretty Little Liars: Um Novo Pecado	https://image.tmdb.org/t/p/w185/azM9UjebtKPSUvfGmGby3IcmXgc.jpg	P	3	2022
+s	Pretzel e os filhotes	https://image.tmdb.org/t/p/w185/wb2NUw1V8tpFZdczfcqtihcCunC.jpg	P	3	2022
+s	Primeira Morte	https://image.tmdb.org/t/p/w185/mqRDDqlX8jR6vHQl8h7wy0ej34L.jpg	P	3	2022
+s	Prisioneiro da Madrugada	https://image.tmdb.org/t/p/w185/jU7a8gRJbt4FwaglqHDoie4cT8g.jpg	P	3	2022
+s	Procura-se: O Maior Fugitivo das Américas	https://image.tmdb.org/t/p/w185/1weVa9KRqdPEdV3LywYswFAqX5y.jpg	P	3	2022
+s	Projeto Lázaro	https://image.tmdb.org/t/p/w185/lTl3yyCafHCIAHSa6IfarBsT1qA.jpg	P	3	2022
+s	Quantum Leap: Contratempos	https://image.tmdb.org/t/p/w185/4uEy8VdTqtfnLGvgCkooow7btLf.jpg	Q	0	2022
+s	Que a Justiça Seja Feita	https://image.tmdb.org/t/p/w185/u8QCgeLMOnM9LLmwTZxMUIQLM8U.jpg	Q	0	2022
+s	Que Bicho te Mordeu?	https://image.tmdb.org/t/p/w185/tCE5GsUumfWZD3MtxfHyCyyjoGo.jpg	Q	0	2022
+s	Que Cilada!	https://image.tmdb.org/t/p/w185/dwL7AnlTgIHlVdFsIAyfNAG3KeH.jpg	Q	0	2022
+s	Queen Loretta	https://image.tmdb.org/t/p/w185/z3vW0qTMK48BJNzDBi7aQhJxqg3.jpg	Q	0	2022
+s	Queen Stars Brasil	https://image.tmdb.org/t/p/w185/gRAQSTCJYE92yWSVmr9oHfRPNOT.jpg	Q	0	2022
+s	Queer Eye: Brasil	https://image.tmdb.org/t/p/w185/8kOyOvnXvKLgFAqbajIZplAEAQ0.jpg	Q	0	2022
+s	Quem Vai Comprar Minha Casa?	https://image.tmdb.org/t/p/w185/dR1km3vzmCdhM1kvZ1VCYCJEdJQ.jpg	Q	0	2022
+s	Querido X Que Nao Me Ama	https://image.tmdb.org/t/p/w185/nS67gxktRPR9Eqb1ngisTIQdS6w.jpg	Q	0	2022
+s	QUINTUPLICOU	https://image.tmdb.org/t/p/w185/qqiII0lXIhqdVuU9YLGPTpJxqwG.jpg	Q	0	2022
+s	Raven of the Inner Palace	https://image.tmdb.org/t/p/w185/eJI1hJsSJNkKeIBs34qaDCSFbb5.jpg	R	0	2022
+s	Reacher	https://image.tmdb.org/t/p/w185/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg	R	0	2022
+s	Reação Nuclear	https://image.tmdb.org/t/p/w185/6JGixD9P7hOhHBfiTpAdzWcpCxV.jpg	R	0	2022
+s	Rebelde	https://image.tmdb.org/t/p/w185/jnWn3erhjUIV9gJujypBNoBHqbL.jpg	R	0	2022
+s	Reboot	https://image.tmdb.org/t/p/w185/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg	R	0	2022
+s	Recomeço	https://image.tmdb.org/t/p/w185/2oc1mXGd8BNtoXAmCtebkZ0qagS.jpg	R	0	2022
+s	Recomeço em Família	https://image.tmdb.org/t/p/w185/tSF6bNRGMCYKxtL8Xmbp6IAuZJU.jpg	R	0	2022
+s	Recruta	https://image.tmdb.org/t/p/w185/eT8Q1qqxuF0KXU5xF1uSQOPOagm.jpg	R	0	2022
+s	Recursos Humanos	https://image.tmdb.org/t/p/w185/4HIFxQUSu4EaP7T85DHWPob8QCM.jpg	R	0	2022
+s	Red Rose	https://image.tmdb.org/t/p/w185/2aSS3Qc5rwtzqdGXiaT3lQgiNGv.jpg	R	0	2022
+s	Reforma com "R" Maiúsculo	https://image.tmdb.org/t/p/w185/qIGnVfD7Eeb9ZObk1nkgwnnJEGZ.jpg	R	0	2022
+s	Reforma em Familia: O Desafio de Mina	https://image.tmdb.org/t/p/w185/ampnbKuW9tsVZZaECY9ejNECrc3.jpg	R	0	2022
+s	Reformas Criativas com Britt e Annie	https://image.tmdb.org/t/p/w185/gvSCp96bVFUHlDi9609OspXdZXe.jpg	R	1	2022
+s	Reformas de Luxo em Miami	https://image.tmdb.org/t/p/w185/ddr52b7GS73M7QAg3CVmUASTuS7.jpg	R	1	2022
+s	Reformas Inacreditáveis	https://image.tmdb.org/t/p/w185/v2zxaHcwOuMD6VswXlfYUq1eHX6.jpg	R	1	2022
+s	Rei dos Stonks	https://image.tmdb.org/t/p/w185/6nn5IXppH0JW4zuiqWhPZ6HQm95.jpg	R	1	2022
+s	Reign Supreme	https://image.tmdb.org/t/p/w185/cNeokx65wCqXHJLnEWQazIIcYRQ.jpg	R	1	2022
+s	Reincarnated as a Sword	https://image.tmdb.org/t/p/w185/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg	R	1	2022
+s	Reis	https://image.tmdb.org/t/p/w185/r43ZcZmdN7pqSgCv67nGhjN35lM.jpg	R	1	2022
+s	Relatos do Front A Outra Face do Cartao Postal	https://image.tmdb.org/t/p/w185/aFsbjoc9HUUQXxRXIlK6q7coCvG.jpg	R	1	2022
+s	Renai Flops	https://image.tmdb.org/t/p/w185/oCxUN465HVHhLwqRFd30hwqCjrs.jpg	R	1	2022
+s	Renascendo Rico	https://image.tmdb.org/t/p/w185/3AkAZADShWXNOc6W5PwMTaBK4Ga.jpg	R	1	2022
+s	Renmei Kuugun Koukuu Mahou Ongakutai: Luminous Witches	https://image.tmdb.org/t/p/w185/eVRioDYq4CplRvEuCqLmFX1spQ2.jpg	R	1	2022
+s	Rensga Hits!	https://image.tmdb.org/t/p/w185/3JA7HYJ7TS9y4MY5um1cws9mzIx.jpg	R	1	2022
+s	Requiem of the Rose King	https://image.tmdb.org/t/p/w185/faSyG7UFdwfmQQw8n2NnH6eFmhl.jpg	R	1	2022
+s	Resident Evil: A Série	https://image.tmdb.org/t/p/w185/l2Clkkh64pW0ZDyU7pYMghb51ob.jpg	R	1	2022
+s	Respire!	https://image.tmdb.org/t/p/w185/cQkebNKStYeEK16O9y8N2zNINli.jpg	R	1	2022
+s	Revelações de Família	https://image.tmdb.org/t/p/w185/eiBgL2QD979b6ijjlAxNVLH4vyc.jpg	R	1	2022
+s	Revelações Pré-históricas	https://image.tmdb.org/t/p/w185/9ywNXPHZBNwyELWrcWBFxACmULc.jpg	R	1	2022
+s	Rezar e Obedecer	https://image.tmdb.org/t/p/w185/mMxTOnOUh9uOI3cylkpAq9M85od.jpg	R	1	2022
+s	Rhythm Flow France	https://image.tmdb.org/t/p/w185/mqS8SMxZFknlasRX1djvWGe83xS.jpg	R	1	2022
+s	Ricos	https://image.tmdb.org/t/p/w185/tjlvIQXAcE2RnJyBm8VedYNDpLS.jpg	R	1	2022
+s	Riquezas Insanas da Antiguidade	https://image.tmdb.org/t/p/w185/hXMv8rLjgPxWhxpmFmQAWFknqqc.jpg	R	2	2022
+s	Risco Iminente	https://image.tmdb.org/t/p/w185/9XUr6YLnXRkFU2J25fR0zauzsrI.jpg	R	2	2022
+s	Ritmo + Flow: França	https://image.tmdb.org/t/p/w185/mqS8SMxZFknlasRX1djvWGe83xS.jpg	R	2	2022
+s	Ritmo Selvagem	https://image.tmdb.org/t/p/w185/twXlwOwEyw21Qf2xe6gGl1saove.jpg	R	2	2022
+s	Rock In Rio	https://image.tmdb.org/t/p/w185/n8Z5nYTmYL03NTD4AdpJydAC2d3.jpg	R	2	2022
+s	Rock In Rio – A História	https://image.tmdb.org/t/p/w185/h5jSlHnXYZ1xJvVbUkkkxpgSRKW.jpg	R	2	2022
+s	Romantic Killer	https://image.tmdb.org/t/p/w185/b6nww3xaBSi9pQWfePBbKb5PTnj.jpg	R	2	2022
+s	Rookie Cops: Os Novatos	https://image.tmdb.org/t/p/w185/5pJDrDCIo9Y5TukkLawmYKmoXm9.jpg	R	2	2022
+s	Roommates of Poongduck 304	https://image.tmdb.org/t/p/w185/30j5IWdw5u6XsVWmUUscOmpVUNu.jpg	R	2	2022
+s	Rota 66: A Polícia que Mata	https://image.tmdb.org/t/p/w185/jx5FQYkDDGtbe1b9RQpH6wflenO.jpg	R	2	2022
+s	RPG Real Estate	https://image.tmdb.org/t/p/w185/kpPUNeSzYgKCTVNfTIJiXOJ0Jhn.jpg	R	0	2022
+s	Rugido	https://image.tmdb.org/t/p/w185/59lsjEWn0eWbOF6lBnob8cogdGx.jpg	R	2	2022
+s	Ruptura	https://image.tmdb.org/t/p/w185/3DjOAUBR8Hra4R9kK9U8jDaoqyC.jpg	R	2	2022
+s	RWBY: Ice Queendom	https://image.tmdb.org/t/p/w185/vG14o43Bb4zrhDeURQIyht5JALO.jpg	R	0	2022
+s	S.M.A.S.H.! Acampamento de Super-Heróis	https://image.tmdb.org/t/p/w185/jR2I7EsBfBIYI0Yb3SIjmFAV1Za.jpg	S	0	2022
+s	Sabiiro no Armor Reimei	https://image.tmdb.org/t/p/w185/sLS4zQgGoFdWqss9TrEfaYMGmkF.jpg	S	0	2022
+s	Sabikui Bisco	https://image.tmdb.org/t/p/w185/hT9DTlUZxyq96Kuo0b9yEGYZrj9.jpg	S	0	2022
+s	Sabores Extremos com Gordon Ramsay: Aventuras Extremas	https://image.tmdb.org/t/p/w185/a6GVT4Y0trqWaI4L4cOMqv8cbnU.jpg	S	0	2022
+s	Sagrada Família	https://image.tmdb.org/t/p/w185/ix8jtlM3cdUSrUtHLi2COKigh3O.jpg	S	0	2022
+s	Saikyoushu no Nekomimi Shoujo to Deau	https://image.tmdb.org/t/p/w185/zR4to7glpmL6nTBW0ZkrrKGtk5K.jpg	S	0	2022
+s	Sala de Emergência: Casos Bizarros	https://image.tmdb.org/t/p/w185/hR2VKNjbpyga13uFitNCkByOYHa.jpg	S	0	2022
+s	Salaryman’s Club	https://image.tmdb.org/t/p/w185/xyKyGIsr0WYJGIwJUbnOJZv6s9h.jpg	S	0	2022
+s	Sally: Fisiculturismo e Assassinato	https://image.tmdb.org/t/p/w185/rkuzIXNpwW5qAe82ZQEmUdYdxQc.jpg	S	0	2022
+s	Sandman	https://image.tmdb.org/t/p/w185/5k1PlMiep3mg1BwIc7P4RZlu3WI.jpg	S	0	2022
+s	Sandman / The Sandman	https://image.tmdb.org/t/p/w185/5k1PlMiep3mg1BwIc7P4RZlu3WI.jpg	S	0	2022
+s	Sangue & Realeza	https://image.tmdb.org/t/p/w185/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg	S	0	2022
+s	Santa Evita	https://image.tmdb.org/t/p/w185/jc9rB1qmw2aCsekYrCpsq31opko.jpg	S	1	2022
+s	Santo	https://image.tmdb.org/t/p/w185/iVMyt9nXneQwqTAKNjQ500OslSn.jpg	S	1	2022
+s	Sasaki and Miyano	https://image.tmdb.org/t/p/w185/uM98eGOKSKxWmWJ9XrqATzKP82m.jpg	S	1	2022
+s	Se Eu Soubesse	https://image.tmdb.org/t/p/w185/q78lIkCoHhYRfNCFguFJhjWbSrk.jpg	S	1	2022
+s	Segredos Aéreos da Segunda Guerra Mundial	https://image.tmdb.org/t/p/w185/2SWIZXtCi4rMyNdmLJ5heZY8GV8.jpg	S	1	2022
+s	Segredos da Playboy	https://image.tmdb.org/t/p/w185/3swdg6EhlySCtCI9fTYUCSPgcIC.jpg	S	1	2022
+s	Segredos e Crimes de Jimmy Savile	https://image.tmdb.org/t/p/w185/u4LTjJPLqxo7Wb8Tno1GywTMOWX.jpg	S	1	2022
+s	Segredos que Mudaram o Mundo	https://image.tmdb.org/t/p/w185/zMf2M0S7wPp3wFVBysr1eNBHvUX.jpg	S	1	2022
+s	Segunda Chance: Academia de Ginástica	https://image.tmdb.org/t/p/w185/xbCDBBd4GgXPuO4yj9UK8ZdIvU0.jpg	S	1	2022
+s	Seleção Argentina: A Série - Rumo a Catar	https://image.tmdb.org/t/p/w185/dLeqKotFP8dTHk5fadCHlcc5iiV.jpg	S	2	2022
+s	Sem Bloqueio	https://image.tmdb.org/t/p/w185/ni3rfydHXiBvGzbAoMtoNRhOjL8.jpg	S	2	2022
+s	Sem Limites com Chris Hemsworth	https://image.tmdb.org/t/p/w185/atuFkl8IQC0iKkXTYD3aUh2kxrr.jpg	S	2	2022
+s	Semantic Error	https://image.tmdb.org/t/p/w185/334epDKJwNyNfuC5KeZh5epsBz5.jpg	S	2	2022
+s	Sempre Fui Eu	https://image.tmdb.org/t/p/w185/uEPXqucoItVx1r9w9apZ7mYV8Fl.jpg	S	2	2022
+s	Senden Daha Guzel		S	2	2022
+s	Sentença	https://image.tmdb.org/t/p/w185/uGozGq4skp2bYfNeJWscx8bHIw2.jpg	S	2	2022
+s	Senzo- Murder of a Soccer Star	https://image.tmdb.org/t/p/w185/83bxSX91DSm9Hb77sx39wU9lEAk.jpg	S	2	2022
+s	Senzo: O Assassinato de um Craque	https://image.tmdb.org/t/p/w185/83bxSX91DSm9Hb77sx39wU9lEAk.jpg	S	2	2022
+s	Seria Cômico Se Não Fosse Trágico	https://image.tmdb.org/t/p/w185/e8xfccgCi02R3GjRMQoVVbyxuE.jpg	S	2	2022
+s	Sexo, Sangue & Realeza	https://image.tmdb.org/t/p/w185/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg	S	2	2022
+s	Señorita 89	https://image.tmdb.org/t/p/w185/3Pe8NiIqGyavJdu0ujQr9PW2NBU.jpg	S	2	2022
+s	Shantaram	https://image.tmdb.org/t/p/w185/rEJFyuokxC3KFLTT648GyoNlOze.jpg	S	3	2022
+s	She Professed Herself Pupil of the Wise Man	https://image.tmdb.org/t/p/w185/dohtWG7uG3gn2APTu8nfyObX3Yo.jpg	S	3	2022
+s	Shenmue the Animation	https://image.tmdb.org/t/p/w185/dW3vZlL7wjnfLstohrfwVgdTL47.jpg	S	3	2022
+s	Sheriff Labrador	https://image.tmdb.org/t/p/w185/cBwolr4zmRplgAKv6lytmxPtQxE.jpg	S	3	2022
+s	Shikimori's Not Just a Cutie	https://image.tmdb.org/t/p/w185/haxobwMfwQLaz1tgh0Ngp58kmRW.jpg	S	3	2022
+s	Shikkakumon no Saikyou Kenja	https://image.tmdb.org/t/p/w185/u6Uabzw8y7hHOygvR2JWnzHUzLX.jpg	S	3	2022
+s	Shin Ikki Tousen	https://image.tmdb.org/t/p/w185/bWfQg245Fx9GEl54N7xzu4dh2ZR.jpg	S	3	2022
+s	Shine Post	https://image.tmdb.org/t/p/w185/qz0CWswDNsSsBkHjkcT6a98zo2e.jpg	S	3	2022
+s	Shining Vale	https://image.tmdb.org/t/p/w185/hp2W5D5rahuFsZbm4gkgUhpHLLr.jpg	S	3	2022
+s	Shinmai Renkinjutsushi no Tenpo Keiei	https://image.tmdb.org/t/p/w185/2Q7oi2wytpAVhphuFsU4o9nniFz.jpg	S	3	2022
+s	Shinobi no Ittoki	https://image.tmdb.org/t/p/w185/xuqsm5RM9cJYloufbqxvPR4P3NX.jpg	S	3	2022
+s	Shokei Shoujo no Virgin Road	https://image.tmdb.org/t/p/w185/pXtIXRrMIH5Ns30S2KOv7KCaPh8.jpg	S	3	2022
+s	Shting Stars	https://image.tmdb.org/t/p/w185/nTHcRqkhWvek7T3aEsd7HOKoMP0.jpg	S	3	2022
+s	Single Drunk Female	https://image.tmdb.org/t/p/w185/bwCw22Bvazi73HHzKhRtByfn6Xy.jpg	S	3	2022
+s	Skeleton Knight in Another World	https://image.tmdb.org/t/p/w185/kztE76NfhDw1LFVyOHVp2a48czQ.jpg	S	3	2022
+s	Sky in Your Heart	https://image.tmdb.org/t/p/w185/vyhxZQFcr1x2lvU0ufhSxlltvQG.jpg	S	3	2022
+s	SkyMed	https://image.tmdb.org/t/p/w185/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg	S	3	2022
+s	Sleepers: O Crime Nunca Dorme	https://image.tmdb.org/t/p/w185/qF4QxNUJYWKnnqpOoBFS62WCnSl.jpg	S	4	2022
+s	Slow Horses	https://image.tmdb.org/t/p/w185/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg	S	4	2022
+s	Slow Loop	https://image.tmdb.org/t/p/w185/3eGmJkkiCTnFh0Qpqme7nTRndMq.jpg	S	4	2022
+s	Smile of the Arsnotoria the Animation	https://image.tmdb.org/t/p/w185/ztRF3KZG9s2P64FMNM94Mh6dvZa.jpg	S	4	2022
+s	Smiley	https://image.tmdb.org/t/p/w185/b9EDtDLIVHKpErMpNSREw1KcDOj.jpg	S	4	2022
+s	Sobre Juventude	https://image.tmdb.org/t/p/w185/1YgkvV86ro08lpzobjrmjBE79YA.jpg	S	4	2022
+s	Sobrevivente Primitivo: Os Andes	https://image.tmdb.org/t/p/w185/vwMj2jomDPlVoO8S0f4MlA3Jdmp.jpg	S	4	2022
+s	Soco no Estômago	https://image.tmdb.org/t/p/w185/diQWxcDkqWtO2oedilrV1xxQXep.jpg	S	4	2022
+s	Sol da Minha Vida	https://image.tmdb.org/t/p/w185/qO78ZATIJEyQhI2ouQ1Lge2qxh.jpg	S	4	2022
+s	Solte o Ar Bem Devagar	https://image.tmdb.org/t/p/w185/azAcv9K4oD7w7K8DGOIXpAMnshT.jpg	S	4	2022
+s	Som na Faixa	https://image.tmdb.org/t/p/w185/rPyJQCFlt0pmLJUA6BNbLSkCyU5.jpg	S	4	2022
+s	Somebody	https://image.tmdb.org/t/p/w185/pwVgkGnrKD7hW1Bd5F0BJebMTpi.jpg	S	4	2022
+s	Sonic Prime	https://image.tmdb.org/t/p/w185/mlDVnjgx89bmGvtXnKYDbowpadV.jpg	S	4	2022
+s	Sono Bisque Doll wa Koi wo Suru	https://image.tmdb.org/t/p/w185/yDry50KhVrNJyS0Cjzv6auNJ0cx.jpg	S	4	2022
+s	Soundtrack #1	https://image.tmdb.org/t/p/w185/1RLYaDPslXpSHELYc1ZMa6T18Rg.jpg	S	5	2022
+s	Soy Georgina	https://image.tmdb.org/t/p/w185/txe9Y9YcmXZVb29czUXBC1aXlq.jpg	S	5	2022
+s	Sozinhos: Habilidades de Sobrevivência	https://image.tmdb.org/t/p/w185/dzdav5ULRrxe8wcRlzdV1Yc4Z62.jpg	S	5	2022
+s	SPRIGGAN	https://image.tmdb.org/t/p/w185/bY7OyHeL3AIhCedifoANMEm5QYz.jpg	S	0	2022
+s	SPY x FAMILY	https://image.tmdb.org/t/p/w185/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg	S	0	2022
+s	SPY×FAMILY	https://image.tmdb.org/t/p/w185/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg	S	0	2022
+s	Sr. Meia-Noite: Cuidado com os Monstros	https://image.tmdb.org/t/p/w185/88Qguo88OKruv5REalqQAyf0jLS.jpg	S	5	2022
+s	Star and Sky Star in My Mind	https://image.tmdb.org/t/p/w185/lwaJs4negUtRGogfxfS7coLSuTP.jpg	S	5	2022
+s	Star Trek: Strange New Worlds	https://image.tmdb.org/t/p/w185/bxuUbcM9GqvmQY1EDm5sMtLdcTv.jpg	S	5	2022
+s	Star Wars- Andor	https://image.tmdb.org/t/p/w185/yX8c3bXKzAquEKQ75eQslnodskK.jpg	S	5	2022
+s	Star Wars: Histórias dos Jedi	https://image.tmdb.org/t/p/w185/feAh0yPlfegj6w5ts7lGxdZFk1v.jpg	S	5	2022
+s	StoryBots: Hora da Resposta	https://image.tmdb.org/t/p/w185/1uScqNlIxOjNOwUrzNxhKo74Fdc.jpg	S	5	2022
+s	Sua Esposa e a Canoa	https://image.tmdb.org/t/p/w185/lPdxhtaSc8V7Gg67LvCeIOqqQL.jpg	S	6	2022
+s	Submersa: O Desaparecimento de Kim Wall	https://image.tmdb.org/t/p/w185/x5pnoa1hmTRdYJkG4Pn41ofg5gP.jpg	S	6	2022
+s	Sue Perkins: Tudo Dentro da Lei	https://image.tmdb.org/t/p/w185/14uhQZJzUTvw79wX5DIgRKqNiMA.jpg	S	6	2022
+s	Summer Memories	https://image.tmdb.org/t/p/w185/2fgI2kioW38AF2IlOkQkhd0OGKP.jpg	S	6	2022
+s	Super Natural	https://image.tmdb.org/t/p/w185/gdkA762VAb5r4I9cN7mQoqhgBcj.jpg	S	6	2022
+s	Super Pumped: A Guerra Pela Uber	https://image.tmdb.org/t/p/w185/rGZ7Hv2VvPHKM0Pav6cHyX4jaLN.jpg	S	6	2022
+s	Supercães	https://image.tmdb.org/t/p/w185/3NDvmYN9992V0x870tnaFA6JhC4.jpg	S	6	2022
+s	Superfície	https://image.tmdb.org/t/p/w185/488JlU67XzHdbqETj8m0Le7l65V.jpg	S	6	2022
+s	Supernatural Academy	https://image.tmdb.org/t/p/w185/9ZCngZIuBPaocJyiQHlyFecUpru.jpg	S	6	2022
+s	Supervalentes	https://image.tmdb.org/t/p/w185/gGV1K2Cayv9p8Qgk5re8HRQR1n9.jpg	S	6	2022
+s	Suspicion	https://image.tmdb.org/t/p/w185/g3InNLJAdrkhYAqTTj8b4yClfj6.jpg	S	6	2022
+s	Suzhal: Vórtice	https://image.tmdb.org/t/p/w185/mp7tkPiD16NP1EzqxlWLkcolMEW.jpg	S	6	2022
+s	Swimming with Sharks	https://image.tmdb.org/t/p/w185/kiBuVgOdEYAx2kApt5FJ4SXiczz.jpg	S	7	2022
+s	Só Se For Por Amor	https://image.tmdb.org/t/p/w185/2MxYaviOwMZOOCP38vJx2C0y33V.jpg	S	7	2022
+s	Takara and Amagi	https://image.tmdb.org/t/p/w185/hl6aq4ot0TRCILcvM61WcrGAKaE.jpg	T	0	2022
+s	Tales of the Walking Dead	https://image.tmdb.org/t/p/w185/jDwjAEQJXP9dkGmh5MWZgbDjFMv.jpg	T	0	2022
+s	Tatami: Uma Viagem no Tempo		T	0	2022
+s	Teal Swan: A Influencer Espiritual	https://image.tmdb.org/t/p/w185/AlyrfPKpWq2jkb4nyNR8ciFgZKu.jpg	T	0	2022
+s	Teias do Destino	https://image.tmdb.org/t/p/w185/vIJW7m60b2aYZ6kCivP3eBggMMc.jpg	T	0	2022
+s	Tekken: Bloodline	https://image.tmdb.org/t/p/w185/bi3XOKS38K7FdH9nPtsZCcmeL1F.jpg	T	0	2022
+s	Temporada de Verão	https://image.tmdb.org/t/p/w185/ykOpB9DAopnhkAuyYBfzNRF9Zny.jpg	T	0	2022
+s	Tensai Ouji no Akaji Kokka Saisei Jutsu	https://image.tmdb.org/t/p/w185/vWpWbSdU4B82slSZPUJTLu8RygR.jpg	T	1	2022
+s	Terra de Crocodilos	https://image.tmdb.org/t/p/w185/8enZGgxiTIrnDdhTKdCLFTNr3c4.jpg	T	1	2022
+s	Terra de Ilusões: Internet, Morte e Mentiras	https://image.tmdb.org/t/p/w185/2ZoSgxcNiCTuHnnPL2mmU61hdKO.jpg	T	1	2022
+s	Terra Incógnita	https://image.tmdb.org/t/p/w185/bKIECPk2MlYKtFtVuS91xnRKpVb.jpg	T	1	2022
+s	Terra Tempestuosa	https://image.tmdb.org/t/p/w185/kfquSOmQxKS1c9ROj9kKiOwCLq4.jpg	T	1	2022
+s	Tesouros Perdidos de Roma	https://image.tmdb.org/t/p/w185/mtsRzMmJWEGrEjKVK6fxv3WSzXD.jpg	T	1	2022
+s	Teto Para Dois	https://image.tmdb.org/t/p/w185/bcFGWmhj1Fzobx1mtYBwQx7lT2U.jpg	T	1	2022
+s	The BMF Documentary- Blowing Money Fast	https://image.tmdb.org/t/p/w185/f9SlZMXOGDzfOmS3h1G0vZHBvkj.jpg	T	1	2022
+s	The Boys Apresenta: Diabólicos	https://image.tmdb.org/t/p/w185/szBW6NJAsDofH7sUGTVD5OoJNmQ.jpg	T	1	2022
+s	The Calling	https://image.tmdb.org/t/p/w185/yjc3yqr4zj228aWdgQa5wZqTPam.jpg	T	1	2022
+s	The Captain	https://image.tmdb.org/t/p/w185/oa3mIWCFiPdd1rpRvtnuvKpsThI.jpg	T	1	2022
+s	The Dawn of the Witch	https://image.tmdb.org/t/p/w185/pQw7WrP2iDFwxNz7t5gQd6hDk4q.jpg	T	2	2022
+s	The Dreamer Memorias de Uma Escritora	https://image.tmdb.org/t/p/w185/bsFn6vYbP3F6p2wJ8NzxDqYpNi8.jpg	T	2	2022
+s	The Dropout	https://image.tmdb.org/t/p/w185/qJ1KGucBUWicpRrukNkGqZxDZy3.jpg	T	2	2022
+s	The Eminence in Shadow	https://image.tmdb.org/t/p/w185/r3IHw82QFkLmggTG9QpBFpYArVM.jpg	T	2	2022
+s	The Endgame: Um Conto de Vingança	https://image.tmdb.org/t/p/w185/s4xALAkOsYuT8ASQdxN77KPWpQU.jpg	T	2	2022
+s	The Fabulous	https://image.tmdb.org/t/p/w185/9ST1FIXudsnd0MfvJRG88iVCLrg.jpg	T	2	2022
+s	The Girl from Plainville	https://image.tmdb.org/t/p/w185/ywYvAZlJYh5yKoYafFPeur0C3KH.jpg	T	2	2022
+s	The Greatest Demon Lord Is Reborn as a Typical Nobody	https://image.tmdb.org/t/p/w185/oDmhdUnR7tatB4s2NmmmwUrpv2e.jpg	T	2	2022
+s	The Heike Story	https://image.tmdb.org/t/p/w185/xQcOPx3WOaJV49uSwSrZ6omigod.jpg	T	2	2022
+s	The Human Crazy University	https://image.tmdb.org/t/p/w185/w8EJfiYDzQ3nuE6bqxKGph7IZ0i.jpg	T	3	2022
+s	The Kardashians	https://image.tmdb.org/t/p/w185/aV8I2I6gI9TZNDAmBrDfqNV8ngn.jpg	T	3	2022
+s	The Last Summoner	https://image.tmdb.org/t/p/w185/4TitqTctGc4UH9AwbFHRfkuFMzt.jpg	T	3	2022
+s	The Little Lies We All Tell	https://image.tmdb.org/t/p/w185/rEIMwIJlwxY9SP4IIdxTDEdOHQ4.jpg	T	3	2022
+s	The Loud House: Uma Verdadeira Família Barulhenta	https://image.tmdb.org/t/p/w185/sMQiGeozy1xUWjhlbcp2QArtnPV.jpg	T	3	2022
+s	The Man Who Fell to Earth	https://image.tmdb.org/t/p/w185/p1aBjGkyG25ADy4xu69joNMV3eQ.jpg	T	3	2022
+s	The New Employee	https://image.tmdb.org/t/p/w185/dy0S1NAa1rRc5FDnxqNpsDUhCTX.jpg	T	3	2022
+s	The Old Man	https://image.tmdb.org/t/p/w185/mKLChWct0wZQovh8Fal5jnRl1n0.jpg	T	3	2022
+s	The Rising: Buscando Meu Assassino	https://image.tmdb.org/t/p/w185/2RtjnbW13RhT9X93QuhxViTaTzx.jpg	T	4	2022
+s	The Rookie- Feds	https://image.tmdb.org/t/p/w185/ttqpW20UVabyy8DQFWe56ov1JHS.jpg	T	4	2022
+s	The Sandman	https://image.tmdb.org/t/p/w185/5k1PlMiep3mg1BwIc7P4RZlu3WI.jpg	T	4	2022
+s	The Strongest Sage With the Weakest Crest	https://image.tmdb.org/t/p/w185/u6Uabzw8y7hHOygvR2JWnzHUzLX.jpg	T	4	2022
+s	The Teacher	https://image.tmdb.org/t/p/w185/qiCWlhjAL0SHj0UDDL7DFuZJ2ZT.jpg	T	4	2022
+s	The Thing About Pam	https://image.tmdb.org/t/p/w185/mimnqhjGdo3qlhn5tTJtjIETEJU.jpg	T	4	2022
+s	The Town Doctor	https://image.tmdb.org/t/p/w185/wFR883EIKf58gf3JZetSmLWbv7m.jpg	T	4	2022
+s	The Witcher: A Origem	https://image.tmdb.org/t/p/w185/mlgUWds7UXHFQx4bealSnn4Ib7A.jpg	T	4	2022
+s	The Yakuza's Guide to Babysitting	https://image.tmdb.org/t/p/w185/twTnwi30PYZ9x4A6CK3rSfF0ZZ4.jpg	T	4	2022
+s	Theodosia	https://image.tmdb.org/t/p/w185/2tH2zDZIaKSRsSef55DGueNh4mI.jpg	T	5	2022
+s	Thermae Romae Novae	https://image.tmdb.org/t/p/w185/Vmd3Mnz1uMseHAbOSQNqFDbqj1.jpg	T	5	2022
+s	This Is Going to Hurt	https://image.tmdb.org/t/p/w185/bUTv4ZJ8GLjCne0ajTlFMpwJ0fS.jpg	T	5	2022
+s	Three Pines	https://image.tmdb.org/t/p/w185/r5lbLfjfFZYhr2TfuvKpf7b0HpQ.jpg	T	5	2022
+s	Todas as Flores	https://image.tmdb.org/t/p/w185/zAqaycJCuBKHiyHkvhxpjRM2Cmi.jpg	T	5	2022
+s	Todo o Sangue	https://image.tmdb.org/t/p/w185/zT92V2rxlWgpjjKlGnDdGFd6YMm.jpg	T	5	2022
+s	Todos Mentem	https://image.tmdb.org/t/p/w185/A46oE1NLnEZO3tNS0KUswDVfwso.jpg	T	5	2022
+s	Tokyo 24-ku	https://image.tmdb.org/t/p/w185/4ZDMeWlcptOkQGJTVKkU8QRBhzp.jpg	T	5	2022
+s	Tokyo Vice	https://image.tmdb.org/t/p/w185/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg	T	5	2022
+s	Tom Swift	https://image.tmdb.org/t/p/w185/g1gxOmj5EBNle208jCD0CLRJ7v9.jpg	T	5	2022
+s	Tomodachi Game	https://image.tmdb.org/t/p/w185/ovl7OfWyHQQHsRu5xVeJjnaL7Mi.jpg	T	5	2022
+s	Traidores da Pátria	https://image.tmdb.org/t/p/w185/r6hUnwstfy802BJVrSsU0DrBLeB.jpg	T	6	2022
+s	Traição	https://image.tmdb.org/t/p/w185/d0SZtCdlU8BjuuDikSlO9aNuymX.jpg	T	6	2022
+s	Transformers: A Centelha da Terra	https://image.tmdb.org/t/p/w185/ceoc00NQ3YPA1fycgFD7OiqDLkR.jpg	T	6	2022
+s	Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	https://image.tmdb.org/t/p/w185/9fJYueAX0XTqFIPokQxFAoapGvr.jpg	T	6	2022
+s	Trato Feito: Pé Na Estrada		T	6	2022
+s	Travessia	https://image.tmdb.org/t/p/w185/jFZJEoPzt2RKSsZG8QEWptX5Xyw.jpg	T	6	2022
+s	Travessuras da Menina Ma	https://image.tmdb.org/t/p/w185/rx4ivQiquW2ExmgZsXpDJiwJ6JJ.jpg	T	6	2022
+s	Tribe Nine	https://image.tmdb.org/t/p/w185/fH9wo23VGzWIK0rHkEEbidWpK12.jpg	T	6	2022
+s	Trinta e Nove	https://image.tmdb.org/t/p/w185/oD6tvFW7VXwZ09HadwXjCH9Niwa.jpg	T	6	2022
+s	Tudo Aquilo Que Nunca Foi Dito	https://image.tmdb.org/t/p/w185/m3tV8iQpNHT0c82JidmDdDh33KF.jpg	T	6	2022
+s	Tudo Igual… SQN	https://image.tmdb.org/t/p/w185/bFVipUvbbT0u8SEIeaux00EQBe5.jpg	T	6	2022
+s	Tudo Pede Salvação	https://image.tmdb.org/t/p/w185/vTmFLVjd4IzckiuNWdxzh40b0S3.jpg	T	6	2022
+s	Tulsa King	https://image.tmdb.org/t/p/w185/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg	T	7	2022
+s	Turbulências de Verão	https://image.tmdb.org/t/p/w185/jFPyNUuacSEXunttkjpwmZQFOkR.jpg	T	7	2022
+s	Turma da Mônica - A Série	https://image.tmdb.org/t/p/w185/7lux4yKOkXZo8dXrsFyAky1tA8x.jpg	T	7	2022
+s	Turma do Barulho	https://image.tmdb.org/t/p/w185/8umfDfSpBs277MsXuezi2zEy6Mc.jpg	T	7	2022
+s	Tyler Perry's Zatima	https://image.tmdb.org/t/p/w185/mccoy3vzuTHucJXkBL27SqcyAvv.jpg	T	7	2022
+s	Tá Tudo uma M&rd@!	https://image.tmdb.org/t/p/w185/w06KfsfsMKJP3ahUgi3FfxHkVtG.jpg	T	7	2022
+s	Túmulos que Falam	https://image.tmdb.org/t/p/w185/pC1gszVaEtOWY7hlvG8j5dL1Q0o.jpg	T	7	2022
+s	Túnel do Amor	https://image.tmdb.org/t/p/w185/6sIDeUukg588Y1BNIdQmgoblMCq.jpg	T	7	2022
+s	Uchi no Shishou wa Shippo ga Nai	https://image.tmdb.org/t/p/w185/kzlKTb6CQigHisF7Uk3lVy8Ea1k.jpg	U	0	2022
+s	Ultra Violeta e o Escorpião Negro	https://image.tmdb.org/t/p/w185/7KcnJjaNfxBlT3kYXppZjdhXIAx.jpg	U	0	2022
+s	Um Advogado por um Dólar	https://image.tmdb.org/t/p/w185/cj7TSOxv3BiAoS86vzkArgKVZMD.jpg	U	0	2022
+s	Um Assunto Privado	https://image.tmdb.org/t/p/w185/mkG3TJP3wEoQyenU43kFZJEJ0iO.jpg	U	0	2022
+s	Um conto de fadas	https://image.tmdb.org/t/p/w185/nI53lWUKD94vPojxPSyHWubONrY.jpg	U	0	2022
+s	Um Espião Entre Amigos	https://image.tmdb.org/t/p/w185/6fDYcURe7ev1Qj4nUIQYvtiAw76.jpg	U	0	2022
+s	Um Lobo como Eu	https://image.tmdb.org/t/p/w185/koyCbtP83XzQQm9Ztf3X99Uwvkm.jpg	U	0	2022
+s	Um Novo Corpo, Uma Nova Vida	https://image.tmdb.org/t/p/w185/7jZioIW9WgJ5r2rsyS398UYUCtk.jpg	U	0	2022
+s	Um Passo de Cada Vez	https://image.tmdb.org/t/p/w185/vc2hNW5TlRfbSkCGsGLX3sI6Op.jpg	U	0	2022
+s	Um Pesadelo de Casamento	https://image.tmdb.org/t/p/w185/8Ztnf95X7X1jyK6dA3W5uiuDJKM.jpg	U	0	2022
+s	Um Trem para o Qatar	https://image.tmdb.org/t/p/w185/mXdCmc3e9cSdNv7JlXXDsHs2syQ.jpg	U	0	2022
+s	Uma Advogada Extraordinária	https://image.tmdb.org/t/p/w185/3KOjBpFIbdRa39ZETAnD1qA9acD.jpg	U	0	2022
+s	Uma Equipe Muito Especial	https://image.tmdb.org/t/p/w185/8wW6QD6iShZ0NJ8ngw9Y3v1p1kk.jpg	U	0	2022
+s	Uma Família Exemplar	https://image.tmdb.org/t/p/w185/gBS6hg7nbsFxB7GpEAwYjkOuZqG.jpg	U	1	2022
+s	Uma Nova Mulher	https://image.tmdb.org/t/p/w185/1lJJqlaCkQJIiGKb3HyjMVEBs3D.jpg	U	1	2022
+s	Uma Nova Mulher - Zeytin Agaci	https://image.tmdb.org/t/p/w185/1lJJqlaCkQJIiGKb3HyjMVEBs3D.jpg	U	1	2022
+s	Uma Só Voz Cantando	https://image.tmdb.org/t/p/w185/y9SpmJMp8MUUOOkUNUCKyeaVELs.jpg	U	1	2022
+s	Uncoupled	https://image.tmdb.org/t/p/w185/ckwIGJghs2AuUcjyhByRlXNMBYZ.jpg	U	1	2022
+s	Universos Paralelos	https://image.tmdb.org/t/p/w185/kWllPMxt5pbtW4Rx0XbgbhcYGmP.jpg	U	1	2022
+s	União de Sangue	https://image.tmdb.org/t/p/w185/5aNWF2WremPHFNH2K9awUFg8pW6.jpg	U	1	2022
+s	Untold: A Namorada que não Existiu		U	1	2022
+s	Ursinhos em Curso	https://image.tmdb.org/t/p/w185/d9saSm4VAyfsxn34d8gqh1asQuo.jpg	U	1	2022
+s	Vai Processar	https://image.tmdb.org/t/p/w185/xjEEE7IySj6ZY7kTQKYJQYTgAyh.jpg	V	0	2022
+s	Vale dos Esquecidos	https://image.tmdb.org/t/p/w185/dz1gXW2bmHaWpqwvE6IyY4XQKjV.jpg	V	0	2022
+s	Vale Tudo com Tim Maia	https://image.tmdb.org/t/p/w185/5oHRA6RMf3rjlxFchdgC0halhmL.jpg	V	0	2022
+s	Vamos Brincar com a Turma da Mônica	https://image.tmdb.org/t/p/w185/ubDIp4UyigyrrxcF4zWHwCSffjB.jpg	V	0	2022
+s	Vamos Curtir	https://image.tmdb.org/t/p/w185/9lxGzfwTpk68UjkzkSl9b3KcrRY.jpg	V	0	2022
+s	Vampiro no Jardim	https://image.tmdb.org/t/p/w185/c9qIppGueYxLlGSuebNMCUqfLaB.jpg	V	0	2022
+s	Vanda	https://image.tmdb.org/t/p/w185/aNsPraDR9Yq7xeK5K4jkPc6gnis.jpg	V	0	2022
+s	VazzRock the Animation	https://image.tmdb.org/t/p/w185/7yZIgApiNvpEtJUrtrXeIAZS9w1.jpg	V	0	2022
+s	Vermeil in Gold	https://image.tmdb.org/t/p/w185/qP7RkMd5WZPOOueY0Vv8g6oMv8j.jpg	V	0	2022
+s	Viagem a Portugal	https://image.tmdb.org/t/p/w185/ksjxLmPGzaEU7DahbJC82KU28yM.jpg	V	0	2022
+s	Viagra: A Pílula que Mudou o Mundo	https://image.tmdb.org/t/p/w185/cbo35whllp6qdEXx6gxMu1N9yrg.jpg	V	0	2022
+s	Vida Após a Morte com Tyler Henry	https://image.tmdb.org/t/p/w185/thDKIeJFwfzaU99vyIlw6myldkN.jpg	V	0	2022
+s	Vida de Casal	https://image.tmdb.org/t/p/w185/kj4A4MilkbFpCqTcl9u2vY4Iigj.jpg	V	1	2022
+s	Vikings: Valhalla	https://image.tmdb.org/t/p/w185/uCr7Ov7Rpzx0c0EPqbPcoEruTYl.jpg	V	1	2022
+s	Vilões de Valley View	https://image.tmdb.org/t/p/w185/c8FbWxxujIsSdOFpgVzAJ0Bdh4L.jpg	V	1	2022
+s	Vinte e Cinco, Vinte e Um	https://image.tmdb.org/t/p/w185/aa9XKslUlMEmRx5xMZuUlNvvcv1.jpg	V	1	2022
+s	Violeta como O Mar	https://image.tmdb.org/t/p/w185/w2338naLZ1X1QlfioGHfjsPhXyn.jpg	V	1	2022
+s	Visitors	https://image.tmdb.org/t/p/w185/oYTetO99XH19bEA39KjuYeujuhM.jpg	V	1	2022
+s	Você Não é Especial	https://image.tmdb.org/t/p/w185/ApKWzs0VLKHd6dGeE6IEBAaoJmS.jpg	V	1	2022
+s	Você é a Batida do Meu Coração	https://image.tmdb.org/t/p/w185/oMzcbrhJrwBhETKRI0vGj5aOICL.jpg	V	1	2022
+s	Vou Viver de HQ	https://image.tmdb.org/t/p/w185/8ZXw14c2ZTazJoTEQKB7VkQfPSH.jpg	V	1	2022
+s	Vozes do Rio Pinheiros	https://image.tmdb.org/t/p/w185/Ai4LYFsQIOsrl7IGRFvwn1q5uWX.jpg	V	1	2022
+s	Véspera	https://image.tmdb.org/t/p/w185/iKAFQ7E0j0i71ETe1EpSPhMc1hz.jpg	V	1	2022
+s	Walker Independence	https://image.tmdb.org/t/p/w185/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg	W	0	2022
+s	Wandinha	https://image.tmdb.org/t/p/w185/7rxiQrZjrer0RB9qNA8rHYFo53R.jpg	W	0	2022
+s	Warped!	https://image.tmdb.org/t/p/w185/2qWIFnPmTSi7RmaSv5zhiw7518z.jpg	W	0	2022
+s	Weak Hero Class 1	https://image.tmdb.org/t/p/w185/kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg	W	0	2022
+s	WeCrashed	https://image.tmdb.org/t/p/w185/h1CCUgLMTe2N7HTCfy7g7Ozkmfp.jpg	W	0	2022
+s	Welcome to Flatch	https://image.tmdb.org/t/p/w185/ztJqyTocc1pylks84ZpiRorC8kr.jpg	W	0	2022
+s	Willow	https://image.tmdb.org/t/p/w185/lw4n5CBlLR62nogy46FyJaIFziH.jpg	W	0	2022
+s	Without Sin: Sem Pecado	https://image.tmdb.org/t/p/w185/pmizazGSZDaaDV5p52v7BlDhpZy.jpg	W	0	2022
+s	Wreck	https://image.tmdb.org/t/p/w185/3bR8paDozNtcA1Lf7Qx0Q8Hn7uI.jpg	W	0	2022
+s	Yellowstone One Fifty	https://image.tmdb.org/t/p/w185/7POgNg96ss5BRVgbxCk8QxqrX36.jpg	Y	0	2022
+s	Yonder	https://image.tmdb.org/t/p/w185/t5stGiC0Sx1Nue8DUg48GgwjExv.jpg	Y	0	2022
+s	Yu-Gi-Oh! Go Rush!!	https://image.tmdb.org/t/p/w185/kNIcSCbWTP3dYPclZw4iiMf2064.jpg	Y	0	2022
+s	Zootopia+	https://image.tmdb.org/t/p/w185/pcWy2oFpb2whagjUWcwoHI1d7IP.jpg	Z	0	2022
+s	À Beira do Precipício	https://image.tmdb.org/t/p/w185/pVHQTMF0RwrIIQnH8HZTIRiKPDi.jpg	A	12	2022
+s	À Tona	https://image.tmdb.org/t/p/w185/qx1n4iM443VF2jaS4z1Sm9ykuSR.jpg	A	12	2022

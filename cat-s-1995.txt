@@ -1,0 +1,37 @@
+s	A Próxima Vítima	https://image.tmdb.org/t/p/w185/mzjDrUCgErrWvjyiTTL6OUYysRA.jpg	A	3	1995
+s	As Gatas Atiradoras	https://image.tmdb.org/t/p/w185/lHtIoitdB0DizHzbECP3EPCEq2Q.jpg	A	10	1995
+s	As Trigêmeas	https://image.tmdb.org/t/p/w185/cniKHwDTNHqueSMcvjcl0JNfU7N.jpg	A	11	1995
+s	Bakuretsu Hunters	https://image.tmdb.org/t/p/w185/7aEyMv1t26VAJVdxQxBDvcbeFG8.jpg	B	0	1995
+s	Cara & Coroa		C	0	1995
+s	Debi e Lóide - A Série Animada		D	1	1995
+s	Dr. Katz, Professional Therapist		D	4	1995
+s	Dupla do Barulho	https://image.tmdb.org/t/p/w185/wH8PplOjIZZsHit9y3yEfHhjnQb.jpg	D	4	1995
+s	El Hazard: The Wanderers		E	0	1995
+s	Engraçadinha... Seus Amores e Seus Pecados	https://image.tmdb.org/t/p/w185/kCKfIuQBasmDHhC0QMTSzpkrt97.jpg	E	0	1995
+s	Explode Coração	https://image.tmdb.org/t/p/w185/iuLPYmiHyV2imcdmiIZ1P1yc1ii.jpg	E	2	1995
+s	Felizes para Sempre: Contos para Todas as Crianças	https://image.tmdb.org/t/p/w185/rg0qZQPB5gFD9DrSeWTZpwq9i9O.jpg	F	1	1995
+s	Freakazoid: Alto Forte e Maluco	https://image.tmdb.org/t/p/w185/ig0pc2AhY5d3GEghcxEWwo9AUtg.jpg	F	2	1995
+s	Golden Boy	https://image.tmdb.org/t/p/w185/aYj35mK32fEF1Ky7pe3Y2z7S2q4.jpg	G	1	1995
+s	Goosebumps: Histórias de Arrepiar	https://image.tmdb.org/t/p/w185/km7uuxaU4mzp49Hpt5hxnLx7p6F.jpg	G	1	1995
+s	História de Amor	https://image.tmdb.org/t/p/w185/lBoTUedTinnGYXa8kTB0lhhaUPo.jpg	H	1	1995
+s	Hércules: A Lendária Jornada	https://image.tmdb.org/t/p/w185/2vyxteXmZVh8zBSK9yA827Rs1sl.jpg	H	2	1995
+s	Irmãos Coragem	https://image.tmdb.org/t/p/w185/izm51LYqWXQbj08lr2msXhIrzXP.jpg	I	1	1995
+s	Jornada nas Estrelas Voyager	https://image.tmdb.org/t/p/w185/6X6NT6e6p0sJzwsZD5LpNk5izVp.jpg	J	0	1995
+s	Luluzinha	https://image.tmdb.org/t/p/w185/o7rZ1xjS9Ecg4dAngqjzVza3sHV.jpg	L	2	1995
+s	Malhação	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	0	1995
+s	Maria do Bairro	https://image.tmdb.org/t/p/w185/gircpRVePVrMkl173xs180N2dUC.jpg	M	1	1995
+s	Neon Genesis Evangelion	https://image.tmdb.org/t/p/w185/w0fuXFESwFFmwpKLy1wwO9uG0zX.jpg	N	0	1995
+s	O Máskara: A Série Animada	https://image.tmdb.org/t/p/w185/bOmWfBKD7ommflceQOccCKXjSh0.jpg	O	2	1995
+s	O Pequeno Urso	https://image.tmdb.org/t/p/w185/7r3cu9TlYXgC3sIkSvhCt8kUo55.jpg	O	3	1995
+s	Orgulho e Preconceito	https://image.tmdb.org/t/p/w185/8xV9i5KwzbDXZsPQvAD07C6RB2S.jpg	O	6	1995
+s	Os Mistérios de Frajola e Piu-Piu	https://image.tmdb.org/t/p/w185/9fl17M121Vup0nPrYlmBxXbDM32.jpg	O	7	1995
+s	Pinky e o Cérebro	https://image.tmdb.org/t/p/w185/ywO3QKU8IIOyWtVeA88rWlTyuT6.jpg	P	2	1995
+s	Pride and Prejudice	https://image.tmdb.org/t/p/w185/8xV9i5KwzbDXZsPQvAD07C6RB2S.jpg	P	3	1995
+s	Simba: O Rei Leão	https://image.tmdb.org/t/p/w185/zRuw1LWU3uFTnn0W62ha3ZhI1Ah.jpg	S	3	1995
+s	Slayers	https://image.tmdb.org/t/p/w185/n0KzC3IWdrvf1SRxYoILBiN9PnL.jpg	S	3	1995
+s	Street Fighter II: Victory,	https://image.tmdb.org/t/p/w185/mhK51roYnFMxpYmFpmEBHYwCHNt.jpg	S	6	1995
+s	Tenchi Muyo!	https://image.tmdb.org/t/p/w185/rfRVtVJtGzhg6v3mfR5qzspQdI7.jpg	T	0	1995
+s	Timão e Pumba	https://image.tmdb.org/t/p/w185/7SeT1SqFWPquGd36rF29TqF6lAG.jpg	T	5	1995
+s	Wedding Peach	https://image.tmdb.org/t/p/w185/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg	W	0	1995
+s	Xena: A Princesa Guerreira	https://image.tmdb.org/t/p/w185/6xVr1Cz9trnwCbmBnFYCp89Men4.jpg	X	0	1995
+s	Zenki	https://image.tmdb.org/t/p/w185/wL5miguQsSO2fz7SzkpXikbWRFR.jpg	Z	0	1995

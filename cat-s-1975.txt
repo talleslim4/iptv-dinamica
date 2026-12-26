@@ -1,0 +1,4 @@
+s	A Moreninha	https://image.tmdb.org/t/p/w185/iVSbsptwQEdgZneilgid9Qz8t1H.jpg	A	3	1975
+s	o Fantasminha		O	8	1975
+s	Pecado Capital	https://image.tmdb.org/t/p/w185/gYoCc7c8yrqUCUpiPU9eGud1WiV.jpg	P	0	1975
+s	The Great Grape Ape Show	https://image.tmdb.org/t/p/w185/aQuEy17JNjbLcmu1LHnCjb52s9p.jpg	T	2	1975

@@ -1,0 +1,15 @@
+s	A Gata Comeu	https://image.tmdb.org/t/p/w185/gZ0nMMPNwuM8fpXUKwU7TeQg2Ym.jpg	A	1	1985
+s	A Gata e o Rato	https://image.tmdb.org/t/p/w185/1yPFfKazpHRgzxZKrcfMIUcaREM.jpg	A	1	1985
+s	Bicrossers		B	2	1985
+s	Curto Circuito	https://image.tmdb.org/t/p/w185/7JvcjEivcVZDQ8Bk6UH0v15rMvb.jpg	C	6	1985
+s	Esquadrão Relâmpago Changeman	https://image.tmdb.org/t/p/w185/aoEJ1pWjFlLRPuwhww9uRJnc9QD.jpg	E	1	1985
+s	MacGyver - Profissão: Perigo	https://image.tmdb.org/t/p/w185/82khlAyEMPQ4Vawb39EU42qJc53.jpg	M	0	1985
+s	O Fantástico Jaspion	https://image.tmdb.org/t/p/w185/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg	O	1	1985
+s	O Tempo e o Vento	https://image.tmdb.org/t/p/w185/sZmta0elwzbWt0AqV25og8vhPgH.jpg	O	4	1985
+s	Os 13 Fantasmas do Scooby-Doo	https://image.tmdb.org/t/p/w185/48o9m9rV3BEfltJnoGE3PEFo4cI.jpg	O	6	1985
+s	Os Ursinhos Gummi	https://image.tmdb.org/t/p/w185/4pzGUvLzXciL1hCPLJREG2qMKB.jpg	O	7	1985
+s	Roque Santeiro	https://image.tmdb.org/t/p/w185/s0QfibQWfO4MllM0MVX6THEM5dV.jpg	R	2	1985
+s	She-Ra: A Princesa do Poder		S	3	1985
+s	Star Wars: Droids	https://image.tmdb.org/t/p/w185/AuGZbGeOQt30zsoTUSPlS8kMe1v.jpg	S	5	1985
+s	Star Wars: Ewoks	https://image.tmdb.org/t/p/w185/gu7FdhTki8lBiGceQlsL7H6o3ky.jpg	S	5	1985
+s	ThunderCats	https://image.tmdb.org/t/p/w185/6TO2Ma9S6lhlZaXRNH7OVuPwh0U.jpg	T	5	1985

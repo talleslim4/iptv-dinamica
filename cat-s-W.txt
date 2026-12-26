@@ -1,0 +1,123 @@
+s	W - Dois Mundos	https://image.tmdb.org/t/p/w185/en13pIHgNWoVnkVNFdrCFvBVUwS.jpg	W	0	2016
+s	W: Wish	https://image.tmdb.org/t/p/w185/6kxhqRtuYfQop9Y14oAlMudKYCu.jpg	W	0	2004
+s	Waco The Aftermath	https://image.tmdb.org/t/p/w185/7xaVVAAhMJhc5VIRpRa48DLsRru.jpg	W	0	2023
+s	Waffles + Mochi	https://image.tmdb.org/t/p/w185/oPpA8DMcMThacHlAo5az83WxwBr.jpg	W	0	2021
+s	Wagamama High Spec	https://image.tmdb.org/t/p/w185/2pBQMEGVzHrA5Hg4d9qXyY72V0F.jpg	W	0	2016
+s	Wagnaria!!	https://image.tmdb.org/t/p/w185/t8kIc0vLaoheCu9xIAnD71nO637.jpg	W	0	2010
+s	Waiting for the Out	https://image.tmdb.org/t/p/w185/7PEyAcRPyZh7lwzeAXkWaY8NPC2.jpg	W	0	2026
+s	Wake Up, Girls!	https://image.tmdb.org/t/p/w185/wTsQZNDcMxrmHwN2TGa0pQJKQGt.jpg	W	0	2014
+s	Wakefield	https://image.tmdb.org/t/p/w185/5sEYtkSEnnesXXfqgAwY5WEqUGB.jpg	W	0	2021
+s	Wakfu	https://image.tmdb.org/t/p/w185/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg	W	0	2008
+s	Walker	https://image.tmdb.org/t/p/w185/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg	W	0	2021
+s	Walker Independence	https://image.tmdb.org/t/p/w185/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg	W	0	2022
+s	WANDANCE	https://image.tmdb.org/t/p/w185/bSG3iaORYYSOcNGYzArHbAyUzDh.jpg	W	0	2025
+s	WandaVision	https://image.tmdb.org/t/p/w185/8mAyDNSCZDiejPTm4lwgbztut7y.jpg	W	0	2021
+s	Wandee Goodday	https://image.tmdb.org/t/p/w185/aFoVhqRWN93F15aeu3tWdEVHyQn.jpg	W	0	2024
+s	Wandering Witch: The Journey of Elaina	https://image.tmdb.org/t/p/w185/4DlztdILPzMn4gOWCX4WdWa1Ur8.jpg	W	0	2020
+s	Wandinha	https://image.tmdb.org/t/p/w185/7rxiQrZjrer0RB9qNA8rHYFo53R.jpg	W	0	2022
+s	Wangan Midnight	https://image.tmdb.org/t/p/w185/f9kBeRotr3tNvEpLtRBWzQUC59i.jpg	W	0	2007
+s	Wanted	https://image.tmdb.org/t/p/w185/fPQehJH5k3hKHbWSe11ulmaUW3V.jpg	W	0	2016
+s	Warped!	https://image.tmdb.org/t/p/w185/2qWIFnPmTSi7RmaSv5zhiw7518z.jpg	W	0	2022
+s	Warrior	https://image.tmdb.org/t/p/w185/hR9qPFMI6BoR63XK6BBX5Ueghan.jpg	W	0	2019
+s	Warrior Nun	https://image.tmdb.org/t/p/w185/fLP0mA7FiERZhDP1NJUaHpm6XM8.jpg	W	0	2020
+s	Was It Love?	https://image.tmdb.org/t/p/w185/hWlIioMzGKDTFGmvYdCXmVkw9Cj.jpg	W	0	2020
+s	Washington	https://image.tmdb.org/t/p/w185/3EHbi6w6wvYIiCUxg7Hu51g29Ph.jpg	W	0	1967
+s	Washington Black	https://image.tmdb.org/t/p/w185/oJfZI4pXQQBQutHT15y0evJNGZv.jpg	W	0	2025
+s	WataMote		W	0	
+s	Watashi no Ashinaga Ojisan	https://image.tmdb.org/t/p/w185/4XUuwLIy3YD3AesTN9xBjWG9miH.jpg	W	0	1990
+s	Watashi no Yuri wa Oshigoto desu	https://image.tmdb.org/t/p/w185/7Y9B80Tk2SvKV0oW6fwrL4j2OEo.jpg	W	0	
+s	WATATEN!: an Angel Flew Down to Me		W	0	
+s	Watchmen	https://image.tmdb.org/t/p/w185/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg	W	0	2019
+s	Way Back Love	https://image.tmdb.org/t/p/w185/2tYs3cCG8aT4cc468FLE80oiJCa.jpg	W	0	2020
+s	Wayne	https://image.tmdb.org/t/p/w185/z8E1ZKTDhz477wjkT9ttIRmiVOc.jpg	W	0	2019
+s	Wayward Pines	https://image.tmdb.org/t/p/w185/mK9MowBCPEn7RbsDXqN0MxyPc4.jpg	W	0	2015
+s	We Are	https://image.tmdb.org/t/p/w185/coUAImVCPD8UGXE8MMpf3ShYQ3W.jpg	W	0	2024
+s	We Are Who We Are	https://image.tmdb.org/t/p/w185/33btSKKmjmc24hK9Vj1sRWQGfyh.jpg	W	0	2020
+s	We Call It Imagineering	https://image.tmdb.org/t/p/w185/eeS2R9LPSgrFvHFcrIuH8Iy4JTC.jpg	W	0	2024
+s	We Never Learn: BOKUBEN		W	0	
+s	We're Here		W	0	2020
+s	Weak Hero Class 1	https://image.tmdb.org/t/p/w185/kZeJeV8L3WlVp3L6DZS0WaDelfj.jpg	W	0	2022
+s	WeCrashed	https://image.tmdb.org/t/p/w185/h1CCUgLMTe2N7HTCfy7g7Ozkmfp.jpg	W	0	2022
+s	Wedding Peach	https://image.tmdb.org/t/p/w185/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg	W	0	1995
+s	Weeds	https://image.tmdb.org/t/p/w185/gKUsBTa5b0GY7U4iWBseeBalfjO.jpg	W	0	2005
+s	Welcome to Demon School! Iruma-kun	https://image.tmdb.org/t/p/w185/5o1PjfSTASqjUH6giJXiskDbXpj.jpg	W	0	2019
+s	Welcome to Flatch	https://image.tmdb.org/t/p/w185/ztJqyTocc1pylks84ZpiRorC8kr.jpg	W	0	2022
+s	Welcome to Japan, Ms. Elf!	https://image.tmdb.org/t/p/w185/dTHuaL41DzvSByG4jyn26KXZw4E.jpg	W	0	2025
+s	Welcome to the Ballroom	https://image.tmdb.org/t/p/w185/y7gglCO7G2YlsgHyLDNv7dRaVkr.jpg	W	0	2017
+s	Welcome to the Family	https://image.tmdb.org/t/p/w185/ck4AcTIr04mT3s9GtmbLi5ejFa6.jpg	W	0	2013
+s	Welcome to the Family: The Murder of Dan Markel	https://image.tmdb.org/t/p/w185/2Do6U54cg31Y9DWWmjT69O6lFow.jpg	W	0	2026
+s	Welcome to the N-H-K	https://image.tmdb.org/t/p/w185/5iXnyp9zQb3tNTSOXn0rAJOlxu0.jpg	W	0	2006
+s	Welcome to the Outcast's Restaurant!	https://image.tmdb.org/t/p/w185/fwgUc2vGt42YV7W9W6ki3Fq2Dh1.jpg	W	0	2025
+s	Welcome to Utmark	https://image.tmdb.org/t/p/w185/r8JZcUWgtHqaB84nui3K8BBzV30.jpg	W	0	2021
+s	Wellmania	https://image.tmdb.org/t/p/w185/c3F9aMUSwQovZkpEBynxBxN3keo.jpg	W	0	2023
+s	West Wing: Nos Bastidores do Poder	https://image.tmdb.org/t/p/w185/jpwPPp46K04yL5MLbmllv1qNVEg.jpg	W	0	1999
+s	Westworld	https://image.tmdb.org/t/p/w185/gTIgfBA4nzL0AwSccXINrJEYXuM.jpg	W	0	2016
+s	Wet Hot American Summer: First Day of Camp	https://image.tmdb.org/t/p/w185/depAfoSmNgjQWfo38a4L6SnKtek.jpg	W	0	2015
+s	What If...?	https://image.tmdb.org/t/p/w185/kJQWrrwtu0TAsIKq8Adgzeg4bFt.jpg	W	0	2021
+s	When a Snail Falls in Love	https://image.tmdb.org/t/p/w185/9nVnGRK8xcdQXkBS4AMkCL74RjB.jpg	W	0	2016
+s	When My Love Blooms	https://image.tmdb.org/t/p/w185/5BKSGbCRFuelgKq0O7Tdhwe1b6S.jpg	W	0	2020
+s	When Sharks Attack... and Why	https://image.tmdb.org/t/p/w185/cUFml3HYeH6QOMne4iyA62ZRwjH.jpg	W	0	2023
+s	When The Camellia Blooms	https://image.tmdb.org/t/p/w185/xPxkIZEQTUG3keSC2mEuzoLJLlt.jpg	W	0	2019
+s	Whindersson Verso	https://image.tmdb.org/t/p/w185/tlgeFblvzQ6oAWYtT338b0lsJu6.jpg	W	0	2024
+s	Whiskey Cavalier		W	0	
+s	White Album	https://image.tmdb.org/t/p/w185/2viKPQPB8uF6oD6z9mLfqLkgmHu.jpg	W	0	2009
+s	White Lines	https://image.tmdb.org/t/p/w185/9qqLWKitz6s5BvJswA88EWheEX4.jpg	W	0	2020
+s	Who Is She	https://image.tmdb.org/t/p/w185/9JzL5NG2yXHOEkFY95vsboWhiy.jpg	W	0	2024
+s	Who Killed Jeffrey Epstein	https://image.tmdb.org/t/p/w185/szRWXPbzLAhPRpS2qS76K1CtuFm.jpg	W	0	2020
+s	Who Saw the Peacock Dance in the Jungle	https://image.tmdb.org/t/p/w185/bR7ZFdRgsAzeDXGbAFGwiLaJVoV.jpg	W	0	2025
+s	Why Does Nobody Remember Me in This World?	https://image.tmdb.org/t/p/w185/iDVzUTs4CYz0aRMcTdqKg5llsjS.jpg	W	0	2024
+s	Why R U-	https://image.tmdb.org/t/p/w185/tAHbvGejEO7wGk6JmWuEC0Dkm7.jpg	W	0	2020
+s	Why the hell are you here,Teacher!?	https://image.tmdb.org/t/p/w185/VAAgViuQwGr15mO1Ca2vsXTBHJ.jpg	W	0	2019
+s	Wild Cards	https://image.tmdb.org/t/p/w185/lIhkV9LNwViVD2bylPTFQvDD21e.jpg	W	0	2024
+s	Wild Wild Country	https://image.tmdb.org/t/p/w185/kprB5Jj2LYQAYlqVQMEucT2vGt.jpg	W	0	2018
+s	Wildcard Kitchen	https://image.tmdb.org/t/p/w185/sRpz6J8klZRjGsLO7OJQ14ALv89.jpg	W	0	2024
+s	Wilfred	https://image.tmdb.org/t/p/w185/2cUYCkmHEWsxaNiVTQnFqxyq5Ij.jpg	W	0	2011
+s	Will Trent: Agente Especial	https://image.tmdb.org/t/p/w185/6Xgx6gO6nISLJfdsP2e5ougbdJa.jpg	W	0	2023
+s	Will You Be My Manager	https://image.tmdb.org/t/p/w185/xJKF8yEFRNcdgqGbMMOIaRbHj9m.jpg	W	0	2025
+s	Willow	https://image.tmdb.org/t/p/w185/lw4n5CBlLR62nogy46FyJaIFziH.jpg	W	0	2022
+s	WIND BREAKER	https://image.tmdb.org/t/p/w185/c2wfIKUPcQY0tiyiOmY7ItHtNO9.jpg	W	0	2024
+s	Winter Garden		W	0	
+s	Wintertime	https://image.tmdb.org/t/p/w185/yT3JE6hh8yxDAbfZcHSSl1qFPQG.jpg	W	0	2026
+s	Wise Man&#039;s Grandchild	https://image.tmdb.org/t/p/w185/q2C2vqq98TY84lhBgmzXKwrd0C2.jpg	W	0	2019
+s	Wish You Sua Melodia Em Meu Coracao	https://image.tmdb.org/t/p/w185/grdJIbG59M3msvuYHZvYSx0YRgs.jpg	W	0	2020
+s	Wishing Upon the Shooting Stars	https://image.tmdb.org/t/p/w185/wMWznx8VFo2ru4438oCgy8o8m6o.jpg	W	0	2026
+s	Wisting	https://image.tmdb.org/t/p/w185/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg	W	0	2019
+s	Wistoria: Varinhas e Espadas	https://image.tmdb.org/t/p/w185/65KsCghUgyI1hOsypfrwzAI9e4e.jpg	W	0	2024
+s	Wistoria: Wand and Sword	https://image.tmdb.org/t/p/w185/65KsCghUgyI1hOsypfrwzAI9e4e.jpg	W	0	2024
+s	Witch Hat Atelier	https://image.tmdb.org/t/p/w185/1qGSBnrANHLX8C7KqGuPDCylns2.jpg	W	0	2026
+s	Witch Hunter Robin	https://image.tmdb.org/t/p/w185/uqsoTTEzLVKUacVR9cqtjqEYEAb.jpg	W	0	2002
+s	WITCH WATCH	https://image.tmdb.org/t/p/w185/wkTfkFeREqsR65wZ4dt1WlYPGTz.jpg	W	0	2025
+s	With You and the Rain	https://image.tmdb.org/t/p/w185/5k2X8QAmqHULiZPGoqCIFOI9gwz.jpg	W	0	2025
+s	With You, Our Love Will Make It Through	https://image.tmdb.org/t/p/w185/l8YQfVfTKtWnBS54cvHlCLeUidc.jpg	W	0	2025
+s	Without Sin: Sem Pecado	https://image.tmdb.org/t/p/w185/pmizazGSZDaaDV5p52v7BlDhpZy.jpg	W	0	2022
+s	WIXOSS DIVA(A)LIVE	https://image.tmdb.org/t/p/w185/zGIDqyyLbTMNW5xqLyBo1EVADcM.jpg	W	0	2021
+s	Wizard Barristers: Benmashi Cecil	https://image.tmdb.org/t/p/w185/yVC4ULsRDRBTYXuuuBWuKDX95n2.jpg	W	0	2014
+s	Wo De Ni Tian Shen Qi		W	0	
+s	Wolf	https://image.tmdb.org/t/p/w185/wQB5bOHhzoWhTIR0KlndLUdxHkp.jpg	W	0	2011
+s	Wolf Creek	https://image.tmdb.org/t/p/w185/4QKrCBkeRFGPJMk4JV0MmMJ5mBv.jpg	W	0	2016
+s	Wolf Pack	https://image.tmdb.org/t/p/w185/rbCANmS1ogweUkIBghP03EHtdHB.jpg	W	0	2023
+s	Wolf's Rain	https://image.tmdb.org/t/p/w185/hrD4XmUU71lLMN6MBoBaARJ63dm.jpg	W	0	2003
+s	Wolfblood	https://image.tmdb.org/t/p/w185/sZqmZLBiwGPZgtku7uylchl3jyS.jpg	W	0	
+s	Wolfblood: Família Lobo		W	0	
+s	Wolverine e os X-Men	https://image.tmdb.org/t/p/w185/kbtNWl4gMoZ6hWKx8kVda3gZJDY.jpg	W	0	2009
+s	Woman of 9.9 Billion	https://image.tmdb.org/t/p/w185/lEdl3RHYk2h4nONG0jcLtD6qdRx.jpg	W	0	2019
+s	WONDER EGG PRIORITY	https://image.tmdb.org/t/p/w185/qB9k5DeUea5IdKh8xyeWMcejS8R.jpg	W	0	2021
+s	Wonderful Precure!	https://image.tmdb.org/t/p/w185/ftlyqJL3rkY9a5a5TUaxZfxl4iE.jpg	W	0	2024
+s	Wonderful World		W	0	2024
+s	WondLa - A Trilogia	https://image.tmdb.org/t/p/w185/e03W5r3CRV0rMg0llH1X0RWV5RB.jpg	W	0	2024
+s	Wonka: O Bilhete Dourado	https://image.tmdb.org/t/p/w185/qmPPUSQcSo09UJYNnKJRy3Xe1VJ.jpg	W	0	2026
+s	Workin Moms	https://image.tmdb.org/t/p/w185/vv9iXeR2G0p73exEU94nzXVrvHs.jpg	W	0	2017
+s	World Destruction		W	0	
+s	World Dice Tour	https://image.tmdb.org/t/p/w185/khzTQ4y7KdRN78Z70ZRARjhmhdp.jpg	W	0	2023
+s	World Trigger	https://image.tmdb.org/t/p/w185/nLqkR8Pe0IVRCgSK0dYUkqvXr0r.jpg	W	0	2014
+s	Wotakoi: O Amor é Difícil para Otaku	https://image.tmdb.org/t/p/w185/m3bGZApoBomEwpp0mUEUn4NCVHV.jpg	W	0	2018
+s	Wreck	https://image.tmdb.org/t/p/w185/3bR8paDozNtcA1Lf7Qx0Q8Hn7uI.jpg	W	0	2022
+s	Wrecked	https://image.tmdb.org/t/p/w185/h84bOAmmxDa2qfOu6KWDOSEuwLq.jpg	W	0	2016
+s	Wu Assassins	https://image.tmdb.org/t/p/w185/2EKuL9l9wvUk1dFJHRPuFbXKlAY.jpg	W	0	2019
+s	Wu-Tang: An American Saga	https://image.tmdb.org/t/p/w185/vcx1b4qNeQLA5z4Oex7PsI3S6qp.jpg	W	0	2019
+s	WWE: Surreal	https://image.tmdb.org/t/p/w185/h5oSVGX71Oxdcrb3enSLin51NuQ.jpg	W	0	2025
+s	WWII: Corrida para a Vitória	https://image.tmdb.org/t/p/w185/g0Vygy76b5OlIjL9xFKxH5ZK9VW.jpg	W	0	2020
+s	WWW.WAGNARIA!!	https://image.tmdb.org/t/p/w185/cUDruI1hqgQUYlwcJp2EmNtRJk3.jpg	W	0	2016
+s	Wylde Pak	https://image.tmdb.org/t/p/w185/jnrR6NqTxyNHARpth1glmA37vAo.jpg	W	0	2025
+s	Wynonna Earp	https://image.tmdb.org/t/p/w185/qnIaDelA81dmFaXrhpz6M6dpGSD.jpg	W	1	2016
+s	Wynonna Earp: A Maldição dos Renascidos	https://image.tmdb.org/t/p/w185/qnIaDelA81dmFaXrhpz6M6dpGSD.jpg	W	1	2016

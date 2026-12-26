@@ -1,0 +1,4 @@
+s	Good Times	https://image.tmdb.org/t/p/w185/nwQ6QXKjpR74Sxlbs9iat4eOVxb.jpg	G	1	1974
+s	Kolchak e Os Demônios da Noite		K	1	1974
+s	Os Inocentes	https://image.tmdb.org/t/p/w185/8zPUEKHGx8UvqdyPAMOpaxlQuB7.jpg	O	7	1974
+s	Os Pioneiros	https://image.tmdb.org/t/p/w185/iPbWZcxiuMyzcoKjE7tzImyPpt.jpg	O	7	1974

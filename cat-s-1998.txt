@@ -1,0 +1,41 @@
+s	A Mentira	https://image.tmdb.org/t/p/w185/bPkLDbqfuMb2rnsY8uJRoBOq28C.jpg	A	3	1998
+s	A Turma do Didi	https://image.tmdb.org/t/p/w185/cRqgofJwcOHd4M7CZvRW7mFWuTj.jpg	A	4	1998
+s	A Usurpadora	https://image.tmdb.org/t/p/w185/3DkdWuttsr0FOLjKpAvkQ9FOI95.jpg	A	4	1998
+s	Além da Usurpadora	https://image.tmdb.org/t/p/w185/h6nPENU5KiXlgbFUwtKmsfl1yXf.jpg	A	7	1998
+s	Beast Wars II: Super Life-Form Transformers	https://image.tmdb.org/t/p/w185/3Pj9UHvf5qvKDLzgZ2ekVkqIQp7.jpg	B	1	1998
+s	Camila	https://image.tmdb.org/t/p/w185/ci4lzRwYsWkUGQWLwiFdtyACWCu.jpg	C	0	1998
+s	Cardcaptor Sakura	https://image.tmdb.org/t/p/w185/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg	C	0	1998
+s	Cardcaptor Sakura / Sakura Card Captors: Clear Card	https://image.tmdb.org/t/p/w185/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg	C	0	1998
+s	CatDog	https://image.tmdb.org/t/p/w185/fkSCg9negcHAVO3gXohqEidqrsX.jpg	C	1	1998
+s	Charmed: Jovens Bruxas	https://image.tmdb.org/t/p/w185/lVpoG2ILzS4njYNx3Wiv50rHAnt.jpg	C	2	1998
+s	Corpo Dourado	https://image.tmdb.org/t/p/w185/4BmKvi3YhCWsLejvVOl8A5mj1KY.jpg	C	5	1998
+s	Cowboy Bebop	https://image.tmdb.org/t/p/w185/hbLDwYri1pyiEIMpICgftu7s8NE.jpg	C	5	1998
+s	Da Terra à Lua	https://image.tmdb.org/t/p/w185/sSnYvoVT2PYWJbF0aWdUFvLqKhR.jpg	D	0	1998
+s	Dawson's Creek	https://image.tmdb.org/t/p/w185/arT93dBemanftfWTcf9I0JRIlxU.jpg	D	0	1998
+s	De Volta aos Anos 70	https://image.tmdb.org/t/p/w185/u1vlAx2DEYJfNTy9pdE2cFHNqC8.jpg	D	0	1998
+s	Fascinação	https://image.tmdb.org/t/p/w185/zvGD24cVQefA6otHhU0319ZWAe9.jpg	F	0	1998
+s	Felicity	https://image.tmdb.org/t/p/w185/i6gZ7fVpLBK3l5FkxCzMtEtT7Bz.jpg	F	0	1998
+s	Flint, o Detetive do Tempo	https://image.tmdb.org/t/p/w185/aX5aWe2432lHkx8TkbSwrvc8pxA.jpg	F	1	1998
+s	Galileo	https://image.tmdb.org/t/p/w185/diwwxmW87Mv47UkA2YQ0MliRlON.jpg	G	0	1998
+s	Gasaraki	https://image.tmdb.org/t/p/w185/6xN2mibxO4yMqHkOmjN6uSVXX4k.jpg	G	0	1998
+s	Gotinha de Amor		G	1	1998
+s	Hilda Furacão	https://image.tmdb.org/t/p/w185/xJgDZQDscZpQ5JJ2Ms9QOYoIEk9.jpg	H	1	1998
+s	Initial D	https://image.tmdb.org/t/p/w185/9L22dgSchYzAVhoBLf1EOGTpOZf.jpg	I	1	1998
+s	Jovens Bruxas	https://image.tmdb.org/t/p/w185/lVpoG2ILzS4njYNx3Wiv50rHAnt.jpg	J	0	1998
+s	Karekano	https://image.tmdb.org/t/p/w185/8LBE9nzUDVv4dD7ljFFPoT7123Z.jpg	K	0	1998
+s	Labirinto	https://image.tmdb.org/t/p/w185/io0pjUFoKdFR2BhfkqqrwSYCkn5.jpg	L	0	1998
+s	Master Keaton	https://image.tmdb.org/t/p/w185/kO45TZbXD238gW6grBVa2kz2bBd.jpg	M	1	1998
+s	Mulher	https://image.tmdb.org/t/p/w185/sdx9SuKgmb4xXCz2tHc3pSDEocd.jpg	M	5	1998
+s	O Diário de Daniela	https://image.tmdb.org/t/p/w185/kshE4ZFFLr0yYWLGQEbMeJCpbj0.jpg	O	1	1998
+s	O Privilégio de Amar	https://image.tmdb.org/t/p/w185/9IXxSoqjcx1c8CE87lEsWZhPMl2.jpg	O	3	1998
+s	O Rei do Bairro	https://image.tmdb.org/t/p/w185/vfayWy5TIQqjqkpIYzQTD1U2huG.jpg	O	3	1998
+s	O Surfista Prateado		O	4	1998
+s	Os Camundongos Aventureiros	https://image.tmdb.org/t/p/w185/fyIJqOgVcQxf1Py5qdgcYDd8xZF.jpg	O	6	1998
+s	Pérola Negra	https://image.tmdb.org/t/p/w185/5zt7MOztWaoF9WphRGHJ8WBxKw2.jpg	P	4	1998
+s	Queens	https://image.tmdb.org/t/p/w185/vfayWy5TIQqjqkpIYzQTD1U2huG.jpg	Q	0	1998
+s	Serial Experiments Lain	https://image.tmdb.org/t/p/w185/ej3tcxv2YYVWy6WoOeWZTcrkiI8.jpg	S	2	1998
+s	Sex and the City	https://image.tmdb.org/t/p/w185/yxpWGbB5UMrlQGGiAR5zEflkMx9.jpg	S	2	1998
+s	Sexo e a Cidade	https://image.tmdb.org/t/p/w185/yxpWGbB5UMrlQGGiAR5zEflkMx9.jpg	S	2	1998
+s	Show da Virada	https://image.tmdb.org/t/p/w185/fDQMQLHPrD4sHTmVYeFarXkJgSD.jpg	S	3	1998
+s	Torre de Babel	https://image.tmdb.org/t/p/w185/g4kPA811MgAdrlMr5sxOTxKW9ps.jpg	T	5	1998
+s	Trigun	https://image.tmdb.org/t/p/w185/iF4y2FuDvPz0GADgQk60wxjFU0y.jpg	T	6	1998

@@ -1,0 +1,999 @@
+s	O 19º Andar		O	0	2024
+s	O Abismo Mágico	https://image.tmdb.org/t/p/w185/bcDA8EChVVBINpDxYv6RveMTlFP.jpg	O	0	2019
+s	O Acampamento de Lazlo	https://image.tmdb.org/t/p/w185/si4UUSUN5tNLBrMJ5StJ1vCkkes.jpg	O	0	2005
+s	O Advogado	https://image.tmdb.org/t/p/w185/gfSdjnDlHXR6riJlMjuLeg4GTTB.jpg	O	0	2018
+s	O Advogado de Divórcio	https://image.tmdb.org/t/p/w185/2sBj4sBtoFAVYmGSVhQX3wNYir5.jpg	O	0	2023
+s	O Agente de Futebol	https://image.tmdb.org/t/p/w185/4spiEAaqaj91h2R5IGO7ASnU5k8.jpg	O	0	2024
+s	O Agente Divino	https://image.tmdb.org/t/p/w185/dTXftBu9iHyBrZBja8kMyb7ZqJJ.jpg	O	0	2026
+s	O Agente Noturno	https://image.tmdb.org/t/p/w185/cFW7wVaStAOeI4WUKdHRtx0zx1g.jpg	O	0	2023
+s	O Alienista	https://image.tmdb.org/t/p/w185/zGaTmdahgU1nsvKNmYGilyoOrFT.jpg	O	0	2018
+s	O Amanhã e Eu	https://image.tmdb.org/t/p/w185/kssU4ff0HAl5HR6Ls9ebvpSTNkH.jpg	O	0	2024
+s	O Amante do Ceifador	https://image.tmdb.org/t/p/w185/5YK56FJUxIijz63dnlrJyZcn4cZ.jpg	O	0	2026
+s	O Amor Comeca no Mundo do E Se	https://image.tmdb.org/t/p/w185/hhPz06pBTtKdOsLiE5u0ZgQabGl.jpg	O	0	2025
+s	O Amor Invencível	https://image.tmdb.org/t/p/w185/xzu9TcurI7qrgeBruKTw1WmVp2P.jpg	O	0	2023
+s	O Amor Mora ao Lado.	https://image.tmdb.org/t/p/w185/lHSnzui4skTidHkAwQ2Qaccdokr.jpg	O	0	2024
+s	O Amor Nao Tem Mitos	https://image.tmdb.org/t/p/w185/e50NDByUSkwjSNpkecH4YTbgq9l.jpg	O	0	2026
+s	O Amor Não Entende Palavras	https://image.tmdb.org/t/p/w185/krSdiuUrsqka7FFtaqjxEqC0bE9.jpg	O	0	2016
+s	O Amor Não Está Esgotado	https://image.tmdb.org/t/p/w185/bwCh9TYFgZffO9y1qn8zQVCr3L6.jpg	O	0	2026
+s	O Amor Pode Ser Traduzido	https://image.tmdb.org/t/p/w185/psKcuLNGd5AY4pwaUFM4yACZazl.jpg	O	0	2026
+s	O Amor Que Me Dá	https://image.tmdb.org/t/p/w185/5tLhiknEFUSmawgxcd4X56boGmj.jpg	O	0	2023
+s	O Amor Tem Fogos de Artifício	https://image.tmdb.org/t/p/w185/6MAPSqklbEo4DpcnpriDFyEoisu.jpg	O	0	2026
+s	O Amor Volta para Casa	https://image.tmdb.org/t/p/w185/4p2MVh0bSaweWwaBV9aFG4t7hww.jpg	O	0	2024
+s	O Amor é Melhor na Segunda Vez	https://image.tmdb.org/t/p/w185/qydu7H3wdcb70p2oB7k0VyykIAi.jpg	O	0	2024
+s	O Anti-Herói	https://image.tmdb.org/t/p/w185/WzBXCQjcdm1zEsYVZPIA1KPi64.jpg	O	0	2024
+s	O Anuário de Darwin	https://image.tmdb.org/t/p/w185/bSYA8n23BUjFHR3EWvOVnYEQYu7.jpg	O	0	2019
+s	O Aquário	https://image.tmdb.org/t/p/w185/yIuqYO2XlerX2pEKJAvIOhyrMTC.jpg	O	0	2019
+s	O Aristocrata Decadente	https://image.tmdb.org/t/p/w185/gNK47DVZ0dyxCz9NMw6O3QywRlw.jpg	O	0	2026
+s	O Aroma do Tempo	https://image.tmdb.org/t/p/w185/xNRXeTgYX2owWX0vzYDByw6KQKi.jpg	O	0	2023
+s	O Arsenal dos Espiões	https://image.tmdb.org/t/p/w185/qE58fDadsNnGJzRrP3T1lefKrsK.jpg	O	0	2021
+s	O Artista	https://image.tmdb.org/t/p/w185/3EJouC7Pg7BbgARJ8Zsq3AGV01f.jpg	O	0	2025
+s	O Assalto	https://image.tmdb.org/t/p/w185/20ZR2VLxTnInhXoaorSfwfbJ0mU.jpg	O	0	2013
+s	O Assassinato de Jill Dando	https://image.tmdb.org/t/p/w185/r34HhQnUMzsiKkWfTWnZKuvUB8A.jpg	O	0	2023
+s	O Assassinato de JonBenét Ramsey	https://image.tmdb.org/t/p/w185/rFcjOMqDKumxow33dXVsV79wQVf.jpg	O	0	2026
+s	O Assassinato de Yara Gambirasio	https://image.tmdb.org/t/p/w185/ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg	O	0	2024
+s	O Assassinato do Ator Rafael Miguel	https://image.tmdb.org/t/p/w185/8lyJInrHk5a6Dg2z55SK3512tHN.jpg	O	0	2025
+s	O Assassinato do Galo do Ouro	https://image.tmdb.org/t/p/w185/pLpb27Mxv7T2IVjn49BK18CJ0iu.jpg	O	0	2026
+s	O Assassinato Não Solucionado de Beverly Lynn Smith	https://image.tmdb.org/t/p/w185/96FdKhAu0YPsnoUq0GVpNI7JIB5.jpg	O	0	2022
+s	O Assassino Confesso	https://image.tmdb.org/t/p/w185/tB0Sbhc5YQT15PLH2sMlMeo83Xh.jpg	O	0	2019
+s	O Assassino da Capa de Chuva: Caça ao Serial Killer Coreano	https://image.tmdb.org/t/p/w185/7Hjvk8ZRL5vovRpPTwVxjbruSsq.jpg	O	0	2021
+s	O Assassino de Valhalla	https://image.tmdb.org/t/p/w185/u3rEA1PXb2fOUBSxu39Z8dP4ULm.jpg	O	0	2019
+s	O Assassino do Rio Green Caca Ao Monstro	https://image.tmdb.org/t/p/w185/fJ7r8NHXqmEXMN9fZaQnFZQl6gz.jpg	O	0	2021
+s	O Assassino do TikTok	https://image.tmdb.org/t/p/w185/fCRePhXHX5qT4buTOOvQyO8eoai.jpg	O	0	2026
+s	o Assassino do Zodíaco	https://image.tmdb.org/t/p/w185/gYKT3kJu8i1OgqmavNm7aIHjtTP.jpg	O	8	2024
+s	O Assassino Midiático	https://image.tmdb.org/t/p/w185/1vw5mZcPrUwvCvvNDwFAxqUYdlp.jpg	O	0	2023
+s	O Astro	https://image.tmdb.org/t/p/w185/ajGQ13FIJFIkewIXWF0waK5kTOx.jpg	O	0	2011
+s	O Atentado ao Voo Pan Am 103	https://image.tmdb.org/t/p/w185/9vfMqHBSwJW7Tn7IX3Zx8WfKRjb.jpg	O	0	2025
+s	O Atirador	https://image.tmdb.org/t/p/w185/cjil7HlIgxQK3YThVvrOfMCKm81.jpg	O	0	2016
+s	O Ato	https://image.tmdb.org/t/p/w185/21rG1l5JbsrZclbmwSEQ0n4RnuP.jpg	O	0	2019
+s	O Auto da Compadecida	https://image.tmdb.org/t/p/w185/2jUyXjwxCchBPDUGtBfrRcbpR2g.jpg	O	0	1999
+s	O Babá	https://image.tmdb.org/t/p/w185/uAxqwlOEFurxmW8dyxCBkXxNbZi.jpg	O	0	2023
+s	O Batman	https://image.tmdb.org/t/p/w185/Qjwp9w0qRfW5HgIHNA7ul9wPDG.jpg	O	0	2004
+s	O Bebê	https://image.tmdb.org/t/p/w185/bmyNAL1ApCHeLBgxXo76SUmOgxW.jpg	O	0	2022
+s	O Beijo da Sereia	https://image.tmdb.org/t/p/w185/rParsARU91lw009qNKkgKFEEYAP.jpg	O	0	2026
+s	O Beijo do Destino	https://image.tmdb.org/t/p/w185/o8d746CG0BCh6pG7C0dlRbzqUkk.jpg	O	0	2022
+s	O Beijo do Duende	https://image.tmdb.org/t/p/w185/n7LpXbOys3qNAryJDHYanyb6jYd.jpg	O	0	2020
+s	O Beijo do Vampiro	https://image.tmdb.org/t/p/w185/fQsnoRyA9Fd0Zw6AUldw4sxrYyR.jpg	O	0	2002
+s	O Bem-Amado	https://image.tmdb.org/t/p/w185/wH4MrehKWPFKynhrFxIkly7X4zR.jpg	O	0	
+s	O Berserker da Gula	https://image.tmdb.org/t/p/w185/5j3hh9hYVtn4dPgfD6pVthCxlO8.jpg	O	0	2023
+s	O Bicho Vai Pegar: O Chamado da Natureza	https://image.tmdb.org/t/p/w185/ez3iqVdbjVXCw58IucLELvtRYpw.jpg	O	0	2023
+s	O Blefe de 1 Milhão!	https://image.tmdb.org/t/p/w185/xWHgaLmG7AHlYEW56sAwsNsrT8m.jpg	O	0	2022
+s	O Bom Doutor	https://image.tmdb.org/t/p/w185/v9WYk0nigzR9NAEjeSmfI6s4XA2.jpg	O	0	2017
+s	O Bom Espírito: Por Trás das Portas da Opus Dei	https://image.tmdb.org/t/p/w185/fd5tTwnf9kQXr0BxY0QhVtX89xE.jpg	O	0	2026
+s	O Bom Patrão	https://image.tmdb.org/t/p/w185/mp4tuEyL5roXPY5QvU0UTsmufS8.jpg	O	0	2026
+s	O Bombeiro Sam	https://image.tmdb.org/t/p/w185/hGJKIQABl6OqUtoZDU1dabBI6E3.jpg	O	0	1987
+s	O Bonde	https://image.tmdb.org/t/p/w185/alLXahUwaJUfNXdKK1H3kr9A70r.jpg	O	0	2022
+s	O Bosque	https://image.tmdb.org/t/p/w185/zkBJMXgZiQyHNa5qxwCvurWTKao.jpg	O	0	2017
+s	O Bravo e a Bela	https://image.tmdb.org/t/p/w185/wtcZbtl0EiCXgFBmAWB4dYV1hJB.jpg	O	0	2016
+s	O Cafetão	https://image.tmdb.org/t/p/w185/3HySiXJGVFlvbznj610sNyqTK4R.jpg	O	0	2023
+s	O Caminho Estreito para os Confins do Norte	https://image.tmdb.org/t/p/w185/b5BgPs2uk0Z3iZpur9RVmyqlON9.jpg	O	0	2025
+s	O Caminho para o Sucesso	https://image.tmdb.org/t/p/w185/fXi1o6FnNMpcP29FVbuxFyYPXrN.jpg	O	0	2026
+s	O Cangaceiro do Futuro	https://image.tmdb.org/t/p/w185/j0TdeK3G8FIsZ6rtY1G22UN5mKi.jpg	O	0	2022
+s	O Canto da Sereia	https://image.tmdb.org/t/p/w185/tezrplu0xOjapRAvUlP0CQFesw.jpg	O	0	2013
+s	O Canto do Pássaro	https://image.tmdb.org/t/p/w185/1nJA6ARS2UCZi3iyP0JnVUPPf2n.jpg	O	0	2022
+s	O Canto Livre de Nara Leão	https://image.tmdb.org/t/p/w185/7GJRVQ4XYsj9lY6GtWrlh9D9vxk.jpg	O	0	2022
+s	o Carneiro	https://image.tmdb.org/t/p/w185/sFWtf3oArii0hIe9nNb2w161qgy.jpg	O	8	2007
+s	O Cartel da Marmita	https://image.tmdb.org/t/p/w185/zBp9zOgl3pNwLp5QlagpM03JuF.jpg	O	0	2025
+s	O Casal da Casa ao Lado	https://image.tmdb.org/t/p/w185/62At9gilptvuLHDa3ckyDlmXuJh.jpg	O	0	2023
+s	O Casal Perfeito	https://image.tmdb.org/t/p/w185/vcuziD11Yeeo7o7ima8DHoPfVwW.jpg	O	0	2024
+s	O Caso Asunta	https://image.tmdb.org/t/p/w185/5FYfv2pYJ55f7qBVkhXIcffwwLD.jpg	O	0	2024
+s	O Caso Celso Daniel	https://image.tmdb.org/t/p/w185/rDdyrafaDi4zhhqNRABY6bivDhK.jpg	O	0	2022
+s	O Caso de Uma Noite	https://image.tmdb.org/t/p/w185/xpARUucrinDN25QuY48qIvRfIB3.jpg	O	0	2023
+s	O Caso Escola Base	https://image.tmdb.org/t/p/w185/33BcVBSaKZpCKHf5G0iFc7GU4Sp.jpg	O	0	2023
+s	O Caso Evandro	https://image.tmdb.org/t/p/w185/90xXYiJ8BxCVsJkt3r8b0KVFZaM.jpg	O	0	2021
+s	O Caso Outreau: Um Pesadelo Francês	https://image.tmdb.org/t/p/w185/7cmdHBlYqXmzFK4EOo0VyVlGjmT.jpg	O	0	2024
+s	O Caso Robinho	https://image.tmdb.org/t/p/w185/mGr9TJHzopizzbqBuAC57xdAG5I.jpg	O	0	2024
+s	O Caso Sherri Papini	https://image.tmdb.org/t/p/w185/uaWPXROHORsl5r62odJOF7pjWUl.jpg	O	0	2025
+s	O Cavaleiro dos Sete Reinos	https://image.tmdb.org/t/p/w185/whIZtYminSyVOwjxhjxYcOaCuBg.jpg	O	0	2026
+s	O Cavalo Amarelo	https://image.tmdb.org/t/p/w185/oumBpMfOQ36IYYHd4kmpaFiYJbB.jpg	O	0	2020
+s	o Caçador de Magia	https://image.tmdb.org/t/p/w185/aWMGhbVPbv5skChk6wZALz3PNcO.jpg	O	8	2022
+s	O Cerco de Waco	https://image.tmdb.org/t/p/w185/eKsgrhu4qiuePmGmuVCUI84IfAD.jpg	O	0	2023
+s	O Chefe da Casa	https://image.tmdb.org/t/p/w185/pBTbV9x3JiPWfWsr87LEQaBM61V.jpg	O	0	2016
+s	O Chefinho: De Volta ao Berço	https://image.tmdb.org/t/p/w185/wz8Fu7xgUQbcHGM0mmat6bB9iNH.jpg	O	0	2022
+s	O Chefinho: De Volta aos Negócios	https://image.tmdb.org/t/p/w185/6oSMecmy8YclIxciLfrRT7ZHtb8.jpg	O	0	2018
+s	O Ciclo Pendragon: A Ascensão de Merlin	https://image.tmdb.org/t/p/w185/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg	O	0	2026
+s	O Circo da Paixão	https://image.tmdb.org/t/p/w185/z81YAMUP6WaRvT8LMg4uLB8KjlT.jpg	O	0	
+s	O Circulo	https://image.tmdb.org/t/p/w185/wBICp3TXly5OdsnUbyRp7eDXx7k.jpg	O	0	2019
+s	O Clandestino	https://image.tmdb.org/t/p/w185/A2mc42DNWNcr8OY3K5j3WRFatkW.jpg	O	0	2024
+s	O Clone	https://image.tmdb.org/t/p/w185/4UiovpqPnttTdVrUzbjFIKlXjnc.jpg	O	0	2001
+s	O Clube	https://image.tmdb.org/t/p/w185/hysJmmYOXMio9blEcRQSn8QzMny.jpg	O	0	2020
+s	O Clube da Meia-Noite	https://image.tmdb.org/t/p/w185/9j67wXS4uhPueFBwhAIoD4GxOP3.jpg	O	0	2022
+s	O Clube das Babás	https://image.tmdb.org/t/p/w185/uMRXMbXr5Vwt8XXp0RJJU3pwF0R.jpg	O	0	2020
+s	O Clube das Coisas Mágicas	https://image.tmdb.org/t/p/w185/ws1NVRXcKEpZXxrbcAUibBjllX5.jpg	O	0	2018
+s	O Clube das Divorciadas	https://image.tmdb.org/t/p/w185/7ppKW2N7ZCr8k1P4iHldXUUmF7H.jpg	O	0	2019
+s	O Clube das Winx	https://image.tmdb.org/t/p/w185/msvadKlR1YxhoV49POIcaKfU060.jpg	O	0	2004
+s	O Clube do Terror	https://image.tmdb.org/t/p/w185/5BO6UporfDKmCD5DhE4P8Msi5yH.jpg	O	0	1992
+s	O Clube dos Amigos Secretos	https://image.tmdb.org/t/p/w185/kdVGMcMgdj3RXiYZgESkGfrxQJP.jpg	O	0	2026
+s	O Clube dos Graves	https://image.tmdb.org/t/p/w185/1gmT7cNH5owyuBzWUeiitlOWX5K.jpg	O	0	2023
+s	o Coelhinho Perdido	https://image.tmdb.org/t/p/w185/dAPZtK2y5GK5op5lDux5cZSGNfS.jpg	O	8	2022
+s	O Colapso	https://image.tmdb.org/t/p/w185/2DKwGBkRxIy04rkcG8lLV1N7OdB.jpg	O	0	2019
+s	O Conde de Monte Cristo	https://image.tmdb.org/t/p/w185/1TObZr9AfuG1I4jQcbk5DmeCU01.jpg	O	0	2025
+s	O Consultor	https://image.tmdb.org/t/p/w185/7qnOKOsbor6mckK1jxBSbHCXu6Z.jpg	O	0	2023
+s	O Continental: Do Mundo de John Wick	https://image.tmdb.org/t/p/w185/uRcrRc74ztb1TV5uojRtXqvNQ5y.jpg	O	0	2023
+s	O Conto da Aia	https://image.tmdb.org/t/p/w185/eJJvzADsstZAz4tmE5qa3jjPUkF.jpg	O	0	2017
+s	O Conto da Raposa de Nove Caudas	https://image.tmdb.org/t/p/w185/zuDz4DIqYXsk7ovKpq0291gDQFe.jpg	O	0	
+s	O Conto da Senhora Ok	https://image.tmdb.org/t/p/w185/1U74njkU7qunESYORuIPGfJmatf.jpg	O	0	2024
+s	O Coro: Sucesso, Aqui Vou Eu	https://image.tmdb.org/t/p/w185/q8bps20S0F5kRDoSrc0q7zcjXPe.jpg	O	0	2022
+s	O Corpo	https://image.tmdb.org/t/p/w185/zksg8e0GZAmg1nLhVP5tKso3QRs.jpg	O	0	2026
+s	O Corredor da Morte	https://image.tmdb.org/t/p/w185/zsF3iHQbG22nMYdsvHnKyoTtEd9.jpg	O	0	2019
+s	O Cozinheiro Assassino: A História de César Román		O	0	2024
+s	O Cravo e a Rosa	https://image.tmdb.org/t/p/w185/kMNNvkzoLIk8NjIegwq7mNI721O.jpg	O	0	2000
+s	O Crime de Pazos	https://image.tmdb.org/t/p/w185/pEfU9RA646Pmas2TueLkSkyraYG.jpg	O	0	2026
+s	O Crime do Padre Amaro	https://image.tmdb.org/t/p/w185/6YaS5gXrWIxj3M3cKzp6dLWb7Cc.jpg	O	0	2023
+s	O Crime do Século	https://image.tmdb.org/t/p/w185/8UPZoZacI8X0GEJQtwWZfbZFBb2.jpg	O	0	1987
+s	O Cristal Encantado: A Era da Resistência	https://image.tmdb.org/t/p/w185/rOK1JUppdeWuPc2cPk1wgjT1qwh.jpg	O	0	2019
+s	O Crush Perfeito	https://image.tmdb.org/t/p/w185/uPKhQIvm3jkCALqW9BSNTszaBn1.jpg	O	0	2020
+s	O Cuco de Cristal	https://image.tmdb.org/t/p/w185/ac9e5FC2DlJZZcgBtQ5Jr2973uz.jpg	O	1	2025
+s	O Culto da Morte: O Caso Andrea Yates	https://image.tmdb.org/t/p/w185/u6x1HC1HmhBr2fUCObDB9td9kBP.jpg	O	1	2026
+s	O Culto Secreto	https://image.tmdb.org/t/p/w185/5HeXMCiEVL7Vf9RDP5atMLdJ2f5.jpg	O	1	2023
+s	O Curandeiro	https://image.tmdb.org/t/p/w185/a24Tm3vJoWb3X3DSdTSwIp6xx8w.jpg	O	1	2014
+s	O Curioso Caso de Natalia Grace	https://image.tmdb.org/t/p/w185/w9SScsMjQNrIr4PNN64A6GdRrfp.jpg	O	1	2023
+s	O Curioso Caso de...	https://image.tmdb.org/t/p/w185/oDv7yssFrcoMFDTCXMONgSjp4gX.jpg	O	1	2025
+s	O Curioso Mundo de James	https://image.tmdb.org/t/p/w185/6i1QJrkQhK955Kk1uk5KxwCCjJS.jpg	O	1	2022
+s	O Cãozinho Esperto	https://image.tmdb.org/t/p/w185/5VRAO00Ej4fPNU24ODib9pC9UzB.jpg	O	1	2000
+s	O Círculo Secreto	https://image.tmdb.org/t/p/w185/v4fZ3UUi8gDccGTyc6XNOe0cksf.jpg	O	1	2011
+s	O Código Bill Gates	https://image.tmdb.org/t/p/w185/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg	O	1	2019
+s	O Degelo	https://image.tmdb.org/t/p/w185/sK1LSksdYxmQ3V3MOzqvCCeZd1M.jpg	O	1	2022
+s	O Dentista Mascarado	https://image.tmdb.org/t/p/w185/zgCX8KMwVWLkApzB3sTSbcrOAKX.jpg	O	1	2013
+s	O Desaparecimento de Birgit Meier	https://image.tmdb.org/t/p/w185/jUjfNRuPbCTbHAYNeTmWc475P9D.jpg	O	1	2021
+s	O Desaparecimento de Kimmy Diore	https://image.tmdb.org/t/p/w185/vqq3pZPWpi3udHcDRuNv2Nxu6PS.jpg	O	1	2024
+s	O Desastre de Chernobyl	https://image.tmdb.org/t/p/w185/oAgLqwBjxKoG5KzEvThd0Lre910.jpg	O	1	2022
+s	O Desconhecido Mundo Animal	https://image.tmdb.org/t/p/w185/fyNEHzwGgs3EVBQW3xAGKdh2vZp.jpg	O	1	2021
+s	O Desejo do Chefe	https://image.tmdb.org/t/p/w185/ldqsRIHnjdCf72TRtXtdlaWlbsI.jpg	O	1	2026
+s	O Despertar das Tartarugas Ninja	https://image.tmdb.org/t/p/w185/xtXuOOHSFXWDF9plmlCV5ERI607.jpg	O	1	2018
+s	O Destino do Amor	https://image.tmdb.org/t/p/w185/uIQuHhphNLbeKv0WsDwm4xD7cLB.jpg	O	1	2026
+s	O Detetive das Sombras	https://image.tmdb.org/t/p/w185/qqXRs5CmekyOTROt55ntlHwA4Hq.jpg	O	1	2022
+s	O Dia de Amanhã	https://image.tmdb.org/t/p/w185/naQEaxWNCdAw6FxkuSnOCyOeAsE.jpg	O	1	2018
+s	O Dia Depois da Eleição	https://image.tmdb.org/t/p/w185/gvMoIMpVB2uOhWNvk5nPauwymoD.jpg	O	1	2018
+s	O Dia do Chacal	https://image.tmdb.org/t/p/w185/9So7vXZMXg16JHTxSGfzM8NaShl.jpg	O	1	2024
+s	O Dia do Sequestro	https://image.tmdb.org/t/p/w185/giEShy1A3ZUN5LqkRSVd9otHHuH.jpg	O	1	2023
+s	O Dia Em Que A Minha Vida Mudou	https://image.tmdb.org/t/p/w185/6Vw926F9swj2XXFJOPig17ArU7C.jpg	O	1	2024
+s	O Diabo em Ohio	https://image.tmdb.org/t/p/w185/ubfgydKfgAYxGAx9wNMIR16XAG2.jpg	O	1	2022
+s	O Diagnóstico	https://image.tmdb.org/t/p/w185/3HWo4tKt0Y6k1pdkNNHZHnVPqxf.jpg	O	1	2021
+s	O Dilema de Suzie	https://image.tmdb.org/t/p/w185/7Lw95mhqCQX9M7QcZbRJ2CoHwhZ.jpg	O	1	2020
+s	O Diretor Nu	https://image.tmdb.org/t/p/w185/2tQlszc8XmkixscXvuhh2QwFbK4.jpg	O	1	2019
+s	O Diário de Daniela	https://image.tmdb.org/t/p/w185/kshE4ZFFLr0yYWLGQEbMeJCpbj0.jpg	O	1	1998
+s	O Diário de Mika	https://image.tmdb.org/t/p/w185/g5Tjmddtd3S9X3uhsOLrBbFfWGP.jpg	O	1	2015
+s	O DNA da Justiça	https://image.tmdb.org/t/p/w185/summ8ctaf2Ho8qpmpqkFNtw5KZg.jpg	O	1	2020
+s	O Documentário	https://image.tmdb.org/t/p/w185/v0766HNvljZ4PY6ghG57h2hva6x.jpg	O	1	2023
+s	O Domo de Vidro	https://image.tmdb.org/t/p/w185/yBr4e9H0rdeAzbZTqlJolseKGjP.jpg	O	1	2025
+s	O Domo: Prisão Invisível	https://image.tmdb.org/t/p/w185/iz6JZkXMNs12ZeveNLvuXx4nOhH.jpg	O	1	2013
+s	O Dono de Kingstown	https://image.tmdb.org/t/p/w185/aoZm9TTbxHfexecDoEiiYWvft3p.jpg	O	1	2021
+s	O Dono do Lar	https://image.tmdb.org/t/p/w185/m0uXovou7WO6XVxYvgyYT5ELKqb.jpg	O	1	2019
+s	O Dono do Mundo	https://image.tmdb.org/t/p/w185/1m3Y4iYkpdMXoZ2NypKLqb1Gms2.jpg	O	1	1991
+s	O Doutrinador: A Série	https://image.tmdb.org/t/p/w185/aSStl0ExGQQArZLPxKF2N3hYlpM.jpg	O	1	2019
+s	O Eleito	https://image.tmdb.org/t/p/w185/fJWNp3LyN1IiuglO3lnuKqjkjta.jpg	O	1	2023
+s	O Encontro com Dragao	https://image.tmdb.org/t/p/w185/imilFxJWV7JBdzT4JLnoi8mAF8c.jpg	O	1	2021
+s	O Enigma de Andrômeda	https://image.tmdb.org/t/p/w185/mGy2GrykXuSRvBmYjNo1pvuT82P.jpg	O	1	2008
+s	O Ensaio	https://image.tmdb.org/t/p/w185/sUqZpweQmYCFxZcxaxYvhHTmD05.jpg	O	1	2022
+s	O Escolhido	https://image.tmdb.org/t/p/w185/kbAheGTyuU0vCWOjzeFkd24bPuJ.jpg	O	1	2019
+s	O Escândalo de Chunhwa	https://image.tmdb.org/t/p/w185/jIhFyraPjS033HekEG3SyEHcQyg.jpg	O	1	2025
+s	O Espantalho	https://image.tmdb.org/t/p/w185/siD7Gnid7jXmBfGJfktFORl9X4P.jpg	O	1	2026
+s	O Espetacular Homem-Aranha	https://image.tmdb.org/t/p/w185/mtelBDEhr0GliQ2MRPBUmgxiXJY.jpg	O	1	2008
+s	O Espetáculo Vai Começar	https://image.tmdb.org/t/p/w185/s1GE1D1xccQMhPVfhlCP87CbuQa.jpg	O	1	2026
+s	O Espião	https://image.tmdb.org/t/p/w185/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg	O	1	2019
+s	O Estado de Leyla - O Jeito de Leyla - Leyla Hali		O	1	
+s	O Estrangulador de HillsideO Estrangulador de Hillside	https://image.tmdb.org/t/p/w185/wMEyboN5HgsE0uJ5haQgubr25SK.jpg	O	1	2022
+s	O Estrangulador em Série	https://image.tmdb.org/t/p/w185/12QnWoshOcHnY50tZ52taTY6wxn.jpg	O	1	2021
+s	O Estranho Retorno de Diana Salazar	https://image.tmdb.org/t/p/w185/5GGBkTWM3TlyubGyTeptu1F0pVu.jpg	O	1	2024
+s	O Estudio da Meia Noite	https://image.tmdb.org/t/p/w185/deI76xMRl5WSgWTUFVCVu1pmYzL.jpg	O	1	2024
+s	O Estúdio	https://image.tmdb.org/t/p/w185/7Qlpnaj2aBSfLZ1e99ee7J8JogV.jpg	O	1	2025
+s	o ETeimoso	https://image.tmdb.org/t/p/w185/eAjQP2Q75lg6WgwlnhpdcBgeoOf.jpg	O	8	1986
+s	O Eternauta	https://image.tmdb.org/t/p/w185/9BaOdE76IgnMoy3a5xFDE7znsaO.jpg	O	1	2025
+s	O Exorcista	https://image.tmdb.org/t/p/w185/ArSVoiEq2ljNIplabxRgJtamhnB.jpg	O	1	2016
+s	O Experimento Americano	https://image.tmdb.org/t/p/w185/yciuq5wF4jmipPu9yzCVUlGGJgI.jpg	O	1	2026
+s	O Exterminador do Futuro Zero	https://image.tmdb.org/t/p/w185/tK9uDDtuqI2ydM63vMj80psbLSD.jpg	O	1	2024
+s	O Exterminador do Futuro: As Crônicas de Sarah Connor	https://image.tmdb.org/t/p/w185/l45y6RjbDQ7fkypJMBmhwGrSiJu.jpg	O	1	2008
+s	O Extraordinário Observador de Pássaros com Christian Cooper	https://image.tmdb.org/t/p/w185/gHK2o6F4qIdRvzuZogH2l6C11uk.jpg	O	1	2023
+s	O Extraordinário Território da Escandinávia	https://image.tmdb.org/t/p/w185/h9E88J0VqV0BM0u9uD7glWfQLvX.jpg	O	1	2019
+s	O Exército Esquecido	https://image.tmdb.org/t/p/w185/8rAM0HCEsZIDfBobmsZtURZfqfN.jpg	O	1	2020
+s	O Exótico Dr. Ole	https://image.tmdb.org/t/p/w185/l5g8WZAQVVmZ10zaqkkXCuCtnMU.jpg	O	1	2021
+s	O Falcão do Golfe	https://image.tmdb.org/t/p/w185/g22CVVxQiort0J9pabyLjggep0v.jpg	O	1	2026
+s	O Falsificador Mórmon	https://image.tmdb.org/t/p/w185/pmoi9rbtAmcqQOLFN1LbsAHIjyO.jpg	O	1	2021
+s	O Falso Sheik	https://image.tmdb.org/t/p/w185/dTmu3RJyaJDxSeWOZN8ZB7MUBpW.jpg	O	1	2023
+s	O Famoso Alfaiate	https://image.tmdb.org/t/p/w185/zA0BcBL0ufTetuB0UDnfbFiXA6w.jpg	O	1	2023
+s	O Fantasma Do Metrô	https://image.tmdb.org/t/p/w185/vVJQ84CLE76WDqW5So5krzdyjyp.jpg	O	1	2019
+s	O Fantasma Escritor	https://image.tmdb.org/t/p/w185/3cFaGKiXlVTqkwnBzP0Wx0NrZYg.jpg	O	1	2019
+s	o Fantasminha		O	8	1975
+s	O Fantástico Jaspion	https://image.tmdb.org/t/p/w185/5mdeUBc5hQX8NrTCerfAUim7XY0.jpg	O	1	1985
+s	O Fantástico Mundo do Cão-da-Pradaria	https://image.tmdb.org/t/p/w185/3y7fiiZpRNayhTLW9Yw1tVH20mJ.jpg	O	1	2019
+s	O Farejador	https://image.tmdb.org/t/p/w185/jhfZEHwpB1bJnmWB27r9t67pbz5.jpg	O	1	2013
+s	O Faz Nada	https://image.tmdb.org/t/p/w185/4aO8Im1WR7Jg4BtAed11ETKwFW2.jpg	O	1	2023
+s	O Filho	https://image.tmdb.org/t/p/w185/eTlc7oTjL8R5sbHxiRbSSjMQyo2.jpg	O	1	2017
+s	O Filho Bastardo do Diabo	https://image.tmdb.org/t/p/w185/ouXonegTx61MazMH7NA60hylNPk.jpg	O	1	2022
+s	O Fim da Beleza	https://image.tmdb.org/t/p/w185/nqcWiSSPDHKbwxNi07EwUNtWBs2.jpg	O	1	2022
+s	O Fim da Infância	https://image.tmdb.org/t/p/w185/76u30jLoKqvGXL43tU2dsc5TUvZ.jpg	O	1	2015
+s	O Fim do Amor	https://image.tmdb.org/t/p/w185/x9Tq1h4SI8f4BGd3f0XUNbEY1sl.jpg	O	1	2022
+s	O Fim do Mundo	https://image.tmdb.org/t/p/w185/jZsk45d9zARmvyW4pXvIhx7izRA.jpg	O	1	1996
+s	O Fim do Mundo Com Você	https://image.tmdb.org/t/p/w185/emQoy0wM6HbedNfv6hSvdI5b0uP.jpg	O	1	2023
+s	O Fugitivo	https://image.tmdb.org/t/p/w185/qmMQw6dOZ4Dv3TtPzUNzHdQ8une.jpg	O	1	2014
+s	O Futuro	https://image.tmdb.org/t/p/w185/jzd80ryL0kTBgvXVLeh01cJdNFv.jpg	O	1	2005
+s	O Futuro de Bill Gates	https://image.tmdb.org/t/p/w185/v92DxWRVi2X5NE6bN6rDRb9hN8H.jpg	O	1	2024
+s	O Gabinete de Curiosidades de Guillermo Del Toro	https://image.tmdb.org/t/p/w185/sxMMOIuV99LOwcJICx1Wy4O8fgi.jpg	O	1	2022
+s	O Galã: A TV Mudou, Ele Não	https://image.tmdb.org/t/p/w185/cjKuxobrz7odRbaNDYbGBqdtn6t.jpg	O	1	2022
+s	O Gambito da Rainha	https://image.tmdb.org/t/p/w185/ubWpLTkwcms5PfZJMFZkNXVYXqJ.jpg	O	1	2020
+s	O Garoto de Cada Dia	https://image.tmdb.org/t/p/w185/6VfMmrazrmFpjMgxYYWvnfnLzQp.jpg	O	1	2023
+s	O Garoto Que Roubou Bilhões?	https://image.tmdb.org/t/p/w185/1zA7tZbxMiwr3MRtF8fXA7dTucA.jpg	O	1	2026
+s	O Gato Félix	https://image.tmdb.org/t/p/w185/1KfMpT5nb9yfQaCOQDPW0uXjApw.jpg	O	1	1958
+s	O Gato Prendado está Deprimido Hoje de Novo	https://image.tmdb.org/t/p/w185/hbJ8Tv6iWO6rvNkhJqZX1rSQD5P.jpg	O	1	2023
+s	O Gerente da Noite	https://image.tmdb.org/t/p/w185/aRkZRJXSRrcWmK4Z6DyR3EZHkJm.jpg	O	1	2016
+s	O Gerente Noturno	https://image.tmdb.org/t/p/w185/aRkZRJXSRrcWmK4Z6DyR3EZHkJm.jpg	O	1	2016
+s	O Golpe do Amor	https://image.tmdb.org/t/p/w185/5QWYsyYuVIdfF7GmUPBZDshILKr.jpg	O	1	2018
+s	o Gorila	https://image.tmdb.org/t/p/w185/30HVgOr3dSE7zIgiBuY0AMiwjhL.jpg	O	8	1964
+s	O Grande Clerigo	https://image.tmdb.org/t/p/w185/hYXSXKCYFNvpD8VIEqyJF2oYHQF.jpg	O	1	2023
+s	O Grande Gonza		O	1	
+s	O Grande Gonzalez	https://image.tmdb.org/t/p/w185/rDbUoTjmEPmUpyfwhORxHslfT3T.jpg	O	1	2015
+s	O Grande Guerreiro Otomano	https://image.tmdb.org/t/p/w185/qvWMryee6GBBfHI2nRBQ5sdDJfE.jpg	O	1	2014
+s	O Grande Jogo	https://image.tmdb.org/t/p/w185/t8yeFtdh3FIlOYa5Yve6QWFHXtp.jpg	O	1	2021
+s	O Grifo	https://image.tmdb.org/t/p/w185/yzDz44EvpoM83yTqOSURRaXKuab.jpg	O	1	2023
+s	O Grito das Mariposas	https://image.tmdb.org/t/p/w185/nIL4TX7gugNRi9pi2M6Pz2rmdzh.jpg	O	1	2023
+s	O Grito: Origens	https://image.tmdb.org/t/p/w185/dbYO9ZZcdfeS9mTg699LGHz3nze.jpg	O	1	2020
+s	O Guardião	https://image.tmdb.org/t/p/w185/cfpCZuEDABUGW36MMlbgpttOugn.jpg	O	1	
+s	O Guia do Mochileiro das Galáxias	https://image.tmdb.org/t/p/w185/vOnXZOjipDTelrK9Wteo2kzrOsz.jpg	O	1	
+s	O Guia Prático do Amor	https://image.tmdb.org/t/p/w185/zFPUMb0Zrrx6nBiyc9prnJ5Q1Cv.jpg	O	1	2026
+s	O Herdeiro		O	1	2025
+s	O Herdeiro Impossível	https://image.tmdb.org/t/p/w185/7pkDg7fTMbdemdDHGdFTlh2a3P2.jpg	O	1	2024
+s	O Hipnotizador	https://image.tmdb.org/t/p/w185/t47NPirCkqcH7yiaDQeUBk98MxN.jpg	O	1	2015
+s	O Homem com Mil Filhos	https://image.tmdb.org/t/p/w185/cP01iZUgYLEt8Zxkb8FDqHlznRF.jpg	O	1	2024
+s	O Homem das Castanhas	https://image.tmdb.org/t/p/w185/bKo9d4eFhytfIWm3ptsJd5pHdK2.jpg	O	1	2021
+s	O Homem do Castelo Alto	https://image.tmdb.org/t/p/w185/22Ig8twy2ZGxy9KxRKyGMrJcXNu.jpg	O	1	2015
+s	O Homem do Futuro	https://image.tmdb.org/t/p/w185/t7jhfy4A3SVxNZusALZtRxXocAt.jpg	O	1	2017
+s	O Homem Inocente	https://image.tmdb.org/t/p/w185/nbQGtaGw0QXGdzt9rxMffh9dEqF.jpg	O	1	2012
+s	O Homem Mais Odiado da Internet		O	1	2022
+s	O Hospital	https://image.tmdb.org/t/p/w185/uEYRAaySa3peGkxMcSVOooWnDEM.jpg	O	1	2021
+s	O Hoteleiro	https://image.tmdb.org/t/p/w185/A3JVCSQXfiNUot7p30qRG3bYhhw.jpg	O	1	2001
+s	O Idiota Favorito de Deus	https://image.tmdb.org/t/p/w185/6xSeOMzlyfdb8c1YF2NMYb3fwjl.jpg	O	1	2022
+s	O Idolo Celestial	https://image.tmdb.org/t/p/w185/7lDuXKcgKAt80QUKrLxY7ioYdfL.jpg	O	1	2023
+s	O Iluminado	https://image.tmdb.org/t/p/w185/wzPRTPYMiGqOdXooX3VRyls75Oc.jpg	O	1	1997
+s	O Imortal	https://image.tmdb.org/t/p/w185/xAb46dXm5ZCZXU30w0mc6JB2riJ.jpg	O	1	2022
+s	O Imperador de Ocean Park	https://image.tmdb.org/t/p/w185/us8u43sbRoIP5YNd7otM2o54jud.jpg	O	2	2024
+s	O Impostor	https://image.tmdb.org/t/p/w185/klF3ya3c7EZctvWiHDhLdnyo1ZK.jpg	O	2	2024
+s	O Império dos Chimpanzés	https://image.tmdb.org/t/p/w185/AgNMf3ntOR2maKE4C6cupg8m9Sp.jpg	O	2	2023
+s	O Império Elegante	https://image.tmdb.org/t/p/w185/rc7St5tulTHWWF4aymkMju6AgAM.jpg	O	2	2023
+s	O Incidente de Darwin	https://image.tmdb.org/t/p/w185/sC2u3QLzFO0sruIQGNXw4Mo4Eqq.jpg	O	2	2026
+s	O Incrível Circo Digital	https://image.tmdb.org/t/p/w185/m6IDVi9F5G5ugrGNhKFFBYXZi6B.jpg	O	2	2023
+s	O Incrível Circo Digital / The Amazing Digital Circus	https://image.tmdb.org/t/p/w185/m6IDVi9F5G5ugrGNhKFFBYXZi6B.jpg	O	2	2023
+s	O Incrível Hulk	https://image.tmdb.org/t/p/w185/zAim6MnM8LUY88GwIDoF9TX8ReU.jpg	O	2	1977
+s	O Incrível Mundo de Gumball	https://image.tmdb.org/t/p/w185/2NGCRWnZpsIevwpjBLkoXfnqSgg.jpg	O	2	2011
+s	O Indomável - Amor Sem Limites	https://image.tmdb.org/t/p/w185/v3IKvdL8GHLE3l38MevdWjFgYXg.jpg	O	2	2023
+s	O Inferno das Mulheres	https://image.tmdb.org/t/p/w185/ni4PIYl6P6kjQpFOzZp3fbfZf6S.jpg	O	2	2026
+s	O Inferno São as Pessoas	https://image.tmdb.org/t/p/w185/3GlgSJqWAT8E3N3vdv35AoQsZp4.jpg	O	2	2019
+s	O Inocente	https://image.tmdb.org/t/p/w185/1u6MAHNAgheFMxTt9YF9bz9KHQH.jpg	O	2	2021
+s	O Instituto	https://image.tmdb.org/t/p/w185/qAKTcetmDruSH1Cp5pPcIWZPQOJ.jpg	O	2	2025
+s	O Internato: Las Cumbres	https://image.tmdb.org/t/p/w185/4XTMBc5nxNG67JFe2yT1ViHES3u.jpg	O	2	2021
+s	O Isqueiro e o vestido da Princesa	https://image.tmdb.org/t/p/w185/4sTPsdWANtK4oo9eGeQAI1ugi54.jpg	O	2	2022
+s	O Jardim da Clarilu	https://image.tmdb.org/t/p/w185/6jRoM0u3dwRGI6qW2hQYACMe35p.jpg	O	2	2012
+s	O Jardim de Bronze	https://image.tmdb.org/t/p/w185/tD5184GDaV2JvrIHm7Pgkdzfzj9.jpg	O	2	2017
+s	O Jardim dos Esquecidos: A Origem	https://image.tmdb.org/t/p/w185/2yFLRchT8OHKPfmcoN7MW1KYX5e.jpg	O	2	2022
+s	O Jardineiro	https://image.tmdb.org/t/p/w185/gEjFUCTWamMeiQR4AIo9WnEXYiX.jpg	O	2	2025
+s	O Jeito Que Você Brilha	https://image.tmdb.org/t/p/w185/8c1GT2UWvfieX2Ks1RrH2A3kwtt.jpg	O	2	2023
+s	O Jim é Assim		O	2	2001
+s	O Jogador 2 Entre Golpistas	https://image.tmdb.org/t/p/w185/oYUFUc0XyGOSWefSZQoUSqBRxpR.jpg	O	2	
+s	O Jogo da Corrupção	https://image.tmdb.org/t/p/w185/vvfAMMnzcg1bj6nyvJgahw7RQQI.jpg	O	2	2020
+s	O Jogo da Fama	https://image.tmdb.org/t/p/w185/iu7ss1V9Kz1PXyS3GEO8RFrzBOK.jpg	O	2	2022
+s	O Jogo da Morte	https://image.tmdb.org/t/p/w185/3JkL7dMFw3gXtPRrmMOKXJD1Ude.jpg	O	2	2023
+s	O Jogo da Pirâmide	https://image.tmdb.org/t/p/w185/i2QVw6Ot4ywdKcVc7EeDH3ojlzw.jpg	O	2	2024
+s	O Jogo das Chaves	https://image.tmdb.org/t/p/w185/78n5sw1f6qimGDY08n90GE18RyV.jpg	O	2	2019
+s	O Jogo do Diabo	https://image.tmdb.org/t/p/w185/49YUKZ5N0GTeVaEoRpdyfWUlskV.jpg	O	2	2023
+s	O Jogo Inglês	https://image.tmdb.org/t/p/w185/vvOccQ5Mcn665KXS2KSnldhpvva.jpg	O	2	2020
+s	O Jogo Que Mudou a História	https://image.tmdb.org/t/p/w185/trc7lqDTPpgvHLin4BDkWNJ6z6C.jpg	O	2	2024
+s	O Jovem Papa	https://image.tmdb.org/t/p/w185/4wmCltW4rMH4z2Fto1dGCIFUChO.jpg	O	2	2016
+s	O Jovem Wallander	https://image.tmdb.org/t/p/w185/8Bb737Ht477XdS2spXhJDsswN0D.jpg	O	2	2020
+s	O Juiz do Diabo	https://image.tmdb.org/t/p/w185/alnaDoWhQCEnQrdmK7RcC1b0dV.jpg	O	2	2021
+s	O Julgamento	https://image.tmdb.org/t/p/w185/8tim2R1DnlLz5piMosrTc3JWuGo.jpg	O	2	2026
+s	O Lab da Emily	https://image.tmdb.org/t/p/w185/5iEyWTmcOSqmVVzPOAN02g9CrLI.jpg	O	2	2020
+s	O Laboratório de Dexter	https://image.tmdb.org/t/p/w185/12rxsv2if1i0TudBRFfP7WznJw0.jpg	O	2	1996
+s	O Lado Obscuro da Fama	https://image.tmdb.org/t/p/w185/45UGnkeefNGwkG3llWePWJhi15R.jpg	O	2	2023
+s	O Lado Obscuro de Gangnam	https://image.tmdb.org/t/p/w185/81HNvgKq9QMMudVPZXeHlgmbcTk.jpg	O	2	2024
+s	O Lado Obscuro dos Anos 80	https://image.tmdb.org/t/p/w185/nTVLBY6zM6HgE5T2AhBjvRjroZ1.jpg	O	2	2016
+s	O Lado Sombrio da TV Infantil	https://image.tmdb.org/t/p/w185/zpZEMkTVnR7o3StN2BME8Ru26Nt.jpg	O	2	2024
+s	O Lado Sombrio de Hollywood	https://image.tmdb.org/t/p/w185/t5ZalUqcnH3yEkMI5zZDgjDKWHt.jpg	O	2	2025
+s	O Ladrão, Sua Esposa e a Canoa	https://image.tmdb.org/t/p/w185/lPdxhtaSc8V7Gg67LvCeIOqqQL.jpg	O	2	2022
+s	O Lago	https://image.tmdb.org/t/p/w185/betkMwcCodw9QXUgMA23Ack2EgC.jpg	O	2	2022
+s	O Legado de Júpiter	https://image.tmdb.org/t/p/w185/1RFKW55GHQShX07TdXFHvGFjZKI.jpg	O	2	2021
+s	O Legado Dos Anos 90		O	2	
+s	O Leopardo	https://image.tmdb.org/t/p/w185/6Ys3rd7Zb1Kj4aG8mbT8O29VZgy.jpg	O	2	2025
+s	O limite		O	4	
+s	O Livro de Amigos de Natsume	https://image.tmdb.org/t/p/w185/1OWjpE75eQNsA4DUXiq6PBfSU4C.jpg	O	2	2008
+s	O Livro de Boba Fett	https://image.tmdb.org/t/p/w185/ptSA0gnrXuJSa5YRqn7Gj5SwFFR.jpg	O	2	2021
+s	O Livro Queer	https://image.tmdb.org/t/p/w185/wP71ktYl7nvMzJbd6JPaYD2N4uD.jpg	O	2	2022
+s	O Lobista	https://image.tmdb.org/t/p/w185/kLOtgMInPl3CVXpJIgB9VRx1Re9.jpg	O	2	2018
+s	O Maestro e o Mar	https://image.tmdb.org/t/p/w185/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg	O	2	2022
+s	O Maior Roubo de Arte de Todos os Tempos	https://image.tmdb.org/t/p/w185/ncDBeRjalCMwmPs9yBv4KfNZrEo.jpg	O	2	2021
+s	O Mal na Porta ao Lado	https://image.tmdb.org/t/p/w185/mPWLgUtS9juPMb9EYwk9qEkNqbb.jpg	O	2	2022
+s	O Mal na sua Essência: A História de Hadden Clark	https://image.tmdb.org/t/p/w185/iYzkAGHHtyOmcay07swpGW9peMI.jpg	O	2	2024
+s	O Manipulado	https://image.tmdb.org/t/p/w185/oNm1NVRYDxuIDv61oTbFKR8ZKSn.jpg	O	2	2025
+s	O Mapa dos Desejos	https://image.tmdb.org/t/p/w185/sd26iv3RzCUKZPmbrQOHHDa6gUq.jpg	O	2	2026
+s	O Mar da Tranquilidade	https://image.tmdb.org/t/p/w185/tF4dl94nLabniP1TDeGa61OZTQI.jpg	O	2	2021
+s	O Mar Lá Fora	https://image.tmdb.org/t/p/w185/4IpkNGjL2E35Ij8zgw8mlYubeCl.jpg	O	2	2020
+s	O Mar no Meu Coração	https://image.tmdb.org/t/p/w185/4Etul99NzBpTF44fKmiGJUEpBuO.jpg	O	2	2016
+s	O Marido	https://image.tmdb.org/t/p/w185/uXNxrbSMthnctxvbfiFZL2fzy79.jpg	O	2	2026
+s	O Marido do Meu Irmão	https://image.tmdb.org/t/p/w185/am1uitVwQJGknHTUevocUm9izES.jpg	O	2	2018
+s	O Marinheiro Popeye	https://image.tmdb.org/t/p/w185/iQRxHKkrR7DPuXcwPfwGFtYiCfM.jpg	O	2	1960
+s	O Mecanismo	https://image.tmdb.org/t/p/w185/y0ZfBvOG99xqlPUDWqAdGfcdj1R.jpg	O	2	2018
+s	O Melhor de Mexicanicos		O	2	
+s	O Melhor de Tudo	https://image.tmdb.org/t/p/w185/yafr7a15zGedug5JysPkkLkHNsE.jpg	O	2	2025
+s	O Melhor Dia da Minha Vida	https://image.tmdb.org/t/p/w185/oAYbZnBhYv8MGXsGx9cx47CKr4j.jpg	O	2	2024
+s	O Melhor Do Chespirito		O	2	
+s	O Melhor do Mundo com Antoni Porowski	https://image.tmdb.org/t/p/w185/3cTBwAS3kLDV9UkeFUhvGL1VomG.jpg	O	2	2026
+s	O Melhor Infarto da Minha Vida	https://image.tmdb.org/t/p/w185/oEEoRIgCYrNlUfHBnaRCLlME7uX.jpg	O	2	2025
+s	O Melhor Sabor da Cidade		O	2	2024
+s	O Menino Maluquinho	https://image.tmdb.org/t/p/w185/37aj7Vuci28GJz1AXiESAb74tGM.jpg	O	2	2022
+s	O Menino que nao vai para o Ceu	https://image.tmdb.org/t/p/w185/rfHDnKXwuxhxup2n2gVZA4BrvMM.jpg	O	2	2026
+s	O Mentalista	https://image.tmdb.org/t/p/w185/bJ0SNoD0DchXo5nH3N81ABIe3H.jpg	O	2	2008
+s	O Meu Pai é um Caçador de Recompensas!	https://image.tmdb.org/t/p/w185/d5GsrCheLvYmb85v1114PwFRyXV.jpg	O	2	2023
+s	O Milagre	https://image.tmdb.org/t/p/w185/46TUTJAU1aaIUoAjbYxLmEdjYas.jpg	O	2	
+s	O Misteio da Rota 20	https://image.tmdb.org/t/p/w185/iE7541mUbEFyOzCg0UJ8L0lEG7V.jpg	O	2	
+s	O Misterioso Caso do Homem sem Coração	https://image.tmdb.org/t/p/w185/fz6kklGu9zFaPM8qQ78nXbuSFt.jpg	O	2	2022
+s	O Misterioso Mundo dos Sons com David Attenborough	https://image.tmdb.org/t/p/w185/8uGdYsxrN77de7CHHKAfd1zaMsj.jpg	O	2	2024
+s	O Misterioso Triângulo do Alasca	https://image.tmdb.org/t/p/w185/h5Gxp1gvQ4KjIKaUONGJEW1Lwt2.jpg	O	2	2020
+s	O Mistério da Fazenda Blind Frog	https://image.tmdb.org/t/p/w185/xVfxcXJHnapHD1p0zQG18eUIZQz.jpg	O	2	2021
+s	O Mistério da Rota 20	https://image.tmdb.org/t/p/w185/fLy2FsDrlUXwLhcqAeLuutjdVN4.jpg	O	2	2023
+s	O Mistério das Mortes de Burari	https://image.tmdb.org/t/p/w185/3swYt3m0WeWkzXImj1a18TafVMm.jpg	O	2	2021
+s	O Mistério de Chapelwaite	https://image.tmdb.org/t/p/w185/hiXS2dAV2JlmJxdZK3rtBCGbcbJ.jpg	O	2	2021
+s	O Mistério de Midwich	https://image.tmdb.org/t/p/w185/tRhpKJ3mjrVpFenw55MzqoNM2WC.jpg	O	2	2022
+s	O Mistério de Varginha	https://image.tmdb.org/t/p/w185/3lgJrq3DDovfzivkO6qziAqK0R.jpg	O	2	2026
+s	O Mistério do Juiz Di		O	2	2024
+s	O Mistério do Pico Victorio	https://image.tmdb.org/t/p/w185/hYOjVfqLAn4tVdx8T7UPSCivieW.jpg	O	2	2023
+s	O Mistério Do Triângulo Das Bermudas	https://image.tmdb.org/t/p/w185/aBmUYEdUEYbhIcWNdk9dUQLQfw6.jpg	O	2	2005
+s	O Mito de Sísifo	https://image.tmdb.org/t/p/w185/pnM9ENKOtqztN2mTSvjowyMWpEr.jpg	O	2	2021
+s	O Monstro ao Lado	https://image.tmdb.org/t/p/w185/sLv7OzCqqCoMG2l464BNXhwni3q.jpg	O	2	2019
+s	O Monstro de Florença	https://image.tmdb.org/t/p/w185/7f9wTgbnIqrmKptFTdxUSmmyXdM.jpg	O	2	2025
+s	O Monstro em Mim	https://image.tmdb.org/t/p/w185/quCj9ztr4vhuHtvxV7ISIAHQPln.jpg	O	2	2025
+s	O Mundo [Sem Filtro] de Any Malu	https://image.tmdb.org/t/p/w185/zku7w9RL6rpE1Dp3OuKioDVSZAC.jpg	O	2	2026
+s	O Mundo Ainda e Belo	https://image.tmdb.org/t/p/w185/kACJklThcl28yrVfWUCzHy05yla.jpg	O	2	2014
+s	O Mundo das Winx	https://image.tmdb.org/t/p/w185/cOC38RuSnknVx2jwASBDFN3dbVe.jpg	O	2	2016
+s	O Mundo de Beakman	https://image.tmdb.org/t/p/w185/x6wXEkbyhwh98kFWPtfjn5EdVHu.jpg	O	2	1992
+s	O Mundo de Greg	https://image.tmdb.org/t/p/w185/o7megRhsimzH1LLJFxOyqwtlbH7.jpg	O	2	2018
+s	O Mundo de Karma	https://image.tmdb.org/t/p/w185/aj3pBdQrjmJ7tbOsXSfwTuHC9jR.jpg	O	2	2021
+s	O Mundo dos Animais	https://image.tmdb.org/t/p/w185/3t22emoD5FpDCHKVmdY4ISCbNag.jpg	O	2	2021
+s	O Mundo dos Casados	https://image.tmdb.org/t/p/w185/6JcBPXNsEwAkiiZM9ch1kHBVAxz.jpg	O	2	2020
+s	O Mundo dos Centauros	https://image.tmdb.org/t/p/w185/2klp8BwNDbmV5pfBSWhNjr1MktC.jpg	O	2	2021
+s	O Mundo E Um Teatro	https://image.tmdb.org/t/p/w185/3edSipcyDrRDjOQOi9XqmGNBdAx.jpg	O	2	2025
+s	O Mundo Maravilhosamente Estranho de Gumball	https://image.tmdb.org/t/p/w185/ltd0e9Mfll1xvVMfsJ77CDNMnWS.jpg	O	2	2025
+s	O Mundo Maravilhoso	https://image.tmdb.org/t/p/w185/lGUpkT7j6d7DX33IkRfZ1cNpADO.jpg	O	2	2025
+s	O Mundo Maravilhoso de Mickey Mouse	https://image.tmdb.org/t/p/w185/luOC3wRRJBUvP8x8mpnNXkLTXCp.jpg	O	2	2020
+s	O Mundo Perdido	https://image.tmdb.org/t/p/w185/36jgDVAAeAJbzcsKxsB7F1Sl4dM.jpg	O	2	1999
+s	O Mundo Perdido [213319]	https://image.tmdb.org/t/p/w185/iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg	O	2	
+s	O Mundo Segundo Jeff Goldblum	https://image.tmdb.org/t/p/w185/8i5T0cV1xv6qHpKPhvzjRjKGyTA.jpg	O	2	2019
+s	O Mundo Sombrio de Sabrina	https://image.tmdb.org/t/p/w185/8hSvf5pHue3UzqBWTO9xMLPMOGn.jpg	O	2	2018
+s	O Mundo é dos Jovens	https://image.tmdb.org/t/p/w185/8nHZYVUSlinmyjIZXD58g7zzUux.jpg	O	2	1993
+s	O Museu da Inocência	https://image.tmdb.org/t/p/w185/tJWwa8i6HXjJlnYiEkLPkaixewX.jpg	O	2	2026
+s	O Máskara: A Série Animada	https://image.tmdb.org/t/p/w185/bOmWfBKD7ommflceQOccCKXjSh0.jpg	O	2	1995
+s	O Método Kominsky	https://image.tmdb.org/t/p/w185/ftMNgZmA4jpdcABXJOAbIt1Ln1O.jpg	O	2	2018
+s	O Namorado	https://image.tmdb.org/t/p/w185/r3zrPaQl4O0lBDzCuAE9kPoziLH.jpg	O	2	2024
+s	O Nascer da Lua	https://image.tmdb.org/t/p/w185/n5F5kEvIQvSqOO3H3oxThP9DgN2.jpg	O	2	2025
+s	O Natal dos Silva	https://image.tmdb.org/t/p/w185/hSZ0e8fwfG8EAdDFPx27JUm9jss.jpg	O	2	2025
+s	O Naufrágio do Heweliusz	https://image.tmdb.org/t/p/w185/jGhe7bGJf1LPBm8nVeCCfWYBvG5.jpg	O	2	2025
+s	O Negociador	https://image.tmdb.org/t/p/w185/4c8UDpjf0SJyM2LMCt3RJtcGYhj.jpg	O	2	2022
+s	O Negócio	https://image.tmdb.org/t/p/w185/vf3sfYMAUiKONkZybgyUjq270UZ.jpg	O	2	2013
+s	O Nevoeiro	https://image.tmdb.org/t/p/w185/7z9y2mPk6hrEdrwj0uCLp2eddfK.jpg	O	3	2017
+s	O Ninho: Futebol e Tragédia	https://image.tmdb.org/t/p/w185/6dicEOqno2MgHzETa0lUqztotmQ.jpg	O	3	2024
+s	O Nome da Rosa	https://image.tmdb.org/t/p/w185/bWqo16NIS3nwTcCWOPNaeSQ0FGI.jpg	O	3	2019
+s	O Novato / The Rookie	https://image.tmdb.org/t/p/w185/yCPGrd6fzbftuaH97OUS6tUdE4B.jpg	O	3	2018
+s	O Novato Renascido	https://image.tmdb.org/t/p/w185/bFd3x79JItzVrQdj2J0O5cfiHOF.jpg	O	3	2026
+s	O Novo Experimento de Aprisionamento de Stanford	https://image.tmdb.org/t/p/w185/heoESrHAdmPeYECs2B7R8RIqLyN.jpg	O	3	2026
+s	O Novo Papa		O	3	
+s	O Novo Pica-Pau	https://image.tmdb.org/t/p/w185/dQFOlAGgNQRn0rXa1sZZH1pLcYY.jpg	O	3	1999
+s	O Novo Show do Pica-Pau	https://image.tmdb.org/t/p/w185/dQFOlAGgNQRn0rXa1sZZH1pLcYY.jpg	O	3	1999
+s	O Novo Show do Scooby-Doo e Scooby-Loo	https://image.tmdb.org/t/p/w185/yFDjaUIGZk9pfcCmVqPcWd9mNoo.jpg	O	3	1983
+s	O Otomano	https://image.tmdb.org/t/p/w185/rQUhcrcvWoPHjxRc6hzlD2enmRK.jpg	O	3	2019
+s	O Otomano - Kurulus Osman	https://image.tmdb.org/t/p/w185/rQUhcrcvWoPHjxRc6hzlD2enmRK.jpg	O	3	2019
+s	O Ouro	https://image.tmdb.org/t/p/w185/8HNLXxJsdyu4Rg1TnF8pW4ZtN1W.jpg	O	3	2023
+s	O Outro	https://image.tmdb.org/t/p/w185/oEAS4O73g67y5pLZzsdeox817Jz.jpg	O	3	1987
+s	O Outro Lado do Amor	https://image.tmdb.org/t/p/w185/rj0vp8ujUeoZA8q6N7eNCJv6HGG.jpg	O	3	2021
+s	O Outro Lado do Paraíso	https://image.tmdb.org/t/p/w185/aNA16YOOgoawbLYltG4CKADPkhK.jpg	O	3	2017
+s	O Paciente	https://image.tmdb.org/t/p/w185/ab6A08ihBr1t8FCE6KFbxkHDEkx.jpg	O	3	2022
+s	O Pacífico	https://image.tmdb.org/t/p/w185/7bsZXJ90sesqdL4qDzkMvUSMWln.jpg	O	3	2010
+s	O Pai da Minha Filha	https://image.tmdb.org/t/p/w185/9oSHbsE4gbnvzpvYMEtv886YCBt.jpg	O	3	2026
+s	O Palmar de Troya		O	3	2020
+s	O Palácio Assombrado	https://image.tmdb.org/t/p/w185/kjp97iwFZ2iAG2AVPsgQeVsUMHK.jpg	O	3	2025
+s	O Paraíso das Plus Size: Abusos e Mentiras		O	3	
+s	O Paraíso e a Serpente	https://image.tmdb.org/t/p/w185/vbaen62LtRtEmrQjE7EkZ1pnQyI.jpg	O	3	2021
+s	O País de Tanabata	https://image.tmdb.org/t/p/w185/kHU9S4Bx77w02H2jjrma9YVqo5b.jpg	O	3	2024
+s	O Pequeno Furry	https://image.tmdb.org/t/p/w185/93MHrO5ln1laeXxUwv3cg3pRcbQ.jpg	O	3	2016
+s	O Pequeno Scooby-Doo	https://image.tmdb.org/t/p/w185/6v4sLyxZPswXtNiphurMJjssgUu.jpg	O	3	1988
+s	O Pequeno Urso	https://image.tmdb.org/t/p/w185/7r3cu9TlYXgC3sIkSvhCt8kUo55.jpg	O	3	1995
+s	O Peso da Glória	https://image.tmdb.org/t/p/w185/juAQ7fFQGu2n3A2gW5tfNub1cW8.jpg	O	3	2026
+s	O Peso da Lei	https://image.tmdb.org/t/p/w185/xCiH7GBwpkdJMxPESMYo5ika7gW.jpg	O	3	2026
+s	O Picapau Amarelo	https://image.tmdb.org/t/p/w185/akKLhy2MaAWdn91jvRVSMALOQ8i.jpg	O	3	2024
+s	O Piloto Invisível	https://image.tmdb.org/t/p/w185/34pHwSQlwF97InaD4vC1xrXrNL2.jpg	O	3	2022
+s	o Pimentinha	https://image.tmdb.org/t/p/w185/1zpYhxqz9SUGMB3Q9HnyKTh31E4.jpg	O	8	1959
+s	O Pior do Mal	https://image.tmdb.org/t/p/w185/tJMZsRLmJXMdInEXk7ol72E639n.jpg	O	3	2023
+s	O Plano de Ressurreição	https://image.tmdb.org/t/p/w185/xFHbctxOybjiZEGIqKLEl4reg8R.jpg	O	3	2025
+s	O Plano é Esse	https://image.tmdb.org/t/p/w185/6vZ4O8dqUiQVAYJMY2W9H4w6cWH.jpg	O	3	2021
+s	O Poder	https://image.tmdb.org/t/p/w185/ltO4wE8zFE1wAbAS063ZDbEvJXq.jpg	O	3	2023
+s	O Poder de Hitler	https://image.tmdb.org/t/p/w185/ancRA4DTpCr6d0EM7wyv7dLfm1v.jpg	O	3	2023
+s	O Poder e a Lei	https://image.tmdb.org/t/p/w185/MpEOCJ59l35NMiwiDgXx5hGb1j.jpg	O	3	2022
+s	O Poltergeist de Enfield	https://image.tmdb.org/t/p/w185/2dXFaj9T73DdQEKDwohr2HFrLOp.jpg	O	3	2023
+s	O Polígamo	https://image.tmdb.org/t/p/w185/44dDRL0E3BqxFW8qje9Ilkv0iv7.jpg	O	3	2026
+s	O Portal do Ollie	https://image.tmdb.org/t/p/w185/vHVIL1zKmB2qY2TqcuaxwUFqdqO.jpg	O	3	2020
+s	O Prazer e Meu	https://image.tmdb.org/t/p/w185/9iS5jgQnQfvQ6TZZJul0QbVR3Y.jpg	O	3	2024
+s	O Predador de Sevilha	https://image.tmdb.org/t/p/w185/fHDpLOq6du09wjqjPL8RszUMixg.jpg	O	3	2026
+s	O Presidente da Minha Escola	https://image.tmdb.org/t/p/w185/1WH2dUBvA07dvgLsKeYDmSJ2spi.jpg	O	3	2022
+s	O Pretendente Perfeito	https://image.tmdb.org/t/p/w185/lzynRmh2t5Uv2blG1Uygu1QXdlc.jpg	O	3	2025
+s	O Preço da Confissão	https://image.tmdb.org/t/p/w185/cWq7vakqqPD9jC5Ad34AdgbnLX7.jpg	O	3	2025
+s	O Preço da Paixão	https://image.tmdb.org/t/p/w185/eO6C0NFLDpdnKnltEhKvkvUjIpk.jpg	O	3	2017
+s	O Preço da Perfeição	https://image.tmdb.org/t/p/w185/3kRHSMg0cuxR0raTWicmQ17hQh1.jpg	O	3	2020
+s	O Primo Basilio	https://image.tmdb.org/t/p/w185/zkrP20EIoHtF2f7GcE2SmrOZuRG.jpg	O	3	1988
+s	O Privilégio de Amar	https://image.tmdb.org/t/p/w185/9IXxSoqjcx1c8CE87lEsWZhPMl2.jpg	O	3	1998
+s	O Problema dos 3 Corpos	https://image.tmdb.org/t/p/w185/rqMYUtyrRJrZ1zKQvBfLgPh1c0T.jpg	O	3	2024
+s	O Problema Final	https://image.tmdb.org/t/p/w185/1z829rxmn697uAjl0T02ycXBDRy.jpg	O	3	2026
+s	O Professor	https://image.tmdb.org/t/p/w185/t0hEVuk1cTJ1ryT81fRIJ0xkqet.jpg	O	3	2024
+s	O Professor do Crime - A Série	https://image.tmdb.org/t/p/w185/5iqkEDxRkUED9wJ9iSo97K1d9sw.jpg	O	3	2025
+s	O Profeta	https://image.tmdb.org/t/p/w185/93auY1VSO6nmOwRD2kAtFYZHp47.jpg	O	3	2006
+s	O Profeta da Pandemia	https://image.tmdb.org/t/p/w185/6RNbBESf3DTaFqEys7slb7xzCUH.jpg	O	3	2026
+s	O Programa do Cheiroso e Sujinho	https://image.tmdb.org/t/p/w185/ztEFAH8I6fHIn8IOdeBLWW74tp0.jpg	O	3	2016
+s	O Programa: 90 Dias Longe das Drogas	https://image.tmdb.org/t/p/w185/cSQj21Ii1r8PCjBd92j5Uz85QsD.jpg	O	3	2021
+s	O Programa: A Indústria dos Internatos Abusivos	https://image.tmdb.org/t/p/w185/j499YNsEOIuW35721x3busKcE26.jpg	O	3	2024
+s	O Promotor Militar Dobermann	https://image.tmdb.org/t/p/w185/zWIRuJMq1f85bNaezM7cF2bRq2C.jpg	O	3	2022
+s	O Príncipe Dragão	https://image.tmdb.org/t/p/w185/toU4TDWAdP6PEkyozFgiFoVzb5U.jpg	O	3	2018
+s	O Príncipe Pervertido e o Gato Inexpressivo	https://image.tmdb.org/t/p/w185/qaVDPVLn2H0ze7q4zCTQ3OkjIas.jpg	O	3	2013
+s	O Próximo Empreendedor com Gordon Ramsay	https://image.tmdb.org/t/p/w185/yBY9imhVmCC8jqh1xMeBD5ngZ8c.jpg	O	3	2023
+s	O Próximo Grande Chef	https://image.tmdb.org/t/p/w185/pk1LzdeUCEyWyo0UVQg6vDr1xRQ.jpg	O	3	2022
+s	O Próximo Príncipe	https://image.tmdb.org/t/p/w185/iW3MypZDwti1Kp84sqcHod9xT0Z.jpg	O	3	2025
+s	O Psiquiatra ao Lado	https://image.tmdb.org/t/p/w185/ieWve8oBT3PuT4e7ohtGp2mgmsN.jpg	O	3	2021
+s	O Píer	https://image.tmdb.org/t/p/w185/uRzJaOysinMti88BGuu8m8shVCp.jpg	O	3	2025
+s	O Quarto Oculto	https://image.tmdb.org/t/p/w185/dKTX8wzAbgPkQULmt70hfrPGVjG.jpg	O	3	2006
+s	O Que a Vida Me Roubou	https://image.tmdb.org/t/p/w185/ndedsPl9z7FwKQjjtgmfY3BFrKa.jpg	O	3	2013
+s	O Que Estou Comendo? Com Zooey Deschanel	https://image.tmdb.org/t/p/w185/8iEQdYIMdpQGuH8X0KAt7IRgELI.jpg	O	3	2023
+s	O Que Fazemos nas Sombras	https://image.tmdb.org/t/p/w185/cWsC3SWssTIBVxA2nZenacBgYh2.jpg	O	3	2019
+s	O Que Houve com a Secretária Kim?	https://image.tmdb.org/t/p/w185/kyOJoLaTxVV5pPrHwBQMtIqfKR8.jpg	O	3	2018
+s	O Que Há de Novo, Scooby-Doo	https://image.tmdb.org/t/p/w185/72UZkvTLAQJGzlHsjr8AKltnAFI.jpg	O	3	2002
+s	O Que Querem As Mulheres	https://image.tmdb.org/t/p/w185/bJf3ILZrl8kAHQJ6YeHG7NiBZBd.jpg	O	3	2010
+s	O Que Tem na Caixa	https://image.tmdb.org/t/p/w185/ujSVVm7v835y9Lofl8ut3UxpzoD.jpg	O	3	2025
+s	O Que Você Não Sabia Sobre o Humor Brasileiro	https://image.tmdb.org/t/p/w185/bJ76f5Vt8r6tYhtnTksHR3JXiNZ.jpg	O	3	2022
+s	O Quinteto	https://image.tmdb.org/t/p/w185/9ILyAj7k7nbT5QlZPvDLdUhrCBx.jpg	O	3	1994
+s	O Quinto dos Infernos	https://image.tmdb.org/t/p/w185/1sG0oKrxY2lr5hxu9t3cwAQ1MeL.jpg	O	3	2002
+s	O Rancho	https://image.tmdb.org/t/p/w185/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg	O	3	2016
+s	O Rastreador	https://image.tmdb.org/t/p/w185/xvtWn3DfjiN6fBfOZmpJYfFNufr.jpg	O	3	2024
+s	O Rato	https://image.tmdb.org/t/p/w185/o1ujqeHciL7sqOGer9kGyNPqob3.jpg	O	3	2026
+s	O Rato Esponja	https://image.tmdb.org/t/p/w185/niyghgju5ixi3ovWylhBp4ctnto.jpg	O	3	2005
+s	O Rebu	https://image.tmdb.org/t/p/w185/ddRLu4jklcYQDUmExwKShPBgBAa.jpg	O	3	2014
+s	O Refúgio	https://image.tmdb.org/t/p/w185/6GMgyvpBSOzHuiydCMsmI4iXSUj.jpg	O	3	2022
+s	O Refúgio Atômico	https://image.tmdb.org/t/p/w185/fduPmBTeNtpMZeywIK4TEtLuRgH.jpg	O	3	2025
+s	O Regime	https://image.tmdb.org/t/p/w185/rmbFAtgpaAMIcifEzQXxiPWY95O.jpg	O	3	2024
+s	O Rei da Pesca	https://image.tmdb.org/t/p/w185/qtZ6Gkaosx9MiUsDEld0x2BGdFn.jpg	O	3	2013
+s	O Rei da TV	https://image.tmdb.org/t/p/w185/6Wo3lnnZnKMBEAN8wk5IQL3icn6.jpg	O	3	2022
+s	O Rei das Compras Louis	https://image.tmdb.org/t/p/w185/iyaemTFNmwFpAb6mTs7Z0qgtW4C.jpg	O	3	2016
+s	O Rei de Porcelana	https://image.tmdb.org/t/p/w185/xiwbHmrFqC2UJejuHsKGYoYegbi.jpg	O	3	2021
+s	O Rei de Zanzibar	https://image.tmdb.org/t/p/w185/brkmtKKDLQHlSqr9E9W174TzE5G.jpg	O	3	2024
+s	O Rei do Bairro	https://image.tmdb.org/t/p/w185/vfayWy5TIQqjqkpIYzQTD1U2huG.jpg	O	3	1998
+s	O Rei do Gado	https://image.tmdb.org/t/p/w185/gnRalif7ym8ovyDMr3glYVEq1tk.jpg	O	3	1996
+s	O Rei do Inverno	https://image.tmdb.org/t/p/w185/hQm8mkzFv97sEmr6A63Az8ggs0M.jpg	O	3	2023
+s	O Rei Do Pedaço	https://image.tmdb.org/t/p/w185/g76WniUEGwagikUoYLxcZZfpkgV.jpg	O	3	1997
+s	O Rei dos Pneus	https://image.tmdb.org/t/p/w185/a5mRLwrjVBqYUD8M6ofyDPq1D8Z.jpg	O	3	2024
+s	O Rei Eterno	https://image.tmdb.org/t/p/w185/blA5XvYThXDLoSYYKUKrxgtEFYD.jpg	O	3	2020
+s	O Reinado do Kansas City Chiefs	https://image.tmdb.org/t/p/w185/mDgIP2iQaVyWAfDtLnHjQT4s33l.jpg	O	3	2025
+s	O Reino das Sete Magilâminas	https://image.tmdb.org/t/p/w185/zQ0NKS691LTwc6kBDdhmECsmBHl.jpg	O	3	2023
+s	O Reino do Lobo-Branco	https://image.tmdb.org/t/p/w185/195lUgtW73NZTWKoSOXgXhjoXXz.jpg	O	3	2019
+s	O Reino Perdido dos Piratas	https://image.tmdb.org/t/p/w185/kqU5UF01hIheEXVRzG1pCFchjLy.jpg	O	3	2021
+s	O Relogio da Aventura	https://image.tmdb.org/t/p/w185/5TO6gj5gLagFk5paFNFrQw49oZD.jpg	O	3	2010
+s	O Renovador	https://image.tmdb.org/t/p/w185/ajSt0Ta5GYwLy1svYD2qFTEF4QQ.jpg	O	3	2022
+s	O Repatriado	https://image.tmdb.org/t/p/w185/nuLMODGCjNo5eBpQG7LjD65BaLY.jpg	O	3	2022
+s	O Repórter do Poder	https://image.tmdb.org/t/p/w185/larKtYorbszC5q6gll3KCSTtrdG.jpg	O	3	2023
+s	O Resgate na Caverna Tailandesa	https://image.tmdb.org/t/p/w185/slrl43vF7gINx2HO87N4JSnLRyL.jpg	O	3	2022
+s	O Residente	https://image.tmdb.org/t/p/w185/9hzirecGzlfxcLyrxPi1W6L5TtQ.jpg	O	3	2018
+s	O Resort Zoobak	https://image.tmdb.org/t/p/w185/udCwlz71g5867NgwT8wfwJs43ok.jpg	O	3	2021
+s	O Restaurante da Bruxa	https://image.tmdb.org/t/p/w185/iidxi1KoJw4nwzBIeLrKnVbnmdM.jpg	O	3	2021
+s	O Retorno de Simone Biles	https://image.tmdb.org/t/p/w185/wfyaNH4OZqNTZ5HleK47lGwwIaN.jpg	O	3	2024
+s	O Retorno de um Gangster no Ensino Médio	https://image.tmdb.org/t/p/w185/guuoyXHXgc6iTn1qPBCi9L15kht.jpg	O	3	2024
+s	O Retorno do Juiz	https://image.tmdb.org/t/p/w185/AnfCTqCrcrKqRO1HNJEFpt6oiIx.jpg	O	3	2026
+s	O Rico e Lázaro	https://image.tmdb.org/t/p/w185/ehDO5edMGt32VPkMtSYalTqiShY.jpg	O	3	2017
+s	O Ringue	https://image.tmdb.org/t/p/w185/udy3hudTgKADO6oo0cAiEYYoQCC.jpg	O	3	2024
+s	O Roubo	https://image.tmdb.org/t/p/w185/u14hwoke37jQtBwJUV2mPLfpDcB.jpg	O	3	2026
+s	O Sabor do Destino	https://image.tmdb.org/t/p/w185/rXGIUAnRCREyvSnMWUH0tXaD3ST.jpg	O	3	2022
+s	O Sabotador	https://image.tmdb.org/t/p/w185/nG4ucNjT9jLFo96WHvC9bTCiot1.jpg	O	3	2022
+s	O Salvador da Pátria	https://image.tmdb.org/t/p/w185/znTohwOxX7CsY4LE8PdoNA8OUjU.jpg	O	3	1989
+s	O Sangue de Zeus	https://image.tmdb.org/t/p/w185/uJQLr38lPns27rthb7fs80U3kGA.jpg	O	3	2020
+s	O Segredo Além do Jardim	https://image.tmdb.org/t/p/w185/3R6R5eMtOEOkvkc1oNZ9ZXvRtGi.jpg	O	3	2014
+s	O Segredo da Família Greco	https://image.tmdb.org/t/p/w185/9zoBKFZJTJn5NbaGzBRHFUcwXSL.jpg	O	3	2022
+s	O Segredo da Nick	https://image.tmdb.org/t/p/w185/eBXPszS99LKPni5SKDykuWJJrYF.jpg	O	4	2019
+s	O Segredo das Baleias	https://image.tmdb.org/t/p/w185/cX8AuzY7xhWnFAROk28FuwVicJr.jpg	O	4	2021
+s	O Segredo das Coisas	https://image.tmdb.org/t/p/w185/iYekbzhxzCd3M7n6CgtQJF5yqxq.jpg	O	4	2001
+s	O Segredo de Feriha	https://image.tmdb.org/t/p/w185/dZ9Trd5zlg6AnmR443KfKCJzzxX.jpg	O	4	2011
+s	O Segredo de Um Milhão de Dólares	https://image.tmdb.org/t/p/w185/83NjfxgdJ62SVt7B6YVRLOxcvtB.jpg	O	4	2025
+s	O Segredo de Widow's Bay	https://image.tmdb.org/t/p/w185/hazWZ75ml5Er3MQsFetIzoeWs99.jpg	O	4	2026
+s	O Segredo de Widows Bay	https://image.tmdb.org/t/p/w185/hazWZ75ml5Er3MQsFetIzoeWs99.jpg	O	4	2026
+s	O Segredo do Rancho Skinwalker	https://image.tmdb.org/t/p/w185/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg	O	4	2020
+s	O Segredo do Rio	https://image.tmdb.org/t/p/w185/8mWUSl8Kdg5eqwKlYFNR565FMXO.jpg	O	4	2024
+s	O Segredo do Templo	https://image.tmdb.org/t/p/w185/aNwWtq0yR0FIQ3G17xydS30SKS9.jpg	O	4	2019
+s	O Segredo do Templo - Atiye	https://image.tmdb.org/t/p/w185/aNwWtq0yR0FIQ3G17xydS30SKS9.jpg	O	4	2019
+s	O Segredo dos Animais: A Série	https://image.tmdb.org/t/p/w185/9O988PZT6hOyA9Pqb14YAEA1r6C.jpg	O	4	2007
+s	O Segundo Melhor Hospital da Galáx		O	4	2024
+s	O Segundo Melhor Hospital da Galáxia	https://image.tmdb.org/t/p/w185/aaXn6HQPdRlmlFjLszQyQnqhrFs.jpg	O	4	2024
+s	O Senhor das Moscas	https://image.tmdb.org/t/p/w185/vRABIlVO5bLT9GfopUlAUYcbnx3.jpg	O	4	2026
+s	O Senhor dos Anéis: Os Anéis de Poder	https://image.tmdb.org/t/p/w185/b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg	O	4	2022
+s	O Senhor e a Serva	https://image.tmdb.org/t/p/w185/3lRd0RGJS6cB9jGNKRgXQH9V6Od.jpg	O	4	2025
+s	O Sequestro do Voo 601	https://image.tmdb.org/t/p/w185/zAPI56O3s1ch0NA4o4aLbUHioNj.jpg	O	4	2024
+s	O Sexo dos Anjos	https://image.tmdb.org/t/p/w185/hVCFhER9dRGUVbTCbGINirwCuuZ.jpg	O	4	1989
+s	O Show da Luna	https://image.tmdb.org/t/p/w185/bNIjVpeQtuHD8aJ19TQMWLNuABG.jpg	O	4	2014
+s	O Show de Tom e Jerry	https://image.tmdb.org/t/p/w185/t0VTMU4UI8XlaryymvNKjnD1TXc.jpg	O	4	2014
+s	O Show de Varnell Hill	https://image.tmdb.org/t/p/w185/zMkOHKUy4Koc7AU2BSf19owUXKq.jpg	O	4	2026
+s	O Show do Garfield	https://image.tmdb.org/t/p/w185/zowh0nbBuXFTzDCAVsTfKdIH7JD.jpg	O	4	2009
+s	O Show do Patrick Estrela	https://image.tmdb.org/t/p/w185/1g7pzfqsQdz2ZISXQsW4vITezcY.jpg	O	4	2021
+s	O Show do Scooby-Doo	https://image.tmdb.org/t/p/w185/l92mcQT15hp8J9go29o2VgUoYwk.jpg	O	4	
+s	O Show do Sábado	https://image.tmdb.org/t/p/w185/vHB2sMGWVjknajaKYhRPutJyQDd.jpg	O	4	2021
+s	O Show dos Looney Tunes	https://image.tmdb.org/t/p/w185/uov5Y98rJvjCq8TfqNmKHXMVLU3.jpg	O	4	2011
+s	O Show dos Tubaroes Babies	https://image.tmdb.org/t/p/w185/qtf7iNgM9tI1KxhZYUKHFqDoK6P.jpg	O	4	
+s	O Simpatizante	https://image.tmdb.org/t/p/w185/mCkFmproxlyCPSwpo2AQ8J1fp5e.jpg	O	4	2024
+s	O Sinal	https://image.tmdb.org/t/p/w185/xVHQs2SjbcMy3kLabuWHbfWr5n6.jpg	O	4	2024
+s	O Som da Magia	https://image.tmdb.org/t/p/w185/fZUHoANJaXgB82pVqgHm44jeYXT.jpg	O	4	2022
+s	O Som e a Sílaba	https://image.tmdb.org/t/p/w185/5INf0NZvMP8tI4i8jTLKZYF11aq.jpg	O	4	2024
+s	O Sonho dos Anos Dourados	https://image.tmdb.org/t/p/w185/lZ4YTJnPRFMB6ji3S9FVMAvW4Ve.jpg	O	4	2026
+s	O Sorriso Deixou Seus Olhos	https://image.tmdb.org/t/p/w185/5I0wMjc8AZiAHcv9vdvT5vkMHyw.jpg	O	4	2018
+s	O Submarino	https://image.tmdb.org/t/p/w185/yTxuTw3Vq0kTmE4nlyvMNnzVF1G.jpg	O	4	2022
+s	O Submundo das Apostas		O	4	
+s	O Substituto	https://image.tmdb.org/t/p/w185/wYK1sQ8hO1M1G1UJNjXkJI1ENIY.jpg	O	4	2019
+s	O Substituto [303552]	https://image.tmdb.org/t/p/w185/wYK1sQ8hO1M1G1UJNjXkJI1ENIY.jpg	O	4	
+s	O Sucesso da Garota Brilhante	https://image.tmdb.org/t/p/w185/uvBzKheGVwA9tAyrrGHP4AdIsw9.jpg	O	4	2002
+s	O Sucessor	https://image.tmdb.org/t/p/w185/rNlA2oyxOweSdTX8btLhwgO7681.jpg	O	4	2025
+s	O Surfista Prateado		O	4	1998
+s	O Sétimo Guardião	https://image.tmdb.org/t/p/w185/jVn1nSS4rTh0HKsMPt4rlTIG6l3.jpg	O	4	2018
+s	O Símbolo Perdido de Dan Brown	https://image.tmdb.org/t/p/w185/7OaVmn2qKK9dcfsOzk68XM7UhEL.jpg	O	4	2021
+s	O Sócio	https://image.tmdb.org/t/p/w185/vsPJxYYzxpSbPXfXfmSJO4GPOFu.jpg	O	4	2013
+s	O Tatuador de Auschwitz	https://image.tmdb.org/t/p/w185/sapMaif5lgykkpXGZAnHf3aIyih.jpg	O	4	2024
+s	O Taxista	https://image.tmdb.org/t/p/w185/qDLhCBbl7eUSesMSV9rYqHR8qwW.jpg	O	4	2021
+s	O Teatro das Tesouras	https://image.tmdb.org/t/p/w185/SIJ2LAae2JlFrfzH3BxkLmLS3H.jpg	O	4	2018
+s	O Tempo ao Seu Lado	https://image.tmdb.org/t/p/w185/zmpm5Z1Fn6kPA7mV8sJ4zrT9Djv.jpg	O	4	2021
+s	O Tempo das Moscas	https://image.tmdb.org/t/p/w185/9n2HM0guy6Wn95EshDj7Uw6XWd2.jpg	O	4	2026
+s	O Tempo e o Vento	https://image.tmdb.org/t/p/w185/sZmta0elwzbWt0AqV25og8vhPgH.jpg	O	4	1985
+s	O Tempo Entre Costuras	https://image.tmdb.org/t/p/w185/cOtzEpmktbphnJ9bwvwxkVUgQSS.jpg	O	4	2013
+s	O Tempo Não Para		O	4	2018
+s	O Tempo Que Te Dou	https://image.tmdb.org/t/p/w185/loAhiXxBZj3TwZlNwNho1AA5AWL.jpg	O	4	2021
+s	O Tempo Traz Você pra Mim	https://image.tmdb.org/t/p/w185/syRjelVMSrIFknmYX9ScCS0iC4R.jpg	O	4	2023
+s	O Terremoto do Everest	https://image.tmdb.org/t/p/w185/kbzqDGgPKynwboxgP2tvARN11Gs.jpg	O	4	2022
+s	O Terráqueo	https://image.tmdb.org/t/p/w185/oVpTQgsjFPAomcw8jKaE4IwFteB.jpg	O	4	2021
+s	O Testamento: O Segredo de Anita Harley	https://image.tmdb.org/t/p/w185/bf6r91iS1Qj8myrOpMzJQH6Jz2t.jpg	O	4	2026
+s	O Tick	https://image.tmdb.org/t/p/w185/vv2KQy1y9tPytUC5TMl2HeMZyKL.jpg	O	4	2016
+s	O Tigre Verón	https://image.tmdb.org/t/p/w185/spioPQxtbJoJwubkKJj3ytqnw0f.jpg	O	4	2019
+s	O Tio de Outro Mundo	https://image.tmdb.org/t/p/w185/5U2M2xRZ1TAMIvDXvJxU8MxLoaw.jpg	O	4	2022
+s	O Toque de Um Anjo	https://image.tmdb.org/t/p/w185/8NjgNODnD735XgUK7oX8kMkHOKD.jpg	O	4	1994
+s	O Toque do Silêncio	https://image.tmdb.org/t/p/w185/iQPE4wB39N4oYM0dctVeI1bqAb5.jpg	O	4	2017
+s	O Tormento	https://image.tmdb.org/t/p/w185/igjMnbKo4x9rKgjv7xTv1pUlqhz.jpg	O	4	2026
+s	O Traficante	https://image.tmdb.org/t/p/w185/vyhYqKvE2Hv5PGE5bKFMuwuFCrd.jpg	O	4	2021
+s	O Truque de Black	https://image.tmdb.org/t/p/w185/fRQ3JV67ADyTrRNyXqefqJkJsD4.jpg	O	4	2018
+s	O Turista	https://image.tmdb.org/t/p/w185/fxe2t7uQkpnEGD7S1FW2bXtBjti.jpg	O	4	2022
+s	O Túnel Do Tempo	https://image.tmdb.org/t/p/w185/n2Upt7cSORkRXY1iqJQ1L0513Ds.jpg	O	4	1966
+s	O Ultimato, África do Sul: Ou Casa ou Vaza		O	4	2024
+s	O Ultimato: Ou Casa ou Vaza	https://image.tmdb.org/t/p/w185/3gIjoY2mn9ptiu30z4tMpVyjmZ8.jpg	O	4	2022
+s	O Ultimato: Queer Love	https://image.tmdb.org/t/p/w185/5oRJHZ0xf4koXbNKONacJUw3Rdg.jpg	O	4	2023
+s	O Ultimo Reino		O	4	2015
+s	O Universo	https://image.tmdb.org/t/p/w185/7kqLBWdtCSm3rs8zj38epC6jkjH.jpg	O	4	2026
+s	O Universo de Stranger Things	https://image.tmdb.org/t/p/w185/9iSKL0loq9dHbZZExFUd6z34pAq.jpg	O	4	2017
+s	O Universo Misterios Revelados	https://image.tmdb.org/t/p/w185/nNBiBDRksSXwlueMQ7BrdcUyuDE.jpg	O	4	2015
+s	O Urso	https://image.tmdb.org/t/p/w185/tAJYUFaWot3jn5vtDUoxNNIw9aF.jpg	O	4	2022
+s	O Valor Absoluto do Amor	https://image.tmdb.org/t/p/w185/d7A9vkmNB5vIriglF0HjOs5Vtbq.jpg	O	4	2026
+s	O Vazio	https://image.tmdb.org/t/p/w185/hC6sTPlfiRtPtfDGEjk8BdXw5cP.jpg	O	4	2018
+s	O Velho Oeste com Kevin Costner	https://image.tmdb.org/t/p/w185/ohHj44RLAWeRRCpKfCtud2EYVyz.jpg	O	4	2025
+s	O Verão de	https://image.tmdb.org/t/p/w185/diytnT5JBnGmsBOdynQKUj7QMKW.jpg	O	4	1936
+s	O Verão em que Hikaru Morreu	https://image.tmdb.org/t/p/w185/l67E5ABEOQ7FTbYoQR4By2OaxM0.jpg	O	4	2025
+s	O Verão Que Mudou Minha Vida	https://image.tmdb.org/t/p/w185/49AV6vqypkekwI5kjKTvBokB9n1.jpg	O	4	2022
+s	O Viajante Relutante, com Eugene Levy	https://image.tmdb.org/t/p/w185/mobyOJj3Y1Be6gVRei8evlUhNA8.jpg	O	4	2023
+s	O Vidente	https://image.tmdb.org/t/p/w185/g9fkTc5cu1Rc43dZVB07s1BQxqz.jpg	O	4	2002
+s	O Vigarista Negro	https://image.tmdb.org/t/p/w185/i1WQDLypp7ktPZ2u3YtNjQ3SDf4.jpg	O	4	2006
+s	O Vilão	https://image.tmdb.org/t/p/w185/bh7aDC57KDsc7mcDO3qDlhoy2DH.jpg	O	4	2022
+s	O Voto de Morte	https://image.tmdb.org/t/p/w185/f7nOq3QoKiClcKadvPMVqKpCwTm.jpg	O	4	2023
+s	O Véu	https://image.tmdb.org/t/p/w185/5IeqZ52jiAAyu7ukCUkpi48c54h.jpg	O	4	2024
+s	O Zoológico Amaldiçoado	https://image.tmdb.org/t/p/w185/qjhB0PU2h0NrpOyOgnBIwwQEVLL.jpg	O	4	2026
+s	O Índice do Medo	https://image.tmdb.org/t/p/w185/3tHlSs9Zjux9xxQNHoExy5vjOL0.jpg	O	4	2022
+s	O Ônibus Mágico	https://image.tmdb.org/t/p/w185/smOap32C998muaRvW7DBcQ0BVEQ.jpg	O	4	1994
+s	O Ônibus Mágico Decola Novamente	https://image.tmdb.org/t/p/w185/42cJukwvrC8eZ1mShB5jBE3HLPL.jpg	O	4	2017
+s	O Último Ano de Hitler	https://image.tmdb.org/t/p/w185/e9m67tzrRPCOGVsInGhEhXyu8E2.jpg	O	4	2015
+s	O Último Cara da Terra	https://image.tmdb.org/t/p/w185/h7Deh3JXZVuhUf5qi6ZiZf6MjQF.jpg	O	4	2015
+s	O Último Dragão	https://image.tmdb.org/t/p/w185/5gJLpSjh4vgkF0YosBxbAAuIjKc.jpg	O	4	2019
+s	O Último Grande Peixe	https://image.tmdb.org/t/p/w185/1PSaVHGWAsM24PAtkvDwPsRzXOp.jpg	O	4	2021
+s	O Último Guardião	https://image.tmdb.org/t/p/w185/aRFaI0aTLOkg2EZqej46ojNnarL.jpg	O	4	2018
+s	O Último Imortal	https://image.tmdb.org/t/p/w185/2s3vkpOSGuMcPKC31923vioUiXq.jpg	O	4	2023
+s	O Último Juramento	https://image.tmdb.org/t/p/w185/k236Jf1rXmQ4LvWxeF0zoFWhbC1.jpg	O	4	2026
+s	O Último Magnata		O	4	2017
+s	O Último Navio	https://image.tmdb.org/t/p/w185/cG0knRS3OZIhxsQDkYZPYJHhfCP.jpg	O	4	2014
+s	O Último Verão	https://image.tmdb.org/t/p/w185/sPKU4NwcePbkNHEqtl1WdJdiouU.jpg	O	4	2021
+s	O Último Ônibus do Mundo	https://image.tmdb.org/t/p/w185/tXMTgsKsgivQaYtcuWXdhi1ku9D.jpg	O	4	2022
+s	O... Coitado	https://image.tmdb.org/t/p/w185/r10GWnXjW9OnXmEwvwPuIMTC8SB.jpg	O	4	1999
+s	O.C.: Um Estranho no Paraíso	https://image.tmdb.org/t/p/w185/elkSBWzyZZzHeKqNQnQ6ymZDIzq.jpg	O	4	2003
+s	O.J. Simpson: Verdades Nunca Vistas	https://image.tmdb.org/t/p/w185/gn5aZGbsvrVhgj6jX1QhJpLbssy.jpg	O	4	2026
+s	O11ZE	https://image.tmdb.org/t/p/w185/5SLwlAinusyXIr6sWYhuPpCDfq0.jpg	O	4	2017
+s	Oasis	https://image.tmdb.org/t/p/w185/iuKWuyyam7iuqvWWPjbNlniZI9l.jpg	O	4	2026
+s	Obama: Em busca de uma União mais Perfeita	https://image.tmdb.org/t/p/w185/cx2oOEQHvNdrhTLdXrmoKzim2Xq.jpg	O	4	2021
+s	Obey Me!	https://image.tmdb.org/t/p/w185/5ep1f35JBQqM9XbcM0rsFhhuddL.jpg	O	4	2021
+s	Obi-Wan Kenobi	https://image.tmdb.org/t/p/w185/dnHP6MdJ4jMZgKvNrOYTjrgqn9l.jpg	O	5	2022
+s	Objetos Amaldiçoados	https://image.tmdb.org/t/p/w185/8YozB4Tad0jlQnMEyXy0GDE9fXY.jpg	O	5	2017
+s	Objetos Cortantes	https://image.tmdb.org/t/p/w185/9Yipm8X7jp2BJ84jlYL07IsvUHj.jpg	O	5	2018
+s	Oblivion Battery	https://image.tmdb.org/t/p/w185/k3HudWK59tnvyQmPKaV4rhma9cH.jpg	O	5	2024
+s	Obras do Nazismo: A Guerra na Rússia		O	5	
+s	Obsess		O	5	2026
+s	Ocean Likes Me	https://image.tmdb.org/t/p/w185/brjI8zYGLsX5fwjJX6rtRyu3xiC.jpg	O	5	2022
+s	Ocean Wreck Investigation	https://image.tmdb.org/t/p/w185/f31gBJ7huojGJxw0dctm3wrXAz8.jpg	O	5	2021
+s	OceanXplorers	https://image.tmdb.org/t/p/w185/ftrhUtFMrNI0MlJOs3XEe3rmWA3.jpg	O	5	2024
+s	Ochikobore Fruit Tart	https://image.tmdb.org/t/p/w185/tvopB9tAHuvWitoxAS37NaqLCRb.jpg	O	5	2020
+s	October Faction	https://image.tmdb.org/t/p/w185/7yrXh19tH2ThJHXriORT16WKbBi.jpg	O	5	2020
+s	Octonautas	https://image.tmdb.org/t/p/w185/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg	O	5	2010
+s	Oda Cinnamon Nobunaga	https://image.tmdb.org/t/p/w185/jvjOTAnqubo3c02UIjBgswUfYZz.jpg	O	5	2020
+s	Odd Mom Out	https://image.tmdb.org/t/p/w185/k2mh5mjEhr5LpWHA39WB1jpignp.jpg	O	5	2015
+s	Odd Taxi	https://image.tmdb.org/t/p/w185/9zLfAyCGLBYbSK7lEQpAY5BRBrc.jpg	O	5	2021
+s	Odo	https://image.tmdb.org/t/p/w185/o6Uom6mVkHJsghzMFuFA3W6Kc5l.jpg	O	5	2021
+s	Oedo Fire Slayer The Legend of Phoenix	https://image.tmdb.org/t/p/w185/a6h3VxKHQy6YHgwlb2O90wPGq81.jpg	O	5	2026
+s	Off Campus: Amores Improváveis	https://image.tmdb.org/t/p/w185/iQ1WbmoC08ql4qRZkfUD2LlzNOL.jpg	O	5	2026
+s	Off Road	https://image.tmdb.org/t/p/w185/xWqpd7xu5eQLSjnFyT828TnBe8J.jpg	O	5	2025
+s	Offside	https://image.tmdb.org/t/p/w185/euILPuoE5VRQfYsgcVEhwE0pbyE.jpg	O	5	2001
+s	Oficina de Pinturas do Tom	https://image.tmdb.org/t/p/w185/oYTybUqpeoUFouAeVmSAFBX24C1.jpg	O	5	2017
+s	Oficina de Superclássicos	https://image.tmdb.org/t/p/w185/mYyPvFrIWLzGYggG2yybeW2B6Mj.jpg	O	5	2017
+s	Oficina TexMex	https://image.tmdb.org/t/p/w185/qTH66eJeGvnGd61cF6dZ5wQs3Vh.jpg	O	5	2022
+s	Oficinaço		O	5	2016
+s	Oggy e as Baratas Tontas	https://image.tmdb.org/t/p/w185/rv3622HQKgD0CKNB3rY8J7ULBV4.jpg	O	5	1999
+s	Oggy e as Baratas Tontas E Piya!		O	5	
+s	Oh Boy, Was I Wrong About Her	https://image.tmdb.org/t/p/w185/mNgP82BUf9gpjmaHqiBLRilb8BJ.jpg	O	5	2026
+s	Oh My Assistant	https://image.tmdb.org/t/p/w185/qZkCjoGbZhKOSrCr1u1Uzy3XDjG.jpg	O	5	2022
+s	Oh My Baby	https://image.tmdb.org/t/p/w185/sCGIFKm3zvnKWE2kP63ZVTKPefL.jpg	O	5	2020
+s	Oh My Ghost		O	5	2015
+s	Oh My God...Yes Uma Serie de Momentos que Fazem Todo Sentido	https://image.tmdb.org/t/p/w185/l289FhqM9gTKD3XkNiu2ebshiWQ.jpg	O	5	2025
+s	Oh Suddenly Egyptian God	https://image.tmdb.org/t/p/w185/bqj2EOG6SJNMLO0UUsqgB3NwjGP.jpg	O	5	2020
+s	Oh The Mysterious	https://image.tmdb.org/t/p/w185/yr1u5rhG3vbwNQuRC5f29Sa7Tnp.jpg	O	5	2017
+s	Oi Linda Anatomia de um Golpe Romantico	https://image.tmdb.org/t/p/w185/fAO0oevQZS8Ts7sBULZAkIFN6qh.jpg	O	5	2025
+s	Oi Ninja	https://image.tmdb.org/t/p/w185/cHJT7OPB71EnMry8FM92iyNwpHE.jpg	O	5	2019
+s	Oi Tonbo	https://image.tmdb.org/t/p/w185/2J8hv7uhoDOW6CDJNCWjjo5tjln.jpg	O	5	2024
+s	Ojamajo Doremi	https://image.tmdb.org/t/p/w185/yODQ7MDKMbvc9H7T06CCDTdzgeX.jpg	O	5	1999
+s	Ok KO Vamos Ser Herois	https://image.tmdb.org/t/p/w185/5dZFlduKoNXAApvOBnqI7XvAyxz.jpg	O	5	2017
+s	Ok, K.O.! Vamos Ser Heróis	https://image.tmdb.org/t/p/w185/5dZFlduKoNXAApvOBnqI7XvAyxz.jpg	O	5	2017
+s	Okamikakushi		O	5	
+s	OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying	https://image.tmdb.org/t/p/w185/zLkSI33Zes1asDTsmsyDuPdtjh6.jpg	O	4	2025
+s	Oktoberfest: Sangue e Cerveja	https://image.tmdb.org/t/p/w185/2Fva5AZaAQ0XtFzlNDDQAqx3n5S.jpg	O	5	2020
+s	Okura: Casos Esquecidos	https://image.tmdb.org/t/p/w185/lpmar1IFlEkJxMwmIBSqsVZ3eHb.jpg	O	5	2024
+s	Okusama wa Mahou Shoujo	https://image.tmdb.org/t/p/w185/tlE9GYAw7qEJXT9KagE1JpV4iIH.jpg	O	5	2005
+s	Old Fashion Cupcake	https://image.tmdb.org/t/p/w185/14Zv44QlQm4Ln210lS6Qja2yZPI.jpg	O	5	2022
+s	Olhar de Mulher	https://image.tmdb.org/t/p/w185/aOqmIfovFtLyJY7iKiWwFAvLpcL.jpg	O	5	1997
+s	Olhar Indiscreto	https://image.tmdb.org/t/p/w185/mA0Qx70TI7mubGkUx8ekrYfZFnz.jpg	O	5	2023
+s	Olhe nos Meus Olhos	https://image.tmdb.org/t/p/w185/pYR4PNiekGZTpzdf2RwX37YYGtn.jpg	O	5	2024
+s	Olhos Atentos	https://image.tmdb.org/t/p/w185/a9oJMnwTBiBXwsuBnCfKvYIWmy4.jpg	O	5	2023
+s	Olhos da Lei	https://image.tmdb.org/t/p/w185/s6eaJFS2DjwEg8rnNkYg7gA4jkz.jpg	O	5	2023
+s	Olhos de Wakanda	https://image.tmdb.org/t/p/w185/fcK54YvKdMTAugHOsBBK4kfrjb4.jpg	O	5	2025
+s	Olhos que Condenam	https://image.tmdb.org/t/p/w185/nkJtmjDsRdIzRKNctsMX33W55uJ.jpg	O	5	2019
+s	Ololade	https://image.tmdb.org/t/p/w185/nITszxZ1CDwu2Ml1xFvnDF81sbV.jpg	O	5	2023
+s	Olympo	https://image.tmdb.org/t/p/w185/6BgcsLnjFiizUFSZchctgeZJRzY.jpg	O	5	2025
+s	Olá, Amanhã!	https://image.tmdb.org/t/p/w185/tLzIPcAM307QEKdcIbtjsDy5kxO.jpg	O	5	2023
+s	Olá, Jack! – Um programa sobre gentileza	https://image.tmdb.org/t/p/w185/oD2wVMc9xKyIAztICi9iIy4TCIi.jpg	O	5	2021
+s	Olá? Sou Eu!	https://image.tmdb.org/t/p/w185/5dqEZ3PuUxJ8mtncgNYQ2R5EuPw.jpg	O	5	2021
+s	Omae wa Mada Gunma wo Shiranai	https://image.tmdb.org/t/p/w185/jP84jUiC2wtsZTYEUmHhbLkO9Sy.jpg	O	5	2018
+s	Omamori Himari	https://image.tmdb.org/t/p/w185/ncJgORlIC4zwaVMmiPvoxTbx8HE.jpg	O	5	2010
+s	Omegahorn	https://image.tmdb.org/t/p/w185/AwAmCvdNBUuu0TriEmBb3ud6K1q.jpg	O	5	2026
+s	On My Block	https://image.tmdb.org/t/p/w185/w6oviv65UEducvjAdH3sYYaxdu2.jpg	O	5	2018
+s	On the Edge: World Cup Ski Racing	https://image.tmdb.org/t/p/w185/9ytYaLUHudLimbS05pZ6zAwnOUZ.jpg	O	5	2026
+s	Once Again	https://image.tmdb.org/t/p/w185/8FVdrgWH2EwrYtQzXNsu0ax1TEk.jpg	O	5	1999
+s	Once Upon a Time		O	5	
+s	Once Upon a Witch's Death	https://image.tmdb.org/t/p/w185/kBID23YsUdVdDSS577lG4HJ7DLU.jpg	O	5	2025
+s	Onda Boa com Ivete	https://image.tmdb.org/t/p/w185/mTODpBsWgqf9ry2LyrRBZrYclMq.jpg	O	5	2022
+s	Onda de 100 Pés	https://image.tmdb.org/t/p/w185/6wCE5PEOsLsTQcmY7ZumEw1PubV.jpg	O	5	2021
+s	Onde Está a Wanda?	https://image.tmdb.org/t/p/w185/ygKxaMAg8Gs8cs0G0TW2RflBgF0.jpg	O	5	2024
+s	Onde Está Amy Bradley	https://image.tmdb.org/t/p/w185/bS7hWmAGEFXbgSYyKqX0uapxWO7.jpg	O	5	2025
+s	Onde Está Marta del Castillo?	https://image.tmdb.org/t/p/w185/uaoy8Bd5MxSzOQIpESTDgziChvw.jpg	O	5	
+s	Onde Está Meu Coração	https://image.tmdb.org/t/p/w185/nmnRgU0HvfsTHcc9LfI1YlExCJc.jpg	O	5	2021
+s	Onde Está Tim Lopes	https://image.tmdb.org/t/p/w185/XUpcPUHP5lwVXLv1Q3CnBRw1rR.jpg	O	5	2023
+s	Onde Nascem os Fortes	https://image.tmdb.org/t/p/w185/6IaIHKGzy5wjVEG7KfjY6krDvMW.jpg	O	5	2018
+s	Onde Seus Olhos se Prolongam	https://image.tmdb.org/t/p/w185/2NYR7CXTQfm5JfMoav0LOAS94oc.jpg	O	5	2020
+s	One Dollar		O	5	2018
+s	One Piece	https://image.tmdb.org/t/p/w185/aesLt9fsKSA6KCgGxA60VVxjtLk.jpg	O	5	1999
+s	ONE PIECE: A Série	https://image.tmdb.org/t/p/w185/aesLt9fsKSA6KCgGxA60VVxjtLk.jpg	O	4	2023
+s	ONE PIECE: A Série – Conteúdo Extra	https://image.tmdb.org/t/p/w185/vsa5qAIgtSHPgXdf32RRjyyphkg.jpg	O	4	2026
+s	One Punch Man	https://image.tmdb.org/t/p/w185/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg	O	5	2015
+s	One Room		O	5	
+s	One Room Angel	https://image.tmdb.org/t/p/w185/u6VFFDT4nrvhTBoLuLmBPBBx772.jpg	O	5	2023
+s	One Strange Rock	https://image.tmdb.org/t/p/w185/bLtoGQM3WhVFKtTk1h8w0lGH1n7.jpg	O	5	2018
+s	One the Woman	https://image.tmdb.org/t/p/w185/eL0hVIFqlcIDyKFfNvp67eHNxTU.jpg	O	5	2021
+s	ONE: 하이스쿨 히어로즈	https://image.tmdb.org/t/p/w185/7jIZaNtpZlEwNLWGaj0dXl4sDSq.jpg	O	4	2025
+s	Onee-chan ga Kita	https://image.tmdb.org/t/p/w185/tZSlMOZueD8nvGQLRPo4UtBfzXf.jpg	O	5	2014
+s	Onegai Teacher	https://image.tmdb.org/t/p/w185/yyFm23BNb9NudC7HvUM0zijGZCh.jpg	O	5	2002
+s	Onegai Twins	https://image.tmdb.org/t/p/w185/dSbVSQMEIbdzqGm6PV4P9wrcgK4.jpg	O	5	2003
+s	ONI: A Lenda do Deus do Trovão	https://image.tmdb.org/t/p/w185/d1U6qallvzUYU3EHDYyVdIG0yNg.jpg	O	4	2022
+s	Onigiri	https://image.tmdb.org/t/p/w185/8Ers6OS4e71aHC3rpOkgaVXKNWN.jpg	O	5	2016
+s	Onii-chan Dakedo Ai sae Areba Kankei nai yo ne	https://image.tmdb.org/t/p/w185/hEiFKtANQLCMd3VgcVxGWwkJi0x.jpg	O	5	2012
+s	ONIMAI: I'm Now Your Sister!	https://image.tmdb.org/t/p/w185/s10vVsaJJpADsY4G2nFnL8H8AY8.jpg	O	4	2023
+s	Onimusha	https://image.tmdb.org/t/p/w185/rDjR4tInAxqPGuBEg6IxkEzYSdI.jpg	O	5	2023
+s	Onipan!	https://image.tmdb.org/t/p/w185/qJ6N45zbC7caCuCit11ML6q2a7b.jpg	O	5	2022
+s	Onisciente	https://image.tmdb.org/t/p/w185/2JyTw2q9ytOcBp1OajmoIhW2xw5.jpg	O	5	2020
+s	Onision: Abuso na Internet	https://image.tmdb.org/t/p/w185/fyQl6QdvoUnrULxQxIUK6Fq5w5H.jpg	O	5	2021
+s	Only Boo	https://image.tmdb.org/t/p/w185/xb7lrHqDYO7uNELzYwWHek2J9GX.jpg	O	5	2024
+s	Only Murders in the Building	https://image.tmdb.org/t/p/w185/8uYitjfCqJLdehIj0Q6RcMfyI8V.jpg	O	5	2021
+s	Onmyo Kaiten Re Birth Verse	https://image.tmdb.org/t/p/w185/gjXTpi4ENSkf69jtNlShoM3TdUe.jpg	O	5	2025
+s	Onmyoji	https://image.tmdb.org/t/p/w185/2tFbeZRrSnP3pUBmXU9MxAtQpLk.jpg	O	5	2023
+s	Onyx Equinox	https://image.tmdb.org/t/p/w185/lCPi4hXHjLQWv7j2TVsWoLE99Uw.jpg	O	5	2020
+s	Ookami Shoujo to Kuro Ouji	https://image.tmdb.org/t/p/w185/3Ivu5cl4B61BaF8wmjgmirOh3I7.jpg	O	5	2014
+s	Ookami-san to Shichinin no Nakama-tachi	https://image.tmdb.org/t/p/w185/9lYEfSzCvOzuwOVX8scJYKZeieo.jpg	O	5	2010
+s	Ookiku Furikabutte	https://image.tmdb.org/t/p/w185/mXj8IzaAovQGYpUujMkZ4Fe9GWO.jpg	O	5	2007
+s	Operacao Big Hero	https://image.tmdb.org/t/p/w185/oZPe5DKfxAJxo4X9TvOKxz37Q5N.jpg	O	5	2017
+s	Operación triunfo	https://image.tmdb.org/t/p/w185/8Qfq22zP5PeUKJfN5bFPFJtJz5i.jpg	O	5	2001
+s	Operação Alto Mar: Estados Unidos	https://image.tmdb.org/t/p/w185/qQcc0NlfAlZ7eLVUS14KI2ZzqlN.jpg	O	5	
+s	Operação Berlim	https://image.tmdb.org/t/p/w185/zn26BiTyU3LjQVB36ZQWtVBWseD.jpg	O	5	2016
+s	Operação Big Hero: A Série	https://image.tmdb.org/t/p/w185/oZPe5DKfxAJxo4X9TvOKxz37Q5N.jpg	O	5	2017
+s	Operação Ecstasy	https://image.tmdb.org/t/p/w185/xdeBcuCSjnuyvbR7eJLjmqk1WNW.jpg	O	5	2019
+s	Operação FBI	https://image.tmdb.org/t/p/w185/7wwo2IJZExNEDDSkvKrf2S8BBlD.jpg	O	5	2023
+s	Operação Fronteira Brasil	https://image.tmdb.org/t/p/w185/7ygmos12ltuu67GK4JJUrOh3BZy.jpg	O	5	2022
+s	Operação Fronteira- América do Sul	https://image.tmdb.org/t/p/w185/8K4q7lFzms9Zr2kEZjwdPET80dO.jpg	O	5	2020
+s	Operação Fronteira: Espanha	https://image.tmdb.org/t/p/w185/2vr7d8TH5zvefGgSOMfPlbCzlbf.jpg	O	5	2016
+s	Operação Fronteira: Estados Unidos	https://image.tmdb.org/t/p/w185/xEBVhuW7vW2btsXOIdq62Z210xt.jpg	O	5	2023
+s	Operação Fronteira: Itália	https://image.tmdb.org/t/p/w185/xomNsGRz1pOVhYM7byebVicUmSM.jpg	O	5	2024
+s	Operação Fronteira: Suécia	https://image.tmdb.org/t/p/w185/bUkxnNVzaH5q5rNqwigX3oDuzRc.jpg	O	5	2023
+s	Operação Guerra Verde	https://image.tmdb.org/t/p/w185/owls79jn4a0FLy3xt092La1zrn7.jpg	O	5	2026
+s	Operação Infiltrados	https://image.tmdb.org/t/p/w185/zCkWsKluEfBKFdgNEgqC62cwSsL.jpg	O	5	
+s	Operação Maré Negra	https://image.tmdb.org/t/p/w185/vLfBkhB20LoIdiFSIohIMnhGhgD.jpg	O	5	2022
+s	Operação Maré Negra: A Travessia Suicida	https://image.tmdb.org/t/p/w185/8Rsux9VoZLf9AGnU1mXDP9Spil2.jpg	O	5	2022
+s	Operação Naufrágios	https://image.tmdb.org/t/p/w185/cDq3rEEnF03E4X7zyt1NUWrPBJl.jpg	O	5	2021
+s	Operação Pacífico	https://image.tmdb.org/t/p/w185/mzWb2cy7iHqqYkG526YLppEEmvP.jpg	O	5	2020
+s	Operação Policial	https://image.tmdb.org/t/p/w185/mTIGVEn29vLcXMGP5sKi3WVoluJ.jpg	O	5	2012
+s	Operação Safed Sagar	https://image.tmdb.org/t/p/w185/4WY3PUTWEeyVrBHaoYmd5H3XZtU.jpg	O	5	2026
+s	Operação Transplante	https://image.tmdb.org/t/p/w185/cPGbVgQviQkQyOG8ljcGoL57Cbt.jpg	O	5	
+s	Operação Tyrant	https://image.tmdb.org/t/p/w185/nsnHc9nQ9W1Iy9QvmGThmgYRNo.jpg	O	5	2024
+s	Operação: Lioness	https://image.tmdb.org/t/p/w185/5OeI0zcsoux6VNNQzGjvDO11gHA.jpg	O	6	2023
+s	Orange	https://image.tmdb.org/t/p/w185/oxnWNFG4cSLBXJTDLOJU8ucMpmD.jpg	O	6	2016
+s	Orange County à Venda	https://image.tmdb.org/t/p/w185/rfwtyXEUqRa9SOxHoPyrReWqk7f.jpg	O	6	2022
+s	Orange Days	https://image.tmdb.org/t/p/w185/3nlKtzVxFyTxEg1U0MyClsFAbOy.jpg	O	6	2004
+s	Orange Is the New Black	https://image.tmdb.org/t/p/w185/enI85hAm51txs8jUY7PWQXR1Xm5.jpg	O	6	2013
+s	Orange Marmalade	https://image.tmdb.org/t/p/w185/kdzZQ3hLUdLfDz6Y5fYyaMzZI9N.jpg	O	6	2015
+s	Orbe Sobre os Movimentos da Terra	https://image.tmdb.org/t/p/w185/zI96XPvGOMddXAtjKPZSdNHuXTM.jpg	O	6	2024
+s	Ordinary Joe	https://image.tmdb.org/t/p/w185/fAse8siiwhuT24h0oaindlriFj8.jpg	O	6	2021
+s	Ore dake Haireru Kakushi Dungeon	https://image.tmdb.org/t/p/w185/3VNinMIgdqOoldpd5MBmul74wN8.jpg	O	6	2021
+s	Ore No Kanojo To Osananajimi Ga Shuraba Sugiru		O	6	
+s	Ore No Nounai Sentakushi Ga, Gakuen Love Comedy		O	6	
+s	Ore wa Subete o	https://image.tmdb.org/t/p/w185/gS9QZFCdgRt9tJLpTTGrx0W55Te.jpg	O	0	2024
+s	Ore wa Subete o \"Parry\" Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Narita		O	6	
+s	Ore,Twin Tail Ni Narimasu.	https://image.tmdb.org/t/p/w185/v59u59xKPg1F5RlwW8u7NIyjOEE.jpg	O	0	2014
+s	Oreimo	https://image.tmdb.org/t/p/w185/raKrlL3SRa7TBjil3Eyftd4fj5n.jpg	O	6	2010
+s	ORESUKI: Are you the only one who loves me?	https://image.tmdb.org/t/p/w185/1Rt4Lyobg82l10F3OUqNux5PtEl.jpg	O	4	2019
+s	Orgulho	https://image.tmdb.org/t/p/w185/4pEfAVMt4VJ1G1TzPDkkGBBMebP.jpg	O	6	2026
+s	Orgulho Alem da Tela	https://image.tmdb.org/t/p/w185/gIF5IRmBUZDm2s5Z8vns0qdIUl5.jpg	O	6	2021
+s	Orgulho e Familia	https://image.tmdb.org/t/p/w185/1t82iHiI1M1itN1JPyUa00TZMjo.jpg	O	6	2023
+s	Orgulho e Paixão	https://image.tmdb.org/t/p/w185/aUZxUTxAoXN5OmTLrIoEYoeHLFg.jpg	O	6	2018
+s	Orgulho e Preconceito	https://image.tmdb.org/t/p/w185/8xV9i5KwzbDXZsPQvAD07C6RB2S.jpg	O	6	1995
+s	Orgulho e Preconceito [288672]	https://image.tmdb.org/t/p/w185/8xV9i5KwzbDXZsPQvAD07C6RB2S.jpg	O	6	
+s	Orient	https://image.tmdb.org/t/p/w185/bxTq9NmHnbcBGPLonj7c9Nidwqs.jpg	O	6	2022
+s	Oriental Martial Academy	https://image.tmdb.org/t/p/w185/uwaCB4XqEFEnFGUc1Vh45Fnm8rF.jpg	O	6	2026
+s	Origem	https://image.tmdb.org/t/p/w185/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg	O	6	2022
+s	Origem /  From	https://image.tmdb.org/t/p/w185/j4DJV91VGx7eAIWPeolV0nOtT1G.jpg	O	6	2022
+s	Orphan Black	https://image.tmdb.org/t/p/w185/tjFYkWMafg71sihs1aa7IDx17aS.jpg	O	6	2013
+s	Orphan Black: Echoes	https://image.tmdb.org/t/p/w185/iz8w67Q6pJBB7JJiczA95YlHrfG.jpg	O	6	2024
+s	Os	https://image.tmdb.org/t/p/w185/iGBVdCeI2hhWGhmlNckjZV3VRdq.jpg	O	6	1977
+s	Os 100	https://image.tmdb.org/t/p/w185/cfhfcEt4bOXuVZkTC0nNBpqqiWb.jpg	O	6	2014
+s	Os 12 Jogos de Natal de Salish	https://image.tmdb.org/t/p/w185/q3JgMmtUkb8TdxXtw9YQXHI3r2S.jpg	O	6	2026
+s	Os 12 Macacos	https://image.tmdb.org/t/p/w185/lnLlxi9GcPNyLcmvt6uVipI73m5.jpg	O	6	2015
+s	Os 12 Signos de Valentina	https://image.tmdb.org/t/p/w185/ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg	O	6	2026
+s	Os 13 Fantasmas do Scooby-Doo	https://image.tmdb.org/t/p/w185/48o9m9rV3BEfltJnoGE3PEFo4cI.jpg	O	6	1985
+s	Os 20 Dias de Lázaro	https://image.tmdb.org/t/p/w185/i6S0nnk0PuNhTAvfh7PlxE062ke.jpg	O	6	2022
+s	Os 3 Lá Embaixo: Contos da Arcadia	https://image.tmdb.org/t/p/w185/6odQsKnU8d0TQfYxhLlpqRP6xyt.jpg	O	6	2018
+s	Os 39	https://image.tmdb.org/t/p/w185/bEW5D05QYGmr5S1bMGF7x66m9cX.jpg	O	6	2024
+s	Os 4 Elementos da Terra	https://image.tmdb.org/t/p/w185/aKlkXhv85rPe4uEqW6vbJXdgVYf.jpg	O	6	2026
+s	Os 4400	https://image.tmdb.org/t/p/w185/iGdBc94NFHTGH3ZlINMEeeaNOq3.jpg	O	6	2004
+s	Os 7 Ursos	https://image.tmdb.org/t/p/w185/58qB2nWpBINAhgwxduW03tuMLX.jpg	O	6	2025
+s	Os Abandonados	https://image.tmdb.org/t/p/w185/rQRzdfc0IlyiwM5HdzHdSYag9FG.jpg	O	6	2025
+s	Os Agentes Secretos de Churchill: Novos Recrutas	https://image.tmdb.org/t/p/w185/9YXiX4avHxihPo37HYd3WZEUdgc.jpg	O	6	2018
+s	Os Altruístas	https://image.tmdb.org/t/p/w185/enOhB2zy0o0P7Vn4WhK8NRsjA8J.jpg	O	6	2026
+s	Os anos novos	https://image.tmdb.org/t/p/w185/i5C8WaWBSImmQ3LgMcgbvdoL3iz.jpg	O	7	2024
+s	Os Apuros de Penélope Charmosa	https://image.tmdb.org/t/p/w185/wgEAs9s8i9qY52Ty9JheJOsN3zN.jpg	O	6	1969
+s	Os Arquivos da Doutora Brinquedos	https://image.tmdb.org/t/p/w185/11PGteuqrggHMJnTBykOiBRN6u8.jpg	O	6	2013
+s	Os Aspones	https://image.tmdb.org/t/p/w185/8uEEIUJIVlzdoYo0pGXJUsKpUT7.jpg	O	6	2004
+s	Os Assassinatos da Loja de Iogurte	https://image.tmdb.org/t/p/w185/iRxkWxg7SRUw4CCgGV9qUsyl7BT.jpg	O	6	2025
+s	Os Assassinatos de Fox Hollow: Playground de um Serial Killer	https://image.tmdb.org/t/p/w185/fwOoL5FPvCrErRinUatTfeKvEsF.jpg	O	6	2025
+s	Os Assassinatos de Gilgo Beach	https://image.tmdb.org/t/p/w185/mb1oBq4dnWI7vbX64HPXydCUj01.jpg	O	6	2026
+s	Os Assassinatos de Idaho: Pesadelo Universitário	https://image.tmdb.org/t/p/w185/2Fjgxlv2ishFAaYYZLa6jccswbq.jpg	O	6	2026
+s	Os Assassinatos de Starved Rock	https://image.tmdb.org/t/p/w185/9ozCkD6P1oEGD3LzrNkBV3dh4d1.jpg	O	6	2021
+s	Os Assassinatos de Åre	https://image.tmdb.org/t/p/w185/1TUSNZdN1HWSGDMhjre0y33y1Me.jpg	O	6	2025
+s	Os Astronautas	https://image.tmdb.org/t/p/w185/adnc6gSSbqHEGcYVWFisye0ev7v.jpg	O	6	2020
+s	Os Auditores	https://image.tmdb.org/t/p/w185/w8VTTX3EAgiizAzOBnjxPypqcNB.jpg	O	6	2024
+s	Os Ausentes	https://image.tmdb.org/t/p/w185/5RB1EzP92ex0xeNSBfEAYKKQMyG.jpg	O	6	2021
+s	Os Backyardigans	https://image.tmdb.org/t/p/w185/dIB32UlWZ81M2HDtQVp72LGq8v8.jpg	O	6	2004
+s	Os Bandidos do Tempo	https://image.tmdb.org/t/p/w185/m2GbkplDccBMxbjdCe88UdzVcFo.jpg	O	6	2024
+s	Os Bibliotecários	https://image.tmdb.org/t/p/w185/aEAKIqNsdU1cWUmQagPwpS1cvBv.jpg	O	6	2014
+s	Os Bucaneiros	https://image.tmdb.org/t/p/w185/zkAE3CknBqcFPfgrq8xSTTqVUfh.jpg	O	6	2023
+s	Os Busbys		O	6	
+s	Os Busbys + 5	https://image.tmdb.org/t/p/w185/zS1XUtGY2ASbvB6oYXuPFiwsynQ.jpg	O	6	2016
+s	Os Bórgias	https://image.tmdb.org/t/p/w185/kGCigVew4gZAwAvYrDnPJWX2L1y.jpg	O	6	2011
+s	Os Cadetes Mech	https://image.tmdb.org/t/p/w185/gajhxRliZwOfqucq57V5sVQacGR.jpg	O	6	2023
+s	Os Caminhos de Jesus	https://image.tmdb.org/t/p/w185/ndKhTdXTm6HKlI9G1eC75Oy7soJ.jpg	O	6	2022
+s	Os Camundongos Aventureiros	https://image.tmdb.org/t/p/w185/fyIJqOgVcQxf1Py5qdgcYDd8xZF.jpg	O	6	1998
+s	Os Canibais de Baton Rouge	https://image.tmdb.org/t/p/w185/qgNXcbv6xltosYn3ZEoeBD8uvMw.jpg	O	6	2023
+s	Os Caras de Pau		O	6	2010
+s	Os Caras Malvados No Pedaço	https://image.tmdb.org/t/p/w185/2MwexoT6ErCY8CBe80dBEV866oF.jpg	O	6	2025
+s	Os Casagrandes	https://image.tmdb.org/t/p/w185/25hN3OoVBkUd0nTkXnJCJnieRhe.jpg	O	6	2019
+s	Os Casos de Harry Hole	https://image.tmdb.org/t/p/w185/xIQKtBSUJhlz2Jl9TsXEI0iZMgu.jpg	O	6	2026
+s	Os Cavaleiros de Castelcorvo	https://image.tmdb.org/t/p/w185/meLz43OqTnlxXuhyc7i4rROOIEa.jpg	O	6	2020
+s	Os Cavaleiros do Zodiaco	https://image.tmdb.org/t/p/w185/e4cC6W5sSAKE8lQYRBTqU9jfdya.jpg	O	6	1986
+s	Os Cavaleiros do Zodiaco Alma de Ouro	https://image.tmdb.org/t/p/w185/39qqUS2EDpiYGfkshiUZ69K61Uq.jpg	O	6	2015
+s	Os Cavaleiros do Zodiaco Omega	https://image.tmdb.org/t/p/w185/nMmq4AG9Vve3jA9wGHFhm9ezMHI.jpg	O	6	2012
+s	Os Cavaleiros do Zodíaco - Saga do Santuário	https://image.tmdb.org/t/p/w185/3nEe4PCafQpKYaSdkKTyAaTw16H.jpg	O	6	1994
+s	Os Cavaleiros do Zodíaco: A Saga de Hades	https://image.tmdb.org/t/p/w185/8nCfBKaGVftgH65FpKoGFIUNOob.jpg	O	6	2002
+s	Os Cavaleiros do Zodíaco: Saint Seiya	https://image.tmdb.org/t/p/w185/j39p6zfHETY2O8nakbOHcwcMxay.jpg	O	6	2019
+s	Os Cavaleiros do Zodíaco: The Lost Canvas	https://image.tmdb.org/t/p/w185/2KFlvSkrPVj64PGDzdCYPTiTiMg.jpg	O	6	2009
+s	Os Caça-Fantasmas	https://image.tmdb.org/t/p/w185/6RjSQGuqwY2kqpNN7ibono0e1Cc.jpg	O	6	1986
+s	Os Caçadores de Peles	https://image.tmdb.org/t/p/w185/mrA9N93ngXPPmqXjZdPveEKLiLw.jpg	O	6	2024
+s	Os Celtas: A História Não Contada	https://image.tmdb.org/t/p/w185/hKfiEONp0FU0rZBbzJlkLLr03c9.jpg	O	6	2022
+s	Os Choroes	https://image.tmdb.org/t/p/w185/o91QM6raK7Tng4NBmLP5mkz8RMx.jpg	O	6	2012
+s	Os Contatinhos de Lauren	https://image.tmdb.org/t/p/w185/qseiaPdb5gtgig64uDwDiM3Rl5o.jpg	O	6	2021
+s	Os Coroas da Goldie		O	6	2021
+s	Os Corretores de Beverly Hills	https://image.tmdb.org/t/p/w185/8LmR7E020KAKNPJr1mXnuUKZQUK.jpg	O	6	2022
+s	Os Corretores de Londres		O	6	2024
+s	Os Crimes da Nossa Mãe	https://image.tmdb.org/t/p/w185/7hLmyXBMHd2ISVuzFE7bL4EtBSY.jpg	O	6	2022
+s	Os Desafios de Hailey	https://image.tmdb.org/t/p/w185/p2WVhevcAsDUffw4pxDY3KYVf4j.jpg	O	6	2023
+s	Os Desajustados de Seul	https://image.tmdb.org/t/p/w185/Ak9Jot1xhAyzMMuUxxEMMHxYirL.jpg	O	6	2024
+s	Os Desaparecidos	https://image.tmdb.org/t/p/w185/yZnR6EccMv4Evcady5M8MSzAmuq.jpg	O	6	2014
+s	Os Dez Bravos de Sanada	https://image.tmdb.org/t/p/w185/qGyypl0Kkk7GkZPVUSrEOLEOo1B.jpg	O	6	2026
+s	Os Dez Mandamentos	https://image.tmdb.org/t/p/w185/lRrp8GgujG7d55KJvJq29JP83oW.jpg	O	6	2015
+s	Os Dias Eram Assim	https://image.tmdb.org/t/p/w185/1iWnIzOZp29wBltXMW7tXJGskht.jpg	O	6	2017
+s	Os Dinossauros	https://image.tmdb.org/t/p/w185/wdpc2htHKoUX42rQNCmlRQ1dMGn.jpg	O	6	2026
+s	Os Donos do Jogo	https://image.tmdb.org/t/p/w185/jwPI58JAidRzzbUI0j8uUu2rsyy.jpg	O	6	2025
+s	OS DOOMIES	https://image.tmdb.org/t/p/w185/8gGP5wpMKnFlyOMwzMbnI6xFzbd.jpg	O	4	2026
+s	Os Eleitos	https://image.tmdb.org/t/p/w185/5rSQctPhQl2gp7cbtxSHrnzTIyP.jpg	O	6	2023
+s	Os Empoderados	https://image.tmdb.org/t/p/w185/2yqo5H0XvQEw93UjLE27dXHCRhW.jpg	O	6	2020
+s	Os Encanadores da Casa Branca	https://image.tmdb.org/t/p/w185/o2u2xxBheItpP2m1KQgxaPRqxs8.jpg	O	6	2023
+s	Os Enviados	https://image.tmdb.org/t/p/w185/rCuFMVR6Tovsl8VlTzrJn4Njqk6.jpg	O	6	2021
+s	Os Escolhidos à Prova De Tudo Com Bear Grylls	https://image.tmdb.org/t/p/w185/cqphtX3b4tw1yG99EfVplMNjVgR.jpg	O	6	2026
+s	Os Experientes	https://image.tmdb.org/t/p/w185/jLTnJKOaqU85WQrzcj9fvEVYsNR.jpg	O	6	2015
+s	Os Fantasmas de Devil Perch	https://image.tmdb.org/t/p/w185/guYMRvZ9iP5W2i7ZYUroYQhn70m.jpg	O	6	2022
+s	Os Farad	https://image.tmdb.org/t/p/w185/gQz5Tg8HqBCTDWlYQr1WBjRPhiZ.jpg	O	6	2023
+s	Os Feiticeiros Além de Waverly Place	https://image.tmdb.org/t/p/w185/t58lEFxngZI97YOdvwTTtyISePl.jpg	O	6	2024
+s	Os Feiticeiros de Waverly Place	https://image.tmdb.org/t/p/w185/ifRCJhpboIIVN0CJxLNmj3jSp42.jpg	O	6	2007
+s	Os Filhos da Guerra	https://image.tmdb.org/t/p/w185/oBhYrLLovdTvKziAICAQHtixh53.jpg	O	6	2013
+s	Os Filhos de Sam: Loucura e Conspiração	https://image.tmdb.org/t/p/w185/qpu7dSBQtTZv3FrdnoBnkraimPU.jpg	O	6	2021
+s	Os Flintstones	https://image.tmdb.org/t/p/w185/kJpL6zkMyoN0CuoPKftWxEJ6Y9T.jpg	O	6	1960
+s	Os Flintstones Kids	https://image.tmdb.org/t/p/w185/coPJGBQovvmqoPiCG6v0jKzVBtI.jpg	O	6	1986
+s	Os Franceses	https://image.tmdb.org/t/p/w185/udkyex5JeqyCxGmWqsWzHrTx8ef.jpg	O	6	2022
+s	Os Gigantes	https://image.tmdb.org/t/p/w185/3grNms2qokoFaNIakTeMizAgazK.jpg	O	6	1979
+s	Os Goldbergs	https://image.tmdb.org/t/p/w185/7QhULsJ0eXq3fhpGYuGifbfWy1I.jpg	O	6	2013
+s	Os Golpistas de Tóquio	https://image.tmdb.org/t/p/w185/wjHt1RVKEMnvMPTvSFcD8IIcsYL.jpg	O	6	2024
+s	Os Grandiosos Irmãos Robôs	https://image.tmdb.org/t/p/w185/wNr1cBonUKx6yE8VhhTdLvhkJd9.jpg	O	6	2022
+s	Os Guardiões da Nação	https://image.tmdb.org/t/p/w185/vfB0gqmkpdO6eRCTkyPo6f2fPrL.jpg	O	6	2025
+s	Os Guerreiros Wasabi	https://image.tmdb.org/t/p/w185/9mQCSUFpVTMtFGeGYLVeOZbyoQp.jpg	O	6	2011
+s	Os Hassums	https://image.tmdb.org/t/p/w185/lwT5evaWzo9xd7aBkmE4FsJ4dhr.jpg	O	6	2024
+s	Os Herculóides	https://image.tmdb.org/t/p/w185/3iFfmsPNDD2QTdk3odqwDVtGqM2.jpg	O	6	1967
+s	Os Herdeiros da Terra	https://image.tmdb.org/t/p/w185/npe2Z02oExWu0x1febUqcbXsY78.jpg	O	6	2022
+s	Os Ho-ho-límpicos	https://image.tmdb.org/t/p/w185/AvtH8f6ApJNayoJzBeyNRKktb6j.jpg	O	6	1977
+s	Os Homens que Venderam a Copa do Mundo	https://image.tmdb.org/t/p/w185/iWvPpwaXNdXwTfq9PruTrl3eY9h.jpg	O	6	2021
+s	Os Homens São de Marte... E é pra Lá que Eu Vou	https://image.tmdb.org/t/p/w185/l09q9RlH98wGgywo4pMHDF0TP3O.jpg	O	6	2014
+s	Os Horrores de Dolores Roach	https://image.tmdb.org/t/p/w185/mmwxbwHJI83pyBI0dTUUTAapkit.jpg	O	6	2023
+s	Os Imortais do Brasil	https://image.tmdb.org/t/p/w185/AgdmdVj1jQXoBpcEaAB0iLNITqJ.jpg	O	7	2019
+s	Os Indomáveis	https://image.tmdb.org/t/p/w185/4z0E3h9ed9HpmcxlaJerfvapm9I.jpg	O	7	2019
+s	Os Inocentes	https://image.tmdb.org/t/p/w185/8zPUEKHGx8UvqdyPAMOpaxlQuB7.jpg	O	7	1974
+s	Os Invencíveis CarrosMonstros	https://image.tmdb.org/t/p/w185/16aRqo4WLrCXngc8NJH5ria0UeN.jpg	O	7	2024
+s	Os Irmãos Esquizofrênicos	https://image.tmdb.org/t/p/w185/kMTPltwLpDyKgf56xeiu99PEf9R.jpg	O	7	2024
+s	Os Irmãos Grimm e as Facetas do Horror	https://image.tmdb.org/t/p/w185/lmwK3t35OFht8zQQ1XvWWwgQn9P.jpg	O	7	2024
+s	Os Irmãos Kaulitz	https://image.tmdb.org/t/p/w185/kkEuki84F9VBK5uTChcCnXwmD5y.jpg	O	7	2024
+s	Os Irmãos Tagusari	https://image.tmdb.org/t/p/w185/m6UmAAt2X39j6KWeIsATEX2O5qu.jpg	O	7	2026
+s	Os Irmãos Tate: Império Tóxico	https://image.tmdb.org/t/p/w185/4C3R2RzyZTAKwHPq0A2cpKOg7qK.jpg	O	7	2026
+s	Os Irregulares de Baker Street	https://image.tmdb.org/t/p/w185/gP7bD2RpKdCAGmeu5W7fHgCeMrK.jpg	O	7	2021
+s	Os Jetsons	https://image.tmdb.org/t/p/w185/o0QVwZr7fDPQKF36HWt44mPrweL.jpg	O	7	1962
+s	Os Jovens Titãs	https://image.tmdb.org/t/p/w185/bZS7cQL9cswzg6eqCuFEAlx3be7.jpg	O	7	2013
+s	Os Jovens Titãs em Ação!	https://image.tmdb.org/t/p/w185/7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg	O	7	2013
+s	Os Julgamentos de Karen Read	https://image.tmdb.org/t/p/w185/hDlEoxu0sX5vz2PB26vreBREhjB.jpg	O	7	2026
+s	Os Kabanes da Estação de Ferro	https://image.tmdb.org/t/p/w185/5Iw4PGoSxJCAoFqmOa3ZnPWS5jY.jpg	O	7	2016
+s	Os Ladrões de Diamante	https://image.tmdb.org/t/p/w185/pXUNmfwhljeDe8ZIP3B09sJeTgp.jpg	O	7	2025
+s	Os Lobos da Ilha de Vancouver	https://image.tmdb.org/t/p/w185/5BQYk4ZKd4KbwwYUiRwdlUkDDjt.jpg	O	7	2022
+s	Os Lucros do Amor	https://image.tmdb.org/t/p/w185/r4VtSiGDlV3ElFRFQP358bABUWE.jpg	O	7	2024
+s	Os Mais Procurados do Mundo	https://image.tmdb.org/t/p/w185/dDaIGQvHHP4xixwqwhgwn8WMZx.jpg	O	7	2020
+s	Os Manos do Além: Quando as Luzes se Apagam		O	7	2021
+s	Os Mares da Arábia	https://image.tmdb.org/t/p/w185/8vZJBeaQrPvG8tfB2fT6vAD4Jrw.jpg	O	7	2018
+s	Os Mestres da Fritura	https://image.tmdb.org/t/p/w185/la4KfrDkxkMtjN2uojL5ILCugtu.jpg	O	7	2021
+s	Os Misteriosos Raptos em Iowa	https://image.tmdb.org/t/p/w185/bMhaodR49njVG6qf5oTJkskm8Es.jpg	O	7	2024
+s	Os Mistérios da Civilização Maia	https://image.tmdb.org/t/p/w185/sfQS9bI0GBzQ9z4DtDvWj1SktR0.jpg	O	7	2019
+s	Os Mistérios de Frajola e Piu-Piu	https://image.tmdb.org/t/p/w185/9fl17M121Vup0nPrYlmBxXbDM32.jpg	O	7	1995
+s	Os Mistérios de Rock Island	https://image.tmdb.org/t/p/w185/OWeBj7yLnbfKgAWrzKAM3Y9DLs.jpg	O	7	2022
+s	Os Montaner	https://image.tmdb.org/t/p/w185/3a6O3S52v3t3pY3rVD61y3Qb64Y.jpg	O	7	2022
+s	Os Mosqueteiros	https://image.tmdb.org/t/p/w185/3UTWiRm4AvtjVB5Pq3koIILB5c2.jpg	O	7	2014
+s	Os Mutantes: Caminhos do Coração	https://image.tmdb.org/t/p/w185/74Y6IWQpjbDnCvNwbQvCJfkJY2b.jpg	O	7	2008
+s	Os Mãos de Vaca	https://image.tmdb.org/t/p/w185/phQiQNQWtVvZGjxjstA2YFZbmyw.jpg	O	7	2021
+s	Os Médicos da Face	https://image.tmdb.org/t/p/w185/1BeRx2cEXt8275sEoSxdg3yKUyA.jpg	O	7	2024
+s	Os Normais	https://image.tmdb.org/t/p/w185/1ULaMBSsEB3jArOe19jxgJvpW8N.jpg	O	7	2001
+s	Os Novos Filmes do Scooby-Doo	https://image.tmdb.org/t/p/w185/i3FFCnNO9Dztzp64KpZ4OyCuiGT.jpg	O	7	1972
+s	Os Oblongs	https://image.tmdb.org/t/p/w185/t3lWrSxrPC2nqlkqUlFq5Xngx14.jpg	O	7	2001
+s	Os Originais	https://image.tmdb.org/t/p/w185/j4YEHjh1t9mHpdDwbqLCc04xBMY.jpg	O	7	2013
+s	Os Osbournes: Investigação Paranormal	https://image.tmdb.org/t/p/w185/j47eNlkPT7VfeHvTjhfMYAWs86W.jpg	O	7	2020
+s	Os Outros	https://image.tmdb.org/t/p/w185/qXeqUSGQi7Ld91t1xpJGy12laY7.jpg	O	7	2023
+s	Os Pacientes do Dr. García	https://image.tmdb.org/t/p/w185/vs09R7Df9IROpWP9NVBz6AsWZSF.jpg	O	7	2023
+s	Os Padrinhos Mágicos	https://image.tmdb.org/t/p/w185/kyChA2gNT2TH76RuKAj0ysNA2Ag.jpg	O	7	2001
+s	Os Padrinhos Mágicos: Mais Mágicos Que Nunca	https://image.tmdb.org/t/p/w185/zpENUVs55Y4FuAUDaST1cNXvISK.jpg	O	7	2022
+s	Os Padrinhos Mágicos: Um Novo Desejo	https://image.tmdb.org/t/p/w185/kVuPqsumivP3BIIcVi15iCtIRmI.jpg	O	7	2024
+s	Os Parques Nacionais Mais Fascinantes do Mundo	https://image.tmdb.org/t/p/w185/4jDsKHRBhqVPDgFeE7GSpDuP3U1.jpg	O	7	2022
+s	Os Parças: A Série	https://image.tmdb.org/t/p/w185/iDTqTvUg8CdHnLqulQ2cbG5HFqi.jpg	O	7	2024
+s	Os Pecados de Kujo	https://image.tmdb.org/t/p/w185/t9MMKbTZClTbVL2w7yJ1ikV6g0U.jpg	O	7	2026
+s	Os Pequenos Johnstons	https://image.tmdb.org/t/p/w185/xCQrPnMdvytlfp4EvbGGvFOv6ty.jpg	O	7	2015
+s	Os Pilares da Terra	https://image.tmdb.org/t/p/w185/y5dmLPeukiA56kR3aBFIx5AnMO8.jpg	O	7	2010
+s	Os Pinguins de Madagascar	https://image.tmdb.org/t/p/w185/A48Shigo8YLltGphCfOBbvgCOti.jpg	O	7	2008
+s	Os Pioneiros	https://image.tmdb.org/t/p/w185/iPbWZcxiuMyzcoKjE7tzImyPpt.jpg	O	7	1974
+s	Os Piores Ex	https://image.tmdb.org/t/p/w185/92QUDVsbIsgomngpBGg7ed68AE.jpg	O	7	2024
+s	Os Protetores	https://image.tmdb.org/t/p/w185/r6Uy7MPfaytUtkse7Yhhgjxh1Z1.jpg	O	7	2022
+s	Os Pássaros Feridos	https://image.tmdb.org/t/p/w185/p25c2VDICQWpjFQXm3OSsBCIQO5.jpg	O	7	1983
+s	Os Quatro da Candelária	https://image.tmdb.org/t/p/w185/6VTWJnoWFFSOF8EdP9PvhShNj6N.jpg	O	7	2024
+s	Os Quatro Fantásticos	https://image.tmdb.org/t/p/w185/7xyp553ENk5Jbw2iADHaeRdTLEB.jpg	O	7	1967
+s	Os Quebradores da Banca	https://image.tmdb.org/t/p/w185/v6ElHlBnmwE7PBD5nZtQUaxEcXr.jpg	O	7	2024
+s	Os Queridinhos de Byron Bay	https://image.tmdb.org/t/p/w185/pSryd0p4sJry2NJTwV8g9znQcuB.jpg	O	7	2022
+s	Os Refens do Professor Hiiragi	https://image.tmdb.org/t/p/w185/ggmfQz1r0uVxLCqEN6TcjOVWMg9.jpg	O	7	2019
+s	Os Reinos da Ruina	https://image.tmdb.org/t/p/w185/kWSXGzg9DXxq8ijjCJQeDWhF6y9.jpg	O	7	2023
+s	Os Reis da Selva	https://image.tmdb.org/t/p/w185/kPyPsHRv6kHcXGrwfWGtkRaPG1u.jpg	O	7	2018
+s	Os Reis da Sucata	https://image.tmdb.org/t/p/w185/8KQJH2Tb2CvrhICwKDl1Rg4deLV.jpg	O	7	2015
+s	Os Reis de Tupelo Crime e Conspiração nos Estados Unidos	https://image.tmdb.org/t/p/w185/u83xxguH3UGOiQjqUmlbGjOidXW.jpg	O	7	2024
+s	Os Reis do Arpão	https://image.tmdb.org/t/p/w185/nwtQB9gGGQEuRLppFJghgzuJbQb.jpg	O	7	2025
+s	Os Reis do Esgoto	https://image.tmdb.org/t/p/w185/1jB4tpR6COZ0VAsfR2Hv4gf9nsb.jpg	O	7	2023
+s	Os Ricos Também Choram	https://image.tmdb.org/t/p/w185/crBJLtDQxZbf4RYDGRVBnCCjAM5.jpg	O	7	2022
+s	Os Roni	https://image.tmdb.org/t/p/w185/9O8DFjqGvfQtreIE3HlVKTHVQ7q.jpg	O	7	2019
+s	Os Runarounds: Música e Sonhos	https://image.tmdb.org/t/p/w185/mCvGv54KwvIqiPXStDF9riMM79T.jpg	O	7	2025
+s	Os Segredos da Bíblia	https://image.tmdb.org/t/p/w185/oHsqXPrQ0LojChMvoGIwNKMJsT3.jpg	O	7	2013
+s	Os Segredos das Piramides		O	7	
+s	Os Segredos de Anna	https://image.tmdb.org/t/p/w185/aOtJnvizGnLl9H5q8JF3lE2E9Lj.jpg	O	7	2021
+s	Os Segredos de Manscheid	https://image.tmdb.org/t/p/w185/kb3wgQK3E0j0BDLq0g8uj7OaY2y.jpg	O	7	2019
+s	Os Segredos de Tutancamon	https://image.tmdb.org/t/p/w185/eFeB2aaLvuzOmryzI9mnVeYvlym.jpg	O	7	2018
+s	Os Segredos do Everest	https://image.tmdb.org/t/p/w185/rZElCBXuoNbg3RUzQ0HATGlfgJO.jpg	O	7	2020
+s	Os Segredos do Zoológico	https://image.tmdb.org/t/p/w185/h0RoyEirZ05R3NS45gYgsGiUmts.jpg	O	7	2018
+s	Os Sem Nome	https://image.tmdb.org/t/p/w185/mL4hwyK7y9wtvGFV9iSEA6StVc6.jpg	O	7	2025
+s	Os Sete Monstrinhos	https://image.tmdb.org/t/p/w185/2g1OExRxc434Kee2nl7Hu36yxKM.jpg	O	7	2000
+s	Os Sete Pecados Capitais	https://image.tmdb.org/t/p/w185/lfpXaHTiwV63RzOheV1GFKdpikL.jpg	O	7	2014
+s	Os Sete Pecados Capitais - Nanatsu no Taizai	https://image.tmdb.org/t/p/w185/aJnmS9S3m6BsSnzMNEnF0KPl9PC.jpg	O	7	2023
+s	Os Sete Relógios de Agatha Christie	https://image.tmdb.org/t/p/w185/szEJIki7VYdL64oDGreHabNJ3w4.jpg	O	7	2026
+s	Os Simpsons	https://image.tmdb.org/t/p/w185/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg	O	7	1989
+s	Os Smurfs	https://image.tmdb.org/t/p/w185/uXLeMyXWvzihqvtPtnHDJpWz8VD.jpg	O	7	1981
+s	Os Substitutos	https://image.tmdb.org/t/p/w185/f8cwjNKx6eFiD4fuRWte3hIwNOR.jpg	O	7	2006
+s	Os Suburbanos	https://image.tmdb.org/t/p/w185/9hsq6C2BYFuvPI4Sy0dOxcmatVF.jpg	O	7	2015
+s	Os Super Patos	https://image.tmdb.org/t/p/w185/uSzDkvweaylvregFTGlklH84FEW.jpg	O	7	1996
+s	Os Supercães e Seus Extraordinários Trabalhos	https://image.tmdb.org/t/p/w185/jAz3aEHmg0eF7ORd09GfptOQguY.jpg	O	7	2019
+s	Os SUPERtontos	https://image.tmdb.org/t/p/w185/6M6XU0q3ICvu3lBUI37OLqgUebi.jpg	O	7	2026
+s	Os Sustos Ocultos de Frankelda	https://image.tmdb.org/t/p/w185/kV09Ni2ua20Z5C3xcpLBL9rFVS.jpg	O	7	2021
+s	Os Testamentos: Das Filhas de Gilead	https://image.tmdb.org/t/p/w185/dhi40N2CduH1nCCVH9chOYelkya.jpg	O	7	2026
+s	Os Thundermans	https://image.tmdb.org/t/p/w185/q32EqsRxbDIB3mEjTGhPTu0Ho4X.jpg	O	7	2013
+s	Os Thundermans: Disfarçados	https://image.tmdb.org/t/p/w185/sdXP4dZggPUsYK3CoQxZuTc0hrW.jpg	O	7	2025
+s	Os Top Dez dos Anos 80	https://image.tmdb.org/t/p/w185/mp3N2jSCD5TcY1uzkdXcpEhel5G.jpg	O	7	2022
+s	Os Topuria	https://image.tmdb.org/t/p/w185/fjajtHv0GTW7ttXcUH2tgRKw1yI.jpg	O	7	2026
+s	Os Trapalhoes	https://image.tmdb.org/t/p/w185/uqJMXTxNJQiGpHxnKKSwgQTxRwu.jpg	O	7	2017
+s	Os Ursinhos Gummi	https://image.tmdb.org/t/p/w185/4pzGUvLzXciL1hCPLJREG2qMKB.jpg	O	7	1985
+s	Os Vingadores Unidos	https://image.tmdb.org/t/p/w185/tCyp6aqOhqGxg6dU0OOIPhOAAne.jpg	O	7	2013
+s	Os Vingadores: A Série	https://image.tmdb.org/t/p/w185/4bHsmuX3ZRHfvX70FB0jkwRdPrU.jpg	O	7	1999
+s	Os Vingadores: Os Super-Heróis Mais Poderosos da Terra	https://image.tmdb.org/t/p/w185/iiYtIM23iBJoN79meqIUapdZKwX.jpg	O	7	2010
+s	Os Vivos e os Mortos	https://image.tmdb.org/t/p/w185/4kJiovG4k5Mv4i3MgCDIOZm0mbS.jpg	O	7	2016
+s	Os Westies: Donos do Oeste	https://image.tmdb.org/t/p/w185/q4Ocoow9CD4HOvHCUNUMsFH22A5.jpg	O	7	2026
+s	Os Winchesters	https://image.tmdb.org/t/p/w185/oR3HR0UOSRZH4Idgst6yvdSBYiN.jpg	O	7	2022
+s	Os Últimos Dias de Ptolemy Grey	https://image.tmdb.org/t/p/w185/vevgBVsunx9wjRW0JKy3BazI5rX.jpg	O	7	2022
+s	Os Últimos Lenhadores		O	7	2024
+s	Osamake: Romcom Where the Childhood Friend Won’t Lose		O	7	
+s	Oshiete! Galko-chan	https://image.tmdb.org/t/p/w185/tfJyraGn18xflxW9Oh7Xma0Ew2N.jpg	O	7	2016
+s	Osmar, a Primeira Fatia do Pão de Forma - A Série	https://image.tmdb.org/t/p/w185/bChQyjEf1i9GfwhkG0NlUTn0txQ.jpg	O	7	2013
+s	Osmosis	https://image.tmdb.org/t/p/w185/6Icp1ZemXeyzvqNe7xP3f8HVhzw.jpg	O	7	2019
+s	Ossans Love	https://image.tmdb.org/t/p/w185/c5RC0Iv3NLJmvsZmwNdJPOW5HIg.jpg	O	7	
+s	Ossans Love In the Sky	https://image.tmdb.org/t/p/w185/5KQyQyJR28CyXS1nrGSy6MJwixu.jpg	O	7	2019
+s	Ossans Love Returns	https://image.tmdb.org/t/p/w185/4l73v45bSTyKDzOttID5FXZoZAm.jpg	O	7	2024
+s	Oswaldo	https://image.tmdb.org/t/p/w185/qU3bnWMQZ4uaXhZirBYCUXSRo9S.jpg	O	7	2017
+s	Otome Yokai Zakuro	https://image.tmdb.org/t/p/w185/qQWY4n8wWKnwf92p8bgGGAIb4JO.jpg	O	7	2010
+s	Otona no Bouguya-san	https://image.tmdb.org/t/p/w185/ryMkIrCbXgIxOl4tBfCMQsHI131.jpg	O	7	2018
+s	Ou Tudo ou Nada de Novo	https://image.tmdb.org/t/p/w185/6i8k9rG3O13WXY1aQyDsUF166Nl.jpg	O	7	2023
+s	Our Dating Sim	https://image.tmdb.org/t/p/w185/sCQ74gIlK24y0RyCYCwQtQdYz20.jpg	O	7	2023
+s	Our Dating Story: The Experienced You and The Inexperienced Me	https://image.tmdb.org/t/p/w185/cDQNufHL8ETvqVE3GESOAvRAau2.jpg	O	7	2023
+s	Our Kind of People	https://image.tmdb.org/t/p/w185/qhXFRWEn8u24eYwujk9PfLLB7uS.jpg	O	7	2021
+s	Our Last Crusade or the Rise of a New World	https://image.tmdb.org/t/p/w185/wCL3MkW9QNnBKpeFC9O3i0mpiIb.jpg	O	7	2020
+s	Our love has always been 10 centimeters apart.		O	7	
+s	Our Movie	https://image.tmdb.org/t/p/w185/admzXwEKzaRYNMbPrH9R6Upet9l.jpg	O	7	2025
+s	Our Skyy	https://image.tmdb.org/t/p/w185/igYi93HONBaqgUaZnbOQiZ0SSRb.jpg	O	7	2023
+s	Our Skyy 2	https://image.tmdb.org/t/p/w185/igYi93HONBaqgUaZnbOQiZ0SSRb.jpg	O	7	2023
+s	Ouran High School Host Club	https://image.tmdb.org/t/p/w185/rd6QqoO7mOqrfOWiSEa6XL9Jqlv.jpg	O	8	2006
+s	Ourika: Cidade em Chamas	https://image.tmdb.org/t/p/w185/48XmWHwgVAUYzr1NHjtju8NC7m.jpg	O	8	2024
+s	Ouro e Sangue	https://image.tmdb.org/t/p/w185/aJpsyLNDKuVxMKKoG1bQ8AA9781.jpg	O	8	2015
+s	Ouro Verde	https://image.tmdb.org/t/p/w185/3gEzmkYPuDAZgcpW5XWzj38Qg1E.jpg	O	8	2017
+s	Ousama Ranking	https://image.tmdb.org/t/p/w185/gaK5RosxmhRAtE2sX757dyICLJM.jpg	O	8	2021
+s	Ousama Ranking Yuuki no Takarabako	https://image.tmdb.org/t/p/w185/wAtODapry9fYXhvqYvSOdmExvDc.jpg	O	8	2023
+s	OUT THERE Crimes of the Paranormal	https://image.tmdb.org/t/p/w185/cv3gYu0yeVfhzLBqtXqb8d7oFh4.jpg	O	4	2024
+s	Outback Opal Hunters	https://image.tmdb.org/t/p/w185/meiKHEpU5YzjruDdxLHHXL0YKkC.jpg	O	8	2018
+s	Outbreak	https://image.tmdb.org/t/p/w185/2qMooSzgxNjRyOzyIvTabtPK6QK.jpg	O	8	2020
+s	Outbreak Company	https://image.tmdb.org/t/p/w185/4MaUA0UCsXAgCLtWLQIm8XMz2Ax.jpg	O	0	2013
+s	Outcast	https://image.tmdb.org/t/p/w185/x6ZCpAPDTAHuNxBGq5nU4nqpfYA.jpg	O	8	2016
+s	Outer Banks	https://image.tmdb.org/t/p/w185/ovDgO2LPfwdVRfvScAqo9aMiIW.jpg	O	8	2020
+s	Outer Range		O	8	
+s	Outlander	https://image.tmdb.org/t/p/w185/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg	O	8	2014
+s	Outlander: Blood of My Blood	https://image.tmdb.org/t/p/w185/1pGBdq4ssO2p5H2WFMlADH6pwZ6.jpg	O	8	2025
+s	Outra Vez Você		O	8	2019
+s	Outra Vida	https://image.tmdb.org/t/p/w185/r4kUGt0H6A3IMbhvWfC1EA2HqR8.jpg	O	8	2019
+s	Over There	https://image.tmdb.org/t/p/w185/u9bB7TKDuBn9N0vZcmOqMuCOcjX.jpg	O	8	2005
+s	Overgeared	https://image.tmdb.org/t/p/w185/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg	O	8	2026
+s	Overlord	https://image.tmdb.org/t/p/w185/7kOBPcfhmmfJxIXwJXSeuKM9BID.jpg	O	8	2015
+s	OVERTAKE!	https://image.tmdb.org/t/p/w185/1zFJhJjiZFKOPgKmAxB4vCAaeTN.jpg	O	4	2023
+s	Ovos Verdes e Presunto		O	8	
+s	Oxen	https://image.tmdb.org/t/p/w185/cXyxQzpePUHvnB5WDwaYoLogKK1.jpg	O	8	2023
+s	Oxygen The Series	https://image.tmdb.org/t/p/w185/cS1aPtFiitrIrqUWQ6Pc5EHS7A8.jpg	O	8	2020
+s	Oxytoxin (Ocitocina)	https://image.tmdb.org/t/p/w185/uYkp6LvjRLbwTGEiUiOFTk9g5UQ.jpg	O	8	2026
+s	Oz	https://image.tmdb.org/t/p/w185/oTQ9PUnCgf9CimYeWuDGp8iaT07.jpg	O	8	1997
+s	Ozark	https://image.tmdb.org/t/p/w185/epUO5w9nRmozR0iWCFwChT3ha6j.jpg	O	8	2017
+s	Órfãos da Terra	https://image.tmdb.org/t/p/w185/bqaYLCvamLZXv4TxwfssxHXJPSd.jpg	O	8	2019
+s	Óvnis: Investigação Secreta	https://image.tmdb.org/t/p/w185/nvg32rnkTLvc6sU2CPv9FlhoCaj.jpg	O	8	2019
+s	Ōoku: Por Dentro do Castelo	https://image.tmdb.org/t/p/w185/4G1xzjLfI9ZMNb3gSPm89fnEl3o.jpg	O	8	2023
+s	【OSHI NO KO】	https://image.tmdb.org/t/p/w185/wXNebTabVlyeRh77uozHWBqbMao.jpg	O	8	2023

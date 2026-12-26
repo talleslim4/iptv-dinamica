@@ -1,0 +1,50 @@
+s	A.D. Police: To Serve and Protect	https://image.tmdb.org/t/p/w185/xh895Mq6cSxdlA5UFqPbNcaF7kJ.jpg	A	5	1999
+s	Angel: O Caça Vampiro	https://image.tmdb.org/t/p/w185/lBK9QsM7yxDS0tMtjZy0R0HhkGV.jpg	A	8	1999
+s	Batman do Futuro	https://image.tmdb.org/t/p/w185/eZBw3lSgGVXnONV5BDhyVcD02aj.jpg	B	1	1999
+s	Betty, a Feia	https://image.tmdb.org/t/p/w185/iEBOiXiDGaxVR6w8aKgG5MEusuO.jpg	B	2	1999
+s	Blue Gender	https://image.tmdb.org/t/p/w185/e1fkIjgSiFvW3edqtG9sSaurcFI.jpg	B	3	1999
+s	Bob Esponja Calça Quadrada	https://image.tmdb.org/t/p/w185/yXrtQINkVRyNmfUQFyVG2LuoTqm.jpg	B	3	1999
+s	Bob, o Construtor	https://image.tmdb.org/t/p/w185/6JdTZ7OlXeTjYirkb4pBWytRXtK.jpg	B	3	1999
+s	Bucky	https://image.tmdb.org/t/p/w185/ruxIv3RTec4QQkm3iMGnJgZjn52.jpg	B	4	1999
+s	Caixa de Jogos	https://image.tmdb.org/t/p/w185/2c21wyHeCk4ugZSSgYpMOV6CTaa.jpg	C	0	1999
+s	Caçadora de Relíquias	https://image.tmdb.org/t/p/w185/fw79cufwWId7b1KZmwONyutytoS.jpg	C	1	1999
+s	Chiquinha Gonzaga	https://image.tmdb.org/t/p/w185/3iV3rs2Gcmm7N4HxB8dlAQhyyJ4.jpg	C	3	1999
+s	Coragem, o Cão Covarde	https://image.tmdb.org/t/p/w185/yLn8nI9Ec3LZ1WflYxo9MjF4BBg.jpg	C	5	1999
+s	Digimon	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Digimon Digital Monsters	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Digimon Zero Two	https://image.tmdb.org/t/p/w185/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg	D	2	1999
+s	Du, Dudu e Edu	https://image.tmdb.org/t/p/w185/ipLfSfDrRRRzoPSa2VT6pCpW3B6.jpg	D	4	1999
+s	Família Soprano	https://image.tmdb.org/t/p/w185/xmn4PfUivHztFdJBMtijhLU4KTD.jpg	F	0	1999
+s	Força de um Desejo	https://image.tmdb.org/t/p/w185/4pGJNMZm6esnHPEG4N9FFEGkEzF.jpg	F	2	1999
+s	Futurama	https://image.tmdb.org/t/p/w185/vC4gvBWA7hAvUl5ITh2tx8OhmB4.jpg	F	2	1999
+s	Great Teacher Onizuka	https://image.tmdb.org/t/p/w185/5GHvM6IqxjpNLGMLmmROYP39yWG.jpg	G	2	1999
+s	Homem-Aranha: Ação Sem Limites	https://image.tmdb.org/t/p/w185/rxandEoW2PKOKwWtOenAsZ5lClg.jpg	H	2	1999
+s	Kakyuusei	https://image.tmdb.org/t/p/w185/jtxRgstwgMJyVacSwDE01nvrTkr.jpg	K	0	1999
+s	Lei & Ordem: Unidade de Vítimas Especiais	https://image.tmdb.org/t/p/w185/nYkYmNFfKydgrcO45oNjOnW0FDJ.jpg	L	0	1999
+s	Medabots	https://image.tmdb.org/t/p/w185/ahzidbJO3YZKD0F1Yfe7s7SPD3e.jpg	M	2	1999
+s	Mugen No Ryvius	https://image.tmdb.org/t/p/w185/pJxd9iXvhIxIA1FRbgIMHXLGJlv.jpg	M	5	1999
+s	Nascar Racers: Os Super Pilotos	https://image.tmdb.org/t/p/w185/gEF0HPM0caFdn0l6bqT1k4xAUWs.jpg	N	0	1999
+s	O Auto da Compadecida	https://image.tmdb.org/t/p/w185/2jUyXjwxCchBPDUGtBfrRcbpR2g.jpg	O	0	1999
+s	O Mundo Perdido	https://image.tmdb.org/t/p/w185/36jgDVAAeAJbzcsKxsB7F1Sl4dM.jpg	O	2	1999
+s	O Novo Pica-Pau	https://image.tmdb.org/t/p/w185/dQFOlAGgNQRn0rXa1sZZH1pLcYY.jpg	O	3	1999
+s	O Novo Show do Pica-Pau	https://image.tmdb.org/t/p/w185/dQFOlAGgNQRn0rXa1sZZH1pLcYY.jpg	O	3	1999
+s	O... Coitado	https://image.tmdb.org/t/p/w185/r10GWnXjW9OnXmEwvwPuIMTC8SB.jpg	O	4	1999
+s	Oggy e as Baratas Tontas	https://image.tmdb.org/t/p/w185/rv3622HQKgD0CKNB3rY8J7ULBV4.jpg	O	5	1999
+s	Ojamajo Doremi	https://image.tmdb.org/t/p/w185/yODQ7MDKMbvc9H7T06CCDTdzgeX.jpg	O	5	1999
+s	Once Again	https://image.tmdb.org/t/p/w185/8FVdrgWH2EwrYtQzXNsu0ax1TEk.jpg	O	5	1999
+s	One Piece	https://image.tmdb.org/t/p/w185/aesLt9fsKSA6KCgGxA60VVxjtLk.jpg	O	5	1999
+s	Os Vingadores: A Série	https://image.tmdb.org/t/p/w185/4bHsmuX3ZRHfvX70FB0jkwRdPrU.jpg	O	7	1999
+s	Rocket Power	https://image.tmdb.org/t/p/w185/2As5aMc84mtTurD2DfDLytNLhkh.jpg	R	2	1999
+s	Rosalinda	https://image.tmdb.org/t/p/w185/gdArtmsPUxWjQeClnuQsxRpFKQF.jpg	R	2	1999
+s	Sandy & Junior	https://image.tmdb.org/t/p/w185/aJryWpNBVbMD848Q62NkJCq3Gjq.jpg	S	0	1999
+s	Sandy e Junior	https://image.tmdb.org/t/p/w185/aJryWpNBVbMD848Q62NkJCq3Gjq.jpg	S	0	1999
+s	Show Do Milhao	https://image.tmdb.org/t/p/w185/dZtWN6HpH5pf5U89wibVw7WEmTG.jpg	S	3	1999
+s	Steel Angel Kurumi	https://image.tmdb.org/t/p/w185/xYgR7oIUlWwQEeZ9rLYkzRLu151.jpg	S	5	1999
+s	Suave Veneno	https://image.tmdb.org/t/p/w185/6DsyZ6Oyid66vBDYatx7gn4veK6.jpg	S	6	1999
+s	Terra Nostra	https://image.tmdb.org/t/p/w185/thkRCi1qRJq5scAGg4luO8k1C18.jpg	T	1	1999
+s	Todo o Tempo do Mundo	https://image.tmdb.org/t/p/w185/hmmvaQ24fzP7NbAuAYte3ZL9CFg.jpg	T	5	1999
+s	Todo Tempo do Mundo	https://image.tmdb.org/t/p/w185/hmmvaQ24fzP7NbAuAYte3ZL9CFg.jpg	T	5	1999
+s	Uma Família da Pesada	https://image.tmdb.org/t/p/w185/j28XGzAhvJNGWEHbYrzvREw7kKd.jpg	U	1	1999
+s	Vila Madalena	https://image.tmdb.org/t/p/w185/k3SjAFzfFx1vZk30Edeg2ApxwoJ.jpg	V	1	1999
+s	West Wing: Nos Bastidores do Poder	https://image.tmdb.org/t/p/w185/jpwPPp46K04yL5MLbmllv1qNVEg.jpg	W	0	1999
+s	Zorra Total	https://image.tmdb.org/t/p/w185/68a9LyKQC6gNgDSbl6vMwc7dtTZ.jpg	Z	0	1999
