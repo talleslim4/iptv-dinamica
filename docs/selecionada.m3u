@@ -52,7 +52,7 @@ http://186.219.52.187/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" group-title="Notícias",Record News
 https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" group-title="Notícias",SBT News
-https://sbtnews.maissbt.com/index.m3u8
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-id="BMCNews.br" group-title="Notícias",BM&C News
 #EXTINF:-1 tvg-id="TimesBrasil.br" group-title="Notícias",Times Brasil
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
@@ -68,7 +68,7 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" group-title="Esportes",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.br" group-title="Esportes",ESPN
-http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/598916.ts
 #EXTINF:-1 tvg-id="ESPN4.br" group-title="Esportes",ESPN 4
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/21647.ts
 #EXTINF:-1 tvg-id="FIFAPlus.br" group-title="Esportes",FIFA+
@@ -122,7 +122,7 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" group-title="Cultura e documentários",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" group-title="Cultura e documentários",TV Senado
-http://170.83.16.50/TV_SENADO/index.m3u8
+http://186.219.52.187/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" group-title="Cultura e documentários",TV Justiça
 http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" group-title="Cultura e documentários",TV UFOP
