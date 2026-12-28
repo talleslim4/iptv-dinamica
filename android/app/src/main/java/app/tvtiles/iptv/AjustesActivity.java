@@ -37,6 +37,7 @@ public class AjustesActivity extends Activity {
     private EditText campoFontes;
     private TextView statusStremio;
     private Button salvarStremio;
+    private ScrollView rolagem;
     /** Teste em andamento: ignora OK repetido sem desabilitar o botão (desabilitar tirava o foco dele). */
     private boolean salvando;
 
@@ -44,7 +45,7 @@ public class AjustesActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        ScrollView rolagem = new ScrollView(this);
+        rolagem = new ScrollView(this);
         rolagem.setBackgroundColor(FUNDO);
 
         LinearLayout corpo = new LinearLayout(this);
@@ -178,6 +179,18 @@ public class AjustesActivity extends Activity {
         }
     }
 
+    /**
+     * Mostra o texto do status e rola a tela até ele. Sem isso o resultado do "Salvar e testar"
+     * ficava logo abaixo dos botões, fora da área visível da TV, e parecia que nada acontecia.
+     */
+    private void mostrarStatus(int cor, String texto) {
+        statusStremio.setTextColor(cor);
+        statusStremio.setText(texto);
+        if (rolagem != null && statusStremio != null) {
+            rolagem.post(() -> rolagem.smoothScrollTo(0, Math.max(0, statusStremio.getTop() - dp(16))));
+        }
+    }
+
     private EditText campoStremio(LinearLayout pai, String rotulo, String dica, String valor) {
         TextView etiqueta = new TextView(this);
         etiqueta.setText(rotulo);
@@ -216,19 +229,16 @@ public class AjustesActivity extends Activity {
         String cat = catTxt.isEmpty() ? "" : Stremio.normalizarManifest(catTxt);
         String fon = fonTxt.isEmpty() ? "" : Stremio.normalizarManifest(fonTxt);
         if (!catTxt.isEmpty() && cat.isEmpty()) {
-            statusStremio.setTextColor(Tema.SOBRE_ERRO);
-            statusStremio.setText("Endereço do addon de catálogo inválido. Use algo como https://…/manifest.json");
+            mostrarStatus(Tema.SOBRE_ERRO, "Endereço do addon de catálogo inválido. Use algo como https://…/manifest.json");
             return;
         }
         if (!fonTxt.isEmpty() && fon.isEmpty()) {
-            statusStremio.setTextColor(Tema.SOBRE_ERRO);
-            statusStremio.setText("Endereço do addon de fontes inválido. Use o link do manifest.json (ex.: https://…/manifest.json).");
+            mostrarStatus(Tema.SOBRE_ERRO, "Endereço do addon de fontes inválido. Use o link do manifest.json (ex.: https://…/manifest.json).");
             return;
         }
         final String catFinal = cat, fonFinal = fon;
         salvando = true;
-        statusStremio.setTextColor(SUAVE);
-        statusStremio.setText("Testando addons…");
+        mostrarStatus(SUAVE, "Testando addons…");
         new Thread(() -> {
             final Stremio.Teste teste = Stremio.testar(catTxt, fonTxt);
             Stremio.salvar(this, catFinal, fonFinal);
@@ -237,8 +247,7 @@ public class AjustesActivity extends Activity {
                 salvando = false;
                 campoCatalogo.setText(catFinal);
                 campoFontes.setText(fonFinal);
-                statusStremio.setTextColor(teste.fontes != null && teste.erroFontes.isEmpty() ? Tema.CIANO : SUAVE);
-                statusStremio.setText(resumo);
+                mostrarStatus(teste.fontes != null && teste.erroFontes.isEmpty() ? Tema.CIANO : SUAVE, resumo);
                 ALTEROU = true;
                 RECARREGAR = true; // a MainActivity refaz a lista e as fontes extras do addon ao voltar
                 if (campoCatalogo.hasFocus() || campoFontes.hasFocus()) salvarStremio.requestFocus();
@@ -248,23 +257,26 @@ public class AjustesActivity extends Activity {
 
     private String resumir(Stremio.Teste t, String cat, String fon) {
         StringBuilder s = new StringBuilder();
-        if (t.catalogo != null) {
-            s.append("Catálogo (IDs): ").append(Stremio.descrever(t.catalogo));
-        } else if (!t.erroCatalogo.isEmpty()) {
-            s.append("Catálogo (IDs): falhou — ").append(t.erroCatalogo);
-        } else {
-            s.append("Catálogo (IDs): nenhum (só dá para casar títulos sem ele se o addon de fontes também tiver catálogo)");
-        }
-        s.append('\n');
         if (t.fontes != null) {
-            s.append("Fontes extras: ").append(Stremio.descrever(t.fontes));
-            if (t.canaisAoVivo > 0) s.append(" · ").append(t.canaisAoVivo).append(" canal(is) ao vivo no catálogo do addon");
+            String nome = t.fontes.nome + (t.fontes.versao.isEmpty() ? "" : " " + t.fontes.versao);
+            s.append("Fontes extras: ").append(nome)
+                    .append(t.fontes.pode("stream") ? " — ok, oferece streams" : " — atenção: não oferece streams");
+            if (t.canaisAoVivo > 0) s.append(" · ").append(t.canaisAoVivo).append(" canal(is) ao vivo no catálogo");
         } else if (!t.erroFontes.isEmpty()) {
             s.append("Fontes extras: falhou — ").append(t.erroFontes);
         } else {
             s.append("Fontes extras: nenhum (módulo desligado)");
         }
-        if (!t.aviso.isEmpty()) s.append("\nAtenção: ").append(t.aviso);
+        s.append('\n');
+        if (t.catalogo != null) {
+            String nome = t.catalogo.nome + (t.catalogo.versao.isEmpty() ? "" : " " + t.catalogo.versao);
+            s.append("Catálogo (IDs): ").append(nome).append(t.catalogo.pode("catalog") ? " — ok" : " — sem catálogo");
+        } else if (!t.erroCatalogo.isEmpty()) {
+            s.append("Catálogo (IDs): falhou — ").append(t.erroCatalogo);
+        } else {
+            s.append("Catálogo (IDs): nenhum");
+        }
+        if (!t.aviso.isEmpty()) s.append("\nAtenção: ").append(Stremio.umaLinha(t.aviso, 220));
         if (fon.isEmpty()) s.append("\nSem addon de fontes, nenhuma fonte extra é usada.");
         return s.toString();
     }
@@ -273,8 +285,7 @@ public class AjustesActivity extends Activity {
         Stremio.salvar(this, Stremio.URL_CATALOGO_PADRAO, "");
         campoCatalogo.setText(Stremio.URL_CATALOGO_PADRAO);
         campoFontes.setText("");
-        statusStremio.setTextColor(SUAVE);
-        statusStremio.setText("Addon Stremio desligado. Filmes, séries e canais voltam a usar só as fontes normais do app.");
+        mostrarStatus(SUAVE, "Addon Stremio desligado. Filmes, séries e canais voltam a usar só as fontes normais do app.");
         ALTEROU = true;
         RECARREGAR = true;
     }
