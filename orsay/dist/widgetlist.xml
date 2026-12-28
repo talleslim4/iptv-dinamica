@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsp stat="ok">
+<list>
+<widget id="MinhaTV">
+<title>Minha TV</title>
+<compression type="zip" size="280801"/>
+<description>Canais ao vivo, filmes e series para Samsung Orsay</description>
+<download>http://127.0.0.1/minha-tv-orsay-1.7.4-orsay.1.zip</download>
+</widget>
+</list>
+</rsp>

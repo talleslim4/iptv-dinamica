@@ -1,0 +1,64 @@
+{
+  "widget_id": "MinhaTV",
+  "nome": "Minha TV",
+  "versao": "1.7.4-orsay.1",
+  "arquivo": "minha-tv-orsay-1.7.4-orsay.1.zip",
+  "tamanho_bytes": 280801,
+  "sha256": "0cc2b4974f3fb98cc4380b21763b970f79ae2be3ab8b85974d31845cadb7f21c",
+  "entradas": [
+    "config.xml",
+    "estilo.css",
+    "fontes/OFL-radio.txt",
+    "fontes/OFL-source.txt",
+    "fontes/OFL-sztylet.txt",
+    "fontes/OFL-wix.txt",
+    "fontes/radio-400.ttf",
+    "fontes/radio-600.ttf",
+    "fontes/source-600.ttf",
+    "fontes/sztylet.otf",
+    "fontes/wix-600.ttf",
+    "fontes/wix-700.ttf",
+    "icons/big.png",
+    "icons/biglist.png",
+    "icons/list.png",
+    "icons/small.png",
+    "index.html",
+    "js/config.js",
+    "js/core/logica.js",
+    "js/platform/orsay.js",
+    "js/platform/player.js",
+    "js/ui/app.js",
+    "js/ui/icones.js",
+    "widget.info"
+  ],
+  "icones": {
+    "icons/small.png": [
+      106,
+      87
+    ],
+    "icons/big.png": [
+      115,
+      95
+    ],
+    "icons/list.png": [
+      85,
+      70
+    ],
+    "icons/biglist.png": [
+      95,
+      78
+    ]
+  },
+  "config": {
+    "ver": "1.7.4-orsay.1",
+    "widgetname": "Minha TV",
+    "width": "1280",
+    "height": "720",
+    "type": "user",
+    "fullwidget": "y",
+    "ThumbIcon": "icons/small.png",
+    "BigThumbIcon": "icons/big.png",
+    "ListIcon": "icons/list.png",
+    "BigListIcon": "icons/biglist.png"
+  }
+}
