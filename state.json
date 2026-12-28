@@ -21,7 +21,7 @@
     "last_good": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
   },
   "7:TV Brasil": {
-    "last_good": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8"
+    "last_good": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
   },
   "8:TV Brasil Oeste": {},
   "9:TV Gazeta": {
@@ -47,7 +47,7 @@
     "last_good": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   "17:Rede Brasil": {
-    "last_good": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
+    "last_good": "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
   },
   "18:Rede Meio Norte": {
     "last_good": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
@@ -73,7 +73,7 @@
     "last_good": "http://186.219.52.187/jp_news/index.m3u8"
   },
   "27:Record News": {
-    "last_good": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
+    "last_good": "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   "28:SBT News": {
     "last_good": "https://sbtnews.maissbt.com/index.m3u8"
@@ -141,12 +141,10 @@
     "last_good": "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8"
   },
   "67:Canal Futura": {
-    "last_good": "http://186.219.52.187/futura/index.m3u8"
+    "last_good": "http://170.83.16.50/FUTURA/index.m3u8"
   },
   "68:Futura": {},
-  "69:Arte 1": {
-    "last_good": "http://170.83.16.50/ARTE_1/index.m3u8"
-  },
+  "69:Arte 1": {},
   "70:Tastemade Brasil": {},
   "71:AgroMais": {
     "last_good": "http://170.83.16.50/AGRO_MAIS/index.m3u8"
