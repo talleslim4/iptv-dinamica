@@ -312,9 +312,66 @@ public final class CatalogoRemoto {
             indice = indiceValido(baixar(site + "indice.txt"));
         }
         if (indice != null) filmesDoLink(site, indice, fichas, filmes, ordem, popularidade, emAlta);
+        if (filmes.isEmpty()) filmesDasLinhas(contexto, filmes, ordem);
         Collections.sort(filmes, (a, b) -> Integer.compare(ordem.get(b), ordem.get(a)));
         android.util.Log.i("CatalogoRemoto", "filmes carregados: " + filmes.size());
         return filmes;
+    }
+
+    /**
+     * Plano B para os filmes quando o site de filmes (filmes-saimo / mix-filmes) está fora:
+     * usa o linhas.txt do ramo "filmes" do GitHub, que o workflow diário gera a partir do site e
+     * guarda no repositório. Linha: fileira, "f", título, capa, links dublados, links legendados
+     * (separados por espaço), selo. Não tem sinopse/nota, mas o filme volta a aparecer e a tocar.
+     */
+    private static void filmesDasLinhas(Context contexto, List<Channel> filmes, Map<Channel, Integer> ordem) {
+        File cache = new File(contexto.getCacheDir(), "filmes-linhas.cache");
+        String texto = textoGithub(cache, "linhas.txt");
+        if (texto == null) return;
+        Map<String, Channel> porTitulo = new HashMap<>();
+        int n = 0;
+        for (String linha : texto.split("\n")) {
+            String[] c = linha.split("\t", -1);
+            if (c.length < 6 || !"f".equals(c[1].trim())) continue;
+            String titulo = c[2].trim();
+            if (titulo.isEmpty()) continue;
+            String capa = c[3].trim();
+            if (capa.isEmpty()) capa = null;
+            Channel ch = porTitulo.get(titulo);
+            if (ch == null) {
+                List<Fonte> fs = fontesDaLinha(c[4], c[5]);
+                if (fs.isEmpty()) continue;
+                ch = new Channel(titulo, capa, GRUPO_FILMES, fs);
+                porTitulo.put(titulo, ch);
+                filmes.add(ch);
+                ordem.put(ch, 1_000_000 - n++);
+                continue;
+            }
+            for (Fonte f : fontesDaLinha(c[4], c[5])) {
+                boolean tem = false;
+                for (Fonte atual : ch.fontes) {
+                    if (atual.url.equals(f.url)) {
+                        tem = true;
+                        break;
+                    }
+                }
+                if (!tem) ch.fontes.add(f);
+            }
+        }
+        if (!filmes.isEmpty()) {
+            android.util.Log.i("CatalogoRemoto", "filmes do linhas.txt (site fora): " + filmes.size());
+        }
+    }
+
+    private static List<Fonte> fontesDaLinha(String dub, String leg) {
+        List<Fonte> fs = new ArrayList<>();
+        for (String u : (dub == null ? "" : dub).trim().split("\\s+")) {
+            if (!u.isEmpty() && Fonte.utilizavel(u)) fs.add(new Fonte(u, null, null, CatalogoFilmesSaimo.DUBLADO));
+        }
+        for (String u : (leg == null ? "" : leg).trim().split("\\s+")) {
+            if (!u.isEmpty() && Fonte.utilizavel(u)) fs.add(new Fonte(u, null, null, CatalogoFilmesSaimo.LEGENDADO));
+        }
+        return fs;
     }
 
     private static int alturaInterface() {

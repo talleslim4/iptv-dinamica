@@ -168,7 +168,22 @@ public class SerieActivity extends Activity {
             String arquivo = "series-" + letra + "-" + parte + ".txt";
             String texto = CatalogoRemoto.arquivoFilmes(this, arquivo);
             List<Episodio> episodios = texto == null ? new ArrayList<>() : ler(texto, bases);
-            tela.post(() -> mostrar(episodios));
+            boolean peloAddon = false;
+            if (episodios.isEmpty() && Stremio.ativo(this)) {
+                // Site de séries fora: usa a lista de episódios do addon de catálogo (Cinemeta) pelo
+                // nome/ano da série; as fontes de cada episódio vêm do addon de fontes (Stremio).
+                final List<Stremio.EpisodioAddon> doAddon = Stremio.episodios(Stremio.app(this), serieComAno);
+                for (Stremio.EpisodioAddon x : doAddon) {
+                    Episodio e = new Episodio();
+                    e.temporada = x.temporada;
+                    e.numero = x.episodio;
+                    e.nomeCurto = titulo + " T" + e.temporada + "E" + e.numero;
+                    episodios.add(e);
+                }
+                peloAddon = !episodios.isEmpty();
+            }
+            final boolean fAddon = peloAddon;
+            tela.post(() -> mostrar(episodios, fAddon));
         }, "serie").start();
     }
 
@@ -218,7 +233,7 @@ public class SerieActivity extends Activity {
         return lista;
     }
 
-    private void mostrar(List<Episodio> episodios) {
+    private void mostrar(List<Episodio> episodios, boolean peloAddon) {
         if (episodios.isEmpty()) {
             info.setText("Não achei os episódios desta série agora.");
             return;
@@ -236,10 +251,18 @@ public class SerieActivity extends Activity {
         primeiras.addAll(episodios.get(0).leg);
         String q = Qualidade.selo(primeiras, titulo);
         info.setText(temporadas.size() + (temporadas.size() == 1 ? " temporada" : " temporadas")
-                + "  ·  " + episodios.size() + " episódios" + (q.isEmpty() ? "" : "  ·  " + FilmeActivity.porExtenso(q)));
+                + "  ·  " + episodios.size() + " episódios" + (q.isEmpty() ? "" : "  ·  " + FilmeActivity.porExtenso(q))
+                + (peloAddon ? "  ·  episódios e fontes pelo addon Stremio" : ""));
         listaTemporadas.setAdapter(new Adaptador(true));
-        // Abre onde parou: última temporada/episódio escolhidos nesta série.
+        // Abre onde parou: última temporada/episódio escolhidos nesta série. Sem histórico, começa
+        // na primeira temporada normal (a temporada 0, "Especiais", fica por último na lista).
         int ti = 0, ei = 0;
+        for (int i = 0; i < temporadas.size(); i++) {
+            if (temporadas.get(i) > 0) {
+                ti = i;
+                break;
+            }
+        }
         String salvo = progresso().getString("ultimo_" + titulo, null);
         if (salvo != null) {
             String[] p = salvo.split("\\|");
@@ -277,7 +300,8 @@ public class SerieActivity extends Activity {
 
     private String rotulo(Episodio e) {
         StringBuilder t = new StringBuilder("Episódio ").append(e.numero);
-        if (!e.dub.isEmpty() && !e.leg.isEmpty()) t.append("   ·  dublado e legendado");
+        if (e.dub.isEmpty() && e.leg.isEmpty()) t.append("   ·  pelo addon Stremio");
+        else if (!e.dub.isEmpty() && !e.leg.isEmpty()) t.append("   ·  dublado e legendado");
         else if (!e.dub.isEmpty()) t.append("   ·  dublado");
         else t.append("   ·  legendado");
         long parou = getSharedPreferences("posicoes", MODE_PRIVATE).getLong(e.nomeCurto, 0);
@@ -325,7 +349,7 @@ public class SerieActivity extends Activity {
         }
         final String chave = e.temporada + "x" + e.numero;
         List<Fonte> salvas = extrasPorEp.get(chave);
-        if (salvas != null) {
+        if (salvas != null && !salvas.isEmpty()) {
             tocar(e, juntar(base, salvas));
             return;
         }
@@ -337,15 +361,24 @@ public class SerieActivity extends Activity {
             final Stremio.Resultado r = Stremio.fontesPara(ctx, "series", nome, "", e.temporada, e.numero);
             tela.post(() -> {
                 if (isFinishing()) return;
-                extrasPorEp.put(chave, r.fontes);
+                info.setText(antes);
                 if (!r.fontes.isEmpty()) {
+                    extrasPorEp.put(chave, r.fontes);
                     String origem = r.fontes.get(0).origem == null ? "addon" : r.fontes.get(0).origem;
                     info.setText(antes + "  ·  +" + r.fontes.size() + " fonte(s) extras de " + origem);
                     if (listaEpisodios.getAdapter() != null) ((BaseAdapter) listaEpisodios.getAdapter()).notifyDataSetChanged();
-                } else {
-                    info.setText(antes);
                 }
-                tocar(e, juntar(base, r.fontes));
+                List<Fonte> todas = juntar(base, r.fontes);
+                if (todas.isEmpty()) {
+                    // Episódio sem fontes nativas (lista veio do addon) e o addon não trouxe stream.
+                    new AlertDialog.Builder(SerieActivity.this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                            .setTitle(e.nomeCurto)
+                            .setMessage(r.erro.isEmpty() ? "O addon não trouxe fontes para este episódio." : r.erro)
+                            .setPositiveButton("OK", null)
+                            .show();
+                    return;
+                }
+                tocar(e, todas);
             });
         }, "stremio-ep").start();
     }
@@ -613,8 +646,12 @@ public class SerieActivity extends Activity {
 
         num.setText("E" + e.numero);
         tit.setText("Episódio " + e.numero);
-        sub.setText((!e.dub.isEmpty() && !e.leg.isEmpty() ? "Dublado e legendado"
-                : (!e.dub.isEmpty() ? "Só dublado" : "Só legendado")) + extraLabel(e));
+        String versoes;
+        if (e.dub.isEmpty() && e.leg.isEmpty()) versoes = "Pelo addon Stremio";
+        else if (!e.dub.isEmpty() && !e.leg.isEmpty()) versoes = "Dublado e legendado";
+        else if (!e.dub.isEmpty()) versoes = "Só dublado";
+        else versoes = "Só legendado";
+        sub.setText(versoes + extraLabel(e));
         android.content.SharedPreferences pos = getSharedPreferences("posicoes", MODE_PRIVATE);
         long parou = pos.getLong(e.nomeCurto, 0), total = pos.getLong(e.nomeCurto + "#d", 0);
         boolean visto = progresso().getBoolean("visto_" + e.nomeCurto, false);

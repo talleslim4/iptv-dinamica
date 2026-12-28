@@ -664,6 +664,52 @@ public final class Stremio {
         }
     }
 
+    /** Episódio vindo do /meta/series/{id}.json do addon de catálogo (Cinemeta). */
+    public static final class EpisodioAddon {
+        public String id = "", nome = "";
+        public int temporada, episodio;
+    }
+
+    /**
+     * Lista de episódios de uma série pelo addon de catálogo (Cinemeta), usada como plano B quando
+     * os arquivos de episódios do site de séries não abrem. Resolve o ID IMDb pelo nome/ano.
+     */
+    static List<EpisodioAddon> episodios(Context ctx, String nomeSerie) {
+        List<EpisodioAddon> lista = new ArrayList<>();
+        if (ctx == null || nomeSerie == null) return lista;
+        String urlCat = addonCatalogo(ctx);
+        if (urlCat.isEmpty()) return lista;
+        try {
+            String tt = idImdb(ctx, "series", nomeSerie, "");
+            if (tt.isEmpty()) return lista;
+            Addon cat = manifesto(urlCat);
+            if (!cat.pode("meta")) return lista;
+            JSONObject raiz = obterJson(cat.base + "meta/series/" + enc(tt) + ".json" + cat.sufixo);
+            JSONObject m = raiz.optJSONObject("meta");
+            if (m == null) return lista;
+            JSONArray vids = m.optJSONArray("videos");
+            if (vids == null) return lista;
+            for (int i = 0; i < vids.length(); i++) {
+                JSONObject v = vids.optJSONObject(i);
+                if (v == null) continue;
+                EpisodioAddon e = new EpisodioAddon();
+                e.id = texto(v, "id");
+                e.nome = texto(v, "name");
+                if (e.nome.isEmpty()) e.nome = texto(v, "title");
+                e.temporada = v.optInt("season", -1);
+                e.episodio = v.optInt("number", -1);
+                if (e.episodio < 0) e.episodio = v.optInt("episode", -1);
+                // Só temporadas normais (a 0 é "Especiais", que costuma não ter fontes no addon).
+                if (e.temporada <= 0 || e.episodio <= 0) continue;
+                if (e.id.isEmpty()) e.id = tt + ":" + e.temporada + ":" + e.episodio;
+                lista.add(e);
+            }
+        } catch (Exception e) {
+            Log.w("Stremio", "episodios pelo addon falhou: " + mensagem(e));
+        }
+        return lista;
+    }
+
     // ------------------------------------------------------------------ canais ao vivo (agregados ao Ao vivo)
 
     private static volatile List<Item> CANAIS = Collections.emptyList();
