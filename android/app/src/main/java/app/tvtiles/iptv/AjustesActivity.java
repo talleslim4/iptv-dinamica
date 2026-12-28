@@ -37,6 +37,8 @@ public class AjustesActivity extends Activity {
     private EditText campoFontes;
     private TextView statusStremio;
     private Button salvarStremio;
+    /** Teste em andamento: ignora OK repetido sem desabilitar o botão (desabilitar tirava o foco dele). */
+    private boolean salvando;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -115,8 +117,10 @@ public class AjustesActivity extends Activity {
         campoFontes = campoStremio(corpo, "Addon de fontes (streams) — ex.: seu link pessoal do FrostStream",
                 "https://…/manifest.json", Stremio.addonFontes(this));
 
+        // Botões um embaixo do outro (e não lado a lado): no controle remoto, ▼ depois do campo
+        // cai sempre em "Salvar e testar"; antes, o foco pulava direto para "Desligar addon Stremio".
         LinearLayout acoes = new LinearLayout(this);
-        acoes.setOrientation(LinearLayout.HORIZONTAL);
+        acoes.setOrientation(LinearLayout.VERTICAL);
         LinearLayout.LayoutParams lpAcoes = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         lpAcoes.topMargin = dp(18);
@@ -124,15 +128,36 @@ public class AjustesActivity extends Activity {
 
         salvarStremio = botao("Salvar e testar", false);
         salvarStremio.setOnClickListener(v -> salvarETestar());
-        LinearLayout.LayoutParams lpSalvar = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        lpSalvar.rightMargin = dp(12);
-        acoes.addView(salvarStremio, lpSalvar);
+        salvarStremio.setId(View.generateViewId());
+        acoes.addView(salvarStremio, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         Button limpar = botao("Desligar addon Stremio", true);
         limpar.setOnClickListener(v -> limparStremio());
-        acoes.addView(limpar, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        limpar.setId(View.generateViewId());
+        LinearLayout.LayoutParams lpLimpar = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lpLimpar.topMargin = dp(10);
+        acoes.addView(limpar, lpLimpar);
+
+        // Ordem de foco explícita no controle: catálogo ▼ fontes ▼ Salvar e testar ▼ Desligar.
+        campoCatalogo.setId(View.generateViewId());
+        campoFontes.setId(View.generateViewId());
+        campoCatalogo.setNextFocusDownId(campoFontes.getId());
+        campoFontes.setNextFocusDownId(salvarStremio.getId());
+        salvarStremio.setNextFocusDownId(limpar.getId());
+        limpar.setNextFocusDownId(limpar.getId());
+        salvarStremio.setNextFocusUpId(campoFontes.getId());
+        limpar.setNextFocusUpId(salvarStremio.getId());
+        // Teclado na tela (ou teclado USB): a ação "Concluído" no campo de fontes já salva e testa.
+        campoFontes.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_DONE);
+        campoFontes.setOnEditorActionListener((v, acao, evento) -> {
+            if (acao == android.view.inputmethod.EditorInfo.IME_ACTION_DONE) {
+                salvarETestar();
+                return true;
+            }
+            return false;
+        });
 
         statusStremio = new TextView(this);
         statusStremio.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
@@ -185,6 +210,7 @@ public class AjustesActivity extends Activity {
     }
 
     private void salvarETestar() {
+        if (salvando) return;
         final String catTxt = campoCatalogo.getText().toString().trim();
         final String fonTxt = campoFontes.getText().toString().trim();
         String cat = catTxt.isEmpty() ? "" : Stremio.normalizarManifest(catTxt);
@@ -200,7 +226,7 @@ public class AjustesActivity extends Activity {
             return;
         }
         final String catFinal = cat, fonFinal = fon;
-        salvarStremio.setEnabled(false);
+        salvando = true;
         statusStremio.setTextColor(SUAVE);
         statusStremio.setText("Testando addons…");
         new Thread(() -> {
@@ -208,13 +234,14 @@ public class AjustesActivity extends Activity {
             Stremio.salvar(this, catFinal, fonFinal);
             final String resumo = resumir(teste, catFinal, fonFinal);
             runOnUiThread(() -> {
+                salvando = false;
                 campoCatalogo.setText(catFinal);
                 campoFontes.setText(fonFinal);
-                salvarStremio.setEnabled(true);
                 statusStremio.setTextColor(teste.fontes != null && teste.erroFontes.isEmpty() ? Tema.CIANO : SUAVE);
                 statusStremio.setText(resumo);
                 ALTEROU = true;
-                RECARREGAR = true; // a MainActivity refaz a lista e as seções do addon ao voltar
+                RECARREGAR = true; // a MainActivity refaz a lista e as fontes extras do addon ao voltar
+                if (campoCatalogo.hasFocus() || campoFontes.hasFocus()) salvarStremio.requestFocus();
             });
         }, "stremio-teste").start();
     }
