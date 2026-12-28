@@ -40,6 +40,12 @@ Como o módulo (`Stremio.java`) agrega, sempre sob demanda e por trás da interf
 
 Só entram fontes com URL direta http(s) que o player abre; torrent (`infoHash`), YouTube (`ytId`) e `externalUrl` são ignorados. Cabeçalhos de `behaviorHints.proxyHeaders.request` (Referer/User-Agent) são repassados ao player. O link fica só nas SharedPreferences privadas do app e não é registrado no log; o app consulta sob demanda, sem copiar nem redistribuir nada — use apenas addons que você tem direito de usar.
 
+Para conferir os canais ao vivo que o addon oferece e ter uma estimativa de quais são brasileiros/pt-BR (emissoras conhecidas, marcas estrangeiras, pistas de idioma no nome), rode no PC, com o seu link pessoal como argumento (o script não guarda nem imprime o link):
+
+```
+python android/ferramentas/ver_canais_froststream.py "https://.../manifest.json"
+```
+
 Limitações desta versão: o casamento título/ano → IMDb depende do Cinemeta e só aceita nome normalizado igual (títulos com nomes muito diferentes do IMDb ficam sem extras); se o site de filmes/séries do app estiver fora, os filmes vêm do `linhas.txt` do ramo `filmes` do GitHub e as séries só mostram episódios pelo addon (Cinemeta) quando o addon de fontes entrega stream para o primeiro episódio — há o botão “Usar o addon em séries: sim/não” em Ajustes caso o addon só sirva filmes; o episódio seguinte automático (contagem regressiva) toca só com as fontes nativas, as extras valem quando o episódio é escolhido na lista; addons atrás de proteção antibot (Cloudflare/WAF) podem responder HTTP 403 ao cliente HTTP do app (foi o que aconteceu com o FrostStream público no teste); o FrostStream exige login Google e o link pessoal do painel.
 
 ## Aparelhos
