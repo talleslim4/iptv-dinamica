@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.samsung.com/">
+  <ThumbIcon itemtype="string">icons/small.png</ThumbIcon>
+  <BigThumbIcon itemtype="string">icons/big.png</BigThumbIcon>
+  <ListIcon itemtype="string">icons/list.png</ListIcon>
+  <BigListIcon itemtype="string">icons/biglist.png</BigListIcon>
+  <category itemtype="Video">Videos</category>
+  <autoUpdate itemtype="boolean">n</autoUpdate>
+  <ver itemtype="string">1.7.4-orsay.1</ver>
+  <fullwidget itemtype="boolean">y</fullwidget>
+  <type itemtype="string">user</type>
+  <srcctl itemtype="boolean">y</srcctl>
+  <ticker itemtype="boolean">n</ticker>
+  <childlock itemtype="boolean">n</childlock>
+  <videomute itemtype="boolean">n</videomute>
+  <dcont itemtype="boolean">y</dcont>
+  <widgetname itemtype="string">Minha TV</widgetname>
+  <description itemtype="string">Canais ao vivo, filmes e series com controle remoto, failover de fontes e reproducao HLS para Samsung Orsay</description>
+  <width itemtype="string">1280</width>
+  <height itemtype="string">720</height>
+  <author itemtype="group"><name itemtype="string">Minha TV</name></author>
+</widget>

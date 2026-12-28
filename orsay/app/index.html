@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, height=720, user-scalable=no">
+<title>Minha TV</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<!-- Plugins Legacy Samsung (Orsay). Ficam fora da tela, com 1 px, para continuarem ativos. -->
+<object id="pluginPlayer" classid="clsid:SAMSUNG-INFOLINK-PLAYER" class="plugin"></object>
+<object id="pluginSEF" classid="clsid:SAMSUNG-INFOLINK-SEF" class="plugin"></object>
+<object id="PluginAppCommon" classid="clsid:SAMSUNG-INFOLINK-APPCOMMON" class="plugin"></object>
+<object id="pluginNNavi" classid="clsid:SAMSUNG-INFOLINK-NNAVI" class="plugin"></object>
+<a id="key-anchor" href="javascript:void(0);" tabindex="0" aria-label="Minha TV"></a>
+<div id="palco">
+  <div id="app">
+    <div id="rail"><div class="marca">MINHA <b>TV</b></div><div id="menu"></div></div>
+    <div id="conteudo"></div>
+  </div>
+  <div id="detalhe" class="tela oculto"></div>
+  <div id="player" class="tela oculto"></div>
+  <div id="diagnostico" class="oculto"></div>
+  <div id="aviso" class="oculto"></div>
+</div>
+<!-- APIs Legacy da Samsung (carregadas pelo próprio widget na TV; ausentes/404 na prévia em navegador). -->
+<script type="text/javascript" src="$MANAGER_WIDGET/Common/API/Widget.js"></script>
+<script type="text/javascript" src="$MANAGER_WIDGET/Common/API/TVKeyValue.js"></script>
+<script type="text/javascript" src="js/config.js"></script>
+<script type="text/javascript" src="js/ui/icones.js"></script>
+<script type="text/javascript" src="js/core/logica.js"></script>
+<script type="text/javascript" src="js/platform/orsay.js"></script>
+<script type="text/javascript" src="js/platform/player.js"></script>
+<script type="text/javascript" src="js/ui/app.js"></script>
+</body>
+</html>
