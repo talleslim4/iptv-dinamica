@@ -51,6 +51,7 @@ public final class Stremio {
     static final String PREFS = "stremio";
     static final String K_CATALOGO = "catalogo";
     static final String K_FONTES = "fontes";
+    static final String K_SERIES = "series";
 
     /** Addon público de metadados do Stremio: busca de título/ano -> ID IMDb (tt…). */
     public static final String URL_CATALOGO_PADRAO = "https://v3-cinemeta.strem.io/manifest.json";
@@ -143,6 +144,21 @@ public final class Stremio {
         return c != null && !addonFontes(c).isEmpty();
     }
 
+    /** Usar o addon também em séries (alguns addons só entregam streams de filmes). Padrão: ligado. */
+    static boolean usarEmSeries(Context c) {
+        if (c == null) return false;
+        try {
+            return prefs(c).getBoolean(K_SERIES, true);
+        } catch (Exception e) {
+            return true;
+        }
+    }
+
+    static void definirUsarEmSeries(Context c, boolean usar) {
+        if (c == null) return;
+        prefs(c).edit().putBoolean(K_SERIES, usar).apply();
+    }
+
     // ------------------------------------------------------------------ URL
 
     /** Põe https:// se faltar e completa com manifest.json; "" se não parecer endereço. */
@@ -194,10 +210,14 @@ public final class Stremio {
         return q >= 0 ? u.substring(q) : "";
     }
 
-    /** Como o encodeURIComponent do Stremio no caminho, mas mantendo ":" (IDs como tt123:1:1 e cs:channel:x). */
+    /**
+     * encodeURIComponent para o caminho (como o Saimo TV e os clientes Stremio fazem): espaços viram
+     * %20 e ":" vira %3A (ex.: tt0903747:1:1 -> tt0903747%3A1%3A1). O addon (Node/Express) decodifica
+     * de volta; alguns servidores atrás de WAF recusam o ":" cru no caminho.
+     */
     static String enc(String s) {
         try {
-            return URLEncoder.encode(s == null ? "" : s, "UTF-8").replace("+", "%20").replace("%3A", ":");
+            return URLEncoder.encode(s == null ? "" : s, "UTF-8").replace("+", "%20");
         } catch (Exception e) {
             return s == null ? "" : s;
         }
@@ -653,6 +673,7 @@ public final class Stremio {
     static Resultado fontesPara(Context ctx, String tipo, String nome, String ano, int temporada, int episodio) {
         Resultado vazio = new Resultado();
         if (!ativo(ctx)) return vazio;
+        if ("series".equals(tipo) && !usarEmSeries(ctx)) return vazio;
         try {
             String tt = idImdb(ctx, tipo, nome, ano);
             if (tt.isEmpty()) return vazio;

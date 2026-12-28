@@ -105,7 +105,8 @@ public class AjustesActivity extends Activity {
                 + "e ano. No FrostStream, use o seu link pessoal do painel (o link público só responde "
                 + "\"não autenticado\").\n"
                 + "O app consulta o addon sob demanda, só quando você abre um filme, escolhe um episódio ou "
-                + "abre um canal — nada é copiado nem redistribuído. Use apenas addons que você tem direito de usar.");
+                + "abre um canal — nada é copiado nem redistribuído. Use apenas addons que você tem direito de usar.\n"
+                + "Se o seu addon entregar filmes mas recusar séries (HTTP 403), deixe \"Usar o addon em séries\" em não.");
         ajuda.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         ajuda.setTextColor(SUAVE);
         ajuda.setTypeface(Tema.corpo(this));
@@ -133,6 +134,22 @@ public class AjustesActivity extends Activity {
         acoes.addView(salvarStremio, new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
+        // Alguns addons entregam streams de filmes (e canais) mas recusam séries (HTTP 403). Este
+        // botão desliga o addon só nas séries, sem mexer nos filmes/canais.
+        final Button btnSeries = botao("", false);
+        btnSeries.setId(View.generateViewId());
+        final Runnable pintarSeries = () -> btnSeries.setText("Usar o addon em séries: "
+                + (Stremio.usarEmSeries(this) ? "sim" : "não"));
+        pintarSeries.run();
+        btnSeries.setOnClickListener(v -> {
+            Stremio.definirUsarEmSeries(this, !Stremio.usarEmSeries(this));
+            pintarSeries.run();
+        });
+        LinearLayout.LayoutParams lpSeries = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lpSeries.topMargin = dp(10);
+        acoes.addView(btnSeries, lpSeries);
+
         Button limpar = botao("Desligar addon Stremio", true);
         limpar.setOnClickListener(v -> limparStremio());
         limpar.setId(View.generateViewId());
@@ -141,15 +158,17 @@ public class AjustesActivity extends Activity {
         lpLimpar.topMargin = dp(10);
         acoes.addView(limpar, lpLimpar);
 
-        // Ordem de foco explícita no controle: catálogo ▼ fontes ▼ Salvar e testar ▼ Desligar.
+        // Ordem de foco explícita no controle: catálogo ▼ fontes ▼ Salvar e testar ▼ séries ▼ Desligar.
         campoCatalogo.setId(View.generateViewId());
         campoFontes.setId(View.generateViewId());
         campoCatalogo.setNextFocusDownId(campoFontes.getId());
         campoFontes.setNextFocusDownId(salvarStremio.getId());
-        salvarStremio.setNextFocusDownId(limpar.getId());
+        salvarStremio.setNextFocusDownId(btnSeries.getId());
+        btnSeries.setNextFocusDownId(limpar.getId());
         limpar.setNextFocusDownId(limpar.getId());
         salvarStremio.setNextFocusUpId(campoFontes.getId());
-        limpar.setNextFocusUpId(salvarStremio.getId());
+        btnSeries.setNextFocusUpId(salvarStremio.getId());
+        limpar.setNextFocusUpId(btnSeries.getId());
         // Teclado na tela (ou teclado USB): a ação "Concluído" no campo de fontes já salva e testa.
         campoFontes.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_DONE);
         campoFontes.setOnEditorActionListener((v, acao, evento) -> {

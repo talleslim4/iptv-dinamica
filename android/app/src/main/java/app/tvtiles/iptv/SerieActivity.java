@@ -169,21 +169,40 @@ public class SerieActivity extends Activity {
             String texto = CatalogoRemoto.arquivoFilmes(this, arquivo);
             List<Episodio> episodios = texto == null ? new ArrayList<>() : ler(texto, bases);
             boolean peloAddon = false;
-            if (episodios.isEmpty() && Stremio.ativo(this)) {
+            String motivo = "";
+            if (episodios.isEmpty() && Stremio.ativo(this) && Stremio.usarEmSeries(this)) {
                 // Site de séries fora: usa a lista de episódios do addon de catálogo (Cinemeta) pelo
                 // nome/ano da série; as fontes de cada episódio vêm do addon de fontes (Stremio).
-                final List<Stremio.EpisodioAddon> doAddon = Stremio.episodios(Stremio.app(this), serieComAno);
-                for (Stremio.EpisodioAddon x : doAddon) {
-                    Episodio e = new Episodio();
-                    e.temporada = x.temporada;
-                    e.numero = x.episodio;
-                    e.nomeCurto = titulo + " T" + e.temporada + "E" + e.numero;
-                    episodios.add(e);
+                final android.content.Context ctx = Stremio.app(this);
+                final List<Stremio.EpisodioAddon> doAddon = Stremio.episodios(ctx, serieComAno);
+                if (!doAddon.isEmpty()) {
+                    // Só oferece os episódios pelo addon se ele realmente tiver fonte para o primeiro
+                    // episódio: assim uma série não aparece com temporadas que só dão "sem fonte" (ex.: 403).
+                    Stremio.EpisodioAddon primeiro = null;
+                    for (Stremio.EpisodioAddon x : doAddon) {
+                        if (primeiro == null || x.temporada < primeiro.temporada
+                                || (x.temporada == primeiro.temporada && x.episodio < primeiro.episodio)) {
+                            primeiro = x;
+                        }
+                    }
+                    final Stremio.Resultado teste = Stremio.fontesPara(ctx, "series", serieComAno, "", primeiro.temporada, primeiro.episodio);
+                    if (!teste.fontes.isEmpty()) {
+                        for (Stremio.EpisodioAddon x : doAddon) {
+                            Episodio e = new Episodio();
+                            e.temporada = x.temporada;
+                            e.numero = x.episodio;
+                            e.nomeCurto = titulo + " T" + e.temporada + "E" + e.numero;
+                            episodios.add(e);
+                        }
+                        peloAddon = !episodios.isEmpty();
+                    } else {
+                        motivo = teste.erro;
+                    }
                 }
-                peloAddon = !episodios.isEmpty();
             }
             final boolean fAddon = peloAddon;
-            tela.post(() -> mostrar(episodios, fAddon));
+            final String fMotivo = motivo;
+            tela.post(() -> mostrar(episodios, fAddon, fMotivo));
         }, "serie").start();
     }
 
@@ -233,9 +252,10 @@ public class SerieActivity extends Activity {
         return lista;
     }
 
-    private void mostrar(List<Episodio> episodios, boolean peloAddon) {
+    private void mostrar(List<Episodio> episodios, boolean peloAddon, String motivoAddon) {
         if (episodios.isEmpty()) {
-            info.setText("Não achei os episódios desta série agora.");
+            info.setText("Não achei os episódios desta série agora."
+                    + (motivoAddon == null || motivoAddon.isEmpty() ? "" : " O addon de fontes não ajudou: " + motivoAddon));
             return;
         }
         for (Episodio e : episodios) {
