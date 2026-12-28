@@ -21,6 +21,7 @@ import android.widget.TextView;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
@@ -58,6 +59,10 @@ public class SerieActivity extends Activity {
     private int temporadaAberta;
     private int[] atual;
     private String versao;
+    /** Nome com ano ("Série (2020)"), usado para achar o ID IMDb no addon de catálogo. */
+    private String serieComAno;
+    /** Fontes extras do addon Stremio por episódio ("temporada x episódio"), buscadas só ao escolher o episódio. */
+    private final Map<String, List<Fonte>> extrasPorEp = new HashMap<>();
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -67,6 +72,8 @@ public class SerieActivity extends Activity {
         letra = partes[0];
         parte = partes[1];
         titulo = partes[2];
+        serieComAno = getIntent().getStringExtra(EXTRA_NOME);
+        if (serieComAno == null || serieComAno.isEmpty()) serieComAno = titulo;
         versao = getSharedPreferences("filmes", MODE_PRIVATE).getString("versao", "dub");
         montarTela(getIntent().getStringExtra(EXTRA_NOME), getIntent().getStringExtra(EXTRA_CAPA));
         carregar();
@@ -288,7 +295,7 @@ public class SerieActivity extends Activity {
         atual = new int[]{ti, ei};
         progresso().edit().putString("ultimo_" + titulo, ti + "|" + ei).apply();
         if (e.dub.isEmpty() || e.leg.isEmpty()) {
-            tocar(e, e.dub.isEmpty() ? e.leg : e.dub);
+            tocarComExtras(e, e.dub.isEmpty() ? e.leg : e.dub);
             return;
         }
         boolean legPrimeiro = "leg".equals(versao);
@@ -301,9 +308,61 @@ public class SerieActivity extends Activity {
                     boolean dub = opcoes[qual].startsWith("Dublado");
                     versao = dub ? "dub" : "leg";
                     getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", versao).apply();
-                    tocar(e, dub ? e.dub : e.leg);
+                    tocarComExtras(e, dub ? e.dub : e.leg);
                 })
                 .show();
+    }
+
+    /**
+     * Toca o episódio com as fontes nativas e, se houver addon Stremio configurado, também com as
+     * fontes extras dele (buscadas sob demanda para este episódio e guardadas em memória). As
+     * nativas continuam na frente; as do addon entram como reserva e aparecem no rodapé do episódio.
+     */
+    private void tocarComExtras(final Episodio e, final List<Fonte> base) {
+        if (!Stremio.ativo(this)) {
+            tocar(e, base);
+            return;
+        }
+        final String chave = e.temporada + "x" + e.numero;
+        List<Fonte> salvas = extrasPorEp.get(chave);
+        if (salvas != null) {
+            tocar(e, juntar(base, salvas));
+            return;
+        }
+        final String antes = info.getText().toString();
+        info.setText(antes + "  ·  buscando fontes extras…");
+        final android.content.Context ctx = Stremio.app(this);
+        final String nome = serieComAno;
+        new Thread(() -> {
+            final Stremio.Resultado r = Stremio.fontesPara(ctx, "series", nome, "", e.temporada, e.numero);
+            tela.post(() -> {
+                if (isFinishing()) return;
+                extrasPorEp.put(chave, r.fontes);
+                if (!r.fontes.isEmpty()) {
+                    String origem = r.fontes.get(0).origem == null ? "addon" : r.fontes.get(0).origem;
+                    info.setText(antes + "  ·  +" + r.fontes.size() + " fonte(s) extras de " + origem);
+                    if (listaEpisodios.getAdapter() != null) ((BaseAdapter) listaEpisodios.getAdapter()).notifyDataSetChanged();
+                } else {
+                    info.setText(antes);
+                }
+                tocar(e, juntar(base, r.fontes));
+            });
+        }, "stremio-ep").start();
+    }
+
+    private static List<Fonte> juntar(List<Fonte> base, List<Fonte> extras) {
+        List<Fonte> l = new ArrayList<>(base.size() + extras.size());
+        l.addAll(base);
+        l.addAll(extras);
+        return l;
+    }
+
+    /** "  ·  +2 de FrostStream" quando o episódio já tem fontes extras resolvidas. */
+    private String extraLabel(Episodio e) {
+        List<Fonte> ex = extrasPorEp.get(e.temporada + "x" + e.numero);
+        if (ex == null || ex.isEmpty()) return "";
+        String origem = ex.get(0).origem == null ? "addon" : ex.get(0).origem;
+        return "  ·  +" + ex.size() + " de " + origem;
     }
 
     private void tocar(Episodio e, List<Fonte> fontes) {
@@ -554,8 +613,8 @@ public class SerieActivity extends Activity {
 
         num.setText("E" + e.numero);
         tit.setText("Episódio " + e.numero);
-        sub.setText(!e.dub.isEmpty() && !e.leg.isEmpty() ? "Dublado e legendado"
-                : (!e.dub.isEmpty() ? "Só dublado" : "Só legendado"));
+        sub.setText((!e.dub.isEmpty() && !e.leg.isEmpty() ? "Dublado e legendado"
+                : (!e.dub.isEmpty() ? "Só dublado" : "Só legendado")) + extraLabel(e));
         android.content.SharedPreferences pos = getSharedPreferences("posicoes", MODE_PRIVATE);
         long parou = pos.getLong(e.nomeCurto, 0), total = pos.getLong(e.nomeCurto + "#d", 0);
         boolean visto = progresso().getBoolean("visto_" + e.nomeCurto, false);

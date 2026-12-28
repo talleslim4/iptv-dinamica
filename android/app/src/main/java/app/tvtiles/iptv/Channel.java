@@ -14,6 +14,12 @@ public class Channel {
     public final String logo;
     public final String group;
     public final List<Fonte> fontes;
+    /**
+     * Canais do catálogo "tv" do addon Stremio que correspondem a este canal (mesmo nome normalizado).
+     * A fonte extra é resolvida no addon quando o canal é aberto/zapeado (ver Stremio.resolverCanal) e
+     * entra em {@link #fontes} com o campo "origem" preenchido. Vazia nos demais canais.
+     */
+    public final List<String> stremioLive = new ArrayList<>();
 
     public Channel(String name, String logo, String group, List<Fonte> fontes) {
         this.name = name;

@@ -400,6 +400,31 @@ public class MainActivity extends Activity {
     }
 
     private void tocarCanal(Channel canal) {
+        tocarCanal(canal, false);
+    }
+
+    /**
+     * Abre o canal no player. Se o canal tem fonte pendente do addon Stremio (stremioLive), pede
+     * a URL ao addon antes (fora da thread da tela) e só então abre; as fontes nativas continuam valendo.
+     */
+    private void tocarCanal(final Channel canal, final boolean pendenciaResolvida) {
+        if (!pendenciaResolvida && Stremio.temPendente(canal)) {
+            android.widget.Toast.makeText(this, "Buscando no " + Stremio.nomeAddon(this) + "…",
+                    android.widget.Toast.LENGTH_SHORT).show();
+            Stremio.resolverCanal(this, canal, () -> {
+                if (isFinishing()) return;
+                if (canal.fontes.isEmpty()) {
+                    new android.app.AlertDialog.Builder(this)
+                            .setTitle(canal.name)
+                            .setMessage("Sem fonte para este canal agora."
+                                    + (Stremio.ultimoErroCanal().isEmpty() ? "" : "\n" + Stremio.ultimoErroCanal()))
+                            .setPositiveButton("OK", null).show();
+                    return;
+                }
+                tocarCanal(canal, true);
+            });
+            return;
+        }
         Intent abrir = PlayerActivity.intentPara(this, canal);
         prepararZapping(canal);
         if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
@@ -604,15 +629,33 @@ public class MainActivity extends Activity {
             } catch (Exception e) {
                 android.util.Log.w("CanaisTV", "falha ao carregar séries: " + e);
             }
+            // Addon Stremio (se configurado em Ajustes): lê o catálogo "tv" do addon (uma requisição)
+            // para agregar os canais dele ao Ao vivo. As URLs de stream só são pedidas quando o canal abre.
+            try {
+                Stremio.atualizar(MainActivity.this);
+                if (!Stremio.situacao().isEmpty()) android.util.Log.i("CanaisTV", "stremio: " + Stremio.situacao());
+            } catch (Exception e) {
+                android.util.Log.w("CanaisTV", "falha ao ler o addon Stremio: " + e);
+            }
             int fora = Compatibilidade.filtrar(juntos, Compatibilidade.incompativeis(MainActivity.this));
             if (fora > 0) {
                 origem += " | " + fora + " removidos(60fps/H.265)";
             }
+            // Agrega os canais do addon: quem já existe ganha a fonte extra (resolvida ao abrir); quem não
+            // existe vira canal novo. O cache local da lista não guarda os canais que só existem no addon
+            // (eles precisam do id do addon, que não é serializado em ListaPronta).
+            final List<Channel> paraCache = new ArrayList<>(juntos);
+            try {
+                int nAddon = Stremio.anexarCanaisAoVivo(MainActivity.this, juntos);
+                if (nAddon > 0) origem += " + addon(" + nAddon + ")";
+            } catch (Exception e) {
+                android.util.Log.w("CanaisTV", "falha ao agregar canais do addon: " + e);
+            }
             final List<Channel> canais = juntos;
             final String fonte = origem;
             android.util.Log.i("CanaisTV", "catalogo: " + canais.size() + " itens | " + origem);
-            if (!usarConta && !canais.isEmpty()) {
-                ListaPronta.salvar(MainActivity.this, canais, origem);
+            if (!usarConta && !paraCache.isEmpty()) {
+                ListaPronta.salvar(MainActivity.this, paraCache, origem);
             }
 
             final int quando = montagens;
@@ -805,6 +848,7 @@ public class MainActivity extends Activity {
             }
         }
         if (!m.visiveis.isEmpty()) {
+            // Em modo infantil não entram as seções do addon Stremio.
             m.secoes = modoKids()
                     ? Sections.construirKids(m.visiveis)
                     : Sections.construir(m.visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this));

@@ -24,6 +24,24 @@ legendadas vem gravada no vídeo: para ficar sem legenda, escolha a dublada.
 Os links por código (`N:id`, servidores do `indice.txt`) são tentados antes dos links diretos,
 que caem numa conta de teste com velocidade limitada (o filme começava e parava).
 
+## Fontes extras: addon Stremio (opcional)
+
+Em **Ajustes → Fontes extras: addon Stremio** dá para configurar dois addons no protocolo Stremio, **sem criar seções novas e sem substituir nada** do que o app já mostra:
+
+- **Catálogo** (padrão `https://v3-cinemeta.strem.io/manifest.json`, o Cinemeta público): usado só para descobrir o ID IMDb (`tt…`) de um filme/série pelo título e ano;
+- **Fontes** (streams): o addon que devolve os links (ex.: o seu link pessoal do FrostStream — o `manifest.json` público sozinho só responde "não autenticado").
+
+Como o módulo (`Stremio.java`) agrega, sempre sob demanda e por trás da interface de sempre:
+
+- **Filmes**: ao abrir a página de um filme do catálogo, o app casa título/ano no catálogo de metadados, pede `/stream/movie/{tt}.json` ao addon e mostra as fontes como mais uma opção em "Idioma de reprodução" (o chip leva o nome do addon, ex.: "FrostStream"), com o aviso "Fontes extras de FrostStream: N". As opções Dublado/Legendado nativas continuam iguais.
+- **Séries**: ao escolher um episódio, pede `/stream/series/{tt}:{temporada}:{episódio}.json`, acrescenta as fontes extras depois das nativas (as nativas continuam na frente) e mostra "+N de FrostStream" no episódio e no rodapé da tela.
+- **Canais**: ao carregar a lista, lê uma vez o catálogo `tv` do addon. Canais com o mesmo nome ganham a fonte extra; canais que não existem entram no Ao vivo como canal novo. A URL de cada canal (`/stream/tv/{id}.json`) só é pedida quando o canal é aberto ou zapeado, nunca em massa.
+- O cache local da lista (`ListaPronta`) não guarda os canais que só existem no addon; eles são recarregados do addon a cada abertura do app.
+
+Só entram fontes com URL direta http(s) que o player abre; torrent (`infoHash`), YouTube (`ytId`) e `externalUrl` são ignorados. Cabeçalhos de `behaviorHints.proxyHeaders.request` (Referer/User-Agent) são repassados ao player. O link fica só nas SharedPreferences privadas do app e não é registrado no log; o app consulta sob demanda, sem copiar nem redistribuir nada — use apenas addons que você tem direito de usar.
+
+Limitações desta versão: o casamento título/ano → IMDb depende do Cinemeta e só aceita nome normalizado igual (títulos com nomes muito diferentes do IMDb ficam sem extras); o episódio seguinte automático (contagem regressiva) toca só com as fontes nativas, as extras valem quando o episódio é escolhido na lista; addons atrás de proteção antibot (Cloudflare/WAF) podem responder HTTP 403 ao cliente HTTP do app (foi o que aconteceu com o FrostStream público no teste); o FrostStream exige login Google e o link pessoal do painel.
+
 ## Aparelhos
 
 O mesmo APK roda do Android 4.4 a TVs 4K atuais. A qualidade de cada canal é decidida no aparelho:

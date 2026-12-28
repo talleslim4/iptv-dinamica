@@ -105,11 +105,34 @@ public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
     /** ▲ ▼: abre o canal anterior/seguinte da mesma lista, sem passar pela lista. */
     private void zapear(int passo) {
         int n = zapLista.size();
-        zapPos = (zapPos + passo + n) % n;
-        liberar();
-        startActivity(intentPara(this, zapLista.get(zapPos)));
-        finish();
-        overridePendingTransition(0, 0);
+        final int anterior = zapPos;
+        final int alvo = (zapPos + passo + n) % n;
+        final Channel canal = zapLista.get(alvo);
+        zapPos = alvo;
+        if (!Stremio.temPendente(canal)) {
+            liberar();
+            startActivity(intentPara(this, canal));
+            finish();
+            overridePendingTransition(0, 0);
+            return;
+        }
+        // Canal com fonte pendente do addon Stremio: resolve a URL antes de abrir (fora da thread da tela).
+        android.widget.Toast.makeText(this, "Buscando no " + Stremio.nomeAddon(this) + "…",
+                android.widget.Toast.LENGTH_SHORT).show();
+        Stremio.resolverCanal(this, canal, () -> {
+            if (isFinishing()) return;
+            if (canal.fontes.isEmpty()) {
+                zapPos = anterior;
+                android.widget.Toast.makeText(this, Stremio.ultimoErroCanal().isEmpty()
+                                ? "Sem fonte para este canal agora." : Stremio.ultimoErroCanal(),
+                        android.widget.Toast.LENGTH_LONG).show();
+                return;
+            }
+            liberar();
+            startActivity(intentPara(this, canal));
+            finish();
+            overridePendingTransition(0, 0);
+        });
     }
 
     private String rotuloCanal(int pos) {

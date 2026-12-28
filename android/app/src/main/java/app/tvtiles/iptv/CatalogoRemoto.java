@@ -189,6 +189,19 @@ public final class CatalogoRemoto {
         return f;
     }
 
+    /** Ficha de um título vindo de addon Stremio (metadados do Cinemeta ou do próprio addon). */
+    static void registrarFicha(String tipo, String nome, String ano, String nota, String classificacao, String generos) {
+        if (nome == null || nome.isEmpty()) return;
+        FICHAS.put(tipo + ":" + nome, new String[]{ano == null ? "" : ano, nota == null ? "" : nota,
+                classificacao == null ? "" : classificacao, generos == null ? "" : generos});
+    }
+
+    /** Sinopse de um título vindo de addon Stremio, para FilmeActivity.cabecalho mostrar na hora. */
+    static void registrarSinopse(String tipo, String nome, String texto) {
+        if (nome == null || texto == null || texto.trim().isEmpty()) return;
+        SINOPSES.put(tipo + "\t" + nome, texto.trim());
+    }
+
     /**
      * Sinopses em pt-BR (do TMDB, publicadas no Pages) em 256 arquivos pequenos: são mais de
      * 30 mil títulos, e a TV só baixa e lê o pedaço do título que está na tela.

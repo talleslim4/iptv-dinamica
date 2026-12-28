@@ -30,8 +30,12 @@ public class FilmeActivity extends Activity {
     private Channel canal;
     private LinearLayout botoes;
     private LinearLayout versoes;
-    /** Versão marcada: "dub" ou "leg". */
+    private TextView extrasStatus;
+    /** Versão marcada: "dub", "leg" ou "addon" (fontes extras do addon Stremio). */
     private String versao;
+    /** Fontes extras do addon Stremio (FrostStream e afins), buscadas ao abrir a página. */
+    private final List<Fonte> extras = new ArrayList<>();
+    private String extrasOrigem = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -42,10 +46,39 @@ public class FilmeActivity extends Activity {
             return;
         }
         versao = getSharedPreferences("filmes", MODE_PRIVATE).getString("versao", "dub");
+        if (!"dub".equals(versao) && !"leg".equals(versao)) versao = "dub"; // "addon" não fica salvo entre filmes
         if (fontesDe("dub").isEmpty()) versao = "leg";
         if (fontesDe("leg").isEmpty()) versao = "dub";
         montar();
+        carregarExtras();
         if (savedInstanceState == null && getIntent().getBooleanExtra(EXTRA_TOCAR, false)) tocar(false);
+    }
+
+    /**
+     * Fontes extras do addon Stremio (se configurado em Ajustes): busca pelo título/ano o ID IMDb
+     * e pergunta as fontes ao addon. Se não vier nada, a página segue exatamente como sempre foi.
+     * Rede fora da thread da tela; a lista de fontes extras vira uma opção em "Idioma de reprodução".
+     */
+    private void carregarExtras() {
+        if (canal == null || !Stremio.ativo(this)) return;
+        final android.content.Context ctx = Stremio.app(this);
+        final String nome = canal.name;
+        new Thread(() -> {
+            final Stremio.Resultado r = Stremio.fontesPara(ctx, "movie", nome, "", 0, 0);
+            if (r.fontes.isEmpty()) return;
+            runOnUiThread(() -> {
+                if (isFinishing() || canal == null || !nome.equals(canal.name)) return;
+                extras.clear();
+                extras.addAll(r.fontes);
+                extrasOrigem = extras.get(0).origem == null ? "Addon" : extras.get(0).origem;
+                if (extrasStatus != null) {
+                    extrasStatus.setText("Fontes extras de " + extrasOrigem + ": " + extras.size()
+                            + "  ·  escolha acima para assistir por elas");
+                    extrasStatus.setVisibility(View.VISIBLE);
+                }
+                montarVersoes();
+            });
+        }, "stremio-filme").start();
     }
 
     @Override
@@ -59,6 +92,7 @@ public class FilmeActivity extends Activity {
     }
 
     private List<Fonte> fontesDe(String qual) {
+        if ("addon".equals(qual)) return new ArrayList<>(extras);
         List<Fonte> lista = new ArrayList<>();
         boolean temMarca = false;
         for (Fonte f : canal.fontes) {
@@ -100,6 +134,10 @@ public class FilmeActivity extends Activity {
         versoes = new LinearLayout(this);
         coluna.addView(versoes);
         montarVersoes();
+        extrasStatus = Tema.texto(this, "", 13, Tema.TEXTO_2, Tema.corpo(this));
+        extrasStatus.setVisibility(View.GONE);
+        extrasStatus.setPadding(0, dp(10), 0, 0);
+        coluna.addView(extrasStatus);
         coluna.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1f));
 
         coluna.addView(Tema.texto(this, "Se uma transmissão oscilar, o app troca automaticamente "
@@ -223,6 +261,10 @@ public class FilmeActivity extends Activity {
         versoes.removeAllViews();
         addVersao("dub", "Dublado");
         addVersao("leg", "Legendado");
+        if (!extras.isEmpty()) {
+            // Fontes do addon Stremio entram como mais uma opção, com o nome da origem visível.
+            addVersao("addon", extrasOrigem.isEmpty() ? "Addon" : extrasOrigem);
+        }
     }
 
     private void addVersao(String qual, String nome) {
@@ -236,7 +278,8 @@ public class FilmeActivity extends Activity {
         }
         b.setOnClickListener(v -> {
             versao = qual;
-            getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", qual).apply();
+            // "addon" vale só para este filme (cada título tem o seu conjunto de fontes extras).
+            if (!"addon".equals(qual)) getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", qual).apply();
             montarVersoes();
             for (int i = 0; i < versoes.getChildCount(); i++) {
                 if (qual.equals(versoes.getChildAt(i).getTag())) versoes.getChildAt(i).requestFocus();

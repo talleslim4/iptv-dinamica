@@ -7,16 +7,24 @@ public class Fonte {
     public final String referer;
     public final String userAgent;
     public final String qualidade;
+    /** Nome do addon Stremio de onde a fonte veio (ex.: "FrostStream"); null nas fontes normais do app. */
+    public final String origem;
 
     public Fonte(String url, String referer, String userAgent, String qualidade) {
+        this(url, referer, userAgent, qualidade, null);
+    }
+
+    public Fonte(String url, String referer, String userAgent) {
+        this(url, referer, userAgent, null, null);
+    }
+
+    /** Origem = null para as fontes normais; o nome do addon para as fontes extras do módulo Stremio. */
+    public Fonte(String url, String referer, String userAgent, String qualidade, String origem) {
         this.url = mestre(url);
         this.referer = referer;
         this.userAgent = userAgent;
         this.qualidade = qualidade;
-    }
-
-    public Fonte(String url, String referer, String userAgent) {
-        this(url, referer, userAgent, null);
+        this.origem = origem == null || origem.trim().isEmpty() ? null : origem.trim();
     }
 
     /** ".../240p-cc/index.m3u8" num playout Amagi: a variante fixa no fim do caminho. */

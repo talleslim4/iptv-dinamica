@@ -2,21 +2,25 @@ package app.tvtiles.iptv;
 
 import android.app.Activity;
 import android.content.Intent;
+import android.graphics.drawable.StateListDrawable;
 import android.os.Bundle;
+import android.text.InputType;
 import android.util.TypedValue;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
 /**
- * Ajustes do app: só a Central de atualizações. O resto o app decide sozinho.
+ * Ajustes do app: Central de atualizações e o addon Stremio opcional (fonte de filme/série).
+ * O resto o app decide sozinho.
  *
- * A tela avisa a MainActivity pelo sinalizador estático ALTEROU, que ela lê no
- * onResume para reconstruir as seções sem refazer a chamada ao provedor.
+ * A tela avisa a MainActivity pelos sinalizadores estáticos ALTEROU/RECARREGAR, que ela lê no
+ * onResume para reconstruir as seções (e, no caso do addon Stremio, refazer a chamada ao addon).
  */
 public class AjustesActivity extends Activity {
 
@@ -28,6 +32,11 @@ public class AjustesActivity extends Activity {
     private static final int DESTAQUE = Tema.CIANO;
     private static final int TEXTO = Tema.TEXTO;
     private static final int SUAVE = Tema.TEXTO_2;
+
+    private EditText campoCatalogo;
+    private EditText campoFontes;
+    private TextView statusStremio;
+    private Button salvarStremio;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -60,6 +69,9 @@ public class AjustesActivity extends Activity {
         Button central = botao("Central de atualizações", false);
         central.setOnClickListener(v -> startActivity(new Intent(this, CentralActivity.class)));
         corpo.addView(central, larguraCheia(dp(0)));
+
+        montarStremio(corpo);
+
         LinearLayout raiz = new LinearLayout(this);
         raiz.addView(SectionAdapter.railParado(this),
                 new LinearLayout.LayoutParams(dp(SectionAdapter.LARGURA_DP), -1));
@@ -70,6 +82,177 @@ public class AjustesActivity extends Activity {
         setContentView(raiz);
         central.requestFocus();
     }
+
+    // ------------------------------------------------------------------ addon Stremio
+
+    private void montarStremio(LinearLayout corpo) {
+        TextView titulo = new TextView(this);
+        titulo.setText("Fontes extras: addon Stremio (opcional)");
+        titulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 21);
+        titulo.setTextColor(TEXTO);
+        titulo.setTypeface(Tema.display(this));
+        titulo.setPadding(0, dp(30), 0, dp(6));
+        corpo.addView(titulo);
+
+        TextView ajuda = new TextView(this);
+        ajuda.setText("O addon entra só como FONTE EXTRA: nada é substituído e nenhuma seção nova é criada. "
+                + "Nos filmes e séries que você já tem, as fontes do addon aparecem como mais uma opção "
+                + "ao assistir; nos canais, ele soma espelhos e canais novos ao Ao vivo.\n"
+                + "O addon de catálogo (padrão: Cinemeta) serve apenas para descobrir o ID IMDb pelo título "
+                + "e ano. No FrostStream, use o seu link pessoal do painel (o link público só responde "
+                + "\"não autenticado\").\n"
+                + "O app consulta o addon sob demanda, só quando você abre um filme, escolhe um episódio ou "
+                + "abre um canal — nada é copiado nem redistribuído. Use apenas addons que você tem direito de usar.");
+        ajuda.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        ajuda.setTextColor(SUAVE);
+        ajuda.setTypeface(Tema.corpo(this));
+        ajuda.setLineSpacing(dp(2), 1f);
+        ajuda.setPadding(0, 0, 0, dp(4));
+        corpo.addView(ajuda);
+
+        campoCatalogo = campoStremio(corpo, "Addon de catálogo (só para achar o ID IMDb pelo título/ano)",
+                "https://v3-cinemeta.strem.io/manifest.json", Stremio.addonCatalogo(this));
+        campoFontes = campoStremio(corpo, "Addon de fontes (streams) — ex.: seu link pessoal do FrostStream",
+                "https://…/manifest.json", Stremio.addonFontes(this));
+
+        LinearLayout acoes = new LinearLayout(this);
+        acoes.setOrientation(LinearLayout.HORIZONTAL);
+        LinearLayout.LayoutParams lpAcoes = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lpAcoes.topMargin = dp(18);
+        corpo.addView(acoes, lpAcoes);
+
+        salvarStremio = botao("Salvar e testar", false);
+        salvarStremio.setOnClickListener(v -> salvarETestar());
+        LinearLayout.LayoutParams lpSalvar = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lpSalvar.rightMargin = dp(12);
+        acoes.addView(salvarStremio, lpSalvar);
+
+        Button limpar = botao("Desligar addon Stremio", true);
+        limpar.setOnClickListener(v -> limparStremio());
+        acoes.addView(limpar, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+        statusStremio = new TextView(this);
+        statusStremio.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        statusStremio.setTextColor(SUAVE);
+        statusStremio.setTypeface(Tema.corpo(this));
+        statusStremio.setLineSpacing(dp(2), 1f);
+        statusStremio.setPadding(0, dp(14), 0, 0);
+        corpo.addView(statusStremio, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+        String situacao = Stremio.situacao();
+        if (Stremio.addonFontes(this).isEmpty()) {
+            statusStremio.setText("Desligado. Filmes, séries e canais seguem só com as fontes normais do app.");
+        } else if (!situacao.isEmpty()) {
+            statusStremio.setText("Último carregamento: " + situacao);
+        } else {
+            statusStremio.setText("Ativo. As fontes do addon entram como extras nos filmes, séries e canais, sob demanda.");
+        }
+    }
+
+    private EditText campoStremio(LinearLayout pai, String rotulo, String dica, String valor) {
+        TextView etiqueta = new TextView(this);
+        etiqueta.setText(rotulo);
+        etiqueta.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        etiqueta.setTextColor(SUAVE);
+        etiqueta.setTypeface(Tema.forte(this));
+        etiqueta.setPadding(0, dp(14), 0, dp(5));
+        pai.addView(etiqueta);
+
+        EditText campo = new EditText(this);
+        campo.setHint(dica);
+        campo.setHintTextColor(Tema.DICA);
+        campo.setText(valor == null ? "" : valor);
+        campo.setTextColor(TEXTO);
+        campo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+        campo.setSingleLine(true);
+        campo.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
+        campo.setSelectAllOnFocus(false);
+        StateListDrawable fundo = new StateListDrawable();
+        fundo.addState(new int[]{android.R.attr.state_focused},
+                Tema.forma(this, Tema.CARTAO_ALTO, Tema.raioBotao(this), Tema.CIANO, 2));
+        fundo.addState(new int[]{}, Tema.forma(this, Tema.CARTAO, Tema.raioBotao(this), Tema.CONTORNO, 1));
+        campo.setBackground(fundo);
+        campo.setPadding(dp(16), dp(11), dp(16), dp(11));
+        campo.setFocusable(true);
+        campo.setFocusableInTouchMode(false);
+        pai.addView(campo, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        return campo;
+    }
+
+    private void salvarETestar() {
+        final String catTxt = campoCatalogo.getText().toString().trim();
+        final String fonTxt = campoFontes.getText().toString().trim();
+        String cat = catTxt.isEmpty() ? "" : Stremio.normalizarManifest(catTxt);
+        String fon = fonTxt.isEmpty() ? "" : Stremio.normalizarManifest(fonTxt);
+        if (!catTxt.isEmpty() && cat.isEmpty()) {
+            statusStremio.setTextColor(Tema.SOBRE_ERRO);
+            statusStremio.setText("Endereço do addon de catálogo inválido. Use algo como https://…/manifest.json");
+            return;
+        }
+        if (!fonTxt.isEmpty() && fon.isEmpty()) {
+            statusStremio.setTextColor(Tema.SOBRE_ERRO);
+            statusStremio.setText("Endereço do addon de fontes inválido. Use o link do manifest.json (ex.: https://…/manifest.json).");
+            return;
+        }
+        final String catFinal = cat, fonFinal = fon;
+        salvarStremio.setEnabled(false);
+        statusStremio.setTextColor(SUAVE);
+        statusStremio.setText("Testando addons…");
+        new Thread(() -> {
+            final Stremio.Teste teste = Stremio.testar(catTxt, fonTxt);
+            Stremio.salvar(this, catFinal, fonFinal);
+            final String resumo = resumir(teste, catFinal, fonFinal);
+            runOnUiThread(() -> {
+                campoCatalogo.setText(catFinal);
+                campoFontes.setText(fonFinal);
+                salvarStremio.setEnabled(true);
+                statusStremio.setTextColor(teste.fontes != null && teste.erroFontes.isEmpty() ? Tema.CIANO : SUAVE);
+                statusStremio.setText(resumo);
+                ALTEROU = true;
+                RECARREGAR = true; // a MainActivity refaz a lista e as seções do addon ao voltar
+            });
+        }, "stremio-teste").start();
+    }
+
+    private String resumir(Stremio.Teste t, String cat, String fon) {
+        StringBuilder s = new StringBuilder();
+        if (t.catalogo != null) {
+            s.append("Catálogo (IDs): ").append(Stremio.descrever(t.catalogo));
+        } else if (!t.erroCatalogo.isEmpty()) {
+            s.append("Catálogo (IDs): falhou — ").append(t.erroCatalogo);
+        } else {
+            s.append("Catálogo (IDs): nenhum (só dá para casar títulos sem ele se o addon de fontes também tiver catálogo)");
+        }
+        s.append('\n');
+        if (t.fontes != null) {
+            s.append("Fontes extras: ").append(Stremio.descrever(t.fontes));
+            if (t.canaisAoVivo > 0) s.append(" · ").append(t.canaisAoVivo).append(" canal(is) ao vivo no catálogo do addon");
+        } else if (!t.erroFontes.isEmpty()) {
+            s.append("Fontes extras: falhou — ").append(t.erroFontes);
+        } else {
+            s.append("Fontes extras: nenhum (módulo desligado)");
+        }
+        if (!t.aviso.isEmpty()) s.append("\nAtenção: ").append(t.aviso);
+        if (fon.isEmpty()) s.append("\nSem addon de fontes, nenhuma fonte extra é usada.");
+        return s.toString();
+    }
+
+    private void limparStremio() {
+        Stremio.salvar(this, Stremio.URL_CATALOGO_PADRAO, "");
+        campoCatalogo.setText(Stremio.URL_CATALOGO_PADRAO);
+        campoFontes.setText("");
+        statusStremio.setTextColor(SUAVE);
+        statusStremio.setText("Addon Stremio desligado. Filmes, séries e canais voltam a usar só as fontes normais do app.");
+        ALTEROU = true;
+        RECARREGAR = true;
+    }
+
+    // ------------------------------------------------------------------ fim do addon Stremio
 
     /** ◀ volta ao menu, como nas outras telas com rail. */
     @Override

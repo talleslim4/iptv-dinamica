@@ -356,6 +356,25 @@ public class BuscaActivity extends Activity {
             startActivity(serie);
             return;
         }
+        if (Stremio.temPendente(canal)) {
+            // Canal com fonte pendente do addon Stremio: busca a URL agora (fora da thread da tela).
+            final Channel alvo = canal;
+            android.widget.Toast.makeText(this, "Buscando no " + Stremio.nomeAddon(this) + "…",
+                    android.widget.Toast.LENGTH_SHORT).show();
+            Stremio.resolverCanal(this, alvo, () -> {
+                if (isFinishing()) return;
+                if (alvo.fontes.isEmpty()) {
+                    android.widget.Toast.makeText(this, Stremio.ultimoErroCanal().isEmpty()
+                                    ? "Sem fonte para este canal agora." : Stremio.ultimoErroCanal(),
+                            android.widget.Toast.LENGTH_LONG).show();
+                    return;
+                }
+                PlayerActivity.zapLista = null;
+                PlayerActivity.zapPos = -1;
+                startActivity(PlayerActivity.intentPara(this, alvo));
+            });
+            return;
+        }
         PlayerActivity.zapLista = null;
         startActivity(PlayerActivity.intentPara(this, canal));
     }

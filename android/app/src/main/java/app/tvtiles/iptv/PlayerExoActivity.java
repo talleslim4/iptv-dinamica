@@ -235,11 +235,34 @@ public class PlayerExoActivity extends Activity {
 
     private void zapear(int passo) {
         int n = PlayerActivity.zapLista.size();
-        PlayerActivity.zapPos = (PlayerActivity.zapPos + passo + n) % n;
-        liberar();
-        startActivity(PlayerActivity.intentPara(this, PlayerActivity.zapLista.get(PlayerActivity.zapPos)));
-        finish();
-        overridePendingTransition(0, 0);
+        final int anterior = PlayerActivity.zapPos;
+        final int alvo = (PlayerActivity.zapPos + passo + n) % n;
+        final Channel canal = PlayerActivity.zapLista.get(alvo);
+        PlayerActivity.zapPos = alvo;
+        if (!Stremio.temPendente(canal)) {
+            liberar();
+            startActivity(PlayerActivity.intentPara(this, canal));
+            finish();
+            overridePendingTransition(0, 0);
+            return;
+        }
+        // Canal com fonte pendente do addon Stremio: resolve a URL antes de abrir (fora da thread da tela).
+        android.widget.Toast.makeText(this, "Buscando no " + Stremio.nomeAddon(this) + "…",
+                android.widget.Toast.LENGTH_SHORT).show();
+        Stremio.resolverCanal(this, canal, () -> {
+            if (isFinishing()) return;
+            if (canal.fontes.isEmpty()) {
+                PlayerActivity.zapPos = anterior;
+                android.widget.Toast.makeText(this, Stremio.ultimoErroCanal().isEmpty()
+                                ? "Sem fonte para este canal agora." : Stremio.ultimoErroCanal(),
+                        android.widget.Toast.LENGTH_LONG).show();
+                return;
+            }
+            liberar();
+            startActivity(PlayerActivity.intentPara(this, canal));
+            finish();
+            overridePendingTransition(0, 0);
+        });
     }
 
     private String rotuloCanal(int pos) {
