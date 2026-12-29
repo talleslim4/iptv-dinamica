@@ -14,9 +14,8 @@ http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" group-title="Abertos e generalistas",TV Cultura
 https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br" group-title="Abertos e generalistas",TV Brasil
-https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
+https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVBrasilOeste.br" group-title="Abertos e generalistas",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" group-title="Abertos e generalistas",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" group-title="Abertos e generalistas",TV A Crítica
@@ -71,9 +70,8 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" group-title="Esportes",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.br" group-title="Esportes",ESPN
-http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598912.ts
 #EXTINF:-1 tvg-id="ESPN4.br" group-title="Esportes",ESPN 4
-http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30083.ts
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8828.ts
 #EXTINF:-1 tvg-id="FIFAPlus.br" group-title="Esportes",FIFA+
 #EXTINF:-1 tvg-id="RedBullTV.br" group-title="Esportes",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
