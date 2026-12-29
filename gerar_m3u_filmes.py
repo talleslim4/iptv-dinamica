@@ -22,22 +22,49 @@ def _baixar_muitos(nomes: list[str]) -> dict[str, str]:
         return dict(zip(nomes, pool.map(g.baixar, nomes)))
 
 
+def _gravar_espelho(saida: str, nome: str, texto: str) -> None:
+    """Guarda no ramo "filmes" o próprio arquivo bruto do site, para os apps funcionarem sem ele.
+
+    Os apps pedem indice.txt, filmes-LETRA.txt, fichas.txt e series-LETRA-PARTE.txt direto no
+    espelho do GitHub. Quando o arquivo tem %23 no nome (letra #), grava também com # porque o
+    raw.githubusercontent.com decodifica %23 no caminho.
+    """
+    if not texto or len(texto.strip()) < 20:
+        return
+    nomes = [nome]
+    if "%23" in nome:
+        nomes.append(nome.replace("%23", "#"))
+    for n in nomes:
+        with open(os.path.join(saida, n), "w", encoding="utf-8", newline="\n") as f:
+            f.write(texto)
+
+
 def main() -> int:
     saida = sys.argv[1] if len(sys.argv) > 1 else "saida"
     os.makedirs(saida, exist_ok=True)
-    bases = g.ler_bases(g.baixar("indice.txt"))
+    indice_txt = g.baixar("indice.txt")
+    bases = g.ler_bases(indice_txt)
     if not bases:
         print("indice.txt sem bases: nada gerado", file=sys.stderr)
         return 1
 
+    # Espelho bruto: é o que os apps leem no ramo "filmes" (ver docs/fontes.json).
+    _gravar_espelho(saida, "indice.txt", indice_txt)
+    fichas_txt = g.baixar("fichas.txt")
+    _gravar_espelho(saida, "fichas.txt", fichas_txt)
+    _gravar_espelho(saida, "detalhes.txt", g.baixar("detalhes.txt"))
+    _gravar_espelho(saida, "destaques.txt", g.baixar("destaques.txt"))
+
     capas: dict[str, str] = {}
-    for linha in g.baixar("fichas.txt").splitlines():
+    for linha in fichas_txt.splitlines():
         c = linha.split("\t")
         if len(c) >= 4 and c[0] in ("f", "s") and c[3].startswith("/"):
             capas[c[0] + "|" + c[1]] = c[3].strip()
 
     nomes = ["filmes-" + l + ".txt" for l in g.LETRAS] + ["series-" + l + ".txt" for l in g.LETRAS]
     arquivos = _baixar_muitos(nomes)
+    for nome, texto in arquivos.items():
+        _gravar_espelho(saida, nome, texto)
 
     entradas: list[str] = ["#EXTM3U"]
     vistos: set[str] = set()
@@ -84,6 +111,8 @@ def main() -> int:
             if len(c) >= 3 and c[0].strip():
                 partes.setdefault("series-" + letra + "-" + c[2].strip() + ".txt", set()).add(c[0].strip())
     episodios = _baixar_muitos(sorted(partes))
+    for nome, texto in episodios.items():
+        _gravar_espelho(saida, nome, texto)
     eps = 0
     for nome, titulos in partes.items():
         titulo_atual = None

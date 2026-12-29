@@ -49,11 +49,18 @@ def fontes_json():
 
 
 _FJ = fontes_json()
-SITE_CANAIS = (_FJ.get("canais") or ["https://canais-saimo.pages.dev/"])[0].rstrip("/") + "/"
+_CANAIS = _FJ.get("canais") or ["https://canais-saimo.pages.dev/"]
+# Os apps usam o espelho do próprio repositório; o gerador precisa ler o site de fora, nunca ele mesmo.
+_EXTERNOS = [u for u in _CANAIS
+             if "raw.githubusercontent.com/talleslim4/iptv-dinamica/" not in u
+             and "talleslim4.github.io/iptv-dinamica" not in u]
+SITE_CANAIS = ((_EXTERNOS or [""])[0]).rstrip("/") + "/"
 
 # (nome, url, formato_catalogo) — mesma ordem de prioridade do app
-FONTES = [
-    ("Saimo", SITE_CANAIS + "catalogo.txt", True),
+FONTES = []
+if SITE_CANAIS:
+    FONTES.append(("Saimo", SITE_CANAIS + "catalogo.txt", True))
+FONTES += [
     ("iptv-org", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u", False),
     ("iptv-com", "https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u", False),
     ("Free-TV", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8", False),

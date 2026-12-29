@@ -43,11 +43,19 @@ def _visivel_texto(texto: str, estado: dict) -> bool:
 
 
 def _site_filmes() -> str:
-    """Primeiro endereço de filmes em docs/fontes.json (mantido pelo descobrir_fontes.py)."""
+    """Primeiro endereço EXTERNO de filmes em docs/fontes.json (nunca o espelho do próprio repositório).
+
+    Os apps leem o espelho (ramo filmes) porque não cai quando o site de fora sai do ar; já o
+    gerador precisa baixar sempre do site de fora para atualizar o espelho com dados novos.
+    """
     try:
         caminho = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "fontes.json")
         with open(caminho, encoding="utf-8") as f:
-            return _json.load(f)["filmes"][0].rstrip("/") + "/"
+            lista = _json.load(f)["filmes"]
+        externos = [u for u in lista
+                    if "raw.githubusercontent.com/talleslim4/iptv-dinamica/" not in u
+                    and "talleslim4.github.io/iptv-dinamica" not in u]
+        return ((externos or lista)[0]).rstrip("/") + "/"
     except (OSError, ValueError, KeyError, IndexError):
         return "https://filmes-saimo.pages.dev/"
 
