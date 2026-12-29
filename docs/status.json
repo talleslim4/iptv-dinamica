@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:48:37+00:00",
+  "updated_at": "2026-12-29T18:44:48+00:00",
   "interval_minutes": 30,
   "source": "IPTV-org Brasil + catalogo.txt + fontes alternativas cadastradas pelo usuário",
   "upstream_error": null,
@@ -11,58 +11,26 @@
       "selected_url": "http://186.219.52.187/rede_tv/index.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/rede_tv/index.m3u8",
-          "ok": true,
-          "latency_ms": 480,
-          "detail": "OK",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/29125.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         },
         {
           "url": "http://170.83.16.50/REDE_TV/index.m3u8",
           "ok": true,
-          "latency_ms": 505,
+          "latency_ms": 614,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/29125.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33455.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/29125.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9074.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9073.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -70,7 +38,39 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9073.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://186.219.52.187/rede_tv/index.m3u8",
+          "ok": true,
+          "latency_ms": 630,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9074.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/29125.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9073.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -85,7 +85,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 284,
+          "latency_ms": 523,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -99,20 +99,20 @@
       "selected_url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
       "candidates": [
         {
-          "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 145,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 1080
-        },
-        {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
           "ok": true,
-          "latency_ms": 163,
+          "latency_ms": 277,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
+          "ok": true,
+          "latency_ms": 324,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
         }
       ]
     },
@@ -125,7 +125,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1008,
+          "latency_ms": 1209,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -141,7 +141,7 @@
         {
           "url": "http://79.127.238.228:14173",
           "ok": true,
-          "latency_ms": 163,
+          "latency_ms": 261,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -157,7 +157,7 @@
         {
           "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
           "ok": true,
-          "latency_ms": 260,
+          "latency_ms": 296,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -171,33 +171,33 @@
       "selected_url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
       "candidates": [
         {
+          "url": "http://170.83.16.50/CULTURA/index.m3u8",
+          "ok": true,
+          "latency_ms": 606,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 720
+        },
+        {
+          "url": "http://186.219.52.187/cultura/index.m3u8",
+          "ok": true,
+          "latency_ms": 623,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 720
+        },
+        {
           "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
           "ok": true,
-          "latency_ms": 290,
+          "latency_ms": 640,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
         },
         {
-          "url": "http://186.219.52.187/cultura/index.m3u8",
-          "ok": true,
-          "latency_ms": 482,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
-          "url": "http://170.83.16.50/CULTURA/index.m3u8",
-          "ok": true,
-          "latency_ms": 499,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
           "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
           "ok": true,
-          "latency_ms": 2265,
+          "latency_ms": 1881,
           "detail": "OK",
           "adaptive": false,
           "max_height": 540
@@ -216,28 +216,52 @@
       "name": "TV Brasil",
       "tvg_id": "TVBrasil.br",
       "status": "online",
-      "selected_url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+      "selected_url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "candidates": [
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/33013.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
         {
           "url": "http://186.219.52.187/tv_brasil/index.m3u8",
           "ok": true,
-          "latency_ms": 490,
+          "latency_ms": 622,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
         },
         {
-          "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+          "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
           "ok": true,
-          "latency_ms": 939,
+          "latency_ms": 874,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
         },
         {
-          "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+          "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
           "ok": true,
-          "latency_ms": 996,
+          "latency_ms": 1218,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -249,46 +273,22 @@
           "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/33013.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/33013.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/43030.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
         }
       ]
     },
     {
       "name": "TV Brasil Oeste",
       "tvg_id": "TVBrasilOeste.br",
-      "status": "online",
-      "selected_url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 1585,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 403",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         }
       ]
     },
@@ -301,24 +301,24 @@
         {
           "url": "http://186.219.52.187/gazeta/index.m3u8",
           "ok": true,
-          "latency_ms": 493,
+          "latency_ms": 625,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67852.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67852.ts",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67852.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -333,7 +333,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
           "ok": true,
-          "latency_ms": 366,
+          "latency_ms": 387,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -343,16 +343,16 @@
     {
       "name": "TV Arapuan",
       "tvg_id": "TVArapuan.br",
-      "status": "offline",
-      "selected_url": null,
+      "status": "online",
+      "selected_url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "candidates": [
         {
           "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "HTTP 404",
-          "adaptive": false,
-          "max_height": null
+          "ok": true,
+          "latency_ms": 376,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 1080
         }
       ]
     },
@@ -365,7 +365,7 @@
         {
           "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
           "ok": true,
-          "latency_ms": 1172,
+          "latency_ms": 1471,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -381,7 +381,7 @@
         {
           "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
           "ok": true,
-          "latency_ms": 274,
+          "latency_ms": 474,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -397,7 +397,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1678,
+          "latency_ms": 1722,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -413,7 +413,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1151,
+          "latency_ms": 1701,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -421,7 +421,7 @@
         {
           "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1844,
+          "latency_ms": 2085,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -437,7 +437,7 @@
         {
           "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1454,
+          "latency_ms": 1773,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -453,7 +453,7 @@
         {
           "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
           "ok": true,
-          "latency_ms": 767,
+          "latency_ms": 846,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -461,7 +461,7 @@
         {
           "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1049,
+          "latency_ms": 1264,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -477,7 +477,7 @@
         {
           "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
           "ok": true,
-          "latency_ms": 788,
+          "latency_ms": 1018,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -507,7 +507,7 @@
         {
           "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
           "ok": true,
-          "latency_ms": 726,
+          "latency_ms": 812,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -523,15 +523,23 @@
         {
           "url": "http://170.83.16.50/TV_APARECIDA/index.m3u8",
           "ok": true,
-          "latency_ms": 507,
+          "latency_ms": 594,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30147.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
           "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 986,
+          "latency_ms": 1375,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -541,14 +549,6 @@
           "ok": false,
           "latency_ms": null,
           "detail": "<urlopen error timed out>",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30147.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
@@ -563,7 +563,7 @@
         {
           "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
           "ok": true,
-          "latency_ms": 953,
+          "latency_ms": 1152,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -577,42 +577,10 @@
       "selected_url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
       "candidates": [
         {
-          "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
-          "ok": true,
-          "latency_ms": 915,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81597.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30166.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8712.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -620,7 +588,23 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30167.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30166.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8712.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -628,9 +612,25 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8711.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
+          "ok": true,
+          "latency_ms": 1190,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 1080
         },
         {
           "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
@@ -651,7 +651,7 @@
         {
           "url": "http://79.127.238.228:14093",
           "ok": true,
-          "latency_ms": 133,
+          "latency_ms": 214,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -665,34 +665,18 @@
       "selected_url": "http://186.219.52.187/jp_news/index.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/jp_news/index.m3u8",
-          "ok": true,
-          "latency_ms": 483,
-          "detail": "OK",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/108191.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
-          "max_height": 1080
+          "max_height": null
         },
         {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108191.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/108191.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -700,7 +684,23 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107918.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://186.219.52.187/jp_news/index.m3u8",
+          "ok": true,
+          "latency_ms": 634,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/107918.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -715,64 +715,16 @@
         {
           "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
           "ok": true,
-          "latency_ms": 364,
+          "latency_ms": 329,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
         },
         {
-          "url": "http://186.219.52.187/record_news/index.m3u8",
-          "ok": true,
-          "latency_ms": 485,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
-          "url": "http://170.83.16.50/RECORD_NEWS/index.m3u8",
-          "ok": true,
-          "latency_ms": 503,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 720
-        },
-        {
-          "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "<urlopen error timed out>",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9058.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30170.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9058.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -780,7 +732,55 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9057.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9058.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30170.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://170.83.16.50/RECORD_NEWS/index.m3u8",
+          "ok": true,
+          "latency_ms": 621,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 720
+        },
+        {
+          "url": "http://186.219.52.187/record_news/index.m3u8",
+          "ok": true,
+          "latency_ms": 631,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 720
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9057.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
         }
@@ -793,17 +793,25 @@
       "selected_url": "https://sbtnews.maissbt.com/index.m3u8",
       "candidates": [
         {
-          "url": "https://sbtnews.maissbt.com/index.m3u8",
-          "ok": true,
-          "latency_ms": 344,
-          "detail": "OK",
-          "adaptive": true,
-          "max_height": 720
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129619.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
         },
         {
-          "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129618.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "https://sbtnews.maissbt.com/index.m3u8",
           "ok": true,
-          "latency_ms": 815,
+          "latency_ms": 612,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -812,7 +820,7 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129619.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -820,25 +828,17 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129618.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129618.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1129619.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
+          "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
+          "ok": true,
+          "latency_ms": 1056,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 720
         }
       ]
     },
@@ -867,7 +867,7 @@
         {
           "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
           "ok": true,
-          "latency_ms": 304,
+          "latency_ms": 406,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -883,7 +883,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1176,
+          "latency_ms": 1456,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -899,7 +899,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1578,
+          "latency_ms": 1954,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -915,7 +915,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
           "ok": true,
-          "latency_ms": 872,
+          "latency_ms": 1252,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -931,7 +931,7 @@
         {
           "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
           "ok": true,
-          "latency_ms": 174,
+          "latency_ms": 282,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -947,7 +947,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 165,
+          "latency_ms": 266,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -971,7 +971,7 @@
         {
           "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
           "ok": true,
-          "latency_ms": 258,
+          "latency_ms": 348,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -980,7 +980,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/227520.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -988,7 +988,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/245798.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -996,7 +996,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/245797.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1017,50 +1017,10 @@
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598914.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598917.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598918.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1068,7 +1028,47 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598916.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598918.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598912.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598913.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/598914.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1092,23 +1092,7 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81578.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30082.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30083.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1116,15 +1100,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/21647.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1132,23 +1108,7 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8828.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81578.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/20947.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1156,15 +1116,47 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30083.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8828.ts",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30082.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/20947.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8828.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/81578.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30083.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1186,7 +1178,7 @@
         {
           "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
           "ok": true,
-          "latency_ms": 881,
+          "latency_ms": 543,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -1218,7 +1210,7 @@
         {
           "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "ok": true,
-          "latency_ms": 169,
+          "latency_ms": 260,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1267,23 +1259,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/13504.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://governosptx.org:80/3llohwk4g9/kwf099q30o/8698.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1291,7 +1267,15 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8699.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/8698.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1353,7 +1337,7 @@
           "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "HTTP 429",
           "adaptive": false,
           "max_height": null
         }
@@ -1369,7 +1353,7 @@
           "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "HTTP 429",
           "adaptive": false,
           "max_height": null
         }
@@ -1385,7 +1369,7 @@
           "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "HTTP 429",
           "adaptive": false,
           "max_height": null
         }
@@ -1401,7 +1385,7 @@
           "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "URL inválida ou com parâmetro de credencial",
+          "detail": "HTTP 429",
           "adaptive": false,
           "max_height": null
         }
@@ -1524,10 +1508,10 @@
       "selected_url": null,
       "candidates": [
         {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275103.ts",
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275104.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1535,7 +1519,7 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275101.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1543,15 +1527,15 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275103.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
         {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/275104.m3u8",
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/275103.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1566,7 +1550,7 @@
         {
           "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 498,
+          "latency_ms": 612,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1574,7 +1558,7 @@
         {
           "url": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 914,
+          "latency_ms": 1067,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -1590,7 +1574,7 @@
         {
           "url": "http://170.83.16.50/SONY_MOVIES/index.m3u8",
           "ok": true,
-          "latency_ms": 500,
+          "latency_ms": 593,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1614,7 +1598,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 192,
+          "latency_ms": 248,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1630,7 +1614,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 61,
+          "latency_ms": 122,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1638,32 +1622,8 @@
         {
           "url": "http://46.151.196.223:14326",
           "ok": true,
-          "latency_ms": 113,
+          "latency_ms": 169,
           "detail": "OK",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/94375.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9127.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30134.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         },
@@ -1671,47 +1631,7 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9126.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/24533.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30135.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9127.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9126.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30135.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1719,7 +1639,71 @@
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94375.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9127.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30135.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9127.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30135.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/9126.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/94375.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/30134.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/24533.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1729,20 +1713,20 @@
       "name": "Canal Futura",
       "tvg_id": "CanalFutura.br",
       "status": "online",
-      "selected_url": "http://186.219.52.187/futura/index.m3u8",
+      "selected_url": "http://170.83.16.50/FUTURA/index.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/futura/index.m3u8",
+          "url": "http://170.83.16.50/FUTURA/index.m3u8",
           "ok": true,
-          "latency_ms": 488,
+          "latency_ms": 605,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://170.83.16.50/FUTURA/index.m3u8",
+          "url": "http://186.219.52.187/futura/index.m3u8",
           "ok": true,
-          "latency_ms": 505,
+          "latency_ms": 620,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1763,42 +1747,26 @@
       "selected_url": "http://170.83.16.50/ARTE_1/index.m3u8",
       "candidates": [
         {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67512.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
           "url": "http://170.83.16.50/ARTE_1/index.m3u8",
           "ok": true,
-          "latency_ms": 494,
+          "latency_ms": 610,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "http://45.177.114.115/ARTE1/index.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "<urlopen error timed out>",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67512.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67512.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67511.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1806,7 +1774,23 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/67511.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/67511.ts",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
+          "url": "http://45.177.114.115/ARTE1/index.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error timed out>",
           "adaptive": false,
           "max_height": null
         }
@@ -1837,7 +1821,7 @@
         {
           "url": "http://170.83.16.50/AGRO_MAIS/index.m3u8",
           "ok": true,
-          "latency_ms": 503,
+          "latency_ms": 595,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1861,7 +1845,7 @@
         {
           "url": "http://186.219.52.187/canal_rural/index.m3u8",
           "ok": true,
-          "latency_ms": 488,
+          "latency_ms": 627,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -1877,7 +1861,7 @@
         {
           "url": "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 295,
+          "latency_ms": 338,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -1885,7 +1869,7 @@
         {
           "url": "http://170.83.16.50/TERRA_VIVA/index.m3u8",
           "ok": true,
-          "latency_ms": 500,
+          "latency_ms": 595,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1909,7 +1893,7 @@
         {
           "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
           "ok": true,
-          "latency_ms": 1202,
+          "latency_ms": 1533,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1923,26 +1907,10 @@
       "selected_url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/tv_camara/index.m3u8",
-          "ok": true,
-          "latency_ms": 481,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 576
-        },
-        {
-          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-          "ok": true,
-          "latency_ms": 2492,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 1080
-        },
-        {
           "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69905.ts",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         },
@@ -1950,9 +1918,25 @@
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/69905.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "http://186.219.52.187/tv_camara/index.m3u8",
+          "ok": true,
+          "latency_ms": 625,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 576
+        },
+        {
+          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+          "ok": true,
+          "latency_ms": 2058,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
         }
       ]
     },
@@ -1963,26 +1947,26 @@
       "selected_url": "http://170.83.16.50/TV_SENADO/index.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/tv_senado/index.m3u8",
-          "ok": true,
-          "latency_ms": 486,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 576
-        },
-        {
           "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
           "ok": true,
-          "latency_ms": 502,
+          "latency_ms": 608,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
+          "url": "http://186.219.52.187/tv_senado/index.m3u8",
+          "ok": true,
+          "latency_ms": 626,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 576
+        },
+        {
           "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/69027.m3u8",
           "ok": false,
           "latency_ms": null,
-          "detail": "timed out",
+          "detail": "HTTP 404",
           "adaptive": false,
           "max_height": null
         }
@@ -1995,34 +1979,34 @@
       "selected_url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
       "candidates": [
         {
-          "url": "http://186.219.52.187/tv_justica/index.m3u8",
-          "ok": true,
-          "latency_ms": 482,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 576
-        },
-        {
           "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
           "ok": true,
-          "latency_ms": 508,
+          "latency_ms": 606,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
+        },
+        {
+          "url": "http://186.219.52.187/tv_justica/index.m3u8",
+          "ok": true,
+          "latency_ms": 626,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 576
         }
       ]
     },
     {
       "name": "TV UFOP",
       "tvg_id": "TVUFOP.br",
-      "status": "offline",
-      "selected_url": null,
+      "status": "online",
+      "selected_url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
       "candidates": [
         {
           "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "<urlopen error timed out>",
+          "ok": true,
+          "latency_ms": 1479,
+          "detail": "OK",
           "adaptive": false,
           "max_height": null
         }
@@ -2035,26 +2019,18 @@
       "selected_url": null,
       "candidates": [
         {
+          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1169091.m3u8",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "HTTP 404",
+          "adaptive": false,
+          "max_height": null
+        },
+        {
           "url": "https://iptv.vivatele.com/live/viva_padrao/viva2384/1.m3u8",
           "ok": false,
           "latency_ms": null,
           "detail": "URL inválida ou com parâmetro de credencial",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1169091.ts",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
-          "adaptive": false,
-          "max_height": null
-        },
-        {
-          "url": "http://acaidopt.org:80/live/3llohwk4g9/kwf099q30o/1169091.m3u8",
-          "ok": false,
-          "latency_ms": null,
-          "detail": "timed out",
           "adaptive": false,
           "max_height": null
         }
