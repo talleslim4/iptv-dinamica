@@ -10,9 +10,7 @@
     "https://filmes-saimo.pages.dev/",
     "https://mix-filmes.pages.dev/"
   ],
-  "listas_extras": [
-    "https://raw.githubusercontent.com/xKzin/IPTV-Brazuka/main/IPTV-Brazuka.m3u"
-  ],
+  "listas_extras": [],
   "paginas_de_fontes": [
     "https://iptvopen.pages.dev/"
   ]

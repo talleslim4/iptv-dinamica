@@ -65,7 +65,6 @@ FONTES += [
     ("iptv-com", "https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u", False),
     ("Free-TV", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8", False),
     ("canais-m3u", "https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/catalogo.txt", True),
-    ("Ramys", "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/master/Canais.m3u8", False),
 ]
 # Listas a mais, editáveis em docs/fontes.json sem mexer no código.
 for _i, _url in enumerate(_FJ.get("listas_extras", [])):
