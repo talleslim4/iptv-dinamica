@@ -2,962 +2,983 @@
 # só entram URLs que responderam com stream de verdade
 
 canal: +MaisUm (720p)
-logo: https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/maisum-720p-8caccf81.png
 fonte: https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
 canal: 24H Top Movies 2025
 categoria: 24 Horas
-logo: https://pixcdn.cfd/stella/img/H36AQd/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/24h-top-movies-2025-f1522fd5.png
 fonte: https://live.lixe.net/hls/g3/TOP%20MOVIES%202025%20TV/index.m3u8
 
 canal: A Fazenda 18 Sinal 1
 categoria: Variedades
-logo: https://pixcdn.cfd/stella/img/tC3hAP9T/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/a-fazenda-18-sinal-1-e29d8d1b.png
 fonte: https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%201%20TV/index.m3u8
 
 canal: Adesso TV (720p)
-logo: https://i.imgur.com/KgetM8j.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/adesso-tv-720p-b4308ceb.png
 fonte: https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 
 canal: Adult Swim
 categoria: Variedades
-logo: https://img.faz-o-eli.online/adultswim.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/adult-swim-99a39366.png
 fonte: https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8
 
 canal: Agro+
 categoria: Variedades
-logo: http://jaetv.live/uploads/logo_6ac4676de98f19.60243337.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/agro-a6ded044.png
 fonte: https://live.lixe.net/hls/g3/AgroMais%20TV/index.m3u8
 
 canal: AgroCanal (720p)
-logo: https://i.imgur.com/5XyopHf.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/agrocanal-720p-e1c4b3f8.png
 fonte: http://186.219.52.187/agro_canal/index.m3u8
 
 canal: AgroMais (720p)
-logo: https://i.imgur.com/sFcOZeo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/agromais-720p-e14e852b.png
 fonte: http://170.83.16.50/AGRO_MAIS/index.m3u8
 
 canal: Amazon Prime Video 02
 categoria: Esportes
-logo: https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-2.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/amazon-prime-video-02-aedfd3c9.png
 fonte: https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%202%20TV/index.m3u8
 
 canal: Amazon Sat (1080p)
-logo: https://i.imgur.com/7rjCS5i.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/amazon-sat-1080p-e8257b73.png
 fonte: https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 
 canal: Araruna TV (614p)
-logo: https://i.imgur.com/jl39ula.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/araruna-tv-614p-c9746c40.png
 fonte: https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 
 canal: Aratu On (1080p)
-logo: https://i.imgur.com/Ht4jCab.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/aratu-on-1080p-9a33c880.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 
 canal: Arte 1 (720p)
-logo: https://i.imgur.com/Ivnk7A6.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/arte-1-720p-89125c0f.png
 fonte: http://170.83.16.50/ARTE_1/index.m3u8
 
 canal: AWTV (1080p) [Geo-blocked]
-logo: https://i.imgur.com/2tdMyef.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/awtv-1080p-geo-blocked-f26d7f2d.png
 fonte: https://awtv.nuvemplay.live/hls/stream.m3u8
 
 canal: AXN (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/axn-720p-9a829da8.png
 fonte: http://170.83.16.50/AXN/index.m3u8
 
 canal: Band (720p)
-logo: https://i.imgur.com/1r5T6Pw.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/band-720p-70d4cae3.png
 fonte: https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
 
 canal: Band Sports (1080p)
-logo: https://i.imgur.com/EuPvzJe.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/band-sports-1080p-1cf32594.png
 fonte: http://170.83.16.50/BAND_SPORTS/index.m3u8
 
 canal: Band Tribuna Recife
 categoria: TV Aberta
-logo: https://pixcdn.cfd/stella/img/2KXavb/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/band-tribuna-recife-79cc7bdc.png
 fonte: https://live.lixe.net/hls/g3/BAND%20TV%20TRIBUNA%20RECIFE%20TV/index.m3u8
 
 canal: BandNews (1080p)
-logo: https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/bandnews-1080p-66abfbf8.png
 fonte: http://170.83.16.50/BAND_NEWS/index.m3u8
 
 canal: BBC World News
 categoria: Notícias
-logo: https://pixcdn.cfd/stella/img/4m88JH/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/bbc-world-news-4f6365b5.png
 fonte: https://live.lixe.net/hls/g3/BBC%20HD%20TV/index.m3u8
 
 canal: Bem Mais TV (1080p)
-logo: https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/bem-mais-tv-1080p-91f7c877.png
 fonte: https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 
 canal: Boas Novas (1080p)
-logo: https://i.imgur.com/ZqhizdP.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/boas-novas-1080p-441fb2d0.png
 fonte: https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 
 canal: Canal 25 Jundiaí (404p) [Not 24/7]
-logo: https://i.imgur.com/7igGMwH.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-25-jundiai-404p-not-24-7-7836edea.png
 fonte: https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 
 canal: Canal 38 (720p)
-logo: https://i.imgur.com/co7TCWC.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-38-720p-2539619a.png
 fonte: https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 
 canal: Canal do Boi (720p)
-logo: https://i.imgur.com/pVM5MhS.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-do-boi-720p-e9723fd5.png
 fonte: http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 fonte: http://186.219.52.187/canal_do_boi/index.m3u8
 
 canal: Canal Educacao (720p)
-logo: https://i.imgur.com/OOB7nrS.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 canal: Canal Futura (720p)
-logo: https://i.imgur.com/LgynEBC.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png
 fonte: http://170.83.16.50/FUTURA/index.m3u8
 fonte: http://186.219.52.187/futura/index.m3u8
 
 canal: Canal Gov (720p)
-logo: https://i.imgur.com/rHPY0Yv.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-gov-720p-050d4af1.png
 fonte: https://canalgov-stream.ebc.com.br/index.m3u8
 
 canal: Canal Metropolitano de Noticias
-logo: https://i.imgur.com/G0x4xqa.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-metropolitano-de-noticias-e51ebd46.png
 fonte: https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 
 canal: Canal Rural (720p)
-logo: https://i.imgur.com/w9R9IIX.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-rural-720p-23f8d7b3.png
 fonte: http://186.219.52.187/canal_rural/index.m3u8
 
 canal: Canal Sete (1080p)
 categoria: General
-logo: https://i.imgur.com/0cq0BPp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-sete-1080p-69e5791f.png
 fonte: http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 
 canal: Canal UOL (1080p)
 categoria: General
-logo: https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-uol-1080p-d43fde34.png
 fonte: https://video24.mais.uol.com.br/live/6146.m3u8
 
 canal: Catve FM (720p) [Not 24/7]
-logo: https://i.imgur.com/w89yw36.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/catve-fm-720p-not-24-7-dbaae077.png
 fonte: https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 
 canal: Catve Master TV (720p) [Not 24/7]
-logo: https://i.imgur.com/4m7Iazm.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/catve-master-tv-720p-not-24-7-59ba54a2.png
 fonte: https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 
 canal: Catve2 (720p)
-logo: https://i.imgur.com/qiVfsfB.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/catve2-720p-f2bd7ac4.png
 fonte: https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 
 canal: CazeTV
 categoria: Esportes
-logo: https://img.faz-o-eli.online/cazetv.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cazetv-d512921e.png
 fonte: https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 canal: CBTV Play
 categoria: TV Aberta
-logo: https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cbtv-play-6bbf725d.png
 fonte: https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
 
 canal: Chroma TV (480p)
 categoria: Entertainment
-logo: https://i.imgur.com/SnaIMgj.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/chroma-tv-480p-e9620f10.png
 fonte: https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 
 canal: CINDIE TV (1080p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cindie-tv-1080p-bb7904ea.png
 fonte: https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 
 canal: Classique TV (360p)
-logo: https://i.imgur.com/rHxcraT.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/classique-tv-360p-eb15d724.png
 fonte: https://stmv1.srvif.com/classique/classique/playlist.m3u8
 
 canal: CNN Brasil (1080p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-1080p-b5d4bfb6.png
 fonte: https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
 canal: COM Brasil (720p)
 categoria: Brazil
-logo: https://i.imgur.com/c8ztQnF.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-720p-2a8df406.png
 fonte: https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 
 canal: Comedy Central Brasil (480p)
-logo: https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/comedy-central-brasil-480p-9d78304b.png
 fonte: https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 
 canal: Conecta Mais TV (720p)
-logo: https://i.imgur.com/qHwTWlz.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/conecta-mais-tv-720p-52a5c5b4.png
 fonte: https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 
 canal: ConecTV Brasil (720p)
-logo: https://i.imgur.com/XN6jjMR.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/conectv-brasil-720p-edb9c670.png
 fonte: https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 
 canal: Conexao TV (720p)
 categoria: General
-logo: https://i.imgur.com/CJ9SPsZ.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/conexao-tv-720p-8b1bedae.png
 fonte: https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
 fonte: https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 
 canal: Cultura Fast (720p)
-logo: https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cultura-fast-720p-24999c98.png
 fonte: https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 
 canal: DAZN 2
+logo: https://talleslim4.github.io/iptv-dinamica/logos/dazn-2-4a929ac2.png
 fonte: https://live.lixe.net/hls/g3/DAZN%202%20TV/index.m3u8
 
 canal: Demais TV (720p)
-logo: https://i.imgur.com/Md3xibE.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/demais-tv-720p-67868a4a.png
 fonte: https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 
 canal: Despertar TV (720p)
-logo: https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-e4ca1599.png
 fonte: https://br.conectmy.com.br/DespertarTV/index.m3u8
 
 canal: Discovery ID
 categoria: Documentários
-logo: https://mondrian.claro.com.br/channels/inverse/investigacao-discovery.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/discovery-id-08c6f0a1.png
 fonte: https://live.lixe.net/hls/g3/ID%20HD%20TV/index.m3u8
 
 canal: DumDum
 categoria: Infantil
-logo: https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/dumdum-13122628.png
 fonte: http://186.219.52.187/zoomoo/index.m3u8
 
 canal: Elemental Channel (1080p)
-logo: https://i.imgur.com/8upyApg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-1080p-c8bec05e.png
 fonte: https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 
 canal: ElyTV (360p)
-logo: https://i.imgur.com/1eHNe91.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/elytv-360p-bcf8109d.png
 fonte: https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 
 canal: Esports TV
 categoria: Esportes
-logo: https://pixcdn.cfd/stella/img/KdeWsa/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/esports-tv-553c3e0c.png
 fonte: https://live.lixe.net/hls/g3/Esports%20HD%20TV/index.m3u8
 
 canal: EuroNews
 categoria: Notícias
-logo: https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s900-c-k-c0x00ffffff-no-rj
+logo: https://talleslim4.github.io/iptv-dinamica/logos/euronews-34a0f25a.png
 fonte: https://eitvplay.appmembers.com.br/event141/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 canal: EUTV (1080p)
-logo: https://i.imgur.com/8PxpamC.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/eutv-1080p-0912b22e.png
 fonte: https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 fonte: https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
 canal: Fala Litoral (480p)
 categoria: General
-logo: https://i.imgur.com/NF6PL8O.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/fala-litoral-480p-ac87f6bb.png
 fonte: https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 
 canal: Fish TV (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/fish-tv-720p-de8be33e.png
 fonte: http://170.83.16.50/FISH_TV/index.m3u8
 
 canal: Fonte TV
 categoria: Religious
-logo: https://i.imgur.com/7q2BmNc.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/fonte-tv-3a304f6d.png
 fonte: https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 fonte: http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 
 canal: ge Fast (1080p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/ge-fast-1080p-5a38d121.png
 fonte: https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 fonte: https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 
 canal: Globo Bahia Salvador
 categoria: TV Aberta
-logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-bahia-salvador-c269902f.png
 fonte: https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8
 
 canal: Globo ES
 categoria: TV Aberta
-logo: https://img.faz-o-eli.online/globosp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-es-bfb7b289.png
 fonte: https://live.lixe.net/hls/g3/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8
 
 canal: Globo GO
 categoria: TV Aberta
-logo: https://img.faz-o-eli.online/globosp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-go-bfb7b289.png
 fonte: https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 
 canal: Globo Inter TV Alto Litoral
 categoria: TV Aberta
-logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-inter-tv-alto-litoral-c269902f.png
 fonte: https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
 
 canal: Globo Inter TV Cabugi Natal
 categoria: TV Aberta
-logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-inter-tv-cabugi-natal-c269902f.png
 fonte: https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8
 
 canal: Globo PE
 categoria: TV Aberta
-logo: https://img.faz-o-eli.online/globosp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-pe-bfb7b289.png
 fonte: https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8
 
 canal: Globo Rede Amazônica Rio Branco
 categoria: TV Aberta
-logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-rede-amazonica-rio-branco-c269902f.png
 fonte: https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
 
 canal: Globo RS
 categoria: TV Aberta
-logo: https://img.faz-o-eli.online/globosp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-rs-bfb7b289.png
 fonte: https://live.lixe.net/hls/g5/GLOBO%20RS%20HD%20TV/index.m3u8
 
 canal: Globo TV Centro América Cuiabá
 categoria: TV Aberta
-logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-tv-centro-america-cuiaba-c269902f.png
 fonte: https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8
 
 canal: GLOBO TV GAZETA ALAGOAS FHD
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globo-tv-gazeta-alagoas-fhd-ce0fbcb2.png
 fonte: https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8
 
 canal: GloboNews (1080p)
-logo: https://i.imgur.com/3yZyaCm.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globonews-1080p-61e1aba7.png
 fonte: http://79.127.238.228:14093
 
 canal: Globoplay Novelas (1080p)
-logo: https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/globoplay-novelas-1080p-30514bea.png
 fonte: http://79.127.238.228:14455
 fonte: http://79.127.238.228:14455/VIVA.ts
 
 canal: Gospel Cartoon (360p)
-logo: https://i.imgur.com/yxjPno5.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/gospel-cartoon-360p-4292f8a4.png
 fonte: https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 
 canal: Gospel Movie TV (360p)
-logo: https://i.imgur.com/cQN3nWt.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/gospel-movie-tv-360p-6d7bf2b3.png
 fonte: https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 
 canal: Hallo Anime
 categoria: Infantil
-logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10
+logo: https://talleslim4.github.io/iptv-dinamica/logos/hallo-anime-3c731d56.png
 fonte: https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: History (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/history-720p-2c092ed9.png
 fonte: http://170.83.16.50/HISTORY/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 
 canal: IMPD TV Worldwide (1080p)
-logo: https://i.imgur.com/9dW3AUQ.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png
 fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 
 canal: ISTV (720p) [Not 24/7]
 categoria: Brazil
-logo: https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png
 fonte: https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 
 canal: J3NEWS TV
-logo: https://i.imgur.com/lezIQyL.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/j3news-tv-6c2b042e.png
 fonte: https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 
 canal: Jovem Pan News (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/jovem-pan-news-720p-432577f5.png
 fonte: http://186.219.52.187/jp_news/index.m3u8
 
 canal: Kpop TV
 categoria: Música
-logo: https://pixcdn.cfd/stella/img/4eqkzS/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/kpop-tv-867a2e8f.png
 fonte: https://live.lixe.net/hls/g3/Kpop%20TV%20TV/index.m3u8
 
 canal: KpopTV Play (720p)
-logo: https://i.imgur.com/Tf0vweF.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/kpoptv-play-720p-7f18c2c1.png
 fonte: https://live.kpoptv.top/cdn/index.m3u8
 
 canal: Kuriakos Cine (1080p)
-logo: https://i.imgur.com/CZViCwB.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/kuriakos-cine-1080p-a3f8f2f8.png
 fonte: https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 
 canal: Kuriakos Kids (1080p)
-logo: https://i.imgur.com/SRX6EPY.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/kuriakos-kids-1080p-71d24d1e.png
 fonte: https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 
 canal: Kuriakos TV
 categoria: TV Aberta
-logo: https://i.ytimg.com/vi/faYHxPA11R0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBGTWirpODAQcqc5AmbOlEzdY9PeQ
+logo: https://talleslim4.github.io/iptv-dinamica/logos/kuriakos-tv-2c1c90c6.png
 fonte: https://w1.manasat.com/ktv/smil:ktv.smil/chunklist_w1156723298_b3048000_sleng.m3u8
 
 canal: L!ke (1080p)
-logo: https://i.imgur.com/chHsCzB.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/l-ke-1080p-bf4f40f1.png
 fonte: https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
 canal: Lamore Rock Show WebTV (720p)
-logo: https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif
+logo: https://talleslim4.github.io/iptv-dinamica/logos/lamore-rock-show-webtv-720p-71e5b211.png
 fonte: https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 
 canal: LNF TV
 categoria: Esportes
-logo: https://pixcdn.cfd/stella/img/pXJq4C/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/lnf-tv-695ae55c.png
 fonte: https://live.lixe.net/hls/g3/LNF%20TV%20TV/index.m3u8
 
 canal: Loading (720p)
-logo: https://i.imgur.com/R0aflu1.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/loading-720p-cc208271.png
 fonte: https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 
 canal: MasterChef
 categoria: 24 Horas
-logo: https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/masterchef-bff79c07.png
 fonte: https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/cb543d167c6c618784cb3760cef342a0f94b1fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7352db80148b61299bce8c37683f03409a5e5afba358b38ab50a5ad969a1af1c56953145f59647c0dd4ebdd4d20883448e7fa7099c93a68ace42d381c77efc02b036510f7a2fc98528cbfbb5d7b0eb01b321c2493c7c77d4e1f5dc5c3d9c4e4f2e8095a98c448fdd4a1447fb0d04b4158c47c411876eb800a4e034d1c52c03f0204bcef7f8a228e0d5a19ff73a71c90e6a7e5bbc011eaac66e1174c86298122a2d9cf28173eea645c7e673d5e62e7559b158362bb90a43b810f4f8fc9ba8aec6bf9d083f4209079454a19b22e828d24798cf062d5377e3ccf048e989c3573c6e4ec9d5108453538ed28587d019288a4e2f1ab930970b5e2cfb3d622ab176b9826a38c0662b952531fe6f308269f5ac63a0f48cab556df596ec6acb42c3f94adeff09ac2d1b5c01b8fd651f66446fdfe36342612c930bb49d9aaf274933edf1ccecc91c6d546e59015acbc7e377d4df957953468f03683006657dfc33df67db0f5e136e984ea1cb2740c5577163b6dd703733419fcba38e94d9cc50c716fec6fe2b20285665a9496b036ad4b3cd14bd0f42707e52971c262499024949fe9ad9effad13a9b7c05109ca8a6054b0f3f8d3f8d662d6d5d57dc5c82626e/145/1920x1080_6046040/index.m3u8
 
 canal: MAX 03
 categoria: Filmes e Séries
-logo: https://img.faz-o-eli.online/max.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/max-03-725f0f2b.png
 fonte: https://live.lixe.net/hls/g3/HBO%20MAX%203%20HD%20TV/index.m3u8
 
 canal: N Sports
 categoria: Esportes
-logo: https://1.embedcanaisdetv.com/images/nsports.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/n-sports-b3ec2d85.png
 fonte: https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 canal: NBX TV Kids
 categoria: Infantil
-logo: https://i.imgur.com/SRX6EPY.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/nbx-tv-kids-71d24d1e.png
 fonte: https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
 
 canal: NHK World
 categoria: Notícias
-logo: https://pixcdn.cfd/stella/img/WPUxU9/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/nhk-world-1e265d29.png
 fonte: https://live.lixe.net/hls/g3/NHK%20TV/index.m3u8
 
 canal: Nickelodeon (480p)
-logo: https://i.imgur.com/E84jnP8.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/nickelodeon-480p-4304cc3c.png
 fonte: https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
 canal: Nova Era TV (1080p) [Not 24/7]
 categoria: Undefined
-logo: https://i.imgur.com/IK3F9Uq.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/nova-era-tv-1080p-not-24-7-50771567.png
 fonte: http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 
 canal: Novo Tempo (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/novo-tempo-720p-5b547596.png
 fonte: http://186.219.52.187/novo_tempo/index.m3u8
 
 canal: NTV (720p)
-logo: https://i.imgur.com/n79nkVC.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/ntv-720p-2c41eb52.png
 fonte: https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 
 canal: O Dia TV (450p)
-logo: https://i.imgur.com/1LUbAVP.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/o-dia-tv-450p-f985d519.png
 fonte: https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 
 canal: PARAMOUNT + 4
+logo: https://talleslim4.github.io/iptv-dinamica/logos/paramount-4-68f09dad.png
 fonte: https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8
 
 canal: Paramount+ (Jogo 1)
 categoria: Esportes
-logo: https://img.faz-o-eli.online/paramountplus.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/paramount-jogo-1-5b768c40.png
 fonte: https://live.lixe.net/hls/g3/Paramount%2B%202%20TV/index.m3u8
 
 canal: Petlovers TV (720p)
-logo: https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/petlovers-tv-720p-fcf2a6b9.png
 fonte: https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 
 canal: Play TV (720p)
-logo: https://i.imgur.com/Ikrj3lk.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/play-tv-720p-df5f85e3.png
 fonte: https://isaocorp.cloudecast.com/playtv/index.m3u8
 
 canal: PlayTV
 categoria: TV Aberta
-logo: https://i.imgur.com/Ikrj3lk.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/playtv-df5f85e3.png
 fonte: https://isaocorp.cloudecast.com/playtv/index.m3u8
 fonte: https://live.lixe.net/hls/g3/Play%20TV%20TV/index.m3u8
 
 canal: Plena TV (720p)
-logo: https://i.imgur.com/lH4RT7b.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/plena-tv-720p-56bca238.png
 fonte: https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 
 canal: Plenitude TV (1080p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/plenitude-tv-1080p-cfaa22bc.png
 fonte: https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 
 canal: Porto Canal
 categoria: Esportes
-logo: https://pixcdn.cfd/stella/img/BpbTZ5/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/porto-canal-86f86b19.png
 fonte: https://live.lixe.net/hls/g3/Porto%20Canal%20PT%20TV/index.m3u8
 
 canal: Primer TV (1080p)
-logo: https://i.imgur.com/PMptSP3.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/primer-tv-1080p-af7160c3.png
 fonte: http://200.194.238.229:8383/live/primer/playlist.m3u8
 
 canal: RBATV (720p)
-logo: https://i.imgur.com/ZWFxlU1.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rbatv-720p-d009fc4d.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 
 canal: Record Litoral Vale do Parnaíba
 categoria: TV Aberta
-logo: https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp
+logo: https://talleslim4.github.io/iptv-dinamica/logos/record-litoral-vale-do-parnaiba-a961c406.png
 fonte: https://live.lixe.net/hls/g3/Record%20Litoral%20e%20Vale%20TV/index.m3u8
 
 canal: Record News (720p)
 categoria: Brazil
-logo: https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/record-news-720p-ff51452d.png
 fonte: http://170.83.16.50/RECORD_NEWS/index.m3u8
 fonte: http://186.219.52.187/record_news/index.m3u8
 fonte: https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 
 canal: RecordTV
-logo: https://i.imgur.com/VcHy0fu.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/recordtv-b031495d.png
 fonte: https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 
 canal: RecordTV Interior SP
-logo: https://i.imgur.com/VcHy0fu.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/recordtv-interior-sp-b031495d.png
 fonte: http://200.77.176.130:8000/udp/224.0.0.4:49152
 
 canal: RecordTV Sao Paulo (720p)
-logo: https://i.imgur.com/VcHy0fu.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/recordtv-sao-paulo-720p-b031495d.png
 fonte: https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 
 canal: Rede Brasil (1080p)
 categoria: Brazil
-logo: https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-brasil-1080p-0816dd5b.png
 fonte: https://redebrasil.nuvemplay.live/hls/stream.m3u8
 fonte: https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 
 canal: Rede CNT Rio de Janeiro (720p)
-logo: https://i.imgur.com/jcasAmw.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-cnt-rio-de-janeiro-720p-8580d4ea.png
 fonte: http://186.219.52.187/cnt/index.m3u8
 
 canal: Rede Familia (720p)
-logo: https://i.imgur.com/7KVFCrQ.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-familia-720p-a6ec98ba.png
 fonte: http://186.219.52.187/rede_familia/index.m3u8
 
 canal: Rede Gospel (1080p)
-logo: https://i.imgur.com/mttSwgO.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-gospel-1080p-02d03478.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 fonte: https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 
 canal: Rede Impacto Gospel TV (720p)
-logo: https://redeimpactogospel.com/assets/logo-512.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-impacto-gospel-tv-720p-806260d2.png
 fonte: https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 
 canal: Rede Meio Norte (720p)
-logo: https://i.imgur.com/KVdTi0M.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-meio-norte-720p-1b11afea.png
 fonte: https://maystreaming.cloudecast.com/redemeio/index.m3u8
 
 canal: Rede Minas (720p)
-logo: https://i.imgur.com/MtQWAHv.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-minas-720p-de27f584.png
 fonte: https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 
 canal: Rede NGT (1080p)
-logo: https://i.imgur.com/ZFN1R4B.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-ngt-1080p-cb2ec063.png
 fonte: https://isaocorp.cloudecast.com/ngt/index.m3u8
 
 canal: REDE SBC
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-sbc-f0965176.png
 fonte: https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 
 canal: Rede Seculo 21 (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-seculo-21-720p-f0965176.png
 fonte: http://186.219.52.187/seculo21/index.m3u8
 
 canal: Rede SPTV (360p)
-logo: https://i.imgur.com/kh3LGAP.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-sptv-360p-28a04853.png
 fonte: https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 
 canal: Rede TV! (720p)
-logo: https://i.imgur.com/ZJgD38F.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-tv-720p-0692be21.png
 fonte: http://170.83.16.50/REDE_TV/index.m3u8
 fonte: http://186.219.52.187/rede_tv/index.m3u8
 
 canal: Rede TV! Mais (720p)
-logo: https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-tv-mais-720p-1b6f57f8.png
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 
 canal: Rede Vida (720p)
-logo: https://i.imgur.com/mP1qfp2.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rede-vida-720p-7795c0d6.png
 fonte: http://46.151.196.223:14244
 fonte: http://186.219.52.187/rede_vida/index.m3u8
 
 canal: RedeTV! Parana (1080p)
-logo: https://i.imgur.com/D8R0Af4.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/redetv-parana-1080p-6bc474e5.png
 fonte: https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 
 canal: RIT
 categoria: Variedades
-logo: https://i.imgur.com/Unjs1wi.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rit-e2aa9414.png
 fonte: https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 fonte: https://acesso.ecast.site:3648/live/ritlive.m3u8
 fonte: https://eitvplay.appmembers.com.br/event139/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 canal: RIT TV (1080p)
-logo: https://i.imgur.com/Unjs1wi.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/rit-tv-1080p-e2aa9414.png
 fonte: https://acesso.ecast.site:3648/live/ritlive.m3u8
 
 canal: Runtime Ação
 categoria: Filmes e Séries
-logo: https://i.imgur.com/3rM8nL2.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/runtime-acao-2de392f3.png
 fonte: https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
 
 canal: Sabor & Arte
 categoria: Variedades
-logo: https://mondrian.claro.com.br/channels/inverse/sabor-e-arte.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sabor-arte-1e26a2b6.png
 fonte: https://grupoa.satlabscloud.com.br/SABOR_E_ARTE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: SBT Interior (720p)
-logo: https://i.imgur.com/IkZfa4j.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-interior-720p-0ea273ee.png
 fonte: https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 
 canal: SBT Nacional (1080p)
-logo: https://i.imgur.com/IkZfa4j.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-nacional-1080p-0ea273ee.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 fonte: https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 
 canal: SBT News (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-news-720p-906241bd.png
 fonte: https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 
 canal: SBT Nordeste
 categoria: TV Aberta
-logo: https://pixcdn.cfd/stella/img/pVCgwP/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-nordeste-c7b01853.png
 fonte: https://live.lixe.net/hls/g3/SBT%20Nordeste%20TV/index.m3u8
 
 canal: SBT Nova Mutum (818p)
-logo: https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-nova-mutum-818p-4acedabd.png
 fonte: https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 
 canal: SBT TV Aratu Bahia
 categoria: TV Aberta
-logo: https://mir-s3-cdn-cf.behance.net/projects/404/69087893659951.Y3JvcCw5ODEsNzY4LDE5Niww.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-tv-aratu-bahia-0da60cc3.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/chunklist.m3u8
 
 canal: SESC TV (1080p)
-logo: https://i.imgur.com/Mu8O6CV.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sesc-tv-1080p-90f76bd5.png
 fonte: http://186.219.52.187/sesc_tv/index.m3u8
 
 canal: SIC TV (720p)
-logo: https://i.imgur.com/mHxQyB2.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sic-tv-720p-d54fba9d.png
 fonte: https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 
 canal: Sony Channel (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sony-channel-720p-139369f3.png
 fonte: http://170.83.16.50/SONY_CHANNEL/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 
 canal: Sony Movies (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sony-movies-720p-35ffbaa0.png
 fonte: http://170.83.16.50/SONY_MOVIES/index.m3u8
 
 canal: SOU TV (720p)
-logo: https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sou-tv-720p-b7449be8.png
 fonte: https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 
 canal: Sport TV 3
 categoria: Esportes
-logo: https://pixcdn.cfd/stella/img/7j3y4L/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sport-tv-3-59ee6fdf.png
 fonte: https://live.lixe.net/hls/g3/Sport%20TV%203%20TV/index.m3u8
 
 canal: SPORTYNET
+logo: https://talleslim4.github.io/iptv-dinamica/logos/sportynet-64fb33c6.png
 fonte: https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8
 
 canal: STZ TV (1080p)
-logo: https://i.imgur.com/SeF2I7q.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/stz-tv-1080p-39ceadee.png
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 
 canal: Telecine Cult
-logo: https://i.imgur.com/6GuHXnr.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-cult-14da4d40.png
 fonte: http://45.185.15.154:9080/stream/64/index.m3u8
 
 canal: Telecine Fun
-logo: https://i.imgur.com/MO2Ynki.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-fun-f2cc75fb.png
 fonte: http://45.185.15.154:9080/stream/63/index.m3u8
 
 canal: Telecine Premium
-logo: https://i.imgur.com/uVFgIr8.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-premium-285576a8.png
 fonte: http://45.185.15.154:9080/stream/28/index.m3u8
 
 canal: Telecine Touch
-logo: https://i.imgur.com/Nky0hRo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-touch-6ab34bf7.png
 fonte: http://45.185.15.154:9080/stream/29/index.m3u8
 
 canal: Terra Viva (720p)
-logo: https://i.imgur.com/wnYsE3O.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/terra-viva-720p-d143a4a1.png
 fonte: http://170.83.16.50/TERRA_VIVA/index.m3u8
 fonte: https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 
 canal: Times Brasil (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/times-brasil-720p-9fe3d8c0.png
 fonte: https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 
 canal: Tooncast Brasil
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tooncast-brasil-ff6eba10.png
 fonte: https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 
 canal: Travel Box Brazil
 categoria: Variedades
-logo: https://pixcdn.cfd/stella/img/JJBMrD/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/travel-box-brazil-20a91f04.png
 fonte: https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%20TV/index.m3u8
 
 canal: TV A Critica (1080p)
-logo: https://i.imgur.com/j51rBro.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-a-critica-1080p-fb5a7dcb.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 
 canal: TV Aldeia (720p)
-logo: https://i.imgur.com/rsfnv4Z.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-aldeia-720p-e98d4f73.png
 fonte: https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 
 canal: TV Aliança Catarinense (720p)
-logo: https://i.imgur.com/eqmOhtP.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-alianca-catarinense-720p-a154d527.png
 fonte: https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 
 canal: TV Alternativa (410p)
-logo: https://i.imgur.com/wM9xXhc.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-alternativa-410p-e893197b.png
 fonte: https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 
 canal: TV Aparecida (720p)
-logo: https://i.imgur.com/kxrja0X.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-aparecida-720p-68f4fb26.png
 fonte: http://170.83.16.50/TV_APARECIDA/index.m3u8
 fonte: https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 
 canal: TV Arapuan (720p)
-logo: https://i.imgur.com/3395A2h.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-arapuan-720p-a86cf571.png
 fonte: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 
 canal: TV Bahia (1080i)
-logo: https://i.imgur.com/sJOrvHg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-bahia-1080i-e3681062.png
 fonte: http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 
 canal: TV Brasil (720p)
-logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-720p-ff6f2e5a.png
 fonte: http://186.219.52.187/tv_brasil/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
 
 canal: TV Brasil Oeste (720p)
-logo: https://i.imgur.com/noqGfuy.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png
 fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 
 canal: TV Brusque (720p)
-logo: https://i.imgur.com/J2EAZPS.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png
 fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 
 canal: TV CAJUI WEB
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cajui-web-0f3770cf.png
 fonte: https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 
 canal: TV Camara (720p)
 categoria: Brazil
-logo: https://i.imgur.com/UpV2PRk.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-camara-720p-e862e605.png
 fonte: http://186.219.52.187/tv_camara/index.m3u8
 fonte: https://stream3.camara.gov.br/tv1/manifest.m3u8
 
 canal: TV Cancao Nova (720p)
-logo: https://i.imgur.com/OaM9hkH.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cancao-nova-720p-faf998bd.png
 fonte: http://170.83.16.50/CANCAO_NOVA/index.m3u8
 fonte: http://186.219.52.187/cancao_nova/index.m3u8
 
 canal: TV Caravelas (1080p)
-logo: https://i.imgur.com/naVyW1Z.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-caravelas-1080p-59b1fd4c.png
 fonte: https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 
 canal: TV Carioca
 categoria: TV Aberta
-logo: https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-carioca-3c9597a5.png
 fonte: https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
 
 canal: TV Cidade Verde Cuiaba
-logo: https://i.imgur.com/e67h04h.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cidade-verde-cuiaba-ed18ab3b.png
 fonte: https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 
 canal: TV Clube (720p)
 categoria: Undefined
-logo: https://i.imgur.com/CpXjcyE.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-clube-720p-9ba0a300.png
 fonte: https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 
 canal: TV Comunitaria (360p)
 categoria: General
-logo: https://i.imgur.com/uxefHY3.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-comunitaria-360p-2f5a03c0.png
 fonte: https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 
 canal: TV Cultura (720p)
 categoria: Brazil
-logo: https://i.ibb.co/nm0jXMM/cultura-3x.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cultura-720p-af7aa2aa.png
 fonte: http://170.83.16.50/CULTURA/index.m3u8
 fonte: http://186.219.52.187/cultura/index.m3u8
 fonte: https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
 canal: TV Curuça (360p)
-logo: https://i.imgur.com/JdCKNZ4.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-curuca-360p-0c9d2f07.png
 fonte: https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 
 canal: TV Difusao (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-difusao-720p-4a722463.png
 fonte: https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 
 canal: TV Evangelizar (720p)
-logo: https://i.imgur.com/IrYR7Kp.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-evangelizar-720p-9c29fc5b.png
 fonte: http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 fonte: http://186.219.52.187/tv_evangelizar/index.m3u8
 
 canal: TV Gazeta (720p)
-logo: https://i.imgur.com/0sksWse.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-gazeta-720p-ede017a5.png
 fonte: http://186.219.52.187/gazeta/index.m3u8
 
 canal: TV Globo Brasilia (1080p)
-logo: https://i.imgur.com/OoSUg78.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-globo-brasilia-1080p-40b78c74.png
 fonte: http://79.127.238.228:14173
 
 canal: TV Globo Sao Paulo (720p)
-logo: https://i.imgur.com/OoSUg78.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-globo-sao-paulo-720p-40b78c74.png
 fonte: https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 
 canal: TV Grande Natal (1080p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-grande-natal-1080p-90c4c60d.png
 fonte: http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 
 canal: TV Guarapari (720p)
-logo: https://i.imgur.com/eDNzwK0.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-guarapari-720p-ac1e8da2.png
 fonte: https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 
 canal: TV Guará (720p) [Not 24/7]
-logo: https://i.imgur.com/8PErNBT.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-guara-720p-not-24-7-aa9b972c.png
 fonte: https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 
 canal: TV Justica (720p)
-logo: https://i.imgur.com/rOQKiMO.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-justica-720p-2eb141ce.png
 fonte: http://170.83.16.50/TV_JUSTICA/index.m3u8
 fonte: http://186.219.52.187/tv_justica/index.m3u8
 
 canal: TV Life America (720p)
-logo: https://i.imgur.com/HZI0ilU.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png
 fonte: https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 
 canal: TV Marajoara (720p)
-logo: https://i.imgur.com/9d9vBN7.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-marajoara-720p-68b254c4.png
 fonte: https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 
 canal: TV Mega Brejo (1080i)
-logo: https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-mega-brejo-1080i-487222e8.png
 fonte: https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 
 canal: TV Metropole (720p) [Not 24/7]
-logo: https://i.imgur.com/bJyjLpg.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-metropole-720p-not-24-7-6644dd3e.png
 fonte: https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 
 canal: TV Novo Tempo
 categoria: Variedades
-logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-novo-tempo-3e9cc5ce.png
 fonte: https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 canal: TV Padre Cicero (720p)
-logo: https://i.imgur.com/Y7b29VG.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-padre-cicero-720p-72bb6332.png
 fonte: https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 
 canal: TV Pai Eterno (720p)
-logo: https://i.imgur.com/iuoXchN.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-pai-eterno-720p-2364fe89.png
 fonte: http://186.219.52.187/pai_eterno/index.m3u8
 fonte: https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 
 canal: TV Paraná Turismo (720p) [Not 24/7]
-logo: https://i.imgur.com/I6pKoBd.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-parana-turismo-720p-not-24-7-5517ff90.png
 fonte: http://200.189.113.201/hls/tve.m3u8
 
 canal: TV Passo Fundo (720p)
 categoria: General
-logo: https://i.imgur.com/QFE6TiV.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-passo-fundo-720p-6bda0a32.png
 fonte: https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 
 canal: TV Petropolis (720p)
-logo: https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-petropolis-720p-44debb7a.png
 fonte: https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 
 canal: TV Ra Tim Bum (720p)
-logo: https://i.imgur.com/JIQwz0w.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-ra-tim-bum-720p-f1b9e1d8.png
 fonte: http://186.219.52.187/ratimbum/index.m3u8
 
 canal: TV Senado (720p)
-logo: https://i.imgur.com/duy6waL.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-senado-720p-b01fe905.png
 fonte: http://170.83.16.50/TV_SENADO/index.m3u8
 fonte: http://186.219.52.187/tv_senado/index.m3u8
 
 canal: TV Series 1 As Panteras (480p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-series-1-as-panteras-480p-64fb33c6.png
 fonte: https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 
 canal: TV Show Fortaleza (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-show-fortaleza-720p-863bb9cf.png
 fonte: https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
 
 canal: TV São Raimundo (268p)
-logo: https://i.imgur.com/f34CQIG.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-sao-raimundo-268p-6e3f2d34.png
 fonte: https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 
 canal: TV Terceiro Anjo (360p)
 categoria: Religious
-logo: https://i.imgur.com/PExKWNv.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-terceiro-anjo-360p-46155975.png
 fonte: https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 
 canal: TV UFOP (1080p)
-logo: https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-ufop-1080p-759063d9.png
 fonte: https://app.tvufop.com.br/hls/tvufop.m3u8
 
 canal: TV Universal (480p)
-logo: https://i.imgur.com/TIsk5zN.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-universal-480p-b14592e7.png
 fonte: https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 
 canal: TV Vila Real (720p)
-logo: https://i.imgur.com/Z1uWe7g.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-vila-real-720p-9f89cc06.png
 fonte: https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 
 canal: TV Viçosa (480p)
 categoria: Entertainment
-logo: https://i.imgur.com/TZF55f9.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-vicosa-480p-373d1483.png
 fonte: http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 
 canal: TV Zoom (720p)
-logo: https://i.imgur.com/jCGrjf5.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-zoom-720p-cdabad0d.png
 fonte: https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 
 canal: TV+Pet
-logo: https://www.tvmaispet.com.br/images/tvpet-logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-pet-0d5ca411.png
 fonte: https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 
 canal: TV5 Monde
 categoria: TV Aberta
-logo: https://pixcdn.cfd/stella/img/zeD6x9/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv5-monde-e495ee57.png
 fonte: https://live.lixe.net/hls/g3/TV5%20monde%20TV/index.m3u8
 
 canal: TVCOM DF (360p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvcom-df-360p-dffa8d95.png
 fonte: https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 
 canal: TVCOM Maceió (480p)
-logo: https://i.imgur.com/IE7IZzi.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvcom-maceio-480p-7fa9e4b7.png
 fonte: https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 
 canal: TVE RS (1080p)
 categoria: Brazil
-logo: https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tve-rs-1080p-cebbbe1d.png
 fonte: http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 fonte: https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 
 canal: TVitapé (720p)
-logo: https://i.imgur.com/XeqcwKe.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvitape-720p-e84d13a3.png
 fonte: https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 
 canal: TVLatinaSat (720p)
-logo: https://latinasat.com.br/logo.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvlatinasat-720p-be28e20b.png
 fonte: https://www.latinasat.com.br/hls/live/stream/index.m3u8
 
 canal: TVNBN (720p)
-logo: https://i.imgur.com/zoHBxn1.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvnbn-720p-60bb348f.png
 fonte: https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 
 canal: TVídeoNews (720p) [Not 24/7]
-logo: https://i.imgur.com/vstHOYx.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tvideonews-720p-not-24-7-8ef1f415.png
 fonte: https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 
 canal: UMA TV
-logo: https://i.imgur.com/m0RVb79.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/uma-tv-91dd98ef.png
 fonte: https://umatv.nuvemplay.live/hls/stream.m3u8
 
 canal: UNISUL TV (720p)
 categoria: Culture;Education
-logo: https://i.imgur.com/N0TvAFz.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/unisul-tv-720p-7e8b36d7.png
 fonte: https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 
 canal: Universal TV
 categoria: Filmes e Séries
-logo: https://img.faz-o-eli.online/universaltv.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/universal-tv-e10cedfb.png
 fonte: https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8
 
 canal: VEJA+ TV (1080p)
-logo: https://i.imgur.com/n0pxHo4.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/veja-tv-1080p-fe1f4fdb.png
 fonte: https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 
 canal: WooHoo (720p)
-logo: https://i.imgur.com/me622pa.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/woohoo-720p-bff531a9.png
 fonte: http://170.83.16.50/WOOHOO/index.m3u8
 
 canal: Xsports (576i)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/xsports-576i-6749e080.png
 fonte: http://186.219.52.187/zoomoo/index.m3u8

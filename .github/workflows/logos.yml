@@ -1,0 +1,58 @@
+name: Normalizar logos dos canais
+# Gera docs/logos/*.png (logo branco 512x256, fundo transparente), docs/logos.json,
+# folhas de contato e aplica as URLs em catalogo.txt e docs/playlist.m3u.
+on:
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: 'Reprocessar todos os logos (ignora cache)'
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - '**'
+    tags-ignore:
+      - '**'
+    paths:
+      - 'normalizar_logos.py'
+      - '.github/workflows/logos.yml'
+  schedule:
+    - cron: '47 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: normalizar-logos
+  cancel-in-progress: false
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias
+        run: python -m pip install -q pillow resvg-py
+      - name: Normalizar logos
+        run: |
+          if [ "${{ github.event.inputs.forcar }}" = "true" ]; then
+            python normalizar_logos.py --forcar
+          else
+            python normalizar_logos.py
+          fi
+      - name: Salvar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo.txt docs/playlist.m3u docs/logos docs/logos.json docs/logos_origens.json docs/logos_override.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Normaliza logos dos canais"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push && exit 0
+              echo "push rejeitado, tentativa $i, tentando de novo"
+              sleep 8
+            done
+            exit 1
+          fi

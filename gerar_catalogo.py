@@ -29,6 +29,7 @@ from urllib.error import HTTPError, URLError
 ROOT = Path(__file__).resolve().parent
 SAIDA = ROOT / "catalogo.txt"
 LOGOS = ROOT / "docs" / "logos.txt"
+LOGOS_NORMALIZADOS = ROOT / "docs" / "logos.json"
 LOGO_BRANCO_MIN = 75.0  # score p/ trocar um logo colorido existente por um branco
 UA = "Mozilla/5.0 (Linux; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36"
 TIMEOUT = 3.0
@@ -288,6 +289,21 @@ def carregar_logos():
     return idx
 
 
+def carregar_logos_normalizados():
+    """docs/logos.json (chave -> url) gerado por normalizar_logos.py.
+    Se o canal tem logo normalizado (branco, PNG 512x256), ele vem sempre primeiro."""
+    idx = {}
+    try:
+        dados = json.loads(LOGOS_NORMALIZADOS.read_text(encoding="utf-8"))
+        canais = dados.get("canais", {}) if isinstance(dados, dict) else {}
+    except Exception:
+        return idx
+    for k, info in canais.items():
+        if isinstance(info, dict) and info.get("url"):
+            idx[k] = info["url"]
+    return idx
+
+
 def melhor_logo(nome, atual, idx):
     """Escolhe o logo do canal: atual se já for bom, ou o do índice (branco)."""
     from gerar_guia import candidatas
@@ -307,6 +323,7 @@ def melhor_logo(nome, atual, idx):
 def main():
     sem_rede = "--sem-rede" in sys.argv
     logos_idx = carregar_logos()
+    logos_norm = carregar_logos_normalizados()
     print("Lendo listas...")
     itens = baixar_tudo(sem_rede)
     if not itens:
@@ -397,7 +414,7 @@ def main():
         if not vivas_do_canal:
             continue
         canais_ok += 1
-        logo = melhor_logo(reg["nome"], reg["logo"] or "", logos_idx)
+        logo = logos_norm.get(k) or melhor_logo(reg["nome"], reg["logo"] or "", logos_idx)
         linhas.append(f"canal: {reg['nome']}")
         if reg["categoria"]:
             linhas.append(f"categoria: {reg['categoria']}")
