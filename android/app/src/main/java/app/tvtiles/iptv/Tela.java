@@ -2,6 +2,7 @@ package app.tvtiles.iptv;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.res.Configuration;
 import android.os.Build;
 import android.view.View;
 import android.view.Window;
@@ -16,6 +17,16 @@ final class Tela {
 
     static int dp(Context c, int valor) {
         return Math.round(valor * c.getResources().getDisplayMetrics().density);
+    }
+
+    /** TV/box usam controle remoto; celular usa toque. */
+    static boolean televisao(Context c) {
+        try {
+            int modo = c.getResources().getConfiguration().uiMode & Configuration.UI_MODE_TYPE_MASK;
+            return modo == Configuration.UI_MODE_TYPE_TELEVISION;
+        } catch (Exception e) {
+            return false;
+        }
     }
 
     /** Tela cheia imersiva: some a barra de status e a de navegacao (celular) e ocupa a tela toda. */

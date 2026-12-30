@@ -96,6 +96,7 @@ public class MainActivity extends BaseActivity {
     private String origemAtual = "";
     private String origemExtras = "";
     private int secaoAtual = 0;
+    private Loader carregador;
     private final Handler principal = new Handler(Looper.getMainLooper());
 
     /** KidsActivity responde true: só infantis, desenhos e animes, sem adultos. */
@@ -268,6 +269,9 @@ public class MainActivity extends BaseActivity {
         raiz.addView(status, lp);
 
         setContentView(raiz);
+        carregador = new Loader(this, "Carregando canais, filmes e séries...");
+        raiz.addView(carregador, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         listaSecoes.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener() {
             @Override
@@ -486,8 +490,11 @@ public class MainActivity extends BaseActivity {
     }
 
     private void carregar() {
-        status.setText("Carregando canais e filmes…");
-        status.setVisibility(View.VISIBLE);
+        status.setVisibility(View.GONE);
+        if (carregador != null) {
+            carregador.mensagem("Carregando canais, filmes e séries...");
+            carregador.mostrar();
+        }
 
         final String servidor = prefs.getString(LoginActivity.K_SERVIDOR, "");
         final String usuario = prefs.getString(LoginActivity.K_USUARIO, "");
@@ -864,6 +871,7 @@ public class MainActivity extends BaseActivity {
     private void aplicar(Montagem m) {
         montagens++;
         if (todos.isEmpty()) {
+            if (carregador != null) carregador.esconder();
             status.setText("Não foi possível carregar a lista.\nMENU abre a tela de conta.");
             status.setVisibility(View.VISIBLE);
             return;
@@ -871,6 +879,7 @@ public class MainActivity extends BaseActivity {
 
         List<Channel> visiveis = m.visiveis;
         if (visiveis.isEmpty()) {
+            if (carregador != null) carregador.esconder();
             status.setText("Nada para mostrar com os filtros atuais.");
             status.setVisibility(View.VISIBLE);
             return;
@@ -900,6 +909,7 @@ public class MainActivity extends BaseActivity {
         preparo.setPriority(Thread.MIN_PRIORITY);
         preparo.start();
         status.setVisibility(View.GONE);
+        if (carregador != null) carregador.sumir();
         SectionAdapter menu = new SectionAdapter(this, secoes);
         menu.altura(listaSecoes.getHeight());
         menu.focar(listaSecoes.hasFocus());

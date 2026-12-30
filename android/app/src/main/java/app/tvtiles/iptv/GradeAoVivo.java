@@ -35,6 +35,7 @@ final class GradeAoVivo extends LinearLayout {
     private static final int VAO = 18;
 
     private final LinearLayout abas;
+    private final HorizontalScrollView rolagemAbas;
     private final ListView lista;
     private final TextView relogio;
     private final Ouvinte ouvinte;
@@ -70,6 +71,7 @@ final class GradeAoVivo extends LinearLayout {
         addView(topo);
 
         HorizontalScrollView rolagem = new HorizontalScrollView(ctx);
+        rolagemAbas = rolagem;
         rolagem.setHorizontalScrollBarEnabled(false);
         abas = new LinearLayout(ctx);
         abas.setPadding(0, Tela.dp(ctx, 12), 0, Tela.dp(ctx, 12));
@@ -109,7 +111,10 @@ final class GradeAoVivo extends LinearLayout {
             return false;
         });
         addView(lista, new LayoutParams(-1, 0, 1f));
-        TextView dica = Tema.texto(ctx, "OK assiste ao canal  ·  Segure OK para favoritar  ·  ◀ Volta ao menu",
+        boolean toque = !Tela.televisao(ctx);
+        TextView dica = Tema.texto(ctx, toque
+                        ? "Toque no canal para assistir  ·  Toque e segure para favoritar"
+                        : "OK assiste ao canal  ·  Segure OK para favoritar  ·  ◀ Volta ao menu",
                 12, Tema.TEXTO_2, Tema.forte(ctx));
         dica.setPadding(0, Tela.dp(ctx, 9), 0, 0);
         addView(dica);
@@ -144,12 +149,24 @@ final class GradeAoVivo extends LinearLayout {
         }
         pintarAbas();
         mostrarAba();
+        rolarAba(abaAtual);
     }
 
     private void escolher(int qual) {
         abaAtual = qual;
         pintarAbas();
         mostrarAba();
+        rolarAba(qual);
+    }
+
+    /** Mantem a aba ativa visivel na faixa horizontal (no celular as vezes ela fica cortada). */
+    private void rolarAba(int qual) {
+        if (rolagemAbas == null || qual < 0 || qual >= abas.getChildCount()) return;
+        final View chip = abas.getChildAt(qual);
+        rolagemAbas.post(() -> {
+            int x = Math.max(0, chip.getLeft() - Tela.dp(getContext(), 20));
+            rolagemAbas.smoothScrollTo(x, 0);
+        });
     }
 
     private void pintarAbas() {

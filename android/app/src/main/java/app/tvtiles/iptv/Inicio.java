@@ -313,7 +313,7 @@ final class Inicio {
         int larguraTelaDp = Math.round(ctx.getResources().getDisplayMetrics().widthPixels / densidade);
         int larguraBannerDp = Math.max(320, larguraTelaDp - SectionAdapter.LARGURA_DP
                 - 2 * 36 - 1); // rail + margens de 36 dp + divisoria
-        int cartaoLarguraDp = compacto ? 78 : 114;
+        int cartaoLarguraDp = compacto ? 92 : 114;
         int seletorLarguraDp = itens.size() * (cartaoLarguraDp + 6);
         int textosLarguraDp = compacto
                 ? Math.max(235, larguraBannerDp - seletorLarguraDp - 24) : 400;
