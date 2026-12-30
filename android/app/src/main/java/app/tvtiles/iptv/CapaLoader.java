@@ -76,11 +76,11 @@ final class CapaLoader {
         carregar(url, null, alvo);
     }
 
-    void carregar(String principal, String reserva, ImageView alvo) {
+    void carregar(String urlPrincipal, String urlReserva, ImageView alvo) {
         final List<String> originais = new ArrayList<>();
-        String p = Sanitizador.url(Sanitizador.urlOriginal(principal));
+        String p = Sanitizador.url(Sanitizador.urlOriginal(urlPrincipal));
         if (p.startsWith("http")) originais.add(p);
-        String r = Sanitizador.url(Sanitizador.urlOriginal(reserva));
+        String r = Sanitizador.url(Sanitizador.urlOriginal(urlReserva));
         if (r.startsWith("http") && !originais.contains(r)) originais.add(r);
         if (originais.isEmpty()) {
             alvo.setTag(null);
