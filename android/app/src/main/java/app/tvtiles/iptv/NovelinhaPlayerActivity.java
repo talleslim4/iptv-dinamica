@@ -37,6 +37,8 @@ import androidx.media3.common.PlaybackException;
 import androidx.media3.common.Player;
 import androidx.media3.common.TrackSelectionParameters;
 import androidx.media3.common.VideoSize;
+import androidx.media3.common.text.Cue;
+import androidx.media3.common.text.CueGroup;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
@@ -81,6 +83,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private TextView tempoAtual;
     private TextView tempoTotal;
     private TextView indicador;
+    private TextView legendasView;
     private ImageView botaoPausa;
     private TextView botaoCC;
     private SeekBar barra;
@@ -193,6 +196,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
         montarTopo();
         montarPainelBaixo();
+        montarLegendasView();
         montarIndicador();
         montarStatus();
 
@@ -258,6 +262,29 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             @Override
             public void onIsPlayingChanged(boolean isPlaying) {
                 atualizarBotaoPausa();
+            }
+
+            @Override
+            public void onCues(CueGroup cueGroup) {
+                if (legendasView == null) return;
+                if (!legendasLigadas || cueGroup == null || cueGroup.cues.isEmpty()) {
+                    legendasView.setVisibility(View.GONE);
+                    return;
+                }
+                StringBuilder sb = new StringBuilder();
+                for (Cue cue : cueGroup.cues) {
+                    if (cue.text == null) continue;
+                    String s = cue.text.toString().trim();
+                    if (s.isEmpty()) continue;
+                    if (sb.length() > 0) sb.append('\n');
+                    sb.append(s);
+                }
+                if (sb.length() == 0) {
+                    legendasView.setVisibility(View.GONE);
+                } else {
+                    legendasView.setText(sb.toString());
+                    legendasView.setVisibility(View.VISIBLE);
+                }
             }
 
             @Override
@@ -451,6 +478,25 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         raiz.addView(painelBaixo, lp);
     }
 
+    private void montarLegendasView() {
+        legendasView = Tema.texto(this, "", 18, Color.WHITE, Tema.forte(this));
+        legendasView.setGravity(Gravity.CENTER);
+        legendasView.setMaxLines(5);
+        legendasView.setEllipsize(TextUtils.TruncateAt.END);
+        legendasView.setShadowLayer(4f, 0f, 2f, Color.BLACK);
+        legendasView.setBackground(Tema.forma(0x99000000, Tela.dp(this, 8)));
+        legendasView.setPadding(Tela.dp(this, 10), Tela.dp(this, 5),
+                Tela.dp(this, 10), Tela.dp(this, 5));
+        legendasView.setVisibility(View.GONE);
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT,
+                Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+        lp.bottomMargin = Tela.dp(this, 126);
+        lp.leftMargin = Tela.dp(this, 16);
+        lp.rightMargin = Tela.dp(this, 16);
+        raiz.addView(legendasView, lp);
+    }
+
     private void montarIndicador() {
         indicador = Tema.texto(this, "", 15, Color.WHITE, Tema.forte(this));
         indicador.setGravity(Gravity.CENTER);
@@ -610,6 +656,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         legendasAtuais = new ArrayList<>();
         legendasLigadas = false;
         idiomaLegenda = "";
+        if (legendasView != null) legendasView.setVisibility(View.GONE);
         atualizarBotaoCC();
         atualizarBotaoPausa();
         new Thread(() -> {
@@ -777,6 +824,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             TrackSelectionParameters.Builder b = player.getTrackSelectionParameters().buildUpon();
             if (legendasAtuais == null || legendasAtuais.isEmpty() || !legendasLigadas) {
                 b.setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true);
+                if (legendasView != null) legendasView.setVisibility(View.GONE);
             } else {
                 b.setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false);
                 if (idiomaLegenda != null && !idiomaLegenda.isEmpty()) {

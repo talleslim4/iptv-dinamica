@@ -47,6 +47,8 @@ final class NovelinhasIA {
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     + "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
     private static final String ARQUIVO = "huangguo_completas_v2.json";
+    private static final String LEGENDAS_GERADAS =
+            "https://talleslim4.github.io/iptv-dinamica/legendas/";
     private static final long CACHE_MS = 12L * 60L * 60L * 1000L;
     private static final java.util.regex.Pattern PUSH = java.util.regex.Pattern.compile(
             "self\\.__next_f\\.push\\(\\[1,\"(.*?)\"\\]\\)", java.util.regex.Pattern.DOTALL);
@@ -154,6 +156,21 @@ final class NovelinhasIA {
         String chave = id + "#" + ep;
         List<Legenda> salvo = LEGENDAS.get(chave);
         if (salvo != null) return salvo;
+
+        // Legendas geradas/traduzidas por nos e hospedadas no GitHub Pages.
+        String gerada = LEGENDAS_GERADAS + id + "/"
+                + String.format(Locale.ROOT, "%03d", ep) + ".pt.vtt";
+        try {
+            String vtt = getTexto(gerada, "text/vtt,*/*;q=0.8", BASE + "/");
+            if (vttValido(vtt)) {
+                List<Legenda> lista = new ArrayList<>();
+                lista.add(new Legenda("pt", "Português", gerada));
+                LEGENDAS.put(chave, lista);
+                return lista;
+            }
+        } catch (Exception ignorada) {
+        }
+
         String[] caminhos = {
                 BASE + "/pt/video/" + Uri.encode(id) + "/" + (ep > 1 ? "ep-" + ep + "/" : ""),
                 BASE + "/video/" + Uri.encode(id) + "/" + (ep > 1 ? "ep-" + ep + "/" : "")
@@ -172,6 +189,12 @@ final class NovelinhasIA {
         return vazio;
     }
 
+    private static boolean vttValido(String vtt) {
+        if (vtt == null) return false;
+        String t = vtt.trim();
+        return t.startsWith("WEBVTT") && t.contains("-->") && t.length() > 60;
+    }
+
     /** So devolve faixas em portugues cujo arquivo VTT realmente existe e tem falas. */
     private static List<Legenda> validarLegendas(List<Legenda> candidatas) {
         List<Legenda> validas = new ArrayList<>();
@@ -179,10 +202,7 @@ final class NovelinhasIA {
             if (l.lang == null || !l.lang.toLowerCase(Locale.ROOT).startsWith("pt")) continue;
             try {
                 String vtt = getTexto(l.url, "text/vtt,*/*;q=0.8", BASE + "/");
-                String t = vtt.trim();
-                if (t.startsWith("WEBVTT") && t.contains("-->") && t.length() > 60) {
-                    validas.add(l);
-                }
+                if (vttValido(vtt)) validas.add(l);
             } catch (Exception ignorada) {
             }
         }
