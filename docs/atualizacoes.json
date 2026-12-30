@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 47,
-      "rotulo": "1.12.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.12.0/canais-tv-1.12.0.apk",
-      "notas": "Novelinhas: capas corrigidas, layout responsivo (2 colunas no celular), busca nas novelinhas e na busca geral, fonte IA do Huangguo Drama somente com titulos completos (241) e progresso salvo com indicador nos cards."
+      "versao": 48,
+      "rotulo": "1.13.0",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.13.0/canais-tv-1.13.0.apk",
+      "notas": "Novelinhas: legendas VTT com botao CC quando disponiveis, capas com fallback em varios proxies/hosts, sanitizacao de textos e URLs, mais reservas para o CineVS e Ajustes dentro do painel mantendo o menu lateral ativo."
     },
     {
       "id": "launcher",
