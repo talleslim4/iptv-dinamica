@@ -343,6 +343,11 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
   }
   function revelar(e) {
     for (var p = e.parentNode; p && p !== document.body; p = p.parentNode) {
+      if (p.classList && p.classList.contains('vista')) {
+        // Focar no banner (ou em algo dentro dele) volta a tela ao topo, para o banner nao ficar cortado.
+        var bn = p.querySelector('.banner');
+        if (bn && bn.contains(e)) { p.scrollTop = 0; continue; }
+      }
       if (!p.classList || !p.classList.contains('rola')) continue;
       var a = e.getBoundingClientRect(), b = p.getBoundingClientRect();
       var my = p.classList.contains('vista') ? 100 : 8, mx = p.classList.contains('vista') ? 0 : 60;
