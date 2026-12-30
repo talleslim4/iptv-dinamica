@@ -10,6 +10,7 @@ on:
       - '**'
     paths:
       - 'gerar_filmes.py'
+      - 'corrige_titulos.py'
       - 'gerar_m3u_filmes.py'
       - 'enriquecer_saimo_api.py'
       - 'saude_series.py'

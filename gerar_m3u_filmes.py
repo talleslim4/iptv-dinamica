@@ -16,6 +16,7 @@ import os
 import sys
 
 import gerar_filmes as g
+import corrige_titulos as corrige
 
 LIMITE_GITHUB = 90 * 1024 * 1024      # margem de segurança sob o limite de 100 MB do GitHub
 TAMANHO_PARTE = 45 * 1024 * 1024
@@ -181,6 +182,8 @@ def main() -> int:
                 partes.setdefault("series-" + letra + "-" + c[2].strip() + ".txt", set()).add(c[0].strip())
     episodios = _ler_varios(saida, sorted(partes))
     for nome, texto in episodios.items():
+        texto = corrige.corrigir_episodios_texto(texto)
+        episodios[nome] = texto
         _gravar_espelho(saida, nome, texto)
     eps = 0
     for nome, titulos in partes.items():

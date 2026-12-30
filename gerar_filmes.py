@@ -30,6 +30,7 @@ import urllib.request
 import json as _json
 
 import ocultos
+import corrige_titulos as corrige
 
 
 def _visivel_texto(texto: str, estado: dict) -> bool:
@@ -240,6 +241,11 @@ def main() -> int:
         return 1
 
     brutos = baixar_varios(["fichas.txt", "detalhes.txt", "destaques.txt"])
+    entradas_f = baixar_varios([f"filmes-{letra}.txt" for letra in LETRAS])
+    entradas_f, mapa_filmes = corrige.corrigir_filmes_arquivos(entradas_f)
+    entradas_s = baixar_varios([f"series-{letra}.txt" for letra in LETRAS])
+    entradas_s = corrige.corrigir_series_arquivos(entradas_s)
+    brutos["fichas.txt"] = corrige.corrigir_fichas_texto(brutos["fichas.txt"], mapa_filmes)
     for _nome, _texto in brutos.items():
         gravar_bruto(saida, _nome, _texto)
     capas: dict[str, str] = {}
@@ -295,7 +301,6 @@ def main() -> int:
             por_ano.setdefault(f"{tipo}-{ano}", []).append(texto)
 
     letras_f: dict[str, str] = {}
-    entradas_f = baixar_varios([f"filmes-{letra}.txt" for letra in LETRAS])
     for letra in LETRAS:
         nome_arquivo = f"filmes-{letra}.txt"
         texto_filmes = entradas_f.get(nome_arquivo, "")
@@ -334,7 +339,6 @@ def main() -> int:
             guardar("f", letra, linha)
 
     letras_s: dict[str, str] = {}
-    entradas_s = baixar_varios([f"series-{letra}.txt" for letra in LETRAS])
     for letra in LETRAS:
         nome_arquivo = f"series-{letra}.txt"
         texto_series = entradas_s.get(nome_arquivo, "")
