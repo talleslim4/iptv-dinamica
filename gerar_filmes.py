@@ -72,6 +72,7 @@ def _site_filmes() -> str:
 
 BASE = _site_filmes()
 CAPA = "https://image.tmdb.org/t/p/w185"
+API_SAIMO = "https://saimo-tv.com.br/api/stream"
 LIMITE = 60                # itens por fileira nas fileiras montadas por popularidade/ano
 LIMITE_DESTAQUE = 60       # itens por fileira nas fileiras curadas do destaques.txt
 LETRAS = ["%23"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
@@ -219,10 +220,15 @@ def main() -> int:
         return 1
 
     capas: dict[str, str] = {}
+    ids_tmdb: dict[str, str] = {}
     for linha in baixar("fichas.txt").splitlines():
         c = linha.split("\t")
-        if len(c) >= 4 and c[0] in ("f", "s") and c[3].startswith("/"):
-            capas[c[0] + "|" + c[1]] = c[3].strip()
+        if len(c) >= 4 and c[0] in ("f", "s"):
+            if c[3].startswith("/"):
+                capas[c[0] + "|" + c[1]] = c[3].strip()
+            ident = c[2].strip() if len(c) >= 3 else ""
+            if ident.isdigit() and int(ident) > 0:
+                ids_tmdb.setdefault(c[0] + "|" + c[1], ident)
     pop_exata, pop_base, anos_exatos, anos_base = ler_detalhes(baixar("detalhes.txt"))
     filas = ler_destaques(baixar("destaques.txt"))
     # O ano que o próprio destaques.txt mostra para o título serve de reserva quando
@@ -278,6 +284,14 @@ def main() -> int:
                     ano = ""
             completo = f"{base} ({ano})" if ano else base
             v = versoes(resto, bases)
+            # API do Saimo novo (R2) pelo ID do TMDB como primeira fonte; se nao houver la, os links antigos seguem.
+            ident = ids_tmdb.get("f|" + completo) or ids_tmdb.get("f|" + titulo) or ids_tmdb.get("f|" + base)
+            if ident:
+                for chave in ("dub", "leg"):
+                    if v[chave]:
+                        api = f"{API_SAIMO}?tipo=movie&id={ident}&versao={chave}"
+                        if api not in v[chave]:
+                            v[chave].insert(0, api)
             if not v["dub"] and not v["leg"] or completo in filmes:
                 continue
             caminho = capas.get("f|" + completo) or capas.get("f|" + titulo) or capas.get("f|" + base)

@@ -116,6 +116,94 @@ def enriquecer_filmes(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
     return total, com_api
 
 
+def _prepor_espaco(valor: str, api: str) -> str:
+    """Acrescenta o link da API como primeiro de uma lista separada por espacos."""
+    if not valor.strip():
+        return valor
+    partes = valor.split()
+    if api in partes:
+        return valor
+    return api + " " + valor.strip()
+
+
+def enriquecer_cat_filmes(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
+    """cat-f-*.txt (usado pelo Tizen/Samsung/LG): f, titulo, capa, dub(espacos), leg(espacos), selo."""
+    arquivos = [n for n in os.listdir(pasta) if re.match(r"^cat-f-.+\.txt$", n)]
+    total, com_api = 0, 0
+    for nome in arquivos:
+        caminho = os.path.join(pasta, nome)
+        saida = []
+        mudou = False
+        with open(caminho, encoding="utf-8", errors="replace") as f:
+            for linha in f:
+                bruta = linha.rstrip("\r\n")
+                c = bruta.split("\t")
+                if len(c) < 5 or c[0] != "f":
+                    saida.append(bruta)
+                    continue
+                total += 1
+                titulo = c[1].strip()
+                ident = achar_id(exato, base, titulo)
+                if not ident:
+                    saida.append(bruta)
+                    continue
+                mudou_linha = False
+                for idx, ver in ((3, "dub"), (4, "leg")):
+                    if c[idx].strip():
+                        api = f"{API}?tipo=movie&id={ident}&versao={ver}"
+                        novo = _prepor_espaco(c[idx], api)
+                        if novo != c[idx]:
+                            c[idx] = novo
+                            mudou_linha = True
+                if mudou_linha:
+                    com_api += 1
+                    mudou = True
+                saida.append("\t".join(c))
+        if mudou:
+            with open(caminho, "w", encoding="utf-8", newline="\n") as f:
+                f.write("\n".join(saida) + ("\n" if saida else ""))
+    return total, com_api
+
+
+def enriquecer_linhas(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
+    """linhas.txt (fileiras da tela inicial): fileira, f, titulo, capa, dub(espacos), leg(espacos), selo."""
+    caminho = os.path.join(pasta, "linhas.txt")
+    if not os.path.exists(caminho):
+        return 0, 0
+    saida = []
+    mudou = False
+    total, com_api = 0, 0
+    with open(caminho, encoding="utf-8", errors="replace") as f:
+        for linha in f:
+            bruta = linha.rstrip("\r\n")
+            c = bruta.split("\t")
+            if len(c) < 6 or c[1] != "f":
+                saida.append(bruta)
+                continue
+            total += 1
+            titulo = c[2].strip()
+            ident = achar_id(exato, base, titulo)
+            if not ident:
+                saida.append(bruta)
+                continue
+            mudou_linha = False
+            for idx, ver in ((4, "dub"), (5, "leg")):
+                if len(c) > idx and c[idx].strip():
+                    api = f"{API}?tipo=movie&id={ident}&versao={ver}"
+                    novo = _prepor_espaco(c[idx], api)
+                    if novo != c[idx]:
+                        c[idx] = novo
+                        mudou_linha = True
+            if mudou_linha:
+                com_api += 1
+                mudou = True
+            saida.append("\t".join(c))
+    if mudou:
+        with open(caminho, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(saida) + ("\n" if saida else ""))
+    return total, com_api
+
+
 def enriquecer_series(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
     arquivos = [n for n in os.listdir(pasta)
                 if re.match(r"^series-.+-\d+\.txt$", n)]
@@ -169,8 +257,11 @@ def main() -> int:
         return 1
     (fx, fb), (sx, sb) = ler_fichas(pasta)
     tf, cf = enriquecer_filmes(pasta, fx, fb)
+    tcat, ccat = enriquecer_cat_filmes(pasta, fx, fb)
+    tlin, clin = enriquecer_linhas(pasta, fx, fb)
     ts, cs = enriquecer_series(pasta, sx, sb)
-    print(f"API Saimo: filmes {cf}/{tf} linhas com link; series {cs}/{ts} episodios/versoes com link")
+    print(f"API Saimo: filmes {cf}/{tf} linhas com link; cat-f {ccat}/{tcat}; "
+          f"linhas {clin}/{tlin}; series {cs}/{ts} episodios/versoes com link")
     return 0
 
 

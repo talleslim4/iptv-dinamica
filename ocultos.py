@@ -67,8 +67,9 @@ _trava = threading.Lock()
 def abre(url: str) -> bool:
     """True se o link entrega bytes de vídeo (não página de erro, não recusa)."""
     servidor = urllib.parse.urlsplit(url).netloc
+    limite = 8 if "saimo-tv.com.br" in servidor or "saimo-tv.pages.dev" in servidor else POR_SERVIDOR
     with _trava:
-        vaga = _vagas.setdefault(servidor, threading.Semaphore(POR_SERVIDOR))
+        vaga = _vagas.setdefault(servidor, threading.Semaphore(limite))
     with vaga:
         try:
             pedido = urllib.request.Request(url, headers={"User-Agent": UA, "Range": "bytes=0-4095"})
