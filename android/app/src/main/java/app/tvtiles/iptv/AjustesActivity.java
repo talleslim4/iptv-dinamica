@@ -50,7 +50,7 @@ public class AjustesActivity extends BaseActivity {
         corpo.addView(titulo);
 
         TextView dica = new TextView(this);
-        dica.setText("Segure OK num canal, filme ou série para guardar na Minha lista.");
+        dica.setText(Tela.segurar(this) + " num canal, filme ou série para guardar na Minha lista.");
         dica.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
         dica.setTextColor(SUAVE);
         dica.setTypeface(Tema.corpo(this));

@@ -217,7 +217,7 @@ final class Inicio {
         // Continuar assistindo: o que ficou pela metade, do mais recente para o mais antigo.
         List<String[]> pendentes = continuar(ctx);
         if (!pendentes.isEmpty()) {
-            LinearLayout fila = fileira(ctx, coluna, "Continuar assistindo", "Segure OK para remover");
+            LinearLayout fila = fileira(ctx, coluna, "Continuar assistindo", Tela.segurar(ctx) + " para remover");
             int n = 0;
             for (String[] p : pendentes) {
                 Channel c = porNome.get(p[0]);

@@ -147,7 +147,7 @@ public class BuscaActivity extends BaseActivity {
         lista.setVerticalScrollBarEnabled(false);
         raiz.addView(lista, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 
-        TextView ajuda = Tema.texto(this, "OK abre  ·  Segure OK para guardar na Minha lista  ·  Voltar sai da busca",
+        TextView ajuda = Tema.texto(this, (Tela.televisao(this) ? "OK abre  ·  Segure OK para guardar na Minha lista  ·  Voltar sai da busca" : "Toque abre  ·  Toque e segure para guardar na Minha lista"),
                 12, Tema.TEXTO_2, Tema.forte(this));
         ajuda.setPadding(0, dp(9), 0, 0);
         raiz.addView(ajuda);

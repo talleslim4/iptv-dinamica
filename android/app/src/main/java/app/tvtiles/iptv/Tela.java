@@ -19,6 +19,15 @@ final class Tela {
         return Math.round(valor * c.getResources().getDisplayMetrics().density);
     }
 
+    /** "Segure OK" na TV, "Toque e segure" no celular. */
+    static String segurar(Context c) {
+        return televisao(c) ? "Segure OK" : "Toque e segure";
+    }
+
+    static String segurarMinusculo(Context c) {
+        return televisao(c) ? "segure OK" : "toque e segure";
+    }
+
     /** TV/box usam controle remoto; celular usa toque. */
     static boolean televisao(Context c) {
         try {

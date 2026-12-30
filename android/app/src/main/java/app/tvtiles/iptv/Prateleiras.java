@@ -93,7 +93,7 @@ final class Prateleiras {
                 chip(chips, "Todos de A a Z", 0, () -> acoes.verTodos(secao));
             }
             if (!infantil && !secao.canais.isEmpty()) {
-                TextView dica = Tema.texto(ctx, "Segure OK num item para remover", 13, Tema.TEXTO_2, Tema.corpo(ctx));
+                TextView dica = Tema.texto(ctx, Tela.segurar(ctx) + " num item para remover", 13, Tema.TEXTO_2, Tema.corpo(ctx));
                 dica.setPadding(Tela.dp(ctx, 9), 0, 0, 0);
                 chips.addView(dica);
             }

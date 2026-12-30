@@ -119,6 +119,16 @@ public class PlayerExoActivity extends BaseActivity {
 
     private int faixaLegendaAtiva = -1; // só para o rótulo "Legendas:" da barra
 
+    // --- toque no celular / 1.16
+    private ProgressBar rodaBuffer;
+    private float proporcaoVideo;
+    private long ultimoToqueMs;
+    private float ultimoToqueX;
+    private long pausadoEmMs;
+    private int contagemRetry;
+    private static final float[] VELOCIDADES = {0.75f, 1f, 1.25f, 1.5f, 2f};
+    private static final String[] ROTULO_IMAGEM = {"Ajustar", "Preencher", "Esticar"};
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -192,9 +202,17 @@ public class PlayerExoActivity extends BaseActivity {
 
         status = ControlesPlayer.aviso(raiz);
         status.setText(mensagemSintonizando());
+        status.setClickable(true);
+        status.setOnClickListener(v -> toqueNoStatus());
+
+        rodaBuffer = new ProgressBar(this);
+        rodaBuffer.setVisibility(View.GONE);
+        FrameLayout.LayoutParams lpBuffer = new FrameLayout.LayoutParams(
+                Tela.dp(this, 54), Tela.dp(this, 54), Gravity.CENTER);
+        raiz.addView(rodaBuffer, lpBuffer);
 
         legenda = new TextView(this);
-        legenda.setTextSize(TypedValue.COMPLEX_UNIT_SP, 26);
+        legenda.setTextSize(TypedValue.COMPLEX_UNIT_SP, tamanhoLegenda());
         legenda.setTextColor(0xFFFFFFFF);
         legenda.setGravity(Gravity.CENTER);
         legenda.setShadowLayer(6f, 0f, 0f, 0xFF000000);
@@ -207,23 +225,84 @@ public class PlayerExoActivity extends BaseActivity {
         lpLeg.bottomMargin = Tela.dp(this, 40);
         raiz.addView(legenda, lpLeg);
 
+        raiz.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> ajustarPalco());
         montarBarra(raiz);
         montarPainel(raiz);
         mostrarFaixaCanal(raiz);
         setContentView(raiz);
+        relogio.postDelayed(salvarPeriodico, 10000);
         if (!Tela.televisao(this) && podeZapear()) GestoZap.dicaUmaVez(this);
     }
 
     @Override
     public boolean dispatchTouchEvent(android.view.MotionEvent ev) {
-        if (!ehVod() && podeZapear() && (painel == null || painel.getVisibility() != View.VISIBLE)) {
+        if (painel != null && painel.getVisibility() == View.VISIBLE) {
+            return super.dispatchTouchEvent(ev);
+        }
+        if (!ehVod() && podeZapear()) {
             int passo = gestoZap.analisar(ev, Tela.dp(this, 64));
             if (passo != 0) {
                 zapear(passo);
                 return true;
             }
         }
+        // Toque simples mostra/esconde a barra; duplo nas laterais pula 10s.
+        // Toques nos botões/barra seguem o caminho normal (super).
+        if (ev.getActionMasked() == android.view.MotionEvent.ACTION_UP
+                && !toqueNosControles(ev)) {
+            long agora = ev.getEventTime();
+            float largura = getWindow().getDecorView().getWidth();
+            boolean duplo = agora - ultimoToqueMs < 350
+                    && Math.abs(ev.getRawX() - ultimoToqueX) < Tela.dp(this, 90);
+            ultimoToqueMs = agora;
+            ultimoToqueX = ev.getRawX();
+            if (duplo && ehVod() && temDuracao()) {
+                buscar(ev.getRawX() < largura / 2f ? -1 : 1);
+                ultimoToqueMs = 0;
+                return true;
+            }
+            if (ehVod() && temDuracao()) {
+                if (barra.getVisibility() == View.VISIBLE && !pausadoPeloUsuario) {
+                    barra.setVisibility(View.GONE);
+                    relogio.removeCallbacks(atualizaBarra);
+                    ajustarLegenda();
+                } else {
+                    mostrarBarra();
+                }
+                return true;
+            }
+            if (!ehVod()) {
+                alternar();
+                return true;
+            }
+        }
         return super.dispatchTouchEvent(ev);
+    }
+
+    /** O toque caiu no cartão de controles (botões/barra) ou na pílula Voltar? */
+    private boolean toqueNosControles(android.view.MotionEvent ev) {
+        if (barra == null || barra.getVisibility() != View.VISIBLE) return false;
+        int[] pos = new int[2];
+        barra.getLocationOnScreen(pos);
+        float y = ev.getRawY() - pos[1];
+        // Cartão de baixo (últimos ~190dp) e pílula Voltar no topo-esquerda.
+        return y > barra.getHeight() - Tela.dp(this, 200)
+                || (y < Tela.dp(this, 90) && ev.getRawX() - pos[0] < Tela.dp(this, 170));
+    }
+
+    private void toqueNoStatus() {
+        if (player == null) {
+            relogio.removeCallbacks(retrySemSinal);
+            indice = 0;
+            iniciar();
+        } else if (!ehVod() && pausadoEmMs > 0) {
+            // Voltar ao vivo depois de pausar o canal.
+            player.seekToDefaultPosition();
+            pausadoPeloUsuario = false;
+            pausadoEmMs = 0;
+            player.play();
+            status.setVisibility(View.GONE);
+        }
     }
 
     private void montarBarra(FrameLayout raiz) {
@@ -234,6 +313,21 @@ public class PlayerExoActivity extends BaseActivity {
         barraDica = barra.dica;
         barraProgresso = barra.progresso;
         barra.setVisibility(View.GONE);
+        barra.setAcoes(v -> buscar(-1), v -> alternar(), v -> buscar(1),
+                v -> {
+                    guardarPosicao();
+                    finish();
+                },
+                (fracao, soltou) -> {
+                    if (!temDuracao()) return;
+                    alvoBusca = (long) (player.getDuration() * fracao);
+                    mostrarBarra();
+                    if (soltou) {
+                        relogio.removeCallbacks(aplicarBusca);
+                        relogio.post(aplicarBusca);
+                    }
+                });
+        barra.setOpcoes(v -> abrirPainel());
         raiz.addView(barra, new FrameLayout.LayoutParams(-1, -1));
     }
 
@@ -386,6 +480,7 @@ public class PlayerExoActivity extends BaseActivity {
                 .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, quer.isEmpty())
                 .build());
 
+        novo.setPlaybackSpeed(velocidadeSalva());
         novo.setMediaItem(MediaItem.fromUri(Uri.parse(fonte.url)));
         novo.setPlayWhenReady(true);
         novo.prepare();
@@ -402,6 +497,8 @@ public class PlayerExoActivity extends BaseActivity {
         public void onPlaybackStateChanged(int state) {
             relogio.removeCallbacks(semDados);
             if (state == Player.STATE_READY) {
+                relogio.removeCallbacks(mostrarBuffer);
+                if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
                 medirDuracao();
                 if (tocandoDesde == 0) {
                     tocandoDesde = android.os.SystemClock.elapsedRealtime();
@@ -413,7 +510,11 @@ public class PlayerExoActivity extends BaseActivity {
                 }
                 aplicarLegendaSalva();
             } else if (state == Player.STATE_BUFFERING) {
-                if (renderizou) relogio.postDelayed(semDados, limiteBuffer());
+                if (renderizou) {
+                    relogio.postDelayed(semDados, limiteBuffer());
+                    relogio.removeCallbacks(mostrarBuffer);
+                    relogio.postDelayed(mostrarBuffer, 1000);
+                }
             } else if (state == Player.STATE_ENDED) {
                 if (ehVod() && maiorDur > 0 && !pertoDoFim()) retomarOuFalhar("acabou antes da hora");
                 else if (ehVod()) fimDoVideo("fim");
@@ -428,7 +529,13 @@ public class PlayerExoActivity extends BaseActivity {
 
         @Override
         public void onVideoSizeChanged(VideoSize size) {
-            // nada: só para registrar altura no confirmarImagem
+            if (size.width > 0 && size.height > 0) {
+                float nova = size.width * size.pixelWidthHeightRatio / size.height;
+                if (Math.abs(nova - proporcaoVideo) > 0.01f) {
+                    proporcaoVideo = nova;
+                    ajustarPalco();
+                }
+            }
         }
 
         @Override
@@ -640,8 +747,104 @@ public class PlayerExoActivity extends BaseActivity {
 
     private void mostrarSemSinal() {
         status.setVisibility(View.VISIBLE);
-        status.setText("Sem sinal agora.\n"
-                + "OK tenta de novo  ·  ◀ ▶ outra transmissão  ·  Voltar retorna à lista");
+        if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
+        boolean offline = !temInternet();
+        contagemRetry = 10;
+        status.setText((offline ? "Sem internet no aparelho." : "Sem sinal agora.")
+                + "\nToque aqui ou OK para tentar de novo ("
+                + contagemRetry + "s)  ·  Voltar retorna à lista");
+        relogio.removeCallbacks(retrySemSinal);
+        relogio.postDelayed(retrySemSinal, 1000);
+    }
+
+    private final Runnable retrySemSinal = new Runnable() {
+        @Override
+        public void run() {
+            if (player != null || isFinishing()) return;
+            contagemRetry--;
+            if (contagemRetry <= 0) {
+                indice = 0;
+                iniciar();
+                return;
+            }
+            status.setText((temInternet() ? "Sem sinal agora." : "Sem internet no aparelho.")
+                    + "\nToque aqui ou OK para tentar de novo ("
+                    + contagemRetry + "s)  ·  Voltar retorna à lista");
+            relogio.postDelayed(this, 1000);
+        }
+    };
+
+    private boolean temInternet() {
+        try {
+            android.net.ConnectivityManager cm = (android.net.ConnectivityManager)
+                    getSystemService(CONNECTIVITY_SERVICE);
+            if (cm == null) return true;
+            android.net.NetworkInfo info = cm.getActiveNetworkInfo();
+            return info != null && info.isConnected();
+        } catch (Exception e) {
+            return true;
+        }
+    }
+
+    private final Runnable mostrarBuffer = () -> {
+        if (player != null && player.getPlaybackState() == Player.STATE_BUFFERING
+                && !pausadoPeloUsuario && rodaBuffer != null) {
+            rodaBuffer.setVisibility(View.VISIBLE);
+        }
+    };
+
+    /** Proporção da imagem: 0 ajustar (letterbox), 1 preencher (corta), 2 esticar. */
+    private int modoImagem() {
+        return getSharedPreferences("player", MODE_PRIVATE).getInt("imagem", 0);
+    }
+
+    private void ajustarPalco() {
+        if (surface == null || !(surface.getParent() instanceof FrameLayout)) return;
+        FrameLayout pai = (FrameLayout) surface.getParent();
+        int W = pai.getWidth(), H = pai.getHeight();
+        if (W <= 0 || H <= 0) return;
+        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) surface.getLayoutParams();
+        int modo = modoImagem();
+        if (modo == 2 || proporcaoVideo <= 0.2f || proporcaoVideo > 4f) {
+            lp.width = W;
+            lp.height = H;
+        } else if (modo == 1) {
+            // Preencher: cobre a tela e corta o excesso.
+            if (W / (float) H > proporcaoVideo) {
+                lp.width = W;
+                lp.height = Math.round(W / proporcaoVideo);
+            } else {
+                lp.height = H;
+                lp.width = Math.round(H * proporcaoVideo);
+            }
+        } else {
+            if (W / (float) H > proporcaoVideo) {
+                lp.height = H;
+                lp.width = Math.round(H * proporcaoVideo);
+            } else {
+                lp.width = W;
+                lp.height = Math.round(W / proporcaoVideo);
+            }
+        }
+        lp.gravity = Gravity.CENTER;
+        surface.setLayoutParams(lp);
+    }
+
+    private float velocidadeSalva() {
+        return getSharedPreferences("player", MODE_PRIVATE).getFloat("velocidade", 1f);
+    }
+
+    private int tamanhoLegenda() {
+        return getSharedPreferences("legendas", MODE_PRIVATE).getInt("tamanho", 26);
+    }
+
+    /** Legenda sobe quando a barra de controles está aberta. */
+    private void ajustarLegenda() {
+        if (legenda == null) return;
+        FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) legenda.getLayoutParams();
+        lp.bottomMargin = Tela.dp(this,
+                barra != null && barra.getVisibility() == View.VISIBLE ? 210 : 40);
+        legenda.setLayoutParams(lp);
     }
 
     private void trocar(int passo) {
@@ -662,6 +865,8 @@ public class PlayerExoActivity extends BaseActivity {
         relogio.removeCallbacks(aplicarBusca);
         relogio.removeCallbacks(atualizaBarra);
         relogio.removeCallbacks(esconderBarra);
+        relogio.removeCallbacks(mostrarBuffer);
+        if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
         alvoBusca = -1;
         if (barra != null) barra.setVisibility(View.GONE);
         if (player != null) {
@@ -695,6 +900,14 @@ public class PlayerExoActivity extends BaseActivity {
             relogio.postDelayed(esconderAviso, AVISO_MS);
         }
     }
+
+    private final Runnable salvarPeriodico = new Runnable() {
+        @Override
+        public void run() {
+            if (player != null && player.isPlaying()) guardarPosicao();
+            relogio.postDelayed(this, 10000);
+        }
+    };
 
     private void guardarPosicao() {
         if (!ehVod() || player == null || !temDuracao()) return;
@@ -739,7 +952,10 @@ public class PlayerExoActivity extends BaseActivity {
     };
 
     private final Runnable esconderBarra = () -> {
-        if (player != null && !pausadoPeloUsuario && alvoBusca < 0) barra.setVisibility(View.GONE);
+        if (player != null && !pausadoPeloUsuario && alvoBusca < 0) {
+            barra.setVisibility(View.GONE);
+            ajustarLegenda();
+        }
     };
 
     private final Runnable atualizaBarra = new Runnable() {
@@ -756,8 +972,13 @@ public class PlayerExoActivity extends BaseActivity {
         long total = player.getDuration();
         long agora = alvoBusca >= 0 ? alvoBusca : player.getCurrentPosition();
         barraProgresso.setFracao(agora / (float) total);
+        try {
+            barraProgresso.setFracaoBuffer(player.getBufferedPosition() / (float) total);
+        } catch (Exception ignorada) {
+        }
         barra.pausado(pausadoPeloUsuario);
-        String texto = tempo(agora) + " / " + tempo(total);
+        String texto = tempo(agora) + " / " + tempo(total)
+                + "  ·  faltam " + tempo(Math.max(0, total - agora));
         if (alvoBusca >= 0) {
             long dif = alvoBusca - player.getCurrentPosition();
             texto += "    " + (dif >= 0 ? "+" : "−") + tempo(Math.abs(dif));
@@ -779,12 +1000,14 @@ public class PlayerExoActivity extends BaseActivity {
         if (q != null && !q.isEmpty()) sub.append(q).append("  ·  ");
         sub.append("Legendas: ").append(legendaAtual());
         barraSub.setText(sub.toString());
-        String dica = "◀ ▶ 10 s";
+        String dica = Tela.televisao(this) ? "◀ ▶ 10 s"
+                : "Toque duplo nas laterais pula 10 s · arraste a barra";
         if (fontes.size() > 1) dica += "  ·  ▲ outra transmissão";
         dica += "  ·  ▼ áudio, legendas e timer  ·  OK pausa";
         barraDica.setText(dica);
         status.setVisibility(View.GONE);
         barra.setVisibility(View.VISIBLE);
+        ajustarLegenda();
         desenharBarra();
         relogio.removeCallbacks(atualizaBarra);
         relogio.postDelayed(atualizaBarra, 500);
@@ -951,6 +1174,50 @@ public class PlayerExoActivity extends BaseActivity {
             painel.addView(opcao(CatalogoFilmesSaimo.DUBLADO.equals(q) ? "Português (dublado)" : "Original",
                     true, v -> fecharPainel()));
         }
+        if (ehVod()) {
+            painel.addView(tituloPainel("VELOCIDADE"));
+            for (float v : VELOCIDADES) {
+                final float vel = v;
+                painel.addView(opcao(vel == 1f ? "Normal (1x)" : vel + "x",
+                        Math.abs(velocidadeSalva() - vel) < 0.01f, clique -> {
+                            getSharedPreferences("player", MODE_PRIVATE).edit()
+                                    .putFloat("velocidade", vel).apply();
+                            if (player != null) player.setPlaybackSpeed(vel);
+                            fecharPainel();
+                        }));
+            }
+        }
+        painel.addView(tituloPainel("IMAGEM"));
+        for (int m = 0; m < ROTULO_IMAGEM.length; m++) {
+            final int modo = m;
+            painel.addView(opcao(ROTULO_IMAGEM[m], modoImagem() == m, clique -> {
+                getSharedPreferences("player", MODE_PRIVATE).edit()
+                        .putInt("imagem", modo).apply();
+                ajustarPalco();
+                fecharPainel();
+            }));
+        }
+        painel.addView(tituloPainel("TAMANHO DA LEGENDA"));
+        int[][] tamanhos = {{20, 0}, {26, 1}, {34, 2}};
+        String[] rotulosTam = {"Pequena", "Média", "Grande"};
+        for (int i = 0; i < tamanhos.length; i++) {
+            final int tam = tamanhos[i][0];
+            painel.addView(opcao(rotulosTam[i], tamanhoLegenda() == tam, clique -> {
+                getSharedPreferences("legendas", MODE_PRIVATE).edit()
+                        .putInt("tamanho", tam).apply();
+                legenda.setTextSize(TypedValue.COMPLEX_UNIT_SP, tam);
+                fecharPainel();
+            }));
+        }
+        if (fontes.size() > 1) {
+            painel.addView(tituloPainel("TRANSMISSÃO"));
+            painel.addView(opcao("Outra transmissão (" + (indice + 1) + " de "
+                    + fontes.size() + ")", false, clique -> {
+                fecharPainel();
+                guardarPosicao();
+                trocar(1);
+            }));
+        }
         painel.addView(tituloPainel("TIMER DE SONO"));
         painel.addView(opcao(Sono.resumo(), Sono.ligado(), v -> abrirTimer()));
         TextView nota = new TextView(this);
@@ -963,6 +1230,16 @@ public class PlayerExoActivity extends BaseActivity {
 
         relogio.removeCallbacks(esconderBarra);
         painel.setVisibility(View.VISIBLE);
+        if (!Tela.televisao(this)) {
+            // Celular: painel rolável com o dedo.
+            painel.setOnTouchListener((v, ev) -> {
+                if (ev.getActionMasked() == android.view.MotionEvent.ACTION_MOVE) {
+                    v.scrollBy(0, (int) (ultimoToqueX - ev.getRawY()));
+                }
+                ultimoToqueX = ev.getRawY();
+                return true;
+            });
+        }
         primeira.requestFocus();
     }
 
@@ -1008,18 +1285,31 @@ public class PlayerExoActivity extends BaseActivity {
         }
         if (player.isPlaying()) {
             pausadoPeloUsuario = true;
+            pausadoEmMs = System.currentTimeMillis();
             player.pause();
             guardarPosicao();
             if (ehVod() && temDuracao()) {
                 mostrarBarra();
             } else {
                 status.setVisibility(View.VISIBLE);
-                status.setText("Pausado · OK continua · Voltar retorna à lista");
+                status.setText("Pausado · toque ou OK continua · Voltar retorna à lista");
             }
         } else {
+            boolean atrasado = !ehVod() && pausadoEmMs > 0
+                    && System.currentTimeMillis() - pausadoEmMs > 30000;
             pausadoPeloUsuario = false;
             player.play();
-            status.setVisibility(View.GONE);
+            if (atrasado) {
+                long atraso = (System.currentTimeMillis() - pausadoEmMs) / 1000;
+                status.setVisibility(View.VISIBLE);
+                status.setText("Você está " + tempo(atraso * 1000)
+                        + " atrás do ao vivo. Toque aqui para voltar ao vivo.");
+                relogio.removeCallbacks(esconderAviso);
+                relogio.postDelayed(esconderAviso, 8000);
+            } else {
+                pausadoEmMs = 0;
+                status.setVisibility(View.GONE);
+            }
             if (ehVod() && temDuracao()) mostrarBarra();
         }
     }
@@ -1159,9 +1449,24 @@ public class PlayerExoActivity extends BaseActivity {
     // ------------------------------------------------------------------ ciclo de vida
 
     @Override
+    protected void onUserLeaveHint() {
+        super.onUserLeaveHint();
+        // Celular: sair do app com filme tocando vira janelinha (PiP).
+        if (android.os.Build.VERSION.SDK_INT >= 26 && ehVod()
+                && player != null && player.isPlaying() && !Tela.televisao(this)) {
+            try {
+                enterPictureInPictureMode(
+                        new android.app.PictureInPictureParams.Builder().build());
+            } catch (Exception ignorada) {
+            }
+        }
+    }
+
+    @Override
     protected void onPause() {
         super.onPause();
         guardarPosicao();
+        if (android.os.Build.VERSION.SDK_INT >= 24 && isInPictureInPictureMode()) return;
         pausadoPeloUsuario = true;
         if (player != null) player.pause();
     }

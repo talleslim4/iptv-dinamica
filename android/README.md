@@ -53,3 +53,19 @@ Os APKs "release" são assinados com a chave de debug da máquina que compilou. 
   - Arquivo direto (MP4/MKV) baixa com retomada por Range; HLS de VOD sem criptografia baixa os segmentos da melhor variante até 1080p e junta num arquivo só. Ao vivo, DASH e HLS protegido não baixam.
   - Fontes são tentadas na ordem do player; página da RedeFlix é resolvida na hora (link assinado expira). Novelinha resolve a URL quando chega a vez na fila, e a legenda VTT das novelinhas de IA baixa junto.
   - Arquivos ficam em `getExternalFilesDir()/downloads` (sem permissão; somem ao desinstalar). Filme/episódio baixado toca do aparelho mantendo posição, Continuar assistindo e próximo episódio.
+
+
+## Player mobile (1.16.0)
+
+- Novelinhas: barra de progresso grande e arrastável com tempo restante, botões
+  −10s/+10s, toque duplo nas laterais pula 10s, toque simples mostra/esconde os
+  controles (somem sozinhos), velocidade 0,75–2x, proporção ajustar/preencher/
+  esticar e indicador de carregamento.
+- Filmes/séries: toque mostra/esconde a barra, botões e barra respondem ao dedo
+  (arrastar busca), toque duplo nas laterais pula 10s, faixa de buffer na barra,
+  indicador de buffering, "sem sinal" com tentar de novo tocável e automático,
+  proporção da imagem, velocidade e tamanho da legenda no painel, legenda sobe
+  com os controles, voltar ao vivo após pausar, posição salva a cada 10s e PiP
+  no celular.
+- Série: botão ⬇ visível em cada episódio para baixar só ele (antes era só
+  segurar OK, sem dica).

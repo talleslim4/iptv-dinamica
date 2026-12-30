@@ -63,7 +63,7 @@ public class DownloadsActivity extends BaseActivity {
         corpo.addView(topo);
 
         TextView dica = Tema.texto(this,
-                "OK assiste, pausa ou retoma · segure OK para excluir",
+                (Tela.televisao(this) ? "OK assiste, pausa ou retoma · segure OK para excluir" : "Toque assiste, pausa ou retoma · ⋮ para excluir"),
                 13, Tema.TEXTO_2, Tema.corpo(this));
         dica.setPadding(0, dp(8), 0, dp(12));
         corpo.addView(dica);
@@ -260,6 +260,15 @@ public class DownloadsActivity extends BaseActivity {
                 meio.addView(barra, lb);
                 linha.addView(meio, new LinearLayout.LayoutParams(0, -2, 1f));
 
+                TextView menuBotao = Tema.texto(DownloadsActivity.this, "⋮", 22, Tema.TEXTO,
+                        Tema.forte(DownloadsActivity.this));
+                menuBotao.setGravity(Gravity.CENTER);
+                menuBotao.setClickable(true);
+                menuBotao.setFocusable(false);
+                menuBotao.setContentDescription("Opções do download");
+                menuBotao.setBackground(Tema.forma(Tema.TRILHO, dp(22)));
+                linha.addView(menuBotao, new LinearLayout.LayoutParams(dp(44), dp(44)));
+                linha.setTag(menuBotao);
                 TextView estado = Tema.texto(DownloadsActivity.this, "", 20, Tema.CIANO,
                         Tema.forte(DownloadsActivity.this));
                 estado.setGravity(Gravity.CENTER);
@@ -273,7 +282,9 @@ public class DownloadsActivity extends BaseActivity {
             TextView tit = (TextView) meio.getChildAt(0);
             TextView sub = (TextView) meio.getChildAt(1);
             ProgressBar barra = (ProgressBar) meio.getChildAt(2);
-            TextView estado = (TextView) linha.getChildAt(2);
+            TextView estado = (TextView) linha.getChildAt(3);
+            TextView menuBotao = (TextView) linha.getTag();
+            menuBotao.setOnClickListener(v -> menu(item));
 
             tit.setText(item.titulo);
             StringBuilder sb = new StringBuilder();

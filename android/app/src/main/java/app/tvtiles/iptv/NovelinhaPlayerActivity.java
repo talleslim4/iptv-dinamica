@@ -115,6 +115,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private int geracao;
     private long restaurarMs;
     private long duracaoMs;
+    private boolean controlesVisiveis = true;
+    private long ultimoToqueMs;
+    private float ultimoToqueX;
+    private int modoPalco; // 0 ajustar, 1 preencher, 2 esticar
+    private TextView botaoVelocidade;
+    private android.widget.ProgressBar rodaBuffer;
+    private static final float[] VELOCIDADES = {0.75f, 1f, 1.25f, 1.5f, 2f};
     private float proporcaoVideo = 9f / 16f;
     private int ultimoW;
     private int ultimoH;
@@ -200,6 +207,10 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
         montarTopo();
         montarPainelBaixo();
+        rodaBuffer = new android.widget.ProgressBar(this);
+        rodaBuffer.setVisibility(View.GONE);
+        raiz.addView(rodaBuffer, new FrameLayout.LayoutParams(
+                Tela.dp(this, 54), Tela.dp(this, 54), Gravity.CENTER));
         montarLegendasView();
         montarIndicador();
         montarStatus();
@@ -256,10 +267,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                         Novelinhas.salvar(NovelinhaPlayerActivity.this, id, atualEp, 0, 0);
                     }
                 } else if (estado == Player.STATE_BUFFERING) {
+                    if (rodaBuffer != null) rodaBuffer.setVisibility(View.VISIBLE);
                     if (!erroAtual && status.getVisibility() != View.VISIBLE) {
                         status.setText("Carregando...");
                         status.setVisibility(View.VISIBLE);
                     }
+                } else if (rodaBuffer != null) {
+                    rodaBuffer.setVisibility(View.GONE);
                 }
                 atualizarBotaoPausa();
             }
@@ -375,6 +389,38 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         ldl.leftMargin = Tela.dp(this, 8);
         topo.addView(botaoDownload, ldl);
 
+        botaoVelocidade = Tema.texto(this, rotuloVelocidade(), 13, Color.WHITE, Tema.forte(this));
+        botaoVelocidade.setGravity(Gravity.CENTER);
+        botaoVelocidade.setPadding(Tela.dp(this, 10), 0, Tela.dp(this, 10), 0);
+        botaoVelocidade.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+        botaoVelocidade.setClickable(true);
+        botaoVelocidade.setFocusable(true);
+        botaoVelocidade.setContentDescription("Velocidade de reprodução");
+        botaoVelocidade.setOnClickListener(v -> trocarVelocidade());
+        LinearLayout.LayoutParams lvel = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 36));
+        lvel.leftMargin = Tela.dp(this, 8);
+        topo.addView(botaoVelocidade, lvel);
+
+        TextView botaoPalco = Tema.texto(this, "⛶", 15, Color.WHITE, Tema.forte(this));
+        botaoPalco.setGravity(Gravity.CENTER);
+        botaoPalco.setPadding(Tela.dp(this, 10), 0, Tela.dp(this, 10), 0);
+        botaoPalco.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+        botaoPalco.setClickable(true);
+        botaoPalco.setFocusable(true);
+        botaoPalco.setContentDescription("Proporção da imagem: ajustar, preencher ou esticar");
+        botaoPalco.setOnClickListener(v -> {
+            modoPalco = (modoPalco + 1) % 3;
+            ajustarPalco();
+            mostrarAviso(modoPalco == 0 ? "Imagem: ajustar"
+                    : modoPalco == 1 ? "Imagem: preencher" : "Imagem: esticar", 1200);
+            mostrarControles();
+        });
+        LinearLayout.LayoutParams lpalco = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 36));
+        lpalco.leftMargin = Tela.dp(this, 8);
+        topo.addView(botaoPalco, lpalco);
+
         botaoCC = Tema.texto(this, "CC", 13, Color.WHITE, Tema.forte(this));
         botaoCC.setGravity(Gravity.CENTER);
         botaoCC.setPadding(Tela.dp(this, 10), 0, Tela.dp(this, 10), 0);
@@ -405,13 +451,21 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         linhaBarra.setOrientation(LinearLayout.HORIZONTAL);
         linhaBarra.setGravity(Gravity.CENTER_VERTICAL);
 
-        tempoAtual = Tema.texto(this, "00:00", 12, 0xE6FFFFFF, Tema.mono(this));
+        tempoAtual = Tema.texto(this, "00:00", 14, 0xE6FFFFFF, Tema.mono(this));
         tempoAtual.setGravity(Gravity.CENTER);
-        tempoAtual.setMinWidth(Tela.dp(this, 42));
+        tempoAtual.setMinWidth(Tela.dp(this, 52));
 
         barra = new SeekBar(this);
         barra.setMax(BARRA_MAX);
-        barra.setPadding(0, 0, 0, 0);
+        barra.setPadding(Tela.dp(this, 6), Tela.dp(this, 14), Tela.dp(this, 6), Tela.dp(this, 14));
+        barra.setMinimumHeight(Tela.dp(this, 44));
+        android.graphics.drawable.GradientDrawable bolinha =
+                new android.graphics.drawable.GradientDrawable();
+        bolinha.setShape(android.graphics.drawable.GradientDrawable.OVAL);
+        bolinha.setColor(Tema.CIANO);
+        bolinha.setSize(Tela.dp(this, 22), Tela.dp(this, 22));
+        barra.setThumb(bolinha);
+        barra.setThumbOffset(Tela.dp(this, 11));
         if (Build.VERSION.SDK_INT >= 21) {
             ColorStateList ciano = ColorStateList.valueOf(Tema.CIANO);
             barra.setProgressTintList(ciano);
@@ -445,9 +499,9 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             }
         });
 
-        tempoTotal = Tema.texto(this, "--:--", 12, 0xE6FFFFFF, Tema.mono(this));
+        tempoTotal = Tema.texto(this, "--:--", 14, 0xE6FFFFFF, Tema.mono(this));
         tempoTotal.setGravity(Gravity.CENTER);
-        tempoTotal.setMinWidth(Tela.dp(this, 42));
+        tempoTotal.setMinWidth(Tela.dp(this, 56));
 
         linhaBarra.addView(tempoAtual, new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
@@ -467,17 +521,29 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
         ImageView anterior = botaoIcone(R.drawable.ic_recuar, 44, 0x66000000, v -> trocarEpisodio(-1));
         anterior.setContentDescription("Episódio anterior");
+        TextView voltar10 = botaoTexto("-10s", v -> pular(-10000));
+        voltar10.setContentDescription("Voltar 10 segundos");
         botaoPausa = botaoIcone(R.drawable.ic_play, 54, 0x99000000, v -> alternarPausa());
         botaoPausa.setContentDescription("Pausar ou retomar");
+        TextView avancar10 = botaoTexto("+10s", v -> pular(10000));
+        avancar10.setContentDescription("Avançar 10 segundos");
         ImageView proximo = botaoIcone(R.drawable.ic_avancar, 44, 0x66000000, v -> trocarEpisodio(1));
         proximo.setContentDescription("Próximo episódio");
 
         LinearLayout.LayoutParams la = new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44));
         la.rightMargin = Tela.dp(this, 10);
         acoes.addView(anterior, la);
+        LinearLayout.LayoutParams l10 = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 44));
+        l10.rightMargin = Tela.dp(this, 10);
+        acoes.addView(voltar10, l10);
         LinearLayout.LayoutParams lpPlay = new LinearLayout.LayoutParams(Tela.dp(this, 54), Tela.dp(this, 54));
         lpPlay.rightMargin = Tela.dp(this, 10);
         acoes.addView(botaoPausa, lpPlay);
+        LinearLayout.LayoutParams l10b = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 44));
+        l10b.rightMargin = Tela.dp(this, 10);
+        acoes.addView(avancar10, l10b);
         acoes.addView(proximo, new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44)));
 
         View espaco = new View(this);
@@ -564,7 +630,19 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         if (!(prop > 0.2f && prop < 3f)) prop = 9f / 16f;
         int largura;
         int altura;
-        if (prop <= 1f) {
+        if (modoPalco == 2) {
+            largura = W;
+            altura = H;
+        } else if (modoPalco == 1) {
+            // Preencher: cobre a tela toda e corta o excesso.
+            if (W / (float) H > prop) {
+                largura = W;
+                altura = Math.round(largura / prop);
+            } else {
+                altura = H;
+                largura = Math.round(altura * prop);
+            }
+        } else if (prop <= 1f) {
             largura = W;
             altura = Math.round(largura / prop);
             if (altura > H) {
@@ -687,6 +765,82 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         }
     }
 
+    private TextView botaoTexto(String rotulo, View.OnClickListener acao) {
+        TextView b = Tema.texto(this, rotulo, 14, Color.WHITE, Tema.forte(this));
+        b.setGravity(Gravity.CENTER);
+        b.setPadding(Tela.dp(this, 12), 0, Tela.dp(this, 12), 0);
+        b.setBackground(Tema.forma(0x66000000, Tela.dp(this, 22)));
+        b.setClickable(true);
+        b.setFocusable(true);
+        b.setOnClickListener(acao);
+        return b;
+    }
+
+    private void pular(long deltaMs) {
+        if (player == null || duracaoMs <= 0) return;
+        long pos = Math.max(0, Math.min(duracaoMs - 500,
+                player.getCurrentPosition() + deltaMs));
+        try {
+            player.seekTo(pos);
+        } catch (Exception ignorada) {
+        }
+        mostrarAviso((deltaMs < 0 ? "−10s  ·  " : "+10s  ·  ") + formatar(pos)
+                + " de " + formatar(duracaoMs), 1100);
+        mostrarControles();
+    }
+
+    private float velocidadeSalva() {
+        return getSharedPreferences("player", MODE_PRIVATE).getFloat("velocidade", 1f);
+    }
+
+    private String rotuloVelocidade() {
+        float v = velocidadeSalva();
+        return v == 1f ? "1x" : (v + "x").replace(".0x", "x");
+    }
+
+    private void trocarVelocidade() {
+        float atual = velocidadeSalva();
+        float proxima = VELOCIDADES[0];
+        for (int i = 0; i < VELOCIDADES.length; i++) {
+            if (Math.abs(VELOCIDADES[i] - atual) < 0.01f) {
+                proxima = VELOCIDADES[(i + 1) % VELOCIDADES.length];
+                break;
+            }
+        }
+        getSharedPreferences("player", MODE_PRIVATE).edit()
+                .putFloat("velocidade", proxima).apply();
+        if (player != null) player.setPlaybackSpeed(proxima);
+        if (botaoVelocidade != null) botaoVelocidade.setText(rotuloVelocidade());
+        mostrarAviso("Velocidade " + rotuloVelocidade(), 1100);
+        mostrarControles();
+    }
+
+    private final Runnable esconderControlesRunnable = () -> {
+        if (player != null && player.isPlaying()) {
+            controlesVisiveis = false;
+            if (topo != null) topo.setVisibility(View.GONE);
+            if (painelBaixo != null) painelBaixo.setVisibility(View.GONE);
+        }
+    };
+
+    private void mostrarControles() {
+        controlesVisiveis = true;
+        if (topo != null) topo.setVisibility(View.VISIBLE);
+        if (painelBaixo != null) painelBaixo.setVisibility(View.VISIBLE);
+        relogio.removeCallbacks(esconderControlesRunnable);
+        relogio.postDelayed(esconderControlesRunnable, 3500);
+    }
+
+    private void alternarControles() {
+        if (controlesVisiveis) {
+            relogio.removeCallbacks(esconderControlesRunnable);
+            esconderControlesRunnable.run();
+            if (player != null && !player.isPlaying()) mostrarControles();
+        } else {
+            mostrarControles();
+        }
+    }
+
     private void alternarPausa() {
         if (erroAtual) {
             carregarEpisodio(atualEp);
@@ -711,6 +865,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             }
         }
         atualizarBotaoPausa();
+        mostrarControles();
     }
 
     private void carregarEpisodio(final int ep) {
@@ -956,9 +1111,11 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         } else {
             player.setMediaItem(item);
         }
+        player.setPlaybackSpeed(velocidadeSalva());
         player.prepare();
         aplicarSelecaoLegendas();
         player.setPlayWhenReady(true);
+        mostrarControles();
     }
 
     private void trocarEpisodio(int delta) {
@@ -1028,7 +1185,20 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     trocarEpisodio(dyu < 0 ? 1 : -1);
                 } else if (Math.abs(dyu) < Tela.dp(this, 12)
                         && Math.abs(dxu) < Tela.dp(this, 12)) {
-                    alternarPausa();
+                    long agora = ev.getEventTime();
+                    float largura = raiz != null ? raiz.getWidth() : 0;
+                    boolean duplo = agora - ultimoToqueMs < 350
+                            && Math.abs(ev.getRawX() - ultimoToqueX) < Tela.dp(this, 90);
+                    ultimoToqueMs = agora;
+                    ultimoToqueX = ev.getRawX();
+                    if (duplo) {
+                        ultimoToqueMs = 0;
+                        if (largura > 0 && ev.getRawX() < largura * 0.35f) pular(-10000);
+                        else if (largura > 0 && ev.getRawX() > largura * 0.65f) pular(10000);
+                        else alternarPausa();
+                    } else {
+                        alternarControles();
+                    }
                 }
                 return true;
             case MotionEvent.ACTION_CANCEL:
@@ -1074,7 +1244,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 barra.setProgress(prog);
                 if (tempoAtual != null) tempoAtual.setText(formatar(pos));
             }
-            if (tempoTotal != null) tempoTotal.setText(formatar(dur));
+            if (tempoTotal != null) tempoTotal.setText("-" + formatar(Math.max(0, dur - pos)));
         } else {
             if (!arrastandoBarra && tempoAtual != null) tempoAtual.setText(formatar(pos));
             if (tempoTotal != null) tempoTotal.setText("--:--");

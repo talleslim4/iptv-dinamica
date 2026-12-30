@@ -23,6 +23,10 @@ final class ControlesPlayer extends FrameLayout {
     final TextView dica;
     final BarraTempo progresso;
     private final ImageView pausa;
+    private final ImageView recuar;
+    private final ImageView avancar;
+    private final TextView voltar;
+    private final TextView opcoes;
 
     ControlesPlayer(Context ctx) {
         super(ctx);
@@ -36,7 +40,8 @@ final class ControlesPlayer extends FrameLayout {
         LayoutParams lv = new LayoutParams(-2, -2);
         lv.leftMargin = Tema.margemX(ctx);
         lv.topMargin = Tema.margemY(ctx);
-        addView(Tema.voltar(ctx, null), lv);
+        voltar = Tema.voltar(ctx, null);
+        addView(voltar, lv);
 
         LinearLayout cartao = new LinearLayout(ctx);
         cartao.setOrientation(LinearLayout.VERTICAL);
@@ -62,16 +67,26 @@ final class ControlesPlayer extends FrameLayout {
         cartao.addView(topo);
 
         progresso = new BarraTempo(ctx, true);
-        LinearLayout.LayoutParams lb = new LinearLayout.LayoutParams(-1, Tela.dp(ctx, 15));
+        LinearLayout.LayoutParams lb = new LinearLayout.LayoutParams(-1, Tela.dp(ctx, 30));
         lb.topMargin = Tela.dp(ctx, 9);
         cartao.addView(progresso, lb);
 
         LinearLayout linha = new LinearLayout(ctx);
         linha.setGravity(Gravity.CENTER_VERTICAL);
         linha.setPadding(0, Tela.dp(ctx, 9), 0, 0);
-        botao(linha, R.drawable.ic_recuar, false);
+        recuar = botao(linha, R.drawable.ic_recuar, false);
         pausa = botao(linha, R.drawable.ic_pausa, true);
-        botao(linha, R.drawable.ic_avancar, false);
+        avancar = botao(linha, R.drawable.ic_avancar, false);
+        opcoes = Tema.texto(ctx, "⚙ Opções", 14, Tema.TEXTO, Tema.forte(ctx));
+        opcoes.setGravity(Gravity.CENTER);
+        opcoes.setPadding(Tela.dp(ctx, 14), Tela.dp(ctx, 9), Tela.dp(ctx, 14), Tela.dp(ctx, 9));
+        opcoes.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(ctx, 21)));
+        opcoes.setClickable(true);
+        opcoes.setFocusable(false);
+        opcoes.setContentDescription("Opções: legendas, áudio, velocidade e imagem");
+        LinearLayout.LayoutParams lop = new LinearLayout.LayoutParams(-2, -2);
+        lop.leftMargin = Tela.dp(ctx, 6);
+        linha.addView(opcoes, lop);
         dica = Tema.texto(ctx, "", 13, Tema.TEXTO_2, Tema.forte(ctx));
         dica.setGravity(Gravity.END);
         linha.addView(dica, new LinearLayout.LayoutParams(0, -2, 1f));
@@ -90,6 +105,35 @@ final class ControlesPlayer extends FrameLayout {
         lp.rightMargin = Tela.dp(ctx, 9);
         linha.addView(b, lp);
         return b;
+    }
+
+    /**
+     * Toque no celular: os botões e a barra passam a responder ao dedo.
+     * No controle remoto nada muda (nenhum deles recebe foco).
+     */
+    void setAcoes(View.OnClickListener aoRecuar, View.OnClickListener aoPausar,
+                  View.OnClickListener aoAvancar, View.OnClickListener aoVoltar,
+                  BarraTempo.AoArrastar aoArrastar) {
+        ligar(recuar, aoRecuar, "Voltar 10 segundos");
+        ligar(pausa, aoPausar, "Pausar ou continuar");
+        ligar(avancar, aoAvancar, "Avançar 10 segundos");
+        if (aoVoltar != null) {
+            voltar.setClickable(true);
+            voltar.setOnClickListener(aoVoltar);
+        }
+        progresso.setAoArrastar(aoArrastar);
+    }
+
+    void setOpcoes(View.OnClickListener acao) {
+        if (acao != null) opcoes.setOnClickListener(acao);
+    }
+
+    private static void ligar(ImageView b, View.OnClickListener acao, String descricao) {
+        if (acao == null) return;
+        b.setClickable(true);
+        b.setFocusable(false);
+        b.setContentDescription(descricao);
+        b.setOnClickListener(acao);
     }
 
     /** O botão do meio mostra o que o OK faz agora. */

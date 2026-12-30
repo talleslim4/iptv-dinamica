@@ -665,6 +665,16 @@ public class SerieActivity extends BaseActivity {
             TextView estado = texto("", 13, Tema.TEXTO_2);
             estado.setTypeface(Tema.forte(this));
             linha.addView(estado);
+            TextView baixar = texto("⬇", 17, Tema.CIANO);
+            baixar.setTypeface(Tema.forte(this));
+            baixar.setGravity(Gravity.CENTER);
+            baixar.setBackground(Tema.forma(Tema.TRILHO, dp(22)));
+            baixar.setClickable(true);
+            baixar.setFocusable(false);
+            baixar.setContentDescription("Baixar este episódio");
+            LinearLayout.LayoutParams lbaixar = new LinearLayout.LayoutParams(dp(44), dp(44));
+            lbaixar.leftMargin = dp(10);
+            linha.addView(baixar, lbaixar);
         }
         TextView num = (TextView) linha.getChildAt(0);
         LinearLayout meio = (LinearLayout) linha.getChildAt(1);
@@ -672,6 +682,8 @@ public class SerieActivity extends BaseActivity {
         TextView sub = (TextView) meio.getChildAt(1);
         BarraTempo trilho = (BarraTempo) meio.getChildAt(2);
         TextView estado = (TextView) linha.getChildAt(2);
+        TextView baixar = (TextView) linha.getChildAt(3);
+        baixar.setOnClickListener(v -> baixarEpisodio(e));
 
         num.setText("E" + e.numero);
         tit.setText("Episódio " + e.numero);
