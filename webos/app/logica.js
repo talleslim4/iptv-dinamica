@@ -78,13 +78,32 @@
         var nome = v < 0 ? '' : fora.slice(v + 1).replace(/\u0001/g, ',').trim();
         var q = QUALIDADE.exec(nome);
         at = { nome: nome || attrs['tvg-name'] || 'Canal', logo: attrs['tvg-logo'] || '', grupo: attrs['group-title'] || '',
-          qualidade: q ? q[1] : '', cabecalho: false };
-      } else if (/^#EXTVLCOPT:http-(referrer|user-agent)=/i.test(l)) {
-        if (at) at.cabecalho = true;
+          qualidade: q ? q[1] : '', cabecalho: false, referer: '', ua: '' };
+      } else if (/^#EXTVLCOPT:http-(referrer|referer|user-agent)=/i.test(l)) {
+        if (at) {
+          var posIgual = l.indexOf('='), chaveOpt = l.slice(11, posIgual).toLowerCase(), valorOpt = l.slice(posIgual + 1).trim();
+          if (chaveOpt === 'user-agent') at.ua = valorOpt; else at.referer = valorOpt;
+          at.cabecalho = true;
+        }
       } else if (l.charAt(0) === '#') {
         if (at && l.indexOf('#EXTGRP:') === 0 && !at.grupo) at.grupo = l.slice(8).trim();
       } else {
-        if (at && utilizavel(l)) { at.url = mestre(l); saida.push(at); }
+        if (at && utilizavel(l)) {
+          var urlLimpa = l, barraPipe = l.indexOf('|');
+          if (barraPipe >= 0) {
+            urlLimpa = l.slice(0, barraPipe).trim();
+            var extraPipe = l.slice(barraPipe + 1);
+            extraPipe.split('&').forEach(function (par) {
+              var p2 = par.indexOf('=');
+              if (p2 > 0) {
+                var k2 = par.slice(0, p2).trim().toLowerCase(), v2 = par.slice(p2 + 1).trim();
+                if (k2 === 'referer' || k2 === 'referrer') { at.referer = v2; at.cabecalho = true; }
+                else if (k2 === 'user-agent' || k2 === 'user_agent') { at.ua = v2; at.cabecalho = true; }
+              }
+            });
+          }
+          at.url = mestre(urlLimpa); saida.push(at);
+        }
         at = null;
       }
     }
@@ -130,7 +149,8 @@
         itens.push(it);
       }
       if (!it.logo) it.logo = e.logo;
-      var fonte = { url: e.url, qualidade: e.qualidade || '', cabecalho: !!e.cabecalho, versao: ver }, alvo = it;
+      var fonte = { url: e.url, qualidade: e.qualidade || '', cabecalho: !!e.cabecalho, versao: ver,
+        referer: e.referer || '', ua: e.ua || e.userAgent || '' }, alvo = it;
       if (ep) {
         alvo = null;
         if (!ep.n) ep.n = it.eps.length + 1;
@@ -523,7 +543,8 @@
       var u = String(fonte.url || '').trim();
       if (nome && u && utilizavel(u)) {
         var ref = fonte.temRef ? fonte.ref : refCanal, ag = fonte.temAg ? fonte.ag : agCanal;
-        saida.push({ nome: nome, logo: logo, grupo: grupo, qualidade: fonte.qualidade, cabecalho: !!(ref || ag), url: mestre(u) });
+        saida.push({ nome: nome, logo: logo, grupo: grupo, qualidade: fonte.qualidade, cabecalho: !!(ref || ag),
+          referer: ref || '', ua: ag || '', url: mestre(u) });
       }
       fonte = null;
     }
@@ -597,7 +618,7 @@
       novas.forEach(function (u) {
         if (somadas >= MAX_EXTRA) return;
         if (alvo.fontes.some(function (f) { return f.url === u; })) return;
-        alvo.fontes.push({ url: u, qualidade: '', cabecalho: false, versao: '' });
+        alvo.fontes.push({ url: u, qualidade: '', cabecalho: false, versao: '', referer: '', ua: '' });
         somadas++;
       });
       return somadas > 0;
