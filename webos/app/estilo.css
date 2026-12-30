@@ -123,3 +123,14 @@ html.avplay-ativo #player video { display:none !important; }
 .loader-nome{font:700 34px/1 Display,sans-serif;color:#fff;letter-spacing:4px;margin-top:22px}
 .loader-nome b{color:#5ce1ff}
 .loader-texto{font:400 20px/1.4 Corpo,sans-serif;color:#a9b8d8;margin-top:12px}
+
+/* Banner de canais no Inicio: logo a esquerda, programa no ar a direita (Globoplay Novelas etc.) */
+.banner.canal{height:auto;min-height:300px;padding:36px 56px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;box-sizing:border-box}
+.banner.canal .esq{-webkit-flex:0 0 25%;flex:0 0 25%;width:25%;min-height:200px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+.banner.canal .esq img{max-width:100%;max-height:200px;object-fit:contain;display:block}
+.banner.canal .esq h1{font-size:60px;line-height:68px;text-align:center;margin:0}
+.banner.canal .dir{-webkit-flex:1;flex:1;min-width:0;padding-left:48px;margin-left:40px;border-left:2px solid #2b3766;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center;box-sizing:border-box}
+.banner.canal .dir .selo{-webkit-align-self:flex-start;align-self:flex-start;margin-bottom:12px}
+.banner.canal .dir h1{font-size:56px;line-height:64px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-wrap:break-word;margin:8px 0 10px}
+.banner.canal .acoes{position:relative;bottom:auto;left:auto;margin-top:18px;white-space:nowrap}
+.banner.canal .dir .nota{white-space:normal}
