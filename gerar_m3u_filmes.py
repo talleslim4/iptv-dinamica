@@ -134,8 +134,12 @@ def main() -> int:
                 eps += 1
 
     destino = os.path.join(saida, "nosso-filmes-series.m3u8")
+    conteudo = "\n".join(entradas) + "\n"
     with open(destino, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(entradas) + "\n")
+        f.write(conteudo)
+    # O endereço antigo continua publicado com o mesmo conteúdo (a lista do repo de fora sumiu).
+    with open(os.path.join(saida, "filmes-series.m3u8"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(conteudo)
     print(f"filmes: {filmes} versões, episódios: {eps}, links: {len(vistos)}, "
           f"bytes: {os.path.getsize(destino)}")
     return 0

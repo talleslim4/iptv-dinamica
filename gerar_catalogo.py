@@ -35,9 +35,7 @@ TIMEOUT = 3.0
 TIMEOUT_2A = 8.0
 TAMANHO = 4096
 MAX_POR_CANAL = 12
-# Canal que sumiu numa rodada continua na lista com as fontes da rodada
-# anterior por até TOLERANCIA rodadas seguidas (cada rodada = 6 h).
-TOLERANCIA = 2
+LIMITE_FONTE = 8 * 1024 * 1024  # listas maiores que isto (ex.: Ramys 76 MB) são ignoradas
 AUSENCIAS = ROOT / "ausencias.json"
 
 def fontes_json():
@@ -107,10 +105,15 @@ def utilizavel(url):
     return not limpo.split("?", 1)[0].endswith(EXTENSOES_MORTAS)
 
 
-def baixar(url, segundos=25):
+def baixar(url, segundos=15):
     req = Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urlopen(req, timeout=segundos) as resp:
-        dados = resp.read(12 * 1024 * 1024)
+        tamanho = resp.headers.get("Content-Length")
+        if tamanho and tamanho.isdigit() and int(tamanho) > LIMITE_FONTE:
+            raise ValueError(f"lista grande demais ({int(tamanho) // 1048576} MB)")
+        dados = resp.read(LIMITE_FONTE + 1)
+    if len(dados) > LIMITE_FONTE:
+        raise ValueError("lista grande demais")
     if url.endswith(".gz") or dados[:2] == b"\x1f\x8b":
         import gzip
         dados = gzip.decompress(dados)
@@ -326,7 +329,10 @@ def main():
         if url not in registro["fontes"]:
             registro["fontes"].append(url)
 
-    unicas = sorted({u for r in por_canal.values() for u in r["fontes"]})
+    # Links do catálogo anterior também são testados agora: só continuam se responderem.
+    anteriores = ler_catalogo_anterior()
+    urls_antigas = sorted({u for ant in anteriores.values() for u in ant["fontes"]})
+    unicas = sorted(set(u for r in por_canal.values() for u in r["fontes"]) | set(urls_antigas))
     print(f"Testando {len(unicas)} URLs unicas de {len(por_canal)} canais...")
     vivas = set()
     iniciado = time.time()
@@ -354,35 +360,30 @@ def main():
                 recuperadas += 1
     print(f"  {recuperadas} recuperadas na segunda tentativa")
 
-    # Tolerância: quem estava na lista anterior e sumiu agora fica mais um
-    # pouco com as fontes de antes (o app tenta os espelhos e pula os mortos).
-    anteriores = ler_catalogo_anterior()
-    try:
-        faltas = json.loads(AUSENCIAS.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        faltas = {}
+    # Canal que sumiu das fontes atuais pode continuar com o link antigo SOMENTE se
+    # esse link foi testado agora e respondeu. Nada de manter URL morta por tolerância.
     novas_faltas = {}
     mantidos = []
     for k, ant in anteriores.items():
         reg = por_canal.get(k)
-        vivo = reg and any(u in vivas for u in reg["fontes"])
-        if vivo:
-            continue
-        n = faltas.get(k, 0) + 1
-        if n > TOLERANCIA:
-            continue
-        novas_faltas[k] = n
-        mantidos.append(ant["nome"])
+        vivas_antigas = [u for u in ant["fontes"] if u in vivas]
         if reg is None:
+            if not vivas_antigas:
+                novas_faltas[k] = 1
+                continue
             reg = por_canal[k] = {"nome": ant["nome"], "categoria": ant["categoria"],
                                   "logo": ant["logo"], "fontes": []}
-        for u in ant["fontes"]:
+        for u in vivas_antigas:
             if u not in reg["fontes"]:
                 reg["fontes"].append(u)
-            vivas.add(u)
+        if any(u in vivas for u in reg["fontes"]):
+            if vivas_antigas:
+                mantidos.append(ant["nome"])
+        else:
+            novas_faltas[k] = 1
     AUSENCIAS.write_text(json.dumps(novas_faltas, ensure_ascii=False, indent=1) + "\n",
                          encoding="utf-8")
-    print(f"Mantidos por tolerância ({len(mantidos)}): {', '.join(mantidos[:30])}")
+    print(f"Mantidos com link antigo ainda vivo ({len(mantidos)}): {', '.join(mantidos[:30])}")
 
     linhas = ["# catalogo.txt gerado por gerar_catalogo.py",
               "# só entram URLs que responderam com stream de verdade",
