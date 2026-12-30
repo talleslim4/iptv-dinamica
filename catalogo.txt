@@ -5,9 +5,6 @@ canal: +MaisUm (720p)
 logo: https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png
 fonte: https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
-canal: 1001 Noites (480p)
-fonte: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-
 canal: 24H Top Movies 2025
 categoria: 24 Horas
 logo: https://pixcdn.cfd/stella/img/H36AQd/logo.png
@@ -72,6 +69,10 @@ fonte: http://170.83.16.50/AXN/index.m3u8
 canal: Band (720p)
 logo: https://i.imgur.com/1r5T6Pw.png
 fonte: https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
+
+canal: Band Sports (1080p)
+logo: https://i.imgur.com/EuPvzJe.png
+fonte: http://170.83.16.50/BAND_SPORTS/index.m3u8
 
 canal: Band Tribuna Recife
 categoria: TV Aberta
@@ -253,6 +254,9 @@ categoria: General
 logo: https://i.imgur.com/NF6PL8O.png
 fonte: https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 
+canal: Fish TV (720p)
+fonte: http://170.83.16.50/FISH_TV/index.m3u8
+
 canal: Fonte TV
 categoria: Religious
 logo: https://i.imgur.com/7q2BmNc.png
@@ -287,11 +291,6 @@ canal: Globo Inter TV Cabugi Natal
 categoria: TV Aberta
 logo: http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png
 fonte: https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8
-
-canal: Globo Inter TV Serra Mar
-categoria: TV Aberta
-logo: https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp
-fonte: https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
 
 canal: Globo PE
 categoria: TV Aberta
@@ -336,7 +335,6 @@ fonte: https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 canal: Hallo Anime
 categoria: Infantil
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10
-fonte: https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 fonte: https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 canal: History (720p)
@@ -960,7 +958,6 @@ fonte: https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 canal: WooHoo (720p)
 logo: https://i.imgur.com/me622pa.png
 fonte: http://170.83.16.50/WOOHOO/index.m3u8
-fonte: http://186.219.52.187/woohoo/index.m3u8
 
 canal: Xsports (576i)
 fonte: http://186.219.52.187/zoomoo/index.m3u8

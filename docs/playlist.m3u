@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="+MaisUm (720p)" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="",+MaisUm (720p)
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="1001 Noites (480p)" tvg-logo="" group-title="",1001 Noites (480p)
-https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-name="24H Top Movies 2025" tvg-logo="https://pixcdn.cfd/stella/img/H36AQd/logo.png" group-title="24 Horas",24H Top Movies 2025
 https://live.lixe.net/hls/g3/TOP%20MOVIES%202025%20TV/index.m3u8
 #EXTINF:-1 tvg-name="A Fazenda 18 Sinal 1" tvg-logo="https://pixcdn.cfd/stella/img/tC3hAP9T/logo.png" group-title="Variedades",A Fazenda 18 Sinal 1
@@ -33,6 +31,8 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-name="Band (720p)" tvg-logo="https://i.imgur.com/1r5T6Pw.png" group-title="",Band (720p)
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
+#EXTINF:-1 tvg-name="Band Sports (1080p)" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="",Band Sports (1080p)
+http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Band Tribuna Recife" tvg-logo="https://pixcdn.cfd/stella/img/2KXavb/logo.png" group-title="TV Aberta",Band Tribuna Recife
 https://live.lixe.net/hls/g3/BAND%20TV%20TRIBUNA%20RECIFE%20TV/index.m3u8
 #EXTINF:-1 tvg-name="BandNews (1080p)" tvg-logo="https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg" group-title="",BandNews (1080p)
@@ -115,6 +115,8 @@ https://eitvplay.appmembers.com.br/event141/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe
 https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-name="Fala Litoral (480p)" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="General",Fala Litoral (480p)
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Fish TV (720p)" tvg-logo="" group-title="",Fish TV (720p)
+http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="Religious",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-name="ge Fast (1080p)" tvg-logo="" group-title="",ge Fast (1080p)
@@ -129,8 +131,6 @@ https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Globo Inter TV Cabugi Natal" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Inter TV Cabugi Natal
 https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo Inter TV Serra Mar" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo Inter TV Serra Mar
-https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Globo PE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE
 https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Globo Rede Amazônica Rio Branco" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Rede Amazônica Rio Branco
@@ -150,7 +150,7 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-name="Gospel Movie TV (360p)" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="",Gospel Movie TV (360p)
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-name="Hallo Anime" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10" group-title="Infantil",Hallo Anime
-https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="History (720p)" tvg-logo="" group-title="",History (720p)
 http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-name="IMPD TV Worldwide (1080p)" tvg-logo="https://i.imgur.com/9dW3AUQ.png" group-title="",IMPD TV Worldwide (1080p)
