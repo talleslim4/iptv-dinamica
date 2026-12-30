@@ -39,6 +39,14 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     try { var v = JSON.parse(localStorage.getItem(chave)); return v == null ? padrao : v; } catch (e) { return padrao; }
   }
   function gravar(chave, v) { try { localStorage.setItem(chave, JSON.stringify(v)); } catch (e) { /* cheio */ } }
+  var tLoaderFim = null;
+  function fimCarregando() {
+    var x = document.getElementById('carregando');
+    if (!x || (' ' + x.className + ' ').indexOf(' some ') >= 0) return;
+    x.className += ' some';
+    clearTimeout(tLoaderFim);
+    tLoaderFim = setTimeout(function () { if (x && x.parentNode) x.parentNode.removeChild(x); }, 420);
+  }
   function baixar(url, ok, falha, ms) {
     // Listas/episodios do nosso repositorio sempre frescos (o CDN do GitHub guarda ~5 min).
     if (/^https?:\/\/(raw\.githubusercontent\.com\/talleslim4\/iptv-dinamica|talleslim4\.github\.io\/iptv-dinamica)\//i.test(url)) {
@@ -1767,11 +1775,12 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     irPara('inicio');
     carregar(config, function (novos) {
       receber(novos);
+      fimCarregando();
       // Quem já entrou em Ajustes ou está digitando não perde a tela.
       if (secao.id !== 'ajustes' && document.activeElement.tagName !== 'INPUT') {
         var dentro = !tem(foco, $('rail'));
         desenhar(); if (dentro) entrar();
       }
-    }, function (m) { carregando = false; erroLista = 'Não foi possível abrir a lista: ' + m + '. Confira em Ajustes.'; if (secao.id !== 'ajustes') desenhar(); });
-  } else { irPara('ajustes'); entrar(); }
+    }, function (m) { carregando = false; erroLista = 'Não foi possível abrir a lista: ' + m + '. Confira em Ajustes.'; fimCarregando(); if (secao.id !== 'ajustes') desenhar(); });
+  } else { fimCarregando(); irPara('ajustes'); entrar(); }
 })();
