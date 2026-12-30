@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 49,
-      "rotulo": "1.14.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.14.0/canais-tv-1.14.0.apk",
-      "notas": "Novelinhas: capas hospedadas no GitHub Pages (683 CineVS + 238 IA) com fallback, legenda CC somente quando o VTT em portugues existe de verdade e titulos sem audio removidos."
+      "versao": 50,
+      "rotulo": "1.14.1",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.14.1/canais-tv-1.14.1.apk",
+      "notas": "Novelinhas: legendas agora aparecem na tela do player (renderizacao dos cues), suporte a legendas PT traduzidas hospedadas no GitHub Pages e correcoes da 1.14.0 mantidas."
     },
     {
       "id": "launcher",
