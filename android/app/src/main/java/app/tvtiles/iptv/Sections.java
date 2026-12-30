@@ -204,6 +204,9 @@ public final class Sections {
         List<Channel> criancas = infantis(canais);
         if (!criancas.isEmpty()) secoes.add(prateleira(GRUPO_INFANTIL, criancas));
         secoes.add(prateleira(TITULO_MINHA_LISTA, minhaLista));
+        Section downloads = new Section("Downloads", new ArrayList<>());
+        downloads.esDownloads = true;
+        secoes.add(downloads);
         secoes.add(new Section("🔧 Ajustes", new ArrayList<>(), false, true));
         return secoes;
     }

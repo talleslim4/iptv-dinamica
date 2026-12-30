@@ -40,6 +40,7 @@ import androidx.media3.common.VideoSize;
 import androidx.media3.common.text.Cue;
 import androidx.media3.common.text.CueGroup;
 import androidx.media3.common.util.UnstableApi;
+import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.hls.HlsMediaSource;
@@ -62,6 +63,8 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     static final String EXTRA_EPISODIOS = "novelinha_episodios";
     static final String EXTRA_DUBLADA = "novelinha_dublada";
     static final String EXTRA_POSTER = "novelinha_poster";
+    /** Episódio para abrir direto (vindo de Meus downloads). */
+    static final String EXTRA_EPISODIO = "novelinha_episodio";
 
     private static final String UA =
             "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -86,6 +89,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private TextView legendasView;
     private ImageView botaoPausa;
     private TextView botaoCC;
+    private TextView botaoDownload;
     private SeekBar barra;
     private View gesto;
     private Dialog seletor;
@@ -218,7 +222,8 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 .setConnectTimeoutMs(10000)
                 .setReadTimeoutMs(20000);
         player = new ExoPlayer.Builder(this)
-                .setMediaSourceFactory(new DefaultMediaSourceFactory(httpFactory))
+                .setMediaSourceFactory(new DefaultMediaSourceFactory(
+                        new DefaultDataSource.Factory(this, httpFactory)))
                 .build();
         player.setVideoSurfaceView(surface);
         player.addListener(new Player.Listener() {
@@ -321,8 +326,10 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             }
         });
 
-        int ep = Novelinhas.episodioSalvo(this, id, totalEp);
-        if (ep > 1 || Novelinhas.msSalvo(this, id) > 0) {
+        int ep = getIntent().getIntExtra(EXTRA_EPISODIO, 0);
+        if (ep < 1 || ep > totalEp) ep = Novelinhas.episodioSalvo(this, id, totalEp);
+        if (ep == Novelinhas.episodioSalvo(this, id, totalEp)
+                && (ep > 1 || Novelinhas.msSalvo(this, id) > 0)) {
             restaurarMs = Novelinhas.msSalvo(this, id);
         }
         relogio.postDelayed(salvarPeriodico, 5000);
@@ -354,6 +361,19 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
         lt.leftMargin = Tela.dp(this, 12);
         topo.addView(textos, lt);
+
+        botaoDownload = Tema.texto(this, "⬇", 15, Color.WHITE, Tema.forte(this));
+        botaoDownload.setGravity(Gravity.CENTER);
+        botaoDownload.setPadding(Tela.dp(this, 10), 0, Tela.dp(this, 10), 0);
+        botaoDownload.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+        botaoDownload.setClickable(true);
+        botaoDownload.setFocusable(true);
+        botaoDownload.setContentDescription("Baixar para assistir offline");
+        botaoDownload.setOnClickListener(v -> menuDownload());
+        LinearLayout.LayoutParams ldl = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 36));
+        ldl.leftMargin = Tela.dp(this, 8);
+        topo.addView(botaoDownload, ldl);
 
         botaoCC = Tema.texto(this, "CC", 13, Color.WHITE, Tema.forte(this));
         botaoCC.setGravity(Gravity.CENTER);
@@ -588,7 +608,60 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         }, "novelinha-url").start();
     }
 
+    private void menuDownload() {
+        String[] opcoes = {"Baixar este episódio (Ep. " + atualEp + ")",
+                "Baixar todos os episódios (" + totalEp + ")", "Meus downloads"};
+        new android.app.AlertDialog.Builder(this,
+                android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                .setTitle(titulo)
+                .setItems(opcoes, (d, qual) -> {
+                    if (qual == 2) {
+                        startActivity(new Intent(this, DownloadsActivity.class));
+                        return;
+                    }
+                    Downloads.pedirPermissaoNotificacao(this);
+                    int de = qual == 0 ? atualEp : 1;
+                    int ate = qual == 0 ? atualEp : totalEp;
+                    int novos = 0;
+                    for (int ep = de; ep <= ate; ep++) {
+                        Downloads.Item existente = Downloads.porChave(this,
+                                Downloads.chaveNovelinha(id, ep));
+                        if (existente != null
+                                && existente.estado == Downloads.CONCLUIDO) continue;
+                        Downloads.enfileirar(this, Downloads.novoItemNovelinha(
+                                id, titulo, poster, dublada, ep, totalEp));
+                        novos++;
+                    }
+                    android.widget.Toast.makeText(this, novos
+                            + " episódio(s) na fila de downloads",
+                            android.widget.Toast.LENGTH_LONG).show();
+                    atualizarBotaoDownload();
+                })
+                .show();
+    }
+
+    private void atualizarBotaoDownload() {
+        if (botaoDownload == null) return;
+        Downloads.Item item = Downloads.porChave(this,
+                Downloads.chaveNovelinha(id, atualEp));
+        if (item != null && item.estado == Downloads.CONCLUIDO) {
+            botaoDownload.setText("⬇✓");
+            botaoDownload.setBackground(Tema.forma(Tema.CIANO, Tela.dp(this, 10)));
+            botaoDownload.setTextColor(Tema.SOBRE_CIANO);
+        } else if (item != null && item.estado == Downloads.BAIXANDO) {
+            float p = Downloads.progresso(item);
+            botaoDownload.setText(p >= 0 ? Math.round(p * 100) + "%" : "⬇…");
+            botaoDownload.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+            botaoDownload.setTextColor(Color.WHITE);
+        } else {
+            botaoDownload.setText("⬇");
+            botaoDownload.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+            botaoDownload.setTextColor(Color.WHITE);
+        }
+    }
+
     private void atualizarTitulo() {
+        atualizarBotaoDownload();
         if (tituloEp != null) tituloEp.setText(titulo);
         if (subEp != null) {
             subEp.setText("Ep. " + atualEp + " de " + totalEp + "  ·  "
@@ -659,6 +732,28 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         if (legendasView != null) legendasView.setVisibility(View.GONE);
         atualizarBotaoCC();
         atualizarBotaoPausa();
+        // Episódio já baixado: toca do aparelho, com a legenda local se houver.
+        Downloads.Item baixado = Downloads.itemPronto(this,
+                Downloads.chaveNovelinha(id, ep));
+        if (baixado != null) {
+            carregando = false;
+            usandoReserva = false;
+            List<NovelinhasIA.Legenda> legs = new ArrayList<>();
+            for (Downloads.Legenda leg : baixado.legendas) {
+                if (leg.arquivo == null || leg.arquivo.isEmpty()) continue;
+                java.io.File vtt = new java.io.File(Downloads.pasta(this), leg.arquivo);
+                if (vtt.exists()) {
+                    legs.add(new NovelinhasIA.Legenda(leg.lang, leg.label,
+                            "file://" + vtt.getAbsolutePath()));
+                }
+            }
+            legendasAtuais = legs;
+            escolherLegendaPadrao();
+            atualizarBotaoCC();
+            tocarUrl("file://" + Downloads.arquivoDe(baixado).getAbsolutePath(), legs);
+            atualizarBotaoPausa();
+            return;
+        }
         new Thread(() -> {
             String url = null;
             String motivo = null;

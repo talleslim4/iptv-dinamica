@@ -61,6 +61,9 @@ public class Fonte {
         if (limpo.isEmpty()) {
             return false;
         }
+        if (limpo.startsWith("file://")) {
+            return true; // vídeo baixado para assistir offline
+        }
         if (!limpo.startsWith("http://") && !limpo.startsWith("https://")) {
             return false;
         }

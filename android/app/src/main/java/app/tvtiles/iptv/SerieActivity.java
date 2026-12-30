@@ -18,6 +18,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -114,6 +115,10 @@ public class SerieActivity extends BaseActivity {
         });
         pintarLista.run();
         botoes.addView(lista);
+        LinearLayout.LayoutParams lpBaixar = new LinearLayout.LayoutParams(-2, -2);
+        lpBaixar.leftMargin = dp(9);
+        botoes.addView(Tema.botao(this, R.drawable.ic_download, "Baixar temporada", false,
+                v -> baixarTemporada()), lpBaixar);
         raiz.addView(botoes);
 
         LinearLayout listas = new LinearLayout(this);
@@ -141,6 +146,10 @@ public class SerieActivity extends BaseActivity {
             listaEpisodios.requestFocus();
         });
         listaEpisodios.setOnItemClickListener((pai, v, pos, id) -> escolher(temporadaAberta, pos));
+        listaEpisodios.setOnItemLongClickListener((pai, v, pos, id) -> {
+            menuEpisodio(temporadaAberta, pos);
+            return true;
+        });
         moldura.addView(raiz, new FrameLayout.LayoutParams(-1, -1));
         camada = moldura;
         setContentView(moldura);
@@ -286,6 +295,98 @@ public class SerieActivity extends BaseActivity {
         return t.toString();
     }
 
+    private List<Fonte> fontesDoEpisodio(Episodio e) {
+        if ("leg".equals(versao) && !e.leg.isEmpty()) return e.leg;
+        return e.dub.isEmpty() ? e.leg : e.dub;
+    }
+
+    private String versaoDoEpisodio(Episodio e) {
+        return fontesDoEpisodio(e) == e.leg ? "leg" : "dub";
+    }
+
+    private Downloads.Item itemDoEpisodio(Episodio e) {
+        String v = versaoDoEpisodio(e);
+        return Downloads.novoItem(
+                Downloads.chaveSerie(titulo, e.temporada, e.numero, v),
+                Downloads.TIPO_SERIE, titulo,
+                "T" + e.temporada + " · Episódio " + e.numero + " · "
+                        + ("leg".equals(v) ? "Legendado" : "Dublado"),
+                getIntent().getStringExtra(EXTRA_CAPA),
+                getIntent().getStringExtra(EXTRA_NOME), v, fontesDoEpisodio(e));
+    }
+
+    private void baixarEpisodio(Episodio e) {
+        Downloads.pedirPermissaoNotificacao(this);
+        Downloads.enfileirar(this, itemDoEpisodio(e));
+        Toast.makeText(this, "Baixando T" + e.temporada + "E" + e.numero
+                + " para assistir offline", Toast.LENGTH_LONG).show();
+        atualizarListas();
+    }
+
+    private void baixarTemporada() {
+        if (temporadas.isEmpty() || temporadaAberta < 0) return;
+        Downloads.pedirPermissaoNotificacao(this);
+        int novos = 0, jaTinha = 0;
+        for (Episodio e : episodiosAbertos()) {
+            Downloads.Item existente = Downloads.porChave(this,
+                    Downloads.chaveSerie(titulo, e.temporada, e.numero, versaoDoEpisodio(e)));
+            if (existente != null && existente.estado == Downloads.CONCLUIDO) {
+                jaTinha++;
+                continue;
+            }
+            Downloads.enfileirar(this, itemDoEpisodio(e));
+            novos++;
+        }
+        Toast.makeText(this, "Temporada " + temporadas.get(temporadaAberta) + ": "
+                + novos + " episódio(s) na fila de downloads"
+                + (jaTinha > 0 ? " · " + jaTinha + " já baixado(s)" : ""),
+                Toast.LENGTH_LONG).show();
+        atualizarListas();
+    }
+
+    private void menuEpisodio(int ti, int ei) {
+        Episodio e = porTemporada.get(temporadas.get(ti)).get(ei);
+        String[] opcoes = {"Assistir", "Baixar este episódio",
+                "Baixar a temporada inteira", "Meus downloads"};
+        new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                .setTitle(e.nomeCurto)
+                .setItems(opcoes, (d, qual) -> {
+                    if (qual == 0) escolher(ti, ei);
+                    else if (qual == 1) baixarEpisodio(e);
+                    else if (qual == 2) baixarTemporada();
+                    else startActivity(new Intent(this, DownloadsActivity.class));
+                })
+                .show();
+    }
+
+    private void atualizarListas() {
+        if (listaEpisodios != null && listaEpisodios.getAdapter() != null) {
+            ((BaseAdapter) listaEpisodios.getAdapter()).notifyDataSetChanged();
+        }
+    }
+
+    private final android.os.Handler relogioDownloads =
+            new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable tiqueDownloads = new Runnable() {
+        @Override
+        public void run() {
+            atualizarListas();
+            relogioDownloads.postDelayed(this, 2000);
+        }
+    };
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        relogioDownloads.post(tiqueDownloads);
+    }
+
+    @Override
+    protected void onPause() {
+        relogioDownloads.removeCallbacks(tiqueDownloads);
+        super.onPause();
+    }
+
     private void escolher(int ti, int ei) {
         Episodio e = porTemporada.get(temporadas.get(ti)).get(ei);
         atual = new int[]{ti, ei};
@@ -310,6 +411,23 @@ public class SerieActivity extends BaseActivity {
     }
 
     private void tocar(Episodio e, List<Fonte> fontes) {
+        // Episódio já baixado nesta versão: toca do aparelho (e o próximo também,
+        // se estiver baixado, pelo fluxo normal de fim de episódio).
+        String v = fontes == e.leg ? "leg" : "dub";
+        Downloads.Item baixado = Downloads.itemPronto(this,
+                Downloads.chaveSerie(titulo, e.temporada, e.numero, v));
+        if (baixado != null) {
+            Intent abrir = new Intent(this, PlayerActivity.classeDoPlayer());
+            abrir.putExtra(PlayerActivity.EXTRA_NOME, e.nomeCurto);
+            abrir.putExtra(PlayerActivity.EXTRA_CHAVE, getIntent().getStringExtra(EXTRA_NOME));
+            abrir.putExtra(PlayerActivity.EXTRA_CAPA, getIntent().getStringExtra(EXTRA_CAPA));
+            abrir.putExtra(PlayerActivity.EXTRA_ROTULO, "T" + e.temporada + " · Episódio " + e.numero);
+            abrir.putExtra(PlayerActivity.EXTRA_URL,
+                    "file://" + Downloads.arquivoDe(baixado).getAbsolutePath());
+            abrir.putExtra(PlayerActivity.EXTRA_VOD, true);
+            startActivityForResult(abrir, PEDIDO_EPISODIO);
+            return;
+        }
         int n = fontes.size();
         String[] urls = new String[n], refs = new String[n], uas = new String[n], qs = new String[n];
         for (int i = 0; i < n; i++) {
@@ -565,7 +683,19 @@ public class SerieActivity extends BaseActivity {
         float fracao = visto && parou == 0 ? 1f : (parou > 0 && total > 0 ? parou / (float) total : 0f);
         trilho.setFracao(fracao);
         trilho.setVisibility(fracao > 0 ? View.VISIBLE : View.GONE);
-        if (parou > 0) {
+        Downloads.Item download = Downloads.porChave(this,
+                Downloads.chaveSerie(titulo, e.temporada, e.numero, versaoDoEpisodio(e)));
+        if (download != null && download.estado == Downloads.CONCLUIDO) {
+            estado.setText("⬇ Baixado");
+            estado.setTextColor(Tema.CIANO);
+        } else if (download != null && download.estado == Downloads.BAIXANDO) {
+            float p = Downloads.progresso(download);
+            estado.setText(p >= 0 ? "⬇ " + Math.round(p * 100) + "%" : "⬇ Baixando");
+            estado.setTextColor(Tema.CIANO);
+        } else if (download != null && download.estado == Downloads.FILA) {
+            estado.setText("⬇ Na fila");
+            estado.setTextColor(Tema.TEXTO_2);
+        } else if (parou > 0) {
             long s = parou / 1000;
             estado.setText(String.format(java.util.Locale.ROOT, "Parou em %d:%02d", s / 60, s % 60));
             estado.setTextColor(Tema.CIANO);

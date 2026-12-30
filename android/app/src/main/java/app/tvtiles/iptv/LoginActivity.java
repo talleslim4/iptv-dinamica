@@ -73,8 +73,9 @@ public class LoginActivity extends BaseActivity {
         corpo.addView(titulo);
 
         TextView subtitulo = new TextView(this);
-        subtitulo.setText("Entre com a conta do seu provedor de IPTV.\n"
-                + "A lista de canais vem direto do servidor, já com logos e categorias.");
+        subtitulo.setText("Conta opcional: o app já funciona com a lista gratuita.\n"
+                + "Se você tem um provedor Xtream, entre aqui e a lista de canais "
+                + "vem direto do servidor, já com logos e categorias.");
         subtitulo.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
         subtitulo.setTextColor(SUAVE);
         subtitulo.setPadding(0, dp(8), 0, dp(32));
@@ -110,7 +111,7 @@ public class LoginActivity extends BaseActivity {
         botao.setOnClickListener(v -> conectar());
 
         Button semConta = new Button(this);
-        semConta.setText("Usar a lista gratuita (sem conta)");
+        semConta.setText("Continuar sem conta (lista gratuita)");
         semConta.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
         semConta.setTypeface(Tema.forte(this));
         semConta.setTextColor(Tema.textoBotao(false));

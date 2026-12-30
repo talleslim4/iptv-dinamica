@@ -24,6 +24,8 @@ public class Section {
     public boolean esPrateleira;
     /** Aba Novelinhas (API do CineVS, com reserva no novelinhas.tv): abre NovelinhasActivity. */
     public boolean esNovelinhas;
+    /** Aba Downloads: abre DownloadsActivity (assistir offline). */
+    public boolean esDownloads;
     /** O que Prateleiras.preparar calculou em segundo plano (null = ainda não). */
     volatile Prateleiras.Resumo resumo;
     /** Os mais novos, do Inicio.recentes (null = ainda não calculado). */

@@ -27,6 +27,7 @@ import androidx.media3.common.VideoSize;
 import androidx.media3.common.text.Cue;
 import androidx.media3.common.text.CueGroup;
 import androidx.media3.common.util.UnstableApi;
+import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
@@ -369,9 +370,12 @@ public class PlayerExoActivity extends BaseActivity {
         if (!props.isEmpty()) http.setDefaultRequestProperties(props);
 
         // Arquivo (não .m3u8): corte de conexão é refeito por baixo, sem parar a imagem.
-        arquivo = ehVod() && !fonte.url.toLowerCase(java.util.Locale.ROOT).contains(".m3u8");
+        boolean local = fonte.url.startsWith("file://");
+        arquivo = ehVod() && !local && !fonte.url.toLowerCase(java.util.Locale.ROOT).contains(".m3u8");
         ExoPlayer novo = new ExoPlayer.Builder(this, VolumeIgual.fabrica(this, nome))
-                .setMediaSourceFactory(new DefaultMediaSourceFactory(arquivo ? RetomaDataSource.fabrica(http) : http))
+                .setMediaSourceFactory(new DefaultMediaSourceFactory(arquivo
+                        ? RetomaDataSource.fabrica(http)
+                        : new DefaultDataSource.Factory(this, http)))
                 .build();
         novo.setVideoSurfaceView(surface);
         novo.addListener(ouvinte);

@@ -10,6 +10,10 @@
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <!-- Central de atualizações: instala os APKs novos dos apps da casa. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- Downloads offline: serviço em primeiro plano com notificação de progresso. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <!-- Contrato "Continuar assistindo" lido só pelos apps da casa (mesma assinatura). -->
     <permission
@@ -97,6 +101,25 @@
             android:name=".SerieActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
+
+        <activity
+            android:name=".DownloadsActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@android:style/Theme.Black.NoTitleBar" />
+
+        <activity
+            android:screenOrientation="sensorLandscape"
+            android:name=".BoasVindasActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize"
+            android:theme="@android:style/Theme.Black.NoTitleBar" />
+
+        <service
+            android:name=".DownloadService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
 
         <activity
             android:screenOrientation="sensorLandscape"

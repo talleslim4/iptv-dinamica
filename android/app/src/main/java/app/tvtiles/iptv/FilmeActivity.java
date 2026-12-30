@@ -12,6 +12,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -31,6 +32,16 @@ public class FilmeActivity extends BaseActivity {
     private Channel canal;
     private LinearLayout botoes;
     private LinearLayout versoes;
+    private TextView botaoBaixar;
+    private final android.os.Handler relogio =
+            new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable atualizarBaixar = new Runnable() {
+        @Override
+        public void run() {
+            atualizarRotuloBaixar();
+            relogio.postDelayed(this, 1500);
+        }
+    };
     /** Versão marcada: "dub" ou "leg". */
     private String versao;
 
@@ -57,6 +68,13 @@ public class FilmeActivity extends BaseActivity {
             montarBotoes();
             botoes.getChildAt(0).requestFocus();
         }
+        relogio.post(atualizarBaixar);
+    }
+
+    @Override
+    protected void onPause() {
+        relogio.removeCallbacks(atualizarBaixar);
+        super.onPause();
     }
 
     private List<Fonte> fontesDe(String qual) {
@@ -222,14 +240,61 @@ public class FilmeActivity extends BaseActivity {
         botao(fav ? R.drawable.ic_certo : R.drawable.ic_mais, fav ? "Na minha lista" : "Minha lista", false, v -> {
             Preferencias.alternar(this, canal.name);
             montarBotoes();
-            botoes.getChildAt(botoes.getChildCount() - 1).requestFocus();
+            botoes.getChildAt(botoes.getChildCount() - 2).requestFocus();
         });
+        botaoBaixar = botao(R.drawable.ic_download, rotuloBaixar(), false, v -> acaoBaixar());
     }
 
-    private void botao(int icone, String rotulo, boolean principal, View.OnClickListener acao) {
+    private Downloads.Item downloadDoFilme() {
+        return Downloads.porChave(this, Downloads.chaveFilme(canal.name, versao));
+    }
+
+    private String rotuloBaixar() {
+        Downloads.Item item = downloadDoFilme();
+        if (item == null) return "Baixar";
+        switch (item.estado) {
+            case Downloads.CONCLUIDO: return "Baixado ✓";
+            case Downloads.BAIXANDO: {
+                float p = Downloads.progresso(item);
+                return p >= 0 ? "Baixando " + Math.round(p * 100) + "%" : "Baixando…";
+            }
+            case Downloads.FILA: return "Na fila…";
+            case Downloads.PAUSADO: return "Retomar download";
+            default: return "Tentar baixar de novo";
+        }
+    }
+
+    private void atualizarRotuloBaixar() {
+        if (botaoBaixar != null) botaoBaixar.setText(rotuloBaixar());
+    }
+
+    private void acaoBaixar() {
+        Downloads.Item item = downloadDoFilme();
+        if (item != null && item.estado == Downloads.CONCLUIDO) {
+            Downloads.abrir(this, item);
+            return;
+        }
+        if (item != null && (item.estado == Downloads.BAIXANDO || item.estado == Downloads.FILA)) {
+            startActivity(new Intent(this, DownloadsActivity.class));
+            return;
+        }
+        Downloads.pedirPermissaoNotificacao(this);
+        Downloads.enfileirar(this, Downloads.novoItem(
+                Downloads.chaveFilme(canal.name, versao), Downloads.TIPO_FILME,
+                Poster.semAno(canal.name),
+                "leg".equals(versao) ? "Legendado" : "Dublado",
+                canal.logo, canal.name, versao, fontesDe(versao)));
+        Toast.makeText(this, "Baixando para assistir offline — acompanhe em Downloads",
+                Toast.LENGTH_LONG).show();
+        atualizarRotuloBaixar();
+    }
+
+    private TextView botao(int icone, String rotulo, boolean principal, View.OnClickListener acao) {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
         lp.rightMargin = dp(9);
-        botoes.addView(Tema.botao(this, icone, rotulo, principal, acao), lp);
+        TextView b = Tema.botao(this, icone, rotulo, principal, acao);
+        botoes.addView(b, lp);
+        return b;
     }
 
     private void montarVersoes() {
@@ -251,6 +316,7 @@ public class FilmeActivity extends BaseActivity {
             versao = qual;
             getSharedPreferences("filmes", MODE_PRIVATE).edit().putString("versao", qual).apply();
             montarVersoes();
+            atualizarRotuloBaixar();
             for (int i = 0; i < versoes.getChildCount(); i++) {
                 if (qual.equals(versoes.getChildAt(i).getTag())) versoes.getChildAt(i).requestFocus();
             }
@@ -263,6 +329,13 @@ public class FilmeActivity extends BaseActivity {
 
     private void tocar(boolean doInicio) {
         if (doInicio) getSharedPreferences("posicoes", MODE_PRIVATE).edit().remove(canal.name).apply();
+        // Já baixado nesta versão: toca do aparelho, sem rede.
+        Downloads.Item baixado = Downloads.itemPronto(this,
+                Downloads.chaveFilme(canal.name, versao));
+        if (baixado != null) {
+            Downloads.abrir(this, baixado);
+            return;
+        }
         List<Fonte> lista = fontesDe(versao);
         if (lista.isEmpty()) lista = canal.fontes;
         Intent abrir = PlayerActivity.intentPara(this,

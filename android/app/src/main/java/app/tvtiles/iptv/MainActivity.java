@@ -131,10 +131,11 @@ public class MainActivity extends BaseActivity {
 
         prefs = getSharedPreferences(LoginActivity.PREFS, MODE_PRIVATE);
         if (!prefs.contains(LoginActivity.K_MODO)) {
-            startActivity(new Intent(this, LoginActivity.class));
-            finish();
-            return;
+            // Primeiro uso entra direto na lista gratuita, sem tela de login.
+            // A conta Xtream continua disponível em Ajustes (e na tecla MENU).
+            prefs.edit().putString(LoginActivity.K_MODO, LoginActivity.MODO_GRATIS).apply();
         }
+        Downloads.retomarPendentes(this);
 
         procurarAtualizacao();
         Sections.mostrar4k = Atualizacoes.tela4k(this);
@@ -313,7 +314,7 @@ public class MainActivity extends BaseActivity {
                 gradeFilmes.requestFocus();
             } else if (secao.esAjustes) {
                 if (botaoCentral != null) botaoCentral.requestFocus();
-            } else if (!secao.esBusca && !secao.esNovelinhas) {
+            } else if (!secao.esBusca && !secao.esNovelinhas && !secao.esDownloads) {
                 listaCanais.requestFocus();
             }
         });
@@ -816,7 +817,11 @@ public class MainActivity extends BaseActivity {
     private Montagem calcular(List<Channel> base) {
         Montagem m = new Montagem();
         if (base.isEmpty()) return m;
-        Preferencias.favoritosIniciais(this, base);
+        // Antes das boas-vindas a lista fica vazia para o assistente montar a dela;
+        // quem pular recebe os favoritos padrão na volta.
+        if (BoasVindasActivity.jaFez(this) || modoKids()) {
+            Preferencias.favoritosIniciais(this, base);
+        }
         boolean ocultar = modoKids() || Preferencias.ocultarAdultos(this);
         for (Channel canal : base) {
             if (!ocultar || !Preferencias.adulto(canal)) {
@@ -876,6 +881,31 @@ public class MainActivity extends BaseActivity {
         }, "refaz-secoes").start();
     }
 
+    private boolean boasVindasAberta;
+    private static final int PEDIDO_BOAS_VINDAS = 11;
+
+    /** Primeiro uso com o catálogo na mão: tutorial de favoritos (até 3 + 3). */
+    private void talvezBoasVindas() {
+        if (boasVindasAberta || modoKids() || modoFilmes()) return;
+        if (BoasVindasActivity.jaFez(this) || todos.isEmpty()) return;
+        // Quem já usa o app (já tem lista) não recebe o tutorial na atualização.
+        if (Preferencias.temLista(this) || !Preferencias.favoritos(this).isEmpty()) return;
+        boasVindasAberta = true;
+        BoasVindasActivity.catalogo = new ArrayList<>(visiveisParaBusca);
+        startActivityForResult(new Intent(this, BoasVindasActivity.class), PEDIDO_BOAS_VINDAS);
+    }
+
+    @Override
+    protected void onActivityResult(int pedido, int resultado, Intent dados) {
+        super.onActivityResult(pedido, resultado, dados);
+        if (pedido == PEDIDO_BOAS_VINDAS) {
+            // Salvou ou pulou: refaz as seções já com a lista da pessoa
+            // (ou com os favoritos padrão, para quem pulou).
+            inicioMontadoPara = null;
+            reconstruirEmFundo();
+        }
+    }
+
     private void aplicar(Montagem m) {
         montagens++;
         if (todos.isEmpty()) {
@@ -910,6 +940,7 @@ public class MainActivity extends BaseActivity {
 
         secoes = m.secoes;
         visiveisParaBusca = new ArrayList<>(visiveis);
+        talvezBoasVindas();
         final List<Section> paraPreparar = secoes;
         Thread preparo = new Thread(() -> {
             for (Section s : paraPreparar) if (Prateleiras.pesada(s)) Prateleiras.preparar(s);
@@ -1125,6 +1156,18 @@ public class MainActivity extends BaseActivity {
             return;
         }
 
+        if (secao.esDownloads) {
+            if (abrirAcoes) {
+                startActivity(new Intent(this, DownloadsActivity.class));
+                overridePendingTransition(0, 0);
+            } else {
+                status.setVisibility(View.VISIBLE);
+                status.setText("Pressione OK para abrir Meus downloads (assistir offline)");
+                listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
+            }
+            return;
+        }
+
         if (secao.esBusca) {
             if (abrirAcoes) {
                 startActivity(new Intent(this, BuscaActivity.class));
@@ -1195,8 +1238,38 @@ public class MainActivity extends BaseActivity {
         botaoCentral.setOnClickListener(v -> startActivity(new Intent(this, CentralActivity.class)));
         corpo.addView(botaoCentral, new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        corpo.addView(botaoAjustes("Assistente de favoritos (até 3 canais + 3 filmes/séries)",
+                v -> {
+                    BoasVindasActivity.catalogo = new ArrayList<>(visiveisParaBusca);
+                    Intent i = new Intent(this, BoasVindasActivity.class);
+                    i.putExtra(BoasVindasActivity.EXTRA_REFAZER, true);
+                    startActivityForResult(i, PEDIDO_BOAS_VINDAS);
+                }));
+        corpo.addView(botaoAjustes("Meus downloads (assistir offline)",
+                v -> startActivity(new Intent(this, DownloadsActivity.class))));
+        corpo.addView(botaoAjustes("Conta Xtream (opcional)",
+                v -> startActivity(new Intent(this, LoginActivity.class))));
         telaAjustes.addView(corpo, new android.widget.ScrollView.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+    }
+
+    private android.widget.Button botaoAjustes(String rotulo, View.OnClickListener acao) {
+        android.widget.Button b = new android.widget.Button(this);
+        b.setText(rotulo);
+        b.setAllCaps(false);
+        b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        b.setTypeface(Tema.forte(this));
+        b.setTextColor(Tema.textoBotao(false));
+        b.setBackground(Tema.fundoBotao(this, false));
+        b.setFocusable(true);
+        b.setFocusableInTouchMode(false);
+        b.setPadding(Tela.dp(this, 18), Tela.dp(this, 9), Tela.dp(this, 18), Tela.dp(this, 9));
+        b.setOnClickListener(acao);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.topMargin = Tela.dp(this, 12);
+        b.setLayoutParams(lp);
+        return b;
     }
 
     private void esconderTelas(View manter) {

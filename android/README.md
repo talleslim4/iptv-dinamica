@@ -44,3 +44,12 @@ Requer JDK 17 ou mais novo e Android SDK 36.
 Os APKs saem em `app/build/outputs/apk/release/` e `launcher/build/outputs/apk/release/`. O workflow **Compilar app Android** gera os dois a cada mudança em `android/` e deixa os APKs como artefato da execução.
 
 Os APKs "release" são assinados com a chave de debug da máquina que compilou. Um APK do GitHub Actions não atualiza um app instalado a partir de outro PC: nesse caso, desinstale antes. Os APKs anexados às releases deste repositório vêm sempre da mesma máquina.
+
+## Downloads offline e boas-vindas (1.15.0)
+
+- **Sem tela de login no primeiro uso:** o app entra direto na lista gratuita. A conta Xtream virou opção em **Ajustes → Conta Xtream (opcional)** (a tecla MENU também abre).
+- **Boas-vindas/tutorial:** na primeira abertura, depois que o catálogo carrega, a pessoa escolhe **até 3 canais favoritos** e **até 3 filmes/séries favoritos** pelas sugestões mais comuns ou pela busca. Isso vira a "Minha lista" inicial. Dá para pular (entram os favoritos padrão) e refazer em **Ajustes → Assistente de favoritos**.
+- **Downloads para assistir offline** (`Downloads.java`, `DownloadService.java`, `DownloadsActivity.java`): botão **Baixar** no filme, **Baixar temporada** (ou episódio, segurando OK) na série e **⬇** na novelinha (este episódio ou todos; segurar OK na grade também). Fila persistente com pausar/retomar/excluir, notificação de progresso e tela **Downloads** no menu com espaço usado/livre.
+  - Arquivo direto (MP4/MKV) baixa com retomada por Range; HLS de VOD sem criptografia baixa os segmentos da melhor variante até 1080p e junta num arquivo só. Ao vivo, DASH e HLS protegido não baixam.
+  - Fontes são tentadas na ordem do player; página da RedeFlix é resolvida na hora (link assinado expira). Novelinha resolve a URL quando chega a vez na fila, e a legenda VTT das novelinhas de IA baixa junto.
+  - Arquivos ficam em `getExternalFilesDir()/downloads` (sem permissão; somem ao desinstalar). Filme/episódio baixado toca do aparelho mantendo posição, Continuar assistindo e próximo episódio.

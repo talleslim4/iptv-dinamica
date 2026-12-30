@@ -1,5 +1,6 @@
 package app.tvtiles.iptv;
 
+import android.app.AlertDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.res.ColorStateList;
@@ -24,6 +25,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -173,6 +175,11 @@ public class NovelinhasActivity extends BaseActivity {
             if (pos < 0 || pos >= filtrados.size()) return;
             abrirPlayer(filtrados.get(pos));
         });
+        grade.setOnItemLongClickListener((pai, view, pos, id) -> {
+            if (pos < 0 || pos >= filtrados.size()) return true;
+            menuNovelinha(filtrados.get(pos));
+            return true;
+        });
         corpo.addView(grade, new LinearLayout.LayoutParams(-1, 0, 1f));
         raiz.addView(corpo, new FrameLayout.LayoutParams(-1, -1));
 
@@ -184,6 +191,39 @@ public class NovelinhasActivity extends BaseActivity {
         raiz.addView(status, lp);
         setContentView(raiz);
         carregar();
+    }
+
+    private void menuNovelinha(Novelinhas.Item n) {
+        String[] opcoes = {"Assistir", "Baixar todos os episódios (" + n.episodios + ")",
+                "Meus downloads"};
+        new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                .setTitle(n.titulo)
+                .setItems(opcoes, (d, qual) -> {
+                    if (qual == 0) {
+                        abrirPlayer(n);
+                    } else if (qual == 1) {
+                        baixarTodos(n);
+                    } else {
+                        startActivity(new Intent(this, DownloadsActivity.class));
+                    }
+                })
+                .show();
+    }
+
+    private void baixarTodos(Novelinhas.Item n) {
+        Downloads.pedirPermissaoNotificacao(this);
+        int novos = 0;
+        for (int ep = 1; ep <= n.episodios; ep++) {
+            Downloads.Item existente = Downloads.porChave(this,
+                    Downloads.chaveNovelinha(n.id, ep));
+            if (existente != null && existente.estado == Downloads.CONCLUIDO) continue;
+            Downloads.enfileirar(this, Downloads.novoItemNovelinha(
+                    n.id, n.titulo, n.poster, n.dublada, ep, n.episodios));
+            novos++;
+        }
+        Toast.makeText(this, novos + " episódio(s) de “" + n.titulo
+                + "” na fila de downloads", Toast.LENGTH_LONG).show();
+        adaptador.notifyDataSetChanged();
     }
 
     private void abrirPlayer(Novelinhas.Item n) {
@@ -437,7 +477,9 @@ public class NovelinhasActivity extends BaseActivity {
 
             Novelinhas.Item n = filtrados.get(pos);
             h.tit.setText(n.titulo);
-            h.meta.setText(n.episodios + " ep  ·  " + n.audio());
+            int baixados = Downloads.concluidosDaNovelinha(ctx, n.id);
+            h.meta.setText(n.episodios + " ep  ·  " + n.audio()
+                    + (baixados > 0 ? "  ·  ⬇ " + baixados + "/" + n.episodios : ""));
             h.generos.setText(n.generos == null ? "" : n.generos);
             h.badgeIA.setVisibility(Novelinhas.ehIA(n.id) ? View.VISIBLE : View.GONE);
             if ((n.poster != null && n.poster.startsWith("http")) || !CapaLoader.urlLocal(n.id).isEmpty()) {

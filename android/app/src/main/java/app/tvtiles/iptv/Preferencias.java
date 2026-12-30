@@ -133,6 +133,16 @@ public final class Preferencias {
         prefs(contexto).edit().putBoolean(K_FAVORITOS_ABERTOS, true).apply();
     }
 
+    /** Substitui a lista inteira (assistente de boas-vindas). */
+    public static void definirFavoritos(Context contexto, List<String> chaves) {
+        gravar(contexto, new ArrayList<>(chaves));
+    }
+
+    /** A pessoa montou a própria lista: não acrescentar os canais abertos padrão. */
+    public static void marcarFavoritosIniciaisFeitos(Context contexto) {
+        prefs(contexto).edit().putBoolean(K_FAVORITOS_ABERTOS, true).apply();
+    }
+
     public static void limparFavoritos(Context contexto) {
         gravar(contexto, new ArrayList<>());
     }
