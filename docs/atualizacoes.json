@@ -8,7 +8,7 @@
       "versao": 51,
       "rotulo": "1.15.0",
       "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.15.0/canais-tv-1.15.0.apk",
-      "notas": "Downloads offline de filmes, temporadas de séries e novelinhas para assistir sem internet; primeiro uso sem tela de login (entra direto na lista gratuita, Xtream virou opção em Ajustes) e boas-vindas/tutorial para escolher até 3 canais e 3 filmes/séries favoritos."
+      "notas": "Downloads offline de filmes, temporadas de séries e novelinhas para assistir sem internet; primeiro uso sem tela de login e boas-vindas/tutorial de favoritos."
     },
     {
       "id": "launcher",
