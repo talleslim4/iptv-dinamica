@@ -1,0 +1,30 @@
+name: Saúde das listas
+
+# De hora em hora confere o que os apps leem (catalogo.txt, playlist.m3u, fontes.json
+# e o espelho do ramo filmes). Se algo cair ou ficar velho, dispara sozinho o
+# workflow que regenera a lista. Nada precisa ser reinstalado nos aparelhos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: read
+  actions: write
+  issues: write
+concurrency:
+  group: saude-listas
+  cancel-in-progress: true
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Conferir listas e acionar correção automática
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ALERTA_WEBHOOK: ${{ secrets.ALERTA_WEBHOOK }}
+        run: python saude_listas.py

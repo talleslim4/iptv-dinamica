@@ -5,6 +5,8 @@ name: Gerar guia de programação
 on:
   workflow_dispatch:
   push:
+    tags-ignore:
+      - '**'
     paths:
       - 'gerar_guia.py'
       - '.github/workflows/guia.yml'

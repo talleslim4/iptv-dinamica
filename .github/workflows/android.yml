@@ -2,6 +2,8 @@ name: Compilar app Android
 on:
   workflow_dispatch:
   push:
+    tags-ignore:
+      - '**'
     paths:
       - 'android/**'
       - '.github/workflows/android.yml'
