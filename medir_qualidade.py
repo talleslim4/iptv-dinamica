@@ -29,9 +29,9 @@ import urllib.request
 from gerar_filmes import baixar, ler_bases, links
 
 CACHE = "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/qualidade.txt"
-TEMPO_TOTAL = int(os.environ.get("TEMPO_QUALIDADE", 11 * 60))     # segundos de medição por execução
-PARALELO = 16
-POR_SERVIDOR = 3          # o servidor recusa conexões demais da mesma conta
+TEMPO_TOTAL = int(os.environ.get("TEMPO_QUALIDADE", 5 * 60))     # segundos de medição por execução
+PARALELO = 20
+POR_SERVIDOR = 4          # o servidor recusa conexões demais da mesma conta
 REMEDIR_FALHA = 5         # dias até tentar de novo um link que não abriu
 REMEDIR_OK = 60           # dias até medir de novo um link que abriu
 
@@ -126,7 +126,13 @@ def main() -> int:
     with open(caminho, encoding="utf-8") as f:
         linhas = f.read().split("\n")
     cache = ler_cache()
-    bases = ler_bases(baixar("indice.txt"))
+    caminho_indice = os.path.join(saida, "indice.txt")
+    if os.path.exists(caminho_indice):
+        with open(caminho_indice, encoding="utf-8", errors="replace") as f:
+            indice_txt = f.read()
+    else:
+        indice_txt = baixar("indice.txt")
+    bases = ler_bases(indice_txt)
 
     # O que medir, na ordem das fileiras (Em alta primeiro).
     pedidos: list[tuple] = []
@@ -146,11 +152,16 @@ def main() -> int:
         elif c[1] == "s":
             series.setdefault((c[4], c[5]), []).append(c[2])
 
-    # Séries: o 1º episódio de cada uma, por servidor (os arquivos vêm agrupados por parte).
+    # Series: o 1o episodio de cada uma, por servidor (arquivos baixados em paralelo).
+    textos_series = {}
+    if bases and series:
+        nomes_series = [f"series-{letra}-{parte}.txt" for (letra, parte) in series]
+        with concurrent.futures.ThreadPoolExecutor(12) as pool_baixa:
+            textos_series = dict(zip(nomes_series, pool_baixa.map(baixar, nomes_series)))
     for (letra, parte), titulos in series.items():
         if not bases:
             break
-        eps = primeiro_episodio(baixar(f"series-{letra}-{parte}.txt"), bases)
+        eps = primeiro_episodio(textos_series.get(f"series-{letra}-{parte}.txt", ""), bases)
         for titulo in titulos:
             por_servidor: dict[str, str] = {}
             for url in eps.get(titulo, []):

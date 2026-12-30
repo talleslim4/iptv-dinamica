@@ -19,6 +19,7 @@ Mesma lógica de ``roku/components/CarregaFilmes.brs``.
 
 from __future__ import annotations
 
+import concurrent.futures
 import datetime
 import os
 import re
@@ -92,6 +93,22 @@ def baixar(nome: str) -> str:
             print(f"  {nome}: {erro} (tentativa {tentativa + 1})", file=sys.stderr)
             time.sleep(3)
     return ""
+
+
+def baixar_varios(nomes: list[str]) -> dict[str, str]:
+    """Baixa varios arquivos ao mesmo tempo (o catalogo tem ~60 arquivos pequenos)."""
+    if not nomes:
+        return {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        return dict(zip(nomes, pool.map(baixar, nomes)))
+
+
+def gravar_bruto(saida: str, nome: str, texto: str) -> None:
+    """Guarda em saida/ o arquivo bruto do site (o espelho que os apps leem no ramo filmes)."""
+    if not texto or len(texto.strip()) < 20:
+        return
+    with open(os.path.join(saida, nome), "w", encoding="utf-8", newline="\n") as f:
+        f.write(texto)
 
 
 def nome_letra(letra: str) -> str:
@@ -214,14 +231,21 @@ def ler_destaques(texto: str):
 def main() -> int:
     saida = sys.argv[1] if len(sys.argv) > 1 else "saida"
     os.makedirs(saida, exist_ok=True)
-    bases = ler_bases(baixar("indice.txt"))
+    bruto_indice = baixar("indice.txt")
+    if bruto_indice:
+        gravar_bruto(saida, "indice.txt", bruto_indice)
+    bases = ler_bases(bruto_indice)
     if not bases:
         print("indice.txt sem bases: nada gerado", file=sys.stderr)
         return 1
 
+    brutos = baixar_varios(["fichas.txt", "detalhes.txt", "destaques.txt"])
+    for _nome, _texto in brutos.items():
+        gravar_bruto(saida, _nome, _texto)
     capas: dict[str, str] = {}
     ids_tmdb: dict[str, str] = {}
-    for linha in baixar("fichas.txt").splitlines():
+    estado = ocultos.carregar_estado()
+    for linha in brutos["fichas.txt"].splitlines():
         c = linha.split("\t")
         if len(c) >= 4 and c[0] in ("f", "s"):
             if c[3].startswith("/"):
@@ -229,8 +253,8 @@ def main() -> int:
             ident = c[2].strip() if len(c) >= 3 else ""
             if ident.isdigit() and int(ident) > 0:
                 ids_tmdb.setdefault(c[0] + "|" + c[1], ident)
-    pop_exata, pop_base, anos_exatos, anos_base = ler_detalhes(baixar("detalhes.txt"))
-    filas = ler_destaques(baixar("destaques.txt"))
+    pop_exata, pop_base, anos_exatos, anos_base = ler_detalhes(brutos["detalhes.txt"])
+    filas = ler_destaques(brutos["destaques.txt"])
     # O ano que o próprio destaques.txt mostra para o título serve de reserva quando
     # o detalhes.txt não tem o título (lançamentos ainda sem ficha no TMDB).
     ano_extra: dict[str, dict[str, str]] = {"f": {}, "s": {}}
@@ -270,8 +294,13 @@ def main() -> int:
         if ano.isdigit():
             por_ano.setdefault(f"{tipo}-{ano}", []).append(texto)
 
+    letras_f: dict[str, str] = {}
+    entradas_f = baixar_varios([f"filmes-{letra}.txt" for letra in LETRAS])
     for letra in LETRAS:
-        for bruta in baixar(f"filmes-{letra}.txt").splitlines():
+        nome_arquivo = f"filmes-{letra}.txt"
+        texto_filmes = entradas_f.get(nome_arquivo, "")
+        gravar_bruto(saida, nome_arquivo, texto_filmes)
+        for bruta in texto_filmes.splitlines():
             titulo, tab, resto = bruta.partition("\t")
             titulo = titulo.strip()
             if not tab or not titulo:
@@ -292,16 +321,25 @@ def main() -> int:
                         api = f"{API_SAIMO}?tipo=movie&id={ident}&versao={chave}"
                         if api not in v[chave]:
                             v[chave].insert(0, api)
+            # Links que ja falharam antes ficam de fora; a versao cai para a proxima fonte.
+            for chave in ("dub", "leg"):
+                v[chave] = [u for u in v[chave] if not ocultos.oculto(estado, u)]
             if not v["dub"] and not v["leg"] or completo in filmes:
                 continue
             caminho = capas.get("f|" + completo) or capas.get("f|" + titulo) or capas.get("f|" + base)
             capa = CAPA + caminho if caminho else ""
             linha = ["f", completo, capa, " ".join(v["dub"]), " ".join(v["leg"]), ""]
             filmes[completo] = linha
+            letras_f[completo] = letra
             guardar("f", letra, linha)
 
+    letras_s: dict[str, str] = {}
+    entradas_s = baixar_varios([f"series-{letra}.txt" for letra in LETRAS])
     for letra in LETRAS:
-        for bruta in baixar(f"series-{letra}.txt").splitlines():
+        nome_arquivo = f"series-{letra}.txt"
+        texto_series = entradas_s.get(nome_arquivo, "")
+        gravar_bruto(saida, nome_arquivo, texto_series)
+        for bruta in texto_series.splitlines():
             c = bruta.split("\t")
             if len(c) < 3 or not c[0].strip():
                 continue
@@ -317,15 +355,16 @@ def main() -> int:
             capa = CAPA + caminho if caminho else ""
             linha = ["s", titulo, capa, letra, c[2].strip(), ano]
             series[titulo] = linha
+            letras_s[titulo] = letra
             guardar("s", letra, linha)
 
     if len(filmes) < 1000:
         print(f"só {len(filmes)} filmes: o site deve estar fora; nada gravado", file=sys.stderr)
         return 1
 
-    # Ocultar (não apagar): testa os links de cada versão. Um filme some do app quando todas as
-    # versões falham FALHAS_PARA_OCULTAR testes seguidos, e volta sozinho quando um link abre de novo.
-    estado = ocultos.carregar_estado()
+    # Ocultar (nao apagar): testa o primeiro link de cada versao. Depois tira da lista os links
+    # que falharam FALHAS_PARA_OCULTAR vezes seguidas; o titulo so some quando todas as fontes
+    # das duas versoes estao ocultas, e volta sozinho quando um link abre de novo.
     urls_teste = []
     for linha in filmes.values():
         for campo in (linha[3], linha[4]):
@@ -333,7 +372,21 @@ def main() -> int:
                 urls_teste.append(campo.split()[0])
     estado, abriram, testados = ocultos.atualizar(estado, urls_teste)
     print(f"ocultos: {abriram} de {testados} links testados abriram")
-    filmes = {k: v for k, v in filmes.items() if _visivel_texto("\t".join(v), estado)}
+    for chave, linha in list(filmes.items()):
+        dub = [u for u in linha[3].split() if not ocultos.oculto(estado, u)]
+        leg = [u for u in linha[4].split() if not ocultos.oculto(estado, u)]
+        if not dub and not leg:
+            del filmes[chave]
+            continue
+        linha[3] = " ".join(dub)
+        linha[4] = " ".join(leg)
+    todos = []
+    por_letra = {}
+    por_ano = {}
+    for titulo, linha in filmes.items():
+        guardar("f", letras_f[titulo], linha)
+    for titulo, linha in series.items():
+        guardar("s", letras_s[titulo], linha)
 
     # Procurar o item do catálogo correspondente a um título do destaques.txt. O título pode
     # vir sem ano (foi completado pelo detalhes.txt) ou com um ano que não bate com o do catálogo.

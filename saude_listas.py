@@ -101,6 +101,20 @@ def alertar(titulo: str, corpo: str) -> None:
         log("     falhou ao abrir issue")
     else:
         log("     issue aberto para avisar o dono")
+    # Opcional: se houver um webhook configurado no secret ALERTA_WEBHOOK, manda um aviso imediato
+    # (Slack/Discord/ntfy/Google Chat aceitam JSON com "text"/"content").
+    webhook = os.environ.get("ALERTA_WEBHOOK", "").strip()
+    if webhook:
+        import urllib.request
+        try:
+            msg = prefixo + "\n" + corpo
+            dados = json.dumps({"text": msg, "content": msg}).encode("utf-8")
+            req = urllib.request.Request(webhook, data=dados, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=15):
+                pass
+            log("     webhook avisado")
+        except Exception as erro:  # noqa: BLE001
+            log(f"     webhook falhou: {erro}")
 
 
 def disparar(nome: str, motivo: str) -> bool:

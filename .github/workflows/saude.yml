@@ -26,4 +26,5 @@ jobs:
       - name: Conferir listas e acionar correção automática
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          ALERTA_WEBHOOK: ${{ secrets.ALERTA_WEBHOOK }}
         run: python saude_listas.py

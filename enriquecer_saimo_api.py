@@ -21,6 +21,8 @@ import re
 import sys
 import unicodedata
 
+import ocultos
+
 API = "https://saimo-tv.com.br/api/stream"
 
 
@@ -70,8 +72,20 @@ def achar_id(exato: dict, base: dict, titulo: str):
     return base.get(_norm_sem_ano(titulo), "")
 
 
+def _estado_ocultos(pasta: str) -> dict:
+    caminho = os.path.join(pasta, "estado-links.txt")
+    if not os.path.exists(caminho):
+        return {}
+    try:
+        with open(caminho, encoding="utf-8", errors="replace") as f:
+            return ocultos.ler_estado(f.read())
+    except OSError:
+        return {}
+
+
 def enriquecer_filmes(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
     arquivos = [n for n in os.listdir(pasta) if re.match(r"^filmes-.+\.txt$", n)]
+    estado = _estado_ocultos(pasta)
     total, com_api = 0, 0
     for nome in arquivos:
         caminho = os.path.join(pasta, nome)
@@ -86,11 +100,11 @@ def enriquecer_filmes(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
                 c = bruta.split("\t")
                 titulo = c[0].strip()
                 ident = achar_id(exato, base, titulo)
-                if not ident:
-                    saida.append(bruta)
-                    continue
-                total += 1
+                if ident:
+                    total += 1
                 achou_versao = False
+                mudou_linha = False
+                tem_link = False
                 for i in range(1, len(c)):
                     campo = c[i]
                     if "=" not in campo:
@@ -99,16 +113,32 @@ def enriquecer_filmes(pasta: str, exato: dict, base: dict) -> tuple[int, int]:
                     k = chave.strip().lower()
                     if k not in ("dub", "leg"):
                         continue
+                    original = valor.strip()
+                    partes = [u.strip() for u in original.split(",") if u.strip()]
+                    # Links que ja falharam (estado-links.txt) saem do espelho bruto tambem.
+                    visiveis = [u for u in partes if not ocultos.oculto(estado, u)]
+                    if len(visiveis) != len(partes):
+                        mudou_linha = True
                     # So acrescenta na versao que o filme ja tem; nao inventa dublado/legendado.
-                    if valor.strip():
+                    if ident and visiveis:
                         api = f"{API}?tipo=movie&id={ident}&versao={k}"
-                        if api not in valor.split(","):
-                            valor = api + ("," + valor if valor.strip() else "")
-                            c[i] = f"{chave}={valor}"
-                            mudou = True
+                        if api not in visiveis:
+                            visiveis.insert(0, api)
+                            mudou_linha = True
                             achou_versao = True
+                    if visiveis:
+                        tem_link = True
+                    novo = ",".join(visiveis)
+                    if novo != original:
+                        c[i] = f"{chave}={novo}"
+                        mudou_linha = True
+                if not tem_link:
+                    mudou = True
+                    continue
                 if achou_versao:
                     com_api += 1
+                if mudou_linha:
+                    mudou = True
                 saida.append("\t".join(c))
         if mudou:
             with open(caminho, "w", encoding="utf-8", newline="\n") as f:

@@ -18,10 +18,10 @@ import urllib.parse
 import urllib.request
 
 FALHAS_PARA_OCULTAR = 2
-ORCAMENTO = 1200          # links testados por execução (os testados há mais tempo primeiro)
-PARALELO = 12
-POR_SERVIDOR = 3          # o provedor recusa muitas conexões da mesma conta
-TIMEOUT = 12
+ORCAMENTO = 1000          # links testados por execução (os testados há mais tempo primeiro)
+PARALELO = 16
+POR_SERVIDOR = 4          # o provedor recusa muitas conexões da mesma conta
+TIMEOUT = 8
 GUARDAR_DIAS = 60         # links sem teste há mais que isso saem do arquivo
 ESTADO_URL = "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/estado-links.txt"
 UA = "Mozilla/5.0 (Linux; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
