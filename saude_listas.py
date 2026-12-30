@@ -83,21 +83,44 @@ def workflow_rodando(arquivo: str) -> bool:
         "queued", "in_progress", "waiting", "pending", "requested")
 
 
-def disparar(nome: str, motivo: str) -> None:
+def alertar(titulo: str, corpo: str) -> None:
+    """Quando não há mais fonte automática para tentar, abre um issue no GitHub (avisa o dono)."""
+    prefixo = f"[Listas] {titulo}"
+    log(f"  !! ALERTA: {prefixo}")
+    if not TOKEN:
+        log("     (sem GITHUB_TOKEN: só simulação)")
+        return
+    abertos = api("issues?state=open&per_page=100")
+    if isinstance(abertos, list):
+        for issue in abertos:
+            if str(issue.get("title", "")).startswith(prefixo):
+                log("     issue já existe; não repete")
+                return
+    resp = api("issues", metodo="POST", corpo={"title": prefixo, "body": corpo})
+    if resp is None:
+        log("     falhou ao abrir issue")
+    else:
+        log("     issue aberto para avisar o dono")
+
+
+def disparar(nome: str, motivo: str) -> bool:
     arquivo = DISPAROS[nome]
     log(f"  -> disparar {nome} ({motivo})")
     if not TOKEN:
         log("     (sem GITHUB_TOKEN: só simulação)")
-        return
+        return True
     if workflow_rodando(arquivo):
         log("     já existe execução em andamento; não duplica")
-        return
+        return True
     resp = api(f"actions/workflows/{Path(arquivo).name}/dispatches",
                metodo="POST", corpo={"ref": "main"})
     if resp is None:
         log("     falhou ao disparar")
-    else:
-        log("     disparado")
+        alertar(f"não consegui iniciar o workflow {nome}",
+                f"O vigia tentou rodar `{arquivo}` e a API recusou.\n\nMotivo detectado: {motivo}")
+        return False
+    log("     disparado")
+    return True
 
 
 def idade_horas_iso(texto: str) -> float | None:
@@ -173,7 +196,11 @@ def checar_fontes() -> None:
         elif not respostas[0][1]:
             problema.append(f"primeiro endereço de {tipo} caiu")
     if problema:
-        disparar("fontes", "; ".join(problema))
+        ok = disparar("fontes", "; ".join(problema))
+        if any("nenhum endereço" in p for p in problema):
+            alertar("fontes.json sem nenhum endereço vivo",
+                    "Nenhum endereço de canais/filmes em docs/fontes.json respondeu agora.\n\n"
+                    + "\n".join(problema))
     else:
         log("  ok")
 
@@ -218,6 +245,11 @@ def checar_espelho_filmes() -> None:
             disparar("filmes", f"espelho incompleto ({', '.join(ruins)})")
         else:
             log("  fonte externa de filmes também está fora; mantendo a última cópia boa")
+            if "indice.txt" in ruins or "fichas.txt" in ruins or "series.txt" in ruins:
+                alertar("espelho de filmes incompleto e sem fonte externa viva",
+                        f"Arquivos ruins no ramo filmes: {', '.join(ruins)}.\n"
+                        "Nenhum candidato externo de filmes em docs/fontes.json respondeu indice.txt, "
+                        "então não há como reconstruir agora.")
     if not TOKEN:
         return
     dados = api("commits?sha=filmes&per_page=1")

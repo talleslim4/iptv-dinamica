@@ -36,6 +36,7 @@ TIMEOUT_2A = 8.0
 TAMANHO = 4096
 MAX_POR_CANAL = 12
 LIMITE_FONTE = 8 * 1024 * 1024  # listas maiores que isto (ex.: Ramys 76 MB) são ignoradas
+MIN_CANAIS_CATALOGO = 60       # abaixo disso não sobrescreve o catálogo bom que já está no ar
 AUSENCIAS = ROOT / "ausencias.json"
 
 def fontes_json():
@@ -412,6 +413,10 @@ def main():
                    f'group-title="{cat}",{reg["nome"]}')
         m3u.append(vivas_do_canal[0])
 
+    if canais_ok < MIN_CANAIS_CATALOGO:
+        raise SystemExit(
+            f"catalogo.txt: só {canais_ok} canais com fonte viva (mínimo {MIN_CANAIS_CATALOGO}); "
+            "mantendo o catálogo e a playlist anteriores para não derrubar os apps")
     SAIDA.write_text("\n".join(linhas).rstrip() + "\n", encoding="utf-8")
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
