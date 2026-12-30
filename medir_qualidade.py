@@ -217,9 +217,11 @@ def main() -> int:
 
     def ordenar(valor: str) -> str:
         urls = valor.split()
-        cod = [u for u in urls if u.startswith(prefixos)]
-        diretos = [u for u in urls if not u.startswith(prefixos)]
-        return " ".join(sorted(cod, key=peso, reverse=True) + diretos)
+        api = [u for u in urls if "saimo-tv.com.br/api/stream" in u]
+        cod = [u for u in urls if u not in api and u.startswith(prefixos)]
+        diretos = [u for u in urls if u not in api and not u.startswith(prefixos)]
+        # A API do Saimo novo e a fonte principal: fica sempre na frente.
+        return " ".join(api + sorted(cod, key=peso, reverse=True) + diretos)
 
     saida_linhas = [linhas[0]]
     for linha in linhas[1:]:

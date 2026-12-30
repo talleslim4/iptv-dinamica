@@ -34,11 +34,12 @@ except Exception:  # noqa: BLE001
 import ocultos
 
 HOJE = lambda: int(time.time() // 86400)
-REMEDIR_OFFLINE_DIAS = 2
+REMEDIR_OFFLINE_DIAS = 0
 REMEDIR_ONLINE_DIAS = 7
 MAX_OLD_LINKS = 1
-THREADS = int(os.environ.get("SERIES_THREADS", "80"))
-TIMEOUT = (3, 3)
+THREADS = int(os.environ.get("SERIES_THREADS", "48"))
+TIMEOUT_API = (5, 10)
+TIMEOUT_OLD = (2, 4)
 UA = ocultos.UA
 API_HOST = "saimo-tv.com.br"
 LIMITE_TESTE = int(os.environ.get("SERIES_LIMITE", "0") or "0")
@@ -65,33 +66,51 @@ def _sessao():
 
 
 def _vaga(host: str) -> threading.Semaphore:
-    limite = 40 if API_HOST in host else 6
+    limite = 24 if API_HOST in host else 6
     with _trava_vagas:
         return _vagas.setdefault(host, threading.Semaphore(limite))
 
 
-def _abre(url: str) -> tuple[bool, bool]:
-    """(abriu, foi_da_api) para um link; Range pequeno para nao baixar o video."""
-    host = ""
-    m = re.match(r"^https?://([^/]+)", url)
-    if m:
-        host = m.group(1).lower()
+def _uma_tentativa(url: str, host: str, tempo: tuple[int, int]) -> tuple[bool, str, bool]:
+    """(abriu, motivo, ambiguo). Ambiguo = timeout/rede/429/5xx; pode ser so carga do servidor."""
     try:
         with _vaga(host):
             r = _sessao().get(url, headers={"User-Agent": UA, "Range": "bytes=0-1023"},
-                             timeout=TIMEOUT, stream=True, allow_redirects=True)
+                              timeout=tempo, stream=True, allow_redirects=True)
             try:
-                if r.status_code not in (200, 206):
-                    return False, False
+                st = r.status_code
+                if st not in (200, 206):
+                    ambiguo = st == 429 or st >= 500
+                    return False, f"http {st}", ambiguo
                 pedaco = next(r.iter_content(512), b"")
                 tipo = (r.headers.get("Content-Type") or "").lower()
                 if not pedaco or pedaco.lstrip()[:1] == b"<" or "html" in tipo:
-                    return False, False
-                return True, False
+                    return False, "nao e video", False
+                return True, "ok", False
             finally:
                 r.close()
+    except requests.exceptions.Timeout:
+        return False, "timeout", True
     except Exception:  # noqa: BLE001
-        return False, False
+        return False, "erro de rede", True
+
+
+def _abre(url: str, tentativas: int = 1) -> tuple[bool, str]:
+    """Tenta abrir o link; para a API (lenta) repete falhas transitorias antes de condenar."""
+    m = re.match(r"^https?://([^/]+)", url)
+    host = m.group(1).lower() if m else ""
+    api = API_HOST in host
+    tempo = TIMEOUT_API if api else TIMEOUT_OLD
+    motivo = "erro"
+    for t in range(max(1, tentativas)):
+        ok, motivo, ambiguo = _uma_tentativa(url, host, tempo)
+        if ok:
+            return True, "ok"
+        if t + 1 < max(1, tentativas) and ambiguo:
+            time.sleep(0.6 * (t + 1))
+            continue
+        return False, motivo
+    return False, motivo
 
 
 def _links_do_valor(valor: str, bases: dict[str, str]) -> list[str]:
@@ -143,20 +162,42 @@ def _candidatos(bloco: list[str], bases: dict[str, str]) -> tuple[list[str], lis
     return api, antigos
 
 
-def _testar(bloco: list[str], bases: dict[str, str]) -> tuple[bool, bool]:
-    """(abriu, api_abriu): tenta os links da API e depois ate MAX_OLD_LINKS antigos."""
+def _testar(bloco: list[str], bases: dict[str, str]) -> str:
+    """'online', 'offline' ou 'unknown' (API nao respondeu por timeout/rede; nao esconde por duvida)."""
     api, antigos = _candidatos(bloco, bases)
-    api_ok = False
+    api_definitivo = False
+    api_ambiguo = False
     for u in api[:2]:
-        ok, _ = _abre(u)
+        ok, motivo = _abre(u, tentativas=2)
         if ok:
-            return True, True
-        api_ok = False
+            return "online"
+        if motivo in ("timeout", "erro de rede") or motivo.startswith("http 5") or motivo == "http 429":
+            api_ambiguo = True
+        else:
+            api_definitivo = True
+    if api and (api_ambiguo or not api_definitivo):
+        # Alguma resposta da API ficou em duvida (timeout/rede/5xx/429): nao esconde por duvida.
+        return "unknown"
     for u in antigos[:MAX_OLD_LINKS]:
-        ok, _ = _abre(u)
+        ok, _motivo = _abre(u, tentativas=1)
         if ok:
-            return True, api_ok
-    return False, False
+            return "online"
+    return "offline"
+
+
+ESTADO_URL = "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/estado-series.txt"
+
+
+def _baixar_estado_remoto() -> str:
+    """Estado da execucao anterior (o runner do GitHub comeca com a pasta saida vazia)."""
+    try:
+        import urllib.request
+        req = urllib.request.Request(ESTADO_URL + "?v=" + str(int(time.time())),
+                                     headers={"User-Agent": UA, "Cache-Control": "no-cache"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", "replace")
+    except Exception:  # noqa: BLE001 - primeira execucao: comeca sem estado
+        return ""
 
 
 def _ler_estado(caminho: str) -> dict[str, tuple[str, int, int]]:
@@ -351,6 +392,11 @@ def main() -> int:
         print(f"pasta nao encontrada: {pasta}", file=sys.stderr)
         return 1
     caminho_estado = os.path.join(pasta, "estado-series.txt")
+    if not os.path.exists(caminho_estado):
+        remoto = _baixar_estado_remoto()
+        if remoto.strip():
+            with open(caminho_estado, "w", encoding="utf-8", newline="\n") as f:
+                f.write(remoto)
     estado = _ler_estado(caminho_estado)
     indice_path = os.path.join(pasta, "indice.txt")
     bases = {}
@@ -390,32 +436,41 @@ def main() -> int:
     print(f"saude_series: {len(alvos)} series para testar agora")
 
     inicio = time.time()
-    resultados: list[tuple[str, bool, bool, int | None]] = []
+    resultados: list[tuple[str, str, int | None]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=THREADS) as pool:
         futuros = {pool.submit(_testar, bloco, bases): (k, prior) for k, bloco, prior in alvos}
         for i, fut in enumerate(concurrent.futures.as_completed(futuros), 1):
             k, prior = futuros[fut]
             try:
-                ok, api_ok = fut.result()
+                situacao = fut.result()
             except Exception:  # noqa: BLE001
-                ok, api_ok = False, False
-            resultados.append((k, ok, api_ok, prior))
+                situacao = "unknown"
+            resultados.append((k, situacao, prior))
             if i % 1000 == 0:
                 print(f"  {i}/{len(alvos)} testadas em {int(time.time() - inicio)} s", flush=True)
     print(f"saude_series: {len(resultados)} testadas em {int(time.time() - inicio)} s")
 
     # Trava de seguranca: se quase nada abrir (API/rede fora), nao esconde o catalogo inteiro.
-    base_seguranca = [r for r in resultados if r[3] != 0]
-    taxa = (sum(1 for r in base_seguranca if r[1]) / len(base_seguranca)) if base_seguranca else 0.0
+    base_seguranca = [r for r in resultados if r[2] != 0]
+    taxa = (sum(1 for r in base_seguranca if r[1] == "online") / len(base_seguranca)) if base_seguranca else 0.0
     limite = 0.20 if estado else 0.15
     protecao = len(base_seguranca) >= 100 and taxa < limite
     if protecao:
         print(f"saude_series: ATENCAO {taxa:.0%} das series online (limite {limite:.0%}); "
               "mantendo o estado anterior para nao esconder tudo", file=sys.stderr)
     else:
-        for k, ok, _api_ok, _prior in resultados:
+        for k, situacao, _prior in resultados:
             titulo = estado[k][0] if k in estado else _titulo_bloco(series[k])
-            estado[k] = (titulo, 1 if ok else 0, hoje)
+            if situacao == "online":
+                estado[k] = (titulo, 1, hoje)
+            elif situacao == "offline":
+                estado[k] = (titulo, 0, hoje)
+            elif k in estado:
+                # Duvida (timeout/rede): mantem o status anterior, mas testa de novo na proxima.
+                estado[k] = (estado[k][0], estado[k][1], 0)
+            else:
+                # Serie nova sem resposta definitiva fica visivel e volta a ser testada.
+                estado[k] = (titulo, 1, 0)
     # Guarda so o que ainda existe no catalogo atual (mais os que nao apareceram agora,
     # para nao perder estado se algum arquivo falhou o download numa execucao).
     _gravar_estado(caminho_estado, estado)
