@@ -54,7 +54,8 @@ public class NovelinhasActivity extends BaseActivity {
         grade.setStretchMode(GridView.STRETCH_COLUMN_WIDTH);
         grade.setHorizontalSpacing(Tela.dp(this, 8));
         grade.setVerticalSpacing(Tela.dp(this, 12));
-        grade.setPadding(Tela.dp(this, 12), Tela.dp(this, 4), Tela.dp(this, 12), Tela.dp(this, 12));
+        int margem = Tela.dp(this, 12);
+        grade.setPadding(margem, Tela.dp(this, 4), margem, Tela.dp(this, 14));
         grade.setClipToPadding(false);
         adaptador = new Adaptador(this);
         grade.setAdapter(adaptador);
@@ -66,6 +67,7 @@ public class NovelinhasActivity extends BaseActivity {
             i.putExtra(NovelinhaPlayerActivity.EXTRA_TITULO, n.titulo);
             i.putExtra(NovelinhaPlayerActivity.EXTRA_EPISODIOS, n.episodios);
             i.putExtra(NovelinhaPlayerActivity.EXTRA_DUBLADA, n.dublada);
+            i.putExtra(NovelinhaPlayerActivity.EXTRA_POSTER, n.poster);
             startActivity(i);
         });
         corpo.addView(grade, new LinearLayout.LayoutParams(-1, 0, 1f));
@@ -83,8 +85,8 @@ public class NovelinhasActivity extends BaseActivity {
         int larguraDp = getResources().getConfiguration().screenWidthDp;
         if (larguraDp <= 0) larguraDp = Math.round(getResources().getDisplayMetrics().widthPixels
                 / getResources().getDisplayMetrics().density);
-        int cols = Math.max(3, Math.min(10, Math.round(larguraDp / 125f)));
-        float celula = (larguraDp - 32f - (cols - 1) * 8f) / cols;
+        int cols = Math.max(2, Math.min(8, Math.round(larguraDp / 118f)));
+        float celula = (larguraDp - 24f - (cols - 1) * 8f) / cols;
         alturaPoster = Math.max(110, Math.round(celula * 1.5f));
         return cols;
     }

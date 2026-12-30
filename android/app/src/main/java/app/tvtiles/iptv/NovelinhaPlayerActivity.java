@@ -1,31 +1,53 @@
 package app.tvtiles.iptv;
 
+import android.app.Dialog;
 import android.content.Intent;
+import android.content.res.ColorStateList;
+import android.content.res.Configuration;
 import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.text.TextUtils;
+import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.SurfaceView;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.BaseAdapter;
 import android.widget.FrameLayout;
+import android.widget.GridView;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.SeekBar;
 import android.widget.TextView;
 
 import androidx.annotation.OptIn;
+import androidx.media3.common.C;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.PlaybackException;
 import androidx.media3.common.Player;
+import androidx.media3.common.VideoSize;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.hls.HlsMediaSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 
-/** Player vertical das novelinhas: desliza para cima/baixo troca de episódio, toque pausa. */
+import java.util.Locale;
+
+/**
+ * Player vertical das novelinhas, no estilo Reels: video preenche a largura,
+ * deslizar para cima/baixo troca de episodio, toque pausa/retoma, barra de
+ * progresso arrastavel, botoes de anterior/proximo/pausa e seletor de episodios.
+ */
 @OptIn(markerClass = UnstableApi.class)
 public class NovelinhaPlayerActivity extends BaseActivity {
 
@@ -33,21 +55,36 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     static final String EXTRA_TITULO = "novelinha_titulo";
     static final String EXTRA_EPISODIOS = "novelinha_episodios";
     static final String EXTRA_DUBLADA = "novelinha_dublada";
+    static final String EXTRA_POSTER = "novelinha_poster";
 
     private static final String UA =
             "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) "
                     + "Chrome/126.0 Mobile Safari/537.36";
+    private static final int BARRA_MAX = 1000;
 
     private final Handler relogio = new Handler(Looper.getMainLooper());
     private ExoPlayer player;
     private DefaultHttpDataSource.Factory httpFactory;
     private SurfaceView surface;
+    private ImageView capaFundo;
+    private ImageView centroPlay;
+    private FrameLayout raiz;
+    private LinearLayout topo;
+    private LinearLayout painelBaixo;
     private TextView status;
     private TextView tituloEp;
-    private TextView dica;
-    private LinearLayout topo;
+    private TextView subEp;
+    private TextView tempoAtual;
+    private TextView tempoTotal;
+    private TextView indicador;
+    private ImageView botaoPausa;
+    private SeekBar barra;
+    private View gesto;
+    private Dialog seletor;
+
     private String id;
     private String titulo;
+    private String poster;
     private int totalEp;
     private int atualEp;
     private boolean dublada;
@@ -56,10 +93,18 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private boolean usandoReserva;
     private boolean reservaPreferida;
     private boolean tentouAlternativa;
+    private boolean arrastandoBarra;
+    private boolean dicaMostrada;
+    private boolean ultimoTocando = false;
+    private int ultimoCentro = View.GONE;
+    private int geracao;
     private long restaurarMs;
+    private long duracaoMs;
+    private float proporcaoVideo = 9f / 16f;
+    private int ultimoW;
+    private int ultimoH;
     private float x0, y0;
     private long t0;
-    private boolean gestoUsado;
 
     private final Runnable salvarPeriodico = new Runnable() {
         @Override
@@ -69,11 +114,27 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         }
     };
 
+    private final Runnable tick = new Runnable() {
+        @Override
+        public void run() {
+            atualizarBarra();
+            relogio.postDelayed(this, 250);
+        }
+    };
+
+    private final Runnable esconderIndicadorRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (indicador != null) indicador.setVisibility(View.GONE);
+        }
+    };
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         id = getIntent().getStringExtra(EXTRA_ID);
         titulo = getIntent().getStringExtra(EXTRA_TITULO);
+        poster = getIntent().getStringExtra(EXTRA_POSTER);
         totalEp = getIntent().getIntExtra(EXTRA_EPISODIOS, 0);
         dublada = getIntent().getBooleanExtra(EXTRA_DUBLADA, true);
         if (id == null || id.isEmpty() || totalEp <= 0) {
@@ -87,65 +148,54 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             return;
         }
 
-        FrameLayout raiz = new FrameLayout(this);
+        raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Color.BLACK);
 
-        surface = new SurfaceView(this);
-        int larguraTela = getResources().getDisplayMetrics().widthPixels;
-        int alturaTela = getResources().getDisplayMetrics().heightPixels;
-        int larguraVideo;
-        int alturaVideo;
-        if (alturaTela >= larguraTela) {
-            // Retrato: o video vertical ocupa a largura e fica centralizado na tela.
-            larguraVideo = Math.max(1, larguraTela);
-            alturaVideo = Math.max(1, Math.round(larguraVideo * 16f / 9f));
-            if (alturaVideo > alturaTela) {
-                alturaVideo = alturaTela;
-                larguraVideo = Math.max(1, Math.round(alturaVideo * 9f / 16f));
-            }
-        } else {
-            // Paisagem (fallback em aparelhos que ignorarem o retrato).
-            alturaVideo = Math.max(1, alturaTela);
-            larguraVideo = Math.max(1, Math.round(alturaVideo * 9f / 16f));
-            if (larguraVideo > larguraTela) {
-                larguraVideo = larguraTela;
-                alturaVideo = Math.max(1, Math.round(larguraVideo * 16f / 9f));
-            }
+        capaFundo = new ImageView(this);
+        capaFundo.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        capaFundo.setAlpha(0.30f);
+        raiz.addView(capaFundo, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        if (poster != null && poster.startsWith("http")) {
+            LogoLoader.get().carregar(poster, capaFundo);
         }
+
+        surface = new SurfaceView(this);
         raiz.addView(surface, new FrameLayout.LayoutParams(
-                larguraVideo, alturaVideo, Gravity.CENTER));
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER));
 
-        topo = new LinearLayout(this);
-        topo.setGravity(Gravity.CENTER_VERTICAL);
-        topo.setBackgroundColor(0x88000000);
-        topo.setPadding(Tela.dp(this, 10), Tela.dp(this, 6), Tela.dp(this, 10), Tela.dp(this, 6));
-        topo.addView(Tema.voltar(this, v -> finish()));
-        tituloEp = Tema.texto(this, titulo, 15, Tema.TEXTO, Tema.forte(this));
-        tituloEp.setMaxLines(1);
-        LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(0, -2, 1f);
-        lt.leftMargin = Tela.dp(this, 8);
-        topo.addView(tituloEp, lt);
-        raiz.addView(topo, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP));
+        centroPlay = new ImageView(this);
+        centroPlay.setImageResource(R.drawable.ic_play);
+        centroPlay.setColorFilter(Color.WHITE);
+        centroPlay.setBackground(Tema.forma(0x55000000, Tela.dp(this, 42)));
+        int padCentro = Tela.dp(this, 24);
+        centroPlay.setPadding(padCentro, padCentro, padCentro, padCentro);
+        centroPlay.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        centroPlay.setVisibility(View.GONE);
+        centroPlay.setClickable(false);
+        raiz.addView(centroPlay, new FrameLayout.LayoutParams(
+                Tela.dp(this, 84), Tela.dp(this, 84), Gravity.CENTER));
 
-        status = Tema.texto(this, "", 18, Color.WHITE, Tema.corpo(this));
-        status.setGravity(Gravity.CENTER);
-        status.setBackgroundColor(0x99000000);
-        status.setPadding(Tela.dp(this, 16), Tela.dp(this, 12), Tela.dp(this, 16), Tela.dp(this, 12));
-        status.setVisibility(View.GONE);
-        raiz.addView(status, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+        gesto = new View(this);
+        gesto.setBackgroundColor(Color.TRANSPARENT);
+        gesto.setOnTouchListener((v, ev) -> onGesto(ev));
+        raiz.addView(gesto, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
-        dica = Tema.texto(this, "Deslize ↑↓ para trocar de episódio  ·  toque pausa", 13,
-                Tema.TEXTO_2, Tema.corpo(this));
-        dica.setGravity(Gravity.CENTER);
-        dica.setBackgroundColor(0x66000000);
-        dica.setPadding(Tela.dp(this, 12), Tela.dp(this, 6), Tela.dp(this, 12), Tela.dp(this, 6));
-        FrameLayout.LayoutParams ld = new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-        ld.bottomMargin = Tela.dp(this, 16);
-        raiz.addView(dica, ld);
-        relogio.postDelayed(() -> dica.setVisibility(View.GONE), 5000);
+        montarTopo();
+        montarPainelBaixo();
+        montarIndicador();
+        montarStatus();
+
+        raiz.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> {
+            int w = r - l;
+            int h = b - t;
+            if (w != ultimoW || h != ultimoH) {
+                ultimoW = w;
+                ultimoH = h;
+                ajustarPalco();
+            }
+        });
 
         setContentView(raiz);
 
@@ -172,15 +222,43 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                         restaurarMs = 0;
                     }
                     atualizarTitulo();
+                    atualizarBarra();
+                    if (!dicaMostrada) {
+                        dicaMostrada = true;
+                        mostrarAviso("Deslize ↑↓ para trocar de episódio", 3500);
+                    }
                 } else if (estado == Player.STATE_ENDED) {
                     salvarProgresso();
                     if (atualEp < totalEp) {
                         restaurarMs = 0;
-                        carregarEpisodio(atualEp + 1);
+                        irParaEpisodio(atualEp + 1);
                     } else {
                         status.setText("Fim da novelinha.");
                         status.setVisibility(View.VISIBLE);
-                        Novelinhas.salvar(NovelinhaPlayerActivity.this, id, atualEp, 0);
+                            Novelinhas.salvar(NovelinhaPlayerActivity.this, id, atualEp, 0);
+                    }
+                } else if (estado == Player.STATE_BUFFERING) {
+                    if (!erroAtual && status.getVisibility() != View.VISIBLE) {
+                        status.setText("Carregando...");
+                        status.setVisibility(View.VISIBLE);
+                    }
+                }
+                atualizarBotaoPausa();
+            }
+
+            @Override
+            public void onIsPlayingChanged(boolean isPlaying) {
+                atualizarBotaoPausa();
+            }
+
+            @Override
+            public void onVideoSizeChanged(VideoSize videoSize) {
+                if (videoSize.width > 0 && videoSize.height > 0) {
+                    float px = videoSize.pixelWidthHeightRatio > 0 ? videoSize.pixelWidthHeightRatio : 1f;
+                    float nova = (videoSize.width * px) / videoSize.height;
+                    if (Math.abs(nova - proporcaoVideo) > 0.01f) {
+                        proporcaoVideo = nova;
+                        ajustarPalco();
                     }
                 }
             }
@@ -189,20 +267,236 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             public void onPlayerError(PlaybackException erro) {
                 carregando = false;
                 erroAtual = true;
+                if (restaurarMs <= 0 && player != null) {
+                    try {
+                        long pos = player.getCurrentPosition();
+                        if (pos > 0) restaurarMs = pos;
+                    } catch (Exception ignorada) {
+                    }
+                }
+                atualizarBotaoPausa();
                 if (!tentouAlternativa) {
                     tentarAlternativa();
                 } else {
                     status.setText("Não foi possível abrir este episódio.\n"
-                            + "Toque para tentar de novo ou deslize para outro.");
+                            + "Toque na tela para tentar de novo ou deslize para outro.");
                     status.setVisibility(View.VISIBLE);
                 }
             }
         });
 
         int ep = Novelinhas.episodioSalvo(this, id, totalEp);
-        if (ep > 1 || Novelinhas.msSalvo(this, id) > 0) restaurarMs = Novelinhas.msSalvo(this, id);
-        carregarEpisodio(ep);
+        if (ep > 1 || Novelinhas.msSalvo(this, id) > 0) {
+            restaurarMs = Novelinhas.msSalvo(this, id);
+        }
         relogio.postDelayed(salvarPeriodico, 5000);
+        carregarEpisodio(ep);
+    }
+
+    private void montarTopo() {
+        topo = new LinearLayout(this);
+        topo.setOrientation(LinearLayout.HORIZONTAL);
+        topo.setGravity(Gravity.CENTER_VERTICAL);
+        topo.setPadding(Tela.dp(this, 12), Tela.dp(this, 12), Tela.dp(this, 12), Tela.dp(this, 24));
+        topo.setBackground(degrade(0xE6000000, 0x99000000, 0x00000000));
+        topo.setClickable(true);
+
+        ImageView voltar = botaoIcone(R.drawable.ic_voltar, 46, 0x88000000, v -> finish());
+        voltar.setContentDescription("Voltar");
+        topo.addView(voltar, new LinearLayout.LayoutParams(Tela.dp(this, 46), Tela.dp(this, 46)));
+
+        LinearLayout textos = new LinearLayout(this);
+        textos.setOrientation(LinearLayout.VERTICAL);
+        tituloEp = Tema.texto(this, titulo, 16, Color.WHITE, Tema.forte(this));
+        tituloEp.setMaxLines(1);
+        tituloEp.setEllipsize(TextUtils.TruncateAt.END);
+        subEp = Tema.texto(this, "", 12, 0xCCFFFFFF, Tema.corpo(this));
+        subEp.setMaxLines(1);
+        subEp.setEllipsize(TextUtils.TruncateAt.END);
+        textos.addView(tituloEp);
+        textos.addView(subEp);
+        LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        lt.leftMargin = Tela.dp(this, 12);
+        topo.addView(textos, lt);
+
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP);
+        raiz.addView(topo, lp);
+    }
+
+    private void montarPainelBaixo() {
+        painelBaixo = new LinearLayout(this);
+        painelBaixo.setOrientation(LinearLayout.VERTICAL);
+        painelBaixo.setPadding(Tela.dp(this, 14), Tela.dp(this, 26), Tela.dp(this, 14), Tela.dp(this, 12));
+        painelBaixo.setBackground(degrade(0x00000000, 0x99000000, 0xF2000000));
+        painelBaixo.setClickable(true);
+
+        LinearLayout linhaBarra = new LinearLayout(this);
+        linhaBarra.setOrientation(LinearLayout.HORIZONTAL);
+        linhaBarra.setGravity(Gravity.CENTER_VERTICAL);
+
+        tempoAtual = Tema.texto(this, "00:00", 12, 0xE6FFFFFF, Tema.mono(this));
+        tempoAtual.setGravity(Gravity.CENTER);
+        tempoAtual.setMinWidth(Tela.dp(this, 42));
+
+        barra = new SeekBar(this);
+        barra.setMax(BARRA_MAX);
+        barra.setPadding(0, 0, 0, 0);
+        if (Build.VERSION.SDK_INT >= 21) {
+            ColorStateList ciano = ColorStateList.valueOf(Tema.CIANO);
+            barra.setProgressTintList(ciano);
+            barra.setThumbTintList(ciano);
+            barra.setProgressBackgroundTintList(ColorStateList.valueOf(0x66FFFFFF));
+        }
+        barra.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+            @Override
+            public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
+                if (fromUser && duracaoMs > 0) {
+                    tempoAtual.setText(formatar(duracaoMs * progress / BARRA_MAX));
+                }
+            }
+
+            @Override
+            public void onStartTrackingTouch(SeekBar seekBar) {
+                arrastandoBarra = true;
+            }
+
+            @Override
+            public void onStopTrackingTouch(SeekBar seekBar) {
+                arrastandoBarra = false;
+                if (player != null && duracaoMs > 0) {
+                    long pos = duracaoMs * seekBar.getProgress() / BARRA_MAX;
+                    try {
+                        player.seekTo(pos);
+                    } catch (Exception ignorada) {
+                    }
+                    tempoAtual.setText(formatar(pos));
+                }
+            }
+        });
+
+        tempoTotal = Tema.texto(this, "--:--", 12, 0xE6FFFFFF, Tema.mono(this));
+        tempoTotal.setGravity(Gravity.CENTER);
+        tempoTotal.setMinWidth(Tela.dp(this, 42));
+
+        linhaBarra.addView(tempoAtual, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        LinearLayout.LayoutParams lb = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        lb.leftMargin = Tela.dp(this, 6);
+        lb.rightMargin = Tela.dp(this, 6);
+        linhaBarra.addView(barra, lb);
+        linhaBarra.addView(tempoTotal, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        painelBaixo.addView(linhaBarra, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+        LinearLayout acoes = new LinearLayout(this);
+        acoes.setOrientation(LinearLayout.HORIZONTAL);
+        acoes.setGravity(Gravity.CENTER_VERTICAL);
+        acoes.setPadding(0, Tela.dp(this, 4), 0, 0);
+
+        ImageView anterior = botaoIcone(R.drawable.ic_recuar, 44, 0x66000000, v -> trocarEpisodio(-1));
+        anterior.setContentDescription("Episódio anterior");
+        botaoPausa = botaoIcone(R.drawable.ic_play, 54, 0x99000000, v -> alternarPausa());
+        botaoPausa.setContentDescription("Pausar ou retomar");
+        ImageView proximo = botaoIcone(R.drawable.ic_avancar, 44, 0x66000000, v -> trocarEpisodio(1));
+        proximo.setContentDescription("Próximo episódio");
+
+        LinearLayout.LayoutParams la = new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44));
+        la.rightMargin = Tela.dp(this, 10);
+        acoes.addView(anterior, la);
+        LinearLayout.LayoutParams lpPlay = new LinearLayout.LayoutParams(Tela.dp(this, 54), Tela.dp(this, 54));
+        lpPlay.rightMargin = Tela.dp(this, 10);
+        acoes.addView(botaoPausa, lpPlay);
+        acoes.addView(proximo, new LinearLayout.LayoutParams(Tela.dp(this, 44), Tela.dp(this, 44)));
+
+        View espaco = new View(this);
+        acoes.addView(espaco, new LinearLayout.LayoutParams(0, 1, 1f));
+
+        TextView episodios = Tema.botao(this, R.drawable.ic_lista, "Episódios", false,
+                v -> abrirEpisodios());
+        episodios.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        episodios.setPadding(Tela.dp(this, 14), Tela.dp(this, 8), Tela.dp(this, 14), Tela.dp(this, 8));
+        acoes.addView(episodios, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 42)));
+
+        painelBaixo.addView(acoes, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM);
+        raiz.addView(painelBaixo, lp);
+    }
+
+    private void montarIndicador() {
+        indicador = Tema.texto(this, "", 15, Color.WHITE, Tema.forte(this));
+        indicador.setGravity(Gravity.CENTER);
+        indicador.setBackground(Tema.forma(0xDD000000, Tela.dp(this, 24)));
+        indicador.setPadding(Tela.dp(this, 18), Tela.dp(this, 10), Tela.dp(this, 18), Tela.dp(this, 10));
+        indicador.setVisibility(View.GONE);
+        raiz.addView(indicador, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+    }
+
+    private void montarStatus() {
+        status = Tema.texto(this, "", 15, Color.WHITE, Tema.corpo(this));
+        status.setGravity(Gravity.CENTER);
+        status.setBackground(Tema.forma(0xCC000000, Tela.dp(this, 14)));
+        status.setPadding(Tela.dp(this, 18), Tela.dp(this, 12), Tela.dp(this, 18), Tela.dp(this, 12));
+        status.setVisibility(View.GONE);
+        raiz.addView(status, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+    }
+
+    private ImageView botaoIcone(int res, int tamanhoDp, int fundoCor, View.OnClickListener acao) {
+        ImageView b = new ImageView(this);
+        b.setImageResource(res);
+        b.setColorFilter(Color.WHITE);
+        b.setBackground(Tema.forma(fundoCor, Tela.dp(this, tamanhoDp / 2)));
+        int pad = Tela.dp(this, Math.max(8, (tamanhoDp - 22) / 2));
+        b.setPadding(pad, pad, pad, pad);
+        b.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        b.setClickable(true);
+        b.setFocusable(true);
+        b.setOnClickListener(acao);
+        return b;
+    }
+
+    private static GradientDrawable degrade(int... cores) {
+        return new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, cores);
+    }
+
+    private void ajustarPalco() {
+        if (raiz == null || surface == null) return;
+        int W = raiz.getWidth();
+        int H = raiz.getHeight();
+        if (W <= 0 || H <= 0) return;
+        float prop = proporcaoVideo;
+        if (!(prop > 0.2f && prop < 3f)) prop = 9f / 16f;
+        int largura;
+        int altura;
+        if (prop <= 1f) {
+            largura = W;
+            altura = Math.round(largura / prop);
+            if (altura > H) {
+                altura = H;
+                largura = Math.round(altura * prop);
+            }
+        } else {
+            altura = H;
+            largura = Math.round(altura * prop);
+            if (largura > W) {
+                largura = W;
+                altura = Math.round(largura / prop);
+            }
+        }
+        ViewGroup.LayoutParams atual = surface.getLayoutParams();
+        if (atual instanceof FrameLayout.LayoutParams) {
+            FrameLayout.LayoutParams flp = (FrameLayout.LayoutParams) atual;
+            if (flp.width == largura && flp.height == altura) return;
+        }
+        surface.setLayoutParams(new FrameLayout.LayoutParams(
+                Math.max(1, largura), Math.max(1, altura), Gravity.CENTER));
     }
 
     private void tocarEmPlayerAntigo() {
@@ -226,20 +520,71 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     }
 
     private void atualizarTitulo() {
-        if (tituloEp == null) return;
-        tituloEp.setText(titulo + "  ·  Ep. " + atualEp + " de " + totalEp
-                + "  ·  " + (dublada ? "Dublado" : "Legendado"));
+        if (tituloEp != null) tituloEp.setText(titulo);
+        if (subEp != null) {
+            subEp.setText("Ep. " + atualEp + " de " + totalEp + "  ·  "
+                    + (dublada ? "Dublado" : "Legendado"));
+        }
+    }
+
+    private void atualizarBotaoPausa() {
+        if (player == null || botaoPausa == null) return;
+        boolean tocando = player.isPlaying();
+        if (tocando != ultimoTocando) {
+            ultimoTocando = tocando;
+            botaoPausa.setImageResource(tocando ? R.drawable.ic_pausa : R.drawable.ic_play);
+        }
+        if (centroPlay != null) {
+            int estado = player.getPlaybackState();
+            boolean pronto = estado == Player.STATE_READY || estado == Player.STATE_ENDED;
+            int vis = (!tocando && pronto && !erroAtual && !carregando) ? View.VISIBLE : View.GONE;
+            if (vis != ultimoCentro) {
+                ultimoCentro = vis;
+                centroPlay.setVisibility(vis);
+            }
+        }
+    }
+
+    private void alternarPausa() {
+        if (erroAtual) {
+            carregarEpisodio(atualEp);
+            return;
+        }
+        if (player == null) return;
+        if (player.isPlaying()) {
+            player.pause();
+        } else {
+            int estado = player.getPlaybackState();
+            if (estado == Player.STATE_IDLE) {
+                carregarEpisodio(atualEp);
+                return;
+            } else if (estado == Player.STATE_ENDED) {
+                try {
+                    player.seekTo(0);
+                } catch (Exception ignorada) {
+                }
+                player.play();
+            } else {
+                player.play();
+            }
+        }
+        atualizarBotaoPausa();
     }
 
     private void carregarEpisodio(final int ep) {
         if (carregando || ep < 1 || ep > totalEp) return;
+        final int g = ++geracao;
         carregando = true;
         erroAtual = false;
         tentouAlternativa = false;
         atualEp = ep;
         atualizarTitulo();
+        if (barra != null) barra.setProgress(0);
+        if (tempoAtual != null) tempoAtual.setText("00:00");
+        if (tempoTotal != null) tempoTotal.setText("--:--");
         status.setText("Carregando episódio " + ep + " de " + totalEp + "...");
         status.setVisibility(View.VISIBLE);
+        atualizarBotaoPausa();
         new Thread(() -> {
             String url = null;
             String motivo = null;
@@ -269,19 +614,21 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             final String fmotivo = motivo;
             final boolean freserva = reserva;
             runOnUiThread(() -> {
-                if (isFinishing() || isDestroyed()) return;
+                if (isFinishing() || isDestroyed() || g != geracao) return;
                 carregando = false;
                 if (furl == null || furl.isEmpty()) {
                     erroAtual = true;
                     status.setText("Não foi possível abrir o episódio"
                             + (fmotivo == null ? "" : " (" + fmotivo + ")")
-                            + ".\nToque para tentar de novo ou deslize para outro.");
+                            + ".\nToque na tela para tentar de novo ou deslize para outro.");
                     status.setVisibility(View.VISIBLE);
+                    atualizarBotaoPausa();
                     return;
                 }
                 usandoReserva = freserva;
                 if (freserva) reservaPreferida = true;
                 tocarUrl(furl);
+                atualizarBotaoPausa();
             });
         }, "novelinha-ep").start();
     }
@@ -291,10 +638,12 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         if (tentouAlternativa) return;
         tentouAlternativa = true;
         final int ep = atualEp;
+        final int g = geracao;
         final boolean tentarReserva = !usandoReserva;
         carregando = true;
         status.setText(tentarReserva ? "Tentando pelo novelinhas.tv..." : "Tentando pelo CineVS...");
         status.setVisibility(View.VISIBLE);
+        atualizarBotaoPausa();
         new Thread(() -> {
             String url = null;
             if (tentarReserva) {
@@ -307,19 +656,21 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             }
             final String furl = url;
             runOnUiThread(() -> {
-                if (isFinishing() || isDestroyed()) return;
+                if (isFinishing() || isDestroyed() || g != geracao) return;
                 carregando = false;
                 if (furl == null || furl.isEmpty()) {
                     erroAtual = true;
                     status.setText("Não foi possível abrir este episódio.\n"
-                            + "Toque para tentar de novo ou deslize para outro.");
+                            + "Toque na tela para tentar de novo ou deslize para outro.");
                     status.setVisibility(View.VISIBLE);
+                    atualizarBotaoPausa();
                     return;
                 }
                 usandoReserva = tentarReserva;
                 if (tentarReserva) reservaPreferida = true;
                 erroAtual = false;
                 tocarUrl(furl);
+                atualizarBotaoPausa();
             });
         }, "novelinha-alt").start();
     }
@@ -327,7 +678,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private void tocarUrl(String url) {
         if (player == null || url == null || url.isEmpty()) return;
         MediaItem item = MediaItem.fromUri(Uri.parse(url));
-        if (url.toLowerCase().contains("m3u8")) {
+        if (url.toLowerCase(Locale.ROOT).contains("m3u8")) {
             player.setMediaSource(new HlsMediaSource.Factory(httpFactory).createMediaSource(item));
         } else {
             player.setMediaItem(item);
@@ -339,31 +690,132 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private void trocarEpisodio(int delta) {
         int novo = atualEp + delta;
         if (novo < 1) {
-            status.setText("Primeiro episódio");
-            status.setVisibility(View.VISIBLE);
-            relogio.postDelayed(() -> {
-                if (!carregando && !erroAtual) status.setVisibility(View.GONE);
-            }, 1200);
+            mostrarAviso("Primeiro episódio", 1200);
             return;
         }
         if (novo > totalEp) {
-            status.setText("Último episódio");
-            status.setVisibility(View.VISIBLE);
-            relogio.postDelayed(() -> {
-                if (!carregando && !erroAtual) status.setVisibility(View.GONE);
-            }, 1200);
+            mostrarAviso("Último episódio", 1200);
+            return;
+        }
+        irParaEpisodio(novo);
+    }
+
+    private void irParaEpisodio(int ep) {
+        if (ep < 1 || ep > totalEp) return;
+        if (ep == atualEp && !erroAtual && player != null
+                && player.getPlaybackState() != Player.STATE_IDLE) {
+            if (!player.isPlaying()) player.play();
+            atualizarBotaoPausa();
             return;
         }
         salvarProgresso();
         restaurarMs = 0;
         carregando = false;
+        erroAtual = false;
         if (player != null) {
             try {
                 player.stop();
             } catch (Exception ignorada) {
             }
         }
-        carregarEpisodio(novo);
+        carregarEpisodio(ep);
+    }
+
+    private boolean onGesto(MotionEvent ev) {
+        switch (ev.getActionMasked()) {
+            case MotionEvent.ACTION_DOWN:
+                x0 = ev.getRawX();
+                y0 = ev.getRawY();
+                t0 = ev.getEventTime();
+                return true;
+            case MotionEvent.ACTION_MOVE:
+                float dxm = ev.getRawX() - x0;
+                float dym = ev.getRawY() - y0;
+                if (Math.abs(dym) > Tela.dp(this, 20)
+                        && Math.abs(dym) > Math.abs(dxm) * 1.25f) {
+                    if (dym < 0) {
+                        if (atualEp < totalEp) mostrarIndicador("↑  Episódio " + (atualEp + 1));
+                        else mostrarIndicador("Último episódio");
+                    } else {
+                        if (atualEp > 1) mostrarIndicador("↓  Episódio " + (atualEp - 1));
+                        else mostrarIndicador("Primeiro episódio");
+                    }
+                }
+                return true;
+            case MotionEvent.ACTION_UP:
+                float dxu = ev.getRawX() - x0;
+                float dyu = ev.getRawY() - y0;
+                long dtu = ev.getEventTime() - t0;
+                esconderIndicador();
+                boolean vertical = Math.abs(dyu) > Math.abs(dxu) * 1.25f;
+                boolean distancia = Math.abs(dyu) >= Tela.dp(this, 64);
+                boolean tempoOk = dtu <= 650 || Math.abs(dyu) >= Tela.dp(this, 120);
+                if (vertical && distancia && tempoOk) {
+                    trocarEpisodio(dyu < 0 ? 1 : -1);
+                } else if (Math.abs(dyu) < Tela.dp(this, 12)
+                        && Math.abs(dxu) < Tela.dp(this, 12)) {
+                    alternarPausa();
+                }
+                return true;
+            case MotionEvent.ACTION_CANCEL:
+                esconderIndicador();
+                return true;
+            default:
+                return true;
+        }
+    }
+
+    private void mostrarIndicador(String texto) {
+        if (indicador == null) return;
+        relogio.removeCallbacks(esconderIndicadorRunnable);
+        indicador.setText(texto);
+        indicador.setVisibility(View.VISIBLE);
+    }
+
+    private void mostrarAviso(String texto, long ms) {
+        mostrarIndicador(texto);
+        relogio.postDelayed(esconderIndicadorRunnable, ms);
+    }
+
+    private void esconderIndicador() {
+        relogio.removeCallbacks(esconderIndicadorRunnable);
+        if (indicador != null) indicador.setVisibility(View.GONE);
+    }
+
+    private void atualizarBarra() {
+        if (player == null || barra == null) return;
+        long pos = 0;
+        long dur = 0;
+        try {
+            pos = player.getCurrentPosition();
+            dur = player.getDuration();
+        } catch (Exception ignorada) {
+        }
+        if (dur == C.TIME_UNSET || dur < 0) dur = 0;
+        duracaoMs = dur;
+        if (dur > 0) {
+            if (!arrastandoBarra) {
+                int prog = (int) Math.max(0, Math.min(BARRA_MAX,
+                        Math.round(pos * (double) BARRA_MAX / dur)));
+                barra.setProgress(prog);
+                if (tempoAtual != null) tempoAtual.setText(formatar(pos));
+            }
+            if (tempoTotal != null) tempoTotal.setText(formatar(dur));
+        } else {
+            if (!arrastandoBarra && tempoAtual != null) tempoAtual.setText(formatar(pos));
+            if (tempoTotal != null) tempoTotal.setText("--:--");
+        }
+        atualizarBotaoPausa();
+    }
+
+    private static String formatar(long ms) {
+        if (ms < 0) ms = 0;
+        long totalSeg = ms / 1000;
+        long h = totalSeg / 3600;
+        long m = (totalSeg % 3600) / 60;
+        long s = totalSeg % 60;
+        if (h > 0) return String.format(Locale.ROOT, "%d:%02d:%02d", h, m, s);
+        return String.format(Locale.ROOT, "%02d:%02d", m, s);
     }
 
     private void salvarProgresso() {
@@ -376,53 +828,169 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         Novelinhas.salvar(this, id, atualEp, ms);
     }
 
+    private void abrirEpisodios() {
+        if (totalEp <= 0) return;
+        final Dialog dialog = new Dialog(this);
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+
+        LinearLayout corpo = new LinearLayout(this);
+        corpo.setOrientation(LinearLayout.VERTICAL);
+        corpo.setPadding(Tela.dp(this, 16), Tela.dp(this, 14),
+                Tela.dp(this, 16), Tela.dp(this, 10));
+        GradientDrawable fundo = new GradientDrawable();
+        fundo.setColor(0xFF0A1233);
+        float raio = Tela.dp(this, 22);
+        fundo.setCornerRadii(new float[]{raio, raio, raio, raio, 0, 0, 0, 0});
+        corpo.setBackground(fundo);
+
+        LinearLayout cabecalho = new LinearLayout(this);
+        cabecalho.setGravity(Gravity.CENTER_VERTICAL);
+        if (poster != null && poster.startsWith("http")) {
+            ImageView capa = new ImageView(this);
+            capa.setScaleType(ImageView.ScaleType.CENTER_CROP);
+            capa.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(this, 8)));
+            Tema.arredondar(capa, Tela.dp(this, 8));
+            LogoLoader.get().carregar(poster, capa);
+            cabecalho.addView(capa, new LinearLayout.LayoutParams(
+                    Tela.dp(this, 46), Tela.dp(this, 68)));
+        }
+        LinearLayout textos = new LinearLayout(this);
+        textos.setOrientation(LinearLayout.VERTICAL);
+        TextView nome = Tema.texto(this, titulo, 16, Tema.TEXTO, Tema.forte(this));
+        nome.setMaxLines(2);
+        nome.setEllipsize(TextUtils.TruncateAt.END);
+        TextView resumo = Tema.texto(this, totalEp + " episódios  ·  escolha um",
+                12, Tema.TEXTO_2, Tema.corpo(this));
+        textos.addView(nome);
+        textos.addView(resumo);
+        LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(
+                0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        lt.leftMargin = (poster != null && poster.startsWith("http")) ? Tela.dp(this, 12) : 0;
+        cabecalho.addView(textos, lt);
+
+        TextView fechar = Tema.texto(this, "✕", 16, Tema.TEXTO, Tema.forte(this));
+        fechar.setGravity(Gravity.CENTER);
+        fechar.setBackground(Tema.forma(Tema.CARTAO_ALTO, Tela.dp(this, 20)));
+        fechar.setClickable(true);
+        fechar.setOnClickListener(v -> dialog.dismiss());
+        cabecalho.addView(fechar, new LinearLayout.LayoutParams(
+                Tela.dp(this, 40), Tela.dp(this, 40)));
+
+        LinearLayout.LayoutParams lc = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lc.bottomMargin = Tela.dp(this, 12);
+        corpo.addView(cabecalho, lc);
+
+        GridView grade = new GridView(this);
+        grade.setBackgroundColor(Color.TRANSPARENT);
+        int larguraDp = getResources().getConfiguration().screenWidthDp;
+        if (larguraDp <= 0) {
+            larguraDp = Math.round(getResources().getDisplayMetrics().widthPixels
+                    / getResources().getDisplayMetrics().density);
+        }
+        int cols = Math.max(4, Math.min(8, Math.round(larguraDp / 64f)));
+        grade.setNumColumns(cols);
+        grade.setStretchMode(GridView.STRETCH_COLUMN_WIDTH);
+        grade.setHorizontalSpacing(Tela.dp(this, 8));
+        grade.setVerticalSpacing(Tela.dp(this, 8));
+        grade.setVerticalScrollBarEnabled(false);
+        grade.setClipToPadding(false);
+        grade.setPadding(0, Tela.dp(this, 2), 0, Tela.dp(this, 8));
+        grade.setAdapter(new EpAdapter());
+        grade.setOnItemClickListener((pai, view, pos, id1) -> {
+            dialog.dismiss();
+            irParaEpisodio(pos + 1);
+        });
+        corpo.addView(grade, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+
+        dialog.setContentView(corpo);
+        dialog.show();
+        Window w = dialog.getWindow();
+        if (w != null) {
+            w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            w.setGravity(Gravity.BOTTOM);
+            WindowManager.LayoutParams lp = w.getAttributes();
+            lp.width = WindowManager.LayoutParams.MATCH_PARENT;
+            int alturaMax = Tela.dp(this, 560);
+            int alturaTela = getResources().getDisplayMetrics().heightPixels;
+            lp.height = Math.min(alturaMax, Math.round(alturaTela * 0.68f));
+            lp.gravity = Gravity.BOTTOM;
+            lp.dimAmount = 0.65f;
+            w.setAttributes(lp);
+            w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
+            if (Build.VERSION.SDK_INT >= 21) {
+                w.setStatusBarColor(Color.TRANSPARENT);
+                w.setNavigationBarColor(0xFF0A1233);
+            }
+        }
+        grade.setSelection(Math.max(0, Math.min(totalEp - 1, atualEp - 1)));
+        seletor = dialog;
+        dialog.setOnDismissListener(d -> {
+            if (seletor == dialog) seletor = null;
+        });
+    }
+
+    private final class EpAdapter extends BaseAdapter {
+        @Override
+        public int getCount() {
+            return totalEp;
+        }
+
+        @Override
+        public Object getItem(int pos) {
+            return pos + 1;
+        }
+
+        @Override
+        public long getItemId(int pos) {
+            return pos;
+        }
+
+        @Override
+        public View getView(int pos, View reuso, ViewGroup pai) {
+            TextView celula;
+            if (reuso instanceof TextView) {
+                celula = (TextView) reuso;
+            } else {
+                celula = new TextView(NovelinhaPlayerActivity.this);
+                celula.setGravity(Gravity.CENTER);
+                celula.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+                celula.setTypeface(Tema.forte(NovelinhaPlayerActivity.this));
+                celula.setLayoutParams(new GridView.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT, Tela.dp(NovelinhaPlayerActivity.this, 48)));
+            }
+            int ep = pos + 1;
+            celula.setText(String.valueOf(ep));
+            if (ep == atualEp) {
+                celula.setTextColor(Tema.SOBRE_CIANO);
+                celula.setBackground(Tema.forma(Tema.CIANO, Tela.dp(NovelinhaPlayerActivity.this, 10)));
+            } else {
+                celula.setTextColor(Tema.TEXTO);
+                celula.setBackground(Tema.forma(NovelinhaPlayerActivity.this, Tema.CARTAO_ALTO,
+                        Tela.dp(NovelinhaPlayerActivity.this, 10), Tema.CONTORNO, 1));
+            }
+            return celula;
+        }
+    }
+
     @Override
-    public boolean dispatchTouchEvent(MotionEvent ev) {
-        if (topo != null && ev.getActionMasked() == MotionEvent.ACTION_DOWN
-                && ev.getY() <= topo.getHeight() + Tela.dp(this, 8)) {
-            return super.dispatchTouchEvent(ev);
-        }
-        switch (ev.getActionMasked()) {
-            case MotionEvent.ACTION_DOWN:
-                x0 = ev.getRawX();
-                y0 = ev.getRawY();
-                t0 = ev.getEventTime();
-                gestoUsado = false;
-                return true;
-            case MotionEvent.ACTION_MOVE:
-                if (!gestoUsado) {
-                    float dx = ev.getRawX() - x0;
-                    float dy = ev.getRawY() - y0;
-                    long dt = ev.getEventTime() - t0;
-                    if (Math.abs(dy) >= Tela.dp(this, 64) && Math.abs(dy) > Math.abs(dx) * 1.3f
-                            && dt <= 1200) {
-                        gestoUsado = true;
-                        trocarEpisodio(dy < 0 ? 1 : -1);
-                    }
-                }
-                return true;
-            case MotionEvent.ACTION_UP:
-                if (!gestoUsado) {
-                    if (erroAtual) {
-                        carregarEpisodio(atualEp);
-                    } else if (player != null) {
-                        if (player.isPlaying()) player.pause();
-                        else player.play();
-                    }
-                    dica.setVisibility(View.VISIBLE);
-                    relogio.postDelayed(() -> dica.setVisibility(View.GONE), 3000);
-                }
-                return true;
-            case MotionEvent.ACTION_CANCEL:
-                return true;
-            default:
-                return true;
-        }
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        if (raiz != null) raiz.post(this::ajustarPalco);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        relogio.removeCallbacks(tick);
+        relogio.post(tick);
     }
 
     @Override
     protected void onPause() {
         super.onPause();
+        relogio.removeCallbacks(tick);
         salvarProgresso();
         if (player != null) {
             try {
@@ -430,6 +998,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             } catch (Exception ignorada) {
             }
         }
+        atualizarBotaoPausa();
     }
 
     @Override
@@ -439,8 +1008,21 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     }
 
     @Override
+    public void onBackPressed() {
+        salvarProgresso();
+        finish();
+    }
+
+    @Override
     protected void onDestroy() {
         relogio.removeCallbacksAndMessages(null);
+        if (seletor != null && seletor.isShowing()) {
+            try {
+                seletor.dismiss();
+            } catch (Exception ignorada) {
+            }
+        }
+        seletor = null;
         if (player != null) {
             try {
                 player.release();

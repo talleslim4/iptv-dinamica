@@ -539,7 +539,7 @@ final class Novelinhas {
         if (!p.contains("cineshorts.app")) return p;
         try {
             String enc = URLEncoder.encode(p, "UTF-8").replace("+", "%20");
-            return "https://wsrv.nl/?url=" + enc + "&w=400&output=jpg";
+            return "https://wsrv.nl/?url=" + enc + "&w=400&output=jpeg";
         } catch (Exception erro) {
             return p;
         }
@@ -562,7 +562,12 @@ final class Novelinhas {
             String titulo = o.optString("title", "").trim();
             int eps = o.optInt("episodes", 0);
             if (id.isEmpty() || titulo.isEmpty() || eps <= 0) continue;
-            itens.add(new Item(id, titulo, o.optString("poster", ""),
+            String poster = o.optString("poster", "");
+            // Corrige o cache antigo que pedia output=jpg (o wsrv devolve 404 nesse caso).
+            if (poster.contains("wsrv.nl") && poster.endsWith("&output=jpg")) {
+                poster = poster + "e";
+            }
+            itens.add(new Item(id, titulo, poster,
                     o.optString("description", ""), o.optString("genres", ""), eps,
                     "dubbed".equalsIgnoreCase(o.optString("audio_type", ""))));
         }
