@@ -18,7 +18,7 @@ import android.widget.TextView;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Aba Novelinhas do celular: lista direto da API da RedeFlix. */
+/** Aba Novelinhas do celular (retrato): lista direto da API do CineVS. */
 public class NovelinhasActivity extends BaseActivity {
     private GridView grade;
     private TextView status;

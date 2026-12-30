@@ -22,6 +22,7 @@ import androidx.media3.common.Player;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.exoplayer.hls.HlsMediaSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 
 /** Player vertical das novelinhas: desliza para cima/baixo troca de episódio, toque pausa. */
@@ -39,6 +40,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
     private final Handler relogio = new Handler(Looper.getMainLooper());
     private ExoPlayer player;
+    private DefaultHttpDataSource.Factory httpFactory;
     private SurfaceView surface;
     private TextView status;
     private TextView tituloEp;
@@ -51,6 +53,9 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private boolean dublada;
     private boolean carregando;
     private boolean erroAtual;
+    private boolean usandoReserva;
+    private boolean reservaPreferida;
+    private boolean tentouAlternativa;
     private long restaurarMs;
     private float x0, y0;
     private long t0;
@@ -86,10 +91,29 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         raiz.setBackgroundColor(Color.BLACK);
 
         surface = new SurfaceView(this);
+        int larguraTela = getResources().getDisplayMetrics().widthPixels;
         int alturaTela = getResources().getDisplayMetrics().heightPixels;
-        int larguraVideo = Math.max(1, Math.round(alturaTela * 9f / 16f));
+        int larguraVideo;
+        int alturaVideo;
+        if (alturaTela >= larguraTela) {
+            // Retrato: o video vertical ocupa a largura e fica centralizado na tela.
+            larguraVideo = Math.max(1, larguraTela);
+            alturaVideo = Math.max(1, Math.round(larguraVideo * 16f / 9f));
+            if (alturaVideo > alturaTela) {
+                alturaVideo = alturaTela;
+                larguraVideo = Math.max(1, Math.round(alturaVideo * 9f / 16f));
+            }
+        } else {
+            // Paisagem (fallback em aparelhos que ignorarem o retrato).
+            alturaVideo = Math.max(1, alturaTela);
+            larguraVideo = Math.max(1, Math.round(alturaVideo * 9f / 16f));
+            if (larguraVideo > larguraTela) {
+                larguraVideo = larguraTela;
+                alturaVideo = Math.max(1, Math.round(larguraVideo * 16f / 9f));
+            }
+        }
         raiz.addView(surface, new FrameLayout.LayoutParams(
-                larguraVideo, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.CENTER));
+                larguraVideo, alturaVideo, Gravity.CENTER));
 
         topo = new LinearLayout(this);
         topo.setGravity(Gravity.CENTER_VERTICAL);
@@ -125,13 +149,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
         setContentView(raiz);
 
-        DefaultHttpDataSource.Factory http = new DefaultHttpDataSource.Factory()
+        httpFactory = new DefaultHttpDataSource.Factory()
                 .setUserAgent(UA)
                 .setAllowCrossProtocolRedirects(true)
                 .setConnectTimeoutMs(10000)
                 .setReadTimeoutMs(20000);
         player = new ExoPlayer.Builder(this)
-                .setMediaSourceFactory(new DefaultMediaSourceFactory(http))
+                .setMediaSourceFactory(new DefaultMediaSourceFactory(httpFactory))
                 .build();
         player.setVideoSurfaceView(surface);
         player.addListener(new Player.Listener() {
@@ -165,9 +189,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             public void onPlayerError(PlaybackException erro) {
                 carregando = false;
                 erroAtual = true;
-                status.setText("Não foi possível abrir este episódio.\n"
-                        + "Toque para tentar de novo ou deslize para outro.");
-                status.setVisibility(View.VISIBLE);
+                if (!tentouAlternativa) {
+                    tentarAlternativa();
+                } else {
+                    status.setText("Não foi possível abrir este episódio.\n"
+                            + "Toque para tentar de novo ou deslize para outro.");
+                    status.setVisibility(View.VISIBLE);
+                }
             }
         });
 
@@ -181,7 +209,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         final int ep = Novelinhas.episodioSalvo(this, id, totalEp);
         new Thread(() -> {
             try {
-                final String url = Novelinhas.urlEpisodio(id, ep);
+                final String url = Novelinhas.urlEpisodioComReserva(id, titulo, ep);
                 runOnUiThread(() -> {
                     if (isFinishing()) return;
                     Intent i = new Intent(this, PlayerActivity.classeDoPlayer());
@@ -207,6 +235,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         if (carregando || ep < 1 || ep > totalEp) return;
         carregando = true;
         erroAtual = false;
+        tentouAlternativa = false;
         atualEp = ep;
         atualizarTitulo();
         status.setText("Carregando episódio " + ep + " de " + totalEp + "...");
@@ -214,13 +243,31 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         new Thread(() -> {
             String url = null;
             String motivo = null;
-            try {
-                url = Novelinhas.urlEpisodio(id, ep);
-            } catch (Exception erro) {
-                motivo = erro.getMessage();
+            boolean reserva = false;
+            if (reservaPreferida) {
+                url = Novelinhas.urlReserva(titulo, ep);
+                if (url != null && !url.isEmpty()) reserva = true;
+                else url = null;
+            }
+            if (url == null || url.isEmpty()) {
+                try {
+                    url = Novelinhas.urlEpisodio(id, ep);
+                    reserva = false;
+                } catch (Exception erro) {
+                    motivo = erro.getMessage();
+                    url = null;
+                }
+            }
+            if ((url == null || url.isEmpty()) && !reservaPreferida) {
+                String alt = Novelinhas.urlReserva(titulo, ep);
+                if (alt != null && !alt.isEmpty()) {
+                    url = alt;
+                    reserva = true;
+                }
             }
             final String furl = url;
             final String fmotivo = motivo;
+            final boolean freserva = reserva;
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed()) return;
                 carregando = false;
@@ -232,12 +279,61 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     status.setVisibility(View.VISIBLE);
                     return;
                 }
-                if (player == null) return;
-                player.setMediaItem(MediaItem.fromUri(Uri.parse(furl)));
-                player.prepare();
-                player.setPlayWhenReady(true);
+                usandoReserva = freserva;
+                if (freserva) reservaPreferida = true;
+                tocarUrl(furl);
             });
         }, "novelinha-ep").start();
+    }
+
+    /** Se a fonte atual falhar (ex.: host do CineVS recusando conexao), tenta a outra. */
+    private void tentarAlternativa() {
+        if (tentouAlternativa) return;
+        tentouAlternativa = true;
+        final int ep = atualEp;
+        final boolean tentarReserva = !usandoReserva;
+        carregando = true;
+        status.setText(tentarReserva ? "Tentando pelo novelinhas.tv..." : "Tentando pelo CineVS...");
+        status.setVisibility(View.VISIBLE);
+        new Thread(() -> {
+            String url = null;
+            if (tentarReserva) {
+                url = Novelinhas.urlReserva(titulo, ep);
+            } else {
+                try {
+                    url = Novelinhas.urlEpisodio(id, ep);
+                } catch (Exception ignorada) {
+                }
+            }
+            final String furl = url;
+            runOnUiThread(() -> {
+                if (isFinishing() || isDestroyed()) return;
+                carregando = false;
+                if (furl == null || furl.isEmpty()) {
+                    erroAtual = true;
+                    status.setText("Não foi possível abrir este episódio.\n"
+                            + "Toque para tentar de novo ou deslize para outro.");
+                    status.setVisibility(View.VISIBLE);
+                    return;
+                }
+                usandoReserva = tentarReserva;
+                if (tentarReserva) reservaPreferida = true;
+                erroAtual = false;
+                tocarUrl(furl);
+            });
+        }, "novelinha-alt").start();
+    }
+
+    private void tocarUrl(String url) {
+        if (player == null || url == null || url.isEmpty()) return;
+        MediaItem item = MediaItem.fromUri(Uri.parse(url));
+        if (url.toLowerCase().contains("m3u8")) {
+            player.setMediaSource(new HlsMediaSource.Factory(httpFactory).createMediaSource(item));
+        } else {
+            player.setMediaItem(item);
+        }
+        player.prepare();
+        player.setPlayWhenReady(true);
     }
 
     private void trocarEpisodio(int delta) {

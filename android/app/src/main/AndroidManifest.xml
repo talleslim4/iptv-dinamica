@@ -105,13 +105,13 @@
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
-            android:screenOrientation="sensorLandscape"
+            android:screenOrientation="sensorPortrait"
             android:name=".NovelinhasActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
-            android:screenOrientation="sensorLandscape"
+            android:screenOrientation="sensorPortrait"
             android:name=".NovelinhaPlayerActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="false"
