@@ -22,6 +22,7 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.Matcher;
@@ -45,7 +46,7 @@ final class NovelinhasIA {
     private static final String UA =
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     + "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
-    private static final String ARQUIVO = "huangguo_completas.json";
+    private static final String ARQUIVO = "huangguo_completas_v2.json";
     private static final long CACHE_MS = 12L * 60L * 60L * 1000L;
     private static final java.util.regex.Pattern PUSH = java.util.regex.Pattern.compile(
             "self\\.__next_f\\.push\\(\\[1,\"(.*?)\"\\]\\)", java.util.regex.Pattern.DOTALL);
@@ -126,9 +127,11 @@ final class NovelinhasIA {
             String id = o.optString("id", "").trim();
             String titulo = Sanitizador.titulo(o.optString("titulo", ""));
             int eps = o.optInt("episodios", 0);
+            String audio = o.optString("audio", "").trim();
             if (id.isEmpty() || titulo.isEmpty() || eps <= 0) continue;
+            if (audio.isEmpty() || "none".equalsIgnoreCase(audio)) continue;
             boolean dublada = o.optBoolean("dublada", false)
-                    || "pt".equalsIgnoreCase(o.optString("audio", ""));
+                    || "pt".equalsIgnoreCase(audio);
             saida.add(new Novelinhas.Item(
                     PREFIXO + id,
                     titulo,
@@ -158,7 +161,7 @@ final class NovelinhasIA {
         for (String url : caminhos) {
             try {
                 String html = getTexto(url, "text/html,application/xhtml+xml,*/*;q=0.8", BASE + "/pt/");
-                List<Legenda> lidas = extrairLegendas(html, id);
+                List<Legenda> lidas = validarLegendas(extrairLegendas(html, id));
                 LEGENDAS.put(chave, lidas);
                 return lidas;
             } catch (Exception ignorada) {
@@ -169,6 +172,23 @@ final class NovelinhasIA {
         return vazio;
     }
 
+    /** So devolve faixas em portugues cujo arquivo VTT realmente existe e tem falas. */
+    private static List<Legenda> validarLegendas(List<Legenda> candidatas) {
+        List<Legenda> validas = new ArrayList<>();
+        for (Legenda l : candidatas) {
+            if (l.lang == null || !l.lang.toLowerCase(Locale.ROOT).startsWith("pt")) continue;
+            try {
+                String vtt = getTexto(l.url, "text/vtt,*/*;q=0.8", BASE + "/");
+                String t = vtt.trim();
+                if (t.startsWith("WEBVTT") && t.contains("-->") && t.length() > 60) {
+                    validas.add(l);
+                }
+            } catch (Exception ignorada) {
+            }
+        }
+        return validas;
+    }
+
     private static List<Legenda> extrairLegendas(String html, String id) {
         Map<String, String> mapa = new LinkedHashMap<>();
         Pattern p = Pattern.compile("/subtitles/" + Pattern.quote(id)
@@ -176,6 +196,7 @@ final class NovelinhasIA {
         Matcher m = p.matcher(html);
         while (m.find()) {
             String lang = m.group(1);
+            if (!lang.toLowerCase(Locale.ROOT).startsWith("pt")) continue;
             if (mapa.containsKey(lang)) continue;
             mapa.put(lang, Sanitizador.url("https://huangguodrama.ai" + m.group(0)));
         }
@@ -183,15 +204,6 @@ final class NovelinhasIA {
         for (Map.Entry<String, String> e : mapa.entrySet()) {
             lista.add(new Legenda(e.getKey(), Sanitizador.langLabel(e.getKey()), e.getValue()));
         }
-        Collections.sort(lista, new Comparator<Legenda>() {
-            @Override
-            public int compare(Legenda a, Legenda b) {
-                boolean pa = a.lang.toLowerCase().startsWith("pt");
-                boolean pb = b.lang.toLowerCase().startsWith("pt");
-                if (pa != pb) return pa ? -1 : 1;
-                return a.lang.compareToIgnoreCase(b.lang);
-            }
-        });
         return lista;
     }
 
@@ -216,7 +228,7 @@ final class NovelinhasIA {
             if (ultimo != null) throw ultimo;
             throw new IOException("Pagina indisponivel");
         }
-        LEGENDAS.put(id + "#1", extrairLegendas(html, id));
+        LEGENDAS.put(id + "#1", validarLegendas(extrairLegendas(html, id)));
         JSONArray eps = extrairEpisodios(html);
         if (eps == null) throw new IOException("Episodios nao encontrados");
         List<Ep> ordenados = new ArrayList<>();

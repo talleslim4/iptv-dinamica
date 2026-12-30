@@ -440,8 +440,9 @@ public class NovelinhasActivity extends BaseActivity {
             h.meta.setText(n.episodios + " ep  ·  " + n.audio());
             h.generos.setText(n.generos == null ? "" : n.generos);
             h.badgeIA.setVisibility(Novelinhas.ehIA(n.id) ? View.VISIBLE : View.GONE);
-            if (n.poster != null && n.poster.startsWith("http")) {
-                CapaLoader.get().carregar(n.poster, h.capa);
+            if ((n.poster != null && n.poster.startsWith("http")) || !CapaLoader.urlLocal(n.id).isEmpty()) {
+                String local = CapaLoader.urlLocal(n.id);
+                CapaLoader.get().carregar(local.isEmpty() ? n.poster : local, n.poster, h.capa);
             } else {
                 h.capa.setImageDrawable(null);
             }

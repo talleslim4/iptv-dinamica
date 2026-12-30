@@ -164,8 +164,9 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         capaFundo.setAlpha(0.30f);
         raiz.addView(capaFundo, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        if (poster != null && poster.startsWith("http")) {
-            CapaLoader.get().carregar(poster, capaFundo);
+        if ((poster != null && poster.startsWith("http")) || !CapaLoader.urlLocal(id).isEmpty()) {
+            String local = CapaLoader.urlLocal(id);
+            CapaLoader.get().carregar(local.isEmpty() ? poster : local, poster, capaFundo);
         }
 
         surface = new SurfaceView(this);
@@ -638,7 +639,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 }
             }
             List<NovelinhasIA.Legenda> legs = new ArrayList<>();
-            if (Novelinhas.ehIA(id) && url != null && !url.isEmpty()) {
+            if (Novelinhas.ehIA(id) && !dublada && url != null && !url.isEmpty()) {
                 try {
                     legs = NovelinhasIA.legendas(id.substring(NovelinhasIA.PREFIXO.length()), ep);
                 } catch (Exception ignorada) {
@@ -975,12 +976,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
         LinearLayout cabecalho = new LinearLayout(this);
         cabecalho.setGravity(Gravity.CENTER_VERTICAL);
-        if (poster != null && poster.startsWith("http")) {
+        if ((poster != null && poster.startsWith("http")) || !CapaLoader.urlLocal(id).isEmpty()) {
             ImageView capa = new ImageView(this);
             capa.setScaleType(ImageView.ScaleType.CENTER_CROP);
             capa.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(this, 8)));
             Tema.arredondar(capa, Tela.dp(this, 8));
-            CapaLoader.get().carregar(poster, capa);
+            String local = CapaLoader.urlLocal(id);
+            CapaLoader.get().carregar(local.isEmpty() ? poster : local, poster, capa);
             cabecalho.addView(capa, new LinearLayout.LayoutParams(
                     Tela.dp(this, 46), Tela.dp(this, 68)));
         }

@@ -42,6 +42,20 @@ final class CapaLoader {
         return INSTANCIA;
     }
 
+    /** Capa hospedada no proprio GitHub Pages (quando o script ja baixou). */
+    static String urlLocal(String id) {
+        if (id == null) return "";
+        if (id.startsWith(NovelinhasIA.PREFIXO)) {
+            String h = id.substring(NovelinhasIA.PREFIXO.length());
+            if (h.matches("[0-9]+")) {
+                return "https://talleslim4.github.io/iptv-dinamica/capas/ia/" + h + ".jpg";
+            }
+        } else if (id.matches("[0-9]+")) {
+            return "https://talleslim4.github.io/iptv-dinamica/capas/cinevs/" + id + ".jpg";
+        }
+        return "";
+    }
+
     private final LruCache<String, Bitmap> cache = new LruCache<String, Bitmap>(
             (int) Math.max(8 * 1024, Runtime.getRuntime().maxMemory() / 1024 / 10)) {
         @Override
@@ -59,18 +73,21 @@ final class CapaLoader {
     }
 
     void carregar(String url, ImageView alvo) {
-        if (url == null || url.trim().isEmpty()) {
+        carregar(url, null, alvo);
+    }
+
+    void carregar(String principal, String reserva, ImageView alvo) {
+        final List<String> originais = new ArrayList<>();
+        String p = Sanitizador.url(Sanitizador.urlOriginal(principal));
+        if (p.startsWith("http")) originais.add(p);
+        String r = Sanitizador.url(Sanitizador.urlOriginal(reserva));
+        if (r.startsWith("http") && !originais.contains(r)) originais.add(r);
+        if (originais.isEmpty()) {
             alvo.setTag(null);
             alvo.setImageDrawable(null);
             return;
         }
-        String original = Sanitizador.url(Sanitizador.urlOriginal(url));
-        if (!original.startsWith("http")) {
-            alvo.setTag(null);
-            alvo.setImageDrawable(null);
-            return;
-        }
-        final String chave = original;
+        final String chave = originais.get(0);
         Long ate = adiados.get(chave);
         if (ate != null && System.currentTimeMillis() < ate) {
             if (!chave.equals(alvo.getTag())) alvo.setImageDrawable(null);
@@ -106,7 +123,7 @@ final class CapaLoader {
                     if (pronto == null) pronto = doDisco(chave, appCtx);
                 } else {
                     try {
-                        pronto = baixar(chave);
+                        pronto = baixar(originais);
                         if (pronto != null) {
                             cache.put(chave, pronto);
                             salvar(chave, pronto, appCtx);
@@ -130,26 +147,35 @@ final class CapaLoader {
         });
     }
 
-    private List<String> variantes(String original) {
+    private List<String> variantes(List<String> originais) {
         List<String> urls = new ArrayList<>();
-        boolean huangguo = original.contains("huangguo.chat")
-                || original.contains("huangguodrama.ai")
-                || original.contains("media.huangguodrama.ai");
-        try {
-            String enc = URLEncoder.encode(original, "UTF-8").replace("+", "%20");
-            if (huangguo) urls.add(original);
-            urls.add("https://images.weserv.nl/?url=" + enc + "&w=500&output=jpeg");
-            urls.add("https://wsrv.nl/?url=" + enc + "&w=500&output=jpeg");
-            urls.add("https://wsrv.nl/?url=" + enc + "&w=500");
-            if (!huangguo) urls.add(original);
-        } catch (Exception erro) {
-            urls.add(original);
+        for (String original : originais) {
+            if (original.contains("talleslim4.github.io")) {
+                if (!urls.contains(original)) urls.add(original);
+                continue;
+            }
+            boolean huangguo = original.contains("huangguo.chat")
+                    || original.contains("huangguodrama.ai")
+                    || original.contains("media.huangguodrama.ai");
+            try {
+                String enc = URLEncoder.encode(original, "UTF-8").replace("+", "%20");
+                if (huangguo && !urls.contains(original)) urls.add(original);
+                String u1 = "https://images.weserv.nl/?url=" + enc + "&w=500&output=jpeg";
+                String u2 = "https://wsrv.nl/?url=" + enc + "&w=500&output=jpeg";
+                String u3 = "https://wsrv.nl/?url=" + enc + "&w=500";
+                if (!urls.contains(u1)) urls.add(u1);
+                if (!urls.contains(u2)) urls.add(u2);
+                if (!urls.contains(u3)) urls.add(u3);
+                if (!huangguo && !urls.contains(original)) urls.add(original);
+            } catch (Exception erro) {
+                if (!urls.contains(original)) urls.add(original);
+            }
         }
         return urls;
     }
 
-    private Bitmap baixar(String original) {
-        for (String url : variantes(original)) {
+    private Bitmap baixar(List<String> originais) {
+        for (String url : variantes(originais)) {
             try {
                 byte[] dados = ler(url);
                 if (dados == null) continue;

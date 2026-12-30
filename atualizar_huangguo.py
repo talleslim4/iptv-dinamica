@@ -136,6 +136,8 @@ def processar(item, ordem):
     if d["episodios"] < d["total"] or d["episodios"] <= 0:
         return None
     audio = (d.get("audio") or "").lower()
+    if audio in ("", "none"):
+        return None
     tags = item.get("tags") or []
     if isinstance(tags, list):
         generos = ", ".join(str(t).strip() for t in tags if str(t).strip())

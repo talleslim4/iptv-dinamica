@@ -19,13 +19,15 @@ jobs:
           python-version: '3.12'
       - name: Gerar catalogo das completas
         run: python atualizar_huangguo.py
+      - name: Baixar capas das novelinhas
+        run: python baixar_capas_novelinhas.py
       - name: Salvar catalogo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/huangguo_completas.json
+          git add docs/huangguo_completas.json docs/capas
           if ! git diff --cached --quiet; then
-            git commit -m "Atualiza catalogo das novelinhas de IA completas"
+            git commit -m "Atualiza catalogo e capas das novelinhas"
             for i in 1 2 3; do
               git pull --rebase origin main && git push && exit 0
               echo "push rejeitado, tentativa $i, tentando de novo"

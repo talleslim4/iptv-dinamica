@@ -77,8 +77,19 @@ public class ChannelAdapter extends BaseAdapter {
                 : ImageView.ScaleType.FIT_CENTER);
         int m = (vod || novelinha) ? 0 : Tela.dp(contexto, 5);
         logo.setPadding(m, m, m, m);
-        if (novelinha) CapaLoader.get().carregar(canal.logo, logo);
-        else LogoLoader.get().carregar(canal.logo, logo);
+        if (novelinha) {
+            String id = "";
+            String u = canal.url();
+            if (u.startsWith("novelinha:")) {
+                int corte = u.indexOf('|', "novelinha:".length());
+                id = corte < 0 ? u.substring("novelinha:".length())
+                        : u.substring("novelinha:".length(), corte);
+            }
+            String local = CapaLoader.urlLocal(id);
+            CapaLoader.get().carregar(local.isEmpty() ? canal.logo : local, canal.logo, logo);
+        } else {
+            LogoLoader.get().carregar(canal.logo, logo);
+        }
 
         // Nada de listener na linha: uma linha clicável engole o clique do mouse/toque e o
         // OnItemClickListener da lista nunca dispara. O toque longo (favorito) fica com o
