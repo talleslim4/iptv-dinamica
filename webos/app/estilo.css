@@ -106,3 +106,8 @@ h1{font:52px Display,sans-serif;font-weight:normal}
 .opcao.marcada{background:#214195;color:#ccf3ff}
 .opcao.foco{border-color:#5ce1ff}
 #aviso{position:absolute;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);bottom:54px;background:#0e183f;border:2px solid #2b3766;border-radius:30px;padding:22px 42px;font-size:32px;max-width:1500px;text-align:center;z-index:9}
+/* AVPlay (Tizen): o v?deo fica no plano de hardware; a p?gina precisa ficar transparente e os controles por cima. */
+html.avplay-ativo, html.avplay-ativo body { background:transparent !important; }
+html.avplay-ativo #app, html.avplay-ativo #detalhe { visibility:hidden !important; }
+html.avplay-ativo #player { background:transparent !important; }
+html.avplay-ativo #player video { display:none !important; }

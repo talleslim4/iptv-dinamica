@@ -25,6 +25,8 @@
   function por(pai) { for (var i = 1; i < arguments.length; i++) pai.appendChild(arguments[i]); return pai; }
   function limpar(e) { while (e.firstChild) e.removeChild(e.firstChild); }
   function mostrar(e, sim) { e.classList[sim ? 'remove' : 'add']('oculto'); }
+function temAvplay() { try { return !!(window.tizen && window.webapis && window.webapis.avplay); } catch (e) { return false; } }
+function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 'add' : 'remove']('avplay-ativo'); } catch (e) {} }
   function icone(n) {
     var s = document.createElement('span');
     s.innerHTML = '<svg viewBox="0 0 24 24"><path d="' + window.ICONES[n] + '"/></svg>';
@@ -1011,6 +1013,7 @@
   /* ------------------------------------------------------------ player */
   var P = (function () {
     var tela = $('player'), video, hls, item, ep, lista = [], fontes = [], k = 0, tentadas = 0, vivo = false, comecou = false, manual = false;
+    var avAtivo = false, avPronto = false, avPausou = false, avPos = 0, avDur = 0, avTimer = null, avFallbackHtml = false;
     var tLimite, tBarra, tFaixa, tZap, tBusca, alvoBusca = null, passos = 0, ultimaGravacao = 0, vez = 0, focoP;
     var pc, tit, sub, tm, bar, dica, faixa;
     var sondas = {}, pedidosSonda = {}, ultimoErro = 0, pausado = false, espera = null;
@@ -1019,8 +1022,34 @@
 
     function aberto() { return !tela.classList.contains('oculto'); }
     function tentarTocar() {
-      if (!video || !aberto() || manual === 'fim' || pausado) return;
+      if (!aberto() || manual === 'fim' || pausado) return;
+      if (avAtivo) {
+        if (avPronto && !avPausou) { try { window.webapis.avplay.play(); } catch (e) {} }
+        return;
+      }
+      if (!video) return;
       var pr = video.play(); if (pr && pr['catch']) pr['catch'](function () {});
+    }
+    function pausadoAgora() { return avAtivo ? avPausou : (!video || video.paused); }
+    function posAgora() { return avAtivo ? avPos : (video ? video.currentTime : 0); }
+    function durAgora() { return avAtivo ? avDur : (video ? video.duration : 0); }
+    function temImagem() { return avAtivo ? !!(comecou || avPronto) : !!(video && video.readyState >= 1 && !video._erro); }
+    function marcarTocando() {
+      if (!comecou) tentadas = 0;
+      if (!comecou) { desde = Date.now(); anotarTempo(); if (!vivo) anotarVod(fontes[k].url, true); }
+      comecou = true; pausado = false; espera = null; clearTimeout(tLimite); clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1; avisar('');
+      if (vivo) precarregarProximo();
+      if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
+      if (avAtivo) avPausou = false;
+    }
+    function pararAv() {
+      clearInterval(avTimer); avTimer = null;
+      if (avAtivo || avPronto) {
+        try { window.webapis.avplay.stop(); } catch (e1) {}
+        try { window.webapis.avplay.close(); } catch (e2) {}
+      }
+      avAtivo = false; avPronto = false; avPausou = false; avPos = 0; avDur = 0;
+      marcarAvplay(false);
     }
     function montar() {
       limpar(tela);
@@ -1034,17 +1063,11 @@
       video.addEventListener('loadedmetadata', function () { if (!comecou) tentarTocar(); });
       video.addEventListener('loadeddata', function () { if (!comecou) tentarTocar(); });
       video.addEventListener('canplay', function () { if (!comecou) tentarTocar(); });
-      video.addEventListener('playing', function () {
-        if (!comecou) tentadas = 0;
-        if (!comecou) { desde = Date.now(); anotarTempo(); if (!vivo) anotarVod(fontes[k].url, true); }
-        comecou = true; pausado = false; espera = null; clearTimeout(tLimite); clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1; avisar('');
-        if (vivo) precarregarProximo();
-        if (vivo && fonteBoa[item.id] !== fontes[k].url) { fonteBoa[item.id] = fontes[k].url; gravar('fonteBoa', fonteBoa); }
-      });
+      video.addEventListener('playing', marcarTocando);
       video.addEventListener('waiting', function () { if (comecou && vivo) limite(20000); });
       video.addEventListener('timeupdate', function () { clearTimeoutSeAndou(); pintar(); if (!vivo && Date.now() - ultimaGravacao > 10000) guardar(); });
       video.addEventListener('error', function () {
-        if (this !== video) return;
+        if (this !== video || avAtivo) return;
         if (!doJs && (video.getAttribute('src') || video.firstChild)) {
           var e = video.error; ultimoErro = e && e.code ? e.code : 0;
           video._erro = true;
@@ -1059,15 +1082,20 @@
     /* Imagem parada sem erro nenhum: a posição não anda por 15 s com o vídeo em "tocando". */
     var tVigia = null, posVigia = -1, parado = 0;
     function vigiar() {
-      if (!aberto() || !video || !comecou || video.paused || document.hidden || manual === 'fim' || alvoBusca != null || !video.currentTime) { parado = 0; return; }
-      if (video.currentTime !== posVigia) { posVigia = video.currentTime; parado = 0; return; }
-      if (++parado >= 5) { parado = 0; falhou(); }
+      if (!aberto() || documentoOculto() || manual === 'fim' || alvoBusca != null) { parado = 0; return; }
+      if (pausadoAgora()) { parado = 0; return; }
+      var atual = posAgora();
+      if (!comecou || !atual) { parado = 0; return; }
+      if (atual !== posVigia) { posVigia = atual; parado = 0; return; }
+      if (++parado >= 5) { parado = 0; if (avAtivo) avErro(); else falhou(); }
     }
+    function documentoOculto() { return !!document.hidden; }
     var tAnt = -1;
-    function clearTimeoutSeAndou() { if (comecou && video.currentTime !== tAnt) { tAnt = video.currentTime; clearTimeout(tLimite); } }
+    function clearTimeoutSeAndou() { var p = posAgora(); if (comecou && p !== tAnt) { tAnt = p; clearTimeout(tLimite); } }
     function limite(ms) {
       clearTimeout(tLimite);
       tLimite = setTimeout(function () {
+        if (avAtivo) { if (!comecou) { if (!ultimoErro) ultimoErro = -1; avErro(); } return; }
         // O vídeo já carregou mas ficou parado (a TV recusou o play automático): tenta tocar de novo antes de trocar de fonte.
         if (!vivo && !pausado && video && !comecou && video.readyState >= 2 && video.paused) {
           tentarTocar();
@@ -1079,6 +1107,7 @@
     }
     function soltar() {
       clearTimeout(tLimite); espera = null;
+      pararAv();
       if (hls) { hls.destroy(); hls = null; }
       if (video) { video.pause(); limpar(video); video.removeAttribute('src'); video.load(); }
     }
@@ -1173,7 +1202,7 @@
     }
     function podeTrocarAgora() {
       return !vivo && corrida && aberto() && !document.hidden && !comecou && manual !== 'fim' && !pausado &&
-        !(video && video.readyState >= 1 && !video._erro);
+        !temImagem();
     }
     /* Filmes e séries: sonda todas as fontes de uma vez (só até os cabeçalhos, sem baixar o vídeo).
        Quem responder primeiro vira candidato; a fonte atual continua tocando e só é trocada se ainda
@@ -1225,6 +1254,7 @@
     /* Sondagem barrada (CORS/rede) não condena a fonte: o player ainda pode tocá-la. Dá 1,6 s para
        aparecer imagem; se houver outra fonte para tentar, parte para ela sem esperar os 10 s. */
     function agendarTalvez(url, minha) {
+      if (avAtivo) return;
       clearTimeout(tTalvez);
       if (vivo || fontes.length < 2) return;
       tTalvez = setTimeout(function () {
@@ -1238,7 +1268,7 @@
     }
     function tocar(pos, forcado) {
       soltar(); montar();
-      comecou = false; manual = false; tAnt = -1; ultimoErro = 0; pausado = false; reserva = false;
+      comecou = false; manual = false; tAnt = -1; ultimoErro = 0; pausado = false; reserva = false; avFallbackHtml = false;
       clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1;
       var f = fontes[k], minha = ++vez;
       inicioTentativa = Date.now(); visitada[k] = true;
@@ -1251,6 +1281,7 @@
       avisar(texto, 0);
       consertos = 0; doJs = false; desde = 0;
       if (vivo) return abrirFonte(f.url, pos, forcado, minha);
+      if (temAvplay()) return abrirFonte(f.url, pos, forcado, minha);
       sondarTodas();
       var c = sondaFresca(f.url);
       if (c) {
@@ -1282,8 +1313,96 @@
         if (video && video._erro) return falhou();
       });
     }
+    function abrirAvplay(url, pos, forcado, minha) {
+      var av = window.webapis.avplay;
+      pararAv();
+      if (!av) return abrirHtml(url, pos, forcado, minha);
+      avAtivo = true; avPronto = false; avPausou = false; avPos = pos || 0; avDur = 0;
+      ultimoErro = 0; if (video) video._erro = false; podeTrocar = false; reserva = false; trocouModo = false; inicio = Date.now();
+      marcarAvplay(true);
+      limite(vivo ? 15000 : 10000);
+      var f = fontes[k] || {};
+      try {
+        av.open(url);
+        try { av.setDisplayRect(0, 0, 1920, 1080); } catch (e1) {}
+        try { av.setDisplayMethod('PLAYER_DISPLAY_MODE_AUTO_ASPECT_RATIO'); } catch (e2) {}
+        try {
+          if (vivo) {
+            av.setBufferingParam('PLAYER_BUFFER_FOR_PLAY', 'PLAYER_BUFFER_SIZE_IN_SECOND', 1);
+            av.setBufferingParam('PLAYER_BUFFER_FOR_RESUME', 'PLAYER_BUFFER_SIZE_IN_SECOND', 2);
+          } else {
+            av.setBufferingParam('PLAYER_BUFFER_FOR_PLAY', 'PLAYER_BUFFER_SIZE_IN_SECOND', 3);
+            av.setBufferingParam('PLAYER_BUFFER_FOR_RESUME', 'PLAYER_BUFFER_SIZE_IN_SECOND', 5);
+          }
+        } catch (e3) {}
+        var ua = f.ua || f.userAgent || '';
+        if (ua) { try { av.setStreamingProperty('USER_AGENT', ua); } catch (e4) {} }
+        if (f.referer) { try { av.setStreamingProperty('CUSTOM_MESSAGE', 'Referer: ' + f.referer + '\r\n'); } catch (e5) {} }
+        if (f.chave) {
+          var partesChave = String(f.chave).split(':');
+          if (partesChave.length === 2) {
+            try { av.setDrm('CLEARKEY', 'SetProperties', JSON.stringify({ drm_type: 'CLEARKEY', keys: [{ key_id: partesChave[0], key: partesChave[1] }] })); } catch (e6) {}
+          }
+        }
+        av.setListener({
+          onbufferingstart: function () {},
+          onbufferingcomplete: function () {
+            if (minha !== vez || !avAtivo || comecou) return;
+            try { if (av.getState && av.getState() === 'PLAYING') marcarTocando(); } catch (e7) {}
+          },
+          oncurrentplaytime: function (ms) {
+            if (minha !== vez || !avAtivo) return;
+            avPos = (Number(ms) || 0) / 1000;
+            if (!comecou) marcarTocando();
+            clearTimeoutSeAndou();
+            if (barraVisivel()) pintar();
+            if (!vivo && Date.now() - ultimaGravacao > 10000) guardar();
+          },
+          onstreamcompleted: function () {
+            if (minha !== vez || !avAtivo) return;
+            if (vivo) avErro(); else acabou();
+          },
+          onerror: function () {
+            if (minha !== vez || !avAtivo) return;
+            avErro();
+          }
+        });
+        av.prepareAsync(function () {
+          if (minha !== vez || !avAtivo) return;
+          avPronto = true;
+          try { av.play(); } catch (e8) { avErro(); return; }
+          if (pos && !vivo) {
+            setTimeout(function () {
+              if (minha === vez && avAtivo) {
+                try { av.seekTo(Math.round(pos * 1000), function () {}, function () {}); } catch (e9) {}
+              }
+            }, 900);
+          }
+          avTimer = setInterval(function () {
+            if (minha !== vez || !avAtivo) return;
+            try { var d = av.getDuration(); if (!isNaN(d) && d > 0) avDur = d / 1000; } catch (e10) {}
+            try { var p = av.getCurrentTime(); if (!isNaN(p)) avPos = p / 1000; } catch (e11) {}
+            if (comecou) { clearTimeoutSeAndou(); if (!vivo && Date.now() - ultimaGravacao > 10000) guardar(); if (barraVisivel()) pintar(); }
+          }, 700);
+        }, function () { if (minha === vez && avAtivo) avErro(); });
+      } catch (e12) { avErro(); }
+    }
+    function avErro() {
+      if (!aberto() || manual === 'fim') return;
+      var eraAv = avAtivo;
+      pararAv();
+      if (eraAv && !comecou && !avFallbackHtml) {
+        avFallbackHtml = true; ultimoErro = 0;
+        return abrirHtml(fontes[k].url, alvoInicial, true, vez);
+      }
+      falhou();
+    }
     function abrirFonte(url, pos, forcado, minha) {
-      ultimoErro = 0; if (video) video._erro = false;
+      if (temAvplay()) return abrirAvplay(url, pos, forcado, minha);
+      return abrirHtml(url, pos, forcado, minha);
+    }
+    function abrirHtml(url, pos, forcado, minha) {
+      ultimoErro = 0; if (video) video._erro = false; marcarAvplay(false);
       if (pos) video.addEventListener('loadedmetadata', function () { video.currentTime = pos; });
       var podeJs = ehHls(url) && window.Hls && Hls.isSupported(), nativo = !!video.canPlayType('application/vnd.apple.mpegurl');
       podeTrocar = podeJs && nativo; trocouModo = !!forcado; inicio = Date.now();
@@ -1359,7 +1478,7 @@
     }
     function falhou() {
       if (!aberto() || manual === 'fim') return;
-      var pos = vivo ? 0 : (video.currentTime || alvoInicial);
+      var pos = vivo ? 0 : (posAgora() || alvoInicial);
       alvoInicial = pos;
       vez++; clearTimeout(tLimite); clearTimeout(tTalvez); clearTimeout(tTroca); candTroca = -1; espera = null;
       if (fontes[k]) delete sondas['$' + fontes[k].url];
@@ -1448,7 +1567,7 @@
     }
     function trocar(d) {
       if (fontes.length < 2) return avisar('Este item só tem uma fonte');
-      var pos = vivo ? 0 : video.currentTime || alvoInicial;
+      var pos = vivo ? 0 : (posAgora() || alvoInicial);
       // Escolha manual: não deixa a corrida automática puxar de volta para outra fonte enquanto carrega.
       corrida = false; usada = {}; clearTimeout(tTroca); candTroca = -1;
       k = (k + d + fontes.length) % fontes.length; tentadas = 0; reaberturas = 0; tocar(pos);
@@ -1459,23 +1578,29 @@
       sub.textContent = (ep ? 'T' + ep.t + ' · ' + ep.n + '. ' + ep.nome : subtitulo(item)) + (fontes.length > 1 ? '  ·  Fonte ' + (k + 1) + ' de ' + fontes.length : '');
       dica.textContent = vivo ? 'OK pausa  ·  ◀ ▶ troca a fonte  ·  ▲ ▼ troca o canal' : 'OK pausa  ·  ◀ ▶ avança  ·  ▼ áudio e legenda' + (fontes.length > 1 ? '  ·  ▲ troca a fonte' : '');
       mostrar(pc, true); pintar(); clearTimeout(tBarra);
-      if (!fixa) tBarra = setTimeout(function () { if (!video.paused) mostrar(pc, false); }, 4500);
+      if (!fixa) tBarra = setTimeout(function () { if (!pausadoAgora()) mostrar(pc, false); }, 4500);
     }
     function pintar() {
       if (!barraVisivel()) return;
-      var d = video.duration, t = alvoBusca != null ? alvoBusca : video.currentTime;
+      var d = durAgora(), t = alvoBusca != null ? alvoBusca : posAgora();
       bar.parentNode.style.display = vivo ? 'none' : '';
       tm.textContent = vivo ? '' : L.tempo(t) + ' / ' + (isFinite(d) && d ? L.tempo(d) : '--:--');
       bar.style.width = isFinite(d) && d ? 100 * t / d + '%' : '0';
     }
     function buscar(s) {
-      var d = video.duration;
+      var d = durAgora();
       if (!comecou || !isFinite(d) || !d) return mostrarBarra();
-      if (alvoBusca == null) { alvoBusca = video.currentTime; passos = 0; }
+      if (alvoBusca == null) { alvoBusca = posAgora(); passos = 0; }
       passos++;
       alvoBusca = Math.max(0, Math.min(d - 5, alvoBusca + s * (passos > 20 ? 120 : passos > 8 ? 60 : 10)));
       mostrarBarra(); clearTimeout(tBusca);
-      tBusca = setTimeout(function () { if (alvoBusca != null) video.currentTime = alvoBusca; alvoBusca = null; }, 500);
+      tBusca = setTimeout(function () {
+        if (alvoBusca != null) {
+          if (avAtivo) { try { window.webapis.avplay.seekTo(Math.round(alvoBusca * 1000), function () {}, function () {}); } catch (e) {} avPos = alvoBusca; }
+          else video.currentTime = alvoBusca;
+        }
+        alvoBusca = null;
+      }, 500);
     }
     function ok() {
       if (manual === 'fim') {
@@ -1483,12 +1608,21 @@
         if (vivo) { tentadas = 0; reaberturas = 0; return tocar(alvoInicial); }
         return iniciar(alvoInicial);
       }
-      if (video.paused) { pausado = false; tentarTocar(); mostrarBarra(); }
-      else { pausado = true; video.pause(); mostrarBarra(true); guardar(); }
+      if (pausadoAgora()) {
+        pausado = false;
+        if (avAtivo) { avPausou = false; try { window.webapis.avplay.play(); } catch (e1) {} }
+        else tentarTocar();
+        mostrarBarra();
+      } else {
+        pausado = true;
+        if (avAtivo) { avPausou = true; try { window.webapis.avplay.pause(); } catch (e2) {} }
+        else video.pause();
+        mostrarBarra(true); guardar();
+      }
     }
     function guardar() {
       if (vivo || !comecou) return;
-      var t = video.currentTime, d = isFinite(video.duration) ? video.duration : 0;
+      var t = posAgora(), d = durAgora(); d = isFinite(d) ? d : 0;
       ultimaGravacao = Date.now();
       if (!t || t < 30) return;
       tirarContinuar(item.id);
@@ -1512,6 +1646,7 @@
     }
     /* Áudio e legenda: as faixas do HLS (hls.js) ou as que a TV expõe no <video>. */
     function abrirPainel() {
+      if (avAtivo) return avisar('Use o controle da TV para trocar as faixas');
       var p = el('div'); p.id = 'painel';
       function grupo(titulo, faixas) { if (faixas.length) { por(p, el('div', 'rotulo', titulo)); faixas.forEach(function (f) { p.appendChild(f); }); } }
       function op(nome, marcada, acao) { return focavel(el('div', 'opcao uma' + (marcada ? ' marcada' : ''), (marcada ? '✓ ' : '') + nome), function () { acao(); fecharPainel(); mostrarBarra(); }); }
@@ -1535,12 +1670,12 @@
     function tecla(c) {
       if ($('painel')) { if (c === T.VOLTAR) fecharPainel(); return c === T.VOLTAR; }
       if (c === T.VOLTAR || c === T.PARAR) {
-        if (c === T.VOLTAR && !vivo && barraVisivel() && !video.paused) { mostrar(pc, false); return true; }
+        if (c === T.VOLTAR && !vivo && barraVisivel() && !pausadoAgora()) { mostrar(pc, false); return true; }
         fechar(); return true;
       }
       if (c === T.OK) { ok(); return true; }
-      if (c === T.PLAY) { if (video.paused || manual === 'fim') ok(); return true; }
-      if (c === T.PAUSA) { if (!video.paused) ok(); return true; }
+      if (c === T.PLAY) { if (pausadoAgora() || manual === 'fim') ok(); return true; }
+      if (c === T.PAUSA) { if (!pausadoAgora()) ok(); return true; }
       if (vivo) {
         if (c === T.CIMA || c === T.CHMAIS) zapear(-1);
         else if (c === T.BAIXO || c === T.CHMENOS) zapear(1);
@@ -1557,7 +1692,7 @@
     // Ao sair para outro app a TV toma o decodificador: guarda a posição e reabre na volta.
     document.addEventListener('visibilitychange', function () {
       if (!aberto()) return;
-      if (document.hidden) { guardar(); alvoInicial = vivo ? 0 : video.currentTime || alvoInicial; vez++; soltar(); }
+      if (document.hidden) { guardar(); alvoInicial = vivo ? 0 : (posAgora() || alvoInicial); vez++; soltar(); }
       else {
         // A TV pode ter cortado a rede em segundo plano; não deixa uma sondagem antiga condenar a fonte atual.
         if (fontes[k]) delete sondas['$' + fontes[k].url];
