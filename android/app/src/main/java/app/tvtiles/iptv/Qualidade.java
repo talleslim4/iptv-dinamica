@@ -58,6 +58,10 @@ final class Qualidade {
         if (fontes.size() < 2 || (FILMES.isEmpty() && SERIES.isEmpty())) return;
         List<Fonte> copia = new ArrayList<>(fontes);
         Collections.sort(copia, (a, b) -> {
+            // A API do Saimo novo e a fonte principal: fica sempre na frente, mesmo que ainda
+            // nao tenha medida ou que tenha falhado uma vez em outro titulo.
+            int aa = api(a) ? 0 : 1, ab = api(b) ? 0 : 1;
+            if (aa != ab) return Integer.compare(aa, ab);
             int da = direto(a, bases), db = direto(b, bases);
             if (da != db) return Integer.compare(da, db);
             return Integer.compare(peso(b, serie), peso(a, serie));
@@ -76,6 +80,12 @@ final class Qualidade {
     private static int peso(Fonte f, String serie) {
         int a = altura(f, serie);
         return a <= 0 ? 500 : a;
+    }
+
+    static boolean api(Fonte f) {
+        return f != null && f.url != null
+                && (f.url.startsWith("https://saimo-tv.com.br/api/stream")
+                || f.url.startsWith("http://saimo-tv.com.br/api/stream"));
     }
 
     private static int direto(Fonte f, Collection<String> bases) {

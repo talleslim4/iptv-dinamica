@@ -10,8 +10,8 @@ android {
         applicationId = "app.tvtiles.iptv"
         minSdk = 19
         targetSdk = 36
-        versionCode = 35
-        versionName = "1.9.6"
+        versionCode = 36
+        versionName = "1.9.7"
     }
 
     buildTypes {

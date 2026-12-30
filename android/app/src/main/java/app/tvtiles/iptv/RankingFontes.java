@@ -71,6 +71,9 @@ public final class RankingFontes {
         long agora = System.currentTimeMillis();
         List<Fonte> copia = new ArrayList<>(fontes);
         Collections.sort(copia, (a, b) -> {
+            // A API do Saimo novo e a fonte principal: fica sempre em primeiro.
+            boolean aa = api(a.url), ab = api(b.url);
+            if (aa != ab) return aa ? -1 : 1;
             Saude sa = mapa.get(a.url);
             Saude sb = mapa.get(b.url);
             // Servidor instável: depois de todo o resto, em qualquer canal.
@@ -128,6 +131,12 @@ public final class RankingFontes {
             }
         }
         return false;
+    }
+
+    private static boolean api(String url) {
+        return url != null
+                && (url.startsWith("https://saimo-tv.com.br/api/stream")
+                || url.startsWith("http://saimo-tv.com.br/api/stream"));
     }
 
     private static String servidor(String url) {
