@@ -113,6 +113,9 @@ canal: Canal Educacao (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
 
+canal: Canal FDR (1080p)
+fonte: https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+
 canal: Canal Futura (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png
 fonte: http://170.83.16.50/FUTURA/index.m3u8
@@ -174,10 +177,6 @@ fonte: https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 canal: Classique TV (360p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/classique-tv-360p-eb15d724.png
 fonte: https://stmv1.srvif.com/classique/classique/playlist.m3u8
-
-canal: CNN Brasil (1080p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-1080p-b5d4bfb6.png
-fonte: https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
 canal: COM Brasil (720p)
 categoria: Brazil
@@ -259,12 +258,6 @@ fonte: https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist
 canal: Fish TV (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/fish-tv-720p-de8be33e.png
 fonte: http://170.83.16.50/FISH_TV/index.m3u8
-
-canal: Fonte TV
-categoria: Religious
-logo: https://talleslim4.github.io/iptv-dinamica/logos/fonte-tv-3a304f6d.png
-fonte: https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
-fonte: http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 
 canal: ge Fast (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/ge-fast-1080p-5a38d121.png
@@ -422,6 +415,9 @@ canal: NBX TV Kids
 categoria: Infantil
 logo: https://talleslim4.github.io/iptv-dinamica/logos/nbx-tv-kids-71d24d1e.png
 fonte: https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
+
+canal: NERY TV (360p)
+fonte: https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 
 canal: NHK World
 categoria: Notícias
@@ -832,6 +828,10 @@ canal: TV Life America (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png
 fonte: https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 
+canal: TV Maanaim (720p) [Not 24/7]
+logo: https://i.imgur.com/PZhdHvf.png
+fonte: https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+
 canal: TV Marajoara (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-marajoara-720p-68b254c4.png
 fonte: https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
@@ -918,10 +918,6 @@ canal: TV Zoom (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-zoom-720p-cdabad0d.png
 fonte: https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 
-canal: TV+Pet
-logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-pet-0d5ca411.png
-fonte: https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
-
 canal: TV5 Monde
 categoria: TV Aberta
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv5-monde-e495ee57.png
@@ -978,6 +974,7 @@ fonte: https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 canal: WooHoo (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/woohoo-720p-bff531a9.png
 fonte: http://170.83.16.50/WOOHOO/index.m3u8
+fonte: http://186.219.52.187/woohoo/index.m3u8
 
 canal: Xsports (576i)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/xsports-576i-6749e080.png
