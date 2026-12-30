@@ -102,6 +102,7 @@ public class PlayerExoActivity extends BaseActivity {
     private int indice;
     private boolean sondaFeita;
     private boolean emSonda;
+    private final GestoZap gestoZap = new GestoZap();
 
     // --- busca (seek) VOD
     private long alvoBusca = -1;
@@ -208,6 +209,19 @@ public class PlayerExoActivity extends BaseActivity {
         montarPainel(raiz);
         mostrarFaixaCanal(raiz);
         setContentView(raiz);
+        if (!Tela.televisao(this) && podeZapear()) GestoZap.dicaUmaVez(this);
+    }
+
+    @Override
+    public boolean dispatchTouchEvent(android.view.MotionEvent ev) {
+        if (!ehVod() && podeZapear() && (painel == null || painel.getVisibility() != View.VISIBLE)) {
+            int passo = gestoZap.analisar(ev, Tela.dp(this, 64));
+            if (passo != 0) {
+                zapear(passo);
+                return true;
+            }
+        }
+        return super.dispatchTouchEvent(ev);
     }
 
     private void montarBarra(FrameLayout raiz) {

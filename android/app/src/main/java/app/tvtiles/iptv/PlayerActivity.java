@@ -57,6 +57,7 @@ public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callba
     /** Canais vizinhos para ▲ ▼ no ao vivo (a lista de onde o canal foi aberto). */
     static List<Channel> zapLista;
     static int zapPos = -1;
+    private final GestoZap gestoZap = new GestoZap();
 
     /**
      * Qual player usar neste aparelho: ExoPlayer/Media3 no potente (API 23+,
@@ -324,6 +325,19 @@ public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callba
         montarPainel(raiz);
         mostrarFaixaCanal(raiz);
         setContentView(raiz);
+        if (!Tela.televisao(this) && podeZapear()) GestoZap.dicaUmaVez(this);
+    }
+
+    @Override
+    public boolean dispatchTouchEvent(android.view.MotionEvent ev) {
+        if (!ehVod() && podeZapear() && (painel == null || painel.getVisibility() != View.VISIBLE)) {
+            int passo = gestoZap.analisar(ev, Tela.dp(this, 64));
+            if (passo != 0) {
+                zapear(passo);
+                return true;
+            }
+        }
+        return super.dispatchTouchEvent(ev);
     }
 
     private void montarBarra(FrameLayout raiz) {
