@@ -51,7 +51,7 @@ import java.util.Map;
  * vivo). ▼ abre barra e painel. OK toca/pausa. Voltar sai.
  */
 @OptIn(markerClass = UnstableApi.class)
-public class PlayerExoActivity extends Activity {
+public class PlayerExoActivity extends BaseActivity {
 
     private static final String PADRAO_UA =
             "Mozilla/5.0 (Linux; Android 9; Android TV) AppleWebKit/537.36 Chrome/120 Safari/537.36";

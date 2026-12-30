@@ -18,7 +18,7 @@ import android.widget.TextView;
  * A tela avisa a MainActivity pelo sinalizador estático ALTEROU, que ela lê no
  * onResume para reconstruir as seções sem refazer a chamada ao provedor.
  */
-public class AjustesActivity extends Activity {
+public class AjustesActivity extends BaseActivity {
 
     public static boolean ALTEROU = false;
     /** Pede à lista principal para baixar/mesclar as listas de novo. */

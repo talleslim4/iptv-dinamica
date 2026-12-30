@@ -48,7 +48,7 @@ import java.util.regex.Pattern;
  *        tudo; depois as listas da internet (cada uma com cache de 6h) e, sem
  *        rede nem cache, o catalogo.txt embutido nos assets.
  */
-public class MainActivity extends Activity {
+public class MainActivity extends BaseActivity {
 
     private static final String CATALOGO_ASSET = "catalogo.txt";
 
@@ -287,6 +287,10 @@ public class MainActivity extends Activity {
         });
 
         listaSecoes.setOnItemClickListener((pai, view, posicao, id) -> {
+            // No toque o ListView nao dispara onItemSelected: atualiza o item ativo do rail aqui.
+            if (listaSecoes.getAdapter() instanceof SectionAdapter) {
+                ((SectionAdapter) listaSecoes.getAdapter()).selecionar(posicao);
+            }
             mostrarSecao(posicao, true);
             Section secao = secoes.get(posicao);
             if (secao.esInicio) {

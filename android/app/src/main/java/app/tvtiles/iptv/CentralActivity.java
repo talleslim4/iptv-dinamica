@@ -24,7 +24,7 @@ import java.util.List;
  * Central de atualizações: mostra este aparelho, os apps dele e instala o que estiver
  * desatualizado ou faltando (APKs dos releases do iptv-dinamica no GitHub).
  */
-public class CentralActivity extends Activity {
+public class CentralActivity extends BaseActivity {
 
     private static final int FUNDO = Tema.MARINHO;
     private static final int DESTAQUE = Tema.CIANO;

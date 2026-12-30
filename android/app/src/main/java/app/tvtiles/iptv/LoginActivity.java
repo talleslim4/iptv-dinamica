@@ -26,7 +26,7 @@ import android.widget.TextView;
  *   adb shell am start -n app.tvtiles.iptv/.LoginActivity \
  *       --es servidor http://servidor:porta --es usuario fulano --es senha 123
  */
-public class LoginActivity extends Activity {
+public class LoginActivity extends BaseActivity {
 
     public static final String PREFS = "sessao";
     public static final String K_SERVIDOR = "servidor";

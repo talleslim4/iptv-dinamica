@@ -32,6 +32,7 @@
         android:usesCleartextTraffic="true">
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".MainActivity"
             android:exported="true"
             android:theme="@android:style/Theme.Black.NoTitleBar">
@@ -46,6 +47,7 @@
 
         <!-- Atalho "Kids" do launcher: abre só os infantis, numa tarefa à parte. -->
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".KidsActivity"
             android:exported="true"
             android:label="Kids"
@@ -55,6 +57,7 @@
         <!-- "Filmes e Séries": sem atalho próprio na tela inicial (só o Canais TV aparece).
              Fica exportada porque o cartão do launcher da TV box abre esta tela. -->
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".FilmesActivity"
             android:exported="true"
             android:label="Filmes e Séries"
@@ -62,6 +65,7 @@
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".LoginActivity"
             android:exported="true"
             android:configChanges="orientation|screenSize|keyboardHidden"
@@ -69,11 +73,13 @@
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".AjustesActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".BuscaActivity"
             android:exported="false"
             android:configChanges="orientation|screenSize|keyboardHidden"
@@ -81,16 +87,19 @@
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".FilmeActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".SerieActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".CentralActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Black.NoTitleBar" />
@@ -110,6 +119,7 @@
             android:writePermission="app.tvtiles.iptv.LER_CONTINUAR" />
 
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".PlayerActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="false"
@@ -117,6 +127,7 @@
 
         <!-- Player potente (ExoPlayer/Media3), acionado só em aparelhos API 23+. -->
         <activity
+            android:screenOrientation="sensorLandscape"
             android:name=".PlayerExoActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="false"

@@ -30,7 +30,7 @@ import java.util.TreeMap;
  * Mostra o que já foi visto e onde parou, abre no último episódio escolhido e,
  * quando um episódio termina, já começa o próximo.
  */
-public class SerieActivity extends Activity {
+public class SerieActivity extends BaseActivity {
 
     static final String EXTRA_MARCA = "marca";
     static final String EXTRA_CAPA = "capa";

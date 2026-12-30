@@ -37,7 +37,7 @@ import java.util.Set;
  *
  * OK longo num resultado marca/desmarca favorito.
  */
-public class BuscaActivity extends Activity {
+public class BuscaActivity extends BaseActivity {
 
     private final List<Channel> todos = new ArrayList<>();
     /** Nome normalizado de cada item de {@link #todos}, na mesma ordem (null = preparando). */

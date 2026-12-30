@@ -20,7 +20,7 @@ import java.util.Locale;
  * Página do filme: capa grande à direita com escurecimento, selos, título, dados e
  * sinopse; Assistir/Continuar, Do início, Minha lista; e o idioma de reprodução.
  */
-public class FilmeActivity extends Activity {
+public class FilmeActivity extends BaseActivity {
 
     /** O filme vem por aqui (mesmo processo); sem ele a tela fecha. */
     static Channel filme;

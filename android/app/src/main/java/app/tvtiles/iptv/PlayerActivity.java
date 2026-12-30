@@ -38,7 +38,7 @@ import java.util.Map;
  *
  * ◀ ▶ trocam de fonte na hora, sem sair do canal. OK toca/pausa · Voltar sai.
  */
-public class PlayerActivity extends Activity implements SurfaceHolder.Callback {
+public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callback {
 
     public static final String EXTRA_NOME = "nome";
     public static final String EXTRA_URLS = "urls";
