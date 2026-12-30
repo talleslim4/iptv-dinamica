@@ -54,26 +54,27 @@ public final class CatalogoFilmesSaimo {
     }
 
     static List<String> links(String valor, Map<String, String> bases) {
-        List<String> porCodigo = new ArrayList<>();
-        List<String> diretos = new ArrayList<>();
+        // Mantem a ordem do arquivo (a API do Saimo vem como primeiro link direto) e tira repetidos.
+        List<String> saida = new ArrayList<>();
         for (String parte : valor.split(",")) {
             String p = parte.trim();
             if (p.isEmpty()) continue;
+            String url;
             if (p.startsWith("http")) {
-                if (!diretos.contains(p)) diretos.add(p);
-                continue;
+                url = p;
+            } else {
+                int dois = p.indexOf(':');
+                if (dois <= 0) continue;
+                String base = bases.get(p.substring(0, dois));
+                String id = p.substring(dois + 1);
+                if (base == null || id.isEmpty()) continue;
+                String ultimo = id.substring(id.lastIndexOf('/') + 1);
+                if (!ultimo.contains(".")) id = id + ".mp4";
+                url = base + id;
             }
-            int dois = p.indexOf(':');
-            if (dois <= 0) continue;
-            String base = bases.get(p.substring(0, dois));
-            String id = p.substring(dois + 1);
-            if (base == null || id.isEmpty()) continue;
-            String ultimo = id.substring(id.lastIndexOf('/') + 1);
-            if (!ultimo.contains(".")) id = id + ".mp4";
-            if (!porCodigo.contains(base + id)) porCodigo.add(base + id);
+            if (!saida.contains(url)) saida.add(url);
         }
-        porCodigo.addAll(diretos);
-        return porCodigo;
+        return saida;
     }
 
     public static List<Filme> parse(String texto) {
