@@ -63,14 +63,19 @@ public class ChannelAdapter extends BaseAdapter {
 
         Channel canal = canais.get(posicao);
         boolean filme = CatalogoRemoto.GRUPO_FILMES.equals(canal.group);
-        boolean vod = filme || CatalogoRemoto.GRUPO_SERIES.equals(canal.group);
+        boolean serie = CatalogoRemoto.GRUPO_SERIES.equals(canal.group);
+        boolean novelinha = Novelinhas.GRUPO_BUSCA.equals(canal.group);
+        boolean vod = filme || serie;
         boolean favorito = favoritos.contains(canal.name.trim().toLowerCase(Locale.ROOT));
         nome.setText((favorito ? "★ " : "") + (vod ? Poster.semAno(canal.name) : canal.name));
         nome.setTextColor(favorito ? Tema.CIANO : Tema.TEXTO);
-        ((TextView) v[2]).setText(vod ? Poster.dados(canal, 2) : rotuloGrupo(canal.group));
-        ((TextView) v[3]).setText(filme ? "Filme" : vod ? "Série" : "Canal");
-        logo.setScaleType(vod ? ImageView.ScaleType.CENTER_CROP : ImageView.ScaleType.FIT_CENTER);
-        int m = vod ? 0 : Tela.dp(contexto, 5);
+        ((TextView) v[2]).setText(novelinha ? dadosNovelinha(canal.url())
+                : vod ? Poster.dados(canal, 2) : rotuloGrupo(canal.group));
+        ((TextView) v[3]).setText(filme ? "Filme" : serie ? "Série"
+                : novelinha ? "Novelinha" : "Canal");
+        logo.setScaleType(vod || novelinha ? ImageView.ScaleType.CENTER_CROP
+                : ImageView.ScaleType.FIT_CENTER);
+        int m = (vod || novelinha) ? 0 : Tela.dp(contexto, 5);
         logo.setPadding(m, m, m, m);
         LogoLoader.get().carregar(canal.logo, logo);
 
@@ -106,6 +111,19 @@ public class ChannelAdapter extends BaseAdapter {
         linha.addView(tipo);
         linha.setTag(new Object[]{logo, nome, grupo, tipo});
         return linha;
+    }
+
+    private String dadosNovelinha(String url) {
+        try {
+            String[] p = url.substring("novelinha:".length()).split("\\|");
+            int eps = p.length > 1 ? Integer.parseInt(p[1]) : 0;
+            boolean dub = p.length > 2 && "1".equals(p[2]);
+            String s = eps + " ep · " + (dub ? "Dublado" : "Legendado");
+            if (p.length > 0 && p[0].startsWith(NovelinhasIA.PREFIXO)) s += " · IA";
+            return s;
+        } catch (Exception erro) {
+            return "Novelinha";
+        }
     }
 
     /** Mostra o grupo em português e esconde rótulos vazios/"Undefined". */

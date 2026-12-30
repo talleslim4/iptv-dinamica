@@ -48,7 +48,7 @@ public class BuscaActivity extends BaseActivity {
     private EditText campo;
     private TextView dica;
     private GridView lista;
-    private static final String[] FILTROS = {"Tudo", "Canais", "Filmes", "Séries"};
+    private static final String[] FILTROS = {"Tudo", "Canais", "Filmes", "Séries", "Novelinhas"};
     private LinearLayout chips;
     /** Posição em {@link #FILTROS}. */
     private int filtro;
@@ -78,7 +78,7 @@ public class BuscaActivity extends BaseActivity {
         campo.setTypeface(Tema.forte(this));
         campo.setTextColor(Tema.TEXTO);
         campo.setHintTextColor(Tema.DICA);
-        campo.setHint("Buscar canais, filmes e séries");
+        campo.setHint("Buscar canais, filmes, séries e novelinhas");
         campo.setBackground(fundoCampo());
         campo.setPadding(dp(15), dp(9), dp(15), dp(9));
         Tema.icone(campo, R.drawable.ic_buscar, android.content.res.ColorStateList.valueOf(Tema.CIANO), 20);
@@ -185,6 +185,29 @@ public class BuscaActivity extends BaseActivity {
                 chaves = prontas;
                 filtrar(consulta.toString());
             });
+
+            // Novelinhas entram na mesma busca (CineVS + IA completas do Huangguo).
+            final List<Channel> extras = new ArrayList<>();
+            try {
+                for (Novelinhas.Item n : Novelinhas.carregar(this)) extras.add(paraChannel(n));
+            } catch (Exception ignorada) {
+            }
+            try {
+                for (Novelinhas.Item n : NovelinhasIA.carregar(this)) extras.add(paraChannel(n));
+            } catch (Exception ignorada) {
+            }
+            if (extras.isEmpty()) return;
+            final String[] todasChaves = new String[prontas.length + extras.size()];
+            System.arraycopy(prontas, 0, todasChaves, 0, prontas.length);
+            for (int i = 0; i < extras.size(); i++) {
+                todasChaves[prontas.length + i] = normalizar(extras.get(i).name);
+            }
+            runOnUiThread(() -> {
+                if (isFinishing()) return;
+                todos.addAll(extras);
+                chaves = todasChaves;
+                filtrar(consulta.toString());
+            });
         }).start();
 
         // Entra já no campo, com o teclado do aparelho aberto.
@@ -267,11 +290,21 @@ public class BuscaActivity extends BaseActivity {
         return fundo;
     }
 
+    private Channel paraChannel(Novelinhas.Item n) {
+        String url = "novelinha:" + n.id + "|" + n.episodios + "|" + (n.dublada ? "1" : "0");
+        return new Channel(n.titulo, n.poster, Novelinhas.GRUPO_BUSCA, url);
+    }
+
     /** O item é do tipo escolhido nos chips? */
     private boolean serve(Channel c) {
         boolean filme = CatalogoRemoto.GRUPO_FILMES.equals(c.group);
         boolean serie = CatalogoRemoto.GRUPO_SERIES.equals(c.group);
-        return filtro == 0 || (filtro == 1 ? !filme && !serie : filtro == 2 ? filme : serie);
+        boolean novelinha = Novelinhas.GRUPO_BUSCA.equals(c.group);
+        if (filtro == 0) return true;
+        if (filtro == 1) return !filme && !serie && !novelinha;
+        if (filtro == 2) return filme;
+        if (filtro == 3) return serie;
+        return novelinha;
     }
 
     /** Filtra por todos os termos digitados, ignorando acento e caixa. */
@@ -343,6 +376,28 @@ public class BuscaActivity extends BaseActivity {
     }
 
     private void abrirCanal(Channel canal) {
+        if (Novelinhas.GRUPO_BUSCA.equals(canal.group)) {
+            String u = canal.url();
+            if (u.startsWith("novelinha:")) {
+                String[] p = u.substring("novelinha:".length()).split("\\|");
+                if (p.length >= 1 && !p[0].isEmpty()) {
+                    int eps = 1;
+                    try {
+                        if (p.length > 1) eps = Integer.parseInt(p[1]);
+                    } catch (Exception ignorada) {
+                    }
+                    boolean dub = p.length > 2 && "1".equals(p[2]);
+                    Intent i = new Intent(this, NovelinhaPlayerActivity.class);
+                    i.putExtra(NovelinhaPlayerActivity.EXTRA_ID, p[0]);
+                    i.putExtra(NovelinhaPlayerActivity.EXTRA_TITULO, canal.name);
+                    i.putExtra(NovelinhaPlayerActivity.EXTRA_EPISODIOS, Math.max(1, eps));
+                    i.putExtra(NovelinhaPlayerActivity.EXTRA_DUBLADA, dub);
+                    i.putExtra(NovelinhaPlayerActivity.EXTRA_POSTER, canal.logo);
+                    startActivity(i);
+                }
+            }
+            return;
+        }
         if (CatalogoRemoto.GRUPO_FILMES.equals(canal.group)) {
             FilmeActivity.filme = canal;
             startActivity(new Intent(this, FilmeActivity.class));

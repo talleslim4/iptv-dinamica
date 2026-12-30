@@ -235,7 +235,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     } else {
                         status.setText("Fim da novelinha.");
                         status.setVisibility(View.VISIBLE);
-                            Novelinhas.salvar(NovelinhaPlayerActivity.this, id, atualEp, 0);
+                        Novelinhas.salvar(NovelinhaPlayerActivity.this, id, atualEp, 0, 0);
                     }
                 } else if (estado == Player.STATE_BUFFERING) {
                     if (!erroAtual && status.getVisibility() != View.VISIBLE) {
@@ -275,7 +275,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     }
                 }
                 atualizarBotaoPausa();
-                if (!tentouAlternativa) {
+                if (!Novelinhas.ehIA(id) && !tentouAlternativa) {
                     tentarAlternativa();
                 } else {
                     status.setText("Não foi possível abrir este episódio.\n"
@@ -589,7 +589,8 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             String url = null;
             String motivo = null;
             boolean reserva = false;
-            if (reservaPreferida) {
+            boolean ehIA = Novelinhas.ehIA(id);
+            if (!ehIA && reservaPreferida) {
                 url = Novelinhas.urlReserva(titulo, ep);
                 if (url != null && !url.isEmpty()) reserva = true;
                 else url = null;
@@ -603,7 +604,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     url = null;
                 }
             }
-            if ((url == null || url.isEmpty()) && !reservaPreferida) {
+            if (!ehIA && (url == null || url.isEmpty()) && !reservaPreferida) {
                 String alt = Novelinhas.urlReserva(titulo, ep);
                 if (alt != null && !alt.isEmpty()) {
                     url = alt;
@@ -635,7 +636,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
 
     /** Se a fonte atual falhar (ex.: host do CineVS recusando conexao), tenta a outra. */
     private void tentarAlternativa() {
-        if (tentouAlternativa) return;
+        if (tentouAlternativa || Novelinhas.ehIA(id)) return;
         tentouAlternativa = true;
         final int ep = atualEp;
         final int g = geracao;
@@ -825,7 +826,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             ms = player.getCurrentPosition();
         } catch (Exception ignorada) {
         }
-        Novelinhas.salvar(this, id, atualEp, ms);
+        Novelinhas.salvar(this, id, atualEp, ms, duracaoMs);
     }
 
     private void abrirEpisodios() {

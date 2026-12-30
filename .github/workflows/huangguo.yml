@@ -1,0 +1,35 @@
+name: Atualizar novelinhas de IA (Huangguo completas)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: huangguo-completas
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar catalogo das completas
+        run: python atualizar_huangguo.py
+      - name: Salvar catalogo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/huangguo_completas.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza catalogo das novelinhas de IA completas"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              echo "push rejeitado, tentativa $i, tentando de novo"
+              sleep 5
+            done
+            exit 1
+          fi

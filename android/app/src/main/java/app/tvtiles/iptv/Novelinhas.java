@@ -43,6 +43,7 @@ import java.util.regex.Pattern;
  * resolvedor HLS do novelinhas.tv quando o host de video do CineVS falhar.
  */
 final class Novelinhas {
+    static final String GRUPO_BUSCA = "novelinhas";
     private static final String BASE = "https://webcinevs2.com";
     private static final String BASE_RESERVA = "http://utxptx-api.b-cdn.net";
     private static final String URL_LISTA = BASE + "/api/shorts";
@@ -145,8 +146,15 @@ final class Novelinhas {
         }
     }
 
-    /** URL direta do episodio no CineVS (1 = primeiro da lista, nao o numero interno). */
+    static boolean ehIA(String id) {
+        return id != null && id.startsWith(NovelinhasIA.PREFIXO);
+    }
+
+    /** URL direta do episodio (1 = primeiro da lista, nao o numero interno). */
     static String urlEpisodio(String id, int episodio) throws Exception {
+        if (ehIA(id)) {
+            return NovelinhasIA.urlEpisodio(id.substring(NovelinhasIA.PREFIXO.length()), episodio);
+        }
         List<String> videos = videos(id);
         if (videos == null || episodio < 1 || episodio > videos.size()) {
             throw new IOException("Episodio indisponivel");
@@ -154,8 +162,9 @@ final class Novelinhas {
         return videos.get(episodio - 1);
     }
 
-    /** Direto do CineVS; se falhar, tenta o resolvedor do novelinhas.tv. */
+    /** Direto da fonte; se falhar (so no CineVS), tenta o resolvedor do novelinhas.tv. */
     static String urlEpisodioComReserva(String id, String titulo, int episodio) throws Exception {
+        if (ehIA(id)) return urlEpisodio(id, episodio);
         try {
             return urlEpisodio(id, episodio);
         } catch (Exception erro) {
@@ -565,7 +574,7 @@ final class Novelinhas {
             String poster = o.optString("poster", "");
             // Corrige o cache antigo que pedia output=jpg (o wsrv devolve 404 nesse caso).
             if (poster.contains("wsrv.nl") && poster.endsWith("&output=jpg")) {
-                poster = poster + "e";
+                poster = poster.substring(0, poster.length() - 3) + "jpeg";
             }
             itens.add(new Item(id, titulo, poster,
                     o.optString("description", ""), o.optString("genres", ""), eps,
@@ -609,7 +618,7 @@ final class Novelinhas {
         return out.toString("UTF-8");
     }
 
-    private static String normalizar(String s) {
+    static String normalizar(String s) {
         if (s == null) return "";
         String t = Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}+", "");
         t = t.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim();
@@ -682,8 +691,24 @@ final class Novelinhas {
         }
     }
 
+    static long duracaoSalva(Context ctx, String id) {
+        String p = parada(ctx, id);
+        if (p.isEmpty()) return 0;
+        try {
+            String[] c = p.split(":");
+            return c.length > 2 ? Long.parseLong(c[2]) : 0;
+        } catch (Exception ignorada) {
+            return 0;
+        }
+    }
+
     static void salvar(Context ctx, String id, int episodio, long ms) {
-        prefs(ctx).edit().putString(chave(ctx, id), episodio + ":" + Math.max(0, ms))
+        salvar(ctx, id, episodio, ms, 0);
+    }
+
+    static void salvar(Context ctx, String id, int episodio, long ms, long duracaoMs) {
+        prefs(ctx).edit().putString(chave(ctx, id),
+                        episodio + ":" + Math.max(0, ms) + ":" + Math.max(0, duracaoMs))
                 .putLong(chave(ctx, id) + ".quando", System.currentTimeMillis()).apply();
     }
 }

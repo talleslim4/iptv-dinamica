@@ -1116,7 +1116,7 @@ public class MainActivity extends BaseActivity {
                 startActivity(new Intent(this, BuscaActivity.class));
             } else {
                 status.setVisibility(View.VISIBLE);
-                status.setText("Pressione OK para buscar canais, filmes e séries");
+                status.setText("Pressione OK para buscar canais, filmes, séries e novelinhas");
                 listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
             }
             return;
