@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-30T11:14:57+00:00",
+ "gerado_em": "2026-12-30T11:16:50+00:00",
  "versao_render": 5,
  "base_url": "https://talleslim4.github.io/iptv-dinamica/logos/",
  "total": 221,
- "ok": 190,
- "monogramas": 31,
+ "ok": 191,
+ "monogramas": 30,
  "canais": {
   "24h top movies 2025": {
    "status": "ok",
@@ -587,17 +587,16 @@
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
   "despertar tv": {
-   "status": "monograma",
-   "origem": "monograma:despertar tv",
-   "motivo": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+   "status": "ok",
+   "origem": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
    "canal": "Despertar TV (720p)",
    "chave": "despertar tv",
    "slug": "despertar-tv-720p",
    "versao": 5,
-   "arquivo": "despertar-tv-720p-e4ca1599.png",
-   "hash": "e4ca1599",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-e4ca1599.png",
-   "atualizado_em": "2026-12-30T11:14:39+00:00"
+   "arquivo": "despertar-tv-720p-fcfc77f7.png",
+   "hash": "fcfc77f7",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-fcfc77f7.png",
+   "atualizado_em": "2026-12-30T11:16:50+00:00"
   },
   "discovery id": {
    "status": "ok",

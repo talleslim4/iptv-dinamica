@@ -215,7 +215,7 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/demais-tv-720p-67868a4a.p
 fonte: https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 
 canal: Despertar TV (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-e4ca1599.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-fcfc77f7.png
 fonte: https://br.conectmy.com.br/DespertarTV/index.m3u8
 
 canal: Discovery ID

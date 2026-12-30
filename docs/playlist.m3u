@@ -97,7 +97,7 @@ https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a7
 https://live.lixe.net/hls/g3/DAZN%202%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Demais TV (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/demais-tv-720p-67868a4a.png" group-title="",Demais TV (720p)
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-#EXTINF:-1 tvg-name="Despertar TV (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-e4ca1599.png" group-title="",Despertar TV (720p)
+#EXTINF:-1 tvg-name="Despertar TV (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/despertar-tv-720p-fcfc77f7.png" group-title="",Despertar TV (720p)
 https://br.conectmy.com.br/DespertarTV/index.m3u8
 #EXTINF:-1 tvg-name="Discovery ID" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/discovery-id-08c6f0a1.png" group-title="Documentários",Discovery ID
 https://live.lixe.net/hls/g3/ID%20HD%20TV/index.m3u8
