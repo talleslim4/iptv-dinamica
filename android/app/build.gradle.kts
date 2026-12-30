@@ -2,6 +2,9 @@ plugins {
     id("com.android.application")
 }
 
+// Assinatura fixa (segredo do GitHub Actions) para os APKs novos atualizarem os antigos.
+val keystoreArquivo = System.getenv("ANDROID_KEYSTORE_FILE")
+
 android {
     namespace = "app.tvtiles.iptv"
     compileSdk = 36
@@ -10,14 +13,26 @@ android {
         applicationId = "app.tvtiles.iptv"
         minSdk = 19
         targetSdk = 36
-        versionCode = 37
-        versionName = "1.9.8"
+        versionCode = 38
+        versionName = "1.9.9"
+    }
+
+    signingConfigs {
+        if (!keystoreArquivo.isNullOrBlank() && file(keystoreArquivo).exists()) {
+            create("release") {
+                storeFile = file(keystoreArquivo)
+                storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("ANDROID_KEY_ALIAS")
+                keyPassword = System.getenv("ANDROID_KEY_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (signingConfigs.findByName("release") != null)
+                signingConfigs.getByName("release") else signingConfigs.getByName("debug")
         }
     }
 
