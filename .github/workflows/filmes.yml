@@ -6,10 +6,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    tags-ignore:
+      - '**'
     paths:
       - 'gerar_filmes.py'
       - 'gerar_m3u_filmes.py'
       - 'enriquecer_saimo_api.py'
+      - 'saude_series.py'
       - 'verificar_filmes.py'
       - 'ocultos.py'
       - 'medir_qualidade.py'
@@ -25,7 +28,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -54,6 +57,13 @@ jobs:
       # para os servidores antigos.
       - name: Acrescentar fontes da API do Saimo (filmes e séries)
         run: python enriquecer_saimo_api.py saida
+      # Testa o primeiro episodio de cada serie: tira das listas as que nao tem nenhuma fonte
+      # que abra e devolve quando um link volta a responder (estado em estado-series.txt).
+      - name: Ocultar series sem fonte que abre (e reexibir quando voltarem)
+        timeout-minutes: 40
+        run: |
+          python -m pip install -q requests
+          python saude_series.py saida
       # Snapshot versionado dos arquivos de catálogo (sem o M3U8 gigante) por 30 dias.
       - name: Guardar cópia de segurança do catálogo
         uses: actions/upload-artifact@v4

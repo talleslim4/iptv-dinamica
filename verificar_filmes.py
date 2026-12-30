@@ -10,6 +10,7 @@ from __future__ import annotations
 import re
 import sys
 import time
+import unicodedata
 import urllib.request
 
 BASE = "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/"
@@ -36,6 +37,11 @@ def baixar(nome: str, limite: int = 400_000) -> str:
         print(f"  {nome}: falhou ({e})", file=sys.stderr)
         return ""
 
+
+def chave(titulo: str) -> str:
+    s = unicodedata.normalize("NFD", str(titulo or "").lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 def testar_api(links: list[str]) -> str:
     """Tenta ate 12 links da API (nem todo titulo existe no Saimo); devolve erro ou ''."""
@@ -105,10 +111,29 @@ def main() -> int:
         if falha_api:
             erros.append(falha_api)
 
+    # Series ocultas: estado existe e nao sobrou nenhuma delas em series.txt.
+    estado_series = baixar("estado-series.txt", 3_000_000)
+    if not estado_series.strip():
+        # Pode ser uma execucao sem series ou o arquivo ainda nao chegou ao CDN; se ha series
+        # publicadas, o estado deveria existir.
+        if textos.get("series.txt", "").strip():
+            erros.append("estado-series.txt ausente/vazio")
+    else:
+        ocultas = set()
+        for linha in estado_series.splitlines():
+            c = linha.split("\t")
+            if len(c) >= 3 and c[1].strip() == "0":
+                ocultas.add(chave(c[0]))
+        if ocultas:
+            series_txt = baixar("series.txt", 3_000_000)
+            presentes = {chave(linha.split("\t")[0]) for linha in series_txt.splitlines() if "\t" in linha}
+            if ocultas & presentes:
+                erros.append(f"series.txt ainda mostra {len(ocultas & presentes)} series ocultas")
+
     if erros:
         print("ESPELHO FILMES COM PROBLEMA: " + "; ".join(erros), file=sys.stderr)
         return 1
-    print("espelho filmes ok: arquivos essenciais, links da API, M3U8 e teste real passaram")
+    print("espelho filmes ok: arquivos essenciais, links da API, M3U8, series ocultas e teste real passaram")
     return 0
 
 
