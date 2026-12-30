@@ -831,7 +831,7 @@ public class MainActivity extends BaseActivity {
         if (!m.visiveis.isEmpty()) {
             m.secoes = modoKids()
                     ? Sections.construirKids(m.visiveis)
-                    : Sections.construir(m.visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this));
+                    : Sections.construir(m.visiveis, Preferencias.conjuntoFavoritos(this), Preferencias.temLista(this), Preferencias.novelinhasLiberadas(this));
             List<Section> antes = secoes;
             for (Section s : m.secoes) {
                 if (!Prateleiras.pesada(s)) continue;
@@ -1173,7 +1173,7 @@ public class MainActivity extends BaseActivity {
                 startActivity(new Intent(this, BuscaActivity.class));
             } else {
                 status.setVisibility(View.VISIBLE);
-                status.setText("Pressione OK para buscar canais, filmes, séries e novelinhas");
+                status.setText(Preferencias.novelinhasLiberadas(this) ? "Pressione OK para buscar canais, filmes, séries e novelinhas" : "Pressione OK para buscar canais, filmes e séries");
                 listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
             }
             return;
@@ -1249,8 +1249,50 @@ public class MainActivity extends BaseActivity {
                 v -> startActivity(new Intent(this, DownloadsActivity.class))));
         corpo.addView(botaoAjustes("Conta Xtream (opcional)",
                 v -> startActivity(new Intent(this, LoginActivity.class))));
+        corpo.addView(botaoAjustes("Código de acesso", v -> pedirCodigo()));
         telaAjustes.addView(corpo, new android.widget.ScrollView.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+    }
+
+    /** Código que libera conteúdo oculto; com ele liberado, oferece bloquear de novo. */
+    private void pedirCodigo() {
+        if (Preferencias.novelinhasLiberadas(this)) {
+            new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    .setTitle("Código de acesso")
+                    .setMessage("O conteúdo liberado pelo código está visível. Ocultar de novo?")
+                    .setPositiveButton("Ocultar", (d, q) -> {
+                        Preferencias.bloquearNovelinhas(this);
+                        reconstruir();
+                        android.widget.Toast.makeText(this, "Ocultado de novo",
+                                android.widget.Toast.LENGTH_SHORT).show();
+                    })
+                    .setNegativeButton("Manter visível", null)
+                    .show();
+            return;
+        }
+        android.widget.EditText campo = new android.widget.EditText(this);
+        campo.setInputType(android.text.InputType.TYPE_CLASS_NUMBER
+                | android.text.InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+        campo.setHint("Código");
+        campo.setSingleLine(true);
+        int pad = Tela.dp(this, 20);
+        campo.setPadding(pad, Tela.dp(this, 14), pad, Tela.dp(this, 14));
+        new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                .setTitle("Código de acesso")
+                .setMessage("Digite o código para liberar o conteúdo oculto.")
+                .setView(campo)
+                .setPositiveButton("Liberar", (d, q) -> {
+                    if (Preferencias.liberarNovelinhas(this, campo.getText().toString())) {
+                        reconstruir();
+                        android.widget.Toast.makeText(this, "Liberado! Já aparece no menu.",
+                                android.widget.Toast.LENGTH_LONG).show();
+                    } else {
+                        android.widget.Toast.makeText(this, "Código incorreto.",
+                                android.widget.Toast.LENGTH_SHORT).show();
+                    }
+                })
+                .setNegativeButton("Cancelar", null)
+                .show();
     }
 
     private android.widget.Button botaoAjustes(String rotulo, View.OnClickListener acao) {

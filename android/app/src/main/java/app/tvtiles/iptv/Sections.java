@@ -148,7 +148,7 @@ public final class Sections {
     }
 
     public static List<Section> construir(List<Channel> canais) {
-        return construir(canais, java.util.Collections.emptySet(), false);
+        return construir(canais, java.util.Collections.emptySet(), false, false);
     }
 
     /**
@@ -156,7 +156,7 @@ public final class Sections {
      *                  cai na seleção curada abaixo, para o app não abrir sem
      *                  nenhum atalho no primeiro uso.
      */
-    public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos, boolean temLista) {
+    public static List<Section> construir(List<Channel> canais, java.util.Set<String> favoritos, boolean temLista, boolean novelinhas) {
         // Filmes e séries do catálogo de um lado, canais ao vivo do outro.
         List<Channel> filmes = new ArrayList<>();
         List<Channel> series = new ArrayList<>();
@@ -198,9 +198,11 @@ public final class Sections {
         }
         if (!filmes.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_FILMES, filmes));
         if (!series.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_SERIES, series));
-        Section novelinhas = new Section("Novelinhas", new ArrayList<>());
-        novelinhas.esNovelinhas = true;
-        secoes.add(novelinhas);
+        if (novelinhas) {
+            Section secaoNovelinhas = new Section("Novelinhas", new ArrayList<>());
+            secaoNovelinhas.esNovelinhas = true;
+            secoes.add(secaoNovelinhas);
+        }
         List<Channel> criancas = infantis(canais);
         if (!criancas.isEmpty()) secoes.add(prateleira(GRUPO_INFANTIL, criancas));
         secoes.add(prateleira(TITULO_MINHA_LISTA, minhaLista));

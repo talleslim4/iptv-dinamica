@@ -448,8 +448,8 @@ public class BoasVindasActivity extends BaseActivity {
         }
         resumo.append("\nDicas rápidas:\n"
                 + "• Segure OK num título para guardar ou tirar da Minha lista.\n"
-                + "• Filme, temporada de série e novelinha dá para baixar e assistir offline.\n"
-                + "• A busca acha canais, filmes, séries e novelinhas.\n"
+                + "• Filme e temporada de série dá para baixar e assistir offline.\n"
+                + "• A busca acha canais, filmes e séries.\n"
                 + "• Conta Xtream (opcional) e este assistente ficam em Ajustes.");
 
         LinearLayout corpo = tela("PRONTO!", "Sua lista está montada", resumo.toString());

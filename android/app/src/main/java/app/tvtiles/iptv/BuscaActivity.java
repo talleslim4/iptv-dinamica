@@ -78,7 +78,9 @@ public class BuscaActivity extends BaseActivity {
         campo.setTypeface(Tema.forte(this));
         campo.setTextColor(Tema.TEXTO);
         campo.setHintTextColor(Tema.DICA);
-        campo.setHint("Buscar canais, filmes, séries e novelinhas");
+        campo.setHint(Preferencias.novelinhasLiberadas(this)
+                ? "Buscar canais, filmes, séries e novelinhas"
+                : "Buscar canais, filmes e séries");
         campo.setBackground(fundoCampo());
         campo.setPadding(dp(15), dp(9), dp(15), dp(9));
         Tema.icone(campo, R.drawable.ic_buscar, android.content.res.ColorStateList.valueOf(Tema.CIANO), 20);
@@ -121,12 +123,13 @@ public class BuscaActivity extends BaseActivity {
         linhaChips.setGravity(Gravity.CENTER_VERTICAL);
         linhaChips.setPadding(0, dp(15), 0, dp(12));
         chips = new LinearLayout(this);
-        for (int i = 0; i < FILTROS.length; i++) {
+        int totalFiltros = Preferencias.novelinhasLiberadas(this) ? FILTROS.length : FILTROS.length - 1;
+        for (int i = 0; i < totalFiltros; i++) {
             final int qual = i;
             TextView t = Tema.novoChip(this, FILTROS[i], i == 0);
             t.setOnClickListener(v -> {
                 filtro = qual;
-                for (int j = 0; j < FILTROS.length; j++) Tema.chip((TextView) chips.getChildAt(j), j == qual);
+                for (int j = 0; j < chips.getChildCount(); j++) Tema.chip((TextView) chips.getChildAt(j), j == qual);
                 filtrar(consulta.toString());
             });
             LinearLayout.LayoutParams lpChip = new LinearLayout.LayoutParams(-2, -2);
@@ -186,7 +189,8 @@ public class BuscaActivity extends BaseActivity {
                 filtrar(consulta.toString());
             });
 
-            // Novelinhas entram na mesma busca (CineVS + IA completas do Huangguo).
+            // Novelinhas entram na mesma busca, só com o código liberado.
+            if (!Preferencias.novelinhasLiberadas(this)) return;
             final List<Channel> extras = new ArrayList<>();
             try {
                 for (Novelinhas.Item n : Novelinhas.carregar(this)) extras.add(paraChannel(n));

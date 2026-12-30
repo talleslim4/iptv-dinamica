@@ -20,6 +20,22 @@ public final class Preferencias {
     private static final String K_FAVORITOS = "favoritos";
     private static final String K_OCULTAR_ADULTOS = "ocultar_adultos";
     private static final String K_LISTAS_EXTRAS = "listas_extras";
+    private static final String K_NOVELINHAS = "novelinhas_liberadas";
+
+    /** Novelinhas só aparecem depois do código de acesso (Ajustes). */
+    public static boolean novelinhasLiberadas(Context contexto) {
+        return prefs(contexto).getBoolean(K_NOVELINHAS, false);
+    }
+
+    public static boolean liberarNovelinhas(Context contexto, String codigo) {
+        if (!"5205".equals(codigo == null ? "" : codigo.trim())) return false;
+        prefs(contexto).edit().putBoolean(K_NOVELINHAS, true).apply();
+        return true;
+    }
+
+    public static void bloquearNovelinhas(Context contexto) {
+        prefs(contexto).edit().putBoolean(K_NOVELINHAS, false).apply();
+    }
 
     /**
      * Termos que denunciam categoria/conteúdo adulto. Conservador de propósito:
