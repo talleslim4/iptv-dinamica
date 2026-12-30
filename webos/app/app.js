@@ -208,7 +208,12 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
   function abrirGuia(url) {
     clearTimeout(tGuia);
     if (!url) { guia = {}; return; }
-    baixar(url, function (t) { L.lerGuia(t, agora(), function (g) { guia = g; if (secao && secao.id === 'aovivo' && gradeCanais) gradeCanais.trocar(gradeCanais.dados, true); }); }, function () {});
+    baixar(url, function (t) { L.lerGuia(t, agora(), function (g) {
+      guia = g;
+      if (secao && secao.id === 'aovivo' && gradeCanais) gradeCanais.trocar(gradeCanais.dados, true);
+      var bn = $('conteudo') && $('conteudo').querySelector('.banner.canal');
+      if (bn && bn.atualizar) bn.atualizar();
+    }); }, function () {});
     tGuia = setTimeout(function () { abrirGuia(url); }, 3600000);
   }
   function favorito(it) { return favoritos.indexOf(it.id) >= 0; }
@@ -515,12 +520,18 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     });
   }
   function relogio(s) { var h = new Date(s * 1000); return ('0' + h.getHours()).slice(-2) + ':' + ('0' + h.getMinutes()).slice(-2); }
+  /* Programa do guia para um canal (agora e proximo). Sem grade propria, o Globoplay Novelas usa a grade do Viva. */
+  function programaDe(it) {
+    var p = L.agoraEDepois(guia, it.nome, agora());
+    if (!p[0] && /novelas/i.test(it.nome)) p = L.agoraEDepois(guia, 'Viva', agora());
+    return p;
+  }
   function linhaCanal(it, lista) {
     var l = el('div', 'linha'), lg = el('div', 'logo'), n = el('div', 'n uma');
     fundo(lg, it.logo);
     function nome() { limpar(n); if (favorito(it)) n.appendChild(el('span', 'estrela', '★ ')); n.appendChild(document.createTextNode(it.nome)); }
     nome();
-    var p = L.agoraEDepois(guia, it.nome, agora()), c1 = el('div', 'c1'), c2 = el('div', 'c2'), c3 = el('div', 'c3');
+    var p = programaDe(it), c1 = el('div', 'c1'), c2 = el('div', 'c2'), c3 = el('div', 'c3');
     por(c1, n, el('div', 'nota uma', it.grupo));
     por(c2, el('div', 'uma' + (p[0] ? '' : ' nota'), p[0] ? p[0].t : 'Programação não informada'));
     if (p[0]) {
@@ -593,7 +604,9 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     if (!itens.length) return por(v, vazio('A lista está vazia.'));
     var filmes = doTipo('filme');
     var destaques = L.recentes(filmes.filter(function (f) { return f.logo; }), 3);
-    if (destaques.length) v.appendChild(banner(destaques));
+    var dest = canaisDestaque();
+    if (dest.length) v.appendChild(bannerCanais(dest));
+    else if (destaques.length) v.appendChild(banner(destaques));
     var seguir = continuar.map(function (c) { return { c: c, it: porId['$' + c.id] }; }).filter(function (x) { return x.it; });
     if (seguir.length) {
       fileira(v, 'Continuar assistindo', seguir, function (x) {
@@ -618,11 +631,13 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
   function vistaInicioCatalogo(v) {
     if (!itens.length) return por(v, vazio('O catálogo está vazio.'));
     var canais = doTipo('canal'), vivos = meus().filter(function (i) { return i.tipo === 'canal'; });
-    if (vivos.length) fileira(v, 'Ao vivo agora', vivos, function (i) { return poster(i, { lista: vivos }); });
-    else if (canais.length) fileira(v, 'Canais ao vivo', canais, function (i) { return poster(i, { lista: canais }); });
     var base = catalogo && catalogo.fileiras.length ? catalogo.fileiras[0].itens : itens.filter(function (i) { return i.tipo !== 'canal'; });
     var destaques = L.recentes(base.filter(function (f) { return f.tipo === 'filme' && f.logo; }), 3);
-    if (destaques.length) v.appendChild(banner(destaques));
+    var dest = canaisDestaque();
+    if (dest.length) v.appendChild(bannerCanais(dest));
+    else if (destaques.length) v.appendChild(banner(destaques));
+    if (vivos.length) fileira(v, 'Ao vivo agora', vivos, function (i) { return poster(i, { lista: vivos }); });
+    else if (canais.length) fileira(v, 'Canais ao vivo', canais, function (i) { return poster(i, { lista: canais }); });
     var seguir = continuar.map(function (c) { return { c: c, it: itemDeId(c.id) }; }).filter(function (x) { return x.it; });
     if (seguir.length) {
       fileira(v, 'Continuar assistindo', seguir, function (x) {
@@ -662,6 +677,46 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     if (lista.length > 1) por(acoes, botao('Próximo destaque', function () { k = (k + 1) % lista.length; pintar(); }));
     pintar();
     return por(b, arte, el('div', 'v1'), por(corpo, selo, t, d, acoes));
+  }
+  /* Canais em destaque no banner do Inicio: nomes digitados em Ajustes (padrao: Globoplay Novelas). */
+  function canaisDestaque() {
+    var nomes = ler('destaquesNomes', ['Globoplay Novelas']), canais = doTipo('canal'), out = [];
+    function chave(s) { return String(s).toLowerCase().replace(/\s+/g, ''); }
+    nomes.forEach(function (n) {
+      var k = chave(n);
+      if (!k) return;
+      canais.forEach(function (c) { if (out.length < 10 && out.indexOf(c) < 0 && chave(c.nome).indexOf(k) >= 0) out.push(c); });
+    });
+    return out;
+  }
+  /* Banner de canais: logo a esquerda; a direita, o programa no ar agora e o proximo. */
+  function bannerCanais(lista) {
+    var b = el('div', 'banner canal'), esq = el('div', 'esq'), dir = el('div', 'dir'), k = 0;
+    var selo = el('span', 'selo', 'AO VIVO'), info = el('div'), acoes = el('div', 'acoes');
+    function atual() { return lista[k]; }
+    function pintar() {
+      var it = atual();
+      limpar(esq); limpar(info);
+      var logo = /novelas/i.test(it.nome) ? 'globoplay-novelas.svg' : it.logo;
+      if (logo) {
+        var img = el('img'); img.src = logo; img.alt = it.nome;
+        esq.appendChild(img);
+      } else esq.appendChild(el('h1', '', it.nome));
+      var p = programaDe(it);
+      if (p[0]) {
+        info.appendChild(el('div', 'nota', 'No ar agora'));
+        info.appendChild(el('h1', '', p[0].t));
+        if (p[1]) info.appendChild(el('div', 'nota', 'Depois: ' + p[1].t + ' (' + relogio(p[1].i) + ')'));
+      } else {
+        info.appendChild(el('div', 'nota', 'Ao vivo agora'));
+        info.appendChild(el('h1', '', it.nome));
+      }
+    }
+    por(acoes, botao('Assistir agora', function () { P.tocarCanal(atual(), [atual()]); }, true, 'play'));
+    if (lista.length > 1) por(acoes, botao('Proximo canal', function () { k = (k + 1) % lista.length; pintar(); }));
+    pintar();
+    b.atualizar = pintar;   // o guia pode chegar depois: atualiza o texto sem redesenhar
+    return por(b, esq, por(dir, selo, info, acoes));
   }
   function botao(texto, ok, principal, ic) {
     var b = el('div', 'botao' + (principal ? ' principal' : ''));
@@ -894,12 +949,24 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
       })));
     }
     pintar();
+    /* Canais do banner do Inicio: nomes separados por virgula (padrao Globoplay Novelas). */
+    var fd = el('div', 'form'), estadoD = el('div', 'estado');
+    (function () {
+      var atualNomes = ler('destaquesNomes', ['Globoplay Novelas']).join(', ');
+      var cd = campo(atualNomes, 'ex.: Globoplay Novelas, Viva');
+      por(fd, el('div', 'rotulo', 'Canais no banner do Início (nomes separados por vírgula)'), cd,
+        por(el('div', 'acoes'), botao('Salvar banner', function () {
+          var nomes = cd.value.split(',').map(function (s) { return s.replace(/^\s+|\s+$/g, ''); }).filter(Boolean);
+          gravar('destaquesNomes', nomes);
+          estadoD.textContent = nomes.length ? 'Salvo: ' + nomes.join(', ') + '. Abra o Início para ver.' : 'Salvo sem canais: o banner some do Início.';
+        }, true)));
+    })();
     var filtro = botao('', function () { semAdulto = !semAdulto; gravar('semAdulto', semAdulto); receber(todosItens); rotular(); });
     function rotular() { filtro.textContent = 'Conteúdo adulto: ' + (semAdulto ? 'oculto' : 'visível'); }
     rotular(); filtro.style.marginTop = '24px';
     var modos = ['m3u', 'xtream', 'catalogo'];
     return por(v, topo('Ajustes'), chips(['Lista M3U', 'Conta Xtream', 'Canais, filmes e séries'], function (i) { modo = modos[i]; estado.textContent = ''; pintar(); }, modo === 'm3u' ? 0 : modo === 'xtream' ? 1 : 2),
-      f, estado, filtro, el('div', 'nota', 'Os dados ficam só nesta TV. Segure OK num canal, filme ou série para guardar na Minha lista.'));
+      f, estado, fd, estadoD, filtro, el('div', 'nota', 'Os dados ficam só nesta TV. Segure OK num canal, filme ou série para guardar na Minha lista.'));
   }
 
   /* ------------------------------------------------------------ filme e série */
