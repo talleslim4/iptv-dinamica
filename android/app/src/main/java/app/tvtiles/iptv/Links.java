@@ -37,7 +37,7 @@ final class Links {
     static String atual(Context c, String tipo) {
         String t = trocado(c, tipo);
         if (!t.isEmpty()) return t;
-        return CANAIS.equals(tipo) ? CatalogoRemoto.URL_PLAYLIST : Fontes.FILMES_PRINCIPAL;
+        return CANAIS.equals(tipo) ? CatalogoRemoto.URL_PLAYLIST : Fontes.filmes();
     }
 
     static void trocar(Context c, String tipo, String link) {

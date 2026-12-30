@@ -18,8 +18,19 @@ final class Fontes {
 
     static final String URL = "https://talleslim4.github.io/iptv-dinamica/fontes.json";
     private static final long VALIDADE_MS = 2L * 60L * 60L * 1000L;
-    private static volatile String canais = "https://canais-saimo.pages.dev/";
-    private static volatile String filmes = "https://filmes-saimo.pages.dev/";
+    private static final String[] CANAIS_PADRAO = {
+            "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/main/"
+    };
+    // Reserva pronta também na primeira abertura (antes de ler o fontes.json):
+    // o espelho do próprio repositório e o aandradem/Central, nunca um site morto.
+    private static final String[] FILMES_PADRAO = {
+            "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/",
+            "https://raw.githubusercontent.com/aandradem/Central/main/vod/"
+    };
+    private static volatile String[] canaisLista = CANAIS_PADRAO;
+    private static volatile String[] filmesLista = FILMES_PADRAO;
+    private static volatile String canais = CANAIS_PADRAO[0];
+    private static volatile String filmes = FILMES_PADRAO[0];
     private static volatile String pessoal = "";
     private static volatile boolean lido;
 
@@ -30,20 +41,25 @@ final class Fontes {
         return canais;
     }
 
-    /** Link dos filmes informado pelo dono do app; vale até alguém trocar na Central. */
-    static final String FILMES_PRINCIPAL = "https://mix-filmes.pages.dev/";
-
+    /** Link dos filmes informado pelo dono do app (Central); vale até alguém trocar. */
     static String filmes() {
-        return pessoal.isEmpty() ? FILMES_PRINCIPAL : pessoal;
+        return pessoal.isEmpty() ? filmes : pessoal;
     }
 
-    /** O endereço do fontes.json, usado quando o link em uso está fora do ar. */
+    /** Segunda opção quando o primeiro endereço de filmes não responde. */
     static String filmesReserva() {
+        if (!pessoal.isEmpty()) {
+            // Preferência da pessoa falhou: cai para o primeiro endereço oficial.
+            return filmes;
+        }
+        for (String f : filmesLista) {
+            if (!f.equals(filmes)) return f;
+        }
         return filmes;
     }
 
     static boolean filmesTemReserva() {
-        return !filmes().equals(filmes);
+        return !filmes().equals(filmesReserva());
     }
 
     /** Atualiza os endereços (rede; chamar fora da thread da tela). Usa a cópia se a rede falhar. */
@@ -70,18 +86,29 @@ final class Fontes {
         if (texto == null) return;
         try {
             JSONObject raiz = new JSONObject(texto);
-            canais = primeiro(raiz.optJSONArray("canais"), canais);
-            filmes = primeiro(raiz.optJSONArray("filmes"), filmes);
+            String[] novasCanais = lista(raiz.optJSONArray("canais"), canaisLista);
+            String[] novasFilmes = lista(raiz.optJSONArray("filmes"), filmesLista);
+            canaisLista = novasCanais;
+            filmesLista = novasFilmes;
+            canais = novasCanais[0];
+            filmes = novasFilmes[0];
             lido = true;
         } catch (Exception e) {
             android.util.Log.w("Fontes", "fontes.json inválido", e);
         }
     }
 
-    private static String primeiro(JSONArray lista, String atual) {
-        if (lista == null || lista.length() == 0) return atual;
-        String url = lista.optString(0, atual);
-        return url.endsWith("/") ? url : url + "/";
+    /** Lista em ordem de prioridade, sem entradas vazias/repetidas e sempre com barra no fim. */
+    private static String[] lista(JSONArray array, String[] atual) {
+        if (array == null || array.length() == 0) return atual;
+        java.util.ArrayList<String> saida = new java.util.ArrayList<>();
+        for (int i = 0; i < array.length(); i++) {
+            String url = array.optString(i, "").trim();
+            if (url.isEmpty()) continue;
+            if (!url.endsWith("/")) url += "/";
+            if (!saida.contains(url)) saida.add(url);
+        }
+        return saida.isEmpty() ? atual : saida.toArray(new String[0]);
     }
 
     /** Android 5 não tem java.nio.file. */
