@@ -236,6 +236,7 @@ public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callba
     private boolean sondaFeita;
     /** Sonda em andamento: a tela mostra o teste e nada mais começa por cima. */
     private boolean emSonda;
+    private String resolvendoRedeFlix;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -895,6 +896,37 @@ public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callba
             return;
         }
 
+        final Fonte fonteRede = fontes.get(indice);
+        if (RedeFlix.ehUrl(fonteRede.url)) {
+            final String original = fonteRede.url;
+            final int pedido = indice;
+            if (original.equals(resolvendoRedeFlix)) return;
+            liberar();
+            resolvendoRedeFlix = original;
+            final int minha = geracao;
+            preparando = true;
+            status.setVisibility(View.VISIBLE);
+            status.setText("Conectando...");
+            new Thread(() -> {
+                final String real = RedeFlix.resolver(original);
+                relogio.post(() -> {
+                    if (minha != geracao || isFinishing()) return;
+                    resolvendoRedeFlix = null;
+                    if (indice != pedido) return;
+                    if (real == null) {
+                        preparando = false;
+                        falhou("RedeFlix indisponivel");
+                        return;
+                    }
+                    Fonte atual = fontes.get(pedido);
+                    fontes.set(pedido, new Fonte(real, atual.referer, atual.userAgent, atual.qualidade));
+                    if (superficieValida()) iniciarMidia();
+                    else mostrarSemSinal();
+                });
+            }, "redeflix").start();
+            return;
+        }
+
         boolean voltando = retomando; // liberar() zera
         liberar();
         retomando = voltando;
@@ -1221,6 +1253,7 @@ public class PlayerActivity extends BaseActivity implements SurfaceHolder.Callba
 
     private void liberar() {
         geracao++;
+        resolvendoRedeFlix = null;
         relogio.removeCallbacks(timeoutPreparo);
         relogio.removeCallbacks(reabrir);
         retomando = false;

@@ -22,6 +22,8 @@ public class Section {
     public List<Section> abas;
     /** Filmes, Séries, Infantil e Minha lista: fileiras (Em alta, gêneros) e A a Z. */
     public boolean esPrateleira;
+    /** Aba Novelinhas (API da RedeFlix): abre NovelinhasActivity. */
+    public boolean esNovelinhas;
     /** O que Prateleiras.preparar calculou em segundo plano (null = ainda não). */
     volatile Prateleiras.Resumo resumo;
     /** Os mais novos, do Inicio.recentes (null = ainda não calculado). */

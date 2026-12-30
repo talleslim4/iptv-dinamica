@@ -73,6 +73,9 @@ public final class CatalogoFilmesSaimo {
                 url = base + id;
             }
             if (!saida.contains(url)) saida.add(url);
+            // Fonte reserva: a mesma API da RedeFlix por tras do redirecionador do Saimo.
+            String reserva = RedeFlix.deSaimo(url);
+            if (reserva != null && !saida.contains(reserva)) saida.add(reserva);
         }
         return saida;
     }

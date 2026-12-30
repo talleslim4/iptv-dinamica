@@ -305,7 +305,7 @@ public class MainActivity extends BaseActivity {
                 telaPrateleira.requestFocus(View.FOCUS_RIGHT);
             } else if (secao.esGrade) {
                 gradeFilmes.requestFocus();
-            } else if (!secao.esAjustes && !secao.esBusca) {
+            } else if (!secao.esAjustes && !secao.esBusca && !secao.esNovelinhas) {
                 listaCanais.requestFocus();
             }
         });
@@ -1098,6 +1098,18 @@ public class MainActivity extends BaseActivity {
             return;
         }
         listaCanais.setVisibility(View.VISIBLE);
+
+        if (secao.esNovelinhas) {
+            if (abrirAcoes) {
+                startActivity(new Intent(this, NovelinhasActivity.class));
+                overridePendingTransition(0, 0);
+            } else {
+                status.setVisibility(View.VISIBLE);
+                status.setText("Pressione OK para abrir Novelinhas");
+                listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
+            }
+            return;
+        }
 
         if (secao.esBusca) {
             if (abrirAcoes) {

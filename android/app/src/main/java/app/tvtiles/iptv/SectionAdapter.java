@@ -169,6 +169,7 @@ public class SectionAdapter extends BaseAdapter {
         if (secao.esBusca) return R.drawable.ic_buscar;
         if (secao.esAoVivo) return cheio ? R.drawable.ic_aovivo_cheio : R.drawable.ic_aovivo;
         if (secao.esAjustes) return R.drawable.ic_ajustes;
+        if (secao.esNovelinhas) return cheio ? R.drawable.ic_series_cheio : R.drawable.ic_series;
         if (secao.titulo.equals(CatalogoRemoto.GRUPO_FILMES)) {
             return cheio ? R.drawable.ic_filmes_cheio : R.drawable.ic_filmes;
         }

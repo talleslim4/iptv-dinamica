@@ -136,7 +136,8 @@ public final class RankingFontes {
     private static boolean api(String url) {
         return url != null
                 && (url.startsWith("https://saimo-tv.com.br/api/stream")
-                || url.startsWith("http://saimo-tv.com.br/api/stream"));
+                || url.startsWith("http://saimo-tv.com.br/api/stream")
+                || RedeFlix.ehUrl(url));
     }
 
     private static String servidor(String url) {

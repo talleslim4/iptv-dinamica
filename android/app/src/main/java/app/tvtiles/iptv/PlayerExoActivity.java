@@ -102,6 +102,7 @@ public class PlayerExoActivity extends BaseActivity {
     private int indice;
     private boolean sondaFeita;
     private boolean emSonda;
+    private String resolvendoRedeFlix;
     private final GestoZap gestoZap = new GestoZap();
 
     // --- busca (seek) VOD
@@ -317,6 +318,33 @@ public class PlayerExoActivity extends BaseActivity {
             return;
         }
         if (isFinishing()) return;
+        final Fonte fonteRede = fontes.get(indice);
+        if (RedeFlix.ehUrl(fonteRede.url)) {
+            final String original = fonteRede.url;
+            final int pedido = indice;
+            if (original.equals(resolvendoRedeFlix)) return;
+            liberar();
+            resolvendoRedeFlix = original;
+            cortina.setVisibility(View.VISIBLE);
+            status.setVisibility(View.VISIBLE);
+            status.setText("Conectando...");
+            new Thread(() -> {
+                final String real = RedeFlix.resolver(original);
+                relogio.post(() -> {
+                    if (isFinishing() || isDestroyed()) return;
+                    if (indice != pedido) return;
+                    resolvendoRedeFlix = null;
+                    if (real == null) {
+                        falhou("RedeFlix indisponivel");
+                        return;
+                    }
+                    Fonte atual = fontes.get(pedido);
+                    fontes.set(pedido, new Fonte(real, atual.referer, atual.userAgent, atual.qualidade));
+                    iniciarMidia();
+                });
+            }, "redeflix").start();
+            return;
+        }
         liberar();
         cortina.setVisibility(View.VISIBLE);
         renderizou = false;
@@ -619,6 +647,7 @@ public class PlayerExoActivity extends BaseActivity {
     }
 
     private void liberar() {
+        resolvendoRedeFlix = null;
         marcarPonto();
         relogio.removeCallbacks(vigia);
         relogio.removeCallbacks(timeoutPreparo);

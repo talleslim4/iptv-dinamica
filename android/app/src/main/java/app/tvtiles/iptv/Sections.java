@@ -198,6 +198,9 @@ public final class Sections {
         }
         if (!filmes.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_FILMES, filmes));
         if (!series.isEmpty()) secoes.add(prateleira(CatalogoRemoto.GRUPO_SERIES, series));
+        Section novelinhas = new Section("Novelinhas", new ArrayList<>());
+        novelinhas.esNovelinhas = true;
+        secoes.add(novelinhas);
         List<Channel> criancas = infantis(canais);
         if (!criancas.isEmpty()) secoes.add(prateleira(GRUPO_INFANTIL, criancas));
         secoes.add(prateleira(TITULO_MINHA_LISTA, minhaLista));

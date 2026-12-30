@@ -157,6 +157,8 @@ public final class Sonda {
         if (fonte == null || !Fonte.utilizavel(fonte.url)) {
             return false;
         }
+        // A URL da RedeFlix e uma pagina com ticket, nao o video: quem resolve e o player.
+        if (RedeFlix.ehUrl(fonte.url)) return true;
         String url = fonte.url;
         for (int salto = 0; salto < MAX_SALTOS; salto++) {
             HttpURLConnection conexao = abrir(url, fonte);

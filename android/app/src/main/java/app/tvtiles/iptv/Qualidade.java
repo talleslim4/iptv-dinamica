@@ -85,7 +85,8 @@ final class Qualidade {
     static boolean api(Fonte f) {
         return f != null && f.url != null
                 && (f.url.startsWith("https://saimo-tv.com.br/api/stream")
-                || f.url.startsWith("http://saimo-tv.com.br/api/stream"));
+                || f.url.startsWith("http://saimo-tv.com.br/api/stream")
+                || RedeFlix.ehUrl(f.url));
     }
 
     private static int direto(Fonte f, Collection<String> bases) {
