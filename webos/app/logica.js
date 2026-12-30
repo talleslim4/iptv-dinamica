@@ -181,6 +181,9 @@
   }
   /* Memória de quais servidores abrem rápido os filmes/séries nesta TV (guardada no aparelho).
      Cada servidor guarda: ok = quantas vezes abriu, ms = média até começar, falhas = vezes que não abriu. */
+  /* Link da API do Saimo novo: e a fonte principal e nao pode ser empurrada para o fim
+     pelo historico de falhas de outros servidores (nem por um erro antigo do proprio host). */
+  function ehApiSaimo(url) { return /^https?:\/\/saimo-tv\.com\.br\/api\/stream/i.test(String(url || '')); }
   function hostDe(url) {
     var m = /^[a-z]+:\/\/([^\/]+)/i.exec(url || '');
     return m ? m[1].toLowerCase().replace(/:(80|443)$/, '') : '';
@@ -220,7 +223,10 @@
       return [2, -falhas];
     }
     return (fontes || []).map(function (f, i) { return { f: f, i: i, p: peso(f) }; })
-      .sort(function (a, b) { return a.p[0] - b.p[0] || a.p[1] - b.p[1] || a.i - b.i; })
+      .sort(function (a, b) {
+        var apiA = ehApiSaimo(a.f.url) ? 0 : 1, apiB = ehApiSaimo(b.f.url) ? 0 : 1;
+        return (apiA - apiB) || a.p[0] - b.p[0] || a.p[1] - b.p[1] || a.i - b.i;
+      })
       .map(function (x) { return x.f; });
   }
   function adulto(it) { return /\b(adultos?|xxx|porno?|erotic[oa]?)\b|\+ ?18|18 ?\+/.test(normalizar(it.grupo + ' ' + it.nome)); }
