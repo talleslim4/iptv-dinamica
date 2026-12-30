@@ -178,6 +178,22 @@ def checar_fontes() -> None:
         log("  ok")
 
 
+def fonte_filmes_externa_viva() -> bool:
+    """Algum endereço externo de filmes em docs/fontes.json está servindo indice.txt?"""
+    try:
+        fontes = json.loads((ROOT / "docs" / "fontes.json").read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    for base in fontes.get("filmes", []):
+        if ("raw.githubusercontent.com/talleslim4/iptv-dinamica/" in base
+                or "talleslim4.github.io/iptv-dinamica" in base):
+            continue
+        status, texto = baixar(base.rstrip("/") + "/indice.txt", limite=50_000, timeout=12)
+        if status == 200 and "base:" in texto:
+            return True
+    return False
+
+
 def checar_espelho_filmes() -> None:
     log("Espelho de filmes (ramo filmes):")
     base = "https://raw.githubusercontent.com/talleslim4/iptv-dinamica/filmes/"
@@ -197,12 +213,11 @@ def checar_espelho_filmes() -> None:
     log(f"  arquivos ok: {len(essenciais) - len(ruins)}/{len(essenciais)}"
         + (f"; faltando/ruins: {ruins}" if ruins else ""))
     if ruins:
-        # Só dá para reconstruir se o site de fora estiver no ar agora.
-        status, texto = baixar("https://filmes-saimo.pages.dev/indice.txt", limite=50_000)
-        if status == 200 and "base:" in texto:
+        # Só dá para reconstruir se algum site/fonte externa de filmes estiver no ar agora.
+        if fonte_filmes_externa_viva():
             disparar("filmes", f"espelho incompleto ({', '.join(ruins)})")
         else:
-            log("  site de fora também está fora; mantendo a última cópia boa")
+            log("  fonte externa de filmes também está fora; mantendo a última cópia boa")
     if not TOKEN:
         return
     dados = api("commits?sha=filmes&per_page=1")
@@ -210,11 +225,10 @@ def checar_espelho_filmes() -> None:
         data = dados[0]["commit"]["committer"]["date"]
         idade = idade_horas_iso(data)
         if idade is not None and idade > MAX_IDADE_ESPELHO_H:
-            status, texto = baixar("https://filmes-saimo.pages.dev/indice.txt", limite=50_000)
-            if status == 200 and "base:" in texto:
-                disparar("filmes", f"espelho com {idade:.0f} h sem atualizar e site de fora no ar")
+            if fonte_filmes_externa_viva():
+                disparar("filmes", f"espelho com {idade:.0f} h sem atualizar e fonte externa no ar")
             else:
-                log(f"  espelho com {idade:.0f} h (site de fora continua fora)")
+                log(f"  espelho com {idade:.0f} h (fonte externa de filmes continua fora)")
 
 
 def main() -> int:

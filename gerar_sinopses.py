@@ -52,7 +52,17 @@ def _site_filmes() -> str:
         externos = [u for u in lista
                     if "raw.githubusercontent.com/talleslim4/iptv-dinamica/" not in u
                     and "talleslim4.github.io/iptv-dinamica" not in u]
-        return ((externos or lista)[0]).rstrip("/") + "/"
+        candidatos = externos or lista
+        for base in candidatos:
+            url = base.rstrip("/") + "/indice.txt"
+            try:
+                pedido = urllib.request.Request(url, headers={"User-Agent": "iptv-dinamica/1.0"})
+                with urllib.request.urlopen(pedido, timeout=15) as resposta:
+                    if "base:" in resposta.read(200_000).decode("utf-8", "replace"):
+                        return base.rstrip("/") + "/"
+            except Exception:
+                continue
+        return candidatos[0].rstrip("/") + "/"
     except (OSError, ValueError, KeyError, IndexError):
         return "https://filmes-saimo.pages.dev/"
 
