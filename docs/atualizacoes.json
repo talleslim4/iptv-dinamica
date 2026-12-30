@@ -5,9 +5,9 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 39,
-      "rotulo": "1.10.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.0/canais-tv-1.10.0.apk",
+      "versao": 40,
+      "rotulo": "1.10.1",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.1/canais-tv-1.10.1.apk",
       "notas": "Aqui na Central agora dá para ver, trocar e baixar os links das listas. Se o link dos canais cair, o backup assume sozinho."
     },
     {
