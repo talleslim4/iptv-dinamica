@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 42,
-      "rotulo": "1.10.3",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.3/canais-tv-1.10.3.apk",
-      "notas": "No ao vivo no celular, deslize para cima ou para baixo para trocar de canal. Na Central tambem da para ver, trocar e baixar os links das listas; se o link dos canais cair, o backup assume sozinho."
+      "versao": 43,
+      "rotulo": "1.10.4",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.4/canais-tv-1.10.4.apk",
+      "notas": "No celular, tocar na temporada troca os episodios da serie; no ao vivo, deslize para cima/baixo para trocar de canal. Na Central tambem da para ver, trocar e baixar os links das listas."
     },
     {
       "id": "launcher",
