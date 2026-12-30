@@ -257,9 +257,12 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 .setAllowCrossProtocolRedirects(true)
                 .setConnectTimeoutMs(10000)
                 .setReadTimeoutMs(20000);
+        DefaultMediaSourceFactory fabrica = new DefaultMediaSourceFactory(
+                new DefaultDataSource.Factory(this, httpFactory));
+        fabrica.setLoadErrorHandlingPolicy(
+                new androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy(1));
         player = new ExoPlayer.Builder(this)
-                .setMediaSourceFactory(new DefaultMediaSourceFactory(
-                        new DefaultDataSource.Factory(this, httpFactory)))
+                .setMediaSourceFactory(fabrica)
                 .build();
         player.setVideoSurfaceView(surface);
         player.addListener(new Player.Listener() {
@@ -294,7 +297,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 } else if (estado == Player.STATE_BUFFERING) {
                     if (rodaBuffer != null) rodaBuffer.setVisibility(View.VISIBLE);
                     relogio.removeCallbacks(bufferDemorado);
-                    relogio.postDelayed(bufferDemorado, 20000);
+                    relogio.postDelayed(bufferDemorado, 12000);
                     if (!erroAtual && status.getVisibility() != View.VISIBLE) {
                         status.setText("Carregando...");
                         status.setVisibility(View.VISIBLE);
@@ -1175,9 +1178,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 }).start();
     }
 
-    /** Loader não gira pra sempre: 20s carregando vira erro com saída. */
+    /** Loader não gira pra sempre: 12s carregando troca de fonte; sem reserva, erro com saída. */
     private final Runnable bufferDemorado = () -> {
         if (player == null || player.getPlaybackState() != Player.STATE_BUFFERING) return;
+        if (!Novelinhas.ehIA(id) && !tentouAlternativa) {
+            tentarAlternativa();
+            return;
+        }
         erroAtual = true;
         carregando = false;
         if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
