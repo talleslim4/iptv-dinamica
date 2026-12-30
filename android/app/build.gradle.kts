@@ -1,4 +1,4 @@
-plugins {
+﻿plugins {
     id("com.android.application")
 }
 
@@ -13,8 +13,8 @@ android {
         applicationId = "app.tvtiles.iptv"
         minSdk = 19
         targetSdk = 36
-        versionCode = 42
-        versionName = "1.10.3"
+        versionCode = 43
+        versionName = "1.10.4"
     }
 
     signingConfigs {

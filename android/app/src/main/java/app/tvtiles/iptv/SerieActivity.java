@@ -136,7 +136,10 @@ public class SerieActivity extends BaseActivity {
             public void onNothingSelected(android.widget.AdapterView<?> pai) {
             }
         });
-        listaTemporadas.setOnItemClickListener((pai, v, pos, id) -> listaEpisodios.requestFocus());
+        listaTemporadas.setOnItemClickListener((pai, v, pos, id) -> {
+            if (pos != temporadaAberta) mostrarTemporada(pos, 0);
+            listaEpisodios.requestFocus();
+        });
         listaEpisodios.setOnItemClickListener((pai, v, pos, id) -> escolher(temporadaAberta, pos));
         moldura.addView(raiz, new FrameLayout.LayoutParams(-1, -1));
         camada = moldura;
