@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 45,
-      "rotulo": "1.11.0",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.11.0/canais-tv-1.11.0.apk",
-      "notas": "Novelinhas pela API publica do CineVS (MP4 direto) e reserva no novelinhas.tv (HLS); catalogo e player de novelinhas em modo retrato (vertical), somente nessas telas."
+      "versao": 46,
+      "rotulo": "1.11.1",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.11.1/canais-tv-1.11.1.apk",
+      "notas": "Novelinhas com capas corrigidas e player refeito: barra de progresso arrastavel, tempos, pausa, anterior/proximo, seletor de episodios, capa de fundo e rolagem vertical estilo Reels com indicador."
     },
     {
       "id": "launcher",
