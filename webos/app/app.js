@@ -1389,12 +1389,14 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
     }
     function avErro() {
       if (!aberto() || manual === 'fim') return;
-      var eraAv = avAtivo;
+      var eraAv = avAtivo, posAntes = avPos;
       pararAv();
       if (eraAv && !comecou && !avFallbackHtml) {
         avFallbackHtml = true; ultimoErro = 0;
         return abrirHtml(fontes[k].url, alvoInicial, true, vez);
       }
+      // Guarda onde o AVPlay estava para a proxima fonte continuar do mesmo ponto.
+      if (!vivo && posAntes) alvoInicial = posAntes;
       falhou();
     }
     function abrirFonte(url, pos, forcado, minha) {
