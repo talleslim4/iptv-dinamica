@@ -69,3 +69,7 @@ Os APKs "release" são assinados com a chave de debug da máquina que compilou. 
   no celular.
 - Série: botão ⬇ visível em cada episódio para baixar só ele (antes era só
   segurar OK, sem dica).
+
+## Player de novelinhas refeito (1.17.0)
+
+Cartão de controles igual ao player de séries (barra arrastável com buffer, tempos, -10s/pausa/+10s, episódios), imagem preenchendo a tela por padrão e transição de episódio deslizando igual Reels: o vídeo acompanha o dedo, o vizinho entra deslizando e encaixa ao soltar.
