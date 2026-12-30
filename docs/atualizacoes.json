@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 43,
-      "rotulo": "1.10.4",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.4/canais-tv-1.10.4.apk",
-      "notas": "No celular, tocar na temporada troca os episodios da serie; no ao vivo, deslize para cima/baixo para trocar de canal. Na Central tambem da para ver, trocar e baixar os links das listas."
+      "versao": 44,
+      "rotulo": "1.10.5",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.5/canais-tv-1.10.5.apk",
+      "notas": "RedeFlix como fonte reserva de filmes e series; nova aba Novelinhas (API direta da RedeFlix) com player vertical e retomada; toque na temporada troca os episodios no celular."
     },
     {
       "id": "launcher",
