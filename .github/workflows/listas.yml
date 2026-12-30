@@ -5,6 +5,8 @@ name: Agregar fontes extras
 on:
   workflow_dispatch:
   push:
+    tags-ignore:
+      - '**'
     paths:
       - 'agregar_listas.py'
       - 'listas.json'
