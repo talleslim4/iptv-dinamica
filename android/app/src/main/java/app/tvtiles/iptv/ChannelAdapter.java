@@ -77,7 +77,8 @@ public class ChannelAdapter extends BaseAdapter {
                 : ImageView.ScaleType.FIT_CENTER);
         int m = (vod || novelinha) ? 0 : Tela.dp(contexto, 5);
         logo.setPadding(m, m, m, m);
-        LogoLoader.get().carregar(canal.logo, logo);
+        if (novelinha) CapaLoader.get().carregar(canal.logo, logo);
+        else LogoLoader.get().carregar(canal.logo, logo);
 
         // Nada de listener na linha: uma linha clicável engole o clique do mouse/toque e o
         // OnItemClickListener da lista nunca dispara. O toque longo (favorito) fica com o

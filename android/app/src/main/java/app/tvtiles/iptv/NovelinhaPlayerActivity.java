@@ -32,8 +32,10 @@ import android.widget.TextView;
 import androidx.annotation.OptIn;
 import androidx.media3.common.C;
 import androidx.media3.common.MediaItem;
+import androidx.media3.common.MimeTypes;
 import androidx.media3.common.PlaybackException;
 import androidx.media3.common.Player;
+import androidx.media3.common.TrackSelectionParameters;
 import androidx.media3.common.VideoSize;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
@@ -41,6 +43,8 @@ import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.hls.HlsMediaSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 
 /**
@@ -78,9 +82,13 @@ public class NovelinhaPlayerActivity extends BaseActivity {
     private TextView tempoTotal;
     private TextView indicador;
     private ImageView botaoPausa;
+    private TextView botaoCC;
     private SeekBar barra;
     private View gesto;
     private Dialog seletor;
+    private List<NovelinhasIA.Legenda> legendasAtuais = new ArrayList<>();
+    private boolean legendasLigadas;
+    private String idiomaLegenda = "";
 
     private String id;
     private String titulo;
@@ -157,7 +165,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         raiz.addView(capaFundo, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         if (poster != null && poster.startsWith("http")) {
-            LogoLoader.get().carregar(poster, capaFundo);
+            CapaLoader.get().carregar(poster, capaFundo);
         }
 
         surface = new SurfaceView(this);
@@ -318,6 +326,20 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         LinearLayout.LayoutParams lt = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
         lt.leftMargin = Tela.dp(this, 12);
         topo.addView(textos, lt);
+
+        botaoCC = Tema.texto(this, "CC", 13, Color.WHITE, Tema.forte(this));
+        botaoCC.setGravity(Gravity.CENTER);
+        botaoCC.setPadding(Tela.dp(this, 10), 0, Tela.dp(this, 10), 0);
+        botaoCC.setBackground(Tema.forma(0x88000000, Tela.dp(this, 10)));
+        botaoCC.setVisibility(View.GONE);
+        botaoCC.setClickable(true);
+        botaoCC.setFocusable(true);
+        botaoCC.setContentDescription("Legendas");
+        botaoCC.setOnClickListener(v -> alternarLegendas());
+        LinearLayout.LayoutParams lcc = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, Tela.dp(this, 36));
+        lcc.leftMargin = Tela.dp(this, 8);
+        topo.addView(botaoCC, lcc);
 
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP);
@@ -584,6 +606,10 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         if (tempoTotal != null) tempoTotal.setText("--:--");
         status.setText("Carregando episódio " + ep + " de " + totalEp + "...");
         status.setVisibility(View.VISIBLE);
+        legendasAtuais = new ArrayList<>();
+        legendasLigadas = false;
+        idiomaLegenda = "";
+        atualizarBotaoCC();
         atualizarBotaoPausa();
         new Thread(() -> {
             String url = null;
@@ -611,9 +637,17 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     reserva = true;
                 }
             }
+            List<NovelinhasIA.Legenda> legs = new ArrayList<>();
+            if (Novelinhas.ehIA(id) && url != null && !url.isEmpty()) {
+                try {
+                    legs = NovelinhasIA.legendas(id.substring(NovelinhasIA.PREFIXO.length()), ep);
+                } catch (Exception ignorada) {
+                }
+            }
             final String furl = url;
             final String fmotivo = motivo;
             final boolean freserva = reserva;
+            final List<NovelinhasIA.Legenda> flegs = legs;
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed() || g != geracao) return;
                 carregando = false;
@@ -628,7 +662,10 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 }
                 usandoReserva = freserva;
                 if (freserva) reservaPreferida = true;
-                tocarUrl(furl);
+                legendasAtuais = flegs;
+                escolherLegendaPadrao();
+                atualizarBotaoCC();
+                tocarUrl(furl, flegs);
                 atualizarBotaoPausa();
             });
         }, "novelinha-ep").start();
@@ -670,21 +707,113 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                 usandoReserva = tentarReserva;
                 if (tentarReserva) reservaPreferida = true;
                 erroAtual = false;
-                tocarUrl(furl);
+                legendasAtuais = new ArrayList<>();
+                legendasLigadas = false;
+                idiomaLegenda = "";
+                atualizarBotaoCC();
+                tocarUrl(furl, new ArrayList<>());
                 atualizarBotaoPausa();
             });
         }, "novelinha-alt").start();
     }
 
-    private void tocarUrl(String url) {
+    private void escolherLegendaPadrao() {
+        legendasLigadas = false;
+        idiomaLegenda = "";
+        if (legendasAtuais == null || legendasAtuais.isEmpty()) return;
+        for (NovelinhasIA.Legenda l : legendasAtuais) {
+            if (l.lang != null && l.lang.toLowerCase(Locale.ROOT).startsWith("pt")) {
+                legendasLigadas = true;
+                idiomaLegenda = l.lang;
+                return;
+            }
+        }
+        idiomaLegenda = legendasAtuais.get(0).lang;
+    }
+
+    private void atualizarBotaoCC() {
+        if (botaoCC == null) return;
+        if (legendasAtuais == null || legendasAtuais.isEmpty()) {
+            botaoCC.setVisibility(View.GONE);
+            return;
+        }
+        botaoCC.setVisibility(View.VISIBLE);
+        int raio = Tela.dp(this, 10);
+        if (legendasLigadas) {
+            botaoCC.setBackground(Tema.forma(Tema.CIANO, raio));
+            botaoCC.setTextColor(Tema.SOBRE_CIANO);
+        } else {
+            botaoCC.setBackground(Tema.forma(0x88000000, raio));
+            botaoCC.setTextColor(Color.WHITE);
+        }
+    }
+
+    private void alternarLegendas() {
+        if (legendasAtuais == null || legendasAtuais.isEmpty()) return;
+        legendasLigadas = !legendasLigadas;
+        if (legendasLigadas && (idiomaLegenda == null || idiomaLegenda.isEmpty())) {
+            idiomaLegenda = legendasAtuais.get(0).lang;
+        }
+        atualizarBotaoCC();
+        aplicarSelecaoLegendas();
+        String aviso = "Legendas desativadas";
+        if (legendasLigadas) {
+            String rotulo = idiomaLegenda;
+            for (NovelinhasIA.Legenda l : legendasAtuais) {
+                if (l.lang.equalsIgnoreCase(idiomaLegenda)) {
+                    rotulo = l.label;
+                    break;
+                }
+            }
+            aviso = "Legendas: " + rotulo;
+        }
+        mostrarAviso(aviso, 1400);
+    }
+
+    private void aplicarSelecaoLegendas() {
+        if (player == null) return;
+        try {
+            TrackSelectionParameters.Builder b = player.getTrackSelectionParameters().buildUpon();
+            if (legendasAtuais == null || legendasAtuais.isEmpty() || !legendasLigadas) {
+                b.setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true);
+            } else {
+                b.setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false);
+                if (idiomaLegenda != null && !idiomaLegenda.isEmpty()) {
+                    b.setPreferredTextLanguage(idiomaLegenda);
+                }
+                b.setSelectUndeterminedTextLanguage(false);
+            }
+            player.setTrackSelectionParameters(b.build());
+        } catch (Exception ignorada) {
+        }
+    }
+
+    private void tocarUrl(String url, List<NovelinhasIA.Legenda> legendas) {
         if (player == null || url == null || url.isEmpty()) return;
-        MediaItem item = MediaItem.fromUri(Uri.parse(url));
+        MediaItem.Builder construtor = new MediaItem.Builder().setUri(Uri.parse(url));
+        if (legendas != null && !legendas.isEmpty()) {
+            List<MediaItem.SubtitleConfiguration> subs = new ArrayList<>();
+            for (NovelinhasIA.Legenda l : legendas) {
+                MediaItem.SubtitleConfiguration.Builder sb =
+                        new MediaItem.SubtitleConfiguration.Builder(Uri.parse(l.url))
+                                .setMimeType(MimeTypes.TEXT_VTT)
+                                .setLanguage(l.lang)
+                                .setLabel(l.label);
+                if (l.lang != null && l.lang.toLowerCase(Locale.ROOT).startsWith("pt")) {
+                    sb.setSelectionFlags(C.SELECTION_FLAG_DEFAULT | C.SELECTION_FLAG_AUTOSELECT);
+                }
+                subs.add(sb.build());
+            }
+            construtor.setSubtitleConfigurations(subs);
+        }
+        MediaItem item = construtor.build();
         if (url.toLowerCase(Locale.ROOT).contains("m3u8")) {
             player.setMediaSource(new HlsMediaSource.Factory(httpFactory).createMediaSource(item));
         } else {
             player.setMediaItem(item);
         }
         player.prepare();
+        aplicarSelecaoLegendas();
         player.setPlayWhenReady(true);
     }
 
@@ -851,7 +980,7 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             capa.setScaleType(ImageView.ScaleType.CENTER_CROP);
             capa.setBackground(Tema.forma(Tema.TRILHO, Tela.dp(this, 8)));
             Tema.arredondar(capa, Tela.dp(this, 8));
-            LogoLoader.get().carregar(poster, capa);
+            CapaLoader.get().carregar(poster, capa);
             cabecalho.addView(capa, new LinearLayout.LayoutParams(
                     Tela.dp(this, 46), Tela.dp(this, 68)));
         }

@@ -213,7 +213,7 @@ final class Novelinhas {
                     for (int i = 0; i < eps.length(); i++) {
                         JSONObject e = eps.optJSONObject(i);
                         if (e == null) continue;
-                        String v = e.optString("video_url", "").trim();
+                        String v = Sanitizador.url(e.optString("video_url", ""));
                         if (v.isEmpty()) continue;
                         ordenados.add(new Ep(e.optInt("number", i + 1), i, v));
                     }
@@ -258,25 +258,21 @@ final class Novelinhas {
         String salvo = LIVROS_TV.get(chave);
         if (salvo != null) return salvo.isEmpty() ? null : salvo;
 
-        String busca = NOVELINHAS_TV + "/wp-json/nv/v1/search?q="
-                + URLEncoder.encode(titulo, "UTF-8");
-        String resposta = getTexto(busca, "application/json", NOVELINHAS_TV + "/");
-        String html = resposta;
+        String href = null;
         try {
-            html = new JSONObject(resposta).optString("html", resposta);
+            href = cardTvPorBusca(titulo, chave);
         } catch (Exception ignorada) {
         }
-
-        Matcher m = CARD_TV.matcher(html);
-        String href = null;
-        while (m.find()) {
-            String trecho = m.group(2);
-            Matcher alt = ALT_TV.matcher(trecho);
-            if (!alt.find()) continue;
-            String nome = desescaparHtml(alt.group(1));
-            if (normalizar(nome).equals(chave)) {
-                href = desescaparHtml(m.group(1));
-                break;
+        if (href == null) {
+            try {
+                href = postTvPorBusca(titulo, chave);
+            } catch (Exception ignorada) {
+            }
+        }
+        if (href == null) {
+            try {
+                href = tvPorSlug(chave);
+            } catch (Exception ignorada) {
             }
         }
         if (href == null || href.isEmpty()) {
@@ -286,9 +282,14 @@ final class Novelinhas {
         if (href.startsWith("//")) href = "https:" + href;
         else if (href.startsWith("/")) href = NOVELINHAS_TV + href;
         if (!href.endsWith("/")) href += "/";
-        String paginaEp = href + "episodio/1/";
-        String pagina = getTexto(paginaEp, "text/html,application/xhtml+xml,*/*;q=0.8",
-                NOVELINHAS_TV + "/");
+        String pagina;
+        try {
+            pagina = getTexto(href + "episodio/1/", "text/html,application/xhtml+xml,*/*;q=0.8",
+                    NOVELINHAS_TV + "/");
+        } catch (Exception erro) {
+            LIVROS_TV.put(chave, "");
+            return null;
+        }
         Matcher eps = EPS_TV.matcher(pagina);
         if (!eps.find()) {
             LIVROS_TV.put(chave, "");
@@ -313,17 +314,77 @@ final class Novelinhas {
         return livro.isEmpty() ? null : livro;
     }
 
+    private static String cardTvPorBusca(String titulo, String chave) throws Exception {
+        String busca = NOVELINHAS_TV + "/wp-json/nv/v1/search?q="
+                + URLEncoder.encode(titulo, "UTF-8");
+        String resposta = getTexto(busca, "application/json", NOVELINHAS_TV + "/");
+        String html = resposta;
+        try {
+            html = new JSONObject(resposta).optString("html", resposta);
+        } catch (Exception ignorada) {
+        }
+        Matcher m = CARD_TV.matcher(html);
+        while (m.find()) {
+            Matcher alt = ALT_TV.matcher(m.group(2));
+            if (!alt.find()) continue;
+            if (normalizar(desescaparHtml(alt.group(1))).equals(chave)) {
+                return desescaparHtml(m.group(1));
+            }
+        }
+        return null;
+    }
+
+    private static String postTvPorBusca(String titulo, String chave) throws Exception {
+        String busca = NOVELINHAS_TV + "/wp-json/wp/v2/posts?search="
+                + URLEncoder.encode(titulo, "UTF-8") + "&per_page=10&_fields=link,title";
+        String resposta = getTexto(busca, "application/json", NOVELINHAS_TV + "/");
+        JSONArray arr = new JSONArray(resposta);
+        for (int i = 0; i < arr.length(); i++) {
+            JSONObject o = arr.optJSONObject(i);
+            if (o == null) continue;
+            JSONObject t = o.optJSONObject("title");
+            String nome = t == null ? o.optString("title", "") : t.optString("rendered", "");
+            if (normalizar(desescaparHtml(nome)).equals(chave)) {
+                return o.optString("link", "");
+            }
+        }
+        return null;
+    }
+
+    private static String tvPorSlug(String chave) {
+        String slug = chave.replace(' ', '-');
+        if (slug.isEmpty()) return null;
+        String[] slugs = {slug, slug + "-2"};
+        for (String s : slugs) {
+            String href = NOVELINHAS_TV + "/" + s + "/";
+            try {
+                String pagina = getTexto(href + "episodio/1/",
+                        "text/html,application/xhtml+xml,*/*;q=0.8", NOVELINHAS_TV + "/");
+                if (EPS_TV.matcher(pagina).find()) return href;
+            } catch (Exception ignorada) {
+            }
+        }
+        return null;
+    }
+
     private static String resolverNovelinhasTv(String livro, int episodio) throws Exception {
-        String url = NOVELINHAS_TV + "/wp-json/nvxrs/v1/play?b="
-                + Uri.encode(livro) + "&e=" + episodio + "&rv=3.9.0";
-        String texto = getTexto(url, "application/json", NOVELINHAS_TV + "/");
-        JSONObject raiz = new JSONObject(texto);
-        if (!raiz.optBoolean("ok", false)) return null;
-        String video = raiz.optString("url", "").trim();
-        if (video.startsWith("//")) video = "https:" + video;
-        else if (video.startsWith("/")) video = NOVELINHAS_TV + video;
-        if (!video.startsWith("http")) return null;
-        return video;
+        String[] apis = {
+                NOVELINHAS_TV + "/wp-json/nvxrs/v1/play?b=",
+                NOVELINHAS_TV + "/wp-json/nv/v1/play?b="
+        };
+        for (String api : apis) {
+            try {
+                String url = api + Uri.encode(livro) + "&e=" + episodio + "&rv=3.9.0";
+                String texto = getTexto(url, "application/json", NOVELINHAS_TV + "/");
+                JSONObject raiz = new JSONObject(texto);
+                if (!raiz.optBoolean("ok", false)) continue;
+                String video = Sanitizador.url(raiz.optString("url", ""));
+                if (!video.startsWith("http")) continue;
+                return video;
+            } catch (Exception ignorada) {
+            }
+        }
+        return null;
     }
 
     private static String baixarTudo() throws Exception {
@@ -471,11 +532,11 @@ final class Novelinhas {
             if (episodios <= 0) return null;
             JSONObject c = new JSONObject();
             c.put("id", id);
-            c.put("title", titulo);
+            c.put("title", Sanitizador.titulo(titulo));
             c.put("poster", proxyPoster(o.optString("poster", "")));
-            c.put("description", o.optString("description", ""));
+            c.put("description", Sanitizador.texto(o.optString("description", "")));
             c.put("audio_type", o.optString("audio_type", ""));
-            c.put("genres", generosCinevs(o.optJSONArray("genres")));
+            c.put("genres", Sanitizador.texto(generosCinevs(o.optJSONArray("genres"))));
             c.put("episodes", episodios);
             return c;
         } catch (Exception erro) {
@@ -507,11 +568,11 @@ final class Novelinhas {
             if (id.isEmpty() || titulo.isEmpty() || eps <= 0) return null;
             JSONObject c = new JSONObject();
             c.put("id", id);
-            c.put("title", titulo);
+            c.put("title", Sanitizador.titulo(titulo));
             c.put("poster", proxyPoster(o.optString("poster", "")));
-            c.put("description", o.optString("synopsis", ""));
+            c.put("description", Sanitizador.texto(o.optString("synopsis", "")));
             c.put("audio_type", o.optString("audio_type", ""));
-            c.put("genres", generosRedeFlix(o.optString("genres_json", "[]")));
+            c.put("genres", Sanitizador.texto(generosRedeFlix(o.optString("genres_json", "[]"))));
             c.put("episodes", eps);
             return c;
         } catch (Exception erro) {
@@ -541,17 +602,14 @@ final class Novelinhas {
         return "null".equals(s) ? "" : s;
     }
 
-    /** Capas do CineVS ficam num host que as vezes recusa o download direto; wsrv.nl serve de proxy. */
+    /** Guarda a capa original; o CapaLoader tenta os proxies e depois o host original. */
     private static String proxyPoster(String poster) {
-        if (poster == null || poster.trim().isEmpty()) return "";
-        String p = poster.trim();
-        if (!p.contains("cineshorts.app")) return p;
-        try {
-            String enc = URLEncoder.encode(p, "UTF-8").replace("+", "%20");
-            return "https://wsrv.nl/?url=" + enc + "&w=400&output=jpeg";
-        } catch (Exception erro) {
-            return p;
+        if (poster == null) return "";
+        String p = Sanitizador.url(poster);
+        if (p.contains("wsrv.nl") && p.endsWith("&output=jpg")) {
+            p = p.substring(0, p.length() - 3) + "jpeg";
         }
+        return p;
     }
 
     private static void anexar(JSONArray destino, JSONArray origem) {
@@ -567,17 +625,18 @@ final class Novelinhas {
         for (int i = 0; i < array.length(); i++) {
             JSONObject o = array.optJSONObject(i);
             if (o == null) continue;
-            String id = o.optString("id", "");
-            String titulo = o.optString("title", "").trim();
+            String id = o.optString("id", "").trim();
+            String titulo = Sanitizador.titulo(o.optString("title", ""));
             int eps = o.optInt("episodes", 0);
             if (id.isEmpty() || titulo.isEmpty() || eps <= 0) continue;
-            String poster = o.optString("poster", "");
+            String poster = Sanitizador.url(o.optString("poster", ""));
             // Corrige o cache antigo que pedia output=jpg (o wsrv devolve 404 nesse caso).
             if (poster.contains("wsrv.nl") && poster.endsWith("&output=jpg")) {
                 poster = poster.substring(0, poster.length() - 3) + "jpeg";
             }
             itens.add(new Item(id, titulo, poster,
-                    o.optString("description", ""), o.optString("genres", ""), eps,
+                    Sanitizador.texto(o.optString("description", "")),
+                    Sanitizador.texto(o.optString("genres", "")), eps,
                     "dubbed".equalsIgnoreCase(o.optString("audio_type", ""))));
         }
         return itens;

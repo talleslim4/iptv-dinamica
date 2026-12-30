@@ -441,7 +441,7 @@ public class NovelinhasActivity extends BaseActivity {
             h.generos.setText(n.generos == null ? "" : n.generos);
             h.badgeIA.setVisibility(Novelinhas.ehIA(n.id) ? View.VISIBLE : View.GONE);
             if (n.poster != null && n.poster.startsWith("http")) {
-                LogoLoader.get().carregar(n.poster, h.capa);
+                CapaLoader.get().carregar(n.poster, h.capa);
             } else {
                 h.capa.setImageDrawable(null);
             }

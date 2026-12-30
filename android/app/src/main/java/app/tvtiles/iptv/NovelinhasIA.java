@@ -20,9 +20,12 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * Novelinhas de IA do Huangguo Drama (huangguodrama.ai), somente as COMPLETAS.
@@ -50,6 +53,19 @@ final class NovelinhasIA {
     private static List<Novelinhas.Item> lista;
     private static long listaEm;
     private static final Map<String, List<String>> VIDEOS = new ConcurrentHashMap<>();
+    private static final Map<String, List<Legenda>> LEGENDAS = new ConcurrentHashMap<>();
+
+    static final class Legenda {
+        final String lang;
+        final String label;
+        final String url;
+
+        Legenda(String lang, String label, String url) {
+            this.lang = lang;
+            this.label = label;
+            this.url = url;
+        }
+    }
 
     private NovelinhasIA() {
     }
@@ -108,7 +124,7 @@ final class NovelinhasIA {
             JSONObject o = itens.optJSONObject(i);
             if (o == null) continue;
             String id = o.optString("id", "").trim();
-            String titulo = o.optString("titulo", "").trim();
+            String titulo = Sanitizador.titulo(o.optString("titulo", ""));
             int eps = o.optInt("episodios", 0);
             if (id.isEmpty() || titulo.isEmpty() || eps <= 0) continue;
             boolean dublada = o.optBoolean("dublada", false)
@@ -116,9 +132,9 @@ final class NovelinhasIA {
             saida.add(new Novelinhas.Item(
                     PREFIXO + id,
                     titulo,
-                    o.optString("capa", ""),
-                    o.optString("sinopse", ""),
-                    o.optString("generos", ""),
+                    Sanitizador.url(o.optString("capa", "")),
+                    Sanitizador.texto(o.optString("sinopse", "")),
+                    Sanitizador.texto(o.optString("generos", "")),
                     eps,
                     dublada));
         }
@@ -131,19 +147,83 @@ final class NovelinhasIA {
         return urls.get(episodio - 1);
     }
 
+    static List<Legenda> legendas(String id, int ep) {
+        String chave = id + "#" + ep;
+        List<Legenda> salvo = LEGENDAS.get(chave);
+        if (salvo != null) return salvo;
+        String[] caminhos = {
+                BASE + "/pt/video/" + Uri.encode(id) + "/" + (ep > 1 ? "ep-" + ep + "/" : ""),
+                BASE + "/video/" + Uri.encode(id) + "/" + (ep > 1 ? "ep-" + ep + "/" : "")
+        };
+        for (String url : caminhos) {
+            try {
+                String html = getTexto(url, "text/html,application/xhtml+xml,*/*;q=0.8", BASE + "/pt/");
+                List<Legenda> lidas = extrairLegendas(html, id);
+                LEGENDAS.put(chave, lidas);
+                return lidas;
+            } catch (Exception ignorada) {
+            }
+        }
+        List<Legenda> vazio = new ArrayList<>();
+        LEGENDAS.put(chave, vazio);
+        return vazio;
+    }
+
+    private static List<Legenda> extrairLegendas(String html, String id) {
+        Map<String, String> mapa = new LinkedHashMap<>();
+        Pattern p = Pattern.compile("/subtitles/" + Pattern.quote(id)
+                + "/[A-Za-z0-9_-]+/([A-Za-z0-9-]+)\\.vtt");
+        Matcher m = p.matcher(html);
+        while (m.find()) {
+            String lang = m.group(1);
+            if (mapa.containsKey(lang)) continue;
+            mapa.put(lang, Sanitizador.url("https://huangguodrama.ai" + m.group(0)));
+        }
+        List<Legenda> lista = new ArrayList<>();
+        for (Map.Entry<String, String> e : mapa.entrySet()) {
+            lista.add(new Legenda(e.getKey(), Sanitizador.langLabel(e.getKey()), e.getValue()));
+        }
+        Collections.sort(lista, new Comparator<Legenda>() {
+            @Override
+            public int compare(Legenda a, Legenda b) {
+                boolean pa = a.lang.toLowerCase().startsWith("pt");
+                boolean pb = b.lang.toLowerCase().startsWith("pt");
+                if (pa != pb) return pa ? -1 : 1;
+                return a.lang.compareToIgnoreCase(b.lang);
+            }
+        });
+        return lista;
+    }
+
     private static List<String> videos(String id) throws Exception {
         List<String> salvo = VIDEOS.get(id);
         if (salvo != null) return salvo;
-        String html = getTexto(BASE + "/pt/video/" + Uri.encode(id) + "/",
-                "text/html,application/xhtml+xml,*/*;q=0.8", BASE + "/pt/");
+        String html = null;
+        Exception ultimo = null;
+        String[] caminhos = {
+                BASE + "/pt/video/" + Uri.encode(id) + "/",
+                BASE + "/video/" + Uri.encode(id) + "/"
+        };
+        for (String url : caminhos) {
+            try {
+                html = getTexto(url, "text/html,application/xhtml+xml,*/*;q=0.8", BASE + "/pt/");
+                break;
+            } catch (Exception erro) {
+                ultimo = erro;
+            }
+        }
+        if (html == null) {
+            if (ultimo != null) throw ultimo;
+            throw new IOException("Pagina indisponivel");
+        }
+        LEGENDAS.put(id + "#1", extrairLegendas(html, id));
         JSONArray eps = extrairEpisodios(html);
         if (eps == null) throw new IOException("Episodios nao encontrados");
         List<Ep> ordenados = new ArrayList<>();
         for (int i = 0; i < eps.length(); i++) {
             JSONObject e = eps.optJSONObject(i);
             if (e == null) continue;
-            String video = e.optString("video", "").trim();
-            if (video.startsWith("//")) video = "https:" + video;
+            String video = Sanitizador.url(e.optString("video", ""));
             if (!video.startsWith("http")) continue;
             ordenados.add(new Ep(e.optInt("n", i + 1), i, video));
         }

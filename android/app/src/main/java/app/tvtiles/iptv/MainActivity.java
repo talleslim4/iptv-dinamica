@@ -81,6 +81,9 @@ public class MainActivity extends BaseActivity {
     /** Filmes, Séries, Infantil e Minha lista em fileiras. */
     private android.widget.ScrollView telaPrateleira;
     private Section prateleiraMontada;
+    /** Ajustes na mesma tela (rail continua disponível). */
+    private android.widget.ScrollView telaAjustes;
+    private android.widget.Button botaoCentral;
     /** "Todos de A a Z": índice de letras em cima da grade de capas. */
     private LinearLayout painelAZ;
     private LinearLayout letrasAZ;
@@ -251,6 +254,9 @@ public class MainActivity extends BaseActivity {
         telaPrateleira.setFillViewport(true);
         direita.addView(telaPrateleira, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        montarTelaAjustes();
+        direita.addView(telaAjustes, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         corpo.addView(direita, new LinearLayout.LayoutParams(
                 0, ViewGroup.LayoutParams.MATCH_PARENT, 1f));
 
@@ -305,7 +311,9 @@ public class MainActivity extends BaseActivity {
                 telaPrateleira.requestFocus(View.FOCUS_RIGHT);
             } else if (secao.esGrade) {
                 gradeFilmes.requestFocus();
-            } else if (!secao.esAjustes && !secao.esBusca && !secao.esNovelinhas) {
+            } else if (secao.esAjustes) {
+                if (botaoCentral != null) botaoCentral.requestFocus();
+            } else if (!secao.esBusca && !secao.esNovelinhas) {
                 listaCanais.requestFocus();
             }
         });
@@ -1043,7 +1051,8 @@ public class MainActivity extends BaseActivity {
         secaoAtual = posicao;
 
         esconderTelas(secao.esAoVivo ? gradeAoVivo : secao.esPrateleira ? telaPrateleira
-                : secao.esInicio ? telaInicio : null);
+                : secao.esInicio ? telaInicio
+                : secao.esAjustes ? telaAjustes : null);
         if (secao.esAoVivo) {
             status.setVisibility(View.GONE);
             gradeAoVivo.setVisibility(View.VISIBLE);
@@ -1085,6 +1094,11 @@ public class MainActivity extends BaseActivity {
             }
             return;
         }
+        if (secao.esAjustes) {
+            status.setVisibility(View.GONE);
+            telaAjustes.setVisibility(View.VISIBLE);
+            return;
+        }
         if (secao.esGrade) {
             status.setVisibility(View.GONE);
             painelAZ.setVisibility(View.VISIBLE);
@@ -1122,18 +1136,6 @@ public class MainActivity extends BaseActivity {
             return;
         }
 
-        if (secao.esAjustes) {
-            if (abrirAcoes) {
-                startActivity(new Intent(this, AjustesActivity.class));
-                overridePendingTransition(0, 0); // mesmo rail: sem animação parece a mesma tela
-            } else {
-                status.setVisibility(View.VISIBLE);
-                status.setText("Pressione OK para abrir os ajustes");
-                listaCanais.setAdapter(new ChannelAdapter(this, new ArrayList<>()));
-            }
-            return;
-        }
-
         if (secao.esEventos) {
             mostrarAgenda();
             return;
@@ -1165,12 +1167,45 @@ public class MainActivity extends BaseActivity {
     }
 
     /** ``manter`` fica como está: escondê-la, mesmo por um instante, derrubaria o foco dela. */
+    private void montarTelaAjustes() {
+        telaAjustes = new android.widget.ScrollView(this);
+        telaAjustes.setBackgroundColor(Tema.MARINHO);
+        telaAjustes.setVerticalScrollBarEnabled(false);
+        telaAjustes.setFillViewport(true);
+        telaAjustes.setVisibility(View.GONE);
+        LinearLayout corpo = new LinearLayout(this);
+        corpo.setOrientation(LinearLayout.VERTICAL);
+        corpo.setPadding(Tema.margemX(this), Tema.margemY(this), Tema.margemX(this), Tema.margemY(this));
+        corpo.addView(Tema.texto(this, "Ajustes", 26, Tema.TEXTO, Tema.display(this)));
+        TextView dica = Tema.texto(this,
+                "Segure OK num canal, filme ou série para guardar na Minha lista.",
+                16, Tema.TEXTO_2, Tema.corpo(this));
+        dica.setPadding(0, Tela.dp(this, 10), 0, Tela.dp(this, 26));
+        corpo.addView(dica);
+        botaoCentral = new android.widget.Button(this);
+        botaoCentral.setText("Central de atualizações");
+        botaoCentral.setAllCaps(false);
+        botaoCentral.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        botaoCentral.setTypeface(Tema.forte(this));
+        botaoCentral.setTextColor(Tema.textoBotao(false));
+        botaoCentral.setBackground(Tema.fundoBotao(this, false));
+        botaoCentral.setFocusable(true);
+        botaoCentral.setFocusableInTouchMode(false);
+        botaoCentral.setPadding(Tela.dp(this, 18), Tela.dp(this, 9), Tela.dp(this, 18), Tela.dp(this, 9));
+        botaoCentral.setOnClickListener(v -> startActivity(new Intent(this, CentralActivity.class)));
+        corpo.addView(botaoCentral, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        telaAjustes.addView(corpo, new android.widget.ScrollView.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+    }
+
     private void esconderTelas(View manter) {
         if (manter != telaInicio) telaInicio.setVisibility(View.GONE);
         listaCanais.setVisibility(View.GONE);
         painelAZ.setVisibility(View.GONE);
         if (manter != gradeAoVivo) gradeAoVivo.setVisibility(View.GONE);
         if (manter != telaPrateleira) telaPrateleira.setVisibility(View.GONE);
+        if (telaAjustes != null && manter != telaAjustes) telaAjustes.setVisibility(View.GONE);
         azAberto = null;
     }
 
