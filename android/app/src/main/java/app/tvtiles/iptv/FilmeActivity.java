@@ -10,6 +10,7 @@ import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 
 import java.util.ArrayList;
@@ -73,37 +74,48 @@ public class FilmeActivity extends BaseActivity {
     }
 
     private void montar() {
+        boolean compacto = getResources().getConfiguration().smallestScreenWidthDp < 500;
         FrameLayout raiz = new FrameLayout(this);
         raiz.setBackgroundColor(Tema.MARINHO);
         fundo(raiz, canal.logo, -1);
 
+        // No celular em paisagem a tela e baixa (393 dp): o conteudo rola e fica mais compacto
+        // para o botao de idioma (Dublado/Legendado) nunca ficar cortado embaixo.
+        ScrollView rolagem = new ScrollView(this);
+        rolagem.setFillViewport(true);
+        rolagem.setVerticalScrollBarEnabled(false);
+        rolagem.setClipToPadding(false);
+        raiz.addView(rolagem, new FrameLayout.LayoutParams(-1, -1));
+
         LinearLayout coluna = new LinearLayout(this);
         coluna.setOrientation(LinearLayout.VERTICAL);
-        coluna.setPadding(Tema.margemX(this), Tema.margemY(this), 0, Tema.margemY(this));
-        raiz.addView(coluna, new FrameLayout.LayoutParams(dp(600), -1));
+        coluna.setPadding(Tema.margemX(this), dp(compacto ? 14 : 27), 0, dp(compacto ? 12 : 27));
+        rolagem.addView(coluna, new ScrollView.LayoutParams(dp(compacto ? 560 : 600), -1));
 
         coluna.addView(Tema.voltar(this, v -> finish()), new LinearLayout.LayoutParams(-2, -2));
 
-        // O bloco do título fica centrado na altura que sobra.
+        // O bloco do titulo fica centrado na altura que sobra.
         coluna.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1f));
         cabecalho(this, coluna, canal, qualidade(canal));
 
         botoes = new LinearLayout(this);
         LinearLayout.LayoutParams lpB = new LinearLayout.LayoutParams(-2, -2);
-        lpB.topMargin = dp(20);
+        lpB.topMargin = dp(compacto ? 10 : 20);
         coluna.addView(botoes, lpB);
         montarBotoes();
 
-        TextView tituloVersao = Tema.texto(this, "Idioma de reprodução", 14, Tema.TEXTO_2, Tema.forte(this));
-        tituloVersao.setPadding(0, dp(24), 0, dp(8));
+        TextView tituloVersao = Tema.texto(this, "Idioma de reprodução", compacto ? 13 : 14, Tema.TEXTO_2, Tema.forte(this));
+        tituloVersao.setPadding(0, dp(compacto ? 12 : 24), 0, dp(compacto ? 4 : 8));
         coluna.addView(tituloVersao);
         versoes = new LinearLayout(this);
         coluna.addView(versoes);
         montarVersoes();
         coluna.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1f));
 
-        coluna.addView(Tema.texto(this, "Se uma transmissão oscilar, o app troca automaticamente "
-                + "para a melhor opção disponível.", 13, Tema.TEXTO_2, Tema.corpo(this)));
+        TextView rodape = Tema.texto(this, "Se uma transmissão oscilar, o app troca automaticamente "
+                + "para a melhor opção disponível.", compacto ? 12 : 13, Tema.TEXTO_2, Tema.corpo(this));
+        rodape.setPadding(0, dp(compacto ? 8 : 0), dp(24), 0);
+        coluna.addView(rodape);
 
         setContentView(raiz);
         if (botoes.getChildCount() > 0) botoes.getChildAt(0).requestFocus();
@@ -129,6 +141,7 @@ public class FilmeActivity extends BaseActivity {
 
     /** Selos, título, "2026 · Drama, História · ★ 7.4" e sinopse. Vale para filme e série. */
     static void cabecalho(android.content.Context ctx, LinearLayout coluna, Channel c, String qualidade) {
+        boolean compacto = ctx.getResources().getConfiguration().smallestScreenWidthDp < 500;
         String[] f = CatalogoRemoto.ficha(c);
         LinearLayout selos = new LinearLayout(ctx);
         LinearLayout.LayoutParams vao = new LinearLayout.LayoutParams(-2, -2);
@@ -140,10 +153,10 @@ public class FilmeActivity extends BaseActivity {
         }
         if (selos.getChildCount() > 0) coluna.addView(selos);
 
-        TextView titulo = Tema.texto(ctx, Poster.semAno(c.name), 36, Tema.TEXTO, Tema.display(ctx));
+        TextView titulo = Tema.texto(ctx, Poster.semAno(c.name), compacto ? 26 : 36, Tema.TEXTO, Tema.display(ctx));
         titulo.setMaxLines(2);
         titulo.setEllipsize(TextUtils.TruncateAt.END);
-        titulo.setPadding(0, Tela.dp(ctx, 8), 0, Tela.dp(ctx, 5));
+        titulo.setPadding(0, Tela.dp(ctx, compacto ? 4 : 8), 0, Tela.dp(ctx, compacto ? 2 : 5));
         coluna.addView(titulo);
 
         String dados = Poster.dados(c, 3);
@@ -157,11 +170,11 @@ public class FilmeActivity extends BaseActivity {
         }
         if (!dados.isEmpty()) coluna.addView(Tema.umaLinha(Tema.texto(ctx, dados, 15, Tema.TEXTO_2, Tema.forte(ctx))));
 
-        TextView resumo = Tema.texto(ctx, "", 15, Tema.TEXTO, Tema.corpo(ctx));
-        resumo.setMaxLines(4);
+        TextView resumo = Tema.texto(ctx, "", compacto ? 13 : 15, Tema.TEXTO, Tema.corpo(ctx));
+        resumo.setMaxLines(compacto ? 3 : 4);
         resumo.setEllipsize(TextUtils.TruncateAt.END);
-        resumo.setLineSpacing(Tela.dp(ctx, 3), 1f);
-        resumo.setPadding(0, Tela.dp(ctx, 12), 0, 0);
+        resumo.setLineSpacing(Tela.dp(ctx, compacto ? 1 : 3), 1f);
+        resumo.setPadding(0, Tela.dp(ctx, compacto ? 6 : 12), Tela.dp(ctx, 18), 0);
         coluna.addView(resumo);
         CatalogoRemoto.sinopse(c, resumo);
     }
