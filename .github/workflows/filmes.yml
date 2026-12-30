@@ -9,6 +9,7 @@ on:
     paths:
       - 'gerar_filmes.py'
       - 'gerar_m3u_filmes.py'
+      - 'enriquecer_saimo_api.py'
       - 'ocultos.py'
       - 'medir_qualidade.py'
       - '.github/workflows/filmes.yml'
@@ -45,6 +46,11 @@ jobs:
       - name: Gerar M3U8 próprio e espelho bruto de filmes e séries
         timeout-minutes: 15
         run: python gerar_m3u_filmes.py saida
+      # Usa os IDs do TMDB que já vêm no fichas.txt para pôr a API do Saimo novo
+      # (R2) como primeira fonte de cada filme e episódio; se não houver lá, cai
+      # para os servidores antigos.
+      - name: Acrescentar fontes da API do Saimo (filmes e séries)
+        run: python enriquecer_saimo_api.py saida
       - name: Publicar no ramo filmes
         run: |
           cd saida
