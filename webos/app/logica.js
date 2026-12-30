@@ -481,20 +481,22 @@
   }
   /* Links do episódio: códigos primeiro (servidores sem limite), depois os diretos. */
   function resolverLinks(valor, bases) {
-    var porCodigo = [], diretos = [];
+    // Mantem a ordem do arquivo: a API do Saimo (link direto) vem primeiro; os codigos
+    // continuam na ordem em que o espelho mandou, sem empurrar os diretos para o fim.
+    var saida = [];
+    function juntar(url) { if (url && saida.indexOf(url) < 0) saida.push(url); }
     String(valor || '').split(',').forEach(function (parte) {
       var p = parte.trim();
       if (!p) return;
-      if (/^https?:\/\//i.test(p)) { if (diretos.indexOf(p) < 0) diretos.push(p); return; }
+      if (/^https?:\/\//i.test(p)) { juntar(p); return; }
       var dois = p.indexOf(':');
       if (dois <= 0) return;
       var base = bases ? bases[p.slice(0, dois)] : null, id = p.slice(dois + 1);
       if (!base || !id) return;
       if (id.slice(id.lastIndexOf('/') + 1).indexOf('.') < 0) id += '.mp4';
-      var url = base + id;
-      if (porCodigo.indexOf(url) < 0) porCodigo.push(url);
+      juntar(base + id);
     });
-    return porCodigo.concat(diretos);
+    return saida;
   }
   /* series-LETRA-PARTE.txt: blocos "@Título[TAB ano]" e linhas "temporada TAB episódio TAB dub|leg TAB links". */
   function chaveTitulo(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
