@@ -306,32 +306,45 @@ final class Inicio {
         if (itens.isEmpty()) return;
         if (destaque >= itens.size()) destaque = 0;
 
+        // No celular em paisagem a tela e menor (873x393 dp): banner compacto para nao
+        // sobrepor os cartoes aos botoes nem cortar titulo/sinopse. Na TV fica como era.
+        boolean compacto = ctx.getResources().getConfiguration().smallestScreenWidthDp < 500;
+        float densidade = ctx.getResources().getDisplayMetrics().density;
+        int larguraTelaDp = Math.round(ctx.getResources().getDisplayMetrics().widthPixels / densidade);
+        int larguraBannerDp = Math.max(320, larguraTelaDp - SectionAdapter.LARGURA_DP
+                - 2 * 36 - 1); // rail + margens de 36 dp + divisoria
+        int cartaoLarguraDp = compacto ? 78 : 114;
+        int seletorLarguraDp = itens.size() * (cartaoLarguraDp + 6);
+        int textosLarguraDp = compacto
+                ? Math.max(235, larguraBannerDp - seletorLarguraDp - 24) : 400;
+        int alturaBannerDp = compacto ? 260 : 318;
+
         int raio = Tema.raioPainel(ctx);
         FrameLayout quadro = new FrameLayout(ctx);
         quadro.setBackground(Tema.forma(Tema.RAIL, raio));
         quadro.setForeground(Tema.forma(ctx, 0, raio, Tema.CONTORNO, 1));
         Tema.arredondar(quadro, raio);
-        LinearLayout.LayoutParams lq = new LinearLayout.LayoutParams(-1, Tela.dp(ctx, 318));
+        LinearLayout.LayoutParams lq = new LinearLayout.LayoutParams(-1, Tela.dp(ctx, alturaBannerDp));
         lq.leftMargin = Tema.margemX(ctx);
         lq.rightMargin = Tema.margemX(ctx);
         coluna.addView(quadro, lq);
 
         final ImageView arte = new ArteTopo(ctx);
-        quadro.addView(arte, new FrameLayout.LayoutParams(Tela.dp(ctx, 450), -1, Gravity.END));
+        quadro.addView(arte, new FrameLayout.LayoutParams(Tela.dp(ctx, compacto ? 260 : 450), -1, Gravity.END));
         View veuLado = new View(ctx);
         veuLado.setBackground(Tema.veu(GradientDrawable.Orientation.LEFT_RIGHT, Tema.RAIL));
-        FrameLayout.LayoutParams lv = new FrameLayout.LayoutParams(Tela.dp(ctx, 290), -1, Gravity.END);
-        lv.rightMargin = Tela.dp(ctx, 162);
+        FrameLayout.LayoutParams lv = new FrameLayout.LayoutParams(Tela.dp(ctx, compacto ? 160 : 290), -1, Gravity.END);
+        lv.rightMargin = Tela.dp(ctx, compacto ? 60 : 162);
         quadro.addView(veuLado, lv);
         View veuBaixo = new View(ctx);
         veuBaixo.setBackground(Tema.veu(GradientDrawable.Orientation.BOTTOM_TOP, Tema.RAIL));
-        quadro.addView(veuBaixo, new FrameLayout.LayoutParams(-1, Tela.dp(ctx, 150), Gravity.BOTTOM));
+        quadro.addView(veuBaixo, new FrameLayout.LayoutParams(-1, Tela.dp(ctx, compacto ? 90 : 150), Gravity.BOTTOM));
 
-        int p = Tela.dp(ctx, 24);
+        int p = Tela.dp(ctx, compacto ? 16 : 24);
         LinearLayout textos = new LinearLayout(ctx);
         textos.setOrientation(LinearLayout.VERTICAL);
         textos.setPadding(p, p, 0, p);
-        quadro.addView(textos, new FrameLayout.LayoutParams(Tela.dp(ctx, 400), -1));
+        quadro.addView(textos, new FrameLayout.LayoutParams(Tela.dp(ctx, textosLarguraDp), -1));
         LinearLayout selos = new LinearLayout(ctx);
         selos.setGravity(Gravity.CENTER_VERTICAL);
         final TextView lancamento = Tema.selo(ctx, "", Tema.CIANO, Tema.SOBRE_CIANO);
@@ -340,22 +353,22 @@ final class Inicio {
         qualidade.setPadding(Tela.dp(ctx, 9), 0, 0, 0);
         selos.addView(qualidade);
         textos.addView(selos);
-        final TextView titulo = Tema.texto(ctx, "", 34, Tema.TEXTO, Tema.display(ctx));
+        final TextView titulo = Tema.texto(ctx, "", compacto ? 24 : 34, Tema.TEXTO, Tema.display(ctx));
         titulo.setMaxLines(2);
         titulo.setEllipsize(TextUtils.TruncateAt.END);
-        titulo.setPadding(0, Tela.dp(ctx, 9), 0, Tela.dp(ctx, 6));
+        titulo.setPadding(0, Tela.dp(ctx, compacto ? 4 : 9), 0, Tela.dp(ctx, compacto ? 3 : 6));
         textos.addView(titulo);
         final TextView dados = Tema.umaLinha(Tema.texto(ctx, "", 14, Tema.TEXTO_2, Tema.forte(ctx)));
         textos.addView(dados);
-        final TextView sinopse = Tema.texto(ctx, "", 14, Tema.TEXTO_2, Tema.corpo(ctx));
-        sinopse.setMaxLines(3);
+        final TextView sinopse = Tema.texto(ctx, "", compacto ? 12 : 14, Tema.TEXTO_2, Tema.corpo(ctx));
+        sinopse.setMaxLines(compacto ? 4 : 3);
         sinopse.setEllipsize(TextUtils.TruncateAt.END);
-        sinopse.setPadding(0, Tela.dp(ctx, 8), 0, 0);
+        sinopse.setPadding(0, Tela.dp(ctx, compacto ? 4 : 8), 0, 0);
         textos.addView(sinopse);
         textos.addView(new View(ctx), new LinearLayout.LayoutParams(-1, 0, 1f));
 
         LinearLayout botoes = new LinearLayout(ctx);
-        final TextView assistir = Tema.botao(ctx, R.drawable.ic_play, "Assistir agora", true, v -> {
+        final TextView assistir = Tema.botao(ctx, R.drawable.ic_play, compacto ? "Assistir" : "Assistir agora", true, v -> {
             FilmeActivity.filme = itens.get(destaque);
             ctx.startActivity(new android.content.Intent(ctx, FilmeActivity.class)
                     .putExtra(FilmeActivity.EXTRA_TOCAR, true));
@@ -371,15 +384,16 @@ final class Inicio {
 
         LinearLayout seletor = new LinearLayout(ctx);
         seletor.setOrientation(LinearLayout.VERTICAL);
-        TextView rotulo = Tema.texto(ctx, "Mais lançamentos em destaque", 12, Tema.TEXTO_2, Tema.forte(ctx));
+        TextView rotulo = Tema.texto(ctx, compacto ? "Mais lançamentos" : "Mais lançamentos em destaque",
+                12, Tema.TEXTO_2, Tema.forte(ctx));
         rotulo.setGravity(Gravity.END);
         rotulo.setPadding(0, 0, 0, Tela.dp(ctx, 6));
         seletor.addView(rotulo, new LinearLayout.LayoutParams(-1, -2));
         final LinearLayout cartoes = new LinearLayout(ctx);
         seletor.addView(cartoes);
         FrameLayout.LayoutParams ls = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.END);
-        ls.rightMargin = Tela.dp(ctx, 16);
-        ls.bottomMargin = Tela.dp(ctx, 18);
+        ls.rightMargin = Tela.dp(ctx, compacto ? 12 : 16);
+        ls.bottomMargin = Tela.dp(ctx, compacto ? 12 : 18);
         if (itens.size() > 1) quadro.addView(seletor, ls);
 
         final Runnable pintar = () -> {
@@ -394,7 +408,7 @@ final class Inicio {
             qualidade.setText(q);
             CatalogoRemoto.sinopse(c, sinopse);
             boolean fav = Preferencias.ehFavorito(ctx, c.name);
-            lista.setText(fav ? "Na minha lista" : "Minha lista");
+            lista.setText(fav ? (compacto ? "Na lista" : "Na minha lista") : "Minha lista");
             Tema.icone(lista, fav ? R.drawable.ic_certo : R.drawable.ic_mais, lista.getTextColors(), 18);
             LogoLoader.get().carregar(LogoLoader.grande(c.logo), arte);
             for (int i = 0; i < cartoes.getChildCount(); i++) {
@@ -411,7 +425,7 @@ final class Inicio {
             final int qual = i;
             LinearLayout cartao = new LinearLayout(ctx);
             cartao.setGravity(Gravity.CENTER_VERTICAL);
-            int m = Tela.dp(ctx, 6);
+            int m = Tela.dp(ctx, compacto ? 4 : 6);
             cartao.setPadding(m, m, m, m);
             cartao.setFocusable(true);
             cartao.setClickable(true);
@@ -419,12 +433,14 @@ final class Inicio {
             mini.setScaleType(ImageView.ScaleType.CENTER_CROP);
             Tema.arredondar(mini, Tela.dp(ctx, 5));
             LogoLoader.get().carregar(itens.get(i).logo, mini);
-            cartao.addView(mini, new LinearLayout.LayoutParams(Tela.dp(ctx, 28), Tela.dp(ctx, 42)));
-            TextView nome = Tema.texto(ctx, Poster.semAno(itens.get(i).name), 12, Tema.TEXTO, Tema.forte(ctx));
+            cartao.addView(mini, new LinearLayout.LayoutParams(Tela.dp(ctx, compacto ? 20 : 28),
+                    Tela.dp(ctx, compacto ? 30 : 42)));
+            TextView nome = Tema.texto(ctx, Poster.semAno(itens.get(i).name), compacto ? 10 : 12,
+                    Tema.TEXTO, Tema.forte(ctx));
             nome.setMaxLines(2);
             nome.setEllipsize(TextUtils.TruncateAt.END);
             LinearLayout.LayoutParams ln = new LinearLayout.LayoutParams(0, -2, 1f);
-            ln.leftMargin = Tela.dp(ctx, 7);
+            ln.leftMargin = Tela.dp(ctx, compacto ? 5 : 7);
             cartao.addView(nome, ln);
             cartao.setOnFocusChangeListener((v, foco) -> {
                 if (!foco) return;
@@ -438,8 +454,8 @@ final class Inicio {
                 FilmeActivity.filme = itens.get(qual);
                 ctx.startActivity(new android.content.Intent(ctx, FilmeActivity.class));
             });
-            LinearLayout.LayoutParams lc = new LinearLayout.LayoutParams(Tela.dp(ctx, 114), -2);
-            if (i > 0) lc.leftMargin = Tela.dp(ctx, 6);
+            LinearLayout.LayoutParams lc = new LinearLayout.LayoutParams(Tela.dp(ctx, cartaoLarguraDp), -2);
+            if (i > 0) lc.leftMargin = Tela.dp(ctx, compacto ? 4 : 6);
             cartoes.addView(cartao, lc);
         }
         // Subir de uma fileira para o banner mostra o banner inteiro, não só os botões.

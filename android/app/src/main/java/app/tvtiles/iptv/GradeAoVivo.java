@@ -134,7 +134,10 @@ final class GradeAoVivo extends LinearLayout {
             t.setOnFocusChangeListener((v, foco) -> {
                 if (foco && qual != abaAtual) escolher(qual);
             });
-            t.setOnClickListener(v -> lista.requestFocus());
+            t.setOnClickListener(v -> {
+                if (qual != abaAtual) escolher(qual);
+                lista.requestFocus();
+            });
             LayoutParams lp = new LayoutParams(-2, -2);
             lp.rightMargin = Tela.dp(getContext(), 6);
             abas.addView(t, lp);
