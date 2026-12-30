@@ -40,6 +40,10 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
   }
   function gravar(chave, v) { try { localStorage.setItem(chave, JSON.stringify(v)); } catch (e) { /* cheio */ } }
   function baixar(url, ok, falha, ms) {
+    // Listas/episodios do nosso repositorio sempre frescos (o CDN do GitHub guarda ~5 min).
+    if (/^https?:\/\/(raw\.githubusercontent\.com\/talleslim4\/iptv-dinamica|talleslim4\.github\.io\/iptv-dinamica)\//i.test(url)) {
+      url += (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + Date.now();
+    }
     var x = new XMLHttpRequest();
     x.open('GET', url, true);
     x.timeout = ms || 45000;
