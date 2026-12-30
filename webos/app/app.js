@@ -1017,7 +1017,7 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
   /* ------------------------------------------------------------ player */
   var P = (function () {
     var tela = $('player'), video, hls, item, ep, lista = [], fontes = [], k = 0, tentadas = 0, vivo = false, comecou = false, manual = false;
-    var avAtivo = false, avPronto = false, avPausou = false, avPos = 0, avDur = 0, avTimer = null, avFallbackHtml = false;
+    var avAtivo = false, avPronto = false, avPausou = false, avPos = 0, avDur = 0, avTimer = null, avFallbackHtml = false, avUrlAtual = '';
     var tLimite, tBarra, tFaixa, tZap, tBusca, alvoBusca = null, passos = 0, ultimaGravacao = 0, vez = 0, focoP;
     var pc, tit, sub, tm, bar, dica, faixa;
     var sondas = {}, pedidosSonda = {}, ultimoErro = 0, pausado = false, espera = null;
@@ -1285,8 +1285,22 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
       avisar(texto, 0);
       consertos = 0; doJs = false; desde = 0;
       if (vivo) return abrirFonte(f.url, pos, forcado, minha);
-      if (temAvplay()) return abrirFonte(f.url, pos, forcado, minha);
+      // O AVPlay da Samsung nao segue o redirecionamento 302 da API do Saimo (API -> R2).
+      // Primeiro a sondagem XHR acha o endereco final (assinado) e so entao o AVPlay abre o MP4 direto.
       sondarTodas();
+      if (temAvplay()) {
+        var ca = sondaFresca(f.url);
+        if (ca) {
+          if (ca.estado === 'ruim') { ultimoErro = ca.motivo === 'tempo' ? -1 : 4; return falhou(); }
+          return abrirFonte(ca.estado === 'ok' && ca.url ? ca.url : f.url, pos, forcado, minha);
+        }
+        sondar(f.url, function (ra) {
+          if (minha !== vez || !aberto() || manual === 'fim') return;
+          if (ra.estado === 'ruim') { ultimoErro = ra.motivo === 'tempo' ? -1 : 4; return falhou(); }
+          abrirFonte(ra.estado === 'ok' && ra.url ? ra.url : f.url, pos, forcado, minha);
+        });
+        return;
+      }
       var c = sondaFresca(f.url);
       if (c) {
         if (c.estado === 'ruim') { ultimoErro = c.motivo === 'tempo' ? -1 : 4; return falhou(); }
@@ -1322,6 +1336,7 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
       pararAv();
       if (!av) return abrirHtml(url, pos, forcado, minha);
       avAtivo = true; avPronto = false; avPausou = false; avPos = pos || 0; avDur = 0;
+      avUrlAtual = url || '';
       ultimoErro = 0; if (video) video._erro = false; podeTrocar = false; reserva = false; trocouModo = false; inicio = Date.now();
       marcarAvplay(true);
       limite(vivo ? 15000 : 10000);
@@ -1397,7 +1412,7 @@ function marcarAvplay(ativo) { try { document.documentElement.classList[ativo ? 
       pararAv();
       if (eraAv && !comecou && !avFallbackHtml) {
         avFallbackHtml = true; ultimoErro = 0;
-        return abrirHtml(fontes[k].url, alvoInicial, true, vez);
+        return abrirHtml(avUrlAtual || fontes[k].url, alvoInicial, true, vez);
       }
       // Guarda onde o AVPlay estava para a proxima fonte continuar do mesmo ponto.
       if (!vivo && posAntes) alvoInicial = posAntes;

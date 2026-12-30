@@ -2,6 +2,8 @@ name: Atualizar playlist IPTV
 on:
   workflow_dispatch:
   push:
+    tags-ignore:
+      - '**'
     paths:
       - 'input/canais.m3u'
       - 'sources.json'
