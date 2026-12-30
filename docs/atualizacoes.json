@@ -5,10 +5,10 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 44,
-      "rotulo": "1.10.5",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.10.5/canais-tv-1.10.5.apk",
-      "notas": "RedeFlix como fonte reserva de filmes e series; nova aba Novelinhas (API direta da RedeFlix) com player vertical e retomada; toque na temporada troca os episodios no celular."
+      "versao": 45,
+      "rotulo": "1.11.0",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.11.0/canais-tv-1.11.0.apk",
+      "notas": "Novelinhas pela API publica do CineVS (MP4 direto) e reserva no novelinhas.tv (HLS); catalogo e player de novelinhas em modo retrato (vertical), somente nessas telas."
     },
     {
       "id": "launcher",
