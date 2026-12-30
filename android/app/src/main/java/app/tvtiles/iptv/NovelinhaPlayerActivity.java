@@ -293,12 +293,15 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                     }
                 } else if (estado == Player.STATE_BUFFERING) {
                     if (rodaBuffer != null) rodaBuffer.setVisibility(View.VISIBLE);
+                    relogio.removeCallbacks(bufferDemorado);
+                    relogio.postDelayed(bufferDemorado, 20000);
                     if (!erroAtual && status.getVisibility() != View.VISIBLE) {
                         status.setText("Carregando...");
                         status.setVisibility(View.VISIBLE);
                     }
                 } else if (rodaBuffer != null) {
                     rodaBuffer.setVisibility(View.GONE);
+                    relogio.removeCallbacks(bufferDemorado);
                 }
                 atualizarBotaoPausa();
             }
@@ -584,6 +587,14 @@ public class NovelinhaPlayerActivity extends BaseActivity {
         status.setBackground(Tema.forma(0xCC000000, Tela.dp(this, 14)));
         status.setPadding(Tela.dp(this, 18), Tela.dp(this, 12), Tela.dp(this, 18), Tela.dp(this, 12));
         status.setVisibility(View.GONE);
+        status.setClickable(true);
+        status.setOnClickListener(v -> {
+            if (!erroAtual) return;
+            erroAtual = false;
+            carregando = false;
+            status.setVisibility(View.GONE);
+            carregarEpisodio(atualEp);
+        });
         raiz.addView(status, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
     }
@@ -1163,6 +1174,18 @@ public class NovelinhaPlayerActivity extends BaseActivity {
                             }).start();
                 }).start();
     }
+
+    /** Loader não gira pra sempre: 20s carregando vira erro com saída. */
+    private final Runnable bufferDemorado = () -> {
+        if (player == null || player.getPlaybackState() != Player.STATE_BUFFERING) return;
+        erroAtual = true;
+        carregando = false;
+        if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
+        status.setText("Demorou demais para carregar.\n"
+                + "Pode ser a internet ou a fonte deste episódio.\n"
+                + "Toque aqui para tentar de novo.");
+        status.setVisibility(View.VISIBLE);
+    };
 
     private void trocarEpisodioAnimado(int delta) {
         int novo = atualEp + delta;
