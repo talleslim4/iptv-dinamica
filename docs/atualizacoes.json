@@ -5,9 +5,9 @@
       "id": "canais",
       "nome": "MINHA TV",
       "pacote": "app.tvtiles.iptv",
-      "versao": 58,
-      "rotulo": "1.19.1",
-      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.19.1/canais-tv-1.19.1.apk",
+      "versao": 59,
+      "rotulo": "1.19.2",
+      "apk": "https://github.com/talleslim4/iptv-dinamica/releases/download/app-v1.19.2/canais-tv-1.19.2.apk",
       "notas": "Downloads offline de filmes, temporadas de séries e novelinhas para assistir sem internet; primeiro uso sem tela de login e boas-vindas/tutorial de favoritos."
     },
     {
