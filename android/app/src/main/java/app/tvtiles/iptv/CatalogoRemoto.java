@@ -467,7 +467,8 @@ public final class CatalogoRemoto {
         }
         String baseCapa = "https://image.tmdb.org/t/p/" + (alturaInterface() > 720 ? "w342" : "w185");
         char[] letras = "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".toCharArray();
-        ExecutorService pool = Executors.newFixedThreadPool(8);
+        int fios = Runtime.getRuntime().maxMemory() < 256L * 1024 * 1024 ? 2 : 8;
+        ExecutorService pool = Executors.newFixedThreadPool(fios);
         List<Future<String>> futuros = new ArrayList<>();
         for (char letra : letras) {
             final String nome = "filmes-" + (letra == '#' ? "%23" : String.valueOf(letra)) + ".txt";

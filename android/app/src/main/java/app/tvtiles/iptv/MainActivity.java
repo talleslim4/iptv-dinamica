@@ -567,19 +567,22 @@ public class MainActivity extends BaseActivity {
             Thread fioFilmes = new Thread(() -> {
                 try {
                     caixaFilmes[0] = CatalogoRemoto.carregarFilmes(MainActivity.this);
-                } catch (Exception e) {
+                } catch (Throwable e) {
                     caixaFilmes[0] = new ArrayList<>();
                 }
             }, "filmes");
             Thread fioSeries = new Thread(() -> {
                 try {
                     caixaSeries[0] = CatalogoRemoto.carregarSeries(MainActivity.this);
-                } catch (Exception e) {
+                } catch (Throwable e) {
                     caixaSeries[0] = new ArrayList<>();
                 }
             }, "series");
-            fioFilmes.start();
-            fioSeries.start();
+            boolean aparelhoFraco = Runtime.getRuntime().maxMemory() < 256L * 1024 * 1024;
+            if (!aparelhoFraco) {
+                fioFilmes.start();
+                fioSeries.start();
+            }
 
             List<Channel> juntos = new ArrayList<>();
             String origem = "";
@@ -652,6 +655,7 @@ public class MainActivity extends BaseActivity {
 
             // Anexa filmes e séries (carregados em paralelo, acima)
             try {
+                if (aparelhoFraco) fioFilmes.start();
                 fioFilmes.join(60000);
                 List<Channel> filmes = caixaFilmes[0];
                 if (filmes != null && !filmes.isEmpty()) {
@@ -662,6 +666,7 @@ public class MainActivity extends BaseActivity {
                 android.util.Log.w("CanaisTV", "falha ao carregar filmes: " + e);
             }
             try {
+                if (aparelhoFraco) fioSeries.start();
                 fioSeries.join(60000);
                 List<Channel> series = caixaSeries[0];
                 if (series != null && !series.isEmpty()) {

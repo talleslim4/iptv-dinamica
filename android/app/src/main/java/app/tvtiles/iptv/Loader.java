@@ -87,7 +87,16 @@ final class Loader extends FrameLayout {
         mensagem.setText(texto == null ? "" : texto);
     }
 
+    /** Aparelho fraco: sem loader animado, abre direto na lista. */
+    static boolean aparelhoFraco() {
+        return Runtime.getRuntime().maxMemory() < 256L * 1024 * 1024;
+    }
+
     void mostrar() {
+        if (aparelhoFraco()) {
+            setVisibility(GONE);
+            return;
+        }
         saindo = false;
         animate().cancel();
         setAlpha(1f);
