@@ -110,6 +110,7 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492df
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 canal: Canal FDR (1080p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-fdr-1080p-efac3553.png
 fonte: https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
 canal: Canal Futura (720p)
@@ -417,6 +418,7 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/nbx-tv-kids-71d24d1e.png
 fonte: https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
 
 canal: NERY TV (360p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/nery-tv-360p-a4572624.png
 fonte: https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 
 canal: NHK World
@@ -657,11 +659,11 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/stz-tv-1080p-39ceadee.png
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 
 canal: TCM 10 HD (1080p)
-logo: https://i.imgur.com/aMuMVvB.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tcm-10-hd-1080p-2a545c1d.png
 fonte: https://live.tcm10.com.br/tcm10hd/stream.m3u8
 
 canal: Telecine Action (1080p)
-logo: https://i.imgur.com/BHYWG0h.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-action-1080p-a2ae7adf.png
 fonte: http://46.151.196.223:14326
 
 canal: Telecine Cult
@@ -825,12 +827,12 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b4
 fonte: https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 
 canal: TV Maanaim (720p) [Not 24/7]
-logo: https://i.imgur.com/PZhdHvf.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-maanaim-720p-not-24-7-1f6a1be6.png
 fonte: https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 
 canal: TV Mais Maricá (1080p)
 categoria: General
-logo: https://i.imgur.com/lgCRX7q.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-mais-marica-1080p-10757c4e.png
 fonte: https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 
 canal: TV Marajoara (720p)

@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-30T11:16:50+00:00",
+ "gerado_em": "2026-12-31T12:44:23+00:00",
  "versao_render": 5,
  "base_url": "https://talleslim4.github.io/iptv-dinamica/logos/",
- "total": 221,
+ "total": 222,
  "ok": 191,
- "monogramas": 30,
+ "monogramas": 31,
  "canais": {
   "24h top movies 2025": {
    "status": "ok",
@@ -259,18 +259,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/boas-novas-1080p-441fb2d0.png",
    "atualizado_em": "2026-12-30T11:14:27+00:00"
   },
-  "canal 25 jundiai": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/7igGMwH.png",
-   "canal": "Canal 25 Jundiaí (404p) [Not 24/7]",
-   "chave": "canal 25 jundiai",
-   "slug": "canal-25-jundiai-404p-not-24-7",
-   "versao": 5,
-   "arquivo": "canal-25-jundiai-404p-not-24-7-7836edea.png",
-   "hash": "7836edea",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/canal-25-jundiai-404p-not-24-7-7836edea.png",
-   "atualizado_em": "2026-12-30T11:14:27+00:00"
-  },
   "canal 38": {
    "status": "ok",
    "origem": "https://i.imgur.com/co7TCWC.png",
@@ -306,6 +294,19 @@
    "hash": "492dfb39",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png",
    "atualizado_em": "2026-12-30T11:14:27+00:00"
+  },
+  "canal fdr": {
+   "status": "monograma",
+   "origem": "monograma:canal fdr",
+   "motivo": "sem logo",
+   "canal": "Canal FDR (1080p)",
+   "chave": "canal fdr",
+   "slug": "canal-fdr-1080p",
+   "versao": 5,
+   "arquivo": "canal-fdr-1080p-efac3553.png",
+   "hash": "efac3553",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/canal-fdr-1080p-efac3553.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
   },
   "canal futura": {
    "status": "ok",
@@ -705,18 +706,6 @@
    "arquivo": "fish-tv-720p-de8be33e.png",
    "hash": "de8be33e",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/fish-tv-720p-de8be33e.png",
-   "atualizado_em": "2026-12-30T11:14:39+00:00"
-  },
-  "fonte tv": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/7q2BmNc.png",
-   "canal": "Fonte TV",
-   "chave": "fonte tv",
-   "slug": "fonte-tv",
-   "versao": 5,
-   "arquivo": "fonte-tv-3a304f6d.png",
-   "hash": "3a304f6d",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/fonte-tv-3a304f6d.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
   "ge fast": {
@@ -1144,6 +1133,19 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/nbx-tv-kids-71d24d1e.png",
    "atualizado_em": "2026-12-30T11:14:40+00:00"
   },
+  "nery tv": {
+   "status": "monograma",
+   "origem": "monograma:nery tv",
+   "motivo": "sem logo",
+   "canal": "NERY TV (360p)",
+   "chave": "nery tv",
+   "slug": "nery-tv-360p",
+   "versao": 5,
+   "arquivo": "nery-tv-360p-a4572624.png",
+   "hash": "a4572624",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/nery-tv-360p-a4572624.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
+  },
   "nhk world": {
    "status": "ok",
    "origem": "https://pixcdn.cfd/stella/img/WPUxU9/logo.png",
@@ -1288,19 +1290,6 @@
    "arquivo": "plena-tv-720p-56bca238.png",
    "hash": "56bca238",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/plena-tv-720p-56bca238.png",
-   "atualizado_em": "2026-12-30T11:14:41+00:00"
-  },
-  "plenitude tv": {
-   "status": "monograma",
-   "origem": "monograma:plenitude tv",
-   "motivo": "sem logo",
-   "canal": "Plenitude TV (1080p)",
-   "chave": "plenitude tv",
-   "slug": "plenitude-tv-1080p",
-   "versao": 5,
-   "arquivo": "plenitude-tv-1080p-cfaa22bc.png",
-   "hash": "cfaa22bc",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/plenitude-tv-1080p-cfaa22bc.png",
    "atualizado_em": "2026-12-30T11:14:41+00:00"
   },
   "porto canal": {
@@ -1802,6 +1791,30 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/stz-tv-1080p-39ceadee.png",
    "atualizado_em": "2026-12-30T11:14:50+00:00"
   },
+  "tcm 10": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/aMuMVvB.png",
+   "canal": "TCM 10 HD (1080p)",
+   "chave": "tcm 10",
+   "slug": "tcm-10-hd-1080p",
+   "versao": 5,
+   "arquivo": "tcm-10-hd-1080p-2a545c1d.png",
+   "hash": "2a545c1d",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tcm-10-hd-1080p-2a545c1d.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
+  },
+  "telecine action": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/BHYWG0h.png",
+   "canal": "Telecine Action (1080p)",
+   "chave": "telecine action",
+   "slug": "telecine-action-1080p",
+   "versao": 5,
+   "arquivo": "telecine-action-1080p-a2ae7adf.png",
+   "hash": "a2ae7adf",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-action-1080p-a2ae7adf.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
+  },
   "telecine cult": {
    "status": "ok",
    "origem": "https://i.imgur.com/6GuHXnr.png",
@@ -1969,18 +1982,6 @@
    "arquivo": "tv-arapuan-720p-a86cf571.png",
    "hash": "a86cf571",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-arapuan-720p-a86cf571.png",
-   "atualizado_em": "2026-12-30T11:14:50+00:00"
-  },
-  "tv bahia": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/sJOrvHg.png",
-   "canal": "TV Bahia (1080i)",
-   "chave": "tv bahia",
-   "slug": "tv-bahia-1080i",
-   "versao": 5,
-   "arquivo": "tv-bahia-1080i-e3681062.png",
-   "hash": "e3681062",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-bahia-1080i-e3681062.png",
    "atualizado_em": "2026-12-30T11:14:50+00:00"
   },
   "tv brasil": {
@@ -2227,18 +2228,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-guara-720p-not-24-7-aa9b972c.png",
    "atualizado_em": "2026-12-30T11:14:53+00:00"
   },
-  "tv guarapari": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/eDNzwK0.png",
-   "canal": "TV Guarapari (720p)",
-   "chave": "tv guarapari",
-   "slug": "tv-guarapari-720p",
-   "versao": 5,
-   "arquivo": "tv-guarapari-720p-ac1e8da2.png",
-   "hash": "ac1e8da2",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-guarapari-720p-ac1e8da2.png",
-   "atualizado_em": "2026-12-30T11:14:53+00:00"
-  },
   "tv justica": {
    "status": "ok",
    "origem": "https://i.imgur.com/rOQKiMO.png",
@@ -2262,6 +2251,30 @@
    "hash": "e3b40068",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png",
    "atualizado_em": "2026-12-30T11:14:53+00:00"
+  },
+  "tv maanaim": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/PZhdHvf.png",
+   "canal": "TV Maanaim (720p) [Not 24/7]",
+   "chave": "tv maanaim",
+   "slug": "tv-maanaim-720p-not-24-7",
+   "versao": 5,
+   "arquivo": "tv-maanaim-720p-not-24-7-1f6a1be6.png",
+   "hash": "1f6a1be6",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-maanaim-720p-not-24-7-1f6a1be6.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
+  },
+  "tv mais marica": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/lgCRX7q.png",
+   "canal": "TV Mais Maricá (1080p)",
+   "chave": "tv mais marica",
+   "slug": "tv-mais-marica-1080p",
+   "versao": 5,
+   "arquivo": "tv-mais-marica-1080p-10757c4e.png",
+   "hash": "10757c4e",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-mais-marica-1080p-10757c4e.png",
+   "atualizado_em": "2026-12-31T12:44:23+00:00"
   },
   "tv marajoara": {
    "status": "ok",

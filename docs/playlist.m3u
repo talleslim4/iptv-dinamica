@@ -49,7 +49,7 @@ https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-name="Canal Educacao (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png" group-title="",Canal Educacao (720p)
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-name="Canal FDR (1080p)" tvg-logo="" group-title="",Canal FDR (1080p)
+#EXTINF:-1 tvg-name="Canal FDR (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-fdr-1080p-efac3553.png" group-title="",Canal FDR (1080p)
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-name="Canal Futura (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png" group-title="",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
@@ -185,7 +185,7 @@ https://live.lixe.net/hls/g3/HBO%20MAX%203%20HD%20TV/index.m3u8
 https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-name="NBX TV Kids" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/nbx-tv-kids-71d24d1e.png" group-title="Infantil",NBX TV Kids
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
-#EXTINF:-1 tvg-name="NERY TV (360p)" tvg-logo="" group-title="",NERY TV (360p)
+#EXTINF:-1 tvg-name="NERY TV (360p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/nery-tv-360p-a4572624.png" group-title="",NERY TV (360p)
 https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 #EXTINF:-1 tvg-name="NHK World" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/nhk-world-1e265d29.png" group-title="Notícias",NHK World
 https://live.lixe.net/hls/g3/NHK%20TV/index.m3u8
@@ -293,9 +293,9 @@ https://live.lixe.net/hls/g3/Sport%20TV%203%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="STZ TV (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/stz-tv-1080p-39ceadee.png" group-title="",STZ TV (1080p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
-#EXTINF:-1 tvg-name="TCM 10 HD (1080p)" tvg-logo="https://i.imgur.com/aMuMVvB.png" group-title="",TCM 10 HD (1080p)
+#EXTINF:-1 tvg-name="TCM 10 HD (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tcm-10-hd-1080p-2a545c1d.png" group-title="",TCM 10 HD (1080p)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
-#EXTINF:-1 tvg-name="Telecine Action (1080p)" tvg-logo="https://i.imgur.com/BHYWG0h.png" group-title="",Telecine Action (1080p)
+#EXTINF:-1 tvg-name="Telecine Action (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/telecine-action-1080p-a2ae7adf.png" group-title="",Telecine Action (1080p)
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-name="Telecine Cult" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/telecine-cult-14da4d40.png" group-title="",Telecine Cult
 http://45.185.15.154:9080/stream/64/index.m3u8
@@ -369,9 +369,9 @@ https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-name="TV Life America (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png" group-title="",TV Life America (720p)
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 tvg-name="TV Maanaim (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="",TV Maanaim (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="TV Maanaim (720p) [Not 24/7]" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-maanaim-720p-not-24-7-1f6a1be6.png" group-title="",TV Maanaim (720p) [Not 24/7]
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
-#EXTINF:-1 tvg-name="TV Mais Maricá (1080p)" tvg-logo="https://i.imgur.com/lgCRX7q.png" group-title="General",TV Mais Maricá (1080p)
+#EXTINF:-1 tvg-name="TV Mais Maricá (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-mais-marica-1080p-10757c4e.png" group-title="General",TV Mais Maricá (1080p)
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Marajoara (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-marajoara-720p-68b254c4.png" group-title="",TV Marajoara (720p)
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
