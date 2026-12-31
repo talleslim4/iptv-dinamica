@@ -215,17 +215,20 @@ final class Inicio {
         tela.addView(coluna, new ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
-        banner(ctx, tela, coluna, achar(secoes, CatalogoRemoto.GRUPO_FILMES), favoritar);
-
-        Map<String, Channel> porNome = new HashMap<>();
-        for (Channel c : todos) {
-            if (CatalogoRemoto.GRUPO_FILMES.equals(c.group) || CatalogoRemoto.GRUPO_SERIES.equals(c.group)) {
-                porNome.put(c.name, c);
-            }
+        if (!Loader.aparelhoFraco()) {
+            banner(ctx, tela, coluna, achar(secoes, CatalogoRemoto.GRUPO_FILMES), favoritar);
         }
 
         // Continuar assistindo: o que ficou pela metade, do mais recente para o mais antigo.
         List<String[]> pendentes = continuar(ctx);
+        Map<String, Channel> porNome = new HashMap<>();
+        if (!pendentes.isEmpty()) {
+            java.util.Set<String> nomes = new java.util.HashSet<>();
+            for (String[] p : pendentes) nomes.add(p[0]);
+            for (Channel c : todos) {
+                if (nomes.contains(c.name)) porNome.put(c.name, c);
+            }
+        }
         if (!pendentes.isEmpty()) {
             LinearLayout fila = fileira(ctx, coluna, "Continuar assistindo", Tela.segurar(ctx) + " para remover");
             int n = 0;
