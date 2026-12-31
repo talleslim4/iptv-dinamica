@@ -64,7 +64,7 @@ public final class Sonda {
             resultados.add(null);
         }
 
-        final int limite = Math.min(fontes.size(), MAX_TESTADAS);
+        final int limite = Math.min(fontes.size(), Loader.aparelhoFraco() ? 4 : MAX_TESTADAS);
         final CountDownLatch latch = new CountDownLatch(limite);
         final java.util.concurrent.atomic.AtomicBoolean entregue = new java.util.concurrent.atomic.AtomicBoolean();
         for (int i = 0; i < limite; i++) {
@@ -102,7 +102,7 @@ public final class Sonda {
 
         new Thread(() -> {
             try {
-                latch.await(TOTAL_MS, TimeUnit.MILLISECONDS);
+                latch.await(Loader.aparelhoFraco() ? 2500 : TOTAL_MS, TimeUnit.MILLISECONDS);
             } catch (InterruptedException ignorada) {
                 Thread.currentThread().interrupt();
             }

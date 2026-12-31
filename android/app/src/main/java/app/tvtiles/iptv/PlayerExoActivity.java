@@ -466,7 +466,14 @@ public class PlayerExoActivity extends BaseActivity {
         // Arquivo (não .m3u8): corte de conexão é refeito por baixo, sem parar a imagem.
         boolean local = fonte.url.startsWith("file://");
         arquivo = ehVod() && !local && !fonte.url.toLowerCase(java.util.Locale.ROOT).contains(".m3u8");
-        ExoPlayer novo = new ExoPlayer.Builder(this, VolumeIgual.fabrica(this, nome))
+        ExoPlayer.Builder construtor = new ExoPlayer.Builder(this, VolumeIgual.fabrica(this, nome));
+        if (Loader.aparelhoFraco()) {
+            // Stick fraco: começa com pouco buffer e troca de fonte rápido.
+            construtor.setLoadControl(new androidx.media3.exoplayer.DefaultLoadControl.Builder()
+                    .setBufferDurationsMs(12000, 25000, 800, 1500)
+                    .build());
+        }
+        ExoPlayer novo = construtor
                 .setMediaSourceFactory(new DefaultMediaSourceFactory(arquivo
                         ? RetomaDataSource.fabrica(http)
                         : new DefaultDataSource.Factory(this, http)))
@@ -485,7 +492,7 @@ public class PlayerExoActivity extends BaseActivity {
         novo.setPlayWhenReady(true);
         novo.prepare();
         player = novo;
-        relogio.postDelayed(timeoutPreparo, TIMEOUT_PREPARO_MS);
+        relogio.postDelayed(timeoutPreparo, Loader.aparelhoFraco() ? 12000 : TIMEOUT_PREPARO_MS);
     }
 
     private final Runnable timeoutPreparo = () -> {
