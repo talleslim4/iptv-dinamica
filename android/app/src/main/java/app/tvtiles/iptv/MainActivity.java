@@ -1471,7 +1471,12 @@ public class MainActivity extends BaseActivity {
     private void abrirTodos(Section secao) {
         final List<Channel> ordem = new ArrayList<>();
         java.util.Set<String> vistos = new java.util.HashSet<>();
+        boolean fraco = Loader.aparelhoFraco();
         for (Channel c : secao.canais) { // secao.canais já vem ordenado por relevância
+            if (fraco) {
+                ordem.add(c); // sem dedupe com regex em dezenas de milhares
+                continue;
+            }
             String chave = c.name.replaceAll("\\s*[\\[(][^)\\]]*[)\\]]", "").trim()
                     .toLowerCase(java.util.Locale.ROOT);
             if (vistos.add(chave)) ordem.add(c);

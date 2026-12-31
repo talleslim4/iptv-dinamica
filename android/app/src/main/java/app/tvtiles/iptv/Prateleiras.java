@@ -126,7 +126,7 @@ final class Prateleiras {
         final Resumo resumo = secao.resumo;
         final int ano = Calendar.getInstance().get(Calendar.YEAR);
 
-        chip(chips, "Todos", 0, () -> acoes.verTodosRelevancia(secao));
+        chip(chips, "Ver todos", 0, () -> acoes.verTodosRelevancia(secao));
         chip(chips, "Lançamentos " + ano, 0, () -> acoes.verTodosRelevancia(
                 filtrada("Lançamentos " + ano, todos, c -> anoDe(c) == ano)));
         for (String g : resumo.generos) {
@@ -137,10 +137,10 @@ final class Prateleiras {
         // Do ano vigente. "No cinema" usa a ordem de relevância do catálogo (em alta primeiro);
         // "Ano vigente" mostra o mesmo recorte em ordem alfabética, pra não repetir os cartões.
         emEtapas(tela, coluna, pre,
+                () -> fileiraTodos(ctx, coluna, secao, acoes, pre),
                 () -> fileira(ctx, coluna, "Lançamentos " + ano, resumo.doAno, acoes, pre),
                 () -> fileira(ctx, coluna, ehFilmes ? "No cinema" : "Séries recentes",
-                        ehFilmes ? resumo.emAlta : resumo.recentes, acoes, pre),
-                () -> fileiraTodos(ctx, coluna, secao, acoes, pre));
+                        ehFilmes ? resumo.emAlta : resumo.recentes, acoes, pre));
     }
 
     /** Roda um passo por quadro; para se a tela já mostra outra coisa. */
