@@ -69,7 +69,7 @@ public final class LogoLoader {
     private static final long ESPERA_REDE_MS = 12000;
     /** Downloads em andamento: a mesma logo não é baixada duas vezes ao mesmo tempo. */
     private final Set<String> baixando = Collections.synchronizedSet(new HashSet<String>());
-    private final ExecutorService pool = Executors.newFixedThreadPool(4);
+    private final ExecutorService pool = Executors.newFixedThreadPool(Loader.aparelhoFraco() ? 2 : 4);
     private final Handler principal = new Handler(Looper.getMainLooper());
     private volatile File pasta;
 
@@ -197,6 +197,7 @@ public final class LogoLoader {
             }
 
             int alvoPx = url.contains(GRANDE) ? ALVO_PX * 3 : ALVO_PX;
+            if (Loader.aparelhoFraco()) alvoPx = Math.max(120, alvoPx / 2);
             int escala = 1;
             int menor = Math.min(medidas.outWidth, medidas.outHeight);
             while (menor / (escala * 2) >= alvoPx) {

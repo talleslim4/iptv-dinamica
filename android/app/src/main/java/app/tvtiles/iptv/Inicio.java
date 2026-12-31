@@ -78,9 +78,13 @@ final class Inicio {
     static List<Channel> recentes(Section secao) {
         if (secao.recentes != null) return secao.recentes;
         if (Loader.aparelhoFraco()) {
-            // Stick fraco: primeiros da lista, sem ordenar o catálogo todo.
-            secao.recentes = new ArrayList<>(
-                    secao.canais.subList(0, Math.min(POR_FILEIRA, secao.canais.size())));
+            // Stick fraco: últimos do catálogo (mais novos) invertidos,
+            // sem ordenar a lista inteira.
+            List<Channel> ultimos = new ArrayList<>();
+            for (int i = secao.canais.size() - 1; i >= 0 && ultimos.size() < POR_FILEIRA; i--) {
+                ultimos.add(secao.canais.get(i));
+            }
+            secao.recentes = ultimos;
             return secao.recentes;
         }
         List<Channel> itens = secao.canais;

@@ -51,6 +51,8 @@ final class Prateleiras {
             if (Loader.aparelhoFraco()) {
                 r.generos = new ArrayList<>();
                 r.recentes = Inicio.recentes(secao);
+                r.emAlta.addAll(r.recentes);
+                r.doAno.addAll(r.recentes);
                 secao.resumo = r;
                 return;
             }
