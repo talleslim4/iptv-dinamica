@@ -122,27 +122,46 @@ def video_url(idn, ep):
 
 def ler_audio(url):
     """Baixa/decodifica somente o audio (16 kHz mono float32) direto da URL."""
-    cont = av.open(url)
-    try:
-        if not cont.streams.audio:
-            raise RuntimeError("sem faixa de audio")
-        stream = cont.streams.audio[0]
-        resampler = av.AudioResampler(format="s16", layout="mono", rate=16000)
-        pedacos = []
-        for frame in cont.decode(stream):
-            for f in resampler.resample(frame):
-                pedacos.append(f.to_ndarray().reshape(-1))
-        try:
-            for f in resampler.resample(None):
-                pedacos.append(f.to_ndarray().reshape(-1))
-        except Exception:
-            pass
-    finally:
-        cont.close()
-    if not pedacos:
-        raise RuntimeError("audio vazio")
-    audio = np.concatenate(pedacos).astype(np.float32) / 32768.0
-    return audio
+    candidatos = [url]
+    if "media.huangguodrama.ai" in url:
+        candidatos.append(url.replace("media.huangguodrama.ai", "huangguo.chat"))
+    if "huangguo.chat" in url:
+        candidatos.append(url.replace("huangguo.chat", "media.huangguodrama.ai"))
+    vistos = []
+    for u in candidatos:
+        if u in vistos:
+            continue
+        vistos.append(u)
+        for tentativa in range(2):
+            cont = None
+            try:
+                cont = av.open(u)
+                if not cont.streams.audio:
+                    raise RuntimeError("sem faixa de audio")
+                stream = cont.streams.audio[0]
+                resampler = av.AudioResampler(format="s16", layout="mono", rate=16000)
+                pedacos = []
+                for frame in cont.decode(stream):
+                    for f in resampler.resample(frame):
+                        pedacos.append(f.to_ndarray().reshape(-1))
+                try:
+                    for f in resampler.resample(None):
+                        pedacos.append(f.to_ndarray().reshape(-1))
+                except Exception:
+                    pass
+                if not pedacos:
+                    raise RuntimeError("audio vazio")
+                return np.concatenate(pedacos).astype(np.float32) / 32768.0
+            except Exception as e:
+                ultimo = e
+                time.sleep(1.0 + tentativa)
+            finally:
+                if cont is not None:
+                    try:
+                        cont.close()
+                    except Exception:
+                        pass
+    raise ultimo
 
 
 def fmt_tempo(seg):
@@ -273,6 +292,7 @@ def episodios_faltantes(doc, ids_filtro=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--modelo", default="small")
+    ap.add_argument("--beam", type=int, default=1)
     ap.add_argument("--lista", default="")
     ap.add_argument("--ids", default="")
     ap.add_argument("--limite", type=int, default=0)
@@ -325,7 +345,7 @@ def main():
             if lang not in ("en", "zh", "es", "pt"):
                 lang = None
             segs_raw, info = model.transcribe(
-                audio, language=lang, vad_filter=True, beam_size=5,
+                audio, language=lang, vad_filter=True, beam_size=args.beam,
                 condition_on_previous_text=False)
             segs = []
             for s in segs_raw:
