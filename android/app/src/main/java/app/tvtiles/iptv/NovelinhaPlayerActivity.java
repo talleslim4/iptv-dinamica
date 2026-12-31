@@ -270,6 +270,8 @@ public class NovelinhaPlayerActivity extends BaseActivity {
             public void onPlaybackStateChanged(int estado) {
                 if (estado == Player.STATE_READY) {
                     status.setVisibility(View.GONE);
+                    if (rodaBuffer != null) rodaBuffer.setVisibility(View.GONE);
+                    relogio.removeCallbacks(bufferDemorado);
                     erroAtual = false;
                     if (restaurarMs > 0) {
                         try {
