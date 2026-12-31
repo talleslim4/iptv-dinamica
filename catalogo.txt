@@ -109,6 +109,9 @@ canal: Canal Educacao (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
 
+canal: Canal FDR (1080p)
+fonte: https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+
 canal: Canal Futura (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png
 fonte: http://170.83.16.50/FUTURA/index.m3u8
@@ -469,10 +472,6 @@ canal: Plena TV (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/plena-tv-720p-56bca238.png
 fonte: https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 
-canal: Plenitude TV (1080p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/plenitude-tv-1080p-cfaa22bc.png
-fonte: https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
-
 canal: Porto Canal
 categoria: Esportes
 logo: https://talleslim4.github.io/iptv-dinamica/logos/porto-canal-86f86b19.png
@@ -657,6 +656,14 @@ canal: STZ TV (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/stz-tv-1080p-39ceadee.png
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 
+canal: TCM 10 HD (1080p)
+logo: https://i.imgur.com/aMuMVvB.png
+fonte: https://live.tcm10.com.br/tcm10hd/stream.m3u8
+
+canal: Telecine Action (1080p)
+logo: https://i.imgur.com/BHYWG0h.png
+fonte: http://46.151.196.223:14326
+
 canal: Telecine Cult
 logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-cult-14da4d40.png
 fonte: http://45.185.15.154:9080/stream/64/index.m3u8
@@ -722,6 +729,10 @@ fonte: http://186.219.52.187/tv_brasil/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
 
+canal: TV Brasil Oeste (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png
+fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+
 canal: TV Brusque (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png
 fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
@@ -769,7 +780,6 @@ categoria: Brazil
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cultura-720p-af7aa2aa.png
 fonte: http://170.83.16.50/CULTURA/index.m3u8
 fonte: http://186.219.52.187/cultura/index.m3u8
-fonte: https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 fonte: https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
 canal: TV Curuça (360p)
@@ -800,10 +810,6 @@ fonte: https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 canal: TV Grande Natal (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-grande-natal-1080p-90c4c60d.png
 fonte: http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
-
-canal: TV Guarapari (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-guarapari-720p-ac1e8da2.png
-fonte: https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 
 canal: TV Guará (720p) [Not 24/7]
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-guara-720p-not-24-7-aa9b972c.png
