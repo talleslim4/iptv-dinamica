@@ -48,6 +48,12 @@ final class Prateleiras {
         synchronized (secao) {
             if (secao.resumo != null) return;
             Resumo r = new Resumo();
+            if (Loader.aparelhoFraco()) {
+                r.generos = new ArrayList<>();
+                r.recentes = Inicio.recentes(secao);
+                secao.resumo = r;
+                return;
+            }
             int ano = Calendar.getInstance().get(Calendar.YEAR);
             for (Channel c : secao.canais) if (anoDe(c) == ano) r.emAlta.add(c);
             r.doAno.addAll(r.emAlta);

@@ -499,7 +499,12 @@ public class MainActivity extends BaseActivity {
     }
 
     private void carregar() {
-        status.setVisibility(View.GONE);
+        if (Loader.aparelhoFraco()) {
+            status.setText("Carregando...");
+            status.setVisibility(View.VISIBLE);
+        } else {
+            status.setVisibility(View.GONE);
+        }
         if (carregador != null) {
             carregador.mensagem("Carregando canais, filmes e séries...");
             carregador.mostrar();
