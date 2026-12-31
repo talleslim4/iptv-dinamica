@@ -466,9 +466,23 @@ public final class CatalogoRemoto {
             }
         }
         String baseCapa = "https://image.tmdb.org/t/p/" + (alturaInterface() > 720 ? "w342" : "w185");
-        for (char letra : "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".toCharArray()) {
-            String nome = "filmes-" + (letra == '#' ? "%23" : String.valueOf(letra)) + ".txt";
-            String texto = baixar(site + nome);
+        char[] letras = "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".toCharArray();
+        ExecutorService pool = Executors.newFixedThreadPool(8);
+        List<Future<String>> futuros = new ArrayList<>();
+        for (char letra : letras) {
+            final String nome = "filmes-" + (letra == '#' ? "%23" : String.valueOf(letra)) + ".txt";
+            futuros.add(pool.submit(() -> baixar(site + nome)));
+        }
+        long prazo = System.currentTimeMillis() + 25000;
+        for (int li = 0; li < letras.length; li++) {
+            String texto = null;
+            long resta = prazo - System.currentTimeMillis();
+            if (resta > 0) {
+                try {
+                    texto = futuros.get(li).get(resta, TimeUnit.MILLISECONDS);
+                } catch (Exception ignorada) {
+                }
+            }
             if (texto == null || texto.length() < 80) continue;
             for (CatalogoFilmesSaimo.Filme f : CatalogoFilmesSaimo.parse(texto, bases)) {
                 String titulo = f.ano == null || f.ano.isEmpty() ? f.titulo : f.titulo + " (" + f.ano + ")";
@@ -494,6 +508,7 @@ public final class CatalogoRemoto {
                 filmes.add(novo);
             }
         }
+        pool.shutdownNow();
     }
 
     /** A playlist do link salvo; se ele caiu, a oficial e, por fim, a última cópia. */

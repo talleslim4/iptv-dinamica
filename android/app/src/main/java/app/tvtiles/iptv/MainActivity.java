@@ -560,6 +560,27 @@ public class MainActivity extends BaseActivity {
             }
             final boolean atualizacao = mostrouCopia;
 
+            // Filmes e séries em paralelo com os canais: as seções não
+            // ficam esperando a lista de canais terminar.
+            final List<Channel>[] caixaFilmes = new List[1];
+            final List<Channel>[] caixaSeries = new List[1];
+            Thread fioFilmes = new Thread(() -> {
+                try {
+                    caixaFilmes[0] = CatalogoRemoto.carregarFilmes(MainActivity.this);
+                } catch (Exception e) {
+                    caixaFilmes[0] = new ArrayList<>();
+                }
+            }, "filmes");
+            Thread fioSeries = new Thread(() -> {
+                try {
+                    caixaSeries[0] = CatalogoRemoto.carregarSeries(MainActivity.this);
+                } catch (Exception e) {
+                    caixaSeries[0] = new ArrayList<>();
+                }
+            }, "series");
+            fioFilmes.start();
+            fioSeries.start();
+
             List<Channel> juntos = new ArrayList<>();
             String origem = "";
 
@@ -629,9 +650,10 @@ public class MainActivity extends BaseActivity {
                 android.util.Log.w("CanaisTV", "falha ao aplicar extras: " + e);
             }
 
-            // Anexa filmes (Saimo filmes-*.txt)
+            // Anexa filmes e séries (carregados em paralelo, acima)
             try {
-                List<Channel> filmes = CatalogoRemoto.carregarFilmes(MainActivity.this);
+                fioFilmes.join(60000);
+                List<Channel> filmes = caixaFilmes[0];
                 if (filmes != null && !filmes.isEmpty()) {
                     juntos.addAll(filmes);
                     origem += " + filmes(" + filmes.size() + ")";
@@ -640,8 +662,9 @@ public class MainActivity extends BaseActivity {
                 android.util.Log.w("CanaisTV", "falha ao carregar filmes: " + e);
             }
             try {
-                List<Channel> series = CatalogoRemoto.carregarSeries(MainActivity.this);
-                if (!series.isEmpty()) {
+                fioSeries.join(60000);
+                List<Channel> series = caixaSeries[0];
+                if (series != null && !series.isEmpty()) {
                     juntos.addAll(series);
                     origem += " + séries(" + series.size() + ")";
                 }
