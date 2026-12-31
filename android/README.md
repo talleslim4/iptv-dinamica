@@ -77,3 +77,7 @@ Cartão de controles igual ao player de séries (barra arrastável com buffer, t
 ## Novelinhas com código (1.18.0)
 
 Novelinhas ficam ocultas do menu e da busca; só aparecem depois de digitar o código de acesso em Ajustes > Código de acesso. No mesmo lugar dá para ocultar de novo.
+
+## Abertura rápida no stick (1.19.0)
+
+Sem cópia salva da lista, o app abre na hora com a lista embutida e atualiza os catálogos em segundo plano; as listas remotas têm prazo total de 15s (antes cada fonte podia esperar 45s).

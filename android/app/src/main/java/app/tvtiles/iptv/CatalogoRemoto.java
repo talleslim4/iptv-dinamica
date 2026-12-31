@@ -92,7 +92,7 @@ public final class CatalogoRemoto {
 
     private static final long VALIDADE_MS = 6L * 60L * 60L * 1000L;
     private static final int LIMITE_BYTES = 6 * 1024 * 1024;
-    private static final int ESPERA_MAXIMA_S = 45;
+    private static final int ESPERA_MAXIMA_S = 15;
 
     private CatalogoRemoto() {
     }
@@ -139,9 +139,12 @@ public final class CatalogoRemoto {
             }));
         }
 
+        long prazo = System.currentTimeMillis() + ESPERA_MAXIMA_S * 1000L;
         for (int i : ORDEM) {
+            long resta = prazo - System.currentTimeMillis();
+            if (resta <= 0) break;
             try {
-                juntos.addAll(futuros.get(i).get(ESPERA_MAXIMA_S, TimeUnit.SECONDS));
+                juntos.addAll(futuros.get(i).get(resta, TimeUnit.MILLISECONDS));
             } catch (Exception e) {
                 // fonte lenta ou fora do ar: segue com as outras
             }

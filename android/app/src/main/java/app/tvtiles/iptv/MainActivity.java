@@ -534,6 +534,30 @@ public class MainActivity extends BaseActivity {
                     Thread.currentThread().setPriority(Thread.MIN_PRIORITY);
                 }
             }
+            if (!mostrouCopia && !usarConta) {
+                // Primeira abertura (stick novo/sem cópia): entra já com a
+                // lista embutida; catálogos da internet atualizam atrás.
+                try {
+                    List<Channel> embutida = mesclar(
+                            M3uParser.parse(lerDeAsset("canais.m3u")),
+                            CatalogoSaimo.parse(lerDeAsset(CATALOGO_ASSET)));
+                    if (!embutida.isEmpty()) {
+                        mostrouCopia = true;
+                        final int quandoEmbutida = montagens;
+                        final Montagem prontaEmbutida = calcular(embutida);
+                        principal.post(() -> {
+                            todos.clear();
+                            todos.addAll(embutida);
+                            origemAtual = "lista embutida";
+                            secaoAtual = 0;
+                            aplicarSeAtual(prontaEmbutida, quandoEmbutida);
+                            focarInicio();
+                        });
+                        Thread.currentThread().setPriority(Thread.MIN_PRIORITY);
+                    }
+                } catch (Exception ignorada) {
+                }
+            }
             final boolean atualizacao = mostrouCopia;
 
             List<Channel> juntos = new ArrayList<>();
