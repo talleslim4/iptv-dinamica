@@ -49,8 +49,6 @@ https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-name="Canal Educacao (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png" group-title="",Canal Educacao (720p)
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-name="Canal FDR (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-fdr-1080p-efac3553.png" group-title="",Canal FDR (1080p)
-https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-name="Canal Futura (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png" group-title="",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-name="Canal Gov (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/canal-gov-720p-050d4af1.png" group-title="",Canal Gov (720p)
@@ -229,8 +227,6 @@ http://170.83.16.50/RECORD_NEWS/index.m3u8
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-name="RecordTV Interior SP" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/recordtv-interior-sp-b031495d.png" group-title="",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
-#EXTINF:-1 tvg-name="RecordTV Sao Paulo (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/recordtv-sao-paulo-720p-b031495d.png" group-title="",RecordTV Sao Paulo (720p)
-https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-name="Rede Brasil (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/rede-brasil-1080p-0816dd5b.png" group-title="Brazil",Rede Brasil (1080p)
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/rede-cnt-rio-de-janeiro-720p-8580d4ea.png" group-title="",Rede CNT Rio de Janeiro (720p)
@@ -333,8 +329,6 @@ https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-name="TV Brasil (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-720p-ff6f2e5a.png" group-title="",TV Brasil (720p)
 http://186.219.52.187/tv_brasil/index.m3u8
-#EXTINF:-1 tvg-name="TV Brasil Oeste (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png" group-title="",TV Brasil Oeste (720p)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Brusque (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png" group-title="",TV Brusque (720p)
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-name="TV CAJUI WEB" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-cajui-web-0f3770cf.png" group-title="",TV CAJUI WEB
@@ -365,6 +359,8 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-name="TV Globo Brasilia (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-globo-brasilia-1080p-40b78c74.png" group-title="",TV Globo Brasilia (1080p)
 http://79.127.238.228:14173
+#EXTINF:-1 tvg-name="TV Globo Sao Paulo (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-globo-sao-paulo-720p-40b78c74.png" group-title="",TV Globo Sao Paulo (720p)
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 tvg-name="TV Grande Natal (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-grande-natal-1080p-90c4c60d.png" group-title="",TV Grande Natal (1080p)
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-name="TV Guarapari (720p)" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="",TV Guarapari (720p)
@@ -375,8 +371,6 @@ https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-name="TV Life America (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png" group-title="",TV Life America (720p)
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 tvg-name="TV Maanaim (720p) [Not 24/7]" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-maanaim-720p-not-24-7-1f6a1be6.png" group-title="",TV Maanaim (720p) [Not 24/7]
-https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-name="TV Mais Maricá (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-mais-marica-1080p-10757c4e.png" group-title="General",TV Mais Maricá (1080p)
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Marajoara (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-marajoara-720p-68b254c4.png" group-title="",TV Marajoara (720p)
@@ -405,8 +399,6 @@ http://170.83.16.50/TV_SENADO/index.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Show Fortaleza (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-show-fortaleza-720p-863bb9cf.png" group-title="",TV Show Fortaleza (720p)
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
-#EXTINF:-1 tvg-name="TV São Raimundo (268p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-sao-raimundo-268p-6e3f2d34.png" group-title="",TV São Raimundo (268p)
-https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Terceiro Anjo (360p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-terceiro-anjo-360p-46155975.png" group-title="Religious",TV Terceiro Anjo (360p)
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-name="TV UFOP (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/tv-ufop-1080p-759063d9.png" group-title="",TV UFOP (1080p)
