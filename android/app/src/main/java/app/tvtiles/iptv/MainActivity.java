@@ -101,6 +101,7 @@ public class MainActivity extends BaseActivity {
     private int secaoAtual = 0;
     private Loader carregador;
     private final Handler principal = new Handler(Looper.getMainLooper());
+    private Runnable pendenteSecao;
 
     /** KidsActivity responde true: só infantis, desenhos e animes, sem adultos. */
     protected boolean modoKids() {
@@ -285,7 +286,15 @@ public class MainActivity extends BaseActivity {
             public void onItemSelected(android.widget.AdapterView<?> pai, View view, int posicao, long id) {
                 // Só mostra o conteúdo: abrir telas no simples deslocar do foco
                 // seria armadilha para quem navega no controle.
-                mostrarSecao(posicao, false);
+                if (Loader.aparelhoFraco()) {
+                    // Stick fraco: monta só quando o foco parar, não a cada
+                    // item que o controle atravessa.
+                    principal.removeCallbacks(pendenteSecao);
+                    pendenteSecao = () -> mostrarSecao(posicao, false);
+                    principal.postDelayed(pendenteSecao, 220);
+                } else {
+                    mostrarSecao(posicao, false);
+                }
                 if (listaSecoes.getAdapter() instanceof SectionAdapter) {
                     ((SectionAdapter) listaSecoes.getAdapter()).selecionar(posicao);
                 }
