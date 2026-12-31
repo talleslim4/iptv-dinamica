@@ -24,8 +24,9 @@
 </main>
 <script>
 fetch('atualizacoes.json?x=' + Date.now()).then(r => r.json()).then(d => {
-  if (d.apk) document.getElementById('baixar').href = d.apk;
-  if (d.rotulo) document.getElementById('versao').textContent = 'Versão ' + d.rotulo;
+  const app = (d.apps || []).find(a => a.id === 'canais') || {};
+  if (app.apk) document.getElementById('baixar').href = app.apk;
+  if (app.rotulo) document.getElementById('versao').textContent = 'Versão ' + app.rotulo;
 }).catch(() => {});
 </script>
 </body>
