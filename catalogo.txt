@@ -5,6 +5,9 @@ canal: +MaisUm (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/maisum-720p-8caccf81.png
 fonte: https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
+canal: 1001 Noites (480p)
+fonte: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+
 canal: 24H Top Movies 2025
 categoria: 24 Horas
 logo: https://talleslim4.github.io/iptv-dinamica/logos/24h-top-movies-2025-f1522fd5.png
@@ -341,15 +344,11 @@ fonte: https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?t
 canal: History (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/history-720p-2c092ed9.png
 fonte: http://170.83.16.50/HISTORY/index.m3u8
+fonte: https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 
 canal: IMPD TV Worldwide (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png
 fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
-
-canal: ISTV (720p) [Not 24/7]
-categoria: Brazil
-logo: https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png
-fonte: https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 
 canal: J3NEWS TV
 logo: https://talleslim4.github.io/iptv-dinamica/logos/j3news-tv-6c2b042e.png
@@ -510,6 +509,10 @@ fonte: https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 canal: RecordTV Interior SP
 logo: https://talleslim4.github.io/iptv-dinamica/logos/recordtv-interior-sp-b031495d.png
 fonte: http://200.77.176.130:8000/udp/224.0.0.4:49152
+
+canal: RecordTV Sao Paulo (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/recordtv-sao-paulo-720p-b031495d.png
+fonte: https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 
 canal: Rede Brasil (1080p)
 categoria: Brazil
@@ -735,6 +738,10 @@ fonte: http://186.219.52.187/tv_brasil/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
 
+canal: TV Brasil Oeste (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png
+fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+
 canal: TV Brusque (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png
 fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
@@ -830,6 +837,10 @@ canal: TV Life America (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-life-america-720p-e3b40068.png
 fonte: https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 
+canal: TV Maanaim (720p) [Not 24/7]
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-maanaim-720p-not-24-7-1f6a1be6.png
+fonte: https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+
 canal: TV Mais Maricá (1080p)
 categoria: General
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-mais-marica-1080p-10757c4e.png
@@ -890,6 +901,10 @@ fonte: https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 canal: TV Show Fortaleza (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-show-fortaleza-720p-863bb9cf.png
 fonte: https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+
+canal: TV São Raimundo (268p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-sao-raimundo-268p-6e3f2d34.png
+fonte: https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 
 canal: TV Terceiro Anjo (360p)
 categoria: Religious
