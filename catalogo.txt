@@ -5,10 +5,6 @@ canal: +MaisUm (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/maisum-720p-8caccf81.png
 fonte: https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
-canal: 1001 Noites (480p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/1001-noites-480p-3dfa2fe3.png
-fonte: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-
 canal: 24H Top Movies 2025
 categoria: 24 Horas
 logo: https://talleslim4.github.io/iptv-dinamica/logos/24h-top-movies-2025-f1522fd5.png
@@ -112,6 +108,9 @@ fonte: http://186.219.52.187/canal_do_boi/index.m3u8
 canal: Canal Educacao (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
+
+canal: Canal FDR (1080p)
+fonte: https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
 canal: Canal Futura (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png
@@ -350,6 +349,11 @@ fonte: https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 canal: IMPD TV Worldwide (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png
 fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+
+canal: ISTV (720p) [Not 24/7]
+categoria: Brazil
+logo: https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png
+fonte: https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 
 canal: J3NEWS TV
 logo: https://talleslim4.github.io/iptv-dinamica/logos/j3news-tv-6c2b042e.png
@@ -740,14 +744,6 @@ fonte: http://186.219.52.187/tv_brasil/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
 
-canal: TV Brasil Oeste (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png
-fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-
-canal: TV Brusque (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png
-fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
-
 canal: TV CAJUI WEB
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cajui-web-0f3770cf.png
 fonte: https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
@@ -791,6 +787,7 @@ categoria: Brazil
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cultura-720p-af7aa2aa.png
 fonte: http://170.83.16.50/CULTURA/index.m3u8
 fonte: http://186.219.52.187/cultura/index.m3u8
+fonte: https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 fonte: https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
 canal: TV Curuça (360p)
