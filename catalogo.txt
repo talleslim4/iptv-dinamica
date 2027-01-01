@@ -5,6 +5,10 @@ canal: +MaisUm (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/maisum-720p-8caccf81.png
 fonte: https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
+canal: 1001 Noites (480p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/1001-noites-480p-3dfa2fe3.png
+fonte: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+
 canal: 24H Top Movies 2025
 categoria: 24 Horas
 logo: https://talleslim4.github.io/iptv-dinamica/logos/24h-top-movies-2025-f1522fd5.png
@@ -108,9 +112,6 @@ fonte: http://186.219.52.187/canal_do_boi/index.m3u8
 canal: Canal Educacao (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png
 fonte: https://canaleducacao-stream.ebc.com.br/index.m3u8
-
-canal: Canal FDR (1080p)
-fonte: https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
 canal: Canal Futura (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/canal-futura-720p-1960c0b6.png
@@ -336,11 +337,6 @@ canal: Gospel Movie TV (360p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/gospel-movie-tv-360p-6d7bf2b3.png
 fonte: https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 
-canal: Hallo Anime
-categoria: Infantil
-logo: https://talleslim4.github.io/iptv-dinamica/logos/hallo-anime-3c731d56.png
-fonte: https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-
 canal: History (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/history-720p-2c092ed9.png
 fonte: http://170.83.16.50/HISTORY/index.m3u8
@@ -443,10 +439,6 @@ fonte: http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 canal: Novo Tempo (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/novo-tempo-720p-5b547596.png
 fonte: http://186.219.52.187/novo_tempo/index.m3u8
-
-canal: NTV (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/ntv-720p-2c41eb52.png
-fonte: https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 
 canal: O Dia TV (450p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/o-dia-tv-450p-f985d519.png
@@ -633,10 +625,6 @@ categoria: TV Aberta
 logo: https://talleslim4.github.io/iptv-dinamica/logos/sbt-tv-aratu-bahia-0da60cc3.png
 fonte: https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/chunklist.m3u8
 
-canal: SESC TV (1080p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/sesc-tv-1080p-90f76bd5.png
-fonte: http://186.219.52.187/sesc_tv/index.m3u8
-
 canal: SIC TV (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/sic-tv-720p-d54fba9d.png
 fonte: https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
@@ -674,22 +662,6 @@ fonte: https://live.tcm10.com.br/tcm10hd/stream.m3u8
 canal: Telecine Action (1080p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-action-1080p-a2ae7adf.png
 fonte: http://46.151.196.223:14326
-
-canal: Telecine Cult
-logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-cult-14da4d40.png
-fonte: http://45.185.15.154:9080/stream/64/index.m3u8
-
-canal: Telecine Fun
-logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-fun-f2cc75fb.png
-fonte: http://45.185.15.154:9080/stream/63/index.m3u8
-
-canal: Telecine Premium
-logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-premium-285576a8.png
-fonte: http://45.185.15.154:9080/stream/28/index.m3u8
-
-canal: Telecine Touch
-logo: https://talleslim4.github.io/iptv-dinamica/logos/telecine-touch-6ab34bf7.png
-fonte: http://45.185.15.154:9080/stream/29/index.m3u8
 
 canal: Terra Viva (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/terra-viva-720p-d143a4a1.png
@@ -740,9 +712,16 @@ fonte: http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 
 canal: TV Brasil (720p)
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-720p-ff6f2e5a.png
-fonte: http://186.219.52.187/tv_brasil/index.m3u8
 fonte: https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 fonte: https://tvbrasil-stream.ebc.com.br/index.m3u8
+
+canal: TV Brasil Oeste (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brasil-oeste-720p-135af809.png
+fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+
+canal: TV Brusque (720p)
+logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-brusque-720p-7ec41998.png
+fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 
 canal: TV CAJUI WEB
 logo: https://talleslim4.github.io/iptv-dinamica/logos/tv-cajui-web-0f3770cf.png
