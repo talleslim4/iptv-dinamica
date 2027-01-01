@@ -1,11 +1,24 @@
 {
- "gerado_em": "2026-12-31T12:44:23+00:00",
+ "gerado_em": "2027-01-01T13:13:27+00:00",
  "versao_render": 5,
  "base_url": "https://talleslim4.github.io/iptv-dinamica/logos/",
- "total": 222,
- "ok": 191,
- "monogramas": 31,
+ "total": 225,
+ "ok": 193,
+ "monogramas": 32,
  "canais": {
+  "1001 noites": {
+   "status": "monograma",
+   "origem": "monograma:1001 noites",
+   "motivo": "sem logo",
+   "canal": "1001 Noites (480p)",
+   "chave": "1001 noites",
+   "slug": "1001-noites-480p",
+   "versao": 5,
+   "arquivo": "1001-noites-480p-3dfa2fe3.png",
+   "hash": "3dfa2fe3",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/1001-noites-480p-3dfa2fe3.png",
+   "atualizado_em": "2027-01-01T13:13:27+00:00"
+  },
   "24h top movies 2025": {
    "status": "ok",
    "origem": "https://pixcdn.cfd/stella/img/H36AQd/logo.png",
@@ -190,13 +203,13 @@
   "band sports": {
    "status": "ok",
    "origem": "https://i.imgur.com/EuPvzJe.png",
-   "canal": "Band Sports (1080p)",
+   "canal": "Band Sports (720p)",
    "chave": "band sports",
-   "slug": "band-sports-1080p",
+   "slug": "band-sports-720p",
    "versao": 5,
-   "arquivo": "band-sports-1080p-1cf32594.png",
+   "arquivo": "band-sports-720p-1cf32594.png",
    "hash": "1cf32594",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/band-sports-1080p-1cf32594.png",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/band-sports-720p-1cf32594.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
   "band tribuna recife": {
@@ -214,13 +227,13 @@
   "bandnews": {
    "status": "ok",
    "origem": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
-   "canal": "BandNews (1080p)",
+   "canal": "BandNews (720p)",
    "chave": "bandnews",
-   "slug": "bandnews-1080p",
+   "slug": "bandnews-720p",
    "versao": 5,
-   "arquivo": "bandnews-1080p-66abfbf8.png",
+   "arquivo": "bandnews-720p-66abfbf8.png",
    "hash": "66abfbf8",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/bandnews-1080p-66abfbf8.png",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/bandnews-720p-66abfbf8.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
   "bbc world news": {
@@ -294,19 +307,6 @@
    "hash": "492dfb39",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/canal-educacao-720p-492dfb39.png",
    "atualizado_em": "2026-12-30T11:14:27+00:00"
-  },
-  "canal fdr": {
-   "status": "monograma",
-   "origem": "monograma:canal fdr",
-   "motivo": "sem logo",
-   "canal": "Canal FDR (1080p)",
-   "chave": "canal fdr",
-   "slug": "canal-fdr-1080p",
-   "versao": 5,
-   "arquivo": "canal-fdr-1080p-efac3553.png",
-   "hash": "efac3553",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/canal-fdr-1080p-efac3553.png",
-   "atualizado_em": "2026-12-31T12:44:23+00:00"
   },
   "canal futura": {
    "status": "ok",
@@ -708,6 +708,18 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/fish-tv-720p-de8be33e.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
+  "fonte tv": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/7q2BmNc.png",
+   "canal": "Fonte TV",
+   "chave": "fonte tv",
+   "slug": "fonte-tv",
+   "versao": 5,
+   "arquivo": "fonte-tv-ece95d9a.png",
+   "hash": "ece95d9a",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/fonte-tv-ece95d9a.png",
+   "atualizado_em": "2027-01-01T13:13:27+00:00"
+  },
   "ge fast": {
    "status": "monograma",
    "origem": "monograma:ge fast",
@@ -925,18 +937,6 @@
    "arquivo": "impd-tv-worldwide-1080p-855522e8.png",
    "hash": "855522e8",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png",
-   "atualizado_em": "2026-12-30T11:14:39+00:00"
-  },
-  "istv": {
-   "status": "ok",
-   "origem": "https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png",
-   "canal": "ISTV (720p) [Not 24/7]",
-   "chave": "istv",
-   "slug": "istv-720p-not-24-7",
-   "versao": 5,
-   "arquivo": "istv-720p-not-24-7-f3f499a3.png",
-   "hash": "f3f499a3",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
   "j3news tv": {
@@ -1291,6 +1291,19 @@
    "hash": "56bca238",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/plena-tv-720p-56bca238.png",
    "atualizado_em": "2026-12-30T11:14:41+00:00"
+  },
+  "plenitude tv": {
+   "status": "monograma",
+   "origem": "monograma:plenitude tv",
+   "motivo": "sem logo",
+   "canal": "Plenitude TV (1080p)",
+   "chave": "plenitude tv",
+   "slug": "plenitude-tv-1080p",
+   "versao": 5,
+   "arquivo": "plenitude-tv-1080p-1bdf158b.png",
+   "hash": "1bdf158b",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/plenitude-tv-1080p-1bdf158b.png",
+   "atualizado_em": "2027-01-01T13:13:27+00:00"
   },
   "porto canal": {
    "status": "ok",
@@ -1984,6 +1997,18 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-arapuan-720p-a86cf571.png",
    "atualizado_em": "2026-12-30T11:14:50+00:00"
   },
+  "tv bahia": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/sJOrvHg.png",
+   "canal": "TV Bahia (1080i)",
+   "chave": "tv bahia",
+   "slug": "tv-bahia-1080i",
+   "versao": 5,
+   "arquivo": "tv-bahia-1080i-43f8cdaa.png",
+   "hash": "43f8cdaa",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-bahia-1080i-43f8cdaa.png",
+   "atualizado_em": "2027-01-01T13:13:27+00:00"
+  },
   "tv brasil": {
    "status": "ok",
    "origem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
@@ -2227,6 +2252,18 @@
    "hash": "aa9b972c",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-guara-720p-not-24-7-aa9b972c.png",
    "atualizado_em": "2026-12-30T11:14:53+00:00"
+  },
+  "tv guarapari": {
+   "status": "ok",
+   "origem": "https://i.imgur.com/eDNzwK0.png",
+   "canal": "TV Guarapari (720p)",
+   "chave": "tv guarapari",
+   "slug": "tv-guarapari-720p",
+   "versao": 5,
+   "arquivo": "tv-guarapari-720p-20f5799c.png",
+   "hash": "20f5799c",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/tv-guarapari-720p-20f5799c.png",
+   "atualizado_em": "2027-01-01T13:13:27+00:00"
   },
   "tv justica": {
    "status": "ok",
