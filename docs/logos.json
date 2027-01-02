@@ -1,24 +1,11 @@
 {
- "gerado_em": "2027-01-01T13:13:27+00:00",
+ "gerado_em": "2027-01-02T11:46:11+00:00",
  "versao_render": 5,
  "base_url": "https://talleslim4.github.io/iptv-dinamica/logos/",
- "total": 225,
- "ok": 193,
- "monogramas": 32,
+ "total": 213,
+ "ok": 183,
+ "monogramas": 30,
  "canais": {
-  "1001 noites": {
-   "status": "monograma",
-   "origem": "monograma:1001 noites",
-   "motivo": "sem logo",
-   "canal": "1001 Noites (480p)",
-   "chave": "1001 noites",
-   "slug": "1001-noites-480p",
-   "versao": 5,
-   "arquivo": "1001-noites-480p-3dfa2fe3.png",
-   "hash": "3dfa2fe3",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/1001-noites-480p-3dfa2fe3.png",
-   "atualizado_em": "2027-01-01T13:13:27+00:00"
-  },
   "24h top movies 2025": {
    "status": "ok",
    "origem": "https://pixcdn.cfd/stella/img/H36AQd/logo.png",
@@ -92,18 +79,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/agrocanal-720p-e1c4b3f8.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
-  "agromais": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/sFcOZeo.png",
-   "canal": "AgroMais (720p)",
-   "chave": "agromais",
-   "slug": "agromais-720p",
-   "versao": 5,
-   "arquivo": "agromais-720p-e14e852b.png",
-   "hash": "e14e852b",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/agromais-720p-e14e852b.png",
-   "atualizado_em": "2026-12-30T11:14:26+00:00"
-  },
   "amazon prime video 02": {
    "status": "ok",
    "origem": "https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-2.png",
@@ -152,18 +127,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/aratu-on-1080p-9a33c880.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
-  "arte 1": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/Ivnk7A6.png",
-   "canal": "Arte 1 (720p)",
-   "chave": "arte 1",
-   "slug": "arte-1-720p",
-   "versao": 5,
-   "arquivo": "arte-1-720p-89125c0f.png",
-   "hash": "89125c0f",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/arte-1-720p-89125c0f.png",
-   "atualizado_em": "2026-12-30T11:14:26+00:00"
-  },
   "awtv": {
    "status": "ok",
    "origem": "https://i.imgur.com/2tdMyef.png",
@@ -174,18 +137,6 @@
    "arquivo": "awtv-1080p-geo-blocked-f26d7f2d.png",
    "hash": "f26d7f2d",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/awtv-1080p-geo-blocked-f26d7f2d.png",
-   "atualizado_em": "2026-12-30T11:14:26+00:00"
-  },
-  "axn": {
-   "status": "ok",
-   "origem": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-   "canal": "AXN (720p)",
-   "chave": "axn",
-   "slug": "axn-720p",
-   "versao": 5,
-   "arquivo": "axn-720p-9a829da8.png",
-   "hash": "9a829da8",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/axn-720p-9a829da8.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
   "band": {
@@ -200,18 +151,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/band-720p-70d4cae3.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
-  "band sports": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/EuPvzJe.png",
-   "canal": "Band Sports (720p)",
-   "chave": "band sports",
-   "slug": "band-sports-720p",
-   "versao": 5,
-   "arquivo": "band-sports-720p-1cf32594.png",
-   "hash": "1cf32594",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/band-sports-720p-1cf32594.png",
-   "atualizado_em": "2026-12-30T11:14:26+00:00"
-  },
   "band tribuna recife": {
    "status": "ok",
    "origem": "https://pixcdn.cfd/stella/img/2KXavb/logo.png",
@@ -222,18 +161,6 @@
    "arquivo": "band-tribuna-recife-79cc7bdc.png",
    "hash": "79cc7bdc",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/band-tribuna-recife-79cc7bdc.png",
-   "atualizado_em": "2026-12-30T11:14:26+00:00"
-  },
-  "bandnews": {
-   "status": "ok",
-   "origem": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
-   "canal": "BandNews (720p)",
-   "chave": "bandnews",
-   "slug": "bandnews-720p",
-   "versao": 5,
-   "arquivo": "bandnews-720p-66abfbf8.png",
-   "hash": "66abfbf8",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/bandnews-720p-66abfbf8.png",
    "atualizado_em": "2026-12-30T11:14:26+00:00"
   },
   "bbc world news": {
@@ -299,7 +226,7 @@
   "canal educacao": {
    "status": "ok",
    "origem": "https://i.imgur.com/OOB7nrS.png",
-   "canal": "Canal Educacao (720p)",
+   "canal": "Canal Educação (720p)",
    "chave": "canal educacao",
    "slug": "canal-educacao-720p",
    "versao": 5,
@@ -481,25 +408,25 @@
   "cnn brasil": {
    "status": "ok",
    "origem": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
-   "canal": "CNN Brasil (1080p)",
+   "canal": "CNN Brasil (720p)",
    "chave": "cnn brasil",
-   "slug": "cnn-brasil-1080p",
+   "slug": "cnn-brasil-720p",
    "versao": 5,
-   "arquivo": "cnn-brasil-1080p-b5d4bfb6.png",
+   "arquivo": "cnn-brasil-720p-b5d4bfb6.png",
    "hash": "b5d4bfb6",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-1080p-b5d4bfb6.png",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-720p-b5d4bfb6.png",
    "atualizado_em": "2026-12-30T11:14:38+00:00"
   },
   "com brasil": {
    "status": "ok",
    "origem": "https://i.imgur.com/c8ztQnF.png",
-   "canal": "COM Brasil (720p)",
+   "canal": "COM Brasil (1080p) [Not 24/7]",
    "chave": "com brasil",
-   "slug": "com-brasil-720p",
+   "slug": "com-brasil-1080p-not-24-7",
    "versao": 5,
-   "arquivo": "com-brasil-720p-2a8df406.png",
+   "arquivo": "com-brasil-1080p-not-24-7-2a8df406.png",
    "hash": "2a8df406",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-720p-2a8df406.png",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-1080p-not-24-7-2a8df406.png",
    "atualizado_em": "2026-12-30T11:14:38+00:00"
   },
   "comedy central brasil": {
@@ -626,13 +553,13 @@
   "elemental channel": {
    "status": "ok",
    "origem": "https://i.imgur.com/8upyApg.png",
-   "canal": "Elemental Channel (1080p)",
+   "canal": "Elemental Channel",
    "chave": "elemental channel",
-   "slug": "elemental-channel-1080p",
+   "slug": "elemental-channel",
    "versao": 5,
-   "arquivo": "elemental-channel-1080p-c8bec05e.png",
+   "arquivo": "elemental-channel-c8bec05e.png",
    "hash": "c8bec05e",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-1080p-c8bec05e.png",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-c8bec05e.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
   "elytv": {
@@ -693,19 +620,6 @@
    "arquivo": "fala-litoral-480p-ac87f6bb.png",
    "hash": "ac87f6bb",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/fala-litoral-480p-ac87f6bb.png",
-   "atualizado_em": "2026-12-30T11:14:39+00:00"
-  },
-  "fish tv": {
-   "status": "monograma",
-   "origem": "monograma:fish tv",
-   "motivo": "sem logo",
-   "canal": "Fish TV (720p)",
-   "chave": "fish tv",
-   "slug": "fish-tv-720p",
-   "versao": 5,
-   "arquivo": "fish-tv-720p-de8be33e.png",
-   "hash": "de8be33e",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/fish-tv-720p-de8be33e.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
   "fonte tv": {
@@ -902,18 +816,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/gospel-movie-tv-360p-6d7bf2b3.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
   },
-  "hallo anime": {
-   "status": "ok",
-   "origem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10",
-   "canal": "Hallo Anime",
-   "chave": "hallo anime",
-   "slug": "hallo-anime",
-   "versao": 5,
-   "arquivo": "hallo-anime-3c731d56.png",
-   "hash": "3c731d56",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/hallo-anime-3c731d56.png",
-   "atualizado_em": "2026-12-30T11:14:39+00:00"
-  },
   "history": {
    "status": "monograma",
    "origem": "monograma:history",
@@ -938,6 +840,18 @@
    "hash": "855522e8",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png",
    "atualizado_em": "2026-12-30T11:14:39+00:00"
+  },
+  "istv": {
+   "status": "ok",
+   "origem": "https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png",
+   "canal": "ISTV (720p) [Not 24/7]",
+   "chave": "istv",
+   "slug": "istv-720p-not-24-7",
+   "versao": 5,
+   "arquivo": "istv-720p-not-24-7-f3f499a3.png",
+   "hash": "f3f499a3",
+   "url": "https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png",
+   "atualizado_em": "2027-01-02T11:46:11+00:00"
   },
   "j3news tv": {
    "status": "ok",
@@ -1742,18 +1656,6 @@
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/sony-channel-720p-139369f3.png",
    "atualizado_em": "2026-12-30T11:14:49+00:00"
   },
-  "sony movies": {
-   "status": "ok",
-   "origem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
-   "canal": "Sony Movies (720p)",
-   "chave": "sony movies",
-   "slug": "sony-movies-720p",
-   "versao": 5,
-   "arquivo": "sony-movies-720p-35ffbaa0.png",
-   "hash": "35ffbaa0",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/sony-movies-720p-35ffbaa0.png",
-   "atualizado_em": "2026-12-30T11:14:49+00:00"
-  },
   "sou tv": {
    "status": "ok",
    "origem": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
@@ -1827,54 +1729,6 @@
    "hash": "a2ae7adf",
    "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-action-1080p-a2ae7adf.png",
    "atualizado_em": "2026-12-31T12:44:23+00:00"
-  },
-  "telecine cult": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/6GuHXnr.png",
-   "canal": "Telecine Cult",
-   "chave": "telecine cult",
-   "slug": "telecine-cult",
-   "versao": 5,
-   "arquivo": "telecine-cult-14da4d40.png",
-   "hash": "14da4d40",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-cult-14da4d40.png",
-   "atualizado_em": "2026-12-30T11:14:50+00:00"
-  },
-  "telecine fun": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/MO2Ynki.png",
-   "canal": "Telecine Fun",
-   "chave": "telecine fun",
-   "slug": "telecine-fun",
-   "versao": 5,
-   "arquivo": "telecine-fun-f2cc75fb.png",
-   "hash": "f2cc75fb",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-fun-f2cc75fb.png",
-   "atualizado_em": "2026-12-30T11:14:50+00:00"
-  },
-  "telecine premium": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/uVFgIr8.png",
-   "canal": "Telecine Premium",
-   "chave": "telecine premium",
-   "slug": "telecine-premium",
-   "versao": 5,
-   "arquivo": "telecine-premium-285576a8.png",
-   "hash": "285576a8",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-premium-285576a8.png",
-   "atualizado_em": "2026-12-30T11:14:50+00:00"
-  },
-  "telecine touch": {
-   "status": "ok",
-   "origem": "https://i.imgur.com/Nky0hRo.png",
-   "canal": "Telecine Touch",
-   "chave": "telecine touch",
-   "slug": "telecine-touch",
-   "versao": 5,
-   "arquivo": "telecine-touch-6ab34bf7.png",
-   "hash": "6ab34bf7",
-   "url": "https://talleslim4.github.io/iptv-dinamica/logos/telecine-touch-6ab34bf7.png",
-   "atualizado_em": "2026-12-30T11:14:50+00:00"
   },
   "terra viva": {
    "status": "ok",

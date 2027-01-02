@@ -150,12 +150,12 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/classique-tv-360p-eb15d72
 fonte: https://stmv1.srvif.com/classique/classique/playlist.m3u8
 
 canal: CNN Brasil (720p)
-logo: https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-1080p-b5d4bfb6.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-720p-b5d4bfb6.png
 fonte: https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
 canal: COM Brasil (1080p) [Not 24/7]
 categoria: Brazil
-logo: https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-720p-2a8df406.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-1080p-not-24-7-2a8df406.png
 fonte: https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 
 canal: Comedy Central Brasil (480p)
@@ -203,7 +203,7 @@ logo: https://talleslim4.github.io/iptv-dinamica/logos/dumdum-13122628.png
 fonte: http://186.219.52.187/zoomoo/index.m3u8
 
 canal: Elemental Channel
-logo: https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-1080p-c8bec05e.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-c8bec05e.png
 fonte: https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 
 canal: ElyTV (360p)
@@ -317,7 +317,7 @@ fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 
 canal: ISTV (720p) [Not 24/7]
 categoria: Brazil
-logo: https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png
+logo: https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png
 fonte: https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 
 canal: J3NEWS TV

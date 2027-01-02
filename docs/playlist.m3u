@@ -67,9 +67,9 @@ https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-name="Classique TV (360p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/classique-tv-360p-eb15d724.png" group-title="",Classique TV (360p)
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-name="CNN Brasil (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-1080p-b5d4bfb6.png" group-title="",CNN Brasil (720p)
+#EXTINF:-1 tvg-name="CNN Brasil (720p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/cnn-brasil-720p-b5d4bfb6.png" group-title="",CNN Brasil (720p)
 https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
-#EXTINF:-1 tvg-name="COM Brasil (1080p) [Not 24/7]" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-720p-2a8df406.png" group-title="Brazil",COM Brasil (1080p) [Not 24/7]
+#EXTINF:-1 tvg-name="COM Brasil (1080p) [Not 24/7]" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/com-brasil-1080p-not-24-7-2a8df406.png" group-title="Brazil",COM Brasil (1080p) [Not 24/7]
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Central Brasil (480p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/comedy-central-brasil-480p-9d78304b.png" group-title="",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
@@ -91,7 +91,7 @@ https://br.conectmy.com.br/DespertarTV/index.m3u8
 https://live.lixe.net/hls/g3/ID%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="DumDum" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/dumdum-13122628.png" group-title="Infantil",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-name="Elemental Channel" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-1080p-c8bec05e.png" group-title="",Elemental Channel
+#EXTINF:-1 tvg-name="Elemental Channel" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/elemental-channel-c8bec05e.png" group-title="",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-name="ElyTV (360p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/elytv-360p-bcf8109d.png" group-title="",ElyTV (360p)
 https://stmv1.srvsite.com/ely/ely/playlist.m3u8
@@ -139,7 +139,7 @@ https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 #EXTINF:-1 tvg-name="IMPD TV Worldwide (1080p)" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/impd-tv-worldwide-1080p-855522e8.png" group-title="",IMPD TV Worldwide (1080p)
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="ISTV (720p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png" group-title="Brazil",ISTV (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="ISTV (720p) [Not 24/7]" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/istv-720p-not-24-7-f3f499a3.png" group-title="Brazil",ISTV (720p) [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-name="J3NEWS TV" tvg-logo="https://talleslim4.github.io/iptv-dinamica/logos/j3news-tv-6c2b042e.png" group-title="",J3NEWS TV
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
