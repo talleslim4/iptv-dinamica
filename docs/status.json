@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:24:42+00:00",
+  "updated_at": "2027-01-02T15:46:07+00:00",
   "interval_minutes": 30,
   "source": "IPTV-org Brasil + catalogo.txt + fontes alternativas cadastradas pelo usuário",
   "upstream_error": null,
@@ -13,7 +13,7 @@
         {
           "url": "http://186.219.52.187/rede_tv/index.m3u8",
           "ok": true,
-          "latency_ms": 639,
+          "latency_ms": 701,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -37,7 +37,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 511,
+          "latency_ms": 929,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -51,20 +51,20 @@
       "selected_url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
       "candidates": [
         {
-          "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 368,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 1080
-        },
-        {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
           "ok": true,
-          "latency_ms": 433,
+          "latency_ms": 390,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
+        },
+        {
+          "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
+          "ok": true,
+          "latency_ms": 508,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
         }
       ]
     },
@@ -77,7 +77,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1455,
+          "latency_ms": 1572,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -93,7 +93,7 @@
         {
           "url": "http://79.127.238.228:14173",
           "ok": true,
-          "latency_ms": 322,
+          "latency_ms": 336,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -109,7 +109,7 @@
         {
           "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
           "ok": true,
-          "latency_ms": 361,
+          "latency_ms": 350,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -125,26 +125,26 @@
         {
           "url": "http://186.219.52.187/cultura/index.m3u8",
           "ok": true,
-          "latency_ms": 649,
+          "latency_ms": 692,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
         },
         {
-          "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
-          "ok": true,
-          "latency_ms": 1349,
-          "detail": "OK",
-          "adaptive": false,
-          "max_height": 1080
-        },
-        {
           "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
           "ok": true,
-          "latency_ms": 2139,
+          "latency_ms": 1831,
           "detail": "OK",
           "adaptive": false,
           "max_height": 540
+        },
+        {
+          "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
+          "ok": true,
+          "latency_ms": 3765,
+          "detail": "OK",
+          "adaptive": false,
+          "max_height": 1080
         },
         {
           "url": "http://170.83.16.50/CULTURA/index.m3u8",
@@ -160,28 +160,28 @@
       "name": "TV Brasil",
       "tvg_id": "TVBrasil.br",
       "status": "online",
-      "selected_url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+      "selected_url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "candidates": [
         {
           "url": "http://186.219.52.187/tv_brasil/index.m3u8",
           "ok": true,
-          "latency_ms": 639,
+          "latency_ms": 691,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
         },
         {
-          "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+          "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
           "ok": true,
-          "latency_ms": 1284,
+          "latency_ms": 1234,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
         },
         {
-          "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+          "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
           "ok": true,
-          "latency_ms": 1289,
+          "latency_ms": 1365,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -197,7 +197,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2021,
+          "latency_ms": 2219,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -213,7 +213,7 @@
         {
           "url": "http://186.219.52.187/gazeta/index.m3u8",
           "ok": true,
-          "latency_ms": 660,
+          "latency_ms": 706,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -229,7 +229,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
           "ok": true,
-          "latency_ms": 313,
+          "latency_ms": 501,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -245,7 +245,7 @@
         {
           "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 466,
+          "latency_ms": 569,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -261,7 +261,7 @@
         {
           "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
           "ok": true,
-          "latency_ms": 1632,
+          "latency_ms": 1818,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -277,7 +277,7 @@
         {
           "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
           "ok": true,
-          "latency_ms": 540,
+          "latency_ms": 883,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -293,7 +293,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2480,
+          "latency_ms": 2318,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -309,7 +309,7 @@
         {
           "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2011,
+          "latency_ms": 2448,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -317,7 +317,7 @@
         {
           "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2396,
+          "latency_ms": 2853,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -333,7 +333,7 @@
         {
           "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1873,
+          "latency_ms": 2052,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -349,7 +349,7 @@
         {
           "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
           "ok": true,
-          "latency_ms": 936,
+          "latency_ms": 965,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -357,7 +357,7 @@
         {
           "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1957,
+          "latency_ms": 1944,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -373,7 +373,7 @@
         {
           "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
           "ok": true,
-          "latency_ms": 1120,
+          "latency_ms": 2261,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -403,7 +403,7 @@
         {
           "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
           "ok": true,
-          "latency_ms": 873,
+          "latency_ms": 919,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -419,7 +419,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1572,
+          "latency_ms": 1654,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -443,7 +443,7 @@
         {
           "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
           "ok": true,
-          "latency_ms": 1898,
+          "latency_ms": 1375,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -459,7 +459,7 @@
         {
           "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
           "ok": true,
-          "latency_ms": 1272,
+          "latency_ms": 1178,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -475,7 +475,7 @@
         {
           "url": "http://79.127.238.228:14093",
           "ok": true,
-          "latency_ms": 329,
+          "latency_ms": 320,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -491,7 +491,7 @@
         {
           "url": "http://186.219.52.187/jp_news/index.m3u8",
           "ok": true,
-          "latency_ms": 642,
+          "latency_ms": 694,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -507,7 +507,7 @@
         {
           "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
           "ok": true,
-          "latency_ms": 350,
+          "latency_ms": 223,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -515,7 +515,7 @@
         {
           "url": "http://186.219.52.187/record_news/index.m3u8",
           "ok": true,
-          "latency_ms": 641,
+          "latency_ms": 700,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -539,7 +539,7 @@
         {
           "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
           "ok": true,
-          "latency_ms": 933,
+          "latency_ms": 1266,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -571,7 +571,7 @@
         {
           "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
           "ok": true,
-          "latency_ms": 264,
+          "latency_ms": 376,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -587,7 +587,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1409,
+          "latency_ms": 1748,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -603,7 +603,7 @@
         {
           "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
           "ok": true,
-          "latency_ms": 2092,
+          "latency_ms": 2119,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -619,7 +619,7 @@
         {
           "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
           "ok": true,
-          "latency_ms": 1381,
+          "latency_ms": 1527,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -635,7 +635,7 @@
         {
           "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
           "ok": true,
-          "latency_ms": 326,
+          "latency_ms": 292,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -651,7 +651,7 @@
         {
           "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
           "ok": true,
-          "latency_ms": 436,
+          "latency_ms": 390,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -665,20 +665,20 @@
       "selected_url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
       "candidates": [
         {
+          "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
+          "ok": true,
+          "latency_ms": 227,
+          "detail": "OK",
+          "adaptive": true,
+          "max_height": 1080
+        },
+        {
           "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
           "ok": false,
           "latency_ms": null,
           "detail": "HTTP 403",
           "adaptive": false,
           "max_height": null
-        },
-        {
-          "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
-          "ok": true,
-          "latency_ms": 345,
-          "detail": "OK",
-          "adaptive": true,
-          "max_height": 1080
         }
       ]
     },
@@ -712,7 +712,7 @@
         {
           "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
           "ok": true,
-          "latency_ms": 449,
+          "latency_ms": 295,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -744,7 +744,7 @@
         {
           "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "ok": true,
-          "latency_ms": 421,
+          "latency_ms": 474,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1026,7 +1026,7 @@
         {
           "url": "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8",
           "ok": true,
-          "latency_ms": 1276,
+          "latency_ms": 1356,
           "detail": "OK",
           "adaptive": true,
           "max_height": 1080
@@ -1066,7 +1066,7 @@
         {
           "url": "https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8",
           "ok": true,
-          "latency_ms": 331,
+          "latency_ms": 198,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1082,7 +1082,7 @@
         {
           "url": "http://46.151.196.223:14326",
           "ok": true,
-          "latency_ms": 250,
+          "latency_ms": 256,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1098,7 +1098,7 @@
         {
           "url": "http://186.219.52.187/futura/index.m3u8",
           "ok": true,
-          "latency_ms": 639,
+          "latency_ms": 694,
           "detail": "OK",
           "adaptive": false,
           "max_height": 720
@@ -1177,7 +1177,7 @@
         {
           "url": "http://186.219.52.187/canal_rural/index.m3u8",
           "ok": true,
-          "latency_ms": 638,
+          "latency_ms": 701,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -1193,7 +1193,7 @@
         {
           "url": "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8",
           "ok": true,
-          "latency_ms": 515,
+          "latency_ms": 483,
           "detail": "OK",
           "adaptive": true,
           "max_height": 720
@@ -1217,7 +1217,7 @@
         {
           "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
           "ok": true,
-          "latency_ms": 1071,
+          "latency_ms": 1528,
           "detail": "OK",
           "adaptive": false,
           "max_height": null
@@ -1233,7 +1233,7 @@
         {
           "url": "http://186.219.52.187/tv_camara/index.m3u8",
           "ok": true,
-          "latency_ms": 644,
+          "latency_ms": 698,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -1241,7 +1241,7 @@
         {
           "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
           "ok": true,
-          "latency_ms": 3188,
+          "latency_ms": 2408,
           "detail": "OK",
           "adaptive": false,
           "max_height": 1080
@@ -1257,7 +1257,7 @@
         {
           "url": "http://186.219.52.187/tv_senado/index.m3u8",
           "ok": true,
-          "latency_ms": 640,
+          "latency_ms": 695,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -1281,7 +1281,7 @@
         {
           "url": "http://186.219.52.187/tv_justica/index.m3u8",
           "ok": true,
-          "latency_ms": 642,
+          "latency_ms": 690,
           "detail": "OK",
           "adaptive": false,
           "max_height": 576
@@ -1299,14 +1299,14 @@
     {
       "name": "TV UFOP",
       "tvg_id": "TVUFOP.br",
-      "status": "online",
-      "selected_url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
+      "status": "offline",
+      "selected_url": null,
       "candidates": [
         {
           "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-          "ok": true,
-          "latency_ms": 2042,
-          "detail": "OK",
+          "ok": false,
+          "latency_ms": null,
+          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
           "adaptive": false,
           "max_height": null
         }
