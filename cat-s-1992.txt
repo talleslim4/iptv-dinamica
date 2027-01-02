@@ -1,0 +1,9 @@
+s	A Pequena Sereia	https://image.tmdb.org/t/p/w185/wrdVQhUeswpZiRmNU2zK1pHP5wH.jpg	A	4	1992
+s	A Turma do Pateta	https://image.tmdb.org/t/p/w185/ne45TYziIFTE2Y12ogLlWGzUNdN.jpg	A	5	1992
+s	Batman: A Série Animada	https://image.tmdb.org/t/p/w185/nmL9VZi6eTX1zhhGRUVMOycS7bx.jpg	B	1	1992
+s	Clube do Terror	https://image.tmdb.org/t/p/w185/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg	C	5	1992
+s	Despedida de Solteiro	https://image.tmdb.org/t/p/w185/cTiEQafzkZ3cfwsLfkCLOPaxe8u.jpg	D	2	1992
+s	Maria Mercedes	https://image.tmdb.org/t/p/w185/g2lvFNJkmqubfJdvFOfOyuHX3jM.jpg	M	2	1992
+s	Perigosas Peruas	https://image.tmdb.org/t/p/w185/q0z76pf629jmTtqR662xoovhnUZ.jpg	P	2	1992
+s	Vovô e Eu	https://image.tmdb.org/t/p/w185/1Wr4LlPS5DEOTTeZz8PmXXHyRMG.jpg	V	2	1992
+s	X-Men	https://image.tmdb.org/t/p/w185/jRGOY8KvL7hHrJcfKfXe99C4pc5.jpg	X	0	1992

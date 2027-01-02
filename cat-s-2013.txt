@@ -1,0 +1,59 @@
+s	A Lenda de Sleepy Hollow	https://image.tmdb.org/t/p/w185/xloe1l4RLrupq49YT0Z6dyl3lce.jpg	A	3	2013
+s	A Sombra do Batman	https://image.tmdb.org/t/p/w185/gEe0NGfb6sgJeQYNutiNWJv3Uj.jpg	A	5	2013
+s	Agentes da S.H.I.E.L.D. da Marvel	https://image.tmdb.org/t/p/w185/dzBRO3W0zFPegtGeAbfkyEfNpTC.jpg	A	7	2013
+s	Além do Horizonte		A	8	2013
+s	Amor à Vida	https://image.tmdb.org/t/p/w185/sVEaRE6IrmLpkQydIKy8bQyBp8v.jpg	A	9	2013
+s	As Canalhas	https://image.tmdb.org/t/p/w185/pgtzqhy86b8UNV1cr6hkAZhGWN3.jpg	A	13	2013
+s	Attack on Titan		A	15	2013
+s	Attack on Titan / Ataque dos Titãs	https://image.tmdb.org/t/p/w185/8aMqmB5xSblsZc7bLMEhE28yHa2.jpg	A	15	2013
+s	Banshee	https://image.tmdb.org/t/p/w185/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg	B	0	2013
+s	Below Deck	https://image.tmdb.org/t/p/w185/xMkYEWMGB7F7YfzJ24DPXoDj8vo.jpg	B	2	2013
+s	Bonnie e Clyde	https://image.tmdb.org/t/p/w185/tOLZpg3fxxdbkkMZWT3WfOM5d4k.jpg	B	4	2013
+s	Carga Explosiva: A Série	https://image.tmdb.org/t/p/w185/23ESZ6mTcJw8zHOkW4G38uIz147.jpg	C	1	2013
+s	Chiquititas	https://image.tmdb.org/t/p/w185/b23MVqShzKA6JcRYuFqTRc7MmRB.jpg	C	3	2013
+s	Cumbia Ninja	https://image.tmdb.org/t/p/w185/6SDqqVnWnVrOM6tQp1VGPpYNDl0.jpg	C	8	2013
+s	Damas da TV	https://image.tmdb.org/t/p/w185/O3I6f7Co9bsGMBvpu8IKBMvxRT.jpg	D	0	2013
+s	Diamond no Ace	https://image.tmdb.org/t/p/w185/2kqZX7OKVHkLm2XmI2AXxAd0MrA.jpg	D	3	2013
+s	Do Velho Ao Novo	https://image.tmdb.org/t/p/w185/1O9xcX15kY0U6LMplMQvWOscnHR.jpg	D	4	2013
+s	Folha Mágica	https://image.tmdb.org/t/p/w185/tDRGjzP2rvNAdBUpbY47w9ag9TP.jpg	F	2	2013
+s	Fortuna	https://image.tmdb.org/t/p/w185/zEsQXcECUWfPsAXF6ImQGRbDWMB.jpg	F	2	2013
+s	Galáxia Criativa	https://image.tmdb.org/t/p/w185/a2WrJqM6cF64qnEBH9ZHNge5G5f.jpg	G	0	2013
+s	Hannibal	https://image.tmdb.org/t/p/w185/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg	H	0	2013
+s	Hello Ladies	https://image.tmdb.org/t/p/w185/2jUOzE8pcwn0bDGfbX7GtTqSqsT.jpg	H	1	2013
+s	Hemlock Grove	https://image.tmdb.org/t/p/w185/zu3bPbiYPsHt12A0LIPRUASmnqO.jpg	H	1	2013
+s	Henry Monstrinho	https://image.tmdb.org/t/p/w185/xYc8tDNLTMFOWKjnlLDmKmTX1ao.jpg	H	1	2013
+s	House of Cards	https://image.tmdb.org/t/p/w185/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg	H	3	2013
+s	I Can Hear Your Voice	https://image.tmdb.org/t/p/w185/vXGtfgUhYLbk4kCo93LjEh6GdIV.jpg	I	0	2013
+s	Joia Rara		J	1	2013
+s	Largados e Pelados	https://image.tmdb.org/t/p/w185/gPFDYS5i5GTZBWiB7R33eFURR5f.jpg	L	0	2013
+s	Lista Negra	https://image.tmdb.org/t/p/w185/2wsMtmq61hb3o6pX7MabTeCu9Yi.jpg	L	2	2013
+s	Malhação Casa Cheia	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	1	2013
+s	MedCezir		M	3	2013
+s	Mom	https://image.tmdb.org/t/p/w185/fKsBjE0o9qfJkGTe2axlvprNmja.jpg	M	7	2013
+s	Monstros da Montanha	https://image.tmdb.org/t/p/w185/d1Wc0HTr09yNy7sLp5TbA3H4SwL.jpg	M	7	2013
+s	Mulheres que Mudaram o Mundo		M	8	2013
+s	O Canto da Sereia	https://image.tmdb.org/t/p/w185/tezrplu0xOjapRAvUlP0CQFesw.jpg	O	0	2013
+s	O Dentista Mascarado	https://image.tmdb.org/t/p/w185/zgCX8KMwVWLkApzB3sTSbcrOAKX.jpg	O	1	2013
+s	O Domo: Prisão Invisível	https://image.tmdb.org/t/p/w185/iz6JZkXMNs12ZeveNLvuXx4nOhH.jpg	O	1	2013
+s	O Farejador	https://image.tmdb.org/t/p/w185/jhfZEHwpB1bJnmWB27r9t67pbz5.jpg	O	2	2013
+s	O Que a Vida Me Roubou	https://image.tmdb.org/t/p/w185/ndedsPl9z7FwKQjjtgmfY3BFrKa.jpg	O	4	2013
+s	O Tempo Entre Costuras	https://image.tmdb.org/t/p/w185/cOtzEpmktbphnJ9bwvwxkVUgQSS.jpg	O	5	2013
+s	Orange Is the New Black	https://image.tmdb.org/t/p/w185/enI85hAm51txs8jUY7PWQXR1Xm5.jpg	O	7	2013
+s	Os Jovens Titãs	https://image.tmdb.org/t/p/w185/bZS7cQL9cswzg6eqCuFEAlx3be7.jpg	O	8	2013
+s	Os Jovens Titãs em Ação!	https://image.tmdb.org/t/p/w185/7YAFoSGn6gBhZFzuWhHaGa3jJOi.jpg	O	8	2013
+s	Os Originais	https://image.tmdb.org/t/p/w185/j4YEHjh1t9mHpdDwbqLCc04xBMY.jpg	O	9	2013
+s	Os Vingadores Unidos	https://image.tmdb.org/t/p/w185/tCyp6aqOhqGxg6dU0OOIPhOAAne.jpg	O	9	2013
+s	Osmar, a Primeira Fatia do Pão de Forma - A Série	https://image.tmdb.org/t/p/w185/bChQyjEf1i9GfwhkG0NlUTn0txQ.jpg	O	9	2013
+s	Padre Brown	https://image.tmdb.org/t/p/w185/wZaW5pDcOmYKJFI5hLBYXLYxpiy.jpg	P	0	2013
+s	Patrulha Canina	https://image.tmdb.org/t/p/w185/pQ0bBHR9Q3wurjNMjnqal0gJaYo.jpg	P	1	2013
+s	Pecado Mortal	https://image.tmdb.org/t/p/w185/e5ES2TsKD0MJLLzvJSTEzzvGUOY.jpg	P	1	2013
+s	Ray Donovan	https://image.tmdb.org/t/p/w185/cwJ6nLNvX62By0yoLYWFhRelPkF.jpg	R	0	2013
+s	Rick e Morty	https://image.tmdb.org/t/p/w185/5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg	R	2	2013
+s	Rick e Morty/Rick and Morty	https://image.tmdb.org/t/p/w185/6PEoR2YaP9YumJ2EC9LDwp7c2HX.jpg	R	2	2013
+s	Sam e Cat	https://image.tmdb.org/t/p/w185/eBYDJlWtVM7JVDhN8pRDuITNDKC.jpg	S	0	2013
+s	Sangue Bom	https://image.tmdb.org/t/p/w185/v2hfZIieEpl9W0br2FuOhBOzqlE.jpg	S	1	2013
+s	Saramandaia	https://image.tmdb.org/t/p/w185/9QzQF0os6mQKVPxlFvMHTsScUuN.jpg	S	1	2013
+s	Titio Avô	https://image.tmdb.org/t/p/w185/n7XgWiRPeZ3oVBtjWrIgEYFkADE.jpg	T	6	2013
+s	Turbo FAST	https://image.tmdb.org/t/p/w185/c3SFrFRYNS0VIH0Cmb4onGAz5dd.jpg	T	9	2013
+s	Vai Que Cola	https://image.tmdb.org/t/p/w185/zkzMxY964DsFMmS42pL1j4h4KyP.jpg	V	0	2013
+s	Vikings	https://image.tmdb.org/t/p/w185/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg	V	1	2013

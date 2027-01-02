@@ -1,0 +1,28 @@
+s	A Lua Me Disse	https://image.tmdb.org/t/p/w185/kVFCSXAIvVv5SwHcXkoGApWuwPR.jpg	A	3	2005
+s	A Paranormal	https://image.tmdb.org/t/p/w185/w27IIhZJ57hYo8HOCABUtuxFMrG.jpg	A	4	2005
+s	A Vida e Aventuras de Juniper Lee	https://image.tmdb.org/t/p/w185/mAobqkGDa4qE9pt53AqbLRWV5dY.jpg	A	5	2005
+s	American Dad!	https://image.tmdb.org/t/p/w185/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg	A	9	2005
+s	América	https://image.tmdb.org/t/p/w185/hSMaND7FiiwkpLafET7pUeiME7a.jpg	A	9	2005
+s	Avatar: A Lenda de Aang	https://image.tmdb.org/t/p/w185/7IJhby0sfQCN5ZIIseAWCw6j3xm.jpg	A	15	2005
+s	Bang Bang	https://image.tmdb.org/t/p/w185/1oODZKc1dpQZvtZPaZVWR11dzEI.jpg	B	0	2005
+s	Ben 10	https://image.tmdb.org/t/p/w185/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg	B	2	2005
+s	Bones	https://image.tmdb.org/t/p/w185/rElaRnNez2dXBCMv1THHdVcroFY.jpg	B	4	2005
+s	Boondocks	https://image.tmdb.org/t/p/w185/qsG7EPrOXtAUxbIzDQSCgHkjQh2.jpg	B	4	2005
+s	Carandiru: Outras Histórias		C	1	2005
+s	Como Eu Conheci Sua Mãe	https://image.tmdb.org/t/p/w185/578tlvbrpFwc959bQTT93W2RYA.jpg	C	6	2005
+s	Doctor Who	https://image.tmdb.org/t/p/w185/uvxLuymTnNeFyiphc8YpCU91agb.jpg	D	4	2005
+s	Floribella	https://image.tmdb.org/t/p/w185/9u6dFJLOhWQ9SKMRqc6O2AEU1YN.jpg	F	2	2005
+s	Frango Robô	https://image.tmdb.org/t/p/w185/qrxQwNcAaEQEP0MhqSppPErd4qd.jpg	F	3	2005
+s	Fudêncio e Seus Amigos	https://image.tmdb.org/t/p/w185/frBE50gPrLjg3IDC2Vv0togtfQ2.jpg	F	3	2005
+s	Ghost Whisperer	https://image.tmdb.org/t/p/w185/9ZtGupUFaHhws7mOcwhNTtRpRHC.jpg	G	1	2005
+s	Jake Long: O Dragão Ocidental	https://image.tmdb.org/t/p/w185/o6JJMq2zg1Dl6Nx6rvUVJKzrKbm.jpg	J	0	2005
+s	Meu Amigo da Escola é um Macaco	https://image.tmdb.org/t/p/w185/8BsJREuQyQ2lJW4ZIcEauFjBrve.jpg	M	4	2005
+s	Nosso Segredo	https://image.tmdb.org/t/p/w185/myk4I55Tzrgnw7a8i0NnBiHaT0w.jpg	N	2	2005
+s	Paranormal	https://image.tmdb.org/t/p/w185/kibwnpITiWLpuqbpsyYesLEWnzJ.jpg	P	0	2005
+s	Prova de Amor	https://image.tmdb.org/t/p/w185/wl1KBGFsEJcrnZdmk86GaLVBh6j.jpg	P	5	2005
+s	Roma	https://image.tmdb.org/t/p/w185/yzRt2ISorcvApXFUNJFQfMKGclL.jpg	R	3	2005
+s	Surface		S	9	2005
+s	The Office	https://image.tmdb.org/t/p/w185/50DVZEgPwGokQf4o0KHZGQMJqDD.jpg	T	4	2005
+s	Todo Mundo Odeia o Chris	https://image.tmdb.org/t/p/w185/j7KcbOjhNIWOQqHGtL0P90nlfHB.jpg	T	6	2005
+s	Weeds	https://image.tmdb.org/t/p/w185/gKUsBTa5b0GY7U4iWBseeBalfjO.jpg	W	0	2005
+s	Zack & Cody: Gêmeos em Ação	https://image.tmdb.org/t/p/w185/9eXwgS4CC9UZmEclWPNFlSZ0sDd.jpg	Z	0	2005

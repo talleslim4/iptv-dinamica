@@ -1,0 +1,74 @@
+s	90 Dias Para Casar	https://image.tmdb.org/t/p/w185/wiD5YeBSudlsrmknhZgYPATn5zE.jpg	%23	1	2014
+s	A Cor da Paixão	https://image.tmdb.org/t/p/w185/jjsl79Tsuu7rd25oExLEpwoJz6P.jpg	A	1	2014
+s	A Maldição de Oak Island	https://image.tmdb.org/t/p/w185/xFOxYucdxa7Tw2QqQN6939pdcq5.jpg	A	3	2014
+s	Acapulco Shore	https://image.tmdb.org/t/p/w185/81FW5jz4smr75wNYj1loJftzFrq.jpg	A	6	2014
+s	Acumuladores de Carros	https://image.tmdb.org/t/p/w185/vBZjArRuu7T9etKNXGk1Cdqwx2b.jpg	A	6	2014
+s	Akame ga Kill!	https://image.tmdb.org/t/p/w185/hDzm2VXxdeK5kztUN3RWTkBsBZg.jpg	A	7	2014
+s	Alasca ao Extremo	https://image.tmdb.org/t/p/w185/vcbyc8CCUeylEq3UzNuah9IqSZn.jpg	A	8	2014
+s	Alto Astral		A	9	2014
+s	As Crônicas de Evermoor	https://image.tmdb.org/t/p/w185/ytPVVenWnZ8L91ctE59P0QCCgYk.jpg	A	13	2014
+s	Bad Guys	https://image.tmdb.org/t/p/w185/dRIMX2AKSgeBmykrtOkkB6mLlqb.jpg	B	0	2014
+s	Bee e o Gatiorrinho	https://image.tmdb.org/t/p/w185/g3NPGc4sxguaxjxVxvEG6CWZLtv.jpg	B	1	2014
+s	Black Sails	https://image.tmdb.org/t/p/w185/x5eig1VHG1a5dSx5cwkFeQh3SCa.jpg	B	3	2014
+s	BoJack Horseman	https://image.tmdb.org/t/p/w185/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg	B	4	2014
+s	Booba		B	4	2014
+s	Boogie Oogie	https://image.tmdb.org/t/p/w185/6Xrd9eC56xKQINbsaQQ2L3gKPYa.jpg	B	4	2014
+s	Chicago P.D.: Distrito 21	https://image.tmdb.org/t/p/w185/3k9YHHlENlcIT8g2BqeXsaDI2Hh.jpg	C	3	2014
+s	Clarêncio, O Otimista	https://image.tmdb.org/t/p/w185/6CcaOPC5qSJ7BOO1orFsw0NxdKc.jpg	C	5	2014
+s	Como Defender um Assassino	https://image.tmdb.org/t/p/w185/W2BUuw3cFR5lfxOkMjW2o7gJHE.jpg	C	5	2014
+s	Constantine	https://image.tmdb.org/t/p/w185/gQ3bA1DBKyZwkDCHJFEAT0MkKpu.jpg	C	6	2014
+s	De Volta ao Mundo Amish	https://image.tmdb.org/t/p/w185/j89s6mETypixSn1mc1pciN7f1aW.jpg	D	1	2014
+s	Drinques Pelo Mundo	https://image.tmdb.org/t/p/w185/6AKpxs5xTDkrmYVzFCpoGfWn6QB.jpg	D	6	2014
+s	Ed Stafford: O Sobrevivente	https://image.tmdb.org/t/p/w185/f2RD52rBSA0EH0P8Bcm4VBImlgr.jpg	E	0	2014
+s	Esquadrão Bizarro	https://image.tmdb.org/t/p/w185/7tViYLWPxpAomD8dVItT9g94pQ0.jpg	E	2	2014
+s	Estrada de Sangue	https://image.tmdb.org/t/p/w185/lhhx5hd30cTTbNReFdjFpq4z2N1.jpg	E	2	2014
+s	Fargo	https://image.tmdb.org/t/p/w185/zu3rkBP4uxmfyOHstfr6KbEGUdz.jpg	F	0	2014
+s	Flash	https://image.tmdb.org/t/p/w185/lFxIoMKqkgTuxpghTPHBjoVstMV.jpg	F	2	2014
+s	Fleming	https://image.tmdb.org/t/p/w185/Ap2RdhXi8mEGsGrgfPpsVF01mSZ.jpg	F	2	2014
+s	Garota Conhece o Mundo	https://image.tmdb.org/t/p/w185/w3D7VWyLuKxyg32w9WlAEFW6XkJ.jpg	G	0	2014
+s	Geração Brasil	https://image.tmdb.org/t/p/w185/1liYOtSKq0IcuyjslehM08YeRJG.jpg	G	1	2014
+s	Gotham	https://image.tmdb.org/t/p/w185/oHytYCHLw1ZKcaBtsyZUMSgbh8q.jpg	G	2	2014
+s	Guerra das Rosas		G	3	2014
+s	HAIKYU!!	https://image.tmdb.org/t/p/w185/qNKaeunuUdL0smnowVVgShCkWZ4.jpg	H	0	2014
+s	Haikyuu!!		H	0	2014
+s	Helix	https://image.tmdb.org/t/p/w185/fCi9XbFkuMKsMkto2L3tJWPTsVo.jpg	H	1	2014
+s	Henry Danger	https://image.tmdb.org/t/p/w185/f3TEP5SROTpL6e520ohhSNbUv1E.jpg	H	1	2014
+s	Hermano de Jorel		H	1	2014
+s	Last Week Tonight with John Oliver		L	0	2014
+s	Malhação Sonhos	https://image.tmdb.org/t/p/w185/x8gemUU0KYBd37iTiGTTOt2dmRj.jpg	M	1	2014
+s	MasterChef	https://image.tmdb.org/t/p/w185/yXgAMMx9NStqN09jwTg3uX7PoZx.jpg	M	2	2014
+s	Meu Coração é Teu	https://image.tmdb.org/t/p/w185/7eQ6whEEEFCoSPmaxcpbiMgXaHq.jpg	M	4	2014
+s	Meu Pedacinho de Chão	https://image.tmdb.org/t/p/w185/q1nR6yLskheWEa1EggwVNZFCPq3.jpg	M	5	2014
+s	Mr. Pickles	https://image.tmdb.org/t/p/w185/bSWmZnvXIOoqZ7eLderyInsouiF.jpg	M	8	2014
+s	Mão de Deus	https://image.tmdb.org/t/p/w185/y1tdjWh6OR8y5ziEiZA4YDFiEaw.jpg	M	1	2014
+s	Nanatsu no Taizai	https://image.tmdb.org/t/p/w185/aY7Q2MX5O60njeYV4DB0WrYj9ym.jpg	N	0	2014
+s	NCIS: Nova Orleans	https://image.tmdb.org/t/p/w185/isL8RahlEeAxBsqZm0y2QHBbypK.jpg	N	1	2014
+s	O Fugitivo	https://image.tmdb.org/t/p/w185/qmMQw6dOZ4Dv3TtPzUNzHdQ8une.jpg	O	2	2014
+s	O Último Navio	https://image.tmdb.org/t/p/w185/cG0knRS3OZIhxsQDkYZPYJHhfCP.jpg	O	5	2014
+s	Os 100	https://image.tmdb.org/t/p/w185/cfhfcEt4bOXuVZkTC0nNBpqqiWb.jpg	O	7	2014
+s	Os Sete Pecados Capitais	https://image.tmdb.org/t/p/w185/lfpXaHTiwV63RzOheV1GFKdpikL.jpg	O	9	2014
+s	Outlander	https://image.tmdb.org/t/p/w185/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg	O	10	2014
+s	Parasyte -the maxim-	https://image.tmdb.org/t/p/w185/dC1rIfKScgrHjmZYdTpUgWpZF4h.jpg	P	0	2014
+s	Penny Dreadful	https://image.tmdb.org/t/p/w185/hQSdrXBYTbLGHYDIseHkBOPXTgL.jpg	P	1	2014
+s	Plano Alto		P	3	2014
+s	Quando Chama o Coração	https://image.tmdb.org/t/p/w185/uX8MenFl573lHXdT9Th4fddRFyv.jpg	Q	0	2014
+s	Regras Ocultas da Bíblia	https://image.tmdb.org/t/p/w185/afsE6rxxctxCDOwQw8mKzLlmx8z.jpg	R	1	2014
+s	Rush: Medicina Vip	https://image.tmdb.org/t/p/w185/aX71LanDL5KP5cpfSsDlLGJGCC2.jpg	R	4	2014
+s	Salem	https://image.tmdb.org/t/p/w185/nzdjFd9Q9I7wPdae33IqL6rwIC9.jpg	S	0	2014
+s	Saúdem Todos o Rei Julien	https://image.tmdb.org/t/p/w185/tsE6Dbx7aejDDmAy4DX55YxE8pT.jpg	S	1	2014
+s	Scorpion: Serviço de Inteligência	https://image.tmdb.org/t/p/w185/5acwKdNstC1118aglQYY3dEeW1v.jpg	S	1	2014
+s	Señora Acero		S	3	2014
+s	Sinfonia Insana		S	5	2014
+s	Sonic Boom	https://image.tmdb.org/t/p/w185/d8m6CBrCjcLsIH8iGV3sKdLkoAg.jpg	S	6	2014
+s	SOS Cobra	https://image.tmdb.org/t/p/w185/gNQqKgzRLa1VTiBYd4RKrIaRsnK.jpg	S	6	2014
+s	Star Wars: Rebels	https://image.tmdb.org/t/p/w185/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg	S	8	2014
+s	Super Wings	https://image.tmdb.org/t/p/w185/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg	S	9	2014
+s	Survivor's Remorse	https://image.tmdb.org/t/p/w185/1kJwkzdsGKlmRrK8HIOCgGtw6oU.jpg	S	9	2014
+s	Talking Tom and Friends	https://image.tmdb.org/t/p/w185/u6We7ht3z8bSIaUF8P7DEwopOPi.jpg	T	0	2014
+s	The Knick	https://image.tmdb.org/t/p/w185/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg	T	4	2014
+s	The Strain	https://image.tmdb.org/t/p/w185/An72ZTaGuBOwsL04wJP7uZAphRa.jpg	T	5	2014
+s	Tokyo Ghoul	https://image.tmdb.org/t/p/w185/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg	T	7	2014
+s	True Detective	https://image.tmdb.org/t/p/w185/1fxr55V72a2gtqyn2b8pf6FslOf.jpg	T	8	2014
+s	TURN: Os Espiões de Washington	https://image.tmdb.org/t/p/w185/7ZlbcZ9IESBLSM2JKIjKBLhn8JZ.jpg	T	9	2014
+s	You're the Worst	https://image.tmdb.org/t/p/w185/whXfP89yXz4AwQ9dzWCTGcl9YvV.jpg	Y	0	2014
+s	Z Nation	https://image.tmdb.org/t/p/w185/gXfeDMkEcHoYBvtkbU11g3F81b.jpg	Z	0	2014

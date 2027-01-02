@@ -1,0 +1,41 @@
+s	A Força do Destino	https://image.tmdb.org/t/p/w185/sU2rwzyOtJnuH4skf0gh65wpm3h.jpg	A	2	2011
+s	American Horror Story	https://image.tmdb.org/t/p/w185/x2c3AvZeTyNehRZXabTojAxfDuR.jpg	A	9	2011
+s	Amor e Revolução	https://image.tmdb.org/t/p/w185/x4LKLP48r6QitsrZSED2zNqoca4.jpg	A	10	2011
+s	Austin & Ally	https://image.tmdb.org/t/p/w185/u1PzZqvPgxEnDbNYzjlaPR9mWhF.jpg	A	15	2011
+s	Black Mirror	https://image.tmdb.org/t/p/w185/aCTL24B8ZuiI2osMwoUI5rqBXoF.jpg	B	3	2011
+s	Blue Exorcist	https://image.tmdb.org/t/p/w185/8TTa91UMjuH3TUqB7dblTZzxSrj.jpg	B	3	2011
+s	Bob's Burgers	https://image.tmdb.org/t/p/w185/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg	B	4	2011
+s	Cupom Mania		C	8	2011
+s	Era Uma Vez	https://image.tmdb.org/t/p/w185/wbsG9jUs9FkYwggrJLGquuYMihF.jpg	E	1	2011
+s	Falling Skies	https://image.tmdb.org/t/p/w185/uP6p0aWcIpYwA0HjY4bYR4naz5g.jpg	F	0	2011
+s	Fina Estampa	https://image.tmdb.org/t/p/w185/2dGlShsFt7yZv0MJtKTLor7TzmM.jpg	F	1	2011
+s	Game of Thrones	https://image.tmdb.org/t/p/w185/aqomTRKjNZkmNEeOZnEmWrFTmKU.jpg	G	0	2011
+s	Hunter x Hunter	https://image.tmdb.org/t/p/w185/eobAuhCJA8oRp814V67WhezVXtQ.jpg	H	3	2011
+s	Inferno Sobre Rodas	https://image.tmdb.org/t/p/w185/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg	I	1	2011
+s	Insensato Coração	https://image.tmdb.org/t/p/w185/yTmYFo5z8q3q3Pcj2WyBByc6CQb.jpg	I	1	2011
+s	Jessie	https://image.tmdb.org/t/p/w185/tspQe0FuiaUj0U1R1norNbiYTe4.jpg	J	0	2011
+s	Kung Fu Panda: Lendas do Dragão Guerreiro	https://image.tmdb.org/t/p/w185/7CkxiPPIQSf0OmOPvEeBAmRz5dd.jpg	K	2	2011
+s	Lanterna Verde: A Série Animada	https://image.tmdb.org/t/p/w185/2WhY6iKQj1NfuAf0ciVkIU78Ivs.jpg	L	0	2011
+s	Lara com Z	https://image.tmdb.org/t/p/w185/8gqPc4GVMosh2ER4A92O4Lcg6gC.jpg	L	0	2011
+s	Level E	https://image.tmdb.org/t/p/w185/tdhOYnrkZhSr6wiLDWOKIozRhEI.jpg	L	1	2011
+s	Lobo Adolescente	https://image.tmdb.org/t/p/w185/fvS45SizoEpv7jjjN4t0FWTgC1Q.jpg	L	2	2011
+s	Loucos Por Churrasco	https://image.tmdb.org/t/p/w185/17gqLGN95JnxkJIeu1YAJqPu1QQ.jpg	L	2	2011
+s	Malhação Conectados	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	1	2011
+s	Marvel Anime: Wolverine	https://image.tmdb.org/t/p/w185/wgN8YRBtof55H2Glza256kzJ300.jpg	M	2	2011
+s	Mentes Criminosas: Conduta Suspeita		M	4	2011
+s	Minnie Toons	https://image.tmdb.org/t/p/w185/dupExgXPC6bPKXSqpwvhwzRQ63y.jpg	M	6	2011
+s	Morde & Assopra	https://image.tmdb.org/t/p/w185/cvKLf6R9Acw1qQg2cACMVEyrmW3.jpg	M	7	2011
+s	New Girl	https://image.tmdb.org/t/p/w185/tdwQNhj6R0tJQEZLQBZmdFsgmJc.jpg	N	1	2011
+s	O Incrível Mundo de Gumball	https://image.tmdb.org/t/p/w185/2NGCRWnZpsIevwpjBLkoXfnqSgg.jpg	O	2	2011
+s	O Segredo de Feriha	https://image.tmdb.org/t/p/w185/dZ9Trd5zlg6AnmR443KfKCJzzxX.jpg	O	5	2011
+s	Revenge	https://image.tmdb.org/t/p/w185/qx7XytRgg1F03NN5BoK8jx3Cyft.jpg	R	2	2011
+s	Sansão e Dalila	https://image.tmdb.org/t/p/w185/3bdxncan9iyCtQkgy1NwILR6h9A.jpg	S	1	2011
+s	Shameless	https://image.tmdb.org/t/p/w185/ifo31fMWLmyOVpdak9K0kY4jldQ.jpg	S	4	2011
+s	SOS Restaurante	https://image.tmdb.org/t/p/w185/mimgrRrfOnssk5XMdfF1h8pqVec.jpg	S	6	2011
+s	Steins;Gate	https://image.tmdb.org/t/p/w185/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg	S	8	2011
+s	Terra Nova	https://image.tmdb.org/t/p/w185/y8dFONeUSXhMHiFecqFoaGI7S6y.jpg	T	1	2011
+s	Toriko	https://image.tmdb.org/t/p/w185/B4LfAocYy0EEpPNYpJpkj3o23p.jpg	T	7	2011
+s	Truques da Mente	https://image.tmdb.org/t/p/w185/5L6MsJVdMDbdGZ4P1lGBunOp0VZ.jpg	T	8	2011
+s	Unforgettable	https://image.tmdb.org/t/p/w185/fLGfuflICEZj3qD8m9TNI5g7xJZ.jpg	U	2	2011
+s	Vida Dupla	https://image.tmdb.org/t/p/w185/jg4CY534dp8slT4D9KjBKuLhkDh.jpg	V	1	2011
+s	Wolf	https://image.tmdb.org/t/p/w185/wQB5bOHhzoWhTIR0KlndLUdxHkp.jpg	W	1	2011

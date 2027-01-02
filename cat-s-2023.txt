@@ -1,0 +1,364 @@
+s	100 Coisas para Fazer Antes de Virar Zumbi	https://image.tmdb.org/t/p/w185/nWX0UcQMj3kJyqBFBE65dd7y3Px.jpg	%23	0	2023
+s	100 Namoradas Que Te Amam Muuuuuito	https://image.tmdb.org/t/p/w185/hZSsLnmxoWq6Q6nkjAxlkPlAfq4.jpg	%23	0	2023
+s	90 Dias Para Casar: A Última Chance	https://image.tmdb.org/t/p/w185/p6CZ4Qzcxa3bUFvQjw64G4sralE.jpg	%23	1	2023
+s	A Arca	https://image.tmdb.org/t/p/w185/chwOLOn5HJiABTL7hLBsD4WCgHg.jpg	A	0	2023
+s	A Atriz	https://image.tmdb.org/t/p/w185/tdl6MgyyDZRVChnTyixSr48o4mb.jpg	A	0	2023
+s	A Batalha dos 100	https://image.tmdb.org/t/p/w185/rYNxZH2QfNb6uusWgnYrd52eq4P.jpg	A	0	2023
+s	A Concierge Pokémon	https://image.tmdb.org/t/p/w185/ySSivX1z5n7ALFF0082sbsCasK2.jpg	A	1	2023
+s	A Criatura de Gyeongseong	https://image.tmdb.org/t/p/w185/tbHf9E7VkI0uFOfwEtcPWNoMjN8.jpg	A	1	2023
+s	A Direita no Brasil	https://image.tmdb.org/t/p/w185/hDyGKTuEd4qWl6m3MUN3V9bLYtc.jpg	A	1	2023
+s	A Era dos Humanos	https://image.tmdb.org/t/p/w185/dVjBIEMvCiOf3XbgtEWQjAUqyFW.jpg	A	1	2023
+s	A Família Stallone	https://image.tmdb.org/t/p/w185/hwdgvw8H459HVxE6htcrEUTQzlS.jpg	A	2	2023
+s	A Fantastica Fábrica da Sanidade	https://image.tmdb.org/t/p/w185/7CC2p1QajubhB3lXjFHkuww2KkN.jpg	A	2	2023
+s	A Gangue de Bogotá	https://image.tmdb.org/t/p/w185/a6qep5xwzSsMYrXNvEvhhMZk0ro.jpg	A	2	2023
+s	A Garota na Fita	https://image.tmdb.org/t/p/w185/nD5QFEJspTGB3aiuQ2e1LmEK09x.jpg	A	2	2023
+s	A Grande Caçada	https://image.tmdb.org/t/p/w185/yLDTAkBwm4nUi5BMJqESJeVvmlD.jpg	A	2	2023
+s	A Grande Conquista	https://image.tmdb.org/t/p/w185/9gW7j6XQBQC51C1FKks1q73e7zl.jpg	A	2	2023
+s	A História do Mundo: Parte 2	https://image.tmdb.org/t/p/w185/vQAX03ujKBp2lE42ywIVbIzm4sH.jpg	A	2	2023
+s	A Ilha da Caveira	https://image.tmdb.org/t/p/w185/tPBIO31w2P7KlLofrcykomT5QOR.jpg	A	2	2023
+s	A Influenciadora	https://image.tmdb.org/t/p/w185/Dc3GQZJ33rM2meCOKE00w87xmy.jpg	A	3	2023
+s	A Infância de Romeu e Julieta	https://image.tmdb.org/t/p/w185/kW7gbPpzJnhxKJWeYAENnwTdOaU.jpg	A	3	2023
+s	A Lenda de Shahmaran	https://image.tmdb.org/t/p/w185/1fKsga4dTxTRNFp1ktUWUa7P1Ib.jpg	A	3	2023
+s	A Melhor Professora	https://image.tmdb.org/t/p/w185/wgIeuwOEyVter9ZdTbTPRkWB6dG.jpg	A	3	2023
+s	A Máquina do Destino	https://image.tmdb.org/t/p/w185/h87tsF7a8hIoBqQSQNXpFYS5Doo.jpg	A	3	2023
+s	A Mão do Eurico	https://image.tmdb.org/t/p/w185/bfw3YRXoGMmvBjv3jhSjyog9AhF.jpg	A	3	2023
+s	A Promessa	https://image.tmdb.org/t/p/w185/1rUHpa7Bkbo3Iyb3tV4fyWFjTmb.jpg	A	4	2023
+s	A Queda da Casa de Usher	https://image.tmdb.org/t/p/w185/b5MzNAgs1baKi32ln3yQoaKIsgZ.jpg	A	4	2023
+s	A Senhora Davis	https://image.tmdb.org/t/p/w185/u0ADKppeVhGNd4hQ7OmLZZ6QzjI.jpg	A	5	2023
+s	A Small Light	https://image.tmdb.org/t/p/w185/oux78ehKNO4Fa72K3aANJzU2N6d.jpg	A	5	2023
+s	A Superfantástica História do Balão	https://image.tmdb.org/t/p/w185/sxVKZiIFZWxrRRdngcR6SSs423R.jpg	A	5	2023
+s	A Série Pokémon: Horizontes	https://image.tmdb.org/t/p/w185/gvT5IBN2syZjlJdPppd6LfxIX2D.jpg	A	5	2023
+s	A Vingança do Nerd	https://image.tmdb.org/t/p/w185/8oHUbYocJysIHaFelRnJ8XjS7va.jpg	A	6	2023
+s	A Última Coisa Que Ele Me Falou	https://image.tmdb.org/t/p/w185/9X4ynwdDsITptk1w1M11vjKQcvj.jpg	A	5	2023
+s	Acorda, Carlo!	https://image.tmdb.org/t/p/w185/kNfgnkczmgrp6Bj9D8hoeCh2lJK.jpg	A	6	2023
+s	Agentes do FBI	https://image.tmdb.org/t/p/w185/q4hlRYOVju6WtG0rccETA1WYC7u.jpg	A	7	2023
+s	Ahsoka	https://image.tmdb.org/t/p/w185/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg	A	7	2023
+s	Aile: Laços De Paixão	https://image.tmdb.org/t/p/w185/vXrmNsArQGFPLgDSZCPcDUvX6kp.jpg	A	7	2023
+s	Ainda Acordados	https://image.tmdb.org/t/p/w185/7ZTdkSD7YKVMHojqgs0Ix89cgS.jpg	A	7	2023
+s	Akuma-kun	https://image.tmdb.org/t/p/w185/3frWTreENCV0ZQfLnNRYnCBwRUC.jpg	A	8	2023
+s	Alert: Unidade de Pessoas Desaparecidas	https://image.tmdb.org/t/p/w185/6wwrEuvgKkVyxcUaxZxnVF0WpMX.jpg	A	8	2023
+s	Alphonse	https://image.tmdb.org/t/p/w185/kd4xpSQZmrrnSlK0SLdF6iqDkEk.jpg	A	8	2023
+s	Além de Skinwalker	https://image.tmdb.org/t/p/w185/gSsE8GaE8zje9PW1MefYTDgKwVh.jpg	A	8	2023
+s	Amor Além do Tempo	https://image.tmdb.org/t/p/w185/xWsCyt4hrJNZkS94DtUHk0FGQHa.jpg	A	9	2023
+s	Amor como um Romance Coreano	https://image.tmdb.org/t/p/w185/9x9xVqx9h5qTJRXlBeZEEupj9gi.jpg	A	9	2023
+s	Amor e Morte	https://image.tmdb.org/t/p/w185/bn4s6mCHtfQNxRapZ0C0wEi36SQ.jpg	A	10	2023
+s	Amor Oculto	https://image.tmdb.org/t/p/w185/yuga2pNK8DG52teWtkxL8ENFuy5.jpg	A	10	2023
+s	Amor Perfeito	https://image.tmdb.org/t/p/w185/aOPhyvHDauWFuc3rthpHArCNyrm.jpg	A	10	2023
+s	Amor Platônico	https://image.tmdb.org/t/p/w185/hg8F2KbESVxiOVMHDu3RbNoDdwY.jpg	A	10	2023
+s	Amor Sem Fim	https://image.tmdb.org/t/p/w185/uDSk3PCQLWbrxyjiNrYzO6GqyR7.jpg	A	10	2023
+s	Anderson Spider Silva	https://image.tmdb.org/t/p/w185/aBwB6n8hQ5lLcc3WpCSvXqz9Pv8.jpg	A	11	2023
+s	Angélica: 50 & Tanto		A	11	2023
+s	Antiks	https://image.tmdb.org/t/p/w185/3sjofVB8exYW20VgbTqtOMRS2aH.jpg	A	11	2023
+s	Arquivos Alienígenas Reabertos	https://image.tmdb.org/t/p/w185/lWfPEm1NCCWb0CeyU5eDqDixas2.jpg	A	13	2023
+s	As Aventuras de José e Durval	https://image.tmdb.org/t/p/w185/bGeXTTz0BFlK2FYyiCNyEGsrZcZ.jpg	A	13	2023
+s	As Bruxas Mayfair de Anne Rice	https://image.tmdb.org/t/p/w185/hcGhWkbY2885PFAGSiWgsnEFBTY.jpg	A	13	2023
+s	As Flores Perdidas de Alice Hart	https://image.tmdb.org/t/p/w185/55ooggJofDND0TSrV4tBddvXIQX.jpg	A	13	2023
+s	As Leis de Lidia Poët	https://image.tmdb.org/t/p/w185/cAg30nMxfBDa3JpPDheJSG43uqC.jpg	A	14	2023
+s	As Pequenas Coisas da Vida	https://image.tmdb.org/t/p/w185/AwkQq6ej7No7ooBzjz9kQMXR9Q7.jpg	A	14	2023
+s	Assassinato no Campus	https://image.tmdb.org/t/p/w185/5aNw7mcGJqNUKBVx2ITOSEqSbga.jpg	A	14	2023
+s	Assassinato no Fim do Mundo	https://image.tmdb.org/t/p/w185/wfbJwh9o41VnGPlpSDTbIDPmekw.jpg	A	14	2023
+s	Bakugan 3.1		B	0	2023
+s	Barbie: Um Toque de Mágica		B	0	2023
+s	Barracuda Queens	https://image.tmdb.org/t/p/w185/gnlWpchunjLzgFXt2KVJZT4Jonf.jpg	B	1	2023
+s	Berlim	https://image.tmdb.org/t/p/w185/aOv5c4PJmQn3sBdrGVThVIyxQpH.jpg	B	2	2023
+s	Betinho: No Fio da Navalha	https://image.tmdb.org/t/p/w185/yPij9AR7HxDptwsJ1qXpcNdanzF.jpg	B	2	2023
+s	Beyblade X	https://image.tmdb.org/t/p/w185/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg	B	2	2023
+s	Bill Russell: Lenda da NBA	https://image.tmdb.org/t/p/w185/xF0VXgGjivK05HNjcfV1X5ZZ76M.jpg	B	2	2023
+s	Black Knight	https://image.tmdb.org/t/p/w185/u7uMGI5snUDMOzaHC3J59wFPSqW.jpg	B	3	2023
+s	Boate Kiss: A Tragédia de Santa Maria	https://image.tmdb.org/t/p/w185/wOCdlxYhYrDZ9SgCjfK7lSVQ6vB.jpg	B	4	2023
+s	Brasil Raiz	https://image.tmdb.org/t/p/w185/dd999mGXyInZmV1S20aiozlWXzD.jpg	B	4	2023
+s	BTS Monuments: Beyond The Star	https://image.tmdb.org/t/p/w185/vM8ofwkC13UZUfXGSNUy49CAxDz.jpg	B	5	2023
+s	Busca Imediata: Pessoas Desaparecidas	https://image.tmdb.org/t/p/w185/s8lfTnFCJRrchiPFcVUvScf3Jz7.jpg	B	5	2023
+s	Caleidoscópio	https://image.tmdb.org/t/p/w185/ruuqKu320BcKganFoOITKjyU6WH.jpg	C	0	2023
+s	Cangaço Novo	https://image.tmdb.org/t/p/w185/wEmtgTyNTjLonxxazdruwcdoxiy.jpg	C	1	2023
+s	Capitão Fall	https://image.tmdb.org/t/p/w185/qJk5ks6g9FYT2nQ82UzkJDTKRDW.jpg	C	1	2023
+s	Caras	https://image.tmdb.org/t/p/w185/j8SPM2M1Ui2dwBBj1gazkHwbOT2.jpg	C	1	2023
+s	Caravana das Drags	https://image.tmdb.org/t/p/w185/m6T9XRWzzQT502DanRkcIHekqiu.jpg	C	1	2023
+s	Carol e o Fim do Mundo	https://image.tmdb.org/t/p/w185/pUHvR7n149Chmt6oMoLYUmWvpxh.jpg	C	1	2023
+s	Carros dos Sonhos com Robert Downey Jr		C	1	2023
+s	Casados com o Inimigo	https://image.tmdb.org/t/p/w185/80m9Jh9KKohL7rtJ1XFnpLpxJcC.jpg	C	2	2023
+s	Castlevania: Noturno	https://image.tmdb.org/t/p/w185/1NKFHKKsECxbz3djGqQxtIIl7q4.jpg	C	2	2023
+s	Chefs Sob Pressão	https://image.tmdb.org/t/p/w185/vRrbA7n1evBY0S3Y2C19a695xHb.jpg	C	3	2023
+s	Cidade em Chamas	https://image.tmdb.org/t/p/w185/whxvqUUsLnqJjYsrT2jUysWwiXE.jpg	C	4	2023
+s	Cirurgias e Artimanhas	https://image.tmdb.org/t/p/w185/gJBwPKogYUjEz8JA3fxaVSWFwGT.jpg	C	4	2023
+s	Citadel	https://image.tmdb.org/t/p/w185/1lHFhM6dZNAR0EByY4By2u6FjUL.jpg	C	4	2023
+s	Com Carinho, Kitty	https://image.tmdb.org/t/p/w185/5CDVvBVSXGUp9mnElkkclauEtgK.jpg	C	5	2023
+s	Companheiros de Viagem	https://image.tmdb.org/t/p/w185/lY8hmnVMTYCESraqlc6PtxprkE2.jpg	C	6	2023
+s	Compro Likes	https://image.tmdb.org/t/p/w185/8JkCpb4U36KhKYa4xozGfJeHjZb.jpg	C	6	2023
+s	Conexões	https://image.tmdb.org/t/p/w185/5qmYUJRNhEn6Y1IWZt8Opyk1a7e.jpg	C	6	2023
+s	Conor McGregor: Além do Octógono	https://image.tmdb.org/t/p/w185/agKDbrT37buWEvgAsFn5ehr2nE7.jpg	C	6	2023
+s	Coraçao de Mãe	https://image.tmdb.org/t/p/w185/bRSOk9UL6BxrtR3aQtg7NdCUpgJ.jpg	C	7	2023
+s	Corpos	https://image.tmdb.org/t/p/w185/wmvbYCRtdV6YwgyaikV2o94CoCl.jpg	C	7	2023
+s	Crossover	https://image.tmdb.org/t/p/w185/fp9J5aw4ptAHMACwCmzLw36EGCk.jpg	C	8	2023
+s	Cães de Caça	https://image.tmdb.org/t/p/w185/uFNHrunRIlyzRlRS7c9InUVgFDa.jpg	C	0	2023
+s	Círculo Fechado	https://image.tmdb.org/t/p/w185/rIkBQg9c15lw6ydUFUotHqH7BI0.jpg	C	4	2023
+s	De Férias com o Ex: A Ressaca	https://image.tmdb.org/t/p/w185/5B9OFCDJnEzzMTQblZ3bdsqZQ3c.jpg	D	0	2023
+s	De La Calle	https://image.tmdb.org/t/p/w185/hAJClygDr1qGLDPVCsesb41LTKQ.jpg	D	1	2023
+s	De Quem Estamos Fugindo?	https://image.tmdb.org/t/p/w185/pn4nIJKURTcZVl1DWtS7kCvubBL.jpg	D	1	2023
+s	De Volta às Raízes	https://image.tmdb.org/t/p/w185/tUkjcpOZqrL1eGgdns7yd7QX9Oh.jpg	D	1	2023
+s	Depois da Cabana	https://image.tmdb.org/t/p/w185/p3UrH56Jv7TzS4qMVneSF9WZTfM.jpg	D	1	2023
+s	Desejo Fatal	https://image.tmdb.org/t/p/w185/29nVmj5VCKEc7jRzNmstjtZoVAR.jpg	D	2	2023
+s	Deserto Selvagem	https://image.tmdb.org/t/p/w185/q4HDYIDFKmAiwcphR3mzFGUqmQc.jpg	D	2	2023
+s	Despercebida	https://image.tmdb.org/t/p/w185/xdua55TZuk0pAQebhTWwjDJ22st.jpg	D	2	2023
+s	Detetive Meena	https://image.tmdb.org/t/p/w185/59tVNbN95XZXfSBbRdiDfgokKul.jpg	D	3	2023
+s	Diva à Deriva	https://image.tmdb.org/t/p/w185/hoIxD4v4OC0Aq0VjhalapvuK2Ec.jpg	D	4	2023
+s	Divisão Palermo	https://image.tmdb.org/t/p/w185/m7NDfGuTBslh3ClkYMeBx665fhO.jpg	D	4	2023
+s	Diário das Fadas	https://image.tmdb.org/t/p/w185/aGW5wMt29hIIL1HpUkmcUOfmhHw.jpg	D	3	2023
+s	Diários de uma Apotecária	https://image.tmdb.org/t/p/w185/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg	D	3	2023
+s	DNA DO CRIME	https://image.tmdb.org/t/p/w185/cqg7OXDPSWSCsfAs9BuBp0r7kO3.jpg	D	4	2023
+s	Do Que Riem?	https://image.tmdb.org/t/p/w185/b2tKBfphrDFeZ7sCcbPUjOa2Pls.jpg	D	4	2023
+s	Do Velho ao Novo: O Hotel	https://image.tmdb.org/t/p/w185/5hWnPjpbjM7S86T4fBT3in29vzO.jpg	D	4	2023
+s	Doce Engano	https://image.tmdb.org/t/p/w185/tZH2jty1MaWQFBJihThJxB1lm6H.jpg	D	4	2023
+s	Doctor Who: Especiais		D	4	2023
+s	Dois Tempos	https://image.tmdb.org/t/p/w185/7Ba7UvLgXYiKh0kjMqT2eHPt5uW.jpg	D	4	2023
+s	Dra. Cha	https://image.tmdb.org/t/p/w185/5ftPqF6IHXsvO4Kp5nSdQhEWyAs.jpg	D	5	2023
+s	Dra. Colón: A Rainha dos Estalos	https://image.tmdb.org/t/p/w185/3z48IRpBuKXdBiOhU7M5Rm1LPfx.jpg	D	5	2023
+s	Dragons of Wonderhatch	https://image.tmdb.org/t/p/w185/5DBQgY7nqJeTudCeRH2oEZk6Av1.jpg	D	6	2023
+s	Dragões de Wonderhatch	https://image.tmdb.org/t/p/w185/5DBQgY7nqJeTudCeRH2oEZk6Av1.jpg	D	5	2023
+s	Em Movimento	https://image.tmdb.org/t/p/w185/pHvCiSsiIKjFTs115HWjz5O54qQ.jpg	E	1	2023
+s	Encontrados	https://image.tmdb.org/t/p/w185/vmzPIARDxVBASB6elgkA4ETc946.jpg	E	1	2023
+s	Encontros Extraterrestres	https://image.tmdb.org/t/p/w185/4PBiZ3C4y6vZ1JPQrpXtZ30WVeP.jpg	E	1	2023
+s	Enfermeira	https://image.tmdb.org/t/p/w185/biNFx4Q3Hbbq8F1ntt9opQJWpsy.jpg	E	1	2023
+s	Engenheiros de Hitler: Construindo o Terceiro Reich	https://image.tmdb.org/t/p/w185/4tXTtHniJfA8K3Tuf47COivTks4.jpg	E	1	2023
+s	Entre Estranhos	https://image.tmdb.org/t/p/w185/kjgM6baJMb4889MxHLwFAePowcb.jpg	E	1	2023
+s	Enxame	https://image.tmdb.org/t/p/w185/5V1yvvLR7n5XqrDO26Wkr5d5228.jpg	E	1	2023
+s	Equipe do Pavor	https://image.tmdb.org/t/p/w185/bpIw36yZqGmZVlZmBS0sN9Vt0Wn.jpg	E	1	2023
+s	Espíritos na Escola	https://image.tmdb.org/t/p/w185/jkcgvKEKF0q2l72uHNhrhbx9DbP.jpg	E	2	2023
+s	Este Mundo Não Vai me Derrubar	https://image.tmdb.org/t/p/w185/hJtjetnJAba0z71YdXChInx40H8.jpg	E	2	2023
+s	Estranho Poder	https://image.tmdb.org/t/p/w185/gRiOhzNMMsd536trFr9hsdGGONm.jpg	E	2	2023
+s	Extraordinária	https://image.tmdb.org/t/p/w185/zoCIAB1iYOKOvNS0SjnUlJ9GfXQ.jpg	E	4	2023
+s	Extremistas.br	https://image.tmdb.org/t/p/w185/v5qzZNkZXbuSCtEOZ5xrHaNeoO7.jpg	E	4	2023
+s	Fairyland: A Era das Tentações	https://image.tmdb.org/t/p/w185/cKjUVnDcCRoOGrija4GDuKPuzML.jpg	F	0	2023
+s	Falando a Real	https://image.tmdb.org/t/p/w185/oaYi4n3pgBLeQ6FH3SU8G3XcSqq.jpg	F	0	2023
+s	Ferry: A Série	https://image.tmdb.org/t/p/w185/fOqYRj2OfbSREYBqheSUNcKQqVn.jpg	F	1	2023
+s	Fiel ao Amor	https://image.tmdb.org/t/p/w185/rcZWU4PFTpchF15nliEwaIw2PWp.jpg	F	1	2023
+s	Fim	https://image.tmdb.org/t/p/w185/pK3rX7JAcC5j1kvAqNtyvsMXQzf.jpg	F	1	2023
+s	Finalmente Adultos	https://image.tmdb.org/t/p/w185/9irqbxNO3bSxLpT6j2S3oY1eVYC.jpg	F	1	2023
+s	Fogos de Artifício do Meu Coração	https://image.tmdb.org/t/p/w185/cLGD16hh6F57kbaLSMoNrzSKyv3.jpg	F	2	2023
+s	Fora da Prisão	https://image.tmdb.org/t/p/w185/vq0qj0pnbpSX1ZN95iseXQL29ml.jpg	F	2	2023
+s	FreeKs	https://image.tmdb.org/t/p/w185/fN1E9SLgPUoPUe4oawAs9CKhct1.jpg	F	3	2023
+s	Frieren e a Jornada para o Além	https://image.tmdb.org/t/p/w185/qykTIEJQF8cunKD0CKOqab15wns.jpg	F	3	2023
+s	Fubar	https://image.tmdb.org/t/p/w185/6mztcJZ77SZ0u2hd2kLyzVd6Aaf.jpg	F	3	2023
+s	Fuzuê	https://image.tmdb.org/t/p/w185/xWGi7jzvoIcOb4nPNQ3z9erpk1Z.jpg	F	3	2023
+s	Garota da Lua e o Dinossauro Demônio	https://image.tmdb.org/t/p/w185/1jCLBqPHoUlPTEiq0cG0oKnqo6a.jpg	G	0	2023
+s	Garotas em Chamas	https://image.tmdb.org/t/p/w185/mGy7iatWZUhFYXCATPoYxRWU5Z2.jpg	G	0	2023
+s	Garotas Malvadas	https://image.tmdb.org/t/p/w185/hlHrXnEQiwf1N65oVMmKrC6ra0L.jpg	G	0	2023
+s	Geddy Lee Asks: Are Bass Players Human Too		G	0	2023
+s	Gen V	https://image.tmdb.org/t/p/w185/6yk9MUwSB9LUviSdrgMebLrObrf.jpg	G	0	2023
+s	Glee: O Preço da Fama	https://image.tmdb.org/t/p/w185/m1tb0fmCxStxGtPskQg4R2eAtki.jpg	G	1	2023
+s	Good Cop, Bad Cop	https://image.tmdb.org/t/p/w185/hTKVwlXuZLgWrfcqRd8IIqF7BEo.jpg	G	2	2023
+s	Goosebumps	https://image.tmdb.org/t/p/w185/rg1ryfupSUkecDcSKpdTN4ktnul.jpg	G	2	2023
+s	Gotas Divinas	https://image.tmdb.org/t/p/w185/pfI9oTrM7qKB3LwyxhrLBhzwsKN.jpg	G	2	2023
+s	Gotham Knights: A Série	https://image.tmdb.org/t/p/w185/kShT1yzQlqRZtlW6S9ByXfqeF5R.jpg	G	2	2023
+s	Grandes Animais	https://image.tmdb.org/t/p/w185/3fbcRK0M6O4ytJtAUkwcCXVkOjC.jpg	G	2	2023
+s	Grandes Expectativas	https://image.tmdb.org/t/p/w185/1ZEq9xBHLfUUF8QJAbMDzfY5CtC.jpg	G	2	2023
+s	Grandes Roubos da História com Pierce Brosnan	https://image.tmdb.org/t/p/w185/eEDGR201pGsELr2esOotupKII9l.jpg	G	2	2023
+s	Gray	https://image.tmdb.org/t/p/w185/sCud9dr6nxsY1Oza5SCCb83qNwY.jpg	G	2	2023
+s	Guerra Korea-Khitan War	https://image.tmdb.org/t/p/w185/oPoDBoAn8aFCSskE6ExhVAxxeSq.jpg	G	3	2023
+s	Guerras Russas	https://image.tmdb.org/t/p/w185/emW0PGaNx4FfVPPNnj6rwlv8iMM.jpg	G	3	2023
+s	Hell's Paradise	https://image.tmdb.org/t/p/w185/fusvI9NECr7T97JpRwV50BKTk9p.jpg	H	1	2023
+s	Heróis por Dentro	https://image.tmdb.org/t/p/w185/j0mJg1Fu3bQCuCZQPR9gByJlAxf.jpg	H	1	2023
+s	Histórias de Animais	https://image.tmdb.org/t/p/w185/elqgCyu8bPtXDrPt3dIcChVDwFE.jpg	H	2	2023
+s	Histórias Quase Verdadeiras	https://image.tmdb.org/t/p/w185/sr0yYbldpFPWrjKWQz6bhbUv8Z.jpg	H	2	2023
+s	Homens da Lei: Bass Reeves	https://image.tmdb.org/t/p/w185/vNAK7P7ebNmj2LDjrqu9k12BR7W.jpg	H	2	2023
+s	Hora de Aventura com Fionna e Cake	https://image.tmdb.org/t/p/w185/pUBlN2TBe8DWxv5WTNxiBYNi4MG.jpg	H	3	2023
+s	Horimiya: Piece	https://image.tmdb.org/t/p/w185/nnGb4NYOyRfCl5DKYPIK9A0Cgww.jpg	H	3	2023
+s	Horário Nobre	https://image.tmdb.org/t/p/w185/fBZkdFnfZ4xgNJLTItnjp0aFoNj.jpg	H	3	2023
+s	Ieyasu	https://image.tmdb.org/t/p/w185/yIA6KveOCGwacod51XfMUoNGBMR.jpg	I	0	2023
+s	Ilha das Formas	https://image.tmdb.org/t/p/w185/555I4WrCLac0uVRtqI3V9HfSGxi.jpg	I	0	2023
+s	Ilhados com a Sogra	https://image.tmdb.org/t/p/w185/12CW7aQDQLKyDVOYd0EnE2JSls1.jpg	I	0	2023
+s	Império da Dor	https://image.tmdb.org/t/p/w185/eYw5XHXS4rPgZOSGGjRM5wJ8U8t.jpg	I	1	2023
+s	Inacreditável com Dan Aykroyd	https://image.tmdb.org/t/p/w185/41E3f9EE9MXcjtBT9frFB72T15C.jpg	I	1	2023
+s	Instável	https://image.tmdb.org/t/p/w185/sjVChg9VpKcH0MuLbS747J5x7V.jpg	I	1	2023
+s	Intensivão de Amor	https://image.tmdb.org/t/p/w185/aNPCGqweuLBfaaN0r802fq1v3TG.jpg	I	2	2023
+s	Invasão Secreta	https://image.tmdb.org/t/p/w185/2N892H3CirkrFC4vulZfMVSUbAZ.jpg	I	2	2023
+s	Irmãos Construtores e a Fábrica de Sonhos	https://image.tmdb.org/t/p/w185/kINJzPc2FX2fH41yK02YpGX5KvH.jpg	I	2	2023
+s	Irracional: A Ciência do Crime	https://image.tmdb.org/t/p/w185/fWeFeaUvM3WZPxRoIyggfoiosFP.jpg	I	2	2023
+s	Jane	https://image.tmdb.org/t/p/w185/9EuDaqFRui2nVqE4CixB7Umx9AO.jpg	J	0	2023
+s	Jigokuraku	https://image.tmdb.org/t/p/w185/fusvI9NECr7T97JpRwV50BKTk9p.jpg	J	0	2023
+s	Jovem Davi	https://image.tmdb.org/t/p/w185/bOoztsvrpmIBqLFYK9G5YSGpWxQ.jpg	J	1	2023
+s	Junji Ito: Histórias Macabras do Japão	https://image.tmdb.org/t/p/w185/ns2aQsWybPyeyvb9HodxJUhnYWF.jpg	J	1	2023
+s	Justified: Cidade Primitiva	https://image.tmdb.org/t/p/w185/zKwEZzyO4eLaJP2of72aLpeimfj.jpg	J	1	2023
+s	Kelp: o Unicórnio-do-Mar	https://image.tmdb.org/t/p/w185/lt5MNc8i1h7h9plSaEmHyxGGFxp.jpg	K	0	2023
+s	Koala Man	https://image.tmdb.org/t/p/w185/4Cuorul21MQ7zRsOHF52OXiNo8o.jpg	K	1	2023
+s	KONOSUBA -An Explosion on This Wonderful World!	https://image.tmdb.org/t/p/w185/xcPT8KuiYAKvhCRaYa9SOtiEWSO.jpg	K	1	2023
+s	La Casa de Papel: Berlim	https://image.tmdb.org/t/p/w185/wnJzgLcf4OCGSiqHsAnkjNdQm7Z.jpg	L	0	2023
+s	Largados e Pelados: A Competição	https://image.tmdb.org/t/p/w185/9PHJQcKLKHla54SNBeIjEMhqWUl.jpg	L	0	2023
+s	Largados em Alto Mar	https://image.tmdb.org/t/p/w185/l3ylnI9WZP12qi2Nl8NDTtH1xaZ.jpg	L	0	2023
+s	Largados, Pelados e Ilhados	https://image.tmdb.org/t/p/w185/fOVIve9iewiTKowYTnWJ6q3C5Dl.jpg	L	0	2023
+s	Late Night Lockup		L	0	2023
+s	LEGO Friends: O Próximo Capítulo	https://image.tmdb.org/t/p/w185/sa4TBWHEh21SpzRWzRKVe8EVfZV.jpg	L	1	2023
+s	Lenda Imperial	https://image.tmdb.org/t/p/w185/fEJP2oKFOdRVf1UGqJtLdTg3zkD.jpg	L	1	2023
+s	Let Love	https://image.tmdb.org/t/p/w185/lL2Z7cgQ5gosJOO9YjlH59tS2gQ.jpg	L	1	2023
+s	Lioness	https://image.tmdb.org/t/p/w185/5OeI0zcsoux6VNNQzGjvDO11gHA.jpg	L	2	2023
+s	Lockwood & Co.	https://image.tmdb.org/t/p/w185/lxWSGo8D6MbFbQmM9tqhbaG80TP.jpg	L	2	2023
+s	Lucky Hank	https://image.tmdb.org/t/p/w185/eKYPaXerPYUhmCsGlk8KlGkrIc9.jpg	L	3	2023
+s	Lutadores	https://image.tmdb.org/t/p/w185/srsEAAt95Vqgcc2M9us4VMlr6cS.jpg	L	3	2023
+s	Maldito Dia De Sorte	https://image.tmdb.org/t/p/w185/65sLjYay7PuUmTUjhP3C0WTOZfL.jpg	M	1	2023
+s	Mansão das MILFs	https://image.tmdb.org/t/p/w185/rZcn4NCEZqkZo2QHOoAg7nauqhn.jpg	M	1	2023
+s	Mar Branco	https://image.tmdb.org/t/p/w185/zOWReNps2GIjjM4xJd6uXfe09r2.jpg	M	1	2023
+s	Maravilhas Sombrias	https://image.tmdb.org/t/p/w185/br94x3uElGpXlX1sNzmFWe7RPs1.jpg	M	1	2023
+s	MASHLE: MAGIA E MÚSCULOS	https://image.tmdb.org/t/p/w185/9rvbqwoEis7SZjbfiIYjzE2uWz3.jpg	M	2	2023
+s	Massacre na Escola - A Tragédia das Meninas de Realengo	https://image.tmdb.org/t/p/w185/nI5XmaUzcKuzkc8ViNo65zjtO8p.jpg	M	2	2023
+s	MC Daleste: Mataram o Pobre Loco	https://image.tmdb.org/t/p/w185/ry8rWL3an19bf3bQcQpH7Hqqvhb.jpg	M	3	2023
+s	Me Apaixonei pela Vilã!	https://image.tmdb.org/t/p/w185/tQNMsjH2YtRZfgb8zTXtA21vxud.jpg	M	3	2023
+s	Memórias de uma Prisão	https://image.tmdb.org/t/p/w185/relnYRJLzUSo5IR9YWWAlYg2qRJ.jpg	M	4	2023
+s	Menendez & Menudo: Boys Betrayed		M	4	2023
+s	Meninos de Aluguel	https://image.tmdb.org/t/p/w185/dv3oRb9L3kyu7gAnX7JeuLPHDBB.jpg	M	4	2023
+s	Meu Casamento Feliz	https://image.tmdb.org/t/p/w185/aaxTlygMSwywNvJT9BaZ59yFNv2.jpg	M	4	2023
+s	Meu Demônio Favorito	https://image.tmdb.org/t/p/w185/tTyzuIwHyOX7oeLNGwD1SnN4G5y.jpg	M	4	2023
+s	Meu Nome é Farah	https://image.tmdb.org/t/p/w185/gp5KSzvoRpmkpm1fPGMJYzheRlO.jpg	M	5	2023
+s	Minha História de Amor com Yamada-kun Nível 999	https://image.tmdb.org/t/p/w185/i08jecniKPhTwB6pOLT7kvwXBRe.jpg	M	6	2023
+s	Minha Vida com a Família Walter	https://image.tmdb.org/t/p/w185/tKhxCHiqmw4HJCHVdPsg3LGMggR.jpg	M	6	2023
+s	Minhas Aventuras com o Superman	https://image.tmdb.org/t/p/w185/3pO7UsHqDRqv7FGAzh5pFsZhNtX.jpg	M	6	2023
+s	Mistério no Mar	https://image.tmdb.org/t/p/w185/kx3QDUtT5tQ8GVYgzCFeIznsjA4.jpg	M	6	2023
+s	Monarch - Legado de Monstros	https://image.tmdb.org/t/p/w185/reJ0kHd3DIp2bHQZAmLiqoTPnfw.jpg	M	7	2023
+s	MTV's Family Legacy		M	8	2023
+s	Muppets e o Caos Elétrico	https://image.tmdb.org/t/p/w185/oe5EwoDBtNKBJprtyVrP1oe2ABA.jpg	M	8	2023
+s	Mães e Filhos: Assassinato em Família	https://image.tmdb.org/t/p/w185/26PIyPfd2qUEuuMaqhK9qyhAtD8.jpg	M	0	2023
+s	Na Mira dos Sequestradores	https://image.tmdb.org/t/p/w185/uJcjo1ONRYMsmwB0xQDB9BOc6uG.jpg	N	0	2023
+s	Nacho	https://image.tmdb.org/t/p/w185/bcfpovydjIs6PnIPrc04A1SVCcx.jpg	N	0	2023
+s	Narcosatânica	https://image.tmdb.org/t/p/w185/6ymlJmBRn6MGIdzyuWzLpvbJWND.jpg	N	0	2023
+s	NCIS: Sydney	https://image.tmdb.org/t/p/w185/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg	N	1	2023
+s	Negociador	https://image.tmdb.org/t/p/w185/3ho6HlykHPNc2YmpDRkzLzojEHF.jpg	N	1	2023
+s	NieR:Automata Ver1.1a	https://image.tmdb.org/t/p/w185/tTldK0S5b6ICerha6oK0TF7p1gY.jpg	N	1	2023
+s	Ninjago: Ascensão dos Dragões	https://image.tmdb.org/t/p/w185/qy0yQAmbU2hHItfpah4Hsejn64L.jpg	N	2	2023
+s	Nos Seus Sonhos	https://image.tmdb.org/t/p/w185/691Ibc6pFJh78BkLMESQlID9GKq.jpg	N	2	2023
+s	Nosso Destino	https://image.tmdb.org/t/p/w185/5L4GaXs0WYGmMGWeOynjN9hqBXP.jpg	N	2	2023
+s	Novela	https://image.tmdb.org/t/p/w185/msMIkS6HPRWWXXHLaTa8nQLbnz6.jpg	N	3	2023
+s	Não Estou Morta!	https://image.tmdb.org/t/p/w185/dygNu1ipn2EcHD9h9vhdog8z0gr.jpg	N	0	2023
+s	O Agente Noturno	https://image.tmdb.org/t/p/w185/cFW7wVaStAOeI4WUKdHRtx0zx1g.jpg	O	0	2023
+s	O Amor Invencível	https://image.tmdb.org/t/p/w185/xzu9TcurI7qrgeBruKTw1WmVp2P.jpg	O	0	2023
+s	O Aroma do Tempo	https://image.tmdb.org/t/p/w185/xNRXeTgYX2owWX0vzYDByw6KQKi.jpg	O	0	2023
+s	O Assassinato de Jill Dando	https://image.tmdb.org/t/p/w185/r34HhQnUMzsiKkWfTWnZKuvUB8A.jpg	O	0	2023
+s	O Babá	https://image.tmdb.org/t/p/w185/uAxqwlOEFurxmW8dyxCBkXxNbZi.jpg	O	0	2023
+s	O Bicho Vai Pegar: O Chamado da Natureza	https://image.tmdb.org/t/p/w185/ez3iqVdbjVXCw58IucLELvtRYpw.jpg	O	0	2023
+s	O Casal da Casa ao Lado	https://image.tmdb.org/t/p/w185/62At9gilptvuLHDa3ckyDlmXuJh.jpg	O	0	2023
+s	O Clube dos Graves	https://image.tmdb.org/t/p/w185/1gmT7cNH5owyuBzWUeiitlOWX5K.jpg	O	1	2023
+s	O Continental: Do Mundo de John Wick	https://image.tmdb.org/t/p/w185/uRcrRc74ztb1TV5uojRtXqvNQ5y.jpg	O	1	2023
+s	O Curioso Caso de Natalia Grace	https://image.tmdb.org/t/p/w185/w9SScsMjQNrIr4PNN64A6GdRrfp.jpg	O	1	2023
+s	O Dia do Sequestro	https://image.tmdb.org/t/p/w185/giEShy1A3ZUN5LqkRSVd9otHHuH.jpg	O	1	2023
+s	O Eleito	https://image.tmdb.org/t/p/w185/fJWNp3LyN1IiuglO3lnuKqjkjta.jpg	O	1	2023
+s	O Extraordinário Observador de Pássaros com Christian Cooper	https://image.tmdb.org/t/p/w185/gHK2o6F4qIdRvzuZogH2l6C11uk.jpg	O	1	2023
+s	O Falso Sheik	https://image.tmdb.org/t/p/w185/dTmu3RJyaJDxSeWOZN8ZB7MUBpW.jpg	O	1	2023
+s	O Famoso Alfaiate	https://image.tmdb.org/t/p/w185/zA0BcBL0ufTetuB0UDnfbFiXA6w.jpg	O	1	2023
+s	O Império dos Chimpanzés	https://image.tmdb.org/t/p/w185/AgNMf3ntOR2maKE4C6cupg8m9Sp.jpg	O	2	2023
+s	O Incrível Circo Digital / The Amazing Digital Circus	https://image.tmdb.org/t/p/w185/m6IDVi9F5G5ugrGNhKFFBYXZi6B.jpg	O	2	2023
+s	O Indomável - Amor Sem Limites	https://image.tmdb.org/t/p/w185/v3IKvdL8GHLE3l38MevdWjFgYXg.jpg	O	2	2023
+s	O Jogo da Morte	https://image.tmdb.org/t/p/w185/3JkL7dMFw3gXtPRrmMOKXJD1Ude.jpg	O	2	2023
+s	O Jogo do Diabo	https://image.tmdb.org/t/p/w185/49YUKZ5N0GTeVaEoRpdyfWUlskV.jpg	O	2	2023
+s	O Lado Obscuro da Fama	https://image.tmdb.org/t/p/w185/45UGnkeefNGwkG3llWePWJhi15R.jpg	O	2	2023
+s	O Meu Pai é um Caçador de Recompensas!	https://image.tmdb.org/t/p/w185/d5GsrCheLvYmb85v1114PwFRyXV.jpg	O	3	2023
+s	O Mistério da Rota 20	https://image.tmdb.org/t/p/w185/fLy2FsDrlUXwLhcqAeLuutjdVN4.jpg	O	3	2023
+s	O Poder	https://image.tmdb.org/t/p/w185/ltO4wE8zFE1wAbAS063ZDbEvJXq.jpg	O	4	2023
+s	O Próximo Empreendedor com Gordon Ramsay	https://image.tmdb.org/t/p/w185/yBY9imhVmCC8jqh1xMeBD5ngZ8c.jpg	O	4	2023
+s	O Ultimato: Queer Love	https://image.tmdb.org/t/p/w185/5oRJHZ0xf4koXbNKONacJUw3Rdg.jpg	O	5	2023
+s	O Viajante Relutante, com Eugene Levy	https://image.tmdb.org/t/p/w185/mobyOJj3Y1Be6gVRei8evlUhNA8.jpg	O	5	2023
+s	Olhar Indiscreto	https://image.tmdb.org/t/p/w185/mA0Qx70TI7mubGkUx8ekrYfZFnz.jpg	O	6	2023
+s	Olhos da Lei	https://image.tmdb.org/t/p/w185/s6eaJFS2DjwEg8rnNkYg7gA4jkz.jpg	O	6	2023
+s	Olá, Amanhã!	https://image.tmdb.org/t/p/w185/tLzIPcAM307QEKdcIbtjsDy5kxO.jpg	O	6	2023
+s	ONE PIECE: A Série	https://image.tmdb.org/t/p/w185/aesLt9fsKSA6KCgGxA60VVxjtLk.jpg	O	7	2023
+s	Onmyoji	https://image.tmdb.org/t/p/w185/2tFbeZRrSnP3pUBmXU9MxAtQpLk.jpg	O	7	2023
+s	Operação Fronteira: Estados Unidos	https://image.tmdb.org/t/p/w185/xEBVhuW7vW2btsXOIdq62Z210xt.jpg	O	7	2023
+s	Operação Fronteira: Suécia	https://image.tmdb.org/t/p/w185/bUkxnNVzaH5q5rNqwigX3oDuzRc.jpg	O	7	2023
+s	Operação: Lioness	https://image.tmdb.org/t/p/w185/5OeI0zcsoux6VNNQzGjvDO11gHA.jpg	O	7	2023
+s	Os Bucaneiros	https://image.tmdb.org/t/p/w185/zkAE3CknBqcFPfgrq8xSTTqVUfh.jpg	O	8	2023
+s	Os Horrores de Dolores Roach	https://image.tmdb.org/t/p/w185/mmwxbwHJI83pyBI0dTUUTAapkit.jpg	O	8	2023
+s	Os Outros	https://image.tmdb.org/t/p/w185/qXeqUSGQi7Ld91t1xpJGy12laY7.jpg	O	9	2023
+s	Oxen	https://image.tmdb.org/t/p/w185/cXyxQzpePUHvnB5WDwaYoLogKK1.jpg	O	10	2023
+s	Pacto de Silêncio	https://image.tmdb.org/t/p/w185/iKlApshlU1F9vgEBQZIXdUVy5p.jpg	P	0	2023
+s	Pandora Além do Paraíso	https://image.tmdb.org/t/p/w185/qs4fDvCmqMOl12OmObUSQkNUDYL.jpg	P	0	2023
+s	Pelados e Condenados	https://image.tmdb.org/t/p/w185/fv8o3WuzWelTDYS83L23HBHOlcD.jpg	P	1	2023
+s	Penso em Ti	https://image.tmdb.org/t/p/w185/5vIhRqO4qWlETGbVGuJtjm44JQO.jpg	P	1	2023
+s	Percy Jackson e os Olimpianos	https://image.tmdb.org/t/p/w185/4sLiVmCiRiX9abW4niJyNZx15bK.jpg	P	2	2023
+s	Perfil Falso	https://image.tmdb.org/t/p/w185/f8if1SpSQU9dCJmTOsiOyf0BwjW.jpg	P	2	2023
+s	PHOENIX: EDEN17		P	2	2023
+s	Planeta dos Abutres	https://image.tmdb.org/t/p/w185/sGEJyxvW5F9MTjPbXvInVFI5KYS.jpg	P	3	2023
+s	Planeta Estranho	https://image.tmdb.org/t/p/w185/blfTNwA1QSX85FjxJyiRiYQrELR.jpg	P	3	2023
+s	PLUTO	https://image.tmdb.org/t/p/w185/tDFSYOVUmDVkEBjfxZs59r2qSo4.jpg	P	3	2023
+s	Poder de Princesa	https://image.tmdb.org/t/p/w185/5Yx7CimnSp6am4GsjpSPpgZQmH3.jpg	P	3	2023
+s	Poker Face	https://image.tmdb.org/t/p/w185/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg	P	3	2023
+s	Por que Waldemar? Eis a Questão do Futebol Brasileiro	https://image.tmdb.org/t/p/w185/5cmv669K3YeQTESHE5HJfcQJnGS.jpg	P	4	2023
+s	Pouca Fé		P	4	2023
+s	Presidente por Acidente	https://image.tmdb.org/t/p/w185/pupWdXX8j1KVsXhqfmrp1C6Vo54.jpg	P	4	2023
+s	Procurado - A Fuga de Carlos Ghosn		P	5	2023
+s	Projeto Clonagem	https://image.tmdb.org/t/p/w185/y207Qq9zmx3cCIDdKpAt44WRrOE.jpg	P	5	2023
+s	Quem é Erin Carter	https://image.tmdb.org/t/p/w185/bIn5p34OoMdLgsThlQZgpev1hSR.jpg	Q	0	2023
+s	Querido Edward	https://image.tmdb.org/t/p/w185/a9p979tmBMUwcn6nm0bqxgZoPA6.jpg	Q	0	2023
+s	Rabbit Hole: Jogo de Mentiras	https://image.tmdb.org/t/p/w185/gUXPI4ss2gxfxCgW6W0C00v5X5A.jpg	R	0	2023
+s	Rain Dogs	https://image.tmdb.org/t/p/w185/uiAbZDHLfZjhkGFIir7VIBJp8u2.jpg	R	0	2023
+s	Rainha Charlotte: Uma História Bridgerton	https://image.tmdb.org/t/p/w185/mdBqhlOPXNyIICCZjYWYXX7UYPL.jpg	R	0	2023
+s	Reforma Inspirada	https://image.tmdb.org/t/p/w185/qXW4Vhut1Ob0VqnYopmVT5dK3gn.jpg	R	1	2023
+s	Renegade Immortal	https://image.tmdb.org/t/p/w185/zlJ4dqSnoraUSB821BZEGUcveP9.jpg	R	1	2023
+s	Ringo. Glória e Morte	https://image.tmdb.org/t/p/w185/hiYl3F7R67qh2bIHsoinTKX5lze.jpg	R	2	2023
+s	Roosevelt: Um Capítulo na História Americana	https://image.tmdb.org/t/p/w185/kO3dSj4pdzwNYLsIDnTIVjc4tvl.jpg	R	3	2023
+s	Round 6: O Desafio	https://image.tmdb.org/t/p/w185/sUolfAUop5JtKkO0fSq33r9KCKW.jpg	R	3	2023
+s	Roupa Suja	https://image.tmdb.org/t/p/w185/m5aNvHRji41yDluBqNA8w3zse2y.jpg	R	3	2023
+s	Royal Crackers	https://image.tmdb.org/t/p/w185/cWcOkakVjLxqALDCYOt0fjjrNzw.jpg	R	3	2023
+s	Rurouni Kenshin	https://image.tmdb.org/t/p/w185/mCafSOuO3PqgoxaweNCo45KpctE.jpg	R	4	2023
+s	Rã e Sapo	https://image.tmdb.org/t/p/w185/g9CwII7FNOoavQQX8YusXiDhTsg.jpg	R	0	2023
+s	Saint X	https://image.tmdb.org/t/p/w185/wViKoQ7njLujruFWBMY5NUzj7EV.jpg	S	0	2023
+s	Sala de Aula dos Heróis	https://image.tmdb.org/t/p/w185/pYLG2vRGQnklJpFBgjazQaCTDB4.jpg	S	0	2023
+s	Samurai de Olhos Azuis	https://image.tmdb.org/t/p/w185/kgRZ9g4fnDRToxrUsWqEyCW4wbV.jpg	S	0	2023
+s	Santo Maldito	https://image.tmdb.org/t/p/w185/9L33vsmgzfPxxRdK2zMVAx6kO6C.jpg	S	1	2023
+s	Scott Pilgrim: A Série	https://image.tmdb.org/t/p/w185/rsYIfv87omjFZlVoKqzXZrEyk2k.jpg	S	1	2023
+s	Se eu fosse Luísa Sonza	https://image.tmdb.org/t/p/w185/uQPWq2D9GrsjMONgtdQKtlKAVqb.jpg	S	1	2023
+s	Se o Destino Quiser	https://image.tmdb.org/t/p/w185/pPujsQJWdj4WO86k5ZQFMPMB7ax.jpg	S	1	2023
+s	Seis Zeros	https://image.tmdb.org/t/p/w185/56X2nhHmGLmpSxZEhEkQ3Rqsa0A.jpg	S	2	2023
+s	Sem Filtro	https://image.tmdb.org/t/p/w185/i9gpo9Y66SXSllFnoSpoeoalFL9.jpg	S	2	2023
+s	Sequestro no Ar	https://image.tmdb.org/t/p/w185/troZphy0jUtlrmvaQ1ace1KGUEr.jpg	S	3	2023
+s	Shangri-La Frontier	https://image.tmdb.org/t/p/w185/xPxirRd6oTzGGCREKNm1UvW3Y9k.jpg	S	4	2023
+s	SHY	https://image.tmdb.org/t/p/w185/uEkeOsy9d6jTPxHIhLXuc19qACF.jpg	S	4	2023
+s	Silly Sundays	https://image.tmdb.org/t/p/w185/ajl5DlWQNcz72R6PMfcaZgApb54.jpg	S	5	2023
+s	Silo	https://image.tmdb.org/t/p/w185/tVR4q9FazxJuCEpaYxiCijUlvM3.jpg	S	5	2023
+s	Sobre Nós Dois	https://image.tmdb.org/t/p/w185/gAkCKaDxEO8Kbf03TsgnUML9sfE.jpg	S	5	2023
+s	Somente por Amor	https://image.tmdb.org/t/p/w185/t5P4tXxvPt2K8sVUBU0Flzg3IDV.jpg	S	6	2023
+s	Sorriso Real	https://image.tmdb.org/t/p/w185/bvUvdwfeDBlyb9sg85FulzGZs0P.jpg	S	6	2023
+s	Spinners – Vivendo no Limite	https://image.tmdb.org/t/p/w185/5XPrBrKyOuqQh3sMOZivn4339MX.jpg	S	7	2023
+s	Star Wars: Aventuras dos Jovens Jedi	https://image.tmdb.org/t/p/w185/nNTvClgnd3FfQ45IVQkk4HLHuBN.jpg	S	7	2023
+s	Supergatinhos	https://image.tmdb.org/t/p/w185/yWq7fDrrC21N4lS37FVXNRgKW3K.jpg	S	9	2023
+s	Só Eu e Ela	https://image.tmdb.org/t/p/w185/lbXNu9SRojr9AZisfALecG6D9G8.jpg	S	5	2023
+s	TENGOKU-DAIMAKYO: ILUSÃO CELESTIAL	https://image.tmdb.org/t/p/w185/isqCsJU5n91CbRkeU00CZUutfcY.jpg	T	1	2023
+s	Terra e Paixão	https://image.tmdb.org/t/p/w185/voaKRrYExZNkf1E4FZExU7fTd8w.jpg	T	1	2023
+s	Tex Mex Motors	https://image.tmdb.org/t/p/w185/oU33mgBUx0os3tLNc4RpEZa1hb2.jpg	T	1	2023
+s	The Changeling - Sombras de Nova York	https://image.tmdb.org/t/p/w185/pIqxGcVj0B0WzOQvcpknKAwMTbx.jpg	T	2	2023
+s	The Curse	https://image.tmdb.org/t/p/w185/kGr8ulZ31zzidZUHxihjgNCxbjR.jpg	T	2	2023
+s	The Last of Us	https://image.tmdb.org/t/p/w185/ieMLFFCwdep90d67kOT0oFtv2yX.jpg	T	4	2023
+s	The Seven Deadly Sins: Os Quatro Cavaleiros do Apocalipse	https://image.tmdb.org/t/p/w185/aJnmS9S3m6BsSnzMNEnF0KPl9PC.jpg	T	5	2023
+s	The Walking Dead: Daryl Dixon	https://image.tmdb.org/t/p/w185/8pQ09TA3FGeptJnHJ1R9rbENPWr.jpg	T	5	2023
+s	The Walking Dead: Dead City	https://image.tmdb.org/t/p/w185/oC4SG9TXM0C6KUoAUv76WOvQ103.jpg	T	5	2023
+s	Toda Luz que Não Podemos Ver	https://image.tmdb.org/t/p/w185/y2VRb9V9hvKmkI2y9rJ2mki0DVo.jpg	T	6	2023
+s	Todo Dia a Mesma Noite	https://image.tmdb.org/t/p/w185/fmbwwfrdnkQSGFeii0hhv52sEBa.jpg	T	6	2023
+s	Todos Amam Diamantes	https://image.tmdb.org/t/p/w185/g1yime0F2LBsIed6DLheEU9Sizy.jpg	T	6	2023
+s	Tomo-chan Is a Girl!	https://image.tmdb.org/t/p/w185/lG1lkL2V0PvXkJtwI0FoQTG8gnz.jpg	T	7	2023
+s	Treta	https://image.tmdb.org/t/p/w185/oJJ3sJBpbCzq2t6hKccqDcMJc7v.jpg	T	8	2023
+s	TRIGUN STAMPEDE	https://image.tmdb.org/t/p/w185/ivT6GeLpZjpcCkmZCSdFLiwpZGz.jpg	T	8	2023
+s	Três Dias que Mudaram Tudo	https://image.tmdb.org/t/p/w185/mGVsrBamRxWOheFjgafcIvOgNbm.jpg	T	8	2023
+s	Três Vidas	https://image.tmdb.org/t/p/w185/sOmbXUwfUY0Ea3rc2ox751roViS.jpg	T	8	2023
+s	Tudo pra Ontem	https://image.tmdb.org/t/p/w185/nDY2PuDDDnnNnLkxD9jhrOVt4jL.jpg	T	9	2023
+s	Turismo Selvagem	https://image.tmdb.org/t/p/w185/2H7xdi9t0q1tGcdWck7a4e7Thyn.jpg	T	9	2023
+s	Twisted Metal	https://image.tmdb.org/t/p/w185/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg	T	9	2023
+s	Um Cãozinho Genial	https://image.tmdb.org/t/p/w185/7jZbyYA6KNTGOq2uQYHnllmP0JB.jpg	U	0	2023
+s	Uma Dose Diária de Sol	https://image.tmdb.org/t/p/w185/7pbI4zAYefe8bSTJSTU6Y7ZZLnx.jpg	U	1	2023
+s	Undead Unluck	https://image.tmdb.org/t/p/w185/62LKH8aho4EeZmcpYks9DvxyHxB.jpg	U	1	2023
+s	Unicorn: Warriors Eternal	https://image.tmdb.org/t/p/w185/w0uHVrvCQYAWA4gj4j1GOCFM54a.jpg	U	2	2023
+s	Vai na Fé	https://image.tmdb.org/t/p/w185/6QNohzb7YUJ6eWZkXAYU8KGIq.jpg	V	0	2023
+s	Vale o Escrito - A Guerra do Jogo do Bicho	https://image.tmdb.org/t/p/w185/qtlckAfiU6OLGTfSCTmtBoNxh1g.jpg	V	0	2023
+s	Vejo Você na Próxima Vida	https://image.tmdb.org/t/p/w185/pHcEkxwEzpA5gGARzoa8SZHAKvC.jpg	V	0	2023
+s	Velma	https://image.tmdb.org/t/p/w185/h5CdOTywSaR17hZygRDlg8xEa30.jpg	V	0	2023
+s	Vestidas de Amor	https://image.tmdb.org/t/p/w185/c6UtwsPUsjLUwWPKEPZ1TIj6Cgi.jpg	V	1	2023
+s	Vicky e a Musa	https://image.tmdb.org/t/p/w185/22VqI2kJLBpxAgNrwYh97rrV7N1.jpg	V	1	2023
+s	Vingança: Dinheiro e Poder	https://image.tmdb.org/t/p/w185/pef1mDc9wAdTWfq0wsbM7pzCd2j.jpg	V	1	2023
+s	Virei Vampira	https://image.tmdb.org/t/p/w185/c4MXxFdb9Z2LPtJgx7jsP8igkud.jpg	V	2	2023
+s	Vivendo com o Inimigo: De Frente com o Assassino	https://image.tmdb.org/t/p/w185/wmhFOF0QWSQ4Xe15xNMAB9FmRcb.jpg	V	2	2023
+s	Vozes da Segunda Guerra	https://image.tmdb.org/t/p/w185/2bWYsqz74J22OxoW6TPkMNQlvm8.jpg	V	2	2023
+s	Will Trent: Agente Especial	https://image.tmdb.org/t/p/w185/6Xgx6gO6nISLJfdsP2e5ougbdJa.jpg	W	0	2023
+s	Wolf Pack	https://image.tmdb.org/t/p/w185/rbCANmS1ogweUkIBghP03EHtdHB.jpg	W	1	2023
+s	Xuxa, o documentário	https://image.tmdb.org/t/p/w185/v0766HNvljZ4PY6ghG57h2hva6x.jpg	X	0	2023
+s	Yabani	https://image.tmdb.org/t/p/w185/osQGk3B8WvaeIs0ln8Vq8eQmkt2.jpg	Y	0	2023
+s	Yabani: Coração Selvagem	https://image.tmdb.org/t/p/w185/osQGk3B8WvaeIs0ln8Vq8eQmkt2.jpg	Y	0	2023
+s	Yu Yu Hakusho	https://image.tmdb.org/t/p/w185/jrvYfWCcLqhekCbZuPF8o5k4Ryh.jpg	Y	0	2023
+s	Zumbiverso	https://image.tmdb.org/t/p/w185/2hR8zktEkwtm8vQn8qW2Y8dVNrx.jpg	Z	0	2023
+s	Águas Impuras	https://image.tmdb.org/t/p/w185/a4hXG6HFmX1inZxh587NEoWLiQV.jpg	A	7	2023
+s	Últimas Férias	https://image.tmdb.org/t/p/w185/d2zyEKRAQFIt5SreoQMNnKt4H5J.jpg	U	0	2023
+s	【OSHI NO KO】	https://image.tmdb.org/t/p/w185/wXNebTabVlyeRh77uozHWBqbMao.jpg	O	9	2023

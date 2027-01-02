@@ -1,0 +1,15 @@
+s	A Muralha	https://image.tmdb.org/t/p/w185/pfDe3OyZQp6YAcHlBr1BiWJXvFp.jpg	A	4	2000
+s	Abraça-me Muito Forte	https://image.tmdb.org/t/p/w185/wRUQHf3m5wTC7Xgsu4dI7T98CcK.jpg	A	6	2000
+s	Andrômeda	https://image.tmdb.org/t/p/w185/uAOyxeDiNwYU8GuOebU0FExh49C.jpg	A	11	2000
+s	Aqua Teen: Esquadrão Força Total	https://image.tmdb.org/t/p/w185/fcFVxz9IZ6PhM3tlB6877oUwTlD.jpg	A	12	2000
+s	As Aventuras de Jackie Chan	https://image.tmdb.org/t/p/w185/6pgXH2URaChoJ1VXz9KFIa9Gmvt.jpg	A	13	2000
+s	CSI: Investigação Criminal	https://image.tmdb.org/t/p/w185/1OOXYxrLLupCiUP78fDVGwaq0As.jpg	C	8	2000
+s	Hajime no Ippo	https://image.tmdb.org/t/p/w185/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg	H	0	2000
+s	Hamtaro	https://image.tmdb.org/t/p/w185/heeMIthcPavUaNJJl0YPARva2ua.jpg	H	0	2000
+s	InuYasha	https://image.tmdb.org/t/p/w185/zQhjMsdk27gQOgHxPx3wuYVaq8L.jpg	I	2	2000
+s	Malcolm	https://image.tmdb.org/t/p/w185/rdxW4Lszm6qYB3qd2cexB8U8laW.jpg	M	1	2000
+s	Queer As Folk	https://image.tmdb.org/t/p/w185/mmhL30PonbrrpEOQH5OdyUguyMg.jpg	Q	0	2000
+s	Super Choque	https://image.tmdb.org/t/p/w185/CAzxjYTUQoq2jeUnn0z6BugdIP.jpg	S	9	2000
+s	Uga-Uga	https://image.tmdb.org/t/p/w185/hQPTjWKZnvyz6FpMSCIzlJa8DGT.jpg	U	0	2000
+s	X-Men: Evolution	https://image.tmdb.org/t/p/w185/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg	X	0	2000
+s	Yu-Gi-Oh!	https://image.tmdb.org/t/p/w185/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg	Y	0	2000

@@ -1,0 +1,25 @@
+s	A Garota do Blog	https://image.tmdb.org/t/p/w185/sbxqT0TixODWRYzuaw6JFba0KKO.jpg	A	2	2007
+s	A Mulher Biônica	https://image.tmdb.org/t/p/w185/nMS1jJPLh7tsWAiqAqeKZz8VW0H.jpg	A	4	2007
+s	Acorrentada	https://image.tmdb.org/t/p/w185/bvjnXHvPtpg4oM4tsFt2eaiTuQp.jpg	A	6	2007
+s	Amigas & Rivais	https://image.tmdb.org/t/p/w185/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg	A	9	2007
+s	Californication	https://image.tmdb.org/t/p/w185/jPqOY8cq9KXQN4bD7zJGHCNvcb4.jpg	C	0	2007
+s	Chuck	https://image.tmdb.org/t/p/w185/vEZvGVVMjk1TRs59nfypTI5lAXj.jpg	C	4	2007
+s	Claymore	https://image.tmdb.org/t/p/w185/aIdsCf6XAzR2AmylK8PF22RUw1D.jpg	C	5	2007
+s	Damages	https://image.tmdb.org/t/p/w185/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg	D	0	2007
+s	Duas Caras	https://image.tmdb.org/t/p/w185/xZpHdhEMnN5HRvhUuNUP2OL001P.jpg	D	6	2007
+s	Ghost Hound	https://image.tmdb.org/t/p/w185/afpSaASwM3OzRYxFFcKY8KggolK.jpg	G	1	2007
+s	Kingdom	https://image.tmdb.org/t/p/w185/c0kLtHi4K08asQkj48CWLxS3YY.jpg	K	1	2007
+s	Lalola		L	0	2007
+s	MAD	https://image.tmdb.org/t/p/w185/lpMdJzQUD0gXafoFo5L92DNg9QU.jpg	M	0	2007
+s	Maria Esperança	https://image.tmdb.org/t/p/w185/hrZOjFBPPSk9Ov2u1zzLCkw0hsK.jpg	M	2	2007
+s	Naruto Shippuden	https://image.tmdb.org/t/p/w185/nRJmByfK9XdtOY73VArcN8KpKVs.jpg	N	1	2007
+s	Paraíso Tropical	https://image.tmdb.org/t/p/w185/1njDNkBHYLL7LS6KmvAsmxqnMxD.jpg	P	0	2007
+s	Pesadelo na Cozinha com Gordon Ramsey	https://image.tmdb.org/t/p/w185/cvbESziD9WO08moXU50D7srJP1B.jpg	P	2	2007
+s	Phineas e Ferb	https://image.tmdb.org/t/p/w185/cu2nJgERq8ZmRUlBFPsamdJb7rh.jpg	P	2	2007
+s	Private Practice	https://image.tmdb.org/t/p/w185/6cjr5eZX4Rxd0p1UsDURACcXt2W.jpg	P	5	2007
+s	Quando Toca o Sino	https://image.tmdb.org/t/p/w185/uokkBeC1VP8GWWV9M82O6rRh0W.jpg	Q	0	2007
+s	RBD: A Família	https://image.tmdb.org/t/p/w185/v3bH1I62J7LW5NNy9MhDJ82ux2K.jpg	R	0	2007
+s	Regras do Amor	https://image.tmdb.org/t/p/w185/zvgVTUnT7Dlo7VLmGhfdVhUL4bI.jpg	R	1	2007
+s	Shaun, o Carneiro	https://image.tmdb.org/t/p/w185/sFWtf3oArii0hIe9nNb2w161qgy.jpg	S	4	2007
+s	Um Toque de Vida		U	1	2007
+s	Victoria	https://image.tmdb.org/t/p/w185/rgT6RUEbmUOyl9sx0DrtsIg9Lsh.jpg	V	1	2007

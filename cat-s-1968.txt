@@ -1,0 +1,3 @@
+s	Bom-Bom e Mau-Mau	https://image.tmdb.org/t/p/w185/7QHhFs985O0Bm5DJ5zjLO6qh3fw.jpg	B	4	1968
+s	Corrida Maluca	https://image.tmdb.org/t/p/w185/npvIKcUvQqDlW6zINy6rA7jAUp2.jpg	C	7	1968
+s	Terra de Gigantes	https://image.tmdb.org/t/p/w185/ljbqDwgOoqYvQ6WRnuLr8QleEkH.jpg	T	1	1968

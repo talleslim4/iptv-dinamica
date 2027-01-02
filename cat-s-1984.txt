@@ -1,0 +1,5 @@
+s	Livre Para Voar	https://image.tmdb.org/t/p/w185/xm6zBDWJuHPDoFpguImipqmLAWa.jpg	L	2	1984
+s	Pole Position		P	3	1984
+s	Turbo Man		T	9	1984
+s	Vereda Tropical	https://image.tmdb.org/t/p/w185/ztyooYP5RsznEY8gPSsdYFOmquk.jpg	V	1	1984
+s	Águia de Fogo		A	7	1984

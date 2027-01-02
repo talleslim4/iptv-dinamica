@@ -1,0 +1,12 @@
+s	A Comédia da Vida Privada	https://image.tmdb.org/t/p/w185/61E8r9AnGDyHwIPgSv6Z32oA7zN.jpg	A	1	1994
+s	Aladdin: A Série Animada	https://image.tmdb.org/t/p/w185/nlaiczW81kY46GBdfIcTrBIqr8I.jpg	A	8	1994
+s	Babylon 5	https://image.tmdb.org/t/p/w185/td8O6KJQpN9ZRiuyFUILziXFMrk.jpg	B	0	1994
+s	Café com Aroma de Mulher	https://image.tmdb.org/t/p/w185/ztyJqTdS7RApGgl6ZXmFdGZX3g0.jpg	C	0	1994
+s	ER: Plantão Médico	https://image.tmdb.org/t/p/w185/iTiZNSLY3Yghecg8ejqjbQ3LNoX.jpg	E	1	1994
+s	Friends	https://image.tmdb.org/t/p/w185/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg	F	3	1994
+s	Gárgulas	https://image.tmdb.org/t/p/w185/fAo6NlmRzH2QDneAWoVCmiyyQWu.jpg	G	0	1994
+s	Homem-Aranha: A Série Animada	https://image.tmdb.org/t/p/w185/djtaj7BaymIoAwbNPGfnORUqwO9.jpg	H	2	1994
+s	O Quinteto	https://image.tmdb.org/t/p/w185/9ILyAj7k7nbT5QlZPvDLdUhrCBx.jpg	O	4	1994
+s	Pátria Minha	https://image.tmdb.org/t/p/w185/m3EJtyMPsByG5AfFNDCwIuGvjqP.jpg	P	1	1994
+s	ReBoot	https://image.tmdb.org/t/p/w185/5C2ZVZEZJdQLkaeO9cCw7rJ0EUM.jpg	R	0	1994
+s	Tropicaliente	https://image.tmdb.org/t/p/w185/hJtAsTXyDiPE9Ao6Kw28Z3glYDa.jpg	T	8	1994

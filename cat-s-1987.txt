@@ -1,0 +1,6 @@
+s	Bambolê	https://image.tmdb.org/t/p/w185/rgmuiMNXejGQeWw2o7OWTVAJ9Pg.jpg	B	0	1987
+s	Brega & Chique	https://image.tmdb.org/t/p/w185/6VToHlX3DsWUb6dyEZU32YNqT2k.jpg	B	5	1987
+s	DuckTales: Os Caçadores de Aventuras	https://image.tmdb.org/t/p/w185/9FsIGJeCS3lCiXU7gICBSgjOPIW.jpg	D	6	1987
+s	O Outro	https://image.tmdb.org/t/p/w185/oEAS4O73g67y5pLZzsdeox817Jz.jpg	O	3	1987
+s	Sassaricando	https://image.tmdb.org/t/p/w185/apf7jsX5IzktDG3T9TDUnpEFr8y.jpg	S	1	1987
+s	Um Amor de Familia	https://image.tmdb.org/t/p/w185/nZ9Bu4tnQvw099fTL7oEMfqfnGL.jpg	U	0	1987

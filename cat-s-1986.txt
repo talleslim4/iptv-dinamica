@@ -1,0 +1,10 @@
+s	As Novas Aventuras de Jonny Quest	https://image.tmdb.org/t/p/w185/wrtBKhLEuWbD64yzxSBtugV47la.jpg	A	14	1986
+s	Cambalacho		C	0	1986
+s	Dona Beija	https://image.tmdb.org/t/p/w185/zg8ZQqwA4q4XpSDhpuDSJmG6G44.jpg	D	5	1986
+s	Dragon Ball	https://image.tmdb.org/t/p/w185/1YIJYarVZKH3nq89n1lVAxeVktg.jpg	D	5	1986
+s	Os Cavaleiros do Zodiaco	https://image.tmdb.org/t/p/w185/e4cC6W5sSAKE8lQYRBTqU9jfdya.jpg	O	8	1986
+s	Os Caça-Fantasmas	https://image.tmdb.org/t/p/w185/6RjSQGuqwY2kqpNN7ibono0e1Cc.jpg	O	8	1986
+s	Pingu	https://image.tmdb.org/t/p/w185/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg	P	2	1986
+s	Roda de Fogo	https://image.tmdb.org/t/p/w185/9g38SsaZP7eLOD73VWmQphFAfBJ.jpg	R	3	1986
+s	Selva de Pedra	https://image.tmdb.org/t/p/w185/l460AnERQr7NBgOM4sOHtYNypOf.jpg	S	2	1986
+s	SilverHawks	https://image.tmdb.org/t/p/w185/mOEWtpkuqNMfY9c2UcWEIDQzo0o.jpg	S	5	1986

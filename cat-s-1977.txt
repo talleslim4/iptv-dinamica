@@ -1,0 +1,4 @@
+s	Careta e Mutreta		C	1	1977
+s	Jesus de Nazaré	https://image.tmdb.org/t/p/w185/irXQmurOdZ759J2ki4wrfxR5KMg.jpg	J	0	1977
+s	Locomotivas	https://image.tmdb.org/t/p/w185/bid4LAJAkuK613gQyx9eexobWsy.jpg	L	2	1977
+s	Sítio do Pica-Pau Amarelo	https://image.tmdb.org/t/p/w185/mgTYfLpqFtr19Z3zeNnEKqKnoop.jpg	S	5	1977

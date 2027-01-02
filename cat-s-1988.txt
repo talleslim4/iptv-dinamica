@@ -1,0 +1,8 @@
+s	As Novas Aventuras do Ursinho Puff	https://image.tmdb.org/t/p/w185/ejDIwLAiFo34ICl0KRhZhmV6KgZ.jpg	A	14	1988
+s	Bebê a Bordo	https://image.tmdb.org/t/p/w185/3fR3JKMrM4sSbpK92PnvpSqmO0w.jpg	B	1	1988
+s	Fera Radical	https://image.tmdb.org/t/p/w185/z2vkMn8SgKzQIRGtimWk1MRgJHC.jpg	F	1	1988
+s	Garfield e Seus Amigos	https://image.tmdb.org/t/p/w185/77BdW2capfbFCzXz4t1Tx0jAm8x.jpg	G	0	1988
+s	Jiraiya: O Incrível Ninja	https://image.tmdb.org/t/p/w185/nsIrMt5bNLGTJb4RO4DSmMOPkmk.jpg	J	0	1988
+s	O Pequeno Scooby-Doo	https://image.tmdb.org/t/p/w185/6v4sLyxZPswXtNiphurMJjssgUu.jpg	O	4	1988
+s	RoboCop: The Animated Series	https://image.tmdb.org/t/p/w185/rIdaPIehrNdQvNNrVQs0da1kaEQ.jpg	R	3	1988
+s	Samurai Warriors	https://image.tmdb.org/t/p/w185/sUXl2rAImCQdxxVyET3vAI7CrUR.jpg	S	0	1988

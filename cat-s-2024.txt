@@ -1,0 +1,508 @@
+s	24 em 24: O Último Chef de Pé	https://image.tmdb.org/t/p/w185/fDzXYck2NmFFnV9TpRrMfCbt6KL.jpg	%23	0	2024
+s	7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	https://image.tmdb.org/t/p/w185/1ttxQPgX6HJqUsXuC2HgnQRv7wZ.jpg	%23	1	2024
+s	900 Dias Sem Anabel	https://image.tmdb.org/t/p/w185/qEKXbBYUmAhqhglNXCzwdnlspEs.jpg	%23	1	2024
+s	A Academia	https://image.tmdb.org/t/p/w185/xuTaHIcqqGkYGYxcA1oolMzl1Cs.jpg	A	0	2024
+s	A Agência	https://image.tmdb.org/t/p/w185/3vudBS5EfNiC8ppIagb5XfA5zJa.jpg	A	0	2024
+s	A Bela e o Sr. Romantico	https://image.tmdb.org/t/p/w185/sS2JAfIqrLzwOavYsIYPDdsYUck.jpg	A	0	2024
+s	A Casa de Moda	https://image.tmdb.org/t/p/w185/sM90eM56hnkvol8VHec6Vc9n9pk.jpg	A	0	2024
+s	A Caverna Encantada	https://image.tmdb.org/t/p/w185/5GhlwbZ8ogQUf2Xuq8tE2lX7gk7.jpg	A	0	2024
+s	A Copa do Mundo de Messi - A Ascensão da Lenda	https://image.tmdb.org/t/p/w185/6sfhhtxVYdtk2zhpRmmdGLGto19.jpg	A	1	2024
+s	A Esposa do Meu Marido	https://image.tmdb.org/t/p/w185/21UVSO3lmwyiw1iXdMkFmfQ7Qob.jpg	A	1	2024
+s	A Estarrecedora História de Indrani Mukerjea		A	1	2024
+s	A Família Baxter	https://image.tmdb.org/t/p/w185/vsjVeXg6TyekLjhbkEehS3DJC3B.jpg	A	1	2024
+s	A Franquia	https://image.tmdb.org/t/p/w185/2JqfBDYBWAsZ0DyZ4yxciih1JKD.jpg	A	2	2024
+s	A Fábrica de ETs	https://image.tmdb.org/t/p/w185/6sSBKvJqPfTcugCvgqv5Y4dtPUk.jpg	A	1	2024
+s	A Fúria de Paris	https://image.tmdb.org/t/p/w185/evaMWqg2TbIs9neUW0YS1gLV4eX.jpg	A	2	2024
+s	A Grande Ilusão	https://image.tmdb.org/t/p/w185/6vz0VvDYCyGNMMrvjyFldcd62i0.jpg	A	2	2024
+s	A História de Joana: A Virgem		A	2	2024
+s	A Journey Through Another World: Raising Kids While Adventuring	https://image.tmdb.org/t/p/w185/1uAbyIVfe1LQQnLCX0dlAiUx1yP.jpg	A	3	2024
+s	A Juíza do Inferno	https://image.tmdb.org/t/p/w185/iRbJ9bPnoLDgvmsVJcp4cpPzWIJ.jpg	A	3	2024
+s	A Menina que Matou os Pais: A Série	https://image.tmdb.org/t/p/w185/tqdxHJ4b2vGiVeXOvZe1iE41XK4.jpg	A	3	2024
+s	A Missão	https://image.tmdb.org/t/p/w185/cN4AtbXonivSo1ETMHpHP3Gl16u.jpg	A	3	2024
+s	A Missão da Família Yozakura	https://image.tmdb.org/t/p/w185/xSQa7R6egOcTo7nCU1fFf295OFJ.jpg	A	3	2024
+s	A Morte Entre Outros Mistérios	https://image.tmdb.org/t/p/w185/nGNGdcyY3uKz5uSkT0qDSjCyIdN.jpg	A	4	2024
+s	A Mulher no Lago	https://image.tmdb.org/t/p/w185/z7c7lJGZqxiW5aV69hzWQ11PctM.jpg	A	4	2024
+s	A Mão no Fogo	https://image.tmdb.org/t/p/w185/fw7Ns55eKfPtdsRMWMSxefW1HWf.jpg	A	3	2024
+s	A Paixão Turca	https://image.tmdb.org/t/p/w185/wE9Hku1bdul7KvzkkiHxIpXLEXo.jpg	A	4	2024
+s	A Rainha da Pérsia	https://image.tmdb.org/t/p/w185/6vYIqxLrkfpkBDqA8ztw0xMxcfE.jpg	A	4	2024
+s	A Sign of Affection	https://image.tmdb.org/t/p/w185/3qLwk1sf2rOzAnT48CcVLJnyNmX.jpg	A	5	2024
+s	A Vida que Você Queria	https://image.tmdb.org/t/p/w185/ehr8VbxdZbSHAn4gAaL7uzWz8Ky.jpg	A	6	2024
+s	A Voz Ausente	https://image.tmdb.org/t/p/w185/27lzViIwcOv3IjczmDlgfCbMzVO.jpg	A	6	2024
+s	A Última Noite em Tremor	https://image.tmdb.org/t/p/w185/zLtU1IPWjGWPApBVA3WsCSLFZet.jpg	A	5	2024
+s	Aaron Rodgers: Enigma		A	6	2024
+s	Acidente	https://image.tmdb.org/t/p/w185/A66QlQNT2XegXL95rKAePnlPyqE.jpg	A	6	2024
+s	Acima de Qualquer Suspeita	https://image.tmdb.org/t/p/w185/bBX1PjeHpm00bhz6AbEcY0a41Ir.jpg	A	6	2024
+s	Acro Trip	https://image.tmdb.org/t/p/w185/u6D1M4m4IkCmy6Aj5SIVeNfi5d5.jpg	A	6	2024
+s	Action	https://image.tmdb.org/t/p/w185/xTIohs08xedCORLIgOCDOZSpwVy.jpg	A	6	2024
+s	Adeus, Terra	https://image.tmdb.org/t/p/w185/rj9pKAKeusPhsyVv98OPqrHi1Ba.jpg	A	6	2024
+s	Adoração	https://image.tmdb.org/t/p/w185/uygH26YWgjOFKDTNE9S2WDBYoyE.jpg	A	6	2024
+s	Aeroporto - Área Restrita: Estados Unidos	https://image.tmdb.org/t/p/w185/byIKvXroJIMjLsHPlSMb7AJJFR4.jpg	A	7	2024
+s	Agatha Desde Sempre	https://image.tmdb.org/t/p/w185/4TnWiIc9VFqX1HKU4HJ8vNWKHvX.jpg	A	7	2024
+s	Alexandre: O Nascimento de um Deus	https://image.tmdb.org/t/p/w185/9qzvsHCI2lBFsVWrRYpyPqJJG3u.jpg	A	8	2024
+s	Alya Sometimes Hides Her Feelings in Russian	https://image.tmdb.org/t/p/w185/mvphQkTzkMyeJ1E7YmLDc8nc7SS.jpg	A	9	2024
+s	America's Backyard Gold		A	9	2024
+s	American Sports Story: Aaron Hernandez		A	9	2024
+s	Amor da Minha Vida	https://image.tmdb.org/t/p/w185/2XUYvueGtMFdfMxDmu5wliPtKMi.jpg	A	9	2024
+s	Amor Entre Línguas	https://image.tmdb.org/t/p/w185/p3MxuRU3yZbEHJrhu5F0h5BpFJF.jpg	A	10	2024
+s	Amor sem Idade	https://image.tmdb.org/t/p/w185/t2OeGc9iMsTdX1dnnb1tC3sdVLL.jpg	A	10	2024
+s	Amor Sem Receita	https://image.tmdb.org/t/p/w185/5JzcSf9I0ZcsIYVlDxTvBPVZ4u3.jpg	A	10	2024
+s	Amor Traiçoeiro	https://image.tmdb.org/t/p/w185/y4EAggw6ZcvZqs6pSVYmSH8CDaK.jpg	A	10	2024
+s	Amor à Primavera	https://image.tmdb.org/t/p/w185/vvkPAgQFvcWhuDrIU7FKXTgEr5Y.jpg	A	9	2024
+s	Angry Birds: A Ilha Misteriosa	https://image.tmdb.org/t/p/w185/hCAtDMQx8cwwQZK7H7HGZhPu2GO.jpg	A	11	2024
+s	Angélica: 50 & Uns		A	11	2024
+s	Antes que Matem de Novo	https://image.tmdb.org/t/p/w185/mlEqauoQsFSPuv9QBoZoAxu5QCb.jpg	A	11	2024
+s	Antracite	https://image.tmdb.org/t/p/w185/qK9dvXKBbgFOXg7O5hAvIobNVLu.jpg	A	12	2024
+s	Aníkúlápó: A Ascensão do Espírito	https://image.tmdb.org/t/p/w185/3HO233WHsznGviXEVOGMozSa996.jpg	A	11	2024
+s	Ao Sul do Coração	https://image.tmdb.org/t/p/w185/iYrqkj9Oya1vpVuJJVV8xr18ycN.jpg	A	12	2024
+s	Apartamento 404	https://image.tmdb.org/t/p/w185/et0MIXH2isgsuDBpBLnZT5sQnNg.jpg	A	12	2024
+s	Aqui Quem Fala é o Zodíaco	https://image.tmdb.org/t/p/w185/fuzdGFJaD684AZqGEEu7ASka9Wd.jpg	A	12	2024
+s	ARA San Juan: O Submarino que Desapareceu	https://image.tmdb.org/t/p/w185/sAG2w1mcsh8zzQ4OTtoV9b83TLN.jpg	A	12	2024
+s	Arquivos do Inexplicável	https://image.tmdb.org/t/p/w185/bVj14gwU0bDGTnBC7rA91l60AKh.jpg	A	13	2024
+s	As Aventuras Inventadas de Dick Turpin	https://image.tmdb.org/t/p/w185/qgQc3JJ5h3X3xMyMVx1hLBjQMxW.jpg	A	13	2024
+s	As Confissões de Gypsy Rose	https://image.tmdb.org/t/p/w185/gJpdW5wEAQYMkr8UYR1aQhxd88M.jpg	A	13	2024
+s	As Filhas da Senhora Garcia	https://image.tmdb.org/t/p/w185/qbc5D6xEuYzqxxOuzyHOav2SgrW.jpg	A	13	2024
+s	As Garotas do Ônibus: Jornalistas de Campanha	https://image.tmdb.org/t/p/w185/c75gEMVMws14EvBiCpjXltSjxtp.jpg	A	13	2024
+s	As Irmãs Guerra	https://image.tmdb.org/t/p/w185/oMsJc0tLFOHWH60EZyfTgcVDU6t.jpg	A	13	2024
+s	As Mães dos Pinguins	https://image.tmdb.org/t/p/w185/havLmRIczk1t2ZQ9Dy9ZsEk5q1q.jpg	A	14	2024
+s	Asaf	https://image.tmdb.org/t/p/w185/zlBMoPwyGOalN0Bu8H6ylsfaYHf.jpg	A	14	2024
+s	Assassinatos na Rua Elm	https://image.tmdb.org/t/p/w185/xvVgbl7eZV52NXkT2tn5Ew1w1av.jpg	A	14	2024
+s	Assassino Zen	https://image.tmdb.org/t/p/w185/hDeNBn5YQCm355bchc2hl7cr1yY.jpg	A	14	2024
+s	Astronauta	https://image.tmdb.org/t/p/w185/vxpGmqRuyk4y179ltiJWvVqbbhh.jpg	A	14	2024
+s	Até Eu Destruir a Outra Família do Meu Marido	https://image.tmdb.org/t/p/w185/1LSdbSl7g2gPsC7HZdmnOubT5yr.jpg	A	15	2024
+s	Até Onde Ela Vai	https://image.tmdb.org/t/p/w185/rRRI4oJngp8LKEZ2kkgTxo7Ih0C.jpg	A	15	2024
+s	Avatar: O Último Mestre do Ar	https://image.tmdb.org/t/p/w185/zCz483fU94RxRt1gdGW1rxQkcID.jpg	A	15	2024
+s	Baby Bandito	https://image.tmdb.org/t/p/w185/dKFSCimy2Lfqmh9bqXskzzLZrSC.jpg	B	0	2024
+s	Bad Boy	https://image.tmdb.org/t/p/w185/rnojt7Kg5S6iTBUDvOpFt8QsCcI.jpg	B	0	2024
+s	Bad Monkey	https://image.tmdb.org/t/p/w185/gZBkZMV4covtVRV5k06gZGrmIfW.jpg	B	0	2024
+s	Banco Central sob Ataque	https://image.tmdb.org/t/p/w185/w9ZuACmkXZUUNGQO2rr07fzEXHX.jpg	B	0	2024
+s	Bandidagem	https://image.tmdb.org/t/p/w185/3YHEdo8w7LsV7L64qKg2GhrFXp.jpg	B	0	2024
+s	Batalha das Solteiras	https://image.tmdb.org/t/p/w185/gxOLu1i4ZJANvPREGb5JAqFaA4d.jpg	B	1	2024
+s	Batman: Cruzado Encapuzado	https://image.tmdb.org/t/p/w185/fwGsqQHeO7VcWiam3v2gp5HIzwj.jpg	B	1	2024
+s	Beach Life	https://image.tmdb.org/t/p/w185/lMPc5596jxPiUYdd7hP3vLUEcfE.jpg	B	1	2024
+s	Beast Games	https://image.tmdb.org/t/p/w185/cS9OE5qZDpZkUhrOBX6hnGZp1z1.jpg	B	1	2024
+s	Beauty in Black	https://image.tmdb.org/t/p/w185/qTZ4sYqgbxTBeIPOzw63H52Qqx2.jpg	B	1	2024
+s	Bebidas do Mundo com Shay Mitchell		B	1	2024
+s	Bebê Rena	https://image.tmdb.org/t/p/w185/5Qsao5QaFFu3BlFgUhB5asp4dzb.jpg	B	1	2024
+s	Belo: Perto Demais da Luz	https://image.tmdb.org/t/p/w185/grl37soCx4hzRQSIdCCu0J0XQoi.jpg	B	2	2024
+s	Black Cat	https://image.tmdb.org/t/p/w185/hCthQWb3xojDhgsm1c9LJVS0zbl.jpg	B	3	2024
+s	Black Doves	https://image.tmdb.org/t/p/w185/79W18euAuGY6BnL6sPxRUoZcCIK.jpg	B	3	2024
+s	Blue Box	https://image.tmdb.org/t/p/w185/shXf4cTKUbMpx5AVBKi4V0dMwY3.jpg	B	3	2024
+s	Bob Burnquist: A Lenda do Skate	https://image.tmdb.org/t/p/w185/pIdw0q4WUSPzG0KLJK6GJLeT8VN.jpg	B	4	2024
+s	Body By Beth	https://image.tmdb.org/t/p/w185/5Wbfwd2b4naMmxq1uexvFoMCtT1.jpg	B	4	2024
+s	Botched: Pesadelo na Bariátrica	https://image.tmdb.org/t/p/w185/dC40Ldl8xAP8wSI2RvZWJcRcZNz.jpg	B	4	2024
+s	Brasil Visto de Cima à Noite	https://image.tmdb.org/t/p/w185/kgV8XP2bEiEJFfF1wpNsVzp2HrX.jpg	B	4	2024
+s	Brave Bang Bravern!	https://image.tmdb.org/t/p/w185/4Tl5OoDqV9A0cQ8NWta55853xIP.jpg	B	4	2024
+s	BUCCHIGIRI?!	https://image.tmdb.org/t/p/w185/6WNDshG1wTRyqzDxw6HijqqBiWk.jpg	B	5	2024
+s	Bye Bye, Earth	https://image.tmdb.org/t/p/w185/mPFow4Aw7Rq6n5qfpFUhZF3UKdl.jpg	B	5	2024
+s	Cada Minuto Conta	https://image.tmdb.org/t/p/w185/bDTnMmQ3ZVZxPt6S0mW6lYXAESw.jpg	C	0	2024
+s	Canção de Amor no Inverno	https://image.tmdb.org/t/p/w185/zXdl9MIQSfAZlxuDO6H8jUqglln.jpg	C	0	2024
+s	Carniceiros	https://image.tmdb.org/t/p/w185/huGrbJJjRDE9cNhUCA6LzxDXUdP.jpg	C	1	2024
+s	Cartões-postais		C	1	2024
+s	Casamento às Cegas: Argentina	https://image.tmdb.org/t/p/w185/dfD3oJRBf6qVO9Zf59HHjJs2Feq.jpg	C	2	2024
+s	Casamento às Cegas: Habibi	https://image.tmdb.org/t/p/w185/noXP9CTBksASmsVzoUK2WcNy71z.jpg	C	2	2024
+s	Casamento às Cegas: México	https://image.tmdb.org/t/p/w185/zBb0ZbSOHI37SSDdydzqVTwXd2J.jpg	C	2	2024
+s	Casamento às Cegas: Reino Unido	https://image.tmdb.org/t/p/w185/1EPL2e0fon7P1GK1HlPXdeNMOY9.jpg	C	2	2024
+s	Casamento às Cegas: Suécia	https://image.tmdb.org/t/p/w185/i0XlEv3klfs5S52eslcCZ74UCRh.jpg	C	2	2024
+s	Caso Arquivado: Quem Matou JonBenét Ramsey	https://image.tmdb.org/t/p/w185/6B5ZBBh4V4p8PsAqNR54ZLY4Lz0.jpg	C	2	2024
+s	Cem Anos de Solidão	https://image.tmdb.org/t/p/w185/7wzqSXKqa7CVnyVz8dSHrVeRf16.jpg	C	2	2024
+s	Cena do Crime – Assassinatos na Alemanha	https://image.tmdb.org/t/p/w185/anzEJfGd3ANFlQ38PYbo2pL8Nmh.jpg	C	2	2024
+s	Chefe da Casa	https://image.tmdb.org/t/p/w185/pBTbV9x3JiPWfWsr87LEQaBM61V.jpg	C	3	2024
+s	Chicken Nugget	https://image.tmdb.org/t/p/w185/g4hSAfG5HQgt65Tvwz1N5Ml6W0d.jpg	C	3	2024
+s	Chrissy e Dave Jantam Fora		C	4	2024
+s	Cidade de Deus: A Luta Não Para	https://image.tmdb.org/t/p/w185/bROpzy08O9nSyfDgBUlgUoMp9nw.jpg	C	4	2024
+s	Cisne Vermelho	https://image.tmdb.org/t/p/w185/yjtBrmaTl1Hku8xdnrMx1fR1GK0.jpg	C	4	2024
+s	Citadel Honey Bunny	https://image.tmdb.org/t/p/w185/lzZ9J2FOsaq1DCuD7k2f4ogbXdD.jpg	C	4	2024
+s	Citadel: Diana	https://image.tmdb.org/t/p/w185/3iYf2GHc2jA6eBH2gMXXVJIKGt0.jpg	C	4	2024
+s	Cobra	https://image.tmdb.org/t/p/w185/zLPql2lI5yUFbKMhP049QGD5RPO.jpg	C	5	2024
+s	Comando das Criaturas	https://image.tmdb.org/t/p/w185/8my6Pj4DdR4CrJtDxFtG6upNzvM.jpg	C	5	2024
+s	Como Acabar com o Amor	https://image.tmdb.org/t/p/w185/yGwIvVxGv1MRbNjn500GyPWu7ud.jpg	C	5	2024
+s	Comédia do Caos		C	5	2024
+s	Confissões de um Crime	https://image.tmdb.org/t/p/w185/f1PU458M3AcnnkFN0oUXtEeBnoD.jpg	C	6	2024
+s	Constelação	https://image.tmdb.org/t/p/w185/4IWNc61VRGyc0qu2iCQlV9Ek2Vd.jpg	C	6	2024
+s	Coragem, Irmão!	https://image.tmdb.org/t/p/w185/ulZfGXWULk9XbVSFH6kiwqeD0Hr.jpg	C	7	2024
+s	Coração Negro	https://image.tmdb.org/t/p/w185/vYNDquFqSdMJq98b34ttKBA2Dee.jpg	C	7	2024
+s	Corrida na Lama	https://image.tmdb.org/t/p/w185/sTrMMf011UwGLDi8kKectIJ4SZQ.jpg	C	7	2024
+s	Cosme & Damião: Quase Santos	https://image.tmdb.org/t/p/w185/wVPq4jr9pm3z1V7nYjVEPPLuzDi.jpg	C	7	2024
+s	Crepúsculo dos Deuses	https://image.tmdb.org/t/p/w185/y9kUngo5ACIU6UJXsJrS0x0950W.jpg	C	8	2024
+s	Crimes na Cabana	https://image.tmdb.org/t/p/w185/8wwOTi9pSIsDjEHa87oUpsFt5hu.jpg	C	8	2024
+s	Criminosos	https://image.tmdb.org/t/p/w185/qbtet97EtBaCwhw5gab1hokoQNJ.jpg	C	8	2024
+s	Cromañon: A Noite do Incêndio	https://image.tmdb.org/t/p/w185/6B5MR1x8QaqV7TU0VyvlxpyK7dS.jpg	C	8	2024
+s	Cuspirei Em Seus Túmulos	https://image.tmdb.org/t/p/w185/3SllfEHHHsOaMMcNEAKUADu5k2d.jpg	C	9	2024
+s	Da Ponte pra Lá	https://image.tmdb.org/t/p/w185/d5yLnhBBzpG5rvABhu9A3VdK3ll.jpg	D	0	2024
+s	DAN DA DAN	https://image.tmdb.org/t/p/w185/vtQug1eOyeU2VXIpNoDF1lTlcH4.jpg	D	0	2024
+s	Dating Naked UK	https://image.tmdb.org/t/p/w185/tWHl9QaUaz4sKEUk1qCaGqQDARq.jpg	D	0	2024
+s	De Férias com o Ex Diretoria	https://image.tmdb.org/t/p/w185/p7heZ4EBKqcXHjkPbeiv9uDlunC.jpg	D	0	2024
+s	Debaixo da Ponte: A Verdadeira História do Assassinato de Reena Virk	https://image.tmdb.org/t/p/w185/ca8oSnPFQ3zOykasqnsWF9K2zfo.jpg	D	1	2024
+s	Decameron	https://image.tmdb.org/t/p/w185/7jxX4EQLeGMQb8SA4YgiaUowz8n.jpg	D	1	2024
+s	Deha		D	1	2024
+s	Demon Lord 2099	https://image.tmdb.org/t/p/w185/mU7QgTm2WadwVoT7jDyMY9Czpsj.jpg	D	1	2024
+s	Depois do Acidente	https://image.tmdb.org/t/p/w185/cf5kuuhJhXATnpyr46PbRN1hwLZ.jpg	D	2	2024
+s	Desejos S.A.	https://image.tmdb.org/t/p/w185/AuVe8DcIAxOlsJIhLMsISa8wVxc.jpg	D	2	2024
+s	Deslumbrada	https://image.tmdb.org/t/p/w185/6yQzw3oe9LXJ0u130uawrKW8Ohd.jpg	D	2	2024
+s	Destinos dos Amaldiçoados com Zak Bagans	https://image.tmdb.org/t/p/w185/mQwQquBtYzGZYZADDU6d4fxtKTR.jpg	D	2	2024
+s	Destrancados: Um Experimento na Prisão	https://image.tmdb.org/t/p/w185/viL2K9vyFOcvhPn0gRDjlUDUx0j.jpg	D	2	2024
+s	Detetive Alex Cross	https://image.tmdb.org/t/p/w185/P1OVTaCRbeFI6xNLqt7DAfMngh.jpg	D	3	2024
+s	Detetive Forst	https://image.tmdb.org/t/p/w185/m2UGZGtVTsmVLlmw8D08kjiiqSN.jpg	D	3	2024
+s	Dexter: Pecado Original	https://image.tmdb.org/t/p/w185/w1iM0vkMz9XVCH1ZBiU3m1288G5.jpg	D	3	2024
+s	Diarra de Detroit	https://image.tmdb.org/t/p/w185/ljiBWwDIWcQxEjRPNsB3fusv34n.jpg	D	3	2024
+s	Difamação		D	3	2024
+s	Dinossauros Atrapalhados		D	4	2024
+s	Disclaimer	https://image.tmdb.org/t/p/w185/fxYhbfGMqeBJ4XBTBzPNPWP9hF.jpg	D	4	2024
+s	Do Dia Para a Noite	https://image.tmdb.org/t/p/w185/qoMMZewrhU2TWMswpsNGEFpm7C4.jpg	D	4	2024
+s	Doctor Odyssey	https://image.tmdb.org/t/p/w185/78KamrNZE0ZzPLBjEug16BASJ5M.jpg	D	4	2024
+s	Dominando Manhattan	https://image.tmdb.org/t/p/w185/6Jwru4BEGxVWvlntrr6DaN9pD6P.jpg	D	5	2024
+s	Doutor Clímax	https://image.tmdb.org/t/p/w185/pxNVNXykzLUrbgEdI47EBtGPFPx.jpg	D	5	2024
+s	dr4g0n	https://image.tmdb.org/t/p/w185/ikt7ZQhKKM9qkEpc6FTjjqhYbK9.jpg	D	5	2024
+s	Dragon Ball DAIMA	https://image.tmdb.org/t/p/w185/qlLJvJO8rsltmnWWbKgT13hP90I.jpg	D	6	2024
+s	Duna: A Profecia	https://image.tmdb.org/t/p/w185/9kyqa103Ih22hT955ZaZdipAOAD.jpg	D	6	2024
+s	Dungeon Meshi	https://image.tmdb.org/t/p/w185/A7SBIS42Kmg4FmzDuNvQSPaI3kc.jpg	D	6	2024
+s	Eco	https://image.tmdb.org/t/p/w185/sxjbIAIPKB8sPQ9s1yBPsANf8tj.jpg	E	0	2024
+s	Ecos de um Pesadelo	https://image.tmdb.org/t/p/w185/lUgevJ1zBHUW93WDYop3Y7kUS81.jpg	E	0	2024
+s	Elkhorn	https://image.tmdb.org/t/p/w185/yzX3D3AiBD5Fv7dmAlMHZCs4K5P.jpg	E	0	2024
+s	Em Busca de uma Filha		E	1	2024
+s	Encontros com Extraterrestres: Fato ou Ficção?	https://image.tmdb.org/t/p/w185/344g6uNWkC0atfRS5kCceP2jbfo.jpg	E	1	2024
+s	Eric	https://image.tmdb.org/t/p/w185/h3CKNeJ0NEsCEzlW4BHEp6in7Zz.jpg	E	2	2024
+s	Escola dos Romances Proibidos	https://image.tmdb.org/t/p/w185/hxdLE2LMTkF6oEyF6KA8jonDCK3.jpg	E	2	2024
+s	Escândalo na Realeza	https://image.tmdb.org/t/p/w185/qtHzcaeIqqpUaU402tVH9K3q1n8.jpg	E	2	2024
+s	Esquadrão Suicida: Isekai	https://image.tmdb.org/t/p/w185/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg	E	2	2024
+s	Estranho Amor	https://image.tmdb.org/t/p/w185/9uDHWYLawam4vEi406p4Dgqszyj.jpg	E	2	2024
+s	Eu	https://image.tmdb.org/t/p/w185/lAVd3wLwRNcZeegkvYjACRpdhvD.jpg	E	3	2024
+s	Expatriadas	https://image.tmdb.org/t/p/w185/8UNtcHmYkCmL6w9vBVuYEoI8axE.jpg	E	3	2024
+s	Expedição Amazônia	https://image.tmdb.org/t/p/w185/gIlWO5Dz7Z0lT98MNXvQKv1cFse.jpg	E	3	2024
+s	Extremamente Inadequado!		E	4	2024
+s	Eye Love You		E	4	2024
+s	Fallen: Luz e Sombra	https://image.tmdb.org/t/p/w185/knBBKw0h8h8dYWSDfYO3NqJAjtg.jpg	F	0	2024
+s	Fallout	https://image.tmdb.org/t/p/w185/tQRX6GbYooU7kUaarKf5YXDTONy.jpg	F	0	2024
+s	Família da Meia-Noite	https://image.tmdb.org/t/p/w185/jRodvFaXMns0GxcSxjqJcgwd58R.jpg	F	0	2024
+s	Família de Ferro	https://image.tmdb.org/t/p/w185/m868OmP1qXF6BGGockyTm3aIwhQ.jpg	F	0	2024
+s	Família é Tudo	https://image.tmdb.org/t/p/w185/tDbJuSfVhf3ZnxiJrXlXEALyAz5.jpg	F	0	2024
+s	Fast Friends		F	0	2024
+s	Festa da Salsicha: Comilândia	https://image.tmdb.org/t/p/w185/l8XFkTzWxObRLFqYlgZ1UBgvw5r.jpg	F	1	2024
+s	Fiasco	https://image.tmdb.org/t/p/w185/fWMCScVRF1YJ0ofNl3CqZy9Z2hM.jpg	F	1	2024
+s	Fight Night: The Million Dollar Heist	https://image.tmdb.org/t/p/w185/ucxvu9kRykTd23m1omktBJZG2Q1.jpg	F	1	2024
+s	Fé nos Negócios	https://image.tmdb.org/t/p/w185/zQANIckmD1NZXa1ZexpmZciEbdS.jpg	F	1	2024
+s	Gaddar: Sem Piedade	https://image.tmdb.org/t/p/w185/tjIceWOX4MGWDtzgTSErefBfMzv.jpg	G	0	2024
+s	Gangues da Galícia	https://image.tmdb.org/t/p/w185/e8Mgd9606nzk5VBygOEempNdJow.jpg	G	0	2024
+s	Garota do Momento	https://image.tmdb.org/t/p/w185/jFSkjQSZ5Td52igalpoTQRuHtk.jpg	G	0	2024
+s	Garoto Devora Universo	https://image.tmdb.org/t/p/w185/oyaDJ4Sqod6iB60nL2qv5ZzBPgv.jpg	G	0	2024
+s	Garotos Detetives Mortos	https://image.tmdb.org/t/p/w185/xBD9ROD7d8K2PxEnbiMz77Z3zC4.jpg	G	0	2024
+s	Geek Girl	https://image.tmdb.org/t/p/w185/g9v0yiDRpx6KQ3EGKDSAdFoNN0y.jpg	G	0	2024
+s	Georgie e Mandy Seu Primeiro Casamento	https://image.tmdb.org/t/p/w185/6aVxxwLUUxVqsWOFJv2NV9E21vh.jpg	G	1	2024
+s	Glitter e Ganância: A História de Lisa Frank	https://image.tmdb.org/t/p/w185/8Q3AhLD8taXfabqp5ikJtIShOWP.jpg	G	1	2024
+s	Go! Go! Loser Ranger!	https://image.tmdb.org/t/p/w185/4Rob4WUlT9RqybEPRTAeR0fijc0.jpg	G	2	2024
+s	Golden Kamuy: A Caça aos Prisioneiros em Hokkaido	https://image.tmdb.org/t/p/w185/hz70ygIutAKDiFjNTOHhqNRfYPK.jpg	G	2	2024
+s	Griselda	https://image.tmdb.org/t/p/w185/nhEtK1lJKb3kqBtDBDXynGr3hJL.jpg	G	3	2024
+s	Grotesquerie	https://image.tmdb.org/t/p/w185/fE63ssMXoysFp04XacKT88EOjm2.jpg	G	3	2024
+s	Guerra Culinária	https://image.tmdb.org/t/p/w185/sFyYG8sS9c1P3lqRDxzIU1VsWc5.jpg	G	3	2024
+s	Harry Potter: Bruxos da Confeitaria	https://image.tmdb.org/t/p/w185/sHWP4BkxDCV3oOBulGfZsLCdBro.jpg	H	0	2024
+s	Heeramandi: O Bazar de Diamantes	https://image.tmdb.org/t/p/w185/8Dz23Z45804PbW9DSruouQgIgI4.jpg	H	1	2024
+s	Heróis da Bíblia	https://image.tmdb.org/t/p/w185/ncq5JD1MARfT5gmdXpiaBtrJ1qh.jpg	H	1	2024
+s	Hierarchy	https://image.tmdb.org/t/p/w185/dE9lgQZIMMgC0iBvbv5SaNEHcOd.jpg	H	1	2024
+s	História do Comunismo	https://image.tmdb.org/t/p/w185/eWfqKtpFOwfKkjBz8Psqsv9KYkM.jpg	H	2	2024
+s	Histórico Criminal	https://image.tmdb.org/t/p/w185/1cFttwi8XM9LgvSOReapPY5qscO.jpg	H	2	2024
+s	Homem-Pipa: Já É!	https://image.tmdb.org/t/p/w185/41iSX6sn1XsHOYALP7qbD8eUvJJ.jpg	H	2	2024
+s	Homicídio	https://image.tmdb.org/t/p/w185/mpwSSYhJ6KB0M0jK3ppy7RQgtyh.jpg	H	2	2024
+s	Homicídio nos EUA: Laci Peterson	https://image.tmdb.org/t/p/w185/v7YgRx5aBpw5OBpzPayZz6iunlZ.jpg	H	2	2024
+s	HOPE ON THE STREET	https://image.tmdb.org/t/p/w185/tuEgLvnYyKFQYpAQhNuVZN3Fciu.jpg	H	3	2024
+s	Hot Wheels: Velocidade Máxima!	https://image.tmdb.org/t/p/w185/91KxRCd4MobEgu7neumfnRvLtnI.jpg	H	3	2024
+s	Hotel Assombrado: A Última Mordida	https://image.tmdb.org/t/p/w185/xXpT6rF22qbHBZ2U56tH0yIcEIo.jpg	H	3	2024
+s	Hotel Hazbin	https://image.tmdb.org/t/p/w185/hdOeeEVqhvKR5sh8gDAp4WwSiHQ.jpg	H	3	2024
+s	House of Ninjas	https://image.tmdb.org/t/p/w185/rnbfSEC3h7WbE2yVifKKPrzLUJ9.jpg	H	3	2024
+s	House of the Owl	https://image.tmdb.org/t/p/w185/b54fBL4omH49jUH1Vu7rXRDPsYd.jpg	H	3	2024
+s	How Music Got Free	https://image.tmdb.org/t/p/w185/7v6hPstl6PJFKYwQiysxbMSBRQr.jpg	H	3	2024
+s	Hysteria!	https://image.tmdb.org/t/p/w185/rG3mGUouuSACs2KLdJWjEHpuG8L.jpg	H	3	2024
+s	Ilha da Tentação: Brasil	https://image.tmdb.org/t/p/w185/q0x03SC8P2AzdWUxKYjfkBHszHj.jpg	I	0	2024
+s	Inferno em La Palma	https://image.tmdb.org/t/p/w185/ylwR62svIok0eq6HlE8ILwOa4fp.jpg	I	1	2024
+s	Influência Mortal: Assassinatos Nas Redes Sociais	https://image.tmdb.org/t/p/w185/qbVM1KuFFRUCytZoxgh4Yantvgv.jpg	I	1	2024
+s	Interior Chinatown	https://image.tmdb.org/t/p/w185/ehbXPuYgsEjqMpZYHSXxy0lvqeZ.jpg	I	2	2024
+s	Invasão a Paris	https://image.tmdb.org/t/p/w185/xUF1yckF44zzK0m2xKY1agZvY1a.jpg	I	2	2024
+s	Invejosa	https://image.tmdb.org/t/p/w185/g3xW9Gfbq0sdsGDFMBgYREsJ5Ks.jpg	I	2	2024
+s	Investigação Alienígena	https://image.tmdb.org/t/p/w185/lOVFYT4IQppV0FUQyxMhkDImXau.jpg	I	2	2024
+s	Invisível	https://image.tmdb.org/t/p/w185/x16pD6zKpC0AWJL1wMLnoZrQHX6.jpg	I	2	2024
+s	Irmãos Sun	https://image.tmdb.org/t/p/w185/420OaFiz3PtHBdrAqYZquVDYcsA.jpg	I	2	2024
+s	Irracional	https://image.tmdb.org/t/p/w185/5PnsAwc8a7RSzX4ffp4Y4TDoLHS.jpg	I	2	2024
+s	Ishura	https://image.tmdb.org/t/p/w185/xleVFCZ2FnFHZbZIhcZ4GRbABas.jpg	I	2	2024
+s	Iwájú	https://image.tmdb.org/t/p/w185/ezr554ZzSDDKU3CnxQjf38779H6.jpg	I	3	2024
+s	Jardim Secreto		J	0	2024
+s	Jentry Chau contra O Submundo	https://image.tmdb.org/t/p/w185/wy9hIE0L4a0Oymn0OkfJ56omV1w.jpg	J	0	2024
+s	Jerrod Carmichael Reality Show		J	0	2024
+s	Joan	https://image.tmdb.org/t/p/w185/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg	J	0	2024
+s	Jurassic World: Teoria do Caos	https://image.tmdb.org/t/p/w185/iDkRhCISZNxOC3atAIxEe9S1kTo.jpg	J	1	2024
+s	Kaiju No. 8	https://image.tmdb.org/t/p/w185/A6JOsCdFFTxtbDnKAfE0iY6jOiE.jpg	K	0	2024
+s	KAOS	https://image.tmdb.org/t/p/w185/dDBTUSl3tRsOeKC1jZugBSFHy9I.jpg	K	0	2024
+s	Kapil Sharma para Viagem	https://image.tmdb.org/t/p/w185/tmw2k4F8VBdRyhDfyhstwtOXYwQ.jpg	K	0	2024
+s	Kevin Spacey: A História Não Contada	https://image.tmdb.org/t/p/w185/2emo8BnYYx8IBIO3aOxksJgnZMJ.jpg	K	0	2024
+s	Knuckles	https://image.tmdb.org/t/p/w185/qpcy8hs1ksd5QT85fAC4Le4v6zk.jpg	K	1	2024
+s	Kübra	https://image.tmdb.org/t/p/w185/amlpVWYgv1KXiFfZKvY2t0fqvMf.jpg	K	2	2024
+s	LALIGA: Além do Campo	https://image.tmdb.org/t/p/w185/8L8bExLMjYbMeuG2iKKs1pB0N6J.jpg	L	0	2024
+s	Landman	https://image.tmdb.org/t/p/w185/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg	L	0	2024
+s	Legado de Sangue	https://image.tmdb.org/t/p/w185/lNNiLf1XhhHVIQTQ55jGeqNaQrA.jpg	L	1	2024
+s	LEGO Pixar: BrickToons	https://image.tmdb.org/t/p/w185/yFswYZNprs9CgzkhaqPpBQuwGya.jpg	L	1	2024
+s	Lei e Ordem Toronto: Intenção Criminal	https://image.tmdb.org/t/p/w185/n2NxrkG3KpZ6FwALqi5uiZF8zXC.jpg	L	1	2024
+s	Light Shop: Entre a Vida e a Morte	https://image.tmdb.org/t/p/w185/eTbgHYOfjQqQF6xSvdj2KvDM64J.jpg	L	2	2024
+s	Like a Dragon: Yakuza	https://image.tmdb.org/t/p/w185/4uFt0lyo2UrMkTKCXH2VgxWz2jE.jpg	L	2	2024
+s	Lolla: A História do Lollapalooza	https://image.tmdb.org/t/p/w185/yoQieW1zgXOy47mnsH13J26O1B.jpg	L	2	2024
+s	Love is Like a Cat	https://image.tmdb.org/t/p/w185/lw9sUEhS982bq6crgPFrNS8gLBh.jpg	L	3	2024
+s	Luva De Pedreiro - O Rei da Jogada	https://image.tmdb.org/t/p/w185/kR7VNxGTq2C6k1qGE3hImHnADea.jpg	L	3	2024
+s	Luz	https://image.tmdb.org/t/p/w185/nnqscYuGNJKdM62PAxTYEf8Z9cm.jpg	L	3	2024
+s	Magnatas do Crime	https://image.tmdb.org/t/p/w185/3psm58xrwPAkb7NO8nmprBESB1X.jpg	M	0	2024
+s	Mania de Você	https://image.tmdb.org/t/p/w185/xq1X6H8pupwx0jeZpu4Piq0V5uL.jpg	M	1	2024
+s	Manual de Assassinato para Boas Garotas	https://image.tmdb.org/t/p/w185/w21DV8moLVsDStR0emajFLxUtZl.jpg	M	1	2024
+s	Margarita: Faça Sua História Valer a Pena	https://image.tmdb.org/t/p/w185/l9nIHF7XneWqEW7JRIGzr5OkhRB.jpg	M	2	2024
+s	Mary & George	https://image.tmdb.org/t/p/w185/vYxOmU1w2uxIXV2FZIUc0bG347w.jpg	M	2	2024
+s	MasterChef Confeitaria		M	2	2024
+s	Mate-me, Ame-me	https://image.tmdb.org/t/p/w185/7Ra74ZCKOMmGeBn6oDDl7WOAvwW.jpg	M	2	2024
+s	Matlock: Uma Advogada Improvável	https://image.tmdb.org/t/p/w185/7tu7z99YjfLzF9u1SJV6ia87fFp.jpg	M	3	2024
+s	Matéria Escura	https://image.tmdb.org/t/p/w185/mAbuZuS4CqlTI6lvWIxPRHppbVs.jpg	M	2	2024
+s	Maxton Hall - O mundo entre nós	https://image.tmdb.org/t/p/w185/kI6BaSBXgHQ3naB4vwvB8eK6JtK.jpg	M	3	2024
+s	Melou	https://image.tmdb.org/t/p/w185/vzHikdqRGPSjabhFLJC9dHVIGbL.jpg	M	3	2024
+s	Mentes Extraordinárias	https://image.tmdb.org/t/p/w185/it9neWkjH4hEhEn6ZqMG15eenAg.jpg	M	4	2024
+s	Mercato	https://image.tmdb.org/t/p/w185/2nAcnPo5BpdCh5aGOSKaxIreoJn.jpg	M	4	2024
+s	Meritíssimo	https://image.tmdb.org/t/p/w185/dahhdZ2I8cylALdxDejRfMuqjD1.jpg	M	4	2024
+s	Mesmo assim - As Formas do Amor	https://image.tmdb.org/t/p/w185/sXcBExmlcnRysMBZfcJs3Tci4xZ.jpg	M	4	2024
+s	Mestres da Confeitaria: Batalha em Paris		M	4	2024
+s	Mestres do Ar	https://image.tmdb.org/t/p/w185/wUIUzCouKHc0PjfMdTB9q9J8Z5G.jpg	M	4	2024
+s	Mestres do Universo: A Revolução	https://image.tmdb.org/t/p/w185/6WYAYdPYwzQjAOnD6AD4E4OZfI3.jpg	M	4	2024
+s	Minha Amiga Nokotan é um Cervo	https://image.tmdb.org/t/p/w185/qxuxdQuIf8RqXmBNNaeteXgiMVf.jpg	M	5	2024
+s	Minha Lady Jane	https://image.tmdb.org/t/p/w185/2I5oLaiqHebguFGgDpUh7D6XmIF.jpg	M	6	2024
+s	Mistérios da Barbie	https://image.tmdb.org/t/p/w185/v8bRDVAcltdTXihK3slqAcTJCUc.jpg	M	6	2024
+s	Mistérios Inexplorados com Danny Trejo	https://image.tmdb.org/t/p/w185/yrYLjcnRvsZgUffY5rB2HwY83p8.jpg	M	6	2024
+s	Mobile Suit Gundam: Requiem for Vengeance	https://image.tmdb.org/t/p/w185/y3OBTgamWSyvUyzciL20yNkMMaC.jpg	M	6	2024
+s	Monstros: Irmãos Menendez: Assassinos dos Pais	https://image.tmdb.org/t/p/w185/cHXjgScBOZQbCVWbWJhRjrGStvy.jpg	M	7	2024
+s	Morphle e os Bichinhos Mágicos	https://image.tmdb.org/t/p/w185/3KdLOGFBQxnUeYoAf743qzq2oBX.jpg	M	7	2024
+s	Mr. Plankton	https://image.tmdb.org/t/p/w185/qS9teMgek3VUToD3Rc0NtSTsUWX.jpg	M	8	2024
+s	Mulheres de Azul	https://image.tmdb.org/t/p/w185/ghXx9P0LZ7PoLX6YfVz4HbU4QOP.jpg	M	8	2024
+s	Mundo Maravilhoso	https://image.tmdb.org/t/p/w185/kvXF7ugmNHo2HyNLy7lhQQVbBBa.jpg	M	8	2024
+s	Muquiranas Brasil	https://image.tmdb.org/t/p/w185/8PbzR9zZLFxSMm9V9Dc8Y6PLSnZ.jpg	M	8	2024
+s	Murai in Love	https://image.tmdb.org/t/p/w185/oaYHnhk09qc20zj7IzYhuwfbgSI.jpg	M	8	2024
+s	Murder in a Small Town	https://image.tmdb.org/t/p/w185/r8rdmK4vSIhNDQAtbamEFL2kLhG.jpg	M	8	2024
+s	Mutiny: O Hotel da Cocaína	https://image.tmdb.org/t/p/w185/9yWznyoZ01dxhSeGKaA50Rd7XYF.jpg	M	8	2024
+s	Mágicas e Pegadinhas com Justin Willman	https://image.tmdb.org/t/p/w185/28osTKv8CwO4qqnKKxjVtQBhFQi.jpg	M	0	2024
+s	Mão de Ferro	https://image.tmdb.org/t/p/w185/fri1QUQO4T1enNnVR5Mju77O3oi.jpg	M	1	2024
+s	Médicos em Colapso	https://image.tmdb.org/t/p/w185/uBGtTy0fYFGJf7Xj8j82g3lNtJn.jpg	M	3	2024
+s	Na Rota do Ouro	https://image.tmdb.org/t/p/w185/AeFsl182FQw3dFcqxnWdpSfsI9P.jpg	N	0	2024
+s	Nahir: O Segredo de um Crime	https://image.tmdb.org/t/p/w185/tnOkSKBbuI3WvTYOnHZ6tWW00sL.jpg	N	0	2024
+s	Nao Diga Nao	https://image.tmdb.org/t/p/w185/dNFCbSZxEnrAvmv50MFwY1igk1P.jpg	N	0	2024
+s	Narrativas Negras Não Contadas	https://image.tmdb.org/t/p/w185/ln5EpzoaE9ryEpghZlTXugRSnW3.jpg	N	0	2024
+s	NASCAR: Velocidade Máxima	https://image.tmdb.org/t/p/w185/pxFlC5Sph10Cs8OKiKsOLV78Nf7.jpg	N	1	2024
+s	NCIS: Origins	https://image.tmdb.org/t/p/w185/mgn4Vxx5PHIcKUBSsSecDlahIBH.jpg	N	1	2024
+s	Neemias	https://image.tmdb.org/t/p/w185/pCICUzNpZwqU8ZHk7UGZX8WlpPj.jpg	N	1	2024
+s	Nell, a Renegada	https://image.tmdb.org/t/p/w185/iIo8uEqrx5S23qrHbK4kQ1lAST1.jpg	N	1	2024
+s	Nightsleeper	https://image.tmdb.org/t/p/w185/twMzmcKkJpftjhYyrPXETddN08R.jpg	N	1	2024
+s	Ninguém Quer	https://image.tmdb.org/t/p/w185/wR8mqbDjS708HBq6H8StTF5Wvjo.jpg	N	1	2024
+s	Ninja Kamui	https://image.tmdb.org/t/p/w185/A7mYSloFonDcQtHTqyLqEg9rIkh.jpg	N	2	2024
+s	No Ano Que Vem	https://image.tmdb.org/t/p/w185/fiU3vVF6Xcsp9thXy9eCHOhtACB.jpg	N	2	2024
+s	No Caminho	https://image.tmdb.org/t/p/w185/iC4SReLwwAiWOAbQghjRjl5UYbQ.jpg	N	2	2024
+s	No Olho da Tempestade	https://image.tmdb.org/t/p/w185/ivmNixhlBKXG8BukpVIMkhjAgbo.jpg	N	2	2024
+s	No Rancho Fundo	https://image.tmdb.org/t/p/w185/eONkvEahSQJan1HTzWJKjvaMe29.jpg	N	2	2024
+s	Não Diga Nada	https://image.tmdb.org/t/p/w185/x5KXbN1f0YpG2Hra1ghlMBe6Zxq.jpg	N	0	2024
+s	Não nos Calaremos	https://image.tmdb.org/t/p/w185/prFJX3WO5SRJRA3qE7fHn271D14.jpg	N	0	2024
+s	Não Volte para Casa	https://image.tmdb.org/t/p/w185/pv8tmZo5ahVAfUfn365JWtr0MNU.jpg	N	0	2024
+s	Nível Secreto	https://image.tmdb.org/t/p/w185/kqFWimBW9CGNx0XuTx8NkYHSmGG.jpg	N	2	2024
+s	O 19º Andar		O	0	2024
+s	O Agente de Futebol	https://image.tmdb.org/t/p/w185/4spiEAaqaj91h2R5IGO7ASnU5k8.jpg	O	0	2024
+s	O Amor Mora ao Lado.	https://image.tmdb.org/t/p/w185/lHSnzui4skTidHkAwQ2Qaccdokr.jpg	O	0	2024
+s	O Amor Volta para Casa	https://image.tmdb.org/t/p/w185/4p2MVh0bSaweWwaBV9aFG4t7hww.jpg	O	0	2024
+s	O Assassinato de Yara Gambirasio	https://image.tmdb.org/t/p/w185/ctFYydd0gbkeP6KG2sp8ohxUqXz.jpg	O	0	2024
+s	O Casal Perfeito	https://image.tmdb.org/t/p/w185/vcuziD11Yeeo7o7ima8DHoPfVwW.jpg	O	0	2024
+s	O Caso Asunta	https://image.tmdb.org/t/p/w185/5FYfv2pYJ55f7qBVkhXIcffwwLD.jpg	O	0	2024
+s	O Caso Outreau: Um Pesadelo Francês	https://image.tmdb.org/t/p/w185/7cmdHBlYqXmzFK4EOo0VyVlGjmT.jpg	O	0	2024
+s	O Caso Robinho	https://image.tmdb.org/t/p/w185/mGr9TJHzopizzbqBuAC57xdAG5I.jpg	O	0	2024
+s	O Clandestino	https://image.tmdb.org/t/p/w185/A2mc42DNWNcr8OY3K5j3WRFatkW.jpg	O	1	2024
+s	O Cozinheiro Assassino: A História de César Román		O	1	2024
+s	O Dia do Chacal	https://image.tmdb.org/t/p/w185/9So7vXZMXg16JHTxSGfzM8NaShl.jpg	O	1	2024
+s	O Estranho Retorno de Diana Salazar	https://image.tmdb.org/t/p/w185/5GGBkTWM3TlyubGyTeptu1F0pVu.jpg	O	1	2024
+s	O Estudio da Meia Noite	https://image.tmdb.org/t/p/w185/deI76xMRl5WSgWTUFVCVu1pmYzL.jpg	O	1	2024
+s	O Futuro de Bill Gates	https://image.tmdb.org/t/p/w185/v92DxWRVi2X5NE6bN6rDRb9hN8H.jpg	O	2	2024
+s	O Herdeiro Impossível	https://image.tmdb.org/t/p/w185/7pkDg7fTMbdemdDHGdFTlh2a3P2.jpg	O	2	2024
+s	O Imperador de Ocean Park	https://image.tmdb.org/t/p/w185/us8u43sbRoIP5YNd7otM2o54jud.jpg	O	2	2024
+s	O Jogo da Pirâmide	https://image.tmdb.org/t/p/w185/i2QVw6Ot4ywdKcVc7EeDH3ojlzw.jpg	O	2	2024
+s	O Jogo Que Mudou a História	https://image.tmdb.org/t/p/w185/trc7lqDTPpgvHLin4BDkWNJ6z6C.jpg	O	2	2024
+s	O Mal na sua Essência: A História de Hadden Clark	https://image.tmdb.org/t/p/w185/iYzkAGHHtyOmcay07swpGW9peMI.jpg	O	3	2024
+s	O Melhor Sabor da Cidade		O	3	2024
+s	O Mistério do Juiz Di		O	3	2024
+s	O Namorado	https://image.tmdb.org/t/p/w185/r3zrPaQl4O0lBDzCuAE9kPoziLH.jpg	O	3	2024
+s	O Ninho: Futebol e Tragédia	https://image.tmdb.org/t/p/w185/6dicEOqno2MgHzETa0lUqztotmQ.jpg	O	3	2024
+s	O Picapau Amarelo	https://image.tmdb.org/t/p/w185/akKLhy2MaAWdn91jvRVSMALOQ8i.jpg	O	4	2024
+s	O Problema dos 3 Corpos	https://image.tmdb.org/t/p/w185/rqMYUtyrRJrZ1zKQvBfLgPh1c0T.jpg	O	4	2024
+s	O Professor	https://image.tmdb.org/t/p/w185/t0hEVuk1cTJ1ryT81fRIJ0xkqet.jpg	O	4	2024
+s	O Programa: A Indústria dos Internatos Abusivos	https://image.tmdb.org/t/p/w185/j499YNsEOIuW35721x3busKcE26.jpg	O	4	2024
+s	O Rastreador	https://image.tmdb.org/t/p/w185/xvtWn3DfjiN6fBfOZmpJYfFNufr.jpg	O	4	2024
+s	O Regime	https://image.tmdb.org/t/p/w185/rmbFAtgpaAMIcifEzQXxiPWY95O.jpg	O	4	2024
+s	O Rei dos Pneus	https://image.tmdb.org/t/p/w185/a5mRLwrjVBqYUD8M6ofyDPq1D8Z.jpg	O	4	2024
+s	O Ringue	https://image.tmdb.org/t/p/w185/udy3hudTgKADO6oo0cAiEYYoQCC.jpg	O	4	2024
+s	O Segredo do Rio	https://image.tmdb.org/t/p/w185/8mWUSl8Kdg5eqwKlYFNR565FMXO.jpg	O	5	2024
+s	O Segundo Melhor Hospital da Galáx		O	5	2024
+s	O Segundo Melhor Hospital da Galáxia	https://image.tmdb.org/t/p/w185/aaXn6HQPdRlmlFjLszQyQnqhrFs.jpg	O	5	2024
+s	O Sequestro do Voo 601	https://image.tmdb.org/t/p/w185/zAPI56O3s1ch0NA4o4aLbUHioNj.jpg	O	5	2024
+s	O Simpatizante	https://image.tmdb.org/t/p/w185/mCkFmproxlyCPSwpo2AQ8J1fp5e.jpg	O	5	2024
+s	O Sinal	https://image.tmdb.org/t/p/w185/xVHQs2SjbcMy3kLabuWHbfWr5n6.jpg	O	5	2024
+s	O Som e a Sílaba	https://image.tmdb.org/t/p/w185/5INf0NZvMP8tI4i8jTLKZYF11aq.jpg	O	5	2024
+s	O Tatuador de Auschwitz	https://image.tmdb.org/t/p/w185/sapMaif5lgykkpXGZAnHf3aIyih.jpg	O	5	2024
+s	O Ultimato, África do Sul: Ou Casa ou Vaza		O	5	2024
+s	O Véu	https://image.tmdb.org/t/p/w185/5IeqZ52jiAAyu7ukCUkpi48c54h.jpg	O	5	2024
+s	Onde Está a Wanda?	https://image.tmdb.org/t/p/w185/ygKxaMAg8Gs8cs0G0TW2RflBgF0.jpg	O	6	2024
+s	Operação Fronteira: Itália	https://image.tmdb.org/t/p/w185/xomNsGRz1pOVhYM7byebVicUmSM.jpg	O	7	2024
+s	Operação Tyrant	https://image.tmdb.org/t/p/w185/nsnHc9nQ9W1Iy9QvmGThmgYRNo.jpg	O	7	2024
+s	Os 39	https://image.tmdb.org/t/p/w185/bEW5D05QYGmr5S1bMGF7x66m9cX.jpg	O	7	2024
+s	Os anos novos	https://image.tmdb.org/t/p/w185/i5C8WaWBSImmQ3LgMcgbvdoL3iz.jpg	O	8	2024
+s	Os Bandidos do Tempo	https://image.tmdb.org/t/p/w185/m2GbkplDccBMxbjdCe88UdzVcFo.jpg	O	8	2024
+s	Os Caçadores de Peles	https://image.tmdb.org/t/p/w185/mrA9N93ngXPPmqXjZdPveEKLiLw.jpg	O	8	2024
+s	Os Corretores de Londres		O	8	2024
+s	Os Feiticeiros Além de Waverly Place	https://image.tmdb.org/t/p/w185/t58lEFxngZI97YOdvwTTtyISePl.jpg	O	8	2024
+s	Os Golpistas de Tóquio	https://image.tmdb.org/t/p/w185/wjHt1RVKEMnvMPTvSFcD8IIcsYL.jpg	O	8	2024
+s	Os Irmãos Esquizofrênicos	https://image.tmdb.org/t/p/w185/kMTPltwLpDyKgf56xeiu99PEf9R.jpg	O	8	2024
+s	Os Lucros do Amor	https://image.tmdb.org/t/p/w185/r4VtSiGDlV3ElFRFQP358bABUWE.jpg	O	9	2024
+s	Os Médicos da Face	https://image.tmdb.org/t/p/w185/1BeRx2cEXt8275sEoSxdg3yKUyA.jpg	O	9	2024
+s	Os Parças: A Série	https://image.tmdb.org/t/p/w185/iDTqTvUg8CdHnLqulQ2cbG5HFqi.jpg	O	9	2024
+s	Os Piores Ex	https://image.tmdb.org/t/p/w185/92QUDVsbIsgomngpBGg7ed68AE.jpg	O	9	2024
+s	Os Quatro da Candelária	https://image.tmdb.org/t/p/w185/6VTWJnoWFFSOF8EdP9PvhShNj6N.jpg	O	9	2024
+s	Os Quebradores da Banca	https://image.tmdb.org/t/p/w185/v6ElHlBnmwE7PBD5nZtQUaxEcXr.jpg	O	9	2024
+s	Os Reis de Tupelo Crime e Conspiração nos Estados Unidos	https://image.tmdb.org/t/p/w185/u83xxguH3UGOiQjqUmlbGjOidXW.jpg	O	9	2024
+s	Os Últimos Lenhadores		O	9	2024
+s	Ourika: Cidade em Chamas	https://image.tmdb.org/t/p/w185/48XmWHwgVAUYzr1NHjtju8NC7m.jpg	O	10	2024
+s	Palm Royale	https://image.tmdb.org/t/p/w185/68kLR2HM0RywZIOTYjLKiUlqErh.jpg	P	0	2024
+s	Parasyte: The Grey	https://image.tmdb.org/t/p/w185/uaYlFpBYbzi3trD32w2LHimiMzJ.jpg	P	0	2024
+s	Parish	https://image.tmdb.org/t/p/w185/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg	P	1	2024
+s	Passado	https://image.tmdb.org/t/p/w185/dlFaRJ3LwVBrZ3KV4OK4QRScY7p.jpg	P	1	2024
+s	Pedaço de Mim	https://image.tmdb.org/t/p/w185/Aq4KxyW69Vw0EK7lmNFI2jlb6Mm.jpg	P	1	2024
+s	Pedra, Papel e Tesoura	https://image.tmdb.org/t/p/w185/3ZB94QJKsGccZWdg4M8N1gG9BQS.jpg	P	1	2024
+s	Pequenas Histórias com Bluey	https://image.tmdb.org/t/p/w185/xlTWu9fY7W4cjPOPHl1QChRTSc6.jpg	P	1	2024
+s	Pequeno Nicolás: A Surreal História de um Cara-de-pau		P	2	2024
+s	Personagens Aprisionados	https://image.tmdb.org/t/p/w185/gK1gcvSrOyb7BpRG1wHbZQW1Y0L.jpg	P	2	2024
+s	Pesadelos e Devaneios de Joko Anwar	https://image.tmdb.org/t/p/w185/b9yd8xkG2OvIWHjxNoE88PzOBrD.jpg	P	2	2024
+s	Photographer	https://image.tmdb.org/t/p/w185/26npQbkPygqpf19cFWXVKjl1dC9.jpg	P	2	2024
+s	Pindorama	https://image.tmdb.org/t/p/w185/uXBIs7WL5N4IWelVro6cSgoV5kO.jpg	P	2	2024
+s	Pinguim	https://image.tmdb.org/t/p/w185/pPUNmQZUh7h6w2423VvtzUeg1LD.jpg	P	2	2024
+s	Pluto	https://image.tmdb.org/t/p/w185/tDFSYOVUmDVkEBjfxZs59r2qSo4.jpg	P	3	2024
+s	Polo		P	3	2024
+s	Ponto de Virada: A Bomba e a Guerra Fria	https://image.tmdb.org/t/p/w185/qw8KGBB68zzQZW0MnClNsSVqOvm.jpg	P	3	2024
+s	Ponto Final	https://image.tmdb.org/t/p/w185/ic0UyW7Ym5OdV92I8LUq566VzpD.jpg	P	3	2024
+s	Por Uma Vida Melhor: A Jornada	https://image.tmdb.org/t/p/w185/pERgU9nXbfHt70EokBVaT8pWKC1.jpg	P	4	2024
+s	Posso te Contar um Segredo		P	4	2024
+s	Pra Sempre Paquitas	https://image.tmdb.org/t/p/w185/3weyUfCriu7Bm9JDLuEHUHO6dBL.jpg	P	4	2024
+s	Produção de Sonhos	https://image.tmdb.org/t/p/w185/1VTzfd9FMyCkGaUwafCXZIYQC5o.jpg	P	5	2024
+s	Projeto K-Pop	https://image.tmdb.org/t/p/w185/d0v20aeuU28CCAlnvRnBEv9BRbb.jpg	P	5	2024
+s	Quando o Telefone Toca	https://image.tmdb.org/t/p/w185/jF0jc4GiLoA2UxTurcCh1ED3akU.jpg	Q	0	2024
+s	Queenie		Q	0	2024
+s	Quem Vê Casa...	https://image.tmdb.org/t/p/w185/lRlV0B8SwckG5Nc1aJLiHWSQ1qD.jpg	Q	0	2024
+s	Quem é o assassino	https://image.tmdb.org/t/p/w185/5TzG5vmLiAZSmbSD31ttR97UiP8.jpg	Q	0	2024
+s	Quilos Mortais Brasil	https://image.tmdb.org/t/p/w185/5Q3cS2f7fwZrE8WNfYyK0DbdYaj.jpg	Q	1	2024
+s	Quilos Mortais México	https://image.tmdb.org/t/p/w185/gM5GwpwudfNv7cNKUGMXzxj9nqi.jpg	Q	1	2024
+s	Quilos Mortais: Adolescentes	https://image.tmdb.org/t/p/w185/RsUfPTdgSIhLQ2Y0uoccxAEG8l.jpg	Q	1	2024
+s	Rainha das Lágrimas	https://image.tmdb.org/t/p/w185/kAX9l8L4yCjGBvySyinr6gB1MRW.jpg	R	0	2024
+s	Rainha Vermelha	https://image.tmdb.org/t/p/w185/gyhrej8aCwB6bGYodzrvAoxMYIZ.jpg	R	0	2024
+s	Rainha Woo	https://image.tmdb.org/t/p/w185/buoRuErNboDakkbQ1bcDS0WGPRX.jpg	R	0	2024
+s	Rainhas do Reino Animal	https://image.tmdb.org/t/p/w185/xNzCldRQYnE66GAT3DuQ8MyXZ27.jpg	R	0	2024
+s	Ranma1/2	https://image.tmdb.org/t/p/w185/2xhhNHGVeNzUSqHU8etqTsu30Fg.jpg	R	0	2024
+s	Red Eye	https://image.tmdb.org/t/p/w185/hmNbB68i1zQ7xq7MY82eBujziYF.jpg	R	1	2024
+s	Reforma Aloha		R	1	2024
+s	Reforma na Montanha: A Competição	https://image.tmdb.org/t/p/w185/AnZUnkxt50g9EceJC70NiRHKGlP.jpg	R	1	2024
+s	Ren Faire		R	1	2024
+s	Renascer	https://image.tmdb.org/t/p/w185/kXDOzn7rXgF65KWFxzDWZaHgKwm.jpg	R	1	2024
+s	Respira	https://image.tmdb.org/t/p/w185/7kCGAnGKJyPlyc4rSn6FSTo59zh.jpg	R	2	2024
+s	Rio-Paris: A Tragédia do Voo 447	https://image.tmdb.org/t/p/w185/jKAfGX3Zc5ZAWKB899u7RHOxDzR.jpg	R	2	2024
+s	RIPLEY	https://image.tmdb.org/t/p/w185/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg	R	2	2024
+s	Ririsa, Uma Garota em 2.5D	https://image.tmdb.org/t/p/w185/weal0UrYsys21fYpFFv3iGyPemq.jpg	R	2	2024
+s	Rivais	https://image.tmdb.org/t/p/w185/7WfpVftZuo9eSGcPdXEYhnMERRf.jpg	R	2	2024
+s	Romário, O Cara	https://image.tmdb.org/t/p/w185/p3dgo8owxyBZIXiYBuQuS296pD9.jpg	R	3	2024
+s	RuPaul's Drag Race Global All Stars	https://image.tmdb.org/t/p/w185/jbtW0zyr2fwo6SEOLK9jbq7ihZZ.jpg	R	4	2024
+s	Sabadou com Virginia	https://image.tmdb.org/t/p/w185/p0BoG6JfPaIHWMRH3E5RW7IW6NQ.jpg	S	0	2024
+s	Sasaki and Peeps	https://image.tmdb.org/t/p/w185/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg	S	1	2024
+s	Segredos de Família	https://image.tmdb.org/t/p/w185/nP2rqnnkCZz5U55I5xD1QqAeFSH.jpg	S	2	2024
+s	Segundas Intenções	https://image.tmdb.org/t/p/w185/xDNaiJMtbVUIDLDYKpIvMXVMEFG.jpg	S	2	2024
+s	Seis Não É Demais	https://image.tmdb.org/t/p/w185/c9gkdpc1zUIlmc520nsyN0BnQXo.jpg	S	2	2024
+s	Sem Sangue	https://image.tmdb.org/t/p/w185/8uaGPYAWVhDqdn5SNRCypsrt1nG.jpg	S	3	2024
+s	Senna	https://image.tmdb.org/t/p/w185/3WMHCcYR2pVWyc85h3kLev20nbk.jpg	S	3	2024
+s	Senna por Ayrton	https://image.tmdb.org/t/p/w185/jWB7ocxSX55Q6IYFsQPTEqcA5tW.jpg	S	3	2024
+s	Sexy Beast	https://image.tmdb.org/t/p/w185/2JmAIoadGdOYtYmxaIR0repbbgm.jpg	S	3	2024
+s	Shaman King Flowers	https://image.tmdb.org/t/p/w185/rMViGZqSsj58BEWdGkYWvgKF9Mm.jpg	S	4	2024
+s	Shardlake	https://image.tmdb.org/t/p/w185/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg	S	4	2024
+s	Sierra Madre: Passagem Proibida	https://image.tmdb.org/t/p/w185/lq7VCIXe14Xcu9LHtjmvd21wV7s.jpg	S	4	2024
+s	Silvio Santos: Vale Mais do que Dinheiro!	https://image.tmdb.org/t/p/w185/udqoeo5XeGaA4QecF2hVR18F0X.jpg	S	5	2024
+s	Snoopy Vai Acampar	https://image.tmdb.org/t/p/w185/f5ZUsxpZZrH1UPGxt1zOkSY07jE.jpg	S	5	2024
+s	Sobre Essa Pele	https://image.tmdb.org/t/p/w185/r99BBVappNpdylfna3ZFFKFN4j1.jpg	S	5	2024
+s	Sobrevivência Extrema	https://image.tmdb.org/t/p/w185/q3dAyY242YUa281rsP9ePxxh6tp.jpg	S	6	2024
+s	Solo Leveling	https://image.tmdb.org/t/p/w185/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg	S	6	2024
+s	Somos de Ouro		S	6	2024
+s	Somos os Que Tiveram Sorte	https://image.tmdb.org/t/p/w185/xHLugldomnxJTXPNnOhn9gNbFRh.jpg	S	6	2024
+s	Sons do Planeta	https://image.tmdb.org/t/p/w185/mOqsfFEiCL9qq4DchWyVYJVqKxI.jpg	S	6	2024
+s	SPRINT	https://image.tmdb.org/t/p/w185/4Rpzm4w6G7XnJO5aXcWWS8FxX6J.jpg	S	7	2024
+s	Sr. & Sra. Smith	https://image.tmdb.org/t/p/w185/83Oqz9KJaK0l58OW3S0Y4Rqi9BE.jpg	S	7	2024
+s	St. Denis Medical	https://image.tmdb.org/t/p/w185/iwnF4lZKBdHoCICtdIcXQdbuc2f.jpg	S	7	2024
+s	Star Wars: Lendas do Império		S	7	2024
+s	Star Wars: Skeleton Crew	https://image.tmdb.org/t/p/w185/4Dr8mPDBhuSsrGBSx5n8cL1gSki.jpg	S	8	2024
+s	Stories da Mansão	https://image.tmdb.org/t/p/w185/36Qr4X2BsCSk14JfWt1vNG8RrA2.jpg	S	8	2024
+s	Submundo das Gangues	https://image.tmdb.org/t/p/w185/pdKRq6V3zKdl0AEsk8Cx7nMypnX.jpg	S	8	2024
+s	Sugar	https://image.tmdb.org/t/p/w185/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg	S	8	2024
+s	Sunny	https://image.tmdb.org/t/p/w185/7x3rqEpps3msoQhBUJyiaXotGBL.jpg	S	8	2024
+s	Supacell	https://image.tmdb.org/t/p/w185/vHtNgRLWdMk7wIV2WbqkOzU7HHI.jpg	S	9	2024
+s	Super Gatinhos: Miauvilhosamente Recarregados	https://image.tmdb.org/t/p/w185/vEO98R6nFu9Wnd5H33V1Et2UxnL.jpg	S	9	2024
+s	Supersex	https://image.tmdb.org/t/p/w185/aZrdCklOUe4nQ1sbH3j2WjMXGIe.jpg	S	9	2024
+s	Sutura	https://image.tmdb.org/t/p/w185/ndgzTFsSsq2bUWYLwmh9F7qkrwP.jpg	S	9	2024
+s	Sweetpea	https://image.tmdb.org/t/p/w185/feoDYCy0AUD031gLqBmA9gC4pw1.jpg	S	9	2024
+s	Synanon - Reabilitação e Culto	https://image.tmdb.org/t/p/w185/42teOHKwmye2LViU5sIZKbO76je.jpg	S	9	2024
+s	Só A Terra Permanece	https://image.tmdb.org/t/p/w185/4aHbdm212YNgViwVsrpBF4RCTuw.jpg	S	5	2024
+s	Taylor Swift vs Scooter Braun: Bad Blood	https://image.tmdb.org/t/p/w185/vKJVL5EY5lAdN2TtyqQvsvAwWFH.jpg	T	0	2024
+s	Teacup	https://image.tmdb.org/t/p/w185/klF3ya3c7EZctvWiHDhLdnyo1ZK.jpg	T	0	2024
+s	Ted - A Série	https://image.tmdb.org/t/p/w185/iGanbz4wM5EyDpSZ0FK3TEsInEb.jpg	T	0	2024
+s	Tenho Que Morrer Todas as Noites	https://image.tmdb.org/t/p/w185/eTorfqOYpMHQH64tx4s3ziZY0xk.jpg	T	1	2024
+s	Terra de Mulheres	https://image.tmdb.org/t/p/w185/2gRm3kHcBZdW7Q9vx1bGTcjrLv6.jpg	T	1	2024
+s	Territory	https://image.tmdb.org/t/p/w185/sqd4Z8UljfMvLYtdqszay1YtOCy.jpg	T	1	2024
+s	Terça do Terror	https://image.tmdb.org/t/p/w185/4rrRbG56DK2daha5xiYZhQ1XBS4.jpg	T	1	2024
+s	Testamento: A História de Moisés	https://image.tmdb.org/t/p/w185/uVfRj5YElE42h4xBq1IyLnH9YTT.jpg	T	1	2024
+s	Thame e Po: Bate Coração	https://image.tmdb.org/t/p/w185/4HVcTW9qGwu95ZzQpVqxrIpflcp.jpg	T	1	2024
+s	Thank You, Goodnight: A História de Bon Jovi	https://image.tmdb.org/t/p/w185/s1FpTxoVaHXBig2vN0brZRRJzFA.jpg	T	1	2024
+s	The Acolyte	https://image.tmdb.org/t/p/w185/kD2Usltm0kmwj5R5ZjQHrdYk6By.jpg	T	1	2024
+s	The Big Cigar: a Fuga	https://image.tmdb.org/t/p/w185/bjoZBesYEotEiPLIfLQi2HxebZD.jpg	T	2	2024
+s	The Fable	https://image.tmdb.org/t/p/w185/svJlYlNgkHNi8bvYxZPFXHYI4EM.jpg	T	2	2024
+s	The New Look	https://image.tmdb.org/t/p/w185/aQBpF8VmEIgow41OL9h4nU4WN6v.jpg	T	4	2024
+s	The Trunk	https://image.tmdb.org/t/p/w185/s0hxhkL7zet7yAIdnqglbITiB86.jpg	T	5	2024
+s	The Vince Staples Show	https://image.tmdb.org/t/p/w185/gyUKo6ILKVwuiVq4EWv1avEXpBp.jpg	T	5	2024
+s	The Walking Dead: The Ones Who Live	https://image.tmdb.org/t/p/w185/95pv9daC8yFm1BfaUyCTx7MfOs.jpg	T	5	2024
+s	The Wrong Way to Use Healing Magic	https://image.tmdb.org/t/p/w185/qG55US4mp1OzLjMp9qB0H8WCdCP.jpg	T	6	2024
+s	Tio Samsik	https://image.tmdb.org/t/p/w185/ctBwx43aFZELU4tHgE2Kaym2gdI.jpg	T	6	2024
+s	Toda Família Tem	https://image.tmdb.org/t/p/w185/noT0S2Iml4xScz2am3V7HY7vhda.jpg	T	6	2024
+s	Todo Mundo Ainda Odeia o Chris	https://image.tmdb.org/t/p/w185/zsYJDmGhwMNpqWIfyLSeXWHV2r5.jpg	T	6	2024
+s	Todo Mundo Me Ama	https://image.tmdb.org/t/p/w185/e5oAqbWQj5XJXepEYRg54xWFgvR.jpg	T	6	2024
+s	Tomb Raider: A Lenda de Lara Croft	https://image.tmdb.org/t/p/w185/jOEojG2kETjHo2exctPmpdO90DU.jpg	T	7	2024
+s	Trabalho Honesto	https://image.tmdb.org/t/p/w185/p6rwDAFl7qafwn5yIKC8bU2OjcO.jpg	T	7	2024
+s	Tsunami: Corrida Contra o Tempo	https://image.tmdb.org/t/p/w185/5kAYL2NZkSGFwa9vfHxVpiINk2i.jpg	T	8	2024
+s	Turbilhão	https://image.tmdb.org/t/p/w185/v3iEteXVi1SJmzOLMacVr2IzNoD.jpg	T	9	2024
+s	Turma da Mônica: Origens	https://image.tmdb.org/t/p/w185/sCX5DFQTtxpW3EQkXcTL68FDZHs.jpg	T	9	2024
+s	Um Bom Divórcio		U	0	2024
+s	Um Cavalheiro em Moscou	https://image.tmdb.org/t/p/w185/lLawQ0Ag3X6tka9ByMc3ZaPctRH.jpg	U	0	2024
+s	Um Contador no Mundo do Crime	https://image.tmdb.org/t/p/w185/jkWMRTlTDkRPRkr89b2uasG4qTU.jpg	U	0	2024
+s	Um Dia	https://image.tmdb.org/t/p/w185/smBWt8rHCCavV88C5gQVjh0NUFa.jpg	U	0	2024
+s	Um Espião Infiltrado	https://image.tmdb.org/t/p/w185/exFenxQqLFgH0sGrlFN44qvOKq7.jpg	U	0	2024
+s	Um Homem por Inteiro	https://image.tmdb.org/t/p/w185/mrcPspBpQB4xo6w351ZDoZv8y8Y.jpg	U	0	2024
+s	Um Homem Sem Filtros	https://image.tmdb.org/t/p/w185/3m179bXlVEtvKsIn0VEZk5y9n0o.jpg	U	0	2024
+s	Um Pesadelo Americano	https://image.tmdb.org/t/p/w185/mjQjE6Zyz219uNQxKEMAJa85uBF.jpg	U	1	2024
+s	Uma Família Inusitada	https://image.tmdb.org/t/p/w185/bFA68Vj0P0cqsWEWlyzMdSFYyIs.jpg	U	1	2024
+s	Uma Loja Para Assassinos	https://image.tmdb.org/t/p/w185/hx84Fg4I35nkxtH69e9aOmUVtdR.jpg	U	1	2024
+s	Uma Mente Excepcional	https://image.tmdb.org/t/p/w185/ziLlEnGLackecy13Al5Gn8LHJUI.jpg	U	1	2024
+s	Uma Salva de Palmas		U	1	2024
+s	Uma Verdadeira Vida de Inseto	https://image.tmdb.org/t/p/w185/dXV6rfd17rHWiHt2N1SsEmKUYr0.jpg	U	1	2024
+s	Unidos: Manchester City Tricampeão	https://image.tmdb.org/t/p/w185/7GPA4Da72XkyEwX3fWHZEazS2uV.jpg	U	2	2024
+s	Universal Basic Guys	https://image.tmdb.org/t/p/w185/i2TomZ3p2UoHnTRslxDebRu0blL.jpg	U	2	2024
+s	Vanderpump Villa: Luxo e Segredos	https://image.tmdb.org/t/p/w185/yRc1W4yXQ3kNB1re83XzM4KqX9E.jpg	V	0	2024
+s	Vidas Bandidas	https://image.tmdb.org/t/p/w185/qpbxBtMPmxFe4iVhK5eEtMjPDMc.jpg	V	1	2024
+s	Viver para Dançar	https://image.tmdb.org/t/p/w185/2UmohKyif7SyZlSFDrdHYJNGRU5.jpg	V	2	2024
+s	Volta por Cima	https://image.tmdb.org/t/p/w185/nyN8R0P1Hqwq7ksJz4O2BIAUd4W.jpg	V	2	2024
+s	Volta Priscila	https://image.tmdb.org/t/p/w185/za3rDKjsuBdVhWqC7HA8itjKnNH.jpg	V	2	2024
+s	Voo Criminoso	https://image.tmdb.org/t/p/w185/wPMXlAIG1ogIAMZ7nhsZaqgxFwE.jpg	V	2	2024
+s	Voo IC 814: Sequestro a Bordo	https://image.tmdb.org/t/p/w185/nKPmQlQMMokp4WJHDMtqBoRhr2y.jpg	V	2	2024
+s	We Are	https://image.tmdb.org/t/p/w185/coUAImVCPD8UGXE8MMpf3ShYQ3W.jpg	W	0	2024
+s	Whindersson Verso	https://image.tmdb.org/t/p/w185/tlgeFblvzQ6oAWYtT338b0lsJu6.jpg	W	0	2024
+s	WIND BREAKER	https://image.tmdb.org/t/p/w185/c2wfIKUPcQY0tiyiOmY7ItHtNO9.jpg	W	1	2024
+s	Wistoria: Wand and Sword	https://image.tmdb.org/t/p/w185/65KsCghUgyI1hOsypfrwzAI9e4e.jpg	W	1	2024
+s	Wonderful World		W	1	2024
+s	WondLa - A Trilogia	https://image.tmdb.org/t/p/w185/e03W5r3CRV0rMg0llH1X0RWV5RB.jpg	W	1	2024
+s	X-Men '97	https://image.tmdb.org/t/p/w185/yvqC5hw3rkW9vputtZ8PlwYhJRp.jpg	X	0	2024
+s	Xógum: A Gloriosa Saga do Japão	https://image.tmdb.org/t/p/w185/gaOb9hyCDUcbZiTYcHy7mIFmNo.jpg	X	0	2024
+s	Yo Gabba Gabbalândia!	https://image.tmdb.org/t/p/w185/njIwNNmYWJRIzIyyZThQunPx4e2.jpg	Y	0	2024
+s	You are Ms. Servant	https://image.tmdb.org/t/p/w185/ncwR6gL58cf1Z6xNcnA8iTS4PyG.jpg	Y	0	2024
+s	ZOMBIES: A Série Reanimada	https://image.tmdb.org/t/p/w185/ejfItAeNXK0rrqU4abt7GY2yHM0.jpg	Z	0	2024
+s	Ángel Di María: Quebrando a Barreira	https://image.tmdb.org/t/p/w185/zG1iagmmcx5X5nK3BCjduAdUb55.jpg	A	11	2024
+s	Ángela	https://image.tmdb.org/t/p/w185/osF1AE0hpUPM2xvOq5LK4MuT2v3.jpg	A	11	2024
+s	Último Ato	https://image.tmdb.org/t/p/w185/aTWqVvPd0kWZcHELD3TowIr8Aqh.jpg	U	0	2024

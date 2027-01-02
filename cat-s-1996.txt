@@ -1,0 +1,12 @@
+s	Canavial de Paixões	https://image.tmdb.org/t/p/w185/nY3MMtRYG1f9Pos9opBf13uVYhE.jpg	C	0	1996
+s	Dragon Ball GT	https://image.tmdb.org/t/p/w185/kxXsfMR9lQr3Gem6aDFbvmyRyqd.jpg	D	6	1996
+s	Ei Arnold!	https://image.tmdb.org/t/p/w185/5tFOLWsyZl9jRHauXZ6tBwvwd8C.jpg	E	0	1996
+s	Island	https://image.tmdb.org/t/p/w185/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg	I	2	1996
+s	Malhação de Verão	https://image.tmdb.org/t/p/w185/sW1RN0sgtRvVOxGdhrqlReeT863.jpg	M	1	1996
+s	O Fim do Mundo	https://image.tmdb.org/t/p/w185/jZsk45d9zARmvyW4pXvIhx7izRA.jpg	O	2	1996
+s	O Rei do Gado	https://image.tmdb.org/t/p/w185/gnRalif7ym8ovyDMr3glYVEq1tk.jpg	O	4	1996
+s	Os Super Patos	https://image.tmdb.org/t/p/w185/uSzDkvweaylvregFTGlklH84FEW.jpg	O	9	1996
+s	Sabrina, a Aprendiz de Feiticeira	https://image.tmdb.org/t/p/w185/vVZbJeahxbLWRkEV32miB5xYfQi.jpg	S	0	1996
+s	Sai de Baixo	https://image.tmdb.org/t/p/w185/s5ZehoCj2uuHGHn9Xz1lZ3KfkmZ.jpg	S	0	1996
+s	Samurai X	https://image.tmdb.org/t/p/w185/vagV7MDOzLVS1bvbHRtWiSpHmru.jpg	S	0	1996
+s	Xica da Silva	https://image.tmdb.org/t/p/w185/uWxMIZeg1Mqz0KFOZ1etFdUIuXa.jpg	X	0	1996

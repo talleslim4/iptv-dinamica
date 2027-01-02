@@ -1,0 +1,74 @@
+s	A Batalha das Vovós	https://image.tmdb.org/t/p/w185/40hyB76sdAzZHa9zVYhxvMQlMHv.jpg	A	0	2015
+s	A Bruxa do Bem	https://image.tmdb.org/t/p/w185/gucXOzZm9iDky8hL8hSIDzRNEft.jpg	A	0	2015
+s	Acampados	https://image.tmdb.org/t/p/w185/lzJwJQA9ei5vtRk3Rzw7l4zX7lQ.jpg	A	6	2015
+s	Ah, Meu Fantasma		A	7	2015
+s	Alvinnn!!! E os Esquilos	https://image.tmdb.org/t/p/w185/hshnW5Q3VG2gvkhOQ6993dF4zrT.jpg	A	9	2015
+s	Amor de Aluguel	https://image.tmdb.org/t/p/w185/dNyIFn9zmPaI4N8DB2KTAcEsZ0.jpg	A	9	2015
+s	As Aventuras do Gato de Botas	https://image.tmdb.org/t/p/w185/9iIPjFnUqQJgQI7Dxd7JqsnaPdR.jpg	A	13	2015
+s	Ash vs Evil Dead	https://image.tmdb.org/t/p/w185/9tNtSk46s3f1ePr59p0JG6uacc8.jpg	A	14	2015
+s	Assassination Classroom	https://image.tmdb.org/t/p/w185/fIOYLPOorKvP4wut9y0edpnWROz.jpg	A	14	2015
+s	Babilônia	https://image.tmdb.org/t/p/w185/4tfuofKH4UMBHwiiJ6mHizkF7Jx.jpg	B	0	2015
+s	Ballers	https://image.tmdb.org/t/p/w185/WyIazPyjmcFMC42nWEpI0jr56x.jpg	B	0	2015
+s	Bosch	https://image.tmdb.org/t/p/w185/vtacLvdLgW3BNUj8DrC76X39Lfi.jpg	B	4	2015
+s	Caçando Hitler		C	0	2015
+s	Charlotte	https://image.tmdb.org/t/p/w185/rMOGHPGfuywDViL9Oc0tA29oxtA.jpg	C	3	2015
+s	Chicago Med: Atendimento de Emergência	https://image.tmdb.org/t/p/w185/nu6RzHO4QahyICKJPkK7xYgUfzM.jpg	C	3	2015
+s	Crazy Ex-Girlfriend	https://image.tmdb.org/t/p/w185/pvYh3fdrRvreWmqw4onWJJmRXf5.jpg	C	8	2015
+s	Croods,o Início	https://image.tmdb.org/t/p/w185/fMgw0Bz2lXMnEFdirxBX2HdjACp.jpg	C	8	2015
+s	CSI: Cyber	https://image.tmdb.org/t/p/w185/p56xB5YJDeYaGGOaYFtsjWycTYl.jpg	C	8	2015
+s	DanMachi: É Errado Tentar Pegar Garotas em uma Masmorra?	https://image.tmdb.org/t/p/w185/eanhJgkvsqGPf5Bot77kjuuZVco.jpg	D	0	2015
+s	Demolidor	https://image.tmdb.org/t/p/w185/x7zUHG5cko4ZXQO2209Qc2aoyrc.jpg	D	1	2015
+s	Doctor Foster	https://image.tmdb.org/t/p/w185/gJiaterDM3tZ2yioR24RzJpLhzD.jpg	D	4	2015
+s	Dragon Ball Super	https://image.tmdb.org/t/p/w185/cQDCIp92rTzTnd8mjb1syLhrAqy.jpg	D	6	2015
+s	Dragões: Corrida até o Limite	https://image.tmdb.org/t/p/w185/4jvXpTLS83SMOXhOqIhnQMzI9uv.jpg	D	5	2015
+s	Ela Era Bonita	https://image.tmdb.org/t/p/w185/xNomZyaKXFcnA182FuYQwXCz3cm.jpg	E	0	2015
+s	Empire: Fama e Poder	https://image.tmdb.org/t/p/w185/8Uz4oB6Sa84AZEFif2ZOg2m6K0k.jpg	E	1	2015
+s	F is for Family	https://image.tmdb.org/t/p/w185/3gkdyR58Hm0gMkItqvyNz7zSTWH.jpg	F	0	2015
+s	Fauda	https://image.tmdb.org/t/p/w185/lin4raUi5VEISfo8v0NC8csoVs1.jpg	F	1	2015
+s	Fear the Walking Dead	https://image.tmdb.org/t/p/w185/lKIhibYjzmpr8KQTYNEcwtUne5S.jpg	F	1	2015
+s	Flesh and Bone	https://image.tmdb.org/t/p/w185/yP4vPgb7Inpmhxgy9iTEsy1faSy.jpg	F	2	2015
+s	Food Wars! Shokugeki no Soma	https://image.tmdb.org/t/p/w185/txThYw4WP7XUFbcj5BEX2qjkVfL.jpg	F	2	2015
+s	Gecko's Garage	https://image.tmdb.org/t/p/w185/3ZWmga60Pe1TkgBCKmnas98zOCU.jpg	G	0	2015
+s	Glitch	https://image.tmdb.org/t/p/w185/zws9U9tTg2OY8U4RLiZWIik3XCD.jpg	G	1	2015
+s	HAPPYish		H	0	2015
+s	Homens com Missão		H	2	2015
+s	Ilha das Cobras - Caçadores do Tesouro Perdido		I	0	2015
+s	Into the Badlands	https://image.tmdb.org/t/p/w185/jtceMKMxHSriLFUGAUfqHsW7uCo.jpg	I	2	2015
+s	iZombie	https://image.tmdb.org/t/p/w185/q4nqNwAhzVR7JuYctrWJvUWz3xR.jpg	I	3	2015
+s	Jovem Solteiro à Procura	https://image.tmdb.org/t/p/w185/wXsJOBQm8zuYe89iItzIOeA0YTX.jpg	J	1	2015
+s	Killjoys	https://image.tmdb.org/t/p/w185/xnQ7WVAxlk9UAVWDLDeYGTKRaOf.jpg	K	1	2015
+s	Largados e Pelados: A Tribo	https://image.tmdb.org/t/p/w185/g1Cw7tYHyqO6d5mJQJ7P7jGkRhr.jpg	L	0	2015
+s	Malhação Seu Lugar No Mundo	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	1	2015
+s	Marvel - Guardiões da Galáxia	https://image.tmdb.org/t/p/w185/dfmZmz7tSUo0FTkSG4TW0kuxOeg.jpg	M	2	2015
+s	Marvel - Jessica Jones	https://image.tmdb.org/t/p/w185/oxnWofiE9fHOgUfs9NJa6nG6NTR.jpg	M	2	2015
+s	Meu Nome é Liberdade	https://image.tmdb.org/t/p/w185/wPmOoJTVLPO8LADGEMDbwDzF1vt.jpg	M	5	2015
+s	Miles do Amanhã		M	5	2015
+s	Miraculous: As Aventuras de Ladybug	https://image.tmdb.org/t/p/w185/24wf3O8SJeUSJJvDowQR5FDgHGO.jpg	M	6	2015
+s	Mr. Robot	https://image.tmdb.org/t/p/w185/1uS9tYSYXU5jshLx2WlnOLZrMgD.jpg	M	8	2015
+s	Narcos	https://image.tmdb.org/t/p/w185/zzz1KiXWqr8SvqiAb1NmFtnV7Uu.jpg	N	0	2015
+s	O Ultimo Reino		O	5	2015
+s	Oh My Ghost		O	6	2015
+s	One Punch Man	https://image.tmdb.org/t/p/w185/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg	O	7	2015
+s	Os Cavaleiros do Zodiaco Alma de Ouro	https://image.tmdb.org/t/p/w185/39qqUS2EDpiYGfkshiUZ69K61Uq.jpg	O	8	2015
+s	Os Pequenos Johnstons	https://image.tmdb.org/t/p/w185/xCQrPnMdvytlfp4EvbGGvFOv6ty.jpg	O	9	2015
+s	Overlord	https://image.tmdb.org/t/p/w185/7kOBPcfhmmfJxIXwJXSeuKM9BID.jpg	O	10	2015
+s	Ponto Cego	https://image.tmdb.org/t/p/w185/pYyKZZlb3nd5ASbiuIxva718bp2.jpg	P	3	2015
+s	Puffin Rock	https://image.tmdb.org/t/p/w185/8ZYTNkpubnG8epqlJLjaWbbO30R.jpg	P	5	2015
+s	Quantico	https://image.tmdb.org/t/p/w185/3ofY2mALEiE0QDyRlVOV3sDNMYC.jpg	Q	0	2015
+s	Que Legal, Scooby-Doo!	https://image.tmdb.org/t/p/w185/f3BcfmJdmPWJ6PrdKIe9GosjAQ1.jpg	Q	0	2015
+s	Scream	https://image.tmdb.org/t/p/w185/cTRUcUnAydqboYfis0IhhY1edDt.jpg	S	1	2015
+s	Se Der um Biscoito a um Rato	https://image.tmdb.org/t/p/w185/4LFBMgWbWd6ZEhSOoNr7qn0FGm3.jpg	S	1	2015
+s	Senhorita Pólvora	https://image.tmdb.org/t/p/w185/avZW4Qf8BJK0YOu7NTmoVHyQ8h.jpg	S	3	2015
+s	Servo do Povo		S	3	2015
+s	Sete Vidas	https://image.tmdb.org/t/p/w185/bKPrqFS8H0vhbojRKdyzbvHDiIm.jpg	S	3	2015
+s	Star vs. As Forças do Mal	https://image.tmdb.org/t/p/w185/mNJyeOwLHOw0vDPbtcWeA1q4Wmt.jpg	S	7	2015
+s	Supergirl	https://image.tmdb.org/t/p/w185/90mSQajf4STPROA6H7Hh8OvyWdK.jpg	S	9	2015
+s	Superstore: Uma Loja de Inconveniências	https://image.tmdb.org/t/p/w185/fMycr8Q4BZEkDq2fVVxatWR9Yid.jpg	S	9	2015
+s	The Expanse	https://image.tmdb.org/t/p/w185/5vQlVWkIMPhZ88OWchJsgwGEK9.jpg	T	2	2015
+s	The Last Kingdom	https://image.tmdb.org/t/p/w185/fMNJjzZUdc8pBVIQ85olSNaBKix.jpg	T	4	2015
+s	Totalmente Demais	https://image.tmdb.org/t/p/w185/htqKuRODBalHQfm0TibcCUfhiMe.jpg	T	7	2015
+s	Ursos Sem Curso	https://image.tmdb.org/t/p/w185/zdKZvdezMm2UOysyea63cQqKEHl.jpg	U	2	2015
+s	Vis a Vis	https://image.tmdb.org/t/p/w185/vIFsPAn5EFHZnimvekXhi4LJf1p.jpg	V	2	2015
+s	Wet Hot American Summer: First Day of Camp	https://image.tmdb.org/t/p/w185/depAfoSmNgjQWfo38a4L6SnKtek.jpg	W	0	2015
+s	Z: O Começo de Tudo		Z	0	2015
+s	Zoo	https://image.tmdb.org/t/p/w185/yg9x4J3ZTslvVSz5Mtu9pH0FWcr.jpg	Z	0	2015

@@ -1,0 +1,101 @@
+s	1 Contra Todos	https://image.tmdb.org/t/p/w185/3o7f2Xjwl5hcoiioR9eGdD9ezHt.jpg	%23	0	2016
+s	A Candidata	https://image.tmdb.org/t/p/w185/6PRMRP01jpnC7HcyA1Yj93GRE6a.jpg	A	0	2016
+s	A Fada do Levantamento de Peso, Kim Bok-Joo	https://image.tmdb.org/t/p/w185/j6ZvCPj6bNIVbR3r6xJMRVZqsVF.jpg	A	1	2016
+s	A Garota da Moto	https://image.tmdb.org/t/p/w185/9QQsXr8d67IjUgynt3B7sN9D94S.jpg	A	2	2016
+s	A História do Mundo Através dos Tempos	https://image.tmdb.org/t/p/w185/yIkuQQzNChmpXLKqAhS1DT34iOa.jpg	A	2	2016
+s	A Rainha do Sul	https://image.tmdb.org/t/p/w185/gHYPaYiBBGYlMBjPCL4SLUkq3Di.jpg	A	4	2016
+s	A Tormenta	https://image.tmdb.org/t/p/w185/aQ93qEI7EzwlQxYv6iso60IWmog.jpg	A	5	2016
+s	Almas Perdidas	https://image.tmdb.org/t/p/w185/xJ9kL02N7zHqA8o6pBvLWKPJ4AS.jpg	A	8	2016
+s	Amor valente		A	10	2016
+s	Animal	https://image.tmdb.org/t/p/w185/5MGDcHyLLtrnv1v3vMaoJ8sMj7p.jpg	A	11	2016
+s	Animals.		A	11	2016
+s	As Crônicas de Shannara	https://image.tmdb.org/t/p/w185/mumIOwzoVjMr9aEANbpWyIlYDir.jpg	A	13	2016
+s	As Meninas Superpoderosas	https://image.tmdb.org/t/p/w185/ftFTY3EZTTAP5RKfRijD8Q8PNQX.jpg	A	14	2016
+s	Baskets	https://image.tmdb.org/t/p/w185/kkbttiaCH1brriYAoBFVvNHHOcn.jpg	B	1	2016
+s	Bela, Recatada e do Lar	https://image.tmdb.org/t/p/w185/8L8oIpqKEUX3GXQkuFn2sBCzHyc.jpg	B	1	2016
+s	Beyblade Burst	https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg	B	2	2016
+s	Billions	https://image.tmdb.org/t/p/w185/edwYPQdZE998d748AdwWLsfy0rl.jpg	B	3	2016
+s	Bizaardvark	https://image.tmdb.org/t/p/w185/r3zf9m6nvK55KhMukTqAg5rVEW7.jpg	B	3	2016
+s	Botched By Nature	https://image.tmdb.org/t/p/w185/wVeNk75OjU2hv4LsCCXiBsoncME.jpg	B	4	2016
+s	Bull	https://image.tmdb.org/t/p/w185/ou5ObrRmt7nAV8vMrUYKtMXmBgY.jpg	B	5	2016
+s	Bungo Stray Dogs	https://image.tmdb.org/t/p/w185/4WlY8Wflsa4ySLxwQzBSLORBQPy.jpg	B	5	2016
+s	Captive: Histórias sobre Reféns	https://image.tmdb.org/t/p/w185/9x27AnEbcQ64IBtMNFSfgy7S4GP.jpg	C	1	2016
+s	Carinha de Anjo	https://image.tmdb.org/t/p/w185/xz8L7sMk3WICvQtFVEceIuVT8Th.jpg	C	1	2016
+s	Catfish Brasil	https://image.tmdb.org/t/p/w185/kgmS9JpnaxpIybW7pyynkCVl93u.jpg	C	2	2016
+s	Caçadores de Trolls	https://image.tmdb.org/t/p/w185/58dBUuVIpLWN0oeQttbZp6WZpZP.jpg	C	0	2016
+s	Channel Zero	https://image.tmdb.org/t/p/w185/oCutmhFznao1Pzy6wM1C32kxAEu.jpg	C	3	2016
+s	Congresso Brasil Paralelo	https://image.tmdb.org/t/p/w185/iXtAgKuFR2YupumXhcycYcGAlot.jpg	C	6	2016
+s	Criadores de Supercarros	https://image.tmdb.org/t/p/w185/ik8ypnpPNKpzE2k8d2unyEeLwj6.jpg	C	8	2016
+s	Criminal Minds: Beyond Borders	https://image.tmdb.org/t/p/w185/yZXvir0d00Cn9j6Ht2fkEpauupB.jpg	C	8	2016
+s	De Casa Nova	https://image.tmdb.org/t/p/w185/66OzcCYP23at5i6nZ2ev3remUHl.jpg	D	0	2016
+s	De Férias com o Ex Brasil	https://image.tmdb.org/t/p/w185/vSYlNoUWagwR1jpftExIVeMm3Kc.jpg	D	0	2016
+s	Depois de Chernobyl	https://image.tmdb.org/t/p/w185/jleYUE7CrlQqeKZi1S9FUTkmjTL.jpg	D	2	2016
+s	Descendentes do Sol	https://image.tmdb.org/t/p/w185/pNdMKYl9j4fC5xFBO0rB2NFMnUM.jpg	D	2	2016
+s	Elena de Avalor	https://image.tmdb.org/t/p/w185/iGEhtWMXUaqCTKPY00lvfRAHHmy.jpg	E	0	2016
+s	Emagreci, e Agora?	https://image.tmdb.org/t/p/w185/3e7HmbKrsiggPPsPQIVITg8zNhx.jpg	E	1	2016
+s	Escrava Mãe	https://image.tmdb.org/t/p/w185/zOyH7ydPvD9U4mt7TCJPiBPlrto.jpg	E	2	2016
+s	Fearless – 8 Segundos para a Glória	https://image.tmdb.org/t/p/w185/vR25hfuw5eWfulfzctYVbYW832h.jpg	F	1	2016
+s	Febre do Ouro: Austrália	https://image.tmdb.org/t/p/w185/6TgeFGN3indtsPmYBQusFfyJhN8.jpg	F	1	2016
+s	Feed the Beast	https://image.tmdb.org/t/p/w185/4Mhojt4czfAlUkrkcdtIrS3Nmzc.jpg	F	1	2016
+s	Fleabag	https://image.tmdb.org/t/p/w185/vFn0nLPcIggPH5LTWWaJ2hcsGlc.jpg	F	2	2016
+s	Gato Falsificado	https://image.tmdb.org/t/p/w185/2ATTAtQqbhejlrOw0Qhi8sWnTK8.jpg	G	0	2016
+s	Gilmore Girls: Um Ano para Recordar	https://image.tmdb.org/t/p/w185/oe3PtCxBY2S2uYaSIWb1mEXNgap.jpg	G	1	2016
+s	Goblin	https://image.tmdb.org/t/p/w185/uGj0VhydzfMiYXGdx0ps4pKpcN2.jpg	G	2	2016
+s	Harley-Davidson: A Série	https://image.tmdb.org/t/p/w185/oGO6qvzxkDw7azTTbu7Qlucnjwe.jpg	H	0	2016
+s	Haters Back Off	https://image.tmdb.org/t/p/w185/kSF3AymHUK4XLuh1rzIX1TnRXAM.jpg	H	0	2016
+s	Hayat Bazen Tatlıdır		H	0	2016
+s	Justiça	https://image.tmdb.org/t/p/w185/2Jit3hR4CY4LrU06fiLdF0L7SPS.jpg	J	1	2016
+s	Lady Dynamite	https://image.tmdb.org/t/p/w185/ke7ShO4UdZ3M2WwAooUTQXoZAua.jpg	L	0	2016
+s	Liberdade, Liberdade	https://image.tmdb.org/t/p/w185/nnvTVruTsfCXKaq7gyNTbPYAPdt.jpg	L	1	2016
+s	Lucifer	https://image.tmdb.org/t/p/w185/hdKxcoV5CFc3sGOmbGXDXbx1cTZ.jpg	L	3	2016
+s	Malhação Pro Dia Nascer Feliz	https://image.tmdb.org/t/p/w185/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg	M	1	2016
+s	Me Chama de Bruna	https://image.tmdb.org/t/p/w185/2uk9ve1OEOsdrVN3JwNcKgXOa8I.jpg	M	3	2016
+s	Mini Caminhões	https://image.tmdb.org/t/p/w185/blag3beIWvTTxkFsNGG3PqhpIOA.jpg	M	6	2016
+s	Mob Psycho 100	https://image.tmdb.org/t/p/w185/aFcv9zeJtSbJHSYUlQCOQYV3Gio.jpg	M	6	2016
+s	Movidos a Diesel	https://image.tmdb.org/t/p/w185/g8kzcSIPrjJJ3B3QaXEMJj18nLO.jpg	M	7	2016
+s	My Hero Academia	https://image.tmdb.org/t/p/w185/cfESQ8y8oNAeLuRbs7NkW7Qjwhy.jpg	M	9	2016
+s	Máquina Mortífera	https://image.tmdb.org/t/p/w185/uBNkkeDSXo5rO4ymU0wn2EdMY1E.jpg	M	1	2016
+s	Nada Será Como Antes	https://image.tmdb.org/t/p/w185/rROrBVkYyVFKwzZqOjNXLKspV96.jpg	N	0	2016
+s	O Gerente da Noite	https://image.tmdb.org/t/p/w185/aRkZRJXSRrcWmK4Z6DyR3EZHkJm.jpg	O	2	2016
+s	O Programa do Cheiroso e Sujinho	https://image.tmdb.org/t/p/w185/ztEFAH8I6fHIn8IOdeBLWW74tp0.jpg	O	4	2016
+s	O Rancho	https://image.tmdb.org/t/p/w185/lil3qywnOXgwSOmdgsrX3qHH8Sb.jpg	O	4	2016
+s	O Tick	https://image.tmdb.org/t/p/w185/vv2KQy1y9tPytUC5TMl2HeMZyKL.jpg	O	5	2016
+s	Oficinaço		O	6	2016
+s	Operação Fronteira: Espanha	https://image.tmdb.org/t/p/w185/2vr7d8TH5zvefGgSOMfPlbCzlbf.jpg	O	7	2016
+s	Orange	https://image.tmdb.org/t/p/w185/oxnWNFG4cSLBXJTDLOJU8ucMpmD.jpg	O	7	2016
+s	Os Vivos e os Mortos	https://image.tmdb.org/t/p/w185/4kJiovG4k5Mv4i3MgCDIOZm0mbS.jpg	O	9	2016
+s	Outcast	https://image.tmdb.org/t/p/w185/x6ZCpAPDTAHuNxBGq5nU4nqpfYA.jpg	O	10	2016
+s	Paranoid	https://image.tmdb.org/t/p/w185/6Z9oxugoepHqkXYVvElvb3VYcnm.jpg	P	0	2016
+s	Pitch		P	3	2016
+s	Planeta Terra II	https://image.tmdb.org/t/p/w185/aegfp6cN4rckpIy6oR9PfAaBSho.jpg	P	3	2016
+s	Preacher	https://image.tmdb.org/t/p/w185/ey1WQajA25E5sFGHSApcqSWUSEc.jpg	P	4	2016
+s	Professor de Pesadelos		P	5	2016
+s	Re:ZERO -Starting Life in Another World-	https://image.tmdb.org/t/p/w185/ccG0ZfXOQ0834bIus4SwZrXtkyM.jpg	R	0	2016
+s	Reino Animal	https://image.tmdb.org/t/p/w185/69ZVRhrnIeF68XX2Piu8qkc5tRZ.jpg	R	1	2016
+s	Rock Story	https://image.tmdb.org/t/p/w185/oulsdtZHkqLl73fYr1C3SpBCrVZ.jpg	R	3	2016
+s	Rosario Tijeras	https://image.tmdb.org/t/p/w185/x6U3P5rG73AWfXy94wXlVZO3fGc.jpg	R	3	2016
+s	Shadowhunters: Instrumentos Mortais	https://image.tmdb.org/t/p/w185/1OIeVKb5ZdjPfZNtCoUYkH1bTQK.jpg	S	4	2016
+s	Simon	https://image.tmdb.org/t/p/w185/wcoDTpylduKBQMkwCUwybXUyILc.jpg	S	5	2016
+s	Slasher	https://image.tmdb.org/t/p/w185/A4j6zNyypLbsn0vJfrajlgNazc5.jpg	S	5	2016
+s	Sol Nascente	https://image.tmdb.org/t/p/w185/lBfrVRr6IQN72D079EdcH8I41dK.jpg	S	6	2016
+s	Sou Luna	https://image.tmdb.org/t/p/w185/uvrxnOZDQwkZMqedYQT28qcf3QU.jpg	S	6	2016
+s	Stranger Things	https://image.tmdb.org/t/p/w185/twfKp60THrcOIep9sjHODOOfO8d.jpg	S	8	2016
+s	The Crown	https://image.tmdb.org/t/p/w185/ehUMAA3qDR5HNor9DB60g72KNQZ.jpg	T	2	2016
+s	The Girlfriend Experience	https://image.tmdb.org/t/p/w185/vkXG4uqXQVwfwmE6CUSPFvz6MLn.jpg	T	3	2016
+s	The Good Place	https://image.tmdb.org/t/p/w185/qIhsuhoIYR5yTnDta0IL4senbeN.jpg	T	3	2016
+s	The Loud House	https://image.tmdb.org/t/p/w185/6ois2bDPTluWA4tpDWwMEHUVtjP.jpg	T	4	2016
+s	Timeless: Guardiões da História	https://image.tmdb.org/t/p/w185/ywjPFK6VNOFVGuDLLWb9UBZDXhP.jpg	T	6	2016
+s	Troy o Trem	https://image.tmdb.org/t/p/w185/AmTADIRgP8DEpfqBHiCYOv9EdP8.jpg	T	8	2016
+s	Três vezes Ana	https://image.tmdb.org/t/p/w185/uecRQ97WTrthRgk5LAqNJSVpQbl.jpg	T	8	2016
+s	Um Caminho Para o Destino	https://image.tmdb.org/t/p/w185/A6wKtePwOFSwnPP2QX3q6m6ajDw.jpg	U	0	2016
+s	Van Helsing	https://image.tmdb.org/t/p/w185/r8ODGmfNbZQlNhiJl2xQENE2jsk.jpg	V	0	2016
+s	Velho Chico	https://image.tmdb.org/t/p/w185/kYReG9ukBkIcHTYGjnTuyxICNsk.jpg	V	0	2016
+s	Veterinários do Texas	https://image.tmdb.org/t/p/w185/tTybZCRH9hgAwZitw1BQsYNxeIN.jpg	V	1	2016
+s	Vice Principals	https://image.tmdb.org/t/p/w185/hbAH3WlLpeAxJ06xpF4Uwg9j7kr.jpg	V	1	2016
+s	Vida Remota	https://image.tmdb.org/t/p/w185/klAmlt6KuZdRaUYn40U4p7hWDei.jpg	V	1	2016
+s	Voltron: O Defensor Lendario		V	2	2016
+s	W - Dois Mundos	https://image.tmdb.org/t/p/w185/en13pIHgNWoVnkVNFdrCFvBVUwS.jpg	W	0	2016
+s	Wrecked	https://image.tmdb.org/t/p/w185/h84bOAmmxDa2qfOu6KWDOSEuwLq.jpg	W	1	2016
+s	Yago	https://image.tmdb.org/t/p/w185/fCkqI49iexou6yNBnQeSPmnDxCT.jpg	Y	0	2016
+s	Yuri!!! on ICE	https://image.tmdb.org/t/p/w185/t5yMv3UoRjvdhVqN7gC1KOT5Nbw.jpg	Y	0	2016
+s	Êta Mundo Bom!	https://image.tmdb.org/t/p/w185/tRnQptsengpd82OpXe1ITh8Dwb3.jpg	E	3	2016

@@ -1,0 +1,17 @@
+s	Agora é Que São Elas	https://image.tmdb.org/t/p/w185/qDIewnQCQyn9qfxyJ3oXkFBe9SJ.jpg	A	7	2003
+s	Arquivo Morto	https://image.tmdb.org/t/p/w185/7WPgmTXqotx7fhULhKqzPp6DX1k.jpg	A	13	2003
+s	Carga Pesada	https://image.tmdb.org/t/p/w185/9jz89yRGaizbKJZN9CV7697U4B8.jpg	C	1	2003
+s	Chocolate com Pimenta	https://image.tmdb.org/t/p/w185/vPh5Fo4ptnHrI8Ku0QplHrSoeDe.jpg	C	4	2003
+s	Dead like me: a morte lhe cai bem	https://image.tmdb.org/t/p/w185/92pJimSg6exk0Dt5u5XB1O5DZtz.jpg	D	1	2003
+s	Dois Homens e Meio	https://image.tmdb.org/t/p/w185/b53xHGj5Ys6O81D5v10mZQEPNSR.jpg	D	4	2003
+s	Duck Dodgers	https://image.tmdb.org/t/p/w185/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg	D	6	2003
+s	Duelo Xiaolin		D	6	2003
+s	Fullmetal Alchemist	https://image.tmdb.org/t/p/w185/hdTArWU0WEuaqXULBE4GzbhyqhI.jpg	F	3	2003
+s	Homem-Aranha: A Nova Série Animada	https://image.tmdb.org/t/p/w185/3usWTIHbatfLcjhhu41e2gBtuX2.jpg	H	2	2003
+s	Lances da Vida	https://image.tmdb.org/t/p/w185/bbbZbsurFfpHV6xNI81WI97Ib2t.jpg	L	0	2003
+s	Lilo e Stitch: A Série	https://image.tmdb.org/t/p/w185/plwazYXel3bm2h2cSNr2Jhijw4J.jpg	L	2	2003
+s	Mulheres Apaixonadas	https://image.tmdb.org/t/p/w185/f7xttU79eOEm8YOu4DCONvbPtNX.jpg	M	8	2003
+s	NCIS: Investigação Naval	https://image.tmdb.org/t/p/w185/abjNx4jqvaJn5UvsuLaBVRVndyJ.jpg	N	1	2003
+s	Sonic X	https://image.tmdb.org/t/p/w185/dZWX141b1PVOyKyyDYaisC2uRZM.jpg	S	6	2003
+s	Wolf's Rain	https://image.tmdb.org/t/p/w185/hrD4XmUU71lLMN6MBoBaARJ63dm.jpg	W	1	2003
+s	Zatch Bell!	https://image.tmdb.org/t/p/w185/jenzNd6ILceH2q8CTZekIzrhalb.jpg	Z	0	2003

@@ -1,0 +1,31 @@
+s	A Nova Super Máquina	https://image.tmdb.org/t/p/w185/oV8C2rFIiQCU0dEE4NbB80czIgk.jpg	A	4	2008
+s	A Paixão	https://image.tmdb.org/t/p/w185/guLMiDaIirghovNwVSCB7P8Sm6w.jpg	A	4	2008
+s	Amanhã É Para Sempre		A	9	2008
+s	Amor Proibido	https://image.tmdb.org/t/p/w185/m7ivguRrKDr4ae9caMnfccDmM3J.jpg	A	10	2008
+s	Antologia do Medo	https://image.tmdb.org/t/p/w185/vlcynm3pJf5tRsyXre9oEnVAEVb.jpg	A	12	2008
+s	As Aventuras de Merlin	https://image.tmdb.org/t/p/w185/8eR5Jg7CxsuCOEBU5wW0opObxpi.jpg	A	13	2008
+s	As Trapalhadas de Flapjack	https://image.tmdb.org/t/p/w185/iXM1bnRBwxOm49PHQRd9q9eMNAc.jpg	A	14	2008
+s	Barrados no Baile: Nova Geração	https://image.tmdb.org/t/p/w185/wGnQy3PaadehKQ996FTB7KxZrMP.jpg	B	1	2008
+s	Batman: Os Bravos e Destemidos	https://image.tmdb.org/t/p/w185/gTit8fYeQ0kp9FKFnsh9HQapbhT.jpg	B	1	2008
+s	Beleza Pura	https://image.tmdb.org/t/p/w185/jLbQtAZVtUpztZFutF4AaKoz0b7.jpg	B	2	2008
+s	Ben 10: Força Alienígena	https://image.tmdb.org/t/p/w185/h49Jc6onlySVTI2Tb9HFxr0exfV.jpg	B	2	2008
+s	Black Butler	https://image.tmdb.org/t/p/w185/tfjvfipG4FoKOeG3rpDuGWIvx4k.jpg	B	3	2008
+s	Breaking Bad	https://image.tmdb.org/t/p/w185/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg	B	4	2008
+s	Chamas da Vida	https://image.tmdb.org/t/p/w185/4Cl5oc3HrD1ydkxr61NKCP2Piza.jpg	C	3	2008
+s	Destino Paranormal		D	2	2008
+s	Filhos da Anarquia	https://image.tmdb.org/t/p/w185/sa9VPlQneBi5xDz69kp7EJReUC1.jpg	F	1	2008
+s	Flashpoint	https://image.tmdb.org/t/p/w185/3Bp3vJrPxnrN8iRDaclsVUPwgWa.jpg	F	2	2008
+s	Fronteiras	https://image.tmdb.org/t/p/w185/xDemPkYXt1BHXSEV8NSX8hV0eJ6.jpg	F	3	2008
+s	Generation Kill	https://image.tmdb.org/t/p/w185/wiihoYOODwh82xVzPoiaztlg6c9.jpg	G	0	2008
+s	Hokuto no Ken - Legends of the Dark King -	https://image.tmdb.org/t/p/w185/p4Jimz8z4d1RJwaHFfA8TtFWOMB.jpg	H	2	2008
+s	Isa TKM	https://image.tmdb.org/t/p/w185/uxvXt3KzbFUaNdviWzw16Wvf6kH.jpg	I	2	2008
+s	O Espetacular Homem-Aranha	https://image.tmdb.org/t/p/w185/mtelBDEhr0GliQ2MRPBUmgxiXJY.jpg	O	1	2008
+s	O Mentalista	https://image.tmdb.org/t/p/w185/bJ0SNoD0DchXo5nH3N81ABIe3H.jpg	O	3	2008
+s	Os Mutantes: Caminhos do Coração	https://image.tmdb.org/t/p/w185/74Y6IWQpjbDnCvNwbQvCJfkJY2b.jpg	O	9	2008
+s	Os Pinguins de Madagascar	https://image.tmdb.org/t/p/w185/A48Shigo8YLltGphCfOBbvgCOti.jpg	O	9	2008
+s	Soul Eater	https://image.tmdb.org/t/p/w185/hI5AhxFTSFabTG7Fvhczyb5ZIh8.jpg	S	6	2008
+s	Super Onze	https://image.tmdb.org/t/p/w185/mIhzUQ99A45DRMBt8l3bgL6oMFf.jpg	S	9	2008
+s	Testemunha Ocular	https://image.tmdb.org/t/p/w185/zhuVpkAaUUEJpb7mgXZrdx4j9f.jpg	T	1	2008
+s	True Blood	https://image.tmdb.org/t/p/w185/6jP8JKeHWldyfS5Qm6TXjK829mq.jpg	T	8	2008
+s	Três Irmãs	https://image.tmdb.org/t/p/w185/7MgLXCY9SduQCY2St5HNXc1ptTS.jpg	T	8	2008
+s	Wakfu	https://image.tmdb.org/t/p/w185/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg	W	0	2008

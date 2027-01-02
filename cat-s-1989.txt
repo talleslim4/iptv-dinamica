@@ -1,0 +1,11 @@
+s	Contratempos	https://image.tmdb.org/t/p/w185/gKkxWhFa1g4AZSNjAWWwK9KoPhZ.jpg	C	7	1989
+s	Dragon Ball Z	https://image.tmdb.org/t/p/w185/kbkuYkaFsDwL6cyMgnBf77LczEo.jpg	D	6	1989
+s	Galera do Barulho	https://image.tmdb.org/t/p/w185/yUQPc70okhwmjbBFX2ZgYwvry3e.jpg	G	0	1989
+s	O Salvador da Pátria	https://image.tmdb.org/t/p/w185/znTohwOxX7CsY4LE8PdoNA8OUjU.jpg	O	4	1989
+s	Os Simpsons	https://image.tmdb.org/t/p/w185/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg	O	9	1989
+s	Que Rei Sou Eu?	https://image.tmdb.org/t/p/w185/uk3wzUAEr21qh8KiQpSeTd9x4tV.jpg	Q	0	1989
+s	Ranma ½	https://image.tmdb.org/t/p/w185/wZttTDFfgxwqR9JtQ0r8g1ZU5uZ.jpg	R	0	1989
+s	Shurato	https://image.tmdb.org/t/p/w185/7CrlgdCfOrZQRO1KdNBvnZWAzxq.jpg	S	4	1989
+s	Tico e Teco: Defensores da Lei	https://image.tmdb.org/t/p/w185/6eZcg9v5bIZ1sc6TxtfOl5fFg89.jpg	T	6	1989
+s	Top Model	https://image.tmdb.org/t/p/w185/i0KFKX1yO9Tig2pZvJdohMMCo3i.jpg	T	7	1989
+s	絶愛	https://image.tmdb.org/t/p/w185/xfZjXJNX6wnEGkhdGtqUbKdhhKp.jpg	%23	0	1989

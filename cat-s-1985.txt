@@ -1,0 +1,9 @@
+s	A Gata Comeu	https://image.tmdb.org/t/p/w185/gZ0nMMPNwuM8fpXUKwU7TeQg2Ym.jpg	A	2	1985
+s	A Gata e o Rato	https://image.tmdb.org/t/p/w185/1yPFfKazpHRgzxZKrcfMIUcaREM.jpg	A	2	1985
+s	Bicrossers		B	2	1985
+s	Esquadrão Relâmpago Changeman	https://image.tmdb.org/t/p/w185/aoEJ1pWjFlLRPuwhww9uRJnc9QD.jpg	E	2	1985
+s	MacGyver - Profissão: Perigo	https://image.tmdb.org/t/p/w185/82khlAyEMPQ4Vawb39EU42qJc53.jpg	M	0	1985
+s	Roque Santeiro	https://image.tmdb.org/t/p/w185/s0QfibQWfO4MllM0MVX6THEM5dV.jpg	R	3	1985
+s	She-Ra: A Princesa do Poder		S	4	1985
+s	Star Wars: Ewoks	https://image.tmdb.org/t/p/w185/gu7FdhTki8lBiGceQlsL7H6o3ky.jpg	S	7	1985
+s	ThunderCats	https://image.tmdb.org/t/p/w185/6TO2Ma9S6lhlZaXRNH7OVuPwh0U.jpg	T	6	1985

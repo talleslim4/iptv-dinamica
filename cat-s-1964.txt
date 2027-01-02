@@ -1,0 +1,4 @@
+s	A Familia Addams	https://image.tmdb.org/t/p/w185/n22Oepg1t1aP5jgT6ZdCzITB28Z.jpg	A	1	1964
+s	A Feiticeira	https://image.tmdb.org/t/p/w185/xxlVX0cvecHGq866XTizdn2YgYT.jpg	A	2	1964
+s	Jonny Quest	https://image.tmdb.org/t/p/w185/r2KUXlkfGdUz8wKir0gznnXymsh.jpg	J	1	1964
+s	Jonny Quest: Monolith Man		J	1	1964

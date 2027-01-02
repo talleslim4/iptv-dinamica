@@ -1,0 +1,25 @@
+s	A Diarista	https://image.tmdb.org/t/p/w185/lUZin4qTQ3AqvgvanM2WsULWZQT.jpg	A	1	2004
+s	A Mansão Foster para Amigos Imaginários	https://image.tmdb.org/t/p/w185/f4QOYAyNHcct9O3Q24vydqjRpJj.jpg	A	3	2004
+s	Battlestar Galactica	https://image.tmdb.org/t/p/w185/99PJSbcO2LeM10uOGWeFihNp77j.jpg	B	1	2004
+s	Bleach	https://image.tmdb.org/t/p/w185/dx28DE7EgLy0FatOvnaUg0k9j92.jpg	B	3	2004
+s	Cabocla	https://image.tmdb.org/t/p/w185/h9EQxpMg4uJpqPzr31RhSw5DPZ9.jpg	C	0	2004
+s	Começar de Novo	https://image.tmdb.org/t/p/w185/vGYpl6xBc8U7VH0oOWFHKidDNPH.jpg	C	5	2004
+s	Como uma Onda	https://image.tmdb.org/t/p/w185/14TMRhy5yB7HNKE7TuPTyyreoVb.jpg	C	6	2004
+s	CSI: Nova York	https://image.tmdb.org/t/p/w185/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg	C	8	2004
+s	Danny Phantom	https://image.tmdb.org/t/p/w185/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg	D	0	2004
+s	Deadwood	https://image.tmdb.org/t/p/w185/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg	D	1	2004
+s	Dr. House	https://image.tmdb.org/t/p/w185/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg	D	5	2004
+s	Entourage: Fama e Amizade	https://image.tmdb.org/t/p/w185/55XAKrUPTTQSFmM4XhZu2fD7sa4.jpg	E	1	2004
+s	Gantz	https://image.tmdb.org/t/p/w185/IqIe6dfd7bBgzt45KQ7vmf6cEh.jpg	G	0	2004
+s	Lost	https://image.tmdb.org/t/p/w185/mnVwVCCIDeZqM2VNP2mISCxzcma.jpg	L	2	2004
+s	Monster	https://image.tmdb.org/t/p/w185/7ZhHyA0IIQOyz1hzCXpTilXg4Q2.jpg	M	7	2004
+s	O Batman	https://image.tmdb.org/t/p/w185/Qjwp9w0qRfW5HgIHNA7ul9wPDG.jpg	O	0	2004
+s	O Clube das Winx	https://image.tmdb.org/t/p/w185/msvadKlR1YxhoV49POIcaKfU060.jpg	O	1	2004
+s	Peppa Pig	https://image.tmdb.org/t/p/w185/iVaiv0S34JnRKHnYkEiObOI15k5.jpg	P	1	2004
+s	Rubí	https://image.tmdb.org/t/p/w185/b5uaSAVnHONZjKX6u5z4dSELKH3.jpg	R	3	2004
+s	Samurai Champloo	https://image.tmdb.org/t/p/w185/gLFshfLjPIlY0f6LeCZyv8PDl6V.jpg	S	0	2004
+s	Sob Nova Direção	https://image.tmdb.org/t/p/w185/mVFS2lTxpPjbhGO1hWr8ZghcLLm.jpg	S	5	2004
+s	Stargate Atlantis	https://image.tmdb.org/t/p/w185/l0JYr2iqwId6VOmCV8dHzlIM6Wd.jpg	S	8	2004
+s	The Animatrix		T	1	2004
+s	Veronica Mars	https://image.tmdb.org/t/p/w185/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg	V	1	2004
+s	Viewtiful Joe	https://image.tmdb.org/t/p/w185/A5qfZOO5VXao6IT3kLHi4835pp2.jpg	V	1	2004

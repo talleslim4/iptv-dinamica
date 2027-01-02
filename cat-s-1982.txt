@@ -1,0 +1,2 @@
+s	Don Drácula		D	5	1982
+s	Elas por Elas	https://image.tmdb.org/t/p/w185/hCSH5KvSqShWXhFiXr88wtJXwlO.jpg	E	0	1982

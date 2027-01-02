@@ -1,0 +1,4 @@
+s	Marron Glacé		M	2	1979
+s	Pai Herói	https://image.tmdb.org/t/p/w185/i0t899pNu0z9NKe0AkreeRLsksx.jpg	P	0	1979
+s	Scooby-Doo e Scooby-Loo	https://image.tmdb.org/t/p/w185/4Qbn97SvuPScCynn64zOED3uzH3.jpg	S	1	1979
+s	The Super Globetrotters		T	5	1979

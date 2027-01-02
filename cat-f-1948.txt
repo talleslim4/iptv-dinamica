@@ -1,0 +1,5 @@
+f	Abutres Humanos (1948)	https://image.tmdb.org/t/p/w185/p46uII7te9cwU5KSrgfz0s5SEbq.jpg	https://saimo-tv.com.br/api/stream?tipo=movie&id=60545&versao=dub https://nixplay.lat/movie/saimo-vods/221097/60545.mp4 http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/218868.mp4 http://4t75eg.cloud/movie/enioromano22/Zmd65P/96016.mp4 http://4t75eg.cloud/movie/fernando935/mcPT62/96016.mp4 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34903.mp4 http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780665.mp4		
+f	Mare nostrum (1948)	https://image.tmdb.org/t/p/w185/85RUsv3MczX2V1n80PraKM8Obwg.jpg	https://saimo-tv.com.br/api/stream?tipo=movie&id=551306&versao=dub https://nixplay.lat/movie/saimo-vods/221097/551306.mp4		
+f	ODEIO COMO TE AMO (1948)		http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301763.mp4		
+f	Pica-Pau, o Xerife (1948)	https://image.tmdb.org/t/p/w185/cVdlm6zqnVYoK4Q4KAhozZ3dRfK.jpg	https://saimo-tv.com.br/api/stream?tipo=movie&id=203822&versao=dub https://nixplay.lat/movie/saimo-vods/221097/203822.mp4		
+f	Sangue de Heróis (1948)		http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/153435.mp4		

@@ -1,0 +1,12 @@
+s	A Indomada	https://image.tmdb.org/t/p/w185/qa3DYa4aA71kdxP1wIvy1kQLxGI.jpg	A	2	1997
+s	A Vaca e o Frango	https://image.tmdb.org/t/p/w185/6Mbi0VjgMJvGkblSkhed5fOcB69.jpg	A	5	1997
+s	As Novas Aventuras do Batman	https://image.tmdb.org/t/p/w185/waIHYzicBTUDBJQ3qdChcu1uK9e.jpg	A	14	1997
+s	Buffy: A Caça-Vampiros	https://image.tmdb.org/t/p/w185/kptDNMjnrZl4DnF4OdpqovsYdea.jpg	B	5	1997
+s	Esmeralda	https://image.tmdb.org/t/p/w185/lSQZj3JatF1wlqZJFITtIFhRxyG.jpg	E	2	1997
+s	Eu Sou o Máximo	https://image.tmdb.org/t/p/w185/cnMXDncKdt8EGn4qabqz4WxynK2.jpg	E	3	1997
+s	Hora do Recreio	https://image.tmdb.org/t/p/w185/uWF1Mr32mgERhT6AVC59rk5Ibig.jpg	H	3	1997
+s	Johnny Bravo	https://image.tmdb.org/t/p/w185/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg	J	0	1997
+s	Pokémon	https://image.tmdb.org/t/p/w185/ck1nfqYxMkiGvBVztIuM6b7fHoC.jpg	P	3	1997
+s	Por Amor	https://image.tmdb.org/t/p/w185/5PgrVl41V6aH3vhbEO4oYtuK6Xq.jpg	P	4	1997
+s	South Park	https://image.tmdb.org/t/p/w185/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg	S	7	1997
+s	Spawn - O Soldado do Inferno	https://image.tmdb.org/t/p/w185/q1tEwxKoFBhhA9zjjFqgKOZ0A2.jpg	S	7	1997

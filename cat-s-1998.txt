@@ -1,0 +1,12 @@
+s	Camila	https://image.tmdb.org/t/p/w185/ci4lzRwYsWkUGQWLwiFdtyACWCu.jpg	C	0	1998
+s	Cardcaptor Sakura / Sakura Card Captors: Clear Card	https://image.tmdb.org/t/p/w185/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg	C	1	1998
+s	CatDog	https://image.tmdb.org/t/p/w185/fkSCg9negcHAVO3gXohqEidqrsX.jpg	C	2	1998
+s	Corpo Dourado	https://image.tmdb.org/t/p/w185/4BmKvi3YhCWsLejvVOl8A5mj1KY.jpg	C	7	1998
+s	Fascinação	https://image.tmdb.org/t/p/w185/zvGD24cVQefA6otHhU0319ZWAe9.jpg	F	0	1998
+s	Gotinha de Amor		G	2	1998
+s	O Diário de Daniela	https://image.tmdb.org/t/p/w185/kshE4ZFFLr0yYWLGQEbMeJCpbj0.jpg	O	1	1998
+s	O Privilégio de Amar	https://image.tmdb.org/t/p/w185/9IXxSoqjcx1c8CE87lEsWZhPMl2.jpg	O	4	1998
+s	O Surfista Prateado		O	5	1998
+s	Pérola Negra	https://image.tmdb.org/t/p/w185/5zt7MOztWaoF9WphRGHJ8WBxKw2.jpg	P	2	1998
+s	Torre de Babel	https://image.tmdb.org/t/p/w185/g4kPA811MgAdrlMr5sxOTxKW9ps.jpg	T	7	1998
+s	Trigun	https://image.tmdb.org/t/p/w185/iF4y2FuDvPz0GADgQk60wxjFU0y.jpg	T	8	1998

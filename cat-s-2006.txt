@@ -1,0 +1,23 @@
+s	A Nova Escola do Imperador	https://image.tmdb.org/t/p/w185/dh3gPNMkNmOCESxoMZQXBcJLCdB.jpg	A	4	2006
+s	Andy e Seu Esquilo	https://image.tmdb.org/t/p/w185/8k1DtEnYFNzIraibfcL6uiDjJXN.jpg	A	11	2006
+s	As Aventuras de Tom e Jerry	https://image.tmdb.org/t/p/w185/9TCOHLsHSr56uScnZuIQofdkSnt.jpg	A	13	2006
+s	As Novas Aventuras de Christine	https://image.tmdb.org/t/p/w185/7pohJUuIjgIGhw8eDVaVczP1Owu.jpg	A	14	2006
+s	Brotherhood	https://image.tmdb.org/t/p/w185/1Qb3qTvq1Wo0HxzfwECTuj7Aa80.jpg	B	5	2006
+s	Chaotic	https://image.tmdb.org/t/p/w185/j4RYuHTJhG4WiAfrvbLmglX0Nxd.jpg	C	3	2006
+s	Chaves Em Desenho Animado	https://image.tmdb.org/t/p/w185/gIApIbyHEb3UcoxbHtbgqtXbHbq.jpg	C	3	2006
+s	Cobras & Lagartos	https://image.tmdb.org/t/p/w185/2u5e0zlurzsyDhfb7ybhaS0cgly.jpg	C	5	2006
+s	Death Note	https://image.tmdb.org/t/p/w185/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg	D	1	2006
+s	Dexter	https://image.tmdb.org/t/p/w185/f1nV5NBIFwfQLw5g8FVrdt90FAy.jpg	D	3	2006
+s	Digimon Data Squad	https://image.tmdb.org/t/p/w185/mghmdyXQWJKETQEXx7er0PwVj5k.jpg	D	3	2006
+s	Fate/stay night	https://image.tmdb.org/t/p/w185/mLTo9o8q970F4fyvRUMVkTIYxBm.jpg	F	0	2006
+s	H2O: Meninas Sereias	https://image.tmdb.org/t/p/w185/52KX7Y9yxYf2XojmbEMpMbbTA4L.jpg	H	0	2006
+s	Hannah Montana	https://image.tmdb.org/t/p/w185/usJAQAA7s9lJGGOGehIZdzKPCke.jpg	H	0	2006
+s	Heroes	https://image.tmdb.org/t/p/w185/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg	H	1	2006
+s	Mil e Uma Noites	https://image.tmdb.org/t/p/w185/oMLISBzw6QDo60h2C1NGUL00puS.jpg	M	5	2006
+s	Páginas da Vida	https://image.tmdb.org/t/p/w185/8qMjI4skWbMTJWmiFnyXSoGLjEM.jpg	P	0	2006
+s	Pé na Jaca	https://image.tmdb.org/t/p/w185/xduvbkWjCQu2atUDng4fcjuaneh.jpg	P	1	2006
+s	Sıla		S	0	2006
+s	Ugly Betty	https://image.tmdb.org/t/p/w185/prGylxnFpIWMcvHh9sUC46hmiIC.jpg	U	0	2006
+s	Vidas Opostas	https://image.tmdb.org/t/p/w185/yF2RNLzjnwhUVWqRYD7OqgDoY3K.jpg	V	1	2006
+s	Yin Yang Yo!	https://image.tmdb.org/t/p/w185/qb8gxfpjQ2smnnDIEiEsFmK1lqE.jpg	Y	0	2006
+s	À Prova de Tudo	https://image.tmdb.org/t/p/w185/oeDMwTIQrDZ5YDpDcKUkppCTbPU.jpg	A	4	2006

@@ -1,0 +1,15 @@
+s	A Escolinha do Golias	https://image.tmdb.org/t/p/w185/z1N7zVjUucICckvNXT0qohoKfxI.jpg	A	1	1990
+s	A História de Ana Raio e Zé Trovão	https://image.tmdb.org/t/p/w185/7tNuwKXzvPAnHwiG2fBDQ2kJa87.jpg	A	2	1990
+s	Barrados no Baile	https://image.tmdb.org/t/p/w185/HPGrWzYfFpIvQQtTl38YMUcjGM.jpg	B	1	1990
+s	Barriga de Aluguel	https://image.tmdb.org/t/p/w185/u6yZJbfbkJocgRggeKeMvhqkeFo.jpg	B	1	1990
+s	Blossom	https://image.tmdb.org/t/p/w185/qZVQ73nf4N43LLvKzs0cSkXRne5.jpg	B	3	1990
+s	Capitão Planeta	https://image.tmdb.org/t/p/w185/8MBuy8wWfenL00ORgNHOZslMjiN.jpg	C	1	1990
+s	Esquadrilha Parafuso	https://image.tmdb.org/t/p/w185/jWasJ67ydp6NE7AOgCtjvo84Wpv.jpg	E	2	1990
+s	Esquadrão Especial Winspector	https://image.tmdb.org/t/p/w185/cjATkbcmt9dM8LmrwK1u5tFQCRi.jpg	E	2	1990
+s	Lei & Ordem	https://image.tmdb.org/t/p/w185/3NYN6Paxb2FzIfR9sQEyH1HG1Vw.jpg	L	1	1990
+s	Linha Direta	https://image.tmdb.org/t/p/w185/7FcRnh2wVrFdRoWFDf2P64UgfbR.jpg	L	2	1990
+s	Meu Bem, Meu Mal		M	4	1990
+s	Rainha da Sucata	https://image.tmdb.org/t/p/w185/cy2zytHLAqX00o9OUoDKZ6k911C.jpg	R	0	1990
+s	The Flash - O Último Vingador	https://image.tmdb.org/t/p/w185/fi1GEdCbyWRDHpyJcB25YYK7fh4.jpg	T	3	1990
+s	Twin Peaks	https://image.tmdb.org/t/p/w185/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg	T	9	1990
+s	Um Maluco no Pedaço	https://image.tmdb.org/t/p/w185/onTkkSKPO0O8VOyB9iscBiia2c9.jpg	U	0	1990
